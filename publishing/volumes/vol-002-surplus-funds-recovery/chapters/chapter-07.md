@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners converge on better contact data, repeated contact, concrete evidence, and a clear explanation of contingency fees. Eric Richardson describes 150–200 daily leads with dialing software, while David Church farms smaller groups and follows unfinished claims. Shawn Bougie uses deeds, tax mailing addresses, relatives, and returned envelopes to find displaced owners. David Wilkerson favors bulk data preparation and repeated offers; Richardson instead makes proof the first-call priority. Their disagreements matter: Spencer Vann accepts free searches for cash-constrained beginners, Bougie rejects cheap data, and Joe Green's mutual-friend tactic is precisely the approach Bougie criticizes. Richardson's DNC lawsuit changes the outreach discussion. Caleb Luketic supplies a separate inbound play: $25–$40 pre-foreclosure leads generated through a helpful guide rather than a cash-offer pitch.
+The practitioners converge on better contact data, repeated contact, concrete evidence, and a clear explanation of contingency fees. Eric Richardson describes 150–200 daily leads with dialing software, while David Church farms smaller groups and follows unfinished claims. Shawn Bougie uses deeds, tax mailing addresses, relatives, and returned envelopes to find displaced owners. David Wilkerson favors bulk data preparation and repeated offers; Richardson instead makes proof the first-call priority. Their disagreements matter: Spencer Vann accepts free searches for cash-constrained beginners, Bougie rejects cheap data, and Joe Green's mutual-friend tactic is precisely the approach Bougie criticizes. Richardson's DNC lawsuit changes the outreach discussion. Caleb Luketic supplies a separate inbound play: $25–$40 pre-foreclosure leads generated through a helpful guide rather than a cash-offer pitch. [Unclaimed CEO — WlbnzGtdoSY @ 00:03:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Richardson's software-assisted daily outreach | 150–200 leads per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([JQrEcneXSbk @ 00:03:24]) |
-| Bougie's relatives-and-associates uplift | 40–50% higher hit rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SurplusFundsRiches ([ujbTh1In_c4 @ 00:03:10]) |
-| Wilkerson's Batch Lead Stacker pricing | About $40/month plus about $0.15 per skip trace | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Funds 101 ([xqXetexqH30 @ 00:03:05]) |
-| Luketic's inbound pre-foreclosure lead cost | $25–$40 per lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Caleb Luketic ([oGjbQZW0yuA @ 00:00:00]) |
+| Richardson's software-assisted daily outreach | 150–200 leads per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — JQrEcneXSbk @ 00:03:24] |
+| Bougie's relatives-and-associates uplift | 40–50% higher hit rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SurplusFundsRiches — ujbTh1In_c4 @ 00:03:10] |
+| Wilkerson's Batch Lead Stacker pricing | About $40/month plus about $0.15 per skip trace | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Funds 101 — xqXetexqH30 @ 00:03:05] |
+| Luketic's inbound pre-foreclosure lead cost | $25–$40 per lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Caleb Luketic — oGjbQZW0yuA @ 00:00:00] |
 
 ## The Practitioner Consensus
 

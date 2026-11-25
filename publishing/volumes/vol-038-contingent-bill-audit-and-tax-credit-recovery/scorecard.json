@@ -26,13 +26,13 @@
     "low": 91,
     "high": 97
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Refund Retriever — P3sA9eO0D-k @ 00:00:52].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 24/25. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks.",
-    "profit_margin_potential": "Profit Margin Potential: 24/25. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks.",
-    "team_efficiency": "Team Efficiency: 19/20. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks.",
-    "startup_accessibility": "Startup Accessibility: 14/15. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks.",
-    "automation_potential": "Automation Potential: 13/15. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks."
+    "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$900,000 USD/yr (gross $110,000–$900,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–56% (30–56% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $6,000–$35,000 USD with 1–4 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 86%."
   },
   "economics": {
     "gross_revenue_range": "$110,000–$900,000 USD annually",
@@ -342,7 +342,7 @@
         "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
         "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
         "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
       ],
       "metrics": [
         "Face value of tax credits placed per quarter ($5M–$100M+)",

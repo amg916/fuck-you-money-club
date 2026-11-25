@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators pivoting off Airbnb agree the move is a data call, not an escape. Thanks for Visiting, Tim Hubbard, and The Furnished Rental Strategist all run STR, MTR, and LTR numbers on every door, and they pivot when they see falling occupancy, rate pressure, or burnout. Insurance displacement, relocations, crews, and travel nurses fill the monthly lane. Furnished Finder shows roughly 90-day stays and a 40-day booking window. The street math is tight. In John Racine's $3,000-comp scenario, $4,800 of added costs leaves a net gain of only about $1,800, while $6,000 of furniture pays back in about 10 months. The 30-day line reshapes leases, insurance, and local enforcement. The 14-day and 7-day tax rules decide Schedule E versus Schedule C. The practitioners split on unit size, on arbitrage versus co-hosting, and on whether MTR wins on risk-adjusted returns.
+Operators pivoting off Airbnb agree the move is a data call, not an escape. Thanks for Visiting, Tim Hubbard, and The Furnished Rental Strategist all run STR, MTR, and LTR numbers on every door, and they pivot when they see falling occupancy, rate pressure, or burnout. Insurance displacement, relocations, crews, and travel nurses fill the monthly lane. Furnished Finder shows roughly 90-day stays and a 40-day booking window. The street math is tight. In John Racine's $3,000-comp scenario, $4,800 of added costs leaves a net gain of only about $1,800, while $6,000 of furniture pays back in about 10 months. The 30-day line reshapes leases, insurance, and local enforcement. The 14-day and 7-day tax rules decide Schedule E versus Schedule C. The practitioners split on unit size, on arbitrage versus co-hosting, and on whether MTR wins on risk-adjusted returns. [NickProRealty — JXpAcw_t-CQ @ 00:06:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Furnished Finder Average Stay | 90 days average stay, about 4 guests per year, about 40-day book-to-stay window | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Landlord Diaries - The Monthly Rentals Podcast ([JtRa4_SzshI @ 00:12:47]) |
-| MTR Furnishing Payback | $6,000 furnishing cost paid back in a little over 10 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Racine ([iNwc9csMvTA @ 00:09:08]) |
-| Co-Hosting Fee Structure | 15% monthly plus a $1,500 onboarding fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Allen Duan \| Midterm Rental + Co-Hosting Expert ([aDxy2Ei3pfQ @ 00:09:49]) |
-| Hotel-Style Self-Employment Tax | 15.3% SE tax on Schedule C when the average stay is 7 days or less with hotel-style services | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Restart Tax Talk ([SpF7mXFixD8 @ 00:00:59]) |
+| Furnished Finder Average Stay | 90 days average stay, about 4 guests per year, about 40-day book-to-stay window | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Landlord Diaries - The Monthly Rentals Podcast — JtRa4_SzshI @ 00:12:47] |
+| MTR Furnishing Payback | $6,000 furnishing cost paid back in a little over 10 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Racine — iNwc9csMvTA @ 00:09:08] |
+| Co-Hosting Fee Structure | 15% monthly plus a $1,500 onboarding fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Allen Duan \| [Midterm Rental + Co-Hosting Expert — aDxy2Ei3pfQ @ 00:09:49] |
+| Hotel-Style Self-Employment Tax | 15.3% SE tax on Schedule C when the average stay is 7 days or less with hotel-style services | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Restart Tax Talk — SpF7mXFixD8 @ 00:00:59] |
 
 ## Section 1: The Practitioner Consensus - Pivot on Data, Not Emotion
 
@@ -134,12 +134,12 @@ The economics checks are where pivots die on paper. John Racine's $3,000 comp sc
 
 ## Action Checklist
 
-- [ ] Calculate trailing 6-12 month net after cleaning, utilities, supplies, management, and maintenance before comparing it against a realistic MTR scenario (The Furnished Rental Strategist, P52IQsnqFe0 @ 00:04:27).
-- [ ] Run a 60-90 day MTR trial before committing the property permanently (The Furnished Rental Strategist, P52IQsnqFe0 @ 00:06:34).
-- [ ] Pull Furnished Finder comps, Airbnb monthly pricing, demand drivers, ordinances, and HOA rules, then run the numbers (John Racine, iNwc9csMvTA @ 00:11:23).
-- [ ] Write an extension-notice deadline and a light mid-stay clean at about two weeks into every MTR lease, and use the clean to check for unauthorized pets (Landlord Diaries - The Monthly Rentals Podcast, n77MirHjIVo @ 00:18:28).
-- [ ] Keep a material participation log showing 500 hours, or 100 hours and more than anyone else including the cleaner or co-host (Restart Tax Talk, SpF7mXFixD8 @ 00:01:44).
-- [ ] Start the MTR guest search early, because MTR guests book 30-45 days out against a 15-30 day STR window (Landlord Diaries - The Monthly Rentals Podcast, JtRa4_SzshI @ 00:12:12).
+- [ ] Calculate trailing 6-12 month net after cleaning, utilities, supplies, management, and maintenance before comparing it against a realistic MTR scenario (The Furnished Rental Strategist, P52IQsnqFe0 @ 00:04:27). [John Racine — iNwc9csMvTA @ 00:08:21]
+- [ ] Run a 60-90 day MTR trial before committing the property permanently (The Furnished Rental Strategist, P52IQsnqFe0 @ 00:06:34). [John Racine — iNwc9csMvTA @ 00:08:21]
+- [ ] Pull Furnished Finder comps, Airbnb monthly pricing, demand drivers, ordinances, and HOA rules, then run the numbers (John Racine, iNwc9csMvTA @ 00:11:23). [NickProRealty — JXpAcw_t-CQ @ 00:06:39]
+- [ ] Write an extension-notice deadline and a light mid-stay clean at about two weeks into every MTR lease, and use the clean to check for unauthorized pets (Landlord Diaries - The Monthly Rentals Podcast, n77MirHjIVo @ 00:18:28). [NickProRealty — JXpAcw_t-CQ @ 00:06:39]
+- [ ] Keep a material participation log showing 500 hours, or 100 hours and more than anyone else including the cleaner or co-host (Restart Tax Talk, SpF7mXFixD8 @ 00:01:44). [Restart Tax Talk — SpF7mXFixD8 @ 00:00:59]
+- [ ] Start the MTR guest search early, because MTR guests book 30-45 days out against a 15-30 day STR window (Landlord Diaries - The Monthly Rentals Podcast, JtRa4_SzshI @ 00:12:12). [Restart Tax Talk — SpF7mXFixD8 @ 00:00:59]
 
 ## Statutory & Primary Authorities
 

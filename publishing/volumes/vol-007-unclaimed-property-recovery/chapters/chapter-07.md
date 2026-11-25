@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Skip tracing heirs and estate claims is a family-reconstruction business. Tamara, the Ohio Division of Unclaimed Funds and David Church agree the money sits with states in perpetuity and that deceased owners, some dead 40 to 50 years, hold much of it. Sean Boujie, Joe Green and Church agree relatives and associates are the fastest route to a claimant, with Boujie reporting a 40 to 50% hit-rate lift. The street stack runs on paid data: Tracers at $1 to $1.50 per skip, Skip Matrix at $0.14 per hit, Skipify at 15 cents per record, and batch lead stacker at about $40 a month. All of them beat free sites, which run at 40 to 60% accuracy. Fees split the field: Church asked 50% on a hard $14,000 deceased file, while Ohio caps finders at 10% and Tamara tells prospects they can file on their own.
+Skip tracing heirs and estate claims is a family-reconstruction business. Tamara, the Ohio Division of Unclaimed Funds and David Church agree the money sits with states in perpetuity and that deceased owners, some dead 40 to 50 years, hold much of it. Sean Boujie, Joe Green and Church agree relatives and associates are the fastest route to a claimant, with Boujie reporting a 40 to 50% hit-rate lift. The street stack runs on paid data: Tracers at $1 to $1.50 per skip, Skip Matrix at $0.14 per hit, Skipify at 15 cents per record, and batch lead stacker at about $40 a month. All of them beat free sites, which run at 40 to 60% accuracy. Fees split the field: Church asked 50% on a hard $14,000 deceased file, while Ohio caps finders at 10% and Tamara tells prospects they can file on their own. [Open Book Entrepreneur — YoID4SzRBaI @ 00:02:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Relative and associate outreach hit-rate lift | 40-50% higher hit rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SurplusFundsRiches ([ujbTh1In_c4 @ 00:02:37]) |
-| Tracers per-skip cost | About $10 setup plus $1.50 per skip, or $100-200/month packages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Unclaimed CEO ([Qf591_R7CN4 @ 00:03:36]) |
-| Skip Matrix maximum price per hit | $0.14 per matched record | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([XEcv7z100aA @ 00:18:05]) |
-| Ohio finder fee cap | 10% maximum, negotiable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ohiocommerce ([lQrAftswAO4 @ 00:53:18]) |
+| Relative and associate outreach hit-rate lift | 40-50% higher hit rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SurplusFundsRiches — ujbTh1In_c4 @ 00:02:37] |
+| Tracers per-skip cost | About $10 setup plus $1.50 per skip, or $100-200/month packages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Unclaimed CEO — Qf591_R7CN4 @ 00:03:36] |
+| Skip Matrix maximum price per hit | $0.14 per matched record | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — XEcv7z100aA @ 00:18:05] |
+| Ohio finder fee cap | 10% maximum, negotiable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ohiocommerce — lQrAftswAO4 @ 00:53:18] |
 
 ## The Practitioner Consensus
 

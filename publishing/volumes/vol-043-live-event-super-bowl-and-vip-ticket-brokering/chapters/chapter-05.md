@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners covering the Masters, UFC, US Open, Wimbledon, Coachella and the CFP title game agree on one split. Augusta is an official-channel-only lockbox. Everything else runs on resale and premium hospitality. Stated Masters ballot odds range from under 1% (Sports Travel Tom) to 3-5% (Gameday Guides). The ballot allows one application per household inside a June 1-20 window. Brokers still rent tournament badges for up to four grand a day, even as Augusta voids tickets at the gate with RFID tracking. College final listings topped $3,000 in the nosebleeds, yet an IU economist says nine times out of ten prices fall near game time. UFC VIP buyers report three-minute entry, free food and fighter access. Those packages range from Prodigy Slots' break-even math to PowerBombClub's invite-only $80,000 Elite Plus pairs. Disagreements center on face value, when to buy, and whether expensive tennis seats are worth anything.
+Practitioners covering the Masters, UFC, US Open, Wimbledon, Coachella and the CFP title game agree on one split. Augusta is an official-channel-only lockbox. Everything else runs on resale and premium hospitality. Stated Masters ballot odds range from under 1% (Sports Travel Tom) to 3-5% (Gameday Guides). The ballot allows one application per household inside a June 1-20 window. Brokers still rent tournament badges for up to four grand a day, even as Augusta voids tickets at the gate with RFID tracking. College final listings topped $3,000 in the nosebleeds, yet an IU economist says nine times out of ten prices fall near game time. UFC VIP buyers report three-minute entry, free food and fighter access. Those packages range from Prodigy Slots' break-even math to PowerBombClub's invite-only $80,000 Elite Plus pairs. Disagreements center on face value, when to buy, and whether expensive tennis seats are worth anything. [Gameday Guides — LtTBm2wHjoE @ 00:01:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Masters ballot success odds | Less than 1% chance of success | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sports Travel Tom ([iKAz6YJRTXI @ 00:01:43]) |
-| Wimbledon Center Court debenture price | More than $275,000 for 2026-2030, a 75% profit on previous prices | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Firstpost ([R9QNsXzjvxU @ 00:02:22]) |
-| CFP title game nosebleed floor price | More than $3,000 starting price; up to $20,000 at the 50-yard line | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | WTHR ([OSa-CK_qebs @ 00:00:01]) |
-| UFC front-row VIP pair cost | 46,747.22 Canadian (roughly $35,000 American) for two tickets | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Troydan ([0jqhQFvHHcc @ 00:00:32]) |
+| Masters ballot success odds | Less than 1% chance of success | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sports Travel Tom — iKAz6YJRTXI @ 00:01:43] |
+| Wimbledon Center Court debenture price | More than $275,000 for 2026-2030, a 75% profit on previous prices | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Firstpost — R9QNsXzjvxU @ 00:02:22] |
+| CFP title game nosebleed floor price | More than $3,000 starting price; up to $20,000 at the 50-yard line | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [WTHR — OSa-CK_qebs @ 00:00:01] |
+| UFC front-row VIP pair cost | 46,747.22 Canadian (roughly $35,000 American) for two tickets | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Troydan — 0jqhQFvHHcc @ 00:00:32] |
 
 ## Section 1: The Practitioner Consensus
 

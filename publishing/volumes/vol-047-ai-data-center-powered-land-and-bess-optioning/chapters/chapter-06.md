@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that hosting capacity is the load or DER a node, feeder or substation can absorb without reinforcement, and that published values are screening ceilings rather than connection rights. ESB Networks ties the hunt to lead time, since substations and transformers are the slowest connection component to build. The mechanics are concrete. LUMA flags feeders above 15% DG penetration for supplementary studies. National Grid's Foxboro 2 demo showed 6.65 MW available against an 8 MVA rating at 75% loading. ESB requires an LV substation within 300 meters. CAISO's POI heat map refreshes 30 days after each cluster study. PowerFactory runs expose the binding constraint, either line loading or connection-point voltage. The disagreements center on granularity and freshness. IREC says feeder-level results paint whole feeders red, ComEd updates quarterly and LUMA updates monthly. KorrAI prices a one-month delay on a 60 MW facility at up to $14 million.
+Practitioners agree that hosting capacity is the load or DER a node, feeder or substation can absorb without reinforcement, and that published values are screening ceilings rather than connection rights. ESB Networks ties the hunt to lead time, since substations and transformers are the slowest connection component to build. The mechanics are concrete. LUMA flags feeders above 15% DG penetration for supplementary studies. National Grid's Foxboro 2 demo showed 6.65 MW available against an 8 MVA rating at 75% loading. ESB requires an LV substation within 300 meters. CAISO's POI heat map refreshes 30 days after each cluster study. PowerFactory runs expose the binding constraint, either line loading or connection-point voltage. The disagreements center on granularity and freshness. IREC says feeder-level results paint whole feeders red, ComEd updates quarterly and LUMA updates monthly. KorrAI prices a one-month delay on a 60 MW facility at up to $14 million. [Atlas Public Policy — eIAGiv0LD8Y @ 00:08:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| National Grid Foxboro 2 Feeder Available Hosting Capacity | 6.65 MW available, 350 kW connected, 8 MVA bank at 75% loaded | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | National Grid Distributed Generation ([KxAPuQUu_II @ 00:10:39]) |
-| Cost of One-Month Delay on a 60 MW Data Center | Up to $14 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | KorrAI ([MvUw50RZNRQ @ 00:00:36]) |
-| ESB Networks LV Connection Distance Rule | Substation within 300 meters or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ESB Networks ([fqIsW9Rhp48 @ 00:02:47]) |
-| CAISO POI Heat Map Refresh Cadence | Every 30 calendar days after a cluster study, about three times a year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | California ISO ([YAtPW03BCrY @ 00:00:19]) |
+| National Grid Foxboro 2 Feeder Available Hosting Capacity | 6.65 MW available, 350 kW connected, 8 MVA bank at 75% loaded | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [National Grid Distributed Generation — KxAPuQUu_II @ 00:10:39] |
+| Cost of One-Month Delay on a 60 MW Data Center | Up to $14 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [KorrAI — MvUw50RZNRQ @ 00:00:36] |
+| ESB Networks LV Connection Distance Rule | Substation within 300 meters or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ESB Networks — fqIsW9Rhp48 @ 00:02:47] |
+| CAISO POI Heat Map Refresh Cadence | Every 30 calendar days after a cluster study, about three times a year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [California ISO — YAtPW03BCrY @ 00:00:19] |
 
 ## Section 1: The Practitioner Consensus
 

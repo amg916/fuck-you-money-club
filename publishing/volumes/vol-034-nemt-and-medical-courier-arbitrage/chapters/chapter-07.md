@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners running fleets from Atlanta to Chicago converge on one rule: lock in insurance, credentials and local demand before buying a van, then fill existing seats before adding new ones. Brokers such as Modivcare, MTM and Verida supply trips from day one at low rates and slow pay, so the operators who last stack dialysis standing orders, facility contracts and private-pay passes on top. The street numbers are blunt: Medicaid pays in 30-60 days, insurance runs $3,500-$7,500 per vehicle per year depending on density, and a $1,100 monthly pass sold to 10 clients brings about $10K a month. They split on the on-ramp: JT Automations says one or two clean cars plus broker approval is enough to start, Joe Padilla pushes private pay first because Medi-Cal approval takes 5-7 months, and Er Fukuda refuses broker software and rate cuts.
+Practitioners running fleets from Atlanta to Chicago converge on one rule: lock in insurance, credentials and local demand before buying a van, then fill existing seats before adding new ones. Brokers such as Modivcare, MTM and Verida supply trips from day one at low rates and slow pay, so the operators who last stack dialysis standing orders, facility contracts and private-pay passes on top. The street numbers are blunt: Medicaid pays in 30-60 days, insurance runs $3,500-$7,500 per vehicle per year depending on density, and a $1,100 monthly pass sold to 10 clients brings about $10K a month. They split on the on-ramp: JT Automations says one or two clean cars plus broker approval is enough to start, Joe Padilla pushes private pay first because Medi-Cal approval takes 5-7 months, and Er Fukuda refuses broker software and rate cuts. [NEMT Launch Blueprint — 4_YiCCE47fY @ 00:02:41]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cash Reserve Before Launch | 90 days of operating cash (Medicaid pays in 30-60 days) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nemiton ([w246jND2Ahw @ 00:06:12]) |
-| Tier 1 Startup Capital | $45K-$65K (Tier 2: $140K-$190K; Tier 3: $400K+) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nemiton ([w246jND2Ahw @ 00:05:17]) |
-| Monthly Pass Revenue | $1,100 pass x 10 clients = about $10K/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ThatNEMTGirl ([5gdeSbLFdzk @ 00:38:23]) |
-| Owner Pay Margin | 30-40% margin (others run 10-20%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MJ Business Academy ([r-1ofTEk2SU @ 01:09:32]) |
+| Cash Reserve Before Launch | 90 days of operating cash (Medicaid pays in 30-60 days) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nemiton — w246jND2Ahw @ 00:06:12] |
+| Tier 1 Startup Capital | $45K-$65K (Tier 2: $140K-$190K; Tier 3: $400K+) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nemiton — w246jND2Ahw @ 00:05:17] |
+| Monthly Pass Revenue | $1,100 pass x 10 clients = about $10K/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ThatNEMTGirl — 5gdeSbLFdzk @ 00:38:23] |
+| Owner Pay Margin | 30-40% margin (others run 10-20%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MJ Business Academy — r-1ofTEk2SU @ 01:09:32] |
 
 ## The Practitioner Consensus
 

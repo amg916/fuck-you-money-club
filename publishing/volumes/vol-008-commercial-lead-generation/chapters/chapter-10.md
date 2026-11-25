@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Commercial roofers and rank-and-rent builders agree that leads are expensive, perishable, and worthless without disciplined follow-up and source tracking. Chris Bohn still works 15-year-old leads and demands same-day response, while ProLine and Adam Bensman insist on matching the sales process to the lead source. Rank-and-rent operators converge on owning ranked exact-match-domain sites, routing calls through $10 tracking numbers with whisper messages, and sending free leads before pitching. Ippei's math values a lead at about $42 under a 7% commission, puts running costs at roughly $30 per site per month, and reports a $20,000 commission from one $600,000 commercial roofing job. The splits are real: Matt Wacek prefers network routing to escape cold outreach and rent ceilings, Saravanan Ganesh skips GBPs entirely, and John Jenkins argues branding beats lead generation for roofers.
+Commercial roofers and rank-and-rent builders agree that leads are expensive, perishable, and worthless without disciplined follow-up and source tracking. Chris Bohn still works 15-year-old leads and demands same-day response, while ProLine and Adam Bensman insist on matching the sales process to the lead source. Rank-and-rent operators converge on owning ranked exact-match-domain sites, routing calls through $10 tracking numbers with whisper messages, and sending free leads before pitching. Ippei's math values a lead at about $42 under a 7% commission, puts running costs at roughly $30 per site per month, and reports a $20,000 commission from one $600,000 commercial roofing job. The splits are real: Matt Wacek prefers network routing to escape cold outreach and rent ceilings, Saravanan Ganesh skips GBPs entirely, and John Jenkins argues branding beats lead generation for roofers. [Matt Wacek — neFMrCCbe5k @ 00:02:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Value Per Lead Under 7% Commission | About $42 per lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ippei - Rank and Rent SEO ([JuyXW9x-QMs @ 00:08:51]) |
-| Running Cost Per Rank-and-Rent Site | Around $30 per site per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ippei - Rank and Rent SEO ([wU1OKeR3fvI @ 00:12:14]) |
-| Commercial Roofing Site Commission | $20,000 commission on a $600,000 job | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ippei - Rank and Rent SEO ([0G_j4pX14MI @ 00:00:14]) |
-| Paid Channel Test Budget For Roofers | $3,000 to $10,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The STRONG Roofer w/ Adam Bensman ([eQNS1yN6pQM @ 00:10:37]) |
+| Value Per Lead Under 7% Commission | About $42 per lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ippei - Rank and Rent SEO — JuyXW9x-QMs @ 00:08:51] |
+| Running Cost Per Rank-and-Rent Site | Around $30 per site per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ippei - Rank and Rent SEO — wU1OKeR3fvI @ 00:12:14] |
+| Commercial Roofing Site Commission | $20,000 commission on a $600,000 job | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ippei - Rank and Rent SEO — 0G_j4pX14MI @ 00:00:14] |
+| Paid Channel Test Budget For Roofers | $3,000 to $10,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The STRONG Roofer w/ Adam Bensman — eQNS1yN6pQM @ 00:10:37] |
 
 ## Section 1: The Practitioner Consensus
 

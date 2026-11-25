@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-High-risk is a bank underwriting call, not a gateway feature. Adaptiv Payments, PaymentCloud and Funnelish all say the acquiring bank decides, and the price is higher fees, reserves released in about 3 to 6 months, and a tighter chargeback leash. The thresholds cited are Visa's VAMP flag at 1.5% with 1,500 fraud reports and disputes, Mastercard at 100 chargebacks and 1.5%, and Visa tightening toward 0.5%. The street mechanics are a routed multi-processor stack (Stripe default, high-risk SKUs to Authorize.net, declines retried on NMI) plus pre-dispute alerts: Ethoca and CDRN go live in roughly 12 to 24 hours and RDR in days to weeks, priced anywhere from $5 to $40 per alert depending on vendor. Practitioners split on whether alerts are core defense or a temporary bandage that hides root causes.
+High-risk is a bank underwriting call, not a gateway feature. Adaptiv Payments, PaymentCloud and Funnelish all say the acquiring bank decides, and the price is higher fees, reserves released in about 3 to 6 months, and a tighter chargeback leash. The thresholds cited are Visa's VAMP flag at 1.5% with 1,500 fraud reports and disputes, Mastercard at 100 chargebacks and 1.5%, and Visa tightening toward 0.5%. The street mechanics are a routed multi-processor stack (Stripe default, high-risk SKUs to Authorize.net, declines retried on NMI) plus pre-dispute alerts: Ethoca and CDRN go live in roughly 12 to 24 hours and RDR in days to weeks, priced anywhere from $5 to $40 per alert depending on vendor. Practitioners split on whether alerts are core defense or a temporary bandage that hides root causes. [PaymentCloud — XwCDjPAfKtY @ 00:03:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Visa VAMP US Flag Threshold | 1.5% with at least 1,500 fraud reports and disputes in a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | High-Risk Merchant Accounts \| Adaptiv Payments ([NdTgGwtE_N4 @ 00:00:51]) |
-| Per-Alert Pricing (Chargeback.io) | $29 per Ethoca alert; $15 per RDR or CDRN alert | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chargeback ([sH9CslJpDeA @ 00:01:33]) |
-| Subscription App Chargeback Reduction | From 13% to under 1% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Georges Rayess ([gH8-LQ4srZY @ 00:02:28]) |
-| Reserve Release Window | About 3 to 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PaymentCloud ([XwCDjPAfKtY @ 00:03:17]) |
+| Visa VAMP US Flag Threshold | 1.5% with at least 1,500 fraud reports and disputes in a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | High-Risk Merchant Accounts \| [Adaptiv Payments — NdTgGwtE_N4 @ 00:00:51] |
+| Per-Alert Pricing (Chargeback.io) | $29 per Ethoca alert; $15 per RDR or CDRN alert | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chargeback — sH9CslJpDeA @ 00:01:33] |
+| Subscription App Chargeback Reduction | From 13% to under 1% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Georges Rayess — gH8-LQ4srZY @ 00:02:28] |
+| Reserve Release Window | About 3 to 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PaymentCloud — XwCDjPAfKtY @ 00:03:17] |
 
 ## The Practitioner Consensus
 

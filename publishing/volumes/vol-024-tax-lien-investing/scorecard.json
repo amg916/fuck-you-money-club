@@ -26,13 +26,13 @@
     "low": 78,
     "high": 84
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Red Lotus Chic — ehSkuiHT060 @ 00:05:21].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 19/25. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups.",
-    "profit_margin_potential": "Profit Margin Potential: 24/25. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups.",
-    "team_efficiency": "Team Efficiency: 16/20. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups.",
-    "startup_accessibility": "Startup Accessibility: 11/15. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups.",
-    "automation_potential": "Automation Potential: 11/15. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups."
+    "revenue_potential": "Revenue Potential: 19/25. Retained fee band $15,000–$180,000 USD/yr (gross $15,000–$180,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–55% (30–55% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 16/20. Pod headcount 3 (1 FT + 2 contractors).",
+    "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $15,000–$85,000 USD with 3–10 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 76%."
   },
   "economics": {
     "gross_revenue_range": "$15,000–$180,000 USD annually",

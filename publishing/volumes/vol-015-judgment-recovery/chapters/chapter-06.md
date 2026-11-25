@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across title, collections, and real estate law agree that a money judgment is only a number against a person until it is recorded or docketed in each county where the debtor holds land. At that point it becomes a general, involuntary lien on every parcel there, including property acquired later. Bob Benjy walks through California's one-page abstract of judgment and multi-county recording. Hidden Power Files maps how to dig judgment liens out of grantor-grantee indexes and separate dockets. Nicholas Kralick sets a five-year revival window for Pennsylvania lien priority, and David Babel puts New York judgment interest at nine percent a year. The friction points are tax liens jumping senior, homestead and entireties shields, bankruptcy avoidance inside 90 days, and personal property that requires a sheriff levy or writ.
+Practitioners across title, collections, and real estate law agree that a money judgment is only a number against a person until it is recorded or docketed in each county where the debtor holds land. At that point it becomes a general, involuntary lien on every parcel there, including property acquired later. Bob Benjy walks through California's one-page abstract of judgment and multi-county recording. Hidden Power Files maps how to dig judgment liens out of grantor-grantee indexes and separate dockets. Nicholas Kralick sets a five-year revival window for Pennsylvania lien priority, and David Babel puts New York judgment interest at nine percent a year. The friction points are tax liens jumping senior, homestead and entireties shields, bankruptcy avoidance inside 90 days, and personal property that requires a sheriff levy or writ. [Hidden Power Files — -HFzhDO6v-A @ 00:02:02]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| New York Judgment Lien Interest Rate | 9 percent per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | David Babel ([q6PjSqG-sF4 @ 00:01:50]) |
-| Pennsylvania Revival Window for Lien Priority | 5 years from entry of judgment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Five Minute Legal Master Series ([V5NrY_biljg @ 00:02:56]) |
-| Bankruptcy Lien Avoidance Lookback | 90 days before the bankruptcy filing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | David Babel ([q6PjSqG-sF4 @ 00:02:54]) |
-| Abstract Originals Issued in Worked Example | 3 originals for 3 counties | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bobby Benjy ([hJmfkC9gu4c @ 00:03:15]) |
+| New York Judgment Lien Interest Rate | 9 percent per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Babel — q6PjSqG-sF4 @ 00:01:50] |
+| Pennsylvania Revival Window for Lien Priority | 5 years from entry of judgment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Five Minute Legal Master Series — V5NrY_biljg @ 00:02:56] |
+| Bankruptcy Lien Avoidance Lookback | 90 days before the bankruptcy filing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Babel — q6PjSqG-sF4 @ 00:02:54] |
+| Abstract Originals Issued in Worked Example | 3 originals for 3 counties | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bobby Benjy — hJmfkC9gu4c @ 00:03:15] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Billers, EDI vendors and RCM consultants converge on one operating rule: the remittance explains every dollar, and the operator who reads group codes, CARCs and RARCs controls cash. CO is the provider's write-off, PR is what the patient may owe, and CO45 is the normal contractual adjustment, while 16, 29 and 197 are action items. On the mechanics side, an 835 is a plain tilde-and-asterisk text file whose CLP, SVC, CAS, TRN and PLB segments must balance: charged minus adjustments equals paid, and the TRN trace number ties the ERA to the EFT deposit. The Claim Game reports a 60-day remittance audit that cut accounts receivable 30 to 40 percent. Practitioners split on autoposting trust, whether CO45 signals a write-off or a non-covered service, and whether RARCs only appear on denials.
+Billers, EDI vendors and RCM consultants converge on one operating rule: the remittance explains every dollar, and the operator who reads group codes, CARCs and RARCs controls cash. CO is the provider's write-off, PR is what the patient may owe, and CO45 is the normal contractual adjustment, while 16, 29 and 197 are action items. On the mechanics side, an 835 is a plain tilde-and-asterisk text file whose CLP, SVC, CAS, TRN and PLB segments must balance: charged minus adjustments equals paid, and the TRN trace number ties the ERA to the EFT deposit. The Claim Game reports a 60-day remittance audit that cut accounts receivable 30 to 40 percent. Practitioners split on autoposting trust, whether CO45 signals a write-off or a non-covered service, and whether RARCs only appear on denials. [Michael Roberts — HolIPG8-TV8 @ 00:02:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Accounts receivable reduction from a remittance-versus-contract audit | 30 to 40 percent drop in accounts receivable over a project of about 60 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Claim Game X Practice Solutions ([FE6Ns41GFH0 @ 00:15:33]) |
-| Per-claim underpayment found in the practice health check | 75 cents to $1 per claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Claim Game X Practice Solutions ([FE6Ns41GFH0 @ 00:13:50]) |
-| Line-level balancing example on a $200 claim | $200 billed - $80 CO45 - $100 PR1 = $20 paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Health Weave RCM LLC ([bPFE9F4Y_Y4 @ 00:05:52]) |
-| Timely filing window flagged by CARC 29 | Often 90 to 180 days from the date of service | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AarkNine Healthcare ([3HP5mg0UdCw @ 00:09:24]) |
+| Accounts receivable reduction from a remittance-versus-contract audit | 30 to 40 percent drop in accounts receivable over a project of about 60 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:15:33] |
+| Per-claim underpayment found in the practice health check | 75 cents to $1 per claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:13:50] |
+| Line-level balancing example on a $200 claim | $200 billed - $80 CO45 - $100 PR1 = $20 paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:05:52] |
+| Timely filing window flagged by CARC 29 | Often 90 to 180 days from the date of service | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AarkNine Healthcare — 3HP5mg0UdCw @ 00:09:24] |
 
 ## The Practitioner Consensus: The Remittance Explains Every Dollar
 

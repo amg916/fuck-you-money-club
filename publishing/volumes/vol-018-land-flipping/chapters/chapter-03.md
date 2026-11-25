@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land operators agree that outbound volume plus fast offers drives contracts: Michael Bull says calling, texting and mail all profit and reach different sellers on one list, while Dylan Applegate's students hit 6 contracts in 7 days by pushing 20 offers a day. The street math varies widely. The Apke Brothers clock one deal per 5,000 texts for a skilled texter versus one per 20,000 for beginners; Bull says 10,000 to 40,000 texts per contract; Clay Hepler logs 30,000 to 250,000. Ajay Sharma prices callers at $4 to $8 an hour, and Maximilian Dier says stacked government lists convert roughly 10x better. The split is sharp: Land Academy and Bull favor mail, Applegate and the Apke Brothers start with SMS, and TCPA demand letters, honey-pot sellers and million-dollar settlements haunt every texting playbook.
+Land operators agree that outbound volume plus fast offers drives contracts: Michael Bull says calling, texting and mail all profit and reach different sellers on one list, while Dylan Applegate's students hit 6 contracts in 7 days by pushing 20 offers a day. The street math varies widely. The Apke Brothers clock one deal per 5,000 texts for a skilled texter versus one per 20,000 for beginners; Bull says 10,000 to 40,000 texts per contract; Clay Hepler logs 30,000 to 250,000. Ajay Sharma prices callers at $4 to $8 an hour, and Maximilian Dier says stacked government lists convert roughly 10x better. The split is sharp: Land Academy and Bull favor mail, Applegate and the Apke Brothers start with SMS, and TCPA demand letters, honey-pot sellers and million-dollar settlements haunt every texting playbook. [Dylan Applegate — Hyk7GilIJ8g @ 00:13:37]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Texts Required Per Contract | About 10,000 texts per contract if skilled; 30,000 to 40,000 if not | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Michael Bull ([PMSn1EaZ42Y @ 00:06:01]) |
-| Hand-Dial Deal Benchmark | About 1,000 hand dials for at least one deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Apke Brothers ([lWYFLEd7PA0 @ 00:03:42]) |
-| SMS Cost Per Contract | $1,300 to $1,500 per contract | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dylan Applegate ([Hyk7GilIJ8g @ 00:13:37]) |
-| Government List Records Per Deal | About 1,000 records per deal versus 12,000 on regular data | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Maximilian Dier ([xPy40xTlt64 @ 00:22:01]) |
+| Texts Required Per Contract | About 10,000 texts per contract if skilled; 30,000 to 40,000 if not | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Michael Bull — PMSn1EaZ42Y @ 00:06:01] |
+| Hand-Dial Deal Benchmark | About 1,000 hand dials for at least one deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Apke Brothers — lWYFLEd7PA0 @ 00:03:42] |
+| SMS Cost Per Contract | $1,300 to $1,500 per contract | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dylan Applegate — Hyk7GilIJ8g @ 00:13:37] |
+| Government List Records Per Deal | About 1,000 records per deal versus 12,000 on regular data | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Maximilian Dier — xPy40xTlt64 @ 00:22:01] |
 
 ## Section 1: The Practitioner Consensus
 

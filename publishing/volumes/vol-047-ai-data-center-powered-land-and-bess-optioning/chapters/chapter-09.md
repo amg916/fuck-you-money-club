@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners describe a BESS as a layered power plant, not a box of batteries. The stack runs cells, modules, BMS-managed racks, a bidirectional PCS, an EMS, and thermal and fire systems, and every speaker says application fit matters more than hardware brand. LFP dominates utility-scale builds with over 80% share. A Toshiba-LTO integrator pushes 3 MW from a 430 kWh 20-ft box to buffer data-center GPU swings of 40 to 50 MW on a 100 MW site. The street mechanics center on three things: the AC block of four 5 MWh containers per PCS-transformer skid, C-rate rules of 0.5C air-cooled and 1C liquid-cooled, and MV skid budgets where the PCS takes 40 to 50%. Disagreements split power-priced LTO at $600/kW against energy-priced LFP at roughly $270/kWh, and turnkey against split-vendor procurement. Failure data traces 65% of incidents to integration, assembly and construction, not to cells.
+Practitioners describe a BESS as a layered power plant, not a box of batteries. The stack runs cells, modules, BMS-managed racks, a bidirectional PCS, an EMS, and thermal and fire systems, and every speaker says application fit matters more than hardware brand. LFP dominates utility-scale builds with over 80% share. A Toshiba-LTO integrator pushes 3 MW from a 430 kWh 20-ft box to buffer data-center GPU swings of 40 to 50 MW on a 100 MW site. The street mechanics center on three things: the AC block of four 5 MWh containers per PCS-transformer skid, C-rate rules of 0.5C air-cooled and 1C liquid-cooled, and MV skid budgets where the PCS takes 40 to 50%. Disagreements split power-priced LTO at $600/kW against energy-priced LFP at roughly $270/kWh, and turnkey against split-vendor procurement. Failure data traces 65% of incidents to integration, assembly and construction, not to cells. [Learn Solar & BESS — Wc1MU3K4OEc @ 00:04:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Data-center GPU load swing on a 100 MW site | 40 to 50 MW (60 to 70% variable rack-level load) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Energy Institute, University of Texas at Austin ([HhLc8bnBSIo @ 00:09:21]) |
-| PCS share of medium-voltage skid cost | 40 to 50% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BESS Engineer ([H7C34V05QQw @ 00:02:27]) |
-| BESS failures rooted in integration, assembly and construction | Approximately 65% of classified faults; cells only 11% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Power System Operation Slides ([Xys0DmLCtVk @ 00:02:08]) |
-| LFP share of new utility-scale projects | Over 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Learn Solar & BESS ([Wc1MU3K4OEc @ 00:04:13]) |
+| Data-center GPU load swing on a 100 MW site | 40 to 50 MW (60 to 70% variable rack-level load) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Energy Institute, University of Texas at Austin — HhLc8bnBSIo @ 00:09:21] |
+| PCS share of medium-voltage skid cost | 40 to 50% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BESS Engineer — H7C34V05QQw @ 00:02:27] |
+| BESS failures rooted in integration, assembly and construction | Approximately 65% of classified faults; cells only 11% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Power System Operation Slides — Xys0DmLCtVk @ 00:02:08] |
+| LFP share of new utility-scale projects | Over 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Learn Solar & BESS — Wc1MU3K4OEc @ 00:04:13] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators running from five machines to 100-plus agree the box only earns where foot traffic and cash dependency are high (cash-only barbershops, nail salons, bars, dispensaries, swap meets) and that nothing goes in without a signed location agreement. Philip Webb anchors pricing near the three-dollar national norm, scouts competitor fees first, and climbs to 4.50 at events and five to ten dollars in gentlemen's clubs. Chad Otsuji turned a 50-50 ask into a one-dollar/two-dollar split; Webb gives fifty cents with volume tiers and enforces breach clauses that bill remaining surcharge, such as 4,800 dollars on 24 months left. By contrast, Malik of Taxes & Side Hustles opens at 50-50 and wants first processor contracts capped at one year, while Webb pushes five-year auto-renewing terms and refuses trial periods, and Austin Lewis writes five-year terms rolling into another five.
+Operators running from five machines to 100-plus agree the box only earns where foot traffic and cash dependency are high (cash-only barbershops, nail salons, bars, dispensaries, swap meets) and that nothing goes in without a signed location agreement. Philip Webb anchors pricing near the three-dollar national norm, scouts competitor fees first, and climbs to 4.50 at events and five to ten dollars in gentlemen's clubs. Chad Otsuji turned a 50-50 ask into a one-dollar/two-dollar split; Webb gives fifty cents with volume tiers and enforces breach clauses that bill remaining surcharge, such as 4,800 dollars on 24 months left. By contrast, Malik of Taxes & Side Hustles opens at 50-50 and wants first processor contracts capped at one year, while Webb pushes five-year auto-renewing terms and refuses trial periods, and Austin Lewis writes five-year terms rolling into another five. [Austin Lewis — bnXrdKgeSvY @ 00:03:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| National Surcharge Norm | About $3 per transaction (New York around $2, Missouri around $4) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Philip Webb ([r5NRe-C_aM0 @ 00:08:06]) |
-| Breach Clause Exit Payout | $4,800 plus a $100 cancellation fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Philip Webb ([9QGfLH_pm0o @ 00:01:35]) |
-| Signed Contract Paper Value | $18,000 over three years; resale possibly $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chad Otsuji ATM Business ([pxCV1SkPnK4 @ 00:06:37]) |
-| Capital Tied Up For Five Machines | $112,500 with almost 2 years to ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Austin Zaback ([gvvB3u1AMMI @ 00:12:05]) |
+| National Surcharge Norm | About $3 per transaction (New York around $2, Missouri around $4) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Philip Webb — r5NRe-C_aM0 @ 00:08:06] |
+| Breach Clause Exit Payout | $4,800 plus a $100 cancellation fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Philip Webb — 9QGfLH_pm0o @ 00:01:35] |
+| Signed Contract Paper Value | $18,000 over three years; resale possibly $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chad Otsuji ATM Business — pxCV1SkPnK4 @ 00:06:37] |
+| Capital Tied Up For Five Machines | $112,500 with almost 2 years to ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Austin Zaback — gvvB3u1AMMI @ 00:12:05] |
 
 ## The Practitioner Consensus
 

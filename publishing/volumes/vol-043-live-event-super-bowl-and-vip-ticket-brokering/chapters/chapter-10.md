@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one line: reselling, even at steep markups, is broadly legal, but defeating a posted purchase limit is what the 2016 BOTS Act punishes, with civil penalties now above $53,000 per violation. Enforcement sat idle until January 2021, when three New York brokers drew a $31 million judgment and paid about $3.7 million. The new wave targets account armies, not just software: Key Investment Group allegedly used 49 accounts for 273 Eras Tour tickets against a six-ticket cap, and REPS allegedly ran up to 40 accounts per name, proxies, multi-session browsers and an error bible to spend $1.3 billion and clear $120.8 million. The live fight is whether real humans on real accounts count as circumvention, while California's AB 1720 debate splits venues and artists against StubHub and a fraud criminologist over 10% resale caps.
+Practitioners converge on one line: reselling, even at steep markups, is broadly legal, but defeating a posted purchase limit is what the 2016 BOTS Act punishes, with civil penalties now above $53,000 per violation. Enforcement sat idle until January 2021, when three New York brokers drew a $31 million judgment and paid about $3.7 million. The new wave targets account armies, not just software: Key Investment Group allegedly used 49 accounts for 273 Eras Tour tickets against a six-ticket cap, and REPS allegedly ran up to 40 accounts per name, proxies, multi-session browsers and an error bible to spend $1.3 billion and clear $120.8 million. The live fight is whether real humans on real accounts count as circumvention, while California's AB 1720 debate splits venues and artists against StubHub and a fraud criminologist over 10% resale caps. [Hustle Audit — NOBp14Qcy_8 @ 00:05:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| REPS Alleged Ticket Spend And Profit Since 2022 | $1.3 billion spent on 18.5 million tickets; at least $120.8 million profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dot Detective ([7SSPFtppfGE @ 00:00:17]) |
-| BOTS Act Civil Penalty Per Violation | Started around $16,000; now above $53,000 per violation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hustle Audit ([NOBp14Qcy_8 @ 00:02:51]) |
-| First-Ever BOTS Act Judgment Versus Cash Collected | More than $31 million judged; about $3.7 million actually paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hustle Audit ([NOBp14Qcy_8 @ 00:03:44]) |
-| Key Investment Group Eras Tour Account Swarm | 49 accounts, 273 tickets against a six-per-person limit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hustle Audit ([NOBp14Qcy_8 @ 00:05:27]) |
+| REPS Alleged Ticket Spend And Profit Since 2022 | $1.3 billion spent on 18.5 million tickets; at least $120.8 million profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dot Detective — 7SSPFtppfGE @ 00:00:17] |
+| BOTS Act Civil Penalty Per Violation | Started around $16,000; now above $53,000 per violation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hustle Audit — NOBp14Qcy_8 @ 00:02:51] |
+| First-Ever BOTS Act Judgment Versus Cash Collected | More than $31 million judged; about $3.7 million actually paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hustle Audit — NOBp14Qcy_8 @ 00:03:44] |
+| Key Investment Group Eras Tour Account Swarm | 49 accounts, 273 tickets against a six-per-person limit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hustle Audit — NOBp14Qcy_8 @ 00:05:27] |
 
 ## The Practitioner Consensus
 

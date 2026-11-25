@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The central agreement is economic: improve commission per qualified customer, match offers to a specific problem, and build trust before asking for the sale. Michael Bashi favors useful subscription software; Adam Enfroy combines payout math with platform fit; Brian Brewer demonstrates capture, introduction, and automated selling. Their examples range from $25 monthly referral commissions to Brewer's reported $44,000 launch. Execution splits sharply. Beach Bum University prefers AI discovery, while SEO Jesus reverse-engineers competing placements. Bashi rejects coaching funnels that Aaron Chen and Jackie Strohl embrace. Done-for-you promoters package pages, emails, and closing support, but still require audience acquisition. Cesar O. Vlogs reports a year to their first commission; retention, refund windows, program eligibility, and traffic costs complicate the headline payouts.
+The central agreement is economic: improve commission per qualified customer, match offers to a specific problem, and build trust before asking for the sale. Michael Bashi favors useful subscription software; Adam Enfroy combines payout math with platform fit; Brian Brewer demonstrates capture, introduction, and automated selling. Their examples range from $25 monthly referral commissions to Brewer's reported $44,000 launch. Execution splits sharply. Beach Bum University prefers AI discovery, while SEO Jesus reverse-engineers competing placements. Bashi rejects coaching funnels that Aaron Chen and Jackie Strohl embrace. Done-for-you promoters package pages, emails, and closing support, but still require audience acquisition. Cesar O. Vlogs reports a year to their first commission; retention, refund windows, program eligibility, and traffic costs complicate the headline payouts. [Smart Capital — GCv_2yM5JtI @ 00:08:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Recurring software illustration | $120 monthly; $1,440 annually per customer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adam Enfroy ([rv01CKLsaY0 @ 00:01:23]) |
-| Aligned high-ticket launch | 44 buyers; $44,000 in ten days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brian Brewer ([4hqxtfAXmWc @ 00:13:21]) |
-| Funnel Freedom dashboard snapshot | 142 referrals; 617 clicks; 22 customers; $872 unpaid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cesar O. Vlogs ([0BMb7aXEG78 @ 00:33:57]) |
-| Recurring earnings after promotion stopped | $162 over the past 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SEO Jesus ([lZmPGHIeaf0 @ 00:08:41]) |
+| Recurring software illustration | $120 monthly; $1,440 annually per customer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adam Enfroy — rv01CKLsaY0 @ 00:01:23] |
+| Aligned high-ticket launch | 44 buyers; $44,000 in ten days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brian Brewer — 4hqxtfAXmWc @ 00:13:21] |
+| Funnel Freedom dashboard snapshot | 142 referrals; 617 clicks; 22 customers; $872 unpaid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cesar O. Vlogs — 0BMb7aXEG78 @ 00:33:57] |
+| Recurring earnings after promotion stopped | $162 over the past 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SEO Jesus — lZmPGHIeaf0 @ 00:08:41] |
 
 ## The Practitioner Consensus
 

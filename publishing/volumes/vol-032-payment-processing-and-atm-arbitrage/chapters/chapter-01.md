@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Merchant-services operators describe card acceptance as a fee-splitting machine: issuing banks collect interchange, Visa and Mastercard charge dues and assessments, processors and sponsoring banks move and settle funds, and ISOs hand agents the terminals, onboarding, and support so the agent only has to sell. Mario of Residual Builders runs the math: a $20,000-per-month cafe at 2.80% throws off $560 in fees, $280 goes to card costs, and an 80/20 split pays the agent $224 every month. Interchange-plus is the transparent default, while cash discounting and dual pricing reshaped the pitch after roughly 2016. On debit regulation, the Durbin cap of 21 cents plus 0.05% for banks over $10 billion split the room: James Shepherd and Transaction Expert say processors pocketed the windfall and small-ticket merchants got squeezed, while Cornerstone Advisors flags a further cut toward 14.4 cents.
+Merchant-services operators describe card acceptance as a fee-splitting machine: issuing banks collect interchange, Visa and Mastercard charge dues and assessments, processors and sponsoring banks move and settle funds, and ISOs hand agents the terminals, onboarding, and support so the agent only has to sell. Mario of Residual Builders runs the math: a $20,000-per-month cafe at 2.80% throws off $560 in fees, $280 goes to card costs, and an 80/20 split pays the agent $224 every month. Interchange-plus is the transparent default, while cash discounting and dual pricing reshaped the pitch after roughly 2016. On debit regulation, the Durbin cap of 21 cents plus 0.05% for banks over $10 billion split the room: James Shepherd and Transaction Expert say processors pocketed the windfall and small-ticket merchants got squeezed, while Cornerstone Advisors flags a further cut toward 14.4 cents. [Joe Wagner | Merchant Services & Passive Income — N58l9UMrKHY @ 00:00:33]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Agent Residual on a $20,000-per-Month Merchant | $224 per month ($2,688 per year, $26,880 over 10 years) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Residual Builders ([lubvPaxm55o @ 00:04:25]) |
-| Durbin Regulated Debit Interchange Cap | 0.05% of the transaction plus 21 cents plus 1 cent for fraud protection | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | All Things Money ([F87ku5Df-mA @ 00:01:01]) |
-| Proposed Fed Cut to the Debit Cap | 21 cents down to 14.4 cents, a 31% revenue hit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cornerstone Advisors ([FwB1KshUr5A @ 00:01:15]) |
-| Card-Present vs Card-Not-Present Rate Bands | About 1.25% to 2% card-present; about 2% to 3.5% card-not-present | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BancardSales ([nLfsn6tUZh4 @ 00:04:44]) |
+| Agent Residual on a $20,000-per-Month Merchant | $224 per month ($2,688 per year, $26,880 over 10 years) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Residual Builders — lubvPaxm55o @ 00:04:25] |
+| Durbin Regulated Debit Interchange Cap | 0.05% of the transaction plus 21 cents plus 1 cent for fraud protection | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [All Things Money — F87ku5Df-mA @ 00:01:01] |
+| Proposed Fed Cut to the Debit Cap | 21 cents down to 14.4 cents, a 31% revenue hit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cornerstone Advisors — FwB1KshUr5A @ 00:01:15] |
+| Card-Present vs Card-Not-Present Rate Bands | About 1.25% to 2% card-present; about 2% to 3.5% card-not-present | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BancardSales — nLfsn6tUZh4 @ 00:04:44] |
 
 ## Section 1: The Practitioner Consensus — Who Touches the Swipe and Who Gets Paid
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Realtors, attorneys, a mortgage lender and a wholesaler converge on one rule: the earnest money deposit sits with a neutral holder (title, a brokerage trust account, or attorney escrow) and becomes a closing credit. It is only recoverable through a live, written contingency. Inspection, loan, appraisal and title windows are the exits. Miss a date or waive a clause and the money is exposed. Street numbers run from a $1 consideration floor and a 1% Idaho resale reference to the 3% scripted benchmark, plus 10% deposits in Greenwich and on custom builds, and builder deposits that go hard at signing. The mechanics are three-day funding, wires sent only on title-direct instructions, 60-day fund seasoning, and daily deadline calls. Practitioners split on who holds the money, on whether release needs both sides to sign, and on wholesalers skipping deposits entirely.
+Realtors, attorneys, a mortgage lender and a wholesaler converge on one rule: the earnest money deposit sits with a neutral holder (title, a brokerage trust account, or attorney escrow) and becomes a closing credit. It is only recoverable through a live, written contingency. Inspection, loan, appraisal and title windows are the exits. Miss a date or waive a clause and the money is exposed. Street numbers run from a $1 consideration floor and a 1% Idaho resale reference to the 3% scripted benchmark, plus 10% deposits in Greenwich and on custom builds, and builder deposits that go hard at signing. The mechanics are three-day funding, wires sent only on title-direct instructions, 60-day fund seasoning, and daily deadline calls. Practitioners split on who holds the money, on whether release needs both sides to sign, and on wholesalers skipping deposits entirely. [Charles Nedder | Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:03:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Scripted Agent Deposit Benchmark | 3% of price: $19,500 on a $650,000 offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Beyond the Address ([1ysRoNF77u8 @ 00:00:29]) |
-| Greenwich Contract-Signing Deposit | 10% of price: $200,000 on a $2,000,000 home | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Charles Nedder \| Greenwich CT Real Estate ([xyiyeiBkCqQ @ 00:01:49]) |
-| Lender Fund-Seasoning Window | 60 days in the bank account | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Treasure Valley Home Show ([5lKK7iczAKk @ 00:19:20]) |
-| California Contract Deposit-Recovery Exits | About 17 bullet-point exits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | JAG Real Estate Lifestyle ([E9HjXJUTsZc @ 00:09:06]) |
+| Scripted Agent Deposit Benchmark | 3% of price: $19,500 on a $650,000 offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Beyond the Address — 1ysRoNF77u8 @ 00:00:29] |
+| Greenwich Contract-Signing Deposit | 10% of price: $200,000 on a $2,000,000 home | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Charles Nedder \| [Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:49] |
+| Lender Fund-Seasoning Window | 60 days in the bank account | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Treasure Valley Home Show — 5lKK7iczAKk @ 00:19:20] |
+| California Contract Deposit-Recovery Exits | About 17 bullet-point exits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [JAG Real Estate Lifestyle — E9HjXJUTsZc @ 00:09:06] |
 
 ## Section 1: The Practitioner Consensus: Neutral Escrow, a Credit at Closing, and Contingencies as the Only Shield
 

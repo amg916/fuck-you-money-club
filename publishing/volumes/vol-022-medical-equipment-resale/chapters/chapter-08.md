@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one operating rule: a recall is a removal or correction of violative product, and under Part 806 the risk-to-health actions get reported within 10 working days of the decision to act, not the customer letter. Ex-FDA veteran Steve Needelman puts voluntary recalls at 99.999% and favors filing 80% of the facts on time over 100% late, while Tim Phillips warns against quiet recalls disguised as technical bulletins. On the data side, Abby Smart, Ibrahim Alawad and Christina Bernstein all hit MAUDE's 500-record cap; Smart and Alawad split date ranges, merge Excel exports and keyword-search narratives. Disagreements center on data quality and close-out targets: Health Watch USA finds 96.6% of reports come from manufacturers and 0.49% directly from physicians, Jeff Kasof says most firms check 100% of customers, and Needelman calls 25% retrieval acceptable.
+Practitioners converge on one operating rule: a recall is a removal or correction of violative product, and under Part 806 the risk-to-health actions get reported within 10 working days of the decision to act, not the customer letter. Ex-FDA veteran Steve Needelman puts voluntary recalls at 99.999% and favors filing 80% of the facts on time over 100% late, while Tim Phillips warns against quiet recalls disguised as technical bulletins. On the data side, Abby Smart, Ibrahim Alawad and Christina Bernstein all hit MAUDE's 500-record cap; Smart and Alawad split date ranges, merge Excel exports and keyword-search narratives. Disagreements center on data quality and close-out targets: Health Watch USA finds 96.6% of reports come from manufacturers and 0.49% directly from physicians, Jeff Kasof says most firms check 100% of customers, and Needelman calls 25% retrieval acceptable. [Quality Systems Explained — 8Pgfw2y5xe0 @ 00:01:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| MAUDE Single-Search Output Cap | 500 reports per search | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ofstead Insights ([a-scTl1C2PA @ 00:08:44]) |
-| Part 806 Reporting Deadline | 10 working days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gardner Law ([aYQu_0ujhyU @ 00:12:43]) |
-| Manufacturer Share of MAUDE Reports | 96.6% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Health Watch USA ([yKomHc_DWtw @ 00:05:20]) |
-| Expected Recall Product Return | About 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Medmarc ([nJblY5CRIVY @ 00:39:10]) |
+| MAUDE Single-Search Output Cap | 500 reports per search | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ofstead Insights — a-scTl1C2PA @ 00:08:44] |
+| Part 806 Reporting Deadline | 10 working days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Gardner Law — aYQu_0ujhyU @ 00:12:43] |
+| Manufacturer Share of MAUDE Reports | 96.6% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Health Watch USA — yKomHc_DWtw @ 00:05:20] |
+| Expected Recall Product Return | About 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Medmarc — nJblY5CRIVY @ 00:39:10] |
 
 ## The Practitioner Consensus: What Counts as a Recall and Where the Evidence Lives
 

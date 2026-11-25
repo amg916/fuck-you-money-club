@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Jeff Su, IBM Technology, and Mirketa put the same problem first: a capable model still needs the company's actual knowledge. Retrieval supplies that context; agents choose tools and next steps. Professor Patterns demonstrates knowledge-base uploads in Open WebUI, while Adam Lucek builds GraphRAG with 1,200-token chunks and 100-token overlaps. Cole Medin favors reranking, agentic retrieval, and context-aware chunking. The architecture debate stays practical: IBM favors long context for bounded whole-document reasoning; Neo4j emphasizes connected knowledge; Writer preserves graph relationships through a different storage approach. Mirketa rejects vector search for every problem. Across these approaches, the recurring bottlenecks are weak retrieval, broken context, stale information, and added processing costs. Unstructured ties the build to business outcomes, permission-aware retrieval, and continuing evaluation.
+Jeff Su, IBM Technology, and Mirketa put the same problem first: a capable model still needs the company's actual knowledge. Retrieval supplies that context; agents choose tools and next steps. Professor Patterns demonstrates knowledge-base uploads in Open WebUI, while Adam Lucek builds GraphRAG with 1,200-token chunks and 100-token overlaps. Cole Medin favors reranking, agentic retrieval, and context-aware chunking. The architecture debate stays practical: IBM favors long context for bounded whole-document reasoning; Neo4j emphasizes connected knowledge; Writer preserves graph relationships through a different storage approach. Mirketa rejects vector search for every problem. Across these approaches, the recurring bottlenecks are weak retrieval, broken context, stale information, and added processing costs. Unstructured ties the build to business outcomes, permission-aware retrieval, and continuing evaluation. [Adam Lucek — 6vG_amAshTk @ 00:12:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| GraphRAG demonstration chunking | 1,200 tokens per chunk; 100-token overlap | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adam Lucek ([6vG_amAshTk @ 00:12:17]) |
-| Enterprise evaluation starting set | 100 to a few hundred Q&A pairs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Unstructured ([ruilmyfVgrI @ 00:17:28]) |
-| Claimed hallucination reduction | 70–90% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hey sidG ([r4hp_y9_V3w @ 00:02:18]) |
-| Reported support resolution improvement | 28.6% lower median per-issue resolution time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AI Engineer ([XNneh6-eyPg @ 00:06:32]) |
+| GraphRAG demonstration chunking | 1,200 tokens per chunk; 100-token overlap | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adam Lucek — 6vG_amAshTk @ 00:12:17] |
+| Enterprise evaluation starting set | 100 to a few hundred Q&A pairs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Unstructured — ruilmyfVgrI @ 00:17:28] |
+| Claimed hallucination reduction | 70–90% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hey sidG — r4hp_y9_V3w @ 00:02:18] |
+| Reported support resolution improvement | 28.6% lower median per-issue resolution time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AI Engineer — XNneh6-eyPg @ 00:06:32] |
 
 ## The Practitioner Consensus
 

@@ -63,7 +63,8 @@
         "2. Calculate landed margin after tax, shipping, reward exclusions, returns and financing costs; size purchases to available cash repayment capacity and issuer-approved limits rather than assuming all cards provide uncapped rewards or 60-day float.",
         "3. Purchase approved merchandise and ship to the specifically authorized DE, NH or OR warehouse with chain-of-custody evidence, recording title transfer, acceptance events and the exact event that starts Net-3 settlement.",
         "4. Reconcile accepted units and cleared ACH proceeds, reserve for returns or reversals, pay the statement by its actual due date and fund subsequent genuine orders only within verified counterparty and issuer limits."
-      ]
+      ],
+      "practitioner_reference": "[CREDNCARD — 9HLY-5lw8uA @ 00:01:21]"
     },
     {
       "id": "cloud_ai_startup_credit_aggregation_arbitrage",
@@ -94,7 +95,8 @@
           "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
           "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration"
         }
-      ]
+      ],
+      "practitioner_reference": "[John Liang — SkbED_I8KzM @ 00:06:21]"
     },
     {
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
@@ -125,7 +127,8 @@
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
-      ]
+      ],
+      "practitioner_reference": "[WealthRoom AI — 8_GgpKDJJTE @ 00:04:50]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -156,7 +159,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bytes Media — Q12R7gbPW8g @ 00:01:36]"
     },
     {
       "id": "aged_shelf_corp_tradeline_credit_stacking",
@@ -187,7 +191,8 @@
           "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
           "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[CREDNCARD — 9HLY-5lw8uA @ 00:01:21]"
     },
     {
       "id": "authorized_distributor_grey_market_diversion_arbitrage",
@@ -218,7 +223,8 @@
           "detection_metric": "Pre-purchase SKU inspection confirming identical UPC/EAN, multi-language compliant labeling, and identical physical formulation",
           "fallback": "Trade strictly in globally identical universal-packaging SKUs (duty-free prestige fragrances, universal OEM consumables) and sell primarily via direct B2B purchase orders to off-price retail chains and regional wholesalers rather than single-account Amazon storefronts"
         }
-      ]
+      ],
+      "practitioner_reference": "[Intuit — i-mOkvN7iNE @ 00:01:49]"
     },
     {
       "id": "free_llc_fintech_bounty_stacking",
@@ -249,13 +255,14 @@
           "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
           "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
         }
-      ]
+      ],
+      "practitioner_reference": "[Stephen Smith — RY2Q9yq3v3E @ 00:04:25]"
     },
     {
       "id": "sportsbook_promo_ev_matched_betting_syndicates",
       "track_id": "track_2",
       "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
       "inputs": [
         "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
         "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -268,7 +275,7 @@
         "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
       ],
       "metrics": [
-        "Net risk-free cash extracted ($) per full state book rotation",
+        "Net hedged cash extracted ($) per full state book rotation",
         "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
         "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
       ],
@@ -280,7 +287,8 @@
           "detection_metric": "Maximum allowed stake size on mainline markets and 100% 1-person-1-device-1-residential-IP compliance",
           "fallback": "Enforce strict client-side execution where each participant operates exclusively on their own personal mobile device and cellular connection, sticking to high-liquidity mainlines"
         }
-      ]
+      ],
+      "practitioner_reference": "[CREDNCARD — 9HLY-5lw8uA @ 00:01:21]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -311,7 +319,8 @@
           "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
-      ]
+      ],
+      "practitioner_reference": "[Colin Matthew — xZwOSYlOyVc @ 00:13:03]"
     },
     {
       "id": "telegram_channel_signal_scraping",
@@ -341,7 +350,8 @@
           "detection_metric": "Telegram FloodWaitError seconds per hour and session disconnect rate",
           "fallback": "Restrict ingestion to passive read-only public broadcast listeners and capture prospects inbound via official Bot API utility bots"
         }
-      ]
+      ],
+      "practitioner_reference": "[Luke's Points and Miles — qV4hh99M_Xs @ 00:03:43]"
     },
     {
       "id": "section_321_de_minimis_bonded_tariff_arbitrage",
@@ -372,7 +382,8 @@
           "detection_metric": "Real-time HTS + Country-of-Origin eligibility screen in the WMS before container booking",
           "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties (16%–32% on apparel/footwear/textiles) remain 100% Section 321 exempt, and pair with CBP First-Sale Valuation for remaining SKUs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Hands Off Sales Tax (HOST) — w-siA5UEWLY @ 00:03:40]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -433,7 +444,7 @@
       "subtitle": "BFMR walkthroughs, group-purchasing and multi-tiered B2B pricing, dealer credit limits at checkout, avoiding retailer order cancellations, and seller's permits vs. resale certificates",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Every practitioner agrees on the core trade: buying groups exist because retailers cap units per household, so members buy capped items on their own cards, ship to a group warehouse, get reimbursed by ACH or check, and keep the rewards. Profit on the spread usually runs 2-5 percent and rarely 10, so the real prize is points, minimum spend and status on near-break-even volume. BFMR is the consensus beginner pick for fast, simple payouts. Order survival is its own discipline: $500-$1,000 checkouts, split orders, PayPal to mask billing, jigged addresses, warm-up purchases and multiple household accounts. The split comes on risk tolerance and ethics: Eunice drifts toward gift-card groups with fixed payout dates, Mitch distrusts BFMR's secrecy, and the Frequent Miler hosts argue over concert tickets and scarce items after watching The Plastic Merchant vanish owing members.",
+      "executive_summary": "Every practitioner agrees on the core trade: buying groups exist because retailers cap units per household, so members buy capped items on their own cards, ship to a group warehouse, get reimbursed by ACH or check, and keep the rewards. Profit on the spread usually runs 2-5 percent and rarely 10, so the real prize is points, minimum spend and status on near-break-even volume. BFMR is the consensus beginner pick for fast, simple payouts. Order survival is its own discipline: $500-$1,000 checkouts, split orders, PayPal to mask billing, jigged addresses, warm-up purchases and multiple household accounts. The split comes on risk tolerance and ethics: Eunice drifts toward gift-card groups with fixed payout dates, Mitch distrusts BFMR's secrecy, and the Frequent Miler hosts argue over concert tickets and scarce items after watching The Plastic Merchant vanish owing members. [Pack Your Bag With Points — bUKjFvG2KfM @ 00:04:03]",
       "key_metrics": [
         {
           "label": "Typical buying-group profit margin",
@@ -441,7 +452,7 @@
           "value": "2-5% per deal, rarely 10%",
           "confidence": "attributed_practitioner_claim",
           "context": "Frequent Miler hosts on the usual spread, with mint coin deals cited as the bigger outlier",
-          "source": "Frequent Miler ([nMlQUH3s8qY @ 00:38:29])"
+          "source": "[Frequent Miler — nMlQUH3s8qY @ 00:38:29]"
         },
         {
           "label": "BFMR first-month earnings",
@@ -449,7 +460,7 @@
           "value": "$1,800 in July on about $70,000 processed",
           "confidence": "attributed_practitioner_claim",
           "context": "Czech It Out's July result after a card decline; close to $3,000 had cancellations gone through",
-          "source": "Czech It Out: Money Hacks ([HNO_8rnhPeE @ 00:07:57])"
+          "source": "[Czech It Out: Money Hacks — HNO_8rnhPeE @ 00:07:57]"
         },
         {
           "label": "Cancellation-safe order size",
@@ -457,7 +468,7 @@
           "value": "$500 to $1,000 per order",
           "confidence": "attributed_practitioner_claim",
           "context": "John Muscarello's ceiling after a $2,000 Target order was cited as an oversized-order flag",
-          "source": "John Muscarello ([ThO9ard-k8E @ 00:03:24])"
+          "source": "[John Muscarello — ThO9ard-k8E @ 00:03:24]"
         },
         {
           "label": "Annual spend-to-points yield",
@@ -465,7 +476,7 @@
           "value": "About $250,000 per year at 4x is roughly 1M points",
           "confidence": "attributed_practitioner_claim",
           "context": "Frequent Miler's estimate of what buying-group volume on a 4x card produces in a year",
-          "source": "Frequent Miler ([nMlQUH3s8qY @ 00:37:23])"
+          "source": "[Frequent Miler — nMlQUH3s8qY @ 00:37:23]"
         }
       ],
       "sections": [
@@ -1068,7 +1079,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "dcecfce038d771da"
+      "revision": "2999c93f989a223d"
     },
     {
       "id": "Q2",
@@ -1082,7 +1093,7 @@
       "subtitle": "Gift card buy-and-resell volume and shutdown/clawback risk, ways to hit minimum spend, 1099-K tax exposure, and pulling cash off 0% APR cards without cash-advance fees",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one rule: credit converted to cash or points only pays when a buyer, exit, or repayment plan is locked before the swipe. Taylor of QCGC buys promo-sourced gift cards at set rates (Walmart at 91.5% against a 25% Amex offer, a 16.5% margin) and warns against buying without a buyer lined up. Liquidators charge 5-6% (Alex Barajas) or 6%+ (Naam Wynn), while invoice and PayPal routes run about 2-3%. Balance-transfer checks cost 3-5%. Frequent Miler catalogs taxes, bill-pay, Gift of College, Kiva and money orders, noting many Serve/Bluebird shutdowns. Splits are sharp: Kai Gibson pushes gift-card-to-money-order flows and tells viewers to unfollow critics, while Naam rejects that route and Make Manage Grow Money calls cash-from-card arbitrage very risky.",
+      "executive_summary": "Practitioners converge on one rule: credit converted to cash or points only pays when a buyer, exit, or repayment plan is locked before the swipe. Taylor of QCGC buys promo-sourced gift cards at set rates (Walmart at 91.5% against a 25% Amex offer, a 16.5% margin) and warns against buying without a buyer lined up. Liquidators charge 5-6% (Alex Barajas) or 6%+ (Naam Wynn), while invoice and PayPal routes run about 2-3%. Balance-transfer checks cost 3-5%. Frequent Miler catalogs taxes, bill-pay, Gift of College, Kiva and money orders, noting many Serve/Bluebird shutdowns. Splits are sharp: Kai Gibson pushes gift-card-to-money-order flows and tells viewers to unfollow critics, while Naam rejects that route and Make Manage Grow Money calls cash-from-card arbitrage very risky. [Naam Wynn — AsYTdszcmx8 @ 00:05:53]",
       "key_metrics": [
         {
           "label": "Walmart Amex-Offer Gift Card Buy Rate",
@@ -1090,7 +1101,7 @@
           "value": "91.5% of face value, a 16.5% margin",
           "confidence": "attributed_practitioner_claim",
           "context": "QCGC buying $100 Walmart gift cards generated by the Amex spend $100, get 25% back offer",
-          "source": "Geobreeze Travel ([QTa7eNv00k4 @ 00:21:49])"
+          "source": "[Geobreeze Travel — QTa7eNv00k4 @ 00:21:49]"
         },
         {
           "label": "Credit Card Liquidator Fee",
@@ -1098,7 +1109,7 @@
           "value": "5% to 6% of the amount liquidated, 5-10 business days",
           "confidence": "attributed_practitioner_claim",
           "context": "Range Alex Barajas has seen across liquidation companies such as MF Capital and CashU Pay",
-          "source": "Alex Barajas ([MrvMwsC_ZOg @ 00:01:54])"
+          "source": "[Alex Barajas — MrvMwsC_ZOg @ 00:01:54]"
         },
         {
           "label": "Net Liquidation Cost After Rewards",
@@ -1106,7 +1117,7 @@
           "value": "About 4% (6% liquidator fee minus 2% card rewards)",
           "confidence": "attributed_practitioner_claim",
           "context": "Naam Wynn netting card cash back against a 6%+ liquidator fee to get the real cost",
-          "source": "Naam Wynn ([AsYTdszcmx8 @ 00:10:07])"
+          "source": "[Naam Wynn — AsYTdszcmx8 @ 00:10:07]"
         },
         {
           "label": "Form 1099-K Reporting Threshold",
@@ -1114,7 +1125,7 @@
           "value": "$5,000 for calendar year 2024",
           "confidence": "attributed_practitioner_claim",
           "context": "Transition-relief threshold for payment card and third-party network sales reporting",
-          "source": "James Baker CPA ([w7-zxRnNOSo @ 00:00:58])"
+          "source": "[James Baker CPA — w7-zxRnNOSo @ 00:00:58]"
         }
       ],
       "sections": [
@@ -1717,7 +1728,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "b6a35d2acdd2e2c3"
+      "revision": "46423b67270c7899"
     },
     {
       "id": "Q3",
@@ -1731,7 +1742,7 @@
       "subtitle": "How issuers profit from interchange and payers-in-full, cash-flow and velocity-banking methods, ACH payments, 0% intro APR cards, business cards vs. lines of credit, and personal vs. business vs. corporate cards",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the card float is free leverage only for operators who never let interest accrue: issuers already profit on 2 to 3% swipe fees, and about $15 billion a year moves from revolvers to pay-in-full cardholders. Joey of Amazon FBA runs $277,000 in card credit, $142,000 of it at 0%, spacing intros six months apart and clearing charge cards every 30 days. Jack McColl's prep playbook seasons bank relationships for 30 to 60 days, applies to Amex after 7:00 p.m. Eastern, and targets Elan's 18-month 0% cards at up to $50,000. Velocity-banking teachers push paychecks onto high-APR cards to crush the average daily balance. Disagreement centers on rewards, with Grant Rudow warning points can lose 90% of value, and on charge-card traps after Amex slashed Joey's limits.",
+      "executive_summary": "Practitioners agree the card float is free leverage only for operators who never let interest accrue: issuers already profit on 2 to 3% swipe fees, and about $15 billion a year moves from revolvers to pay-in-full cardholders. Joey of Amazon FBA runs $277,000 in card credit, $142,000 of it at 0%, spacing intros six months apart and clearing charge cards every 30 days. Jack McColl's prep playbook seasons bank relationships for 30 to 60 days, applies to Amex after 7:00 p.m. Eastern, and targets Elan's 18-month 0% cards at up to $50,000. Velocity-banking teachers push paychecks onto high-APR cards to crush the average daily balance. Disagreement centers on rewards, with Grant Rudow warning points can lose 90% of value, and on charge-card traps after Amex slashed Joey's limits. [Grant Rudow — D6wFVrnYqb4 @ 00:13:12]",
       "key_metrics": [
         {
           "label": "Total Business Card Credit Stack",
@@ -1739,7 +1750,7 @@
           "value": "$277,000 total; almost $142,000 at 0% expiring June 2027",
           "confidence": "attributed_practitioner_claim",
           "context": "Joey's personal allocation across 0% cards, roughly $100,000 in charge cards, and about $36,000 in regular cards used to scale online arbitrage",
-          "source": "Joey | Amazon FBA ([tKw8SljNcPE @ 00:10:37])"
+          "source": "Joey | [Amazon FBA — tKw8SljNcPE @ 00:10:37]"
         },
         {
           "label": "Elan 0% Window and Single-Card Limit",
@@ -1747,7 +1758,7 @@
           "value": "18 months at 0%; up to $50,000 per card",
           "confidence": "attributed_practitioner_claim",
           "context": "Longest 0% window on McColl's list versus Chase at 12 months and Bank of America at 7; mentorship members commonly pull two back-to-back 25K cards or 50K plus 25K",
-          "source": "Jack McColl ([c5MGulNCfZ8 @ 00:06:29])"
+          "source": "[Jack McColl — c5MGulNCfZ8 @ 00:06:29]"
         },
         {
           "label": "Velocity Banking Cycle Interest",
@@ -1755,7 +1766,7 @@
           "value": "About $7.87 on a $500 residual at 19% APR over 30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Maria pushes $3,500 onto a $4,000 card on day one, then charges $3,200 of living expenses back on through the month",
-          "source": "Stephen Smith ([bYSi0VFWtpg @ 00:07:22])"
+          "source": "[Stephen Smith — bYSi0VFWtpg @ 00:07:22]"
         },
         {
           "label": "Annual Revolver-to-Rewards Transfer",
@@ -1763,7 +1774,7 @@
           "value": "About $15 billion per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Federal Reserve researchers cited as tracing money from cardholders who carry balances to cardholders who pay in full and collect points",
-          "source": "Mogulnomics ([nzZ8nwy2xSY @ 00:03:29])"
+          "source": "[Mogulnomics — nzZ8nwy2xSY @ 00:03:29]"
         }
       ],
       "sections": [
@@ -2370,7 +2381,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "678340b26885aec4"
+      "revision": "64511895724ba52f"
     },
     {
       "id": "Q4",
@@ -2384,7 +2395,7 @@
       "subtitle": "Soft-pull credit limit increase tactics and timing, $10K and $25K limit paths, Amex no-hard-pull approvals, Spark and Business Gold approval steps, and Capital One closures for credit cycling",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators across these channels agree that credit limits are set by stated income and earned through heavy, cleanly repaid usage. Naam Wynn, Colin Matthew and Bella Sloan Enterprises lead with updating household income, then run a target card as the primary spender for about three months and pay it down ahead of a request. The street mechanics are issuer-specific: Amex at day 60 then every 90 days, Discover every 30 days, Navy Federal at 190–195 days, instant Chase reallocations, and a call before activation when a new limit comes in low. Reported results include $10K to $66K at Navy Federal and $1K to $30,800 at Capital One. The splits are on ask size (3x to 5x overshoots versus 25–50% steps), on target utilization, and on how much cycling Capital One and Amex tolerate before closing accounts.",
+      "executive_summary": "Operators across these channels agree that credit limits are set by stated income and earned through heavy, cleanly repaid usage. Naam Wynn, Colin Matthew and Bella Sloan Enterprises lead with updating household income, then run a target card as the primary spender for about three months and pay it down ahead of a request. The street mechanics are issuer-specific: Amex at day 60 then every 90 days, Discover every 30 days, Navy Federal at 190–195 days, instant Chase reallocations, and a call before activation when a new limit comes in low. Reported results include $10K to $66K at Navy Federal and $1K to $30,800 at Capital One. The splits are on ask size (3x to 5x overshoots versus 25–50% steps), on target utilization, and on how much cycling Capital One and Amex tolerate before closing accounts. [Stephen Smith — RY2Q9yq3v3E @ 00:04:25]",
       "key_metrics": [
         {
           "label": "Navy Federal Limit Climb",
@@ -2392,7 +2403,7 @@
           "value": "$10K (Jan 2020) to $66K (Feb 2024) in roughly $8K steps",
           "confidence": "attributed_practitioner_claim",
           "context": "Requests spaced 190–195 days apart rather than 181, targeting an $80K max on the same card.",
-          "source": "Cal Barton ([D6bPd67bgps @ 00:07:26])"
+          "source": "[Cal Barton — D6bPd67bgps @ 00:07:26]"
         },
         {
           "label": "Capital One Increase Ladder",
@@ -2400,7 +2411,7 @@
           "value": "$1K start to $30,800",
           "confidence": "attributed_practitioner_claim",
           "context": "Three +$100 increases, then +$2,500, +$7,000 and +$20K; median follow-up 5 months, 6 months called the sweet spot.",
-          "source": "Cal Barton ([D6bPd67bgps @ 00:08:54])"
+          "source": "[Cal Barton — D6bPd67bgps @ 00:08:54]"
         },
         {
           "label": "Navy Federal Deposit Seasoning Jump",
@@ -2408,7 +2419,7 @@
           "value": "$2K to $18K (900%)",
           "confidence": "attributed_practitioner_claim",
           "context": "A $250 opening deposit plus $500 biweekly direct deposit preceded the increase.",
-          "source": "Stephen Smith ([RY2Q9yq3v3E @ 00:05:19])"
+          "source": "[Stephen Smith — RY2Q9yq3v3E @ 00:05:19]"
         },
         {
           "label": "Chase Total Exposure Cap",
@@ -2416,7 +2427,7 @@
           "value": "About 50% of income",
           "confidence": "attributed_practitioner_claim",
           "context": "Ceiling on combined Chase credit lines, which drives limit reallocation and lowering limits before new Chase apps.",
-          "source": "Colin Matthew ([gTpUtrhQsnM @ 00:14:35])"
+          "source": "[Colin Matthew — gTpUtrhQsnM @ 00:14:35]"
         }
       ],
       "sections": [
@@ -3035,7 +3046,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "6f3759626778b639"
+      "revision": "1f8fe4cba66e6092"
     },
     {
       "id": "Q5",
@@ -3049,7 +3060,7 @@
       "subtitle": "Common review triggers, high-velocity spend survival stories, handling a review honestly, income verification, blacklisting risk, and Amex's crackdown on rewards gamers",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Amex financial reviews freeze every personal and business card plus Membership Rewards until you document income, usually inside a 14-day window. CardRight, Colin Matthew, RJ Financial, AskSebby and Cal Barton converge on the same triggers: sudden spend velocity, returned payments, repeated spending power checks, limit cycling, cash-like purchases and stated income you cannot prove. Cal Barton's case reviews put high-velocity spending behind 65% of 20 data points and half of 40 cases, while two-thirds of reviewed cases asked for two months of bank statements or two pay stubs. The response playbook is unanimous: call the same day, send exactly what is asked, and submit even if your numbers are off. Disagreement centers on whether a clean, high-income profile protects you, with Cal Barton documenting decades-long members shut down by system flags, and on whether a tax transcript is mandatory or negotiable.",
+      "executive_summary": "Amex financial reviews freeze every personal and business card plus Membership Rewards until you document income, usually inside a 14-day window. CardRight, Colin Matthew, RJ Financial, AskSebby and Cal Barton converge on the same triggers: sudden spend velocity, returned payments, repeated spending power checks, limit cycling, cash-like purchases and stated income you cannot prove. Cal Barton's case reviews put high-velocity spending behind 65% of 20 data points and half of 40 cases, while two-thirds of reviewed cases asked for two months of bank statements or two pay stubs. The response playbook is unanimous: call the same day, send exactly what is asked, and submit even if your numbers are off. Disagreement centers on whether a clean, high-income profile protects you, with Cal Barton documenting decades-long members shut down by system flags, and on whether a tax transcript is mandatory or negotiable. [Colin Matthew — xZwOSYlOyVc @ 00:13:03]",
       "key_metrics": [
         {
           "label": "Reviews Caused by High-Velocity Spending",
@@ -3057,7 +3068,7 @@
           "value": "65% of financial review cases",
           "confidence": "attributed_practitioner_claim",
           "context": "Cal Barton reviewed 20 data points and found flat-out high spending or irregular, high-velocity spending behind 65% of financial reviews, calling it the number one mistake.",
-          "source": "Cal Barton ([0pnnp262mLg @ 00:12:07])"
+          "source": "[Cal Barton — 0pnnp262mLg @ 00:12:07]"
         },
         {
           "label": "Spending Spikes in 40-Case Sample",
@@ -3065,7 +3076,7 @@
           "value": "20 of 40 cases (50%)",
           "confidence": "attributed_practitioner_claim",
           "context": "In a larger review of 40 US cardholder stories from 2023 to 2026, half involved a large or sudden jump in spending, the biggest pattern by far.",
-          "source": "Cal Barton ([3dq0zRBwn8E @ 00:10:17])"
+          "source": "[Cal Barton — 3dq0zRBwn8E @ 00:10:17]"
         },
         {
           "label": "Cardholders Keeping Accounts After Review",
@@ -3073,7 +3084,7 @@
           "value": "25 of 28 reported decisions (about 90%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Of 28 cases with a reported Amex decision, 25 kept at least some accounts, but 12 of those 25 reported lower limits, fixed spending limits, closed cards or other restrictions.",
-          "source": "Cal Barton ([3dq0zRBwn8E @ 00:11:51])"
+          "source": "[Cal Barton — 3dq0zRBwn8E @ 00:11:51]"
         },
         {
           "label": "Document Submission Deadline",
@@ -3081,7 +3092,7 @@
           "value": "14 days from the date of the letter",
           "confidence": "attributed_practitioner_claim",
           "context": "The Amex review letter states that failing to provide required documents within 14 days may lead to additional credit actions up to and including cancellation of accounts.",
-          "source": "RJ Financial ([vfXgcEGNVuM @ 00:04:13])"
+          "source": "[RJ Financial — vfXgcEGNVuM @ 00:04:13]"
         }
       ],
       "sections": [
@@ -3684,7 +3695,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "fb3d34353aee3eef"
+      "revision": "fe150ce49bf1c730"
     },
     {
       "id": "Q6",
@@ -3698,7 +3709,7 @@
       "subtitle": "Spark Cash Plus uncapped 2% charge-card economics, Spark Cash and Classic, Venture X Business, practitioner complaints about limits, and head-to-heads vs. Ink and Amex Business Gold",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators across sixteen practitioner reviews converge on one read of Capital One's business stack: Spark Cash Plus and Venture X Business are no-preset-limit charge cards paying a flat 2% or 2x on everything, built for heavy, uncategorized spend that must be cleared every month. The street math is concrete: Ask Sebby pegs Spark Cash Plus break-even at $7,500 and the no-fee opportunity-cost line at $30,000, the $150 fee is refunded at $150,000 annual spend, and Ryan Maya reports over $50,000 in cash back. The highest-leverage move is the two-card setup that converts Spark cash back into Capital One miles for partner transfers, turning $1,320 into an $8,500 Singapore seat. The fight is over reporting: HowToCredit, Wholesome Financials and Just Money Ish say Spark products hit personal credit, Just Money Ish adds a triple-bureau pull, and that reporting wrecks stacking and Chase 5/24 math.",
+      "executive_summary": "Operators across sixteen practitioner reviews converge on one read of Capital One's business stack: Spark Cash Plus and Venture X Business are no-preset-limit charge cards paying a flat 2% or 2x on everything, built for heavy, uncategorized spend that must be cleared every month. The street math is concrete: Ask Sebby pegs Spark Cash Plus break-even at $7,500 and the no-fee opportunity-cost line at $30,000, the $150 fee is refunded at $150,000 annual spend, and Ryan Maya reports over $50,000 in cash back. The highest-leverage move is the two-card setup that converts Spark cash back into Capital One miles for partner transfers, turning $1,320 into an $8,500 Singapore seat. The fight is over reporting: HowToCredit, Wholesome Financials and Just Money Ish say Spark products hit personal credit, Just Money Ish adds a triple-bureau pull, and that reporting wrecks stacking and Chase 5/24 math. [Bytes Media — Z-sM6DX4rEM @ 00:01:28]",
       "key_metrics": [
         {
           "label": "Spark Cash Plus Break-Even Spend",
@@ -3706,7 +3717,7 @@
           "value": "$7,500 per year to cover the $150 fee; about $30,000 per year to beat no-fee 1.5% cards",
           "confidence": "attributed_practitioner_claim",
           "context": "Solved $150 = 2% times X for break-even, then compared 2% minus the fee against 1.5% no-fee cards, where both net $450 at $30,000",
-          "source": "Ask Sebby Business ([x9-GMvg8lPA @ 00:02:10])"
+          "source": "[Ask Sebby Business — x9-GMvg8lPA @ 00:02:10]"
         },
         {
           "label": "Annual Fee Refund Threshold",
@@ -3714,7 +3725,7 @@
           "value": "$150 annual fee refunded at $150,000+ annual spend",
           "confidence": "attributed_practitioner_claim",
           "context": "Capital One credits back the Spark Cash Plus annual fee as a statement credit once yearly spend reaches at least $150,000",
-          "source": "Bytes Media ([RUlyCRTmgxI @ 00:00:51])"
+          "source": "[Bytes Media — RUlyCRTmgxI @ 00:00:51]"
         },
         {
           "label": "Cash-Back-to-Miles Transfer Yield",
@@ -3722,7 +3733,7 @@
           "value": "$1,320 cash back converted to 132,000 miles for an ~$8,500 one-way seat (6.x back)",
           "confidence": "attributed_practitioner_claim",
           "context": "Spark Cash Plus cash back shared into Capital One miles, moved as 130,000 Singapore miles for a JFK to Singapore saver award",
-          "source": "Ask Sebby Business ([x9-GMvg8lPA @ 00:06:34])"
+          "source": "[Ask Sebby Business — x9-GMvg8lPA @ 00:06:34]"
         },
         {
           "label": "Venture X Business Welcome Offer",
@@ -3730,7 +3741,7 @@
           "value": "150,000 miles after $30,000 spend in the first 3 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Headline offer on the $395 card; the speaker calls the spending requirement steep and says it needs substantial legitimate business expenses",
-          "source": "Daily Drop ([aO-QS7hMLE0 @ 00:01:01])"
+          "source": "[Daily Drop — aO-QS7hMLE0 @ 00:01:01]"
         }
       ],
       "sections": [
@@ -4333,7 +4344,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "508789306690a697"
+      "revision": "a2211975d8e8d27f"
     },
     {
       "id": "Q7",
@@ -4347,7 +4358,7 @@
       "subtitle": "Amex Plum 60-day payment and early-pay discount, Chase Ink Premier flat cash back, Venture X Business vs. Business Platinum spending tiers, Business Gold vs. Platinum, and Amex upgrade strategy",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators treat the Amex Plum as a float instrument, not a rewards card: up to 60 days interest-free on a minimum payment, or an uncapped 1.5% discount for paying within 10 days of statement close, behind a $250 fee waived year one. Stephen Smith stacks the 60-day window on Q4 retail-arbitrage inventory, buying right after statement close to stretch toward roughly 90 days at 0%. Daniel Shepherd and Elliot Explains put breakeven near $16,600 to $17,000 of early-paid spend. Jake Broe counters that skipping the discount to float is equivalent to an 18% APR and that Plum only matches the Blue Business Cash at $150,000 a year. For pure volume, the Chase Ink Business Premier pays 2% flat and 2.5% on $5,000-plus tickets, with cash-only redemption.",
+      "executive_summary": "Operators treat the Amex Plum as a float instrument, not a rewards card: up to 60 days interest-free on a minimum payment, or an uncapped 1.5% discount for paying within 10 days of statement close, behind a $250 fee waived year one. Stephen Smith stacks the 60-day window on Q4 retail-arbitrage inventory, buying right after statement close to stretch toward roughly 90 days at 0%. Daniel Shepherd and Elliot Explains put breakeven near $16,600 to $17,000 of early-paid spend. Jake Broe counters that skipping the discount to float is equivalent to an 18% APR and that Plum only matches the Blue Business Cash at $150,000 a year. For pure volume, the Chase Ink Business Premier pays 2% flat and 2.5% on $5,000-plus tickets, with cash-only redemption. [Jake Broe — UdDb_X5YHDI @ 00:06:47]",
       "key_metrics": [
         {
           "label": "Plum Early-Pay Discount",
@@ -4355,7 +4366,7 @@
           "value": "1.5% back, uncapped, on charges paid within 10 days of statement close",
           "confidence": "attributed_practitioner_claim",
           "context": "No purchase categories and no cap; the savings apply to the next statement when the balance is cleared inside the 10-day window.",
-          "source": "Stephen Smith ([zOrHXaEEgxk @ 00:03:50])"
+          "source": "[Stephen Smith — zOrHXaEEgxk @ 00:03:50]"
         },
         {
           "label": "Plum Annual Fee Break-Even Spend",
@@ -4363,7 +4374,7 @@
           "value": "A little over $16,600 of early-paid spend per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Spend required for the 1.5% early-pay discount to cover the $250 annual fee charged from year two onward.",
-          "source": "Daniel Shepherd ([a0APMJagyzA @ 00:02:54])"
+          "source": "[Daniel Shepherd — a0APMJagyzA @ 00:02:54]"
         },
         {
           "label": "Plum vs Blue Business Cash Crossover",
@@ -4371,7 +4382,7 @@
           "value": "$150,000 annual spend, where both cards return $2,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Net of the $250 fee, the always-paid-early Plum only catches the no-fee Blue Business Cash (2% to $50,000, then 1%) at this spend level.",
-          "source": "Jake Broe ([UdDb_X5YHDI @ 00:11:55])"
+          "source": "[Jake Broe — UdDb_X5YHDI @ 00:11:55]"
         },
         {
           "label": "Ink Business Premier Large-Ticket Earn",
@@ -4379,7 +4390,7 @@
           "value": "2.5% on single purchases of $5,000 or more; 2% on everything else",
           "confidence": "attributed_practitioner_claim",
           "context": "Earn rate on a $195-fee business charge card whose points cannot be transferred or combined, so they function as cash back.",
-          "source": "Frequent Miler ([WXhl_7UcgL8 @ 00:02:16])"
+          "source": "[Frequent Miler — WXhl_7UcgL8 @ 00:02:16]"
         }
       ],
       "sections": [
@@ -5002,7 +5013,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "add23a1d6f5c161a"
+      "revision": "4fda65a071b0cfef"
     },
     {
       "id": "Q8",
@@ -5016,7 +5027,7 @@
       "subtitle": "Ink Cash vs. Ink Unlimited vs. Preferred, 90K-100K welcome bonuses, 5x office-supply categories, holding multiple Ink cards, and points vs. cash back on no-annual-fee business cards",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners treat the no-fee Ink Cash and Ink Unlimited as the entry rung of a Chase business stack: sole proprietors apply on an SSN, balances stay off personal reports, and 0% APR covers the first 12 months. Both cards were pushed to an all-time-high 100,000-point bonus on $8,000 spend in 4 months, and speaker after speaker routes the points into a Sapphire or Ink Preferred to unlock Hyatt, Aeroplan and Air France transfers. Street mechanics center on the Ink Cash 5x bucket: phone and internet autopay, office-supply gift cards bought fee-free, and a 125,000-point annual ceiling. Disagreement runs on which card comes first, with John Liang and Credit4CEO's split on Unlimited simplicity versus Cash categories, while Spencer Johnson logs roughly 5,000 points a year after the bonus and The Rewards Master reports the Ink Train being shut down.",
+      "executive_summary": "Practitioners treat the no-fee Ink Cash and Ink Unlimited as the entry rung of a Chase business stack: sole proprietors apply on an SSN, balances stay off personal reports, and 0% APR covers the first 12 months. Both cards were pushed to an all-time-high 100,000-point bonus on $8,000 spend in 4 months, and speaker after speaker routes the points into a Sapphire or Ink Preferred to unlock Hyatt, Aeroplan and Air France transfers. Street mechanics center on the Ink Cash 5x bucket: phone and internet autopay, office-supply gift cards bought fee-free, and a 125,000-point annual ceiling. Disagreement runs on which card comes first, with John Liang and Credit4CEO's split on Unlimited simplicity versus Cash categories, while Spencer Johnson logs roughly 5,000 points a year after the bonus and The Rewards Master reports the Ink Train being shut down. [CardsChooser — pie5mBLwycU @ 00:00:27]",
       "key_metrics": [
         {
           "label": "Ink Cash 5x Annual Point Ceiling",
@@ -5024,7 +5035,7 @@
           "value": "125,000 points per year on the $25,000 cap",
           "confidence": "attributed_practitioner_claim",
           "context": "Maxing the shared 5x cap on office supply stores plus internet, cable and phone services, framed as enough for a roundtrip business class flight to Europe or 3 to 5 luxury Hyatt nights.",
-          "source": "Miles with Mary - Points & Miles Travel ([E07WIJs8BE0 @ 00:02:58])"
+          "source": "[Miles with Mary - Points & Miles Travel — E07WIJs8BE0 @ 00:02:58]"
         },
         {
           "label": "Office-Store Gift Card Monthly Yield",
@@ -5032,7 +5043,7 @@
           "value": "6,000 points from $1,200 of gift cards in one month",
           "confidence": "attributed_practitioner_claim",
           "context": "Fee-free Visa gift cards bought at Staples or Office Depot with the Ink Cash, then spent on groceries and utilities outside a signup-bonus period.",
-          "source": "Leen on Travel ([zK3uQ4upb_4 @ 00:00:43])"
+          "source": "[Leen on Travel — zK3uQ4upb_4 @ 00:00:43]"
         },
         {
           "label": "Welcome Bonus Return on Spend",
@@ -5040,7 +5051,7 @@
           "value": "12.5% floor up to 31.25%",
           "confidence": "attributed_practitioner_claim",
           "context": "$750 standard Ink Cash offer divided by $6,000 required spend, stretching to $1,875 of value when redeemed toward a business class flight to Japan on ANA.",
-          "source": "Ask Sebby Business ([oH1xNl2vB28 @ 00:02:17])"
+          "source": "[Ask Sebby Business — oH1xNl2vB28 @ 00:02:17]"
         },
         {
           "label": "Relationship Manager Credit Limits",
@@ -5048,7 +5059,7 @@
           "value": "$50,000 to $75,000 on a single Ink Unlimited",
           "confidence": "attributed_practitioner_claim",
           "context": "Limits reported when a Chase branch relationship manager justifies the funding need to underwriting, versus $2,000 to $12,000 without one.",
-          "source": "Just Money Ish ([04bDgAQcsYs @ 00:05:43])"
+          "source": "[Just Money Ish — 04bDgAQcsYs @ 00:05:43]"
         }
       ],
       "sections": [
@@ -5669,7 +5680,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "98494558fa2fbea6"
+      "revision": "6006dcc1884fde69"
     },
     {
       "id": "Q9",
@@ -5683,7 +5694,7 @@
       "subtitle": "200K offers without lifetime language, getting the bonus twice, auto-selected 4x categories, credits vs. the $375 fee, and the card refresh",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the Amex Business Gold is a bonus-first card. Any side hustle qualifies, the public 100K offer is ignored, and operators hunt 150K to 200K targeted and no-lifetime-language offers through incognito windows, VPN browsers, the pre-approval tool and Amex Offers. The engine pays 4x on the top two categories each cycle up to $150,000 a year. The $20 monthly credit, harvested with Staples gift cards or Grubhub pickup orders, drops the $375 fee to about $135. Spend is manufactured with Bilt rent and Melio at a 3% fee, tax payments netting 27%, and big repair bills. Practitioners split on keeping the card. Leen on Travel books a $320 gain, Phillip Pak calls it net negative and cancels after a year, and Daniel Shepherd shows it losing to the Blue Business Plus when 4x spend is low.",
+      "executive_summary": "Practitioners agree the Amex Business Gold is a bonus-first card. Any side hustle qualifies, the public 100K offer is ignored, and operators hunt 150K to 200K targeted and no-lifetime-language offers through incognito windows, VPN browsers, the pre-approval tool and Amex Offers. The engine pays 4x on the top two categories each cycle up to $150,000 a year. The $20 monthly credit, harvested with Staples gift cards or Grubhub pickup orders, drops the $375 fee to about $135. Spend is manufactured with Bilt rent and Melio at a 3% fee, tax payments netting 27%, and big repair bills. Practitioners split on keeping the card. Leen on Travel books a $320 gain, Phillip Pak calls it net negative and cancels after a year, and Daniel Shepherd shows it losing to the Blue Business Plus when 4x spend is low. [Leen on Travel — TvJBiMpMRhw @ 00:01:33]",
       "key_metrics": [
         {
           "label": "4x Category Annual Spend Cap",
@@ -5691,7 +5702,7 @@
           "value": "$150,000 per calendar year, including employee cards (600,000 points max)",
           "confidence": "attributed_practitioner_claim",
           "context": "4x applies to the top two of six categories on the first $150K each calendar year, then drops to 1x",
-          "source": "Daniel Shepherd ([9mXtEwhakHo @ 00:01:47])"
+          "source": "[Daniel Shepherd — 9mXtEwhakHo @ 00:01:47]"
         },
         {
           "label": "Effective Fee After Monthly Credit",
@@ -5699,7 +5710,7 @@
           "value": "$135",
           "confidence": "attributed_practitioner_claim",
           "context": "Buying Amazon gift cards at Staples with the $20 monthly credit brings the $375 fee down to $135",
-          "source": "Credit Card BS ([UBo0IdafezQ @ 00:03:48])"
+          "source": "[Credit Card BS — UBo0IdafezQ @ 00:03:48]"
         },
         {
           "label": "Net Return on Tax Payment Spend",
@@ -5707,7 +5718,7 @@
           "value": "27%",
           "confidence": "attributed_practitioner_claim",
           "context": "A roughly $7K tax bill put on the card toward the bonus returns 30%, minus a 3% processing fee",
-          "source": "Spencer Johnson ([Fk75okyk2W4 @ 00:07:28])"
+          "source": "[Spencer Johnson — Fk75okyk2W4 @ 00:07:28]"
         },
         {
           "label": "Cathay LAX-Tokyo Round-Trip Redemption",
@@ -5715,7 +5726,7 @@
           "value": "173,200 points vs $6,000-$7,000 cash",
           "confidence": "attributed_practitioner_claim",
           "context": "86,600 points one-way in business class through the Cathay Pacific transfer, priced against the cash fare",
-          "source": "Phillip Pak ([Ye64oVq2FgU @ 00:02:43])"
+          "source": "[Phillip Pak — Ye64oVq2FgU @ 00:02:43]"
         }
       ],
       "sections": [
@@ -6336,7 +6347,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "7f23bf3ba82c43a6"
+      "revision": "606a873f48565656"
     },
     {
       "id": "Q10",
@@ -6350,7 +6361,7 @@
       "subtitle": "Earning Amex MR and Bilt through Rakuten, portal-plus-card-plus-app stacking, holiday elevated rates, 400K-points-from-portals case studies, and tracking card rewards with CardPointers",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners treat Rakuten as one layer in a stack, not a standalone income stream: sale price, portal cashback, card-linked offer, and card earn run on independent reward pools and compound on one checkout. Payouts land quarterly (Feb/May/Aug/Nov 15) as cash, PayPal, check, Amex Membership Rewards at $1 = 100 points, or Bilt, where post-May status rules halve Blue-tier value. Street numbers include a $200 Nike order netting $141.10, a $1,054 tire job landing at $719, 23.28% back on a Hilton booking, and roughly 405k points in under a year from a two-player setup heavy on 80-100% subscription and bank-bonus offers. Disagreements center on whether to run the extension, how many portals to watch, and whether the switch to points is reversible; tracking failures from ad blockers and outside coupons are the recurring loss.",
+      "executive_summary": "Practitioners treat Rakuten as one layer in a stack, not a standalone income stream: sale price, portal cashback, card-linked offer, and card earn run on independent reward pools and compound on one checkout. Payouts land quarterly (Feb/May/Aug/Nov 15) as cash, PayPal, check, Amex Membership Rewards at $1 = 100 points, or Bilt, where post-May status rules halve Blue-tier value. Street numbers include a $200 Nike order netting $141.10, a $1,054 tire job landing at $719, 23.28% back on a Hilton booking, and roughly 405k points in under a year from a two-player setup heavy on 80-100% subscription and bank-bonus offers. Disagreements center on whether to run the extension, how many portals to watch, and whether the switch to points is reversible; tracking failures from ad blockers and outside coupons are the recurring loss. [Hoss the Points Boss — Rs3ocS_gBOI @ 00:05:17]",
       "key_metrics": [
         {
           "label": "Nike four-layer stack net cost",
@@ -6358,7 +6369,7 @@
           "value": "$141.10 on a $200 order (nearly 30% saved)",
           "confidence": "attributed_practitioner_claim",
           "context": "15% code to $170, Rakuten 10% ($17), 5% card offer ($8.50), and 2% card cashback layered on one Nike purchase.",
-          "source": "Everyday Money Heroes ([HbZGYalSsyc @ 00:19:01])"
+          "source": "[Everyday Money Heroes — HbZGYalSsyc @ 00:19:01]"
         },
         {
           "label": "Points earned purely through shopping portals",
@@ -6366,7 +6377,7 @@
           "value": "~405k points in under a year (two-player)",
           "confidence": "attributed_practitioner_claim",
           "context": "Includes 12k Rakuten bonuses with ~15k still pending; banks plus 80-100% cashback subscriptions made up 235k, or 58%.",
-          "source": "Hoss the Points Boss ([Rs3ocS_gBOI @ 00:09:06])"
+          "source": "[Hoss the Points Boss — Rs3ocS_gBOI @ 00:09:06]"
         },
         {
           "label": "Rakuten to Amex MR conversion",
@@ -6374,7 +6385,7 @@
           "value": "$1 = 100 Membership Rewards points",
           "confidence": "attributed_practitioner_claim",
           "context": "Requires a card that earns MR; each payout is cash or points, not both.",
-          "source": "Points Rookie ([lfbv6SuAgRE @ 00:05:10])"
+          "source": "[Points Rookie — lfbv6SuAgRE @ 00:05:10]"
         },
         {
           "label": "Hilton booking stack return",
@@ -6382,7 +6393,7 @@
           "value": "23.28% back ($1,093.95 down to $839.27)",
           "confidence": "attributed_practitioner_claim",
           "context": "$200-on-$1,000 Amex Hilton offer plus two $27.34 deductions from portal and card earn on one booking.",
-          "source": "Spencer Johnson ([v36IWeannUs @ 00:12:38])"
+          "source": "[Spencer Johnson — v36IWeannUs @ 00:12:38]"
         }
       ],
       "sections": [
@@ -6997,7 +7008,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "f06eecb19e0c53d5"
+      "revision": "bf9b71f5702072f1"
     },
     {
       "id": "Q11",
@@ -7011,7 +7022,7 @@
       "subtitle": "Capital One Shopping $80 bonus and hotel-stay strategies, CardPointers offer tracking, Chase/Amex transfer and welcome bonuses, issuer rule changes, and Ultimate Rewards vs. Membership Rewards partners",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Capital One Shopping practitioners converge on one point: the default 0.5 to 2 percent portal rate is noise, and the money sits in targeted offers and the $80 referral bonus. Michael Martinez banked over $500 in three months by browsing a merchant, logging out, and returning a day later to offers like $45 back on $75 and $160 back on $200; Nate Bind collected $80 on a $1 Finish Line donation after a 90-day wait. Payouts land only as gift cards, take one to three months, and tracking breaks if orders are edited or competing extensions run. On the points side, Mark Reese and AskSebby treat transfer partners as the high-value exit but only above a cents-per-point hurdle, while Ben Hedges shows promotional transfer bonuses, such as 80 percent to IHG, can flip weak partners into worthwhile ones.",
+      "executive_summary": "Capital One Shopping practitioners converge on one point: the default 0.5 to 2 percent portal rate is noise, and the money sits in targeted offers and the $80 referral bonus. Michael Martinez banked over $500 in three months by browsing a merchant, logging out, and returning a day later to offers like $45 back on $75 and $160 back on $200; Nate Bind collected $80 on a $1 Finish Line donation after a 90-day wait. Payouts land only as gift cards, take one to three months, and tracking breaks if orders are edited or competing extensions run. On the points side, Mark Reese and AskSebby treat transfer partners as the high-value exit but only above a cents-per-point hurdle, while Ben Hedges shows promotional transfer bonuses, such as 80 percent to IHG, can flip weak partners into worthwhile ones. [Eli — L5V4-qjpKSw @ 00:02:52]",
       "key_metrics": [
         {
           "label": "Targeted GNC Offer Return",
@@ -7019,7 +7030,7 @@
           "value": "$45 back on $75 spend (roughly 37 percent)",
           "confidence": "attributed_practitioner_claim",
           "context": "Offer surfaced two to three days after browsing GNC, Vitamin Shop and Lucky Vitamin protein listings inside the portal and logging out",
-          "source": "Michael Martinez ([CDTjD80PdZk @ 00:09:30])"
+          "source": "[Michael Martinez — CDTjD80PdZk @ 00:09:30]"
         },
         {
           "label": "Referral Bonus On Minimum Purchase",
@@ -7027,7 +7038,7 @@
           "value": "$80 bonus on a $1 purchase",
           "confidence": "attributed_practitioner_claim",
           "context": "A November $1 Finish Line JD Foundation donation made with the extension activated produced an $80 credit on February 27",
-          "source": "Nate Bind ([1FoepUfDsnE @ 00:01:19])"
+          "source": "[Nate Bind — 1FoepUfDsnE @ 00:01:19]"
         },
         {
           "label": "Transfer Partner Hurdle Rate",
@@ -7035,7 +7046,7 @@
           "value": "2 cents per point",
           "confidence": "attributed_practitioner_claim",
           "context": "A Christmas Eve Grand Hyatt Vail night at 35,000 points against a $773 all-in cash price worked out to 2.2 cents, clearing the hurdle",
-          "source": "AskSebby ([Uvyem-_QFhI @ 00:09:00])"
+          "source": "[AskSebby — Uvyem-_QFhI @ 00:09:00]"
         },
         {
           "label": "IHG Transfer Bonus Value Lift",
@@ -7043,7 +7054,7 @@
           "value": "0.6 cents to 1.08 cents per Chase point",
           "confidence": "attributed_practitioner_claim",
           "context": "An 80 percent Chase-to-IHG transfer bonus running until December 3 applied to an average IHG point valuation",
-          "source": "Ben Hedges ([3sY2v2Stv7c @ 00:01:36])"
+          "source": "[Ben Hedges — 3sY2v2Stv7c @ 00:01:36]"
         }
       ],
       "sections": [
@@ -7632,7 +7643,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "00bc8a8416186000"
+      "revision": "876fd3df6bf00338"
     },
     {
       "id": "Q12",
@@ -7646,7 +7657,7 @@
       "subtitle": "Three-card cash-back systems, Blue Business Plus and Langley catch-all cards, Q4 5x categories, Amex Gold/Platinum fee math and nerfs, Blue Cash Preferred, airline cobrands, and choosing cash back vs. travel",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the wallet only works on a pay-in-full floor. Revolving APRs of 18-28.74% erase rewards, so every multiplier and credit assumes the statement is cleared. The dominant architecture is a 2x or 2% catch-all card wrapped by category specialists, which Rob Berger says lands close to 3% blended. Fee math is a utilization test. Dutcher Capital puts the Blue Cash Preferred grocery crossover at about $264 a month. Leo's Travel Hacks shows the $325 Gold swinging from +$199 to -$85 depending on credit capture. Card & Capital models the $895 Platinum from +$1,000 to -$715. Fat Stacks Academy layers a 0% APR float on the Blue Business Plus for $926.66 profit. Operators split on whether premium cards are a bargain or a part-time job, and on how to handle shifting Amex rules such as the 2027 FHR 2-night minimum.",
+      "executive_summary": "Practitioners agree the wallet only works on a pay-in-full floor. Revolving APRs of 18-28.74% erase rewards, so every multiplier and credit assumes the statement is cleared. The dominant architecture is a 2x or 2% catch-all card wrapped by category specialists, which Rob Berger says lands close to 3% blended. Fee math is a utilization test. Dutcher Capital puts the Blue Cash Preferred grocery crossover at about $264 a month. Leo's Travel Hacks shows the $325 Gold swinging from +$199 to -$85 depending on credit capture. Card & Capital models the $895 Platinum from +$1,000 to -$715. Fat Stacks Academy layers a 0% APR float on the Blue Business Plus for $926.66 profit. Operators split on whether premium cards are a bargain or a part-time job, and on how to handle shifting Amex rules such as the 2027 FHR 2-night minimum. [Dutcher Capital — 1e8-M6z0R7c @ 00:02:06]",
       "key_metrics": [
         {
           "label": "Blue Cash Preferred grocery-only crossover",
@@ -7654,7 +7665,7 @@
           "value": "About $264 per month in supermarket spend",
           "confidence": "attributed_practitioner_claim",
           "context": "Spend level where the $95-fee Blue Cash Preferred at 6% overtakes the no-fee Blue Cash Everyday at 3%, both capped at $6,000 per year",
-          "source": "Dutcher Capital ([1e8-M6z0R7c @ 00:02:06])"
+          "source": "[Dutcher Capital — 1e8-M6z0R7c @ 00:02:06]"
         },
         {
           "label": "Amex Gold net value by credit capture",
@@ -7662,7 +7673,7 @@
           "value": "+$199 using all credits; -$85 using only dining and Uber",
           "confidence": "attributed_practitioner_claim",
           "context": "$524 in listed credits measured against the $325 annual fee, which is not waived in year one",
-          "source": "Leo's Travel Hacks ([4uIEMf5mkHg @ 00:08:15])"
+          "source": "[Leo's Travel Hacks — 4uIEMf5mkHg @ 00:08:15]"
         },
         {
           "label": "Blue Business Plus 0% APR float profit",
@@ -7670,7 +7681,7 @@
           "value": "$926.66 profit on $12,282.88 spend (7.54x); $861.34 after a 15% tax set-aside",
           "confidence": "attributed_practitioner_claim",
           "context": "Targeted 25k MR offer combined with cash parked at 4.5% APY during a 0% APR window",
-          "source": "Fat Stacks Academy ([9JkcZCA1q_M @ 00:10:31])"
+          "source": "[Fat Stacks Academy — 9JkcZCA1q_M @ 00:10:31]"
         },
         {
           "label": "Amex Platinum light-user net result",
@@ -7678,7 +7689,7 @@
           "value": "-$715 against the $895 fee",
           "confidence": "attributed_practitioner_claim",
           "context": "Scenario user Sam captures only about $180 in credits, against +$1,000 for heavy flyer Maya",
-          "source": "Card & Capital ([-JFBxMqq458 @ 00:07:27])"
+          "source": "[Card & Capital — -JFBxMqq458 @ 00:07:27]"
         }
       ],
       "sections": [
@@ -8253,11 +8264,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "2c83f2ee52ba2f47"
+      "revision": "cb8cb4ea6215849f"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73077,
+  "total_word_count": 73153,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol041_buying_group_card_float_and_rebate_arbitrage_corpus.json.",
-  "updated_at": "2026-11-24T23:55:16Z"
+  "updated_at": "2026-11-25T14:41:12Z"
 }

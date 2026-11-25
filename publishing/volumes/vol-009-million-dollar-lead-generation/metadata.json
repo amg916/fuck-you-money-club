@@ -61,7 +61,7 @@
   "title": "MILLION-DOLLAR LEAD GENERATION",
   "subtitle": "Problem-led ICPs, tiered ABM, signal-triggered outbound, warm gifting, live-extracted thought leadership, proprietary deal sourcing, exclusive solar and legal lead engines, consistent CRM attribution, and risk-shared commercial models",
   "chapter_count": 12,
-  "total_word_count": 71996,
+  "total_word_count": 72105,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:11Z",
+  "provenance_verification": {
+    "volume_id": "vol-009-million-dollar-lead-generation",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "80c202cd40f19b5e297c384cf0b4e729650d8c9cd9e8a0075a8e2c81b9163a8f",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "The practitioners converge on one rule: define the buyer by the pain you fix, then cut the market until only accounts wi",
+        "references": [
+          {
+            "channel": "OGONJO Workbooks",
+            "video_id": "ZSqgCrydlAo",
+            "cited_sec": 324,
+            "ceil_bound": 618,
+            "lexical_overlap": 28
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Small-List Reply Lift Lists of 100 leads or fewer more than double replies Hunter's state-of-email-outreach report, buil",
+        "references": [
+          {
+            "channel": "Hunter",
+            "video_id": "35H3HVb8ymw",
+            "cited_sec": 568,
+            "ceil_bound": 3617,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Problem-Led ICP Conversion Lift +32% conversion and a 20% shorter sales cycle A social-reporting SaaS redefined its ICP ",
+        "references": [
+          {
+            "channel": "OGONJO Workbooks",
+            "video_id": "ZSqgCrydlAo",
+            "cited_sec": 290,
+            "ceil_bound": 618,
+            "lexical_overlap": 25
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Healthy ICP Disqualification Rate 20-30% disqualified, with roughly a 3x win-rate gap between high and low scores Benchm",
+        "references": [
+          {
+            "channel": "OGONJO Workbooks",
+            "video_id": "4S63IHiDhTk",
+            "cited_sec": 473,
+            "ceil_bound": 580,
+            "lexical_overlap": 18
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Share of Market Actively Buying Only 2-8% of a market is actively looking at any time Hunter CEO Matt's figure for why t",
+        "references": [
+          {
+            "channel": "Hunter",
+            "video_id": "35H3HVb8ymw",
+            "cited_sec": 1778,
+            "ceil_bound": 3617,
+            "lexical_overlap": 14
+          }
+        ]
+      }
+    ]
+  }
 }

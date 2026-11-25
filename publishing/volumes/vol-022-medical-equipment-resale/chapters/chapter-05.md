@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the QSR is dead as of February 2, 2026: the QMSR incorporates ISO 13485:2016 by reference, keeps FDA add-ons for UDI, tracking, MDR and corrections, and makes risk the thread investigators pull. Certification buys no inspection exemption, and management review, internal audit and supplier audit records are now reviewable. Coverage follows activity, reaching relabelers, repackagers and sterilizers. Street mechanics: QSIT is replaced by CP 7382.850 with Model 1 and Model 2 inspections; the DMR, DHF and DHR collapse into the medical device file; standards cost a few hundred dollars, cheaper via Estonia; Matrix Quality starts at 10,000 euros a year; Kellerman budgets a 21-day habit window. Disagreements: Medical Device Academy rejects FDA's projected savings, Henry opposes dropping 'establish,' and Kellerman still sells certification as a marketing calling card while Henry says it means nothing to FDA.
+Practitioners agree the QSR is dead as of February 2, 2026: the QMSR incorporates ISO 13485:2016 by reference, keeps FDA add-ons for UDI, tracking, MDR and corrections, and makes risk the thread investigators pull. Certification buys no inspection exemption, and management review, internal audit and supplier audit records are now reviewable. Coverage follows activity, reaching relabelers, repackagers and sterilizers. Street mechanics: QSIT is replaced by CP 7382.850 with Model 1 and Model 2 inspections; the DMR, DHF and DHR collapse into the medical device file; standards cost a few hundred dollars, cheaper via Estonia; Matrix Quality starts at 10,000 euros a year; Kellerman budgets a 21-day habit window. Disagreements: Medical Device Academy rejects FDA's projected savings, Henry opposes dropping 'establish,' and Kellerman still sells certification as a marketing calling card while Henry says it means nothing to FDA. [Matrix One — b_a74PE0Cn0 @ 00:03:23]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| QMSR Hard-Switch Effective Date | February 2, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AMORIT EDUCATION ([PhHUunSO_iQ @ 00:01:02]) |
-| Software Mentions in the Legacy QSR | 7 mentions (2 definitions, 2 design, 2 process validation, 1 DMR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Medical Device Academy ([jUg2UuY-OlQ @ 00:03:08]) |
-| Matrix Quality eQMS Entry Price | From 10,000 euros per year; live in 2 to 6 weeks; teams of 20 to 1,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matrix One ([b_a74PE0Cn0 @ 00:04:06]) |
-| Post-Rollout Habit Monitoring Window | About 21 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kellerman Consulting ([jUOtQFk5I3Q @ 00:30:08]) |
+| QMSR Hard-Switch Effective Date | February 2, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AMORIT EDUCATION — PhHUunSO_iQ @ 00:01:02] |
+| Software Mentions in the Legacy QSR | 7 mentions (2 definitions, 2 design, 2 process validation, 1 DMR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Medical Device Academy — jUg2UuY-OlQ @ 00:03:08] |
+| Matrix Quality eQMS Entry Price | From 10,000 euros per year; live in 2 to 6 weeks; teams of 20 to 1,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matrix One — b_a74PE0Cn0 @ 00:04:06] |
+| Post-Rollout Habit Monitoring Window | About 21 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kellerman Consulting — jUOtQFk5I3Q @ 00:30:08] |
 
 ## Section 1: The Practitioner Consensus: Hard Switch, ISO 13485 Spine, Risk Everywhere
 

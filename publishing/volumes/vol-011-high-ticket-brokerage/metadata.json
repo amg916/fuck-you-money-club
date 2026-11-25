@@ -60,7 +60,7 @@
   "title": "HIGH-TICKET BROKERAGE",
   "subtitle": "Commission-only closer seats, Main Street and double Lehman fee ladders, state-by-state M&A broker exemptions, license-state maps, genuine NCNDAs, 60/40 yacht splits and scrubbed jet specs, sub-60-word off-market outreach, SDE and EBITDA multiples, specialist-lane pricing, and seller notes with offset rights that protect closing certainty",
   "chapter_count": 12,
-  "total_word_count": 74009,
+  "total_word_count": 74094,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:17Z",
+  "provenance_verification": {
+    "volume_id": "vol-011-high-ticket-brokerage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "765860576c8625ff1f4ce9ca4a3178475bb2fd50618eb8a3291f512bce2d5a8b",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "High-ticket sales means closing $3K-$25K coaching, course, and service offers over Zoom for commission, with no base pay",
+        "references": [
+          {
+            "channel": "Asher Shaw",
+            "video_id": "aFs-x6HJabU",
+            "cited_sec": 358,
+            "ceil_bound": 674,
+            "lexical_overlap": 40
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Standard Commission Split 10% closer / 5% setter / 15% self-set Cosper's baseline pay structure for a good offer, with r",
+        "references": [
+          {
+            "channel": "Hudson Cosper",
+            "video_id": "4HgyBCSnkLE",
+            "cited_sec": 445,
+            "ceil_bound": 1659,
+            "lexical_overlap": 11
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Weekly Funnel to One Buyer ~170 visitors -> 8-9 applications -> 5 bookings -> 3-4 calls -> 1 buyer ZK's reverse-engineer",
+        "references": [
+          {
+            "channel": "Scale Like ZK",
+            "video_id": "uBQvqV_-nz0",
+            "cited_sec": 69,
+            "ceil_bound": 972,
+            "lexical_overlap": 18
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Closer Close-Rate Bar 30-40% minimum, 70-80% target Cosper's acceptable floor versus the target close rate for closers t",
+        "references": [
+          {
+            "channel": "Hudson Cosper",
+            "video_id": "4HgyBCSnkLE",
+            "cited_sec": 912,
+            "ceil_bound": 1659,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Loom-to-Interview Conversion 9 interviews from 30 Looms Isaac's student Lucas landed nine interviews from 30 Looms; anot",
+        "references": [
+          {
+            "channel": "Frankie Isaac",
+            "video_id": "_ZU2OAxnSMI",
+            "cited_sec": 1532,
+            "ceil_bound": 1574,
+            "lexical_overlap": 15
+          }
+        ]
+      }
+    ]
+  }
 }

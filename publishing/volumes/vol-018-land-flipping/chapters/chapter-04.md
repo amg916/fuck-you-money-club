@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land and wholesale operators converge on one rule: build the list by stacking cheap public-record filters until only unlisted, long-held, absentee owners remain, then price and verify every parcel before a dollar goes to mail. DataTree, PropStream, RealQuest, TitlePro, PRYCD and free county GIS all draw on the same county tax-roll backbone keyed to the APN. The street mechanics are numeric. Setting improvement value to zero isolates raw land. DataTree records run 10 cents each, and PRYCD priced 300 records for $24. PropStream cut 82,328 Lehigh Acres lots to 1,250, and vacant-land mail pulls 2-5% response at $0.79 a piece. Operators split on equity filters (none to 99%), hold periods (2 to 10-plus years), RealQuest versus DataTree, texting versus mail, and whether niche lists are too small to work.
+Land and wholesale operators converge on one rule: build the list by stacking cheap public-record filters until only unlisted, long-held, absentee owners remain, then price and verify every parcel before a dollar goes to mail. DataTree, PropStream, RealQuest, TitlePro, PRYCD and free county GIS all draw on the same county tax-roll backbone keyed to the APN. The street mechanics are numeric. Setting improvement value to zero isolates raw land. DataTree records run 10 cents each, and PRYCD priced 300 records for $24. PropStream cut 82,328 Lehigh Acres lots to 1,250, and vacant-land mail pulls 2-5% response at $0.79 a piece. Operators split on equity filters (none to 99%), hold periods (2 to 10-plus years), RealQuest versus DataTree, texting versus mail, and whether niche lists are too small to work. [Maximilian Dier — KmEcpx-t8YM @ 00:01:55]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Vacant Land Direct Mail Response Rate | 2-5% for vacant land versus 0.5-1% for residential, commercial and multifamily | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MS Partners LLC ([hemWETr8VGg @ 00:00:34]) |
-| DataTree Per-Record Export Cost | $0.10 per record with membership | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Apke Brothers ([tZnXE47jWp4 @ 00:06:34]) |
-| PRYCD Priced-List Cost | 300 records for $24 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PRYCD ([7jGQIvwqBwc @ 00:20:36]) |
-| Cold Call Lead-to-Deal KPI | 1,000 calls = about 1 lead; 30 leads = about 1 deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Maximilian Dier ([KmEcpx-t8YM @ 00:01:55]) |
+| Vacant Land Direct Mail Response Rate | 2-5% for vacant land versus 0.5-1% for residential, commercial and multifamily | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MS Partners LLC — hemWETr8VGg @ 00:00:34] |
+| DataTree Per-Record Export Cost | $0.10 per record with membership | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Apke Brothers — tZnXE47jWp4 @ 00:06:34] |
+| PRYCD Priced-List Cost | 300 records for $24 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PRYCD — 7jGQIvwqBwc @ 00:20:36] |
+| Cold Call Lead-to-Deal KPI | 1,000 calls = about 1 lead; 30 leads = about 1 deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Maximilian Dier — KmEcpx-t8YM @ 00:01:55] |
 
 ## The Practitioner Consensus
 

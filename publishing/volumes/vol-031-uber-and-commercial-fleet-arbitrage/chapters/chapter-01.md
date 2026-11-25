@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app that routes driver earnings into the owner's account, maps active cars, and feeds inbound renter leads. Rideshare Professor claims 58 vehicles and high six figures yearly; TJackk runs three Uber Black SUVs in Houston and warns finding drivers is 90% of the business. Street mechanics converge on starting with one vehicle, holding commercial insurance yourself, buying large black SUVs, and charging weekly: $450 to $800 per week flat, or a 50/50 earnings split. Payback claims range from moe.capital's five months on a $10,000 car to Rideshare Professor's 15 to 18 months on auction SUVs, while Owners Risk models just $225 net per car weekly and warns Uber's algorithm controls the margin.
+Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app that routes driver earnings into the owner's account, maps active cars, and feeds inbound renter leads. Rideshare Professor claims 58 vehicles and high six figures yearly; TJackk runs three Uber Black SUVs in Houston and warns finding drivers is 90% of the business. Street mechanics converge on starting with one vehicle, holding commercial insurance yourself, buying large black SUVs, and charging weekly: $450 to $800 per week flat, or a 50/50 earnings split. Payback claims range from moe.capital's five months on a $10,000 car to Rideshare Professor's 15 to 18 months on auction SUVs, while Owners Risk models just $225 net per car weekly and warns Uber's algorithm controls the margin. [Owners Risk — oDmpBy9CTek @ 00:08:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Weekly Suburban lease rate | $600 per week (Cadillacs $100 more, Sienna $450) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rideshare Professor ([7e3yD_HEDec @ 00:01:28]) |
-| Vehicle payoff horizon | Fully paid in 15 months; profit from month 16 onward | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rideshare Professor ([4Y5_eWf85tM @ 00:05:51]) |
-| Houston permit stickers per SUV | $794 per SUV | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TJackk ([9mwQox6xtqw @ 00:02:56]) |
-| Owner net per vehicle per week | $225 per vehicle (about $4,500 per month across five cars) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Owners Risk ([oDmpBy9CTek @ 00:07:27]) |
+| Weekly Suburban lease rate | $600 per week (Cadillacs $100 more, Sienna $450) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rideshare Professor — 7e3yD_HEDec @ 00:01:28] |
+| Vehicle payoff horizon | Fully paid in 15 months; profit from month 16 onward | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rideshare Professor — 4Y5_eWf85tM @ 00:05:51] |
+| Houston permit stickers per SUV | $794 per SUV | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TJackk — 9mwQox6xtqw @ 00:02:56] |
+| Owner net per vehicle per week | $225 per vehicle (about $4,500 per month across five cars) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Owners Risk — oDmpBy9CTek @ 00:07:27] |
 
 ## The Practitioner Consensus
 

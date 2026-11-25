@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-AWS, Microsoft and channel operators teach one resale model: the ISV authorizes a discounted wholesale price, the reseller marks it up, wraps in services and custom terms, and the marketplace collects and disburses, with AWS eliminating purchase orders and partner invoicing. AWS's worked CPPO example turns a $100 list into a $70 wholesale and a $91 customer price, leaving the partner $21; Microsoft's CSP example has a reseller keeping $70 on a $120 sale while Microsoft takes a 3% agency fee. AWS cash lands between the 7th and 10th of the month after invoicing, with buyers averaging 25 days to pay. WeTransact pays resellers 20% or 30% recurring margin. The live divergence is packaging: AWS multi-product offer sets versus Microsoft multi-party offers versus CSP distributor networks like Pax8.
+AWS, Microsoft and channel operators teach one resale model: the ISV authorizes a discounted wholesale price, the reseller marks it up, wraps in services and custom terms, and the marketplace collects and disburses, with AWS eliminating purchase orders and partner invoicing. AWS's worked CPPO example turns a $100 list into a $70 wholesale and a $91 customer price, leaving the partner $21; Microsoft's CSP example has a reseller keeping $70 on a $120 sale while Microsoft takes a 3% agency fee. AWS cash lands between the 7th and 10th of the month after invoicing, with buyers averaging 25 days to pay. WeTransact pays resellers 20% or 30% recurring margin. The live divergence is packaging: AWS multi-product offer sets versus Microsoft multi-party offers versus CSP distributor networks like Pax8. [Amazon Web Services — PkznZxwv3eg @ 00:12:57]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| CPPO Channel Partner Take on a $91 Sale | $21 disbursed to the channel partner after AWS deducts the $70 wholesale price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amazon Web Services ([PkznZxwv3eg @ 00:11:04]) |
-| Microsoft CSP Margin-Share Agency Fee | 3% agency fee ($1.50 on the $50 returned to Microsoft); ISV nets $40.50, reseller keeps $70 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Microsoft Cloud ([yC9d52PsuOg @ 00:02:38]) |
-| Average AWS Marketplace Buyer Payment Lag | 25 days on average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amazon Web Services ([PkznZxwv3eg @ 00:12:57]) |
-| WeTransact Reseller Recurring Margin | 20% recurring on referred leads needing WeTransact sales help; 30% on qualified deals closed without it | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | WeTransact ([jJAskh3xNOM @ 00:32:05]) |
+| CPPO Channel Partner Take on a $91 Sale | $21 disbursed to the channel partner after AWS deducts the $70 wholesale price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amazon Web Services — PkznZxwv3eg @ 00:11:04] |
+| Microsoft CSP Margin-Share Agency Fee | 3% agency fee ($1.50 on the $50 returned to Microsoft); ISV nets $40.50, reseller keeps $70 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Microsoft Cloud — yC9d52PsuOg @ 00:02:38] |
+| Average AWS Marketplace Buyer Payment Lag | 25 days on average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amazon Web Services — PkznZxwv3eg @ 00:12:57] |
+| WeTransact Reseller Recurring Margin | 20% recurring on referred leads needing WeTransact sales help; 30% on qualified deals closed without it | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [WeTransact — jJAskh3xNOM @ 00:32:05] |
 
 ## Section 1: The Practitioner Consensus
 

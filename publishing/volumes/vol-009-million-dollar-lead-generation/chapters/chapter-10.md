@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Law-firm lead operators converge on three rules: answer in seconds, verify every signed case, and buy exclusivity over volume. Loudr Media caps callbacks at five minutes, while Local Service Ads operators answer within 30 seconds using AI pickup. On Meta, Andrew Stickel pulled mass tort leads at $40.55 and SMB Team benchmarks $42 CPL across 4,600+ leads, with retargeting and AI avatar video cutting costs further. Katherine Hoffmann warns that frauds always answer the phone, so post-retainer QC and viability scoring decide real case cost, with Depo cases hard to land under $10,000. Awais rejects shared $50 to $150 leads in favor of exclusive live transfers. On retainers, Dan Lok opens with a one-year term, Consulting Success sets the minimum at time-to-results, and Ana Leiman prices at 10 to 20% of annual value.
+Law-firm lead operators converge on three rules: answer in seconds, verify every signed case, and buy exclusivity over volume. Loudr Media caps callbacks at five minutes, while Local Service Ads operators answer within 30 seconds using AI pickup. On Meta, Andrew Stickel pulled mass tort leads at $40.55 and SMB Team benchmarks $42 CPL across 4,600+ leads, with retargeting and AI avatar video cutting costs further. Katherine Hoffmann warns that frauds always answer the phone, so post-retainer QC and viability scoring decide real case cost, with Depo cases hard to land under $10,000. Awais rejects shared $50 to $150 leads in favor of exclusive live transfers. On retainers, Dan Lok opens with a one-year term, Consulting Success sets the minimum at time-to-results, and Ana Leiman prices at 10 to 20% of annual value. [Loudr Media — TJJfmZiIGW4 @ 00:01:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Facebook Mass Tort Cost Per Lead | $40.55 per lead across 77 leads, reaching 67,000 people | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lawyer Marketing and AI with Andrew Stickel ([aAMJ5QeSrvU @ 00:02:03]) |
-| Meta Law Firm Blended Cost Per Lead | $42 CPL across 4,600+ leads; personal injury at $64 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SMB Team ([WZ82yYgND3M @ 00:27:56]) |
-| Depo Tort Case Acquisition Floor | Hard to get under $10,000 per case or more than 1 to 3 cases a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | IMG ([dxqvZPB25eo @ 00:06:32]) |
-| Speed-to-Lead Ceiling | 60 seconds ideal, five minutes maximum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Loudr Media ([TJJfmZiIGW4 @ 00:01:34]) |
+| Facebook Mass Tort Cost Per Lead | $40.55 per lead across 77 leads, reaching 67,000 people | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lawyer Marketing and AI with Andrew Stickel — aAMJ5QeSrvU @ 00:02:03] |
+| Meta Law Firm Blended Cost Per Lead | $42 CPL across 4,600+ leads; personal injury at $64 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SMB Team — WZ82yYgND3M @ 00:27:56] |
+| Depo Tort Case Acquisition Floor | Hard to get under $10,000 per case or more than 1 to 3 cases a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [IMG — dxqvZPB25eo @ 00:06:32] |
+| Speed-to-Lead Ceiling | 60 seconds ideal, five minutes maximum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Loudr Media — TJJfmZiIGW4 @ 00:01:34] |
 
 ## Section 1: The Practitioner Consensus
 

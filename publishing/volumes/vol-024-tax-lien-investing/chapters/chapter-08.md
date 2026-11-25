@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Tax lien foreclosure practitioners agree the non-redeeming lien is the payday: the lienholder steps into the county's first-position strength, notices every interest holder, and wipes out mortgages and junior liens once the window closes. They equally agree the resulting county deed is a bare quitclaim whose clouded title no insurer will cover until it is cured, and that experienced counsel should drive both the foreclosure and the cure. Street numbers run from $500 to $4,000 for foreclosure counsel, a $1,400 flat-fee Michigan quiet title in roughly 120 days, $3,000 to $5,000 over three to six months per Ted Thomas, and $1,950 to $3,000 certification audits turning in three to six weeks. Practitioners split on suit versus certification, pro se filing, IRS lien survival, and installment sales that let time quiet the title.
+Tax lien foreclosure practitioners agree the non-redeeming lien is the payday: the lienholder steps into the county's first-position strength, notices every interest holder, and wipes out mortgages and junior liens once the window closes. They equally agree the resulting county deed is a bare quitclaim whose clouded title no insurer will cover until it is cured, and that experienced counsel should drive both the foreclosure and the cure. Street numbers run from $500 to $4,000 for foreclosure counsel, a $1,400 flat-fee Michigan quiet title in roughly 120 days, $3,000 to $5,000 over three to six months per Ted Thomas, and $1,950 to $3,000 certification audits turning in three to six weeks. Practitioners split on suit versus certification, pro se filing, IRS lien survival, and installment sales that let time quiet the title. [Dustin Hahn — tXVBp8vbkT4 @ 00:05:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tax Lien Foreclosure Attorney Fee Range | $500 on the low side to $3,000-$4,000 on a complicated property | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Saen Higgins ([EXkUbWWenl0 @ 00:07:50]) |
-| Procedural Quiet Title Flat Fee and Timeline | $1,400 flat fee plus costs; about 120 days quoted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Quiet Title Michigan ([kJRxvYeK_eU @ 00:09:55]) |
-| Normal Quiet Title Cost and Duration | $3,000 to $5,000 over 3 to 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ted Thomas ([MzL0xEaYnUI @ 00:01:31]) |
-| Tax Foreclosure Certification Fee | $1,950 to $3,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Academy ([7BP12s9Jn2c @ 00:15:10]) |
+| Tax Lien Foreclosure Attorney Fee Range | $500 on the low side to $3,000-$4,000 on a complicated property | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Saen Higgins — EXkUbWWenl0 @ 00:07:50] |
+| Procedural Quiet Title Flat Fee and Timeline | $1,400 flat fee plus costs; about 120 days quoted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Quiet Title Michigan — kJRxvYeK_eU @ 00:09:55] |
+| Normal Quiet Title Cost and Duration | $3,000 to $5,000 over 3 to 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ted Thomas — MzL0xEaYnUI @ 00:01:31] |
+| Tax Foreclosure Certification Fee | $1,950 to $3,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Academy — 7BP12s9Jn2c @ 00:15:10] |
 
 ## The Practitioner Consensus
 

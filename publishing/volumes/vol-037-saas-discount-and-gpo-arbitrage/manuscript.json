@@ -63,7 +63,8 @@
           "detection_metric": "Renewal spread below contracted floor and unfunded noncancelable subscription obligations",
           "fallback": "Pause new commitments, enforce agreed prepayment controls and negotiate authorized renewal repricing or vendor-supported transfers without promising cancellation of binding terms"
         }
-      ]
+      ],
+      "practitioner_reference": "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:18]"
     },
     {
       "id": "private_b2b_gpo_umbrella_rebate_arbitrage",
@@ -94,7 +95,8 @@
           "detection_metric": "Unsupported eligible spend and disputed savings or rebates as a percentage of billed compensation",
           "fallback": "Suspend disputed fees, reconcile documented baselines with members and suppliers, refund unearned amounts and move affected members to eligible purchasing agreements"
         }
-      ]
+      ],
+      "practitioner_reference": "[Una — wRrnU1fw7P0 @ 00:00:47]"
     },
     {
       "id": "enterprise_excess_seat_commit_pooling_arbitrage",
@@ -125,7 +127,8 @@
           "detection_metric": "Provisioned seats lacking vendor-approved entitlement evidence and unresolved tenant-isolation alerts",
           "fallback": "Stop unauthorized provisioning, isolate affected access and coordinate vendor-approved direct licenses or permitted migration while resolving audit liabilities transparently"
         }
-      ]
+      ],
+      "practitioner_reference": "[m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:05:42]"
     },
     {
       "id": "saas_technographic_churn_pixel_scraping",
@@ -155,7 +158,8 @@
           "detection_metric": "Crawler HTTP 200 success rate and multi-signal verification (DNS SPF/CNAME + careers-page job-posting confirmation)",
           "fallback": "Combine passive DNS TXT/CNAME monitoring with job-posting technographic mentions to confirm true vendor switches before routing"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Tech Compliance Blueprint — WiNczR6ugRY @ 00:00:35]"
     },
     {
       "id": "sec_edgar_8k_vendor_trigger_arbitrage",
@@ -185,7 +189,8 @@
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Marcus Harris Software & Tech Attorney — 2XJmAjfVmQw @ 00:01:17]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -216,7 +221,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[InboxKit — 0Vk8NzIt_RM @ 00:00:29]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -246,7 +252,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[LONDON FILM — GA4lZkmVP-w @ 00:14:30]"
     },
     {
       "id": "cloud_ai_startup_credit_aggregation_arbitrage",
@@ -277,7 +284,8 @@
           "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
           "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration"
         }
-      ]
+      ],
+      "practitioner_reference": "[Champion Leadership — jOL79tUtq3o @ 00:01:54]"
     },
     {
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
@@ -308,7 +316,8 @@
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
-      ]
+      ],
+      "practitioner_reference": "[Provision Networks — Q3VZHAsymcg @ 00:02:15]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -339,7 +348,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Provision Networks — Q3VZHAsymcg @ 00:02:15]"
     },
     {
       "id": "competitor_intent_comparison_hijacking",
@@ -369,7 +379,8 @@
           "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
           "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
         }
-      ]
+      ],
+      "practitioner_reference": "[LONDON FILM — GA4lZkmVP-w @ 00:14:30]"
     },
     {
       "id": "ucc1_expiration_refi_trigger_arbitrage",
@@ -399,7 +410,8 @@
           "detection_metric": "100% DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
           "fallback": "Use direct mail, B2B work-email sequences, and manual human-dialed outreach paired with compliant state commercial financing disclosures"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Innovation Attorney — ubYfOw6FSPA @ 00:10:16]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -466,7 +478,7 @@
       "subtitle": "Partner Center account and company-profile setup, MPN/AI Cloud Partner Program enrollment, CSP Direct vs Indirect Provider vs Indirect Reseller, partner levels and benefits packages, CSP licensing rules, and transacting NCE through a distributor marketplace",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators entering the Microsoft channel converge on one route: register a Partner Center account under a domain email and primary Entra tenant, clear business verification, join the free AI Cloud Partner Program, then link an MPN ID to an indirect provider such as Ingram Micro, Pax8, TD Synnex or Sherweb. More than 90% of partners run indirect because direct bill now demands $1M trailing revenue, a designation and paid support. License margin is thin, 8-15% or $18 cost against $20 MSRP, so practitioners bundle services and chase back-end incentives that stack to 25.75% on M365, 26% on Azure and 34.75% on Dynamics, paid 60% rebate and 40% co-op. Benefits packages run $345 to $4,730 a year. Disagreements center on who owns first-line support, whether indirect layers add cost, and package pricing.",
+      "executive_summary": "Operators entering the Microsoft channel converge on one route: register a Partner Center account under a domain email and primary Entra tenant, clear business verification, join the free AI Cloud Partner Program, then link an MPN ID to an indirect provider such as Ingram Micro, Pax8, TD Synnex or Sherweb. More than 90% of partners run indirect because direct bill now demands $1M trailing revenue, a designation and paid support. License margin is thin, 8-15% or $18 cost against $20 MSRP, so practitioners bundle services and chase back-end incentives that stack to 25.75% on M365, 26% on Azure and 34.75% on Dynamics, paid 60% rebate and 40% co-op. Benefits packages run $345 to $4,730 a year. Disagreements center on who owns first-line support, whether indirect layers add cost, and package pricing. [m365 Show | M365, Azure Cloud, Power Platform & AI — rD2YxxfsOa4 @ 00:03:23]",
       "key_metrics": [
         {
           "label": "Direct Bill Revenue Threshold",
@@ -474,7 +486,7 @@
           "value": "$1,000,000 per year (up from roughly $300,000)",
           "confidence": "attributed_practitioner_claim",
           "context": "Microsoft raised the direct bill bar effective October; Pax8 APAC expects up to two-thirds of direct partners to move under indirect providers",
-          "source": "Pax8 APAC ([Xywyds1IfvM @ 00:04:31])"
+          "source": "[Pax8 APAC — Xywyds1IfvM @ 00:04:31]"
         },
         {
           "label": "CSP License Margin",
@@ -482,7 +494,7 @@
           "value": "8-15% on the license",
           "confidence": "attributed_practitioner_claim",
           "context": "Margin earned on resold Microsoft licenses before any service bundling, which is why the partner earns on the service layer",
-          "source": "m365 Show | M365, Azure Cloud, Power Platform & AI ([LGgw20GtaDQ @ 00:03:47])"
+          "source": "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:03:47]"
         },
         {
           "label": "Stacked M365 Incentive Ceiling",
@@ -490,7 +502,7 @@
           "value": "Up to 25.75% stacked",
           "confidence": "attributed_practitioner_claim",
           "context": "Core 3.75% plus Tier 1 5%, Tier 2 7%, PSTN 20% and customer-add 15% for 12 months; Azure stacks to 26% and Dynamics to 34.75%",
-          "source": "Inside Microsoft AI Cloud Partner Program ([jz1cE7UYBO4 @ 00:15:48])"
+          "source": "[Inside Microsoft AI Cloud Partner Program — jz1cE7UYBO4 @ 00:15:48]"
         },
         {
           "label": "NCE Monthly-Term Premium",
@@ -498,7 +510,7 @@
           "value": "20% ($100 seat becomes $120)",
           "confidence": "attributed_practitioner_claim",
           "context": "Premium for monthly NCE terms versus annual; annual paid monthly adds 5% and triennial saves 12-18%",
-          "source": "m365 Show | M365, Azure Cloud, Power Platform & AI ([LGgw20GtaDQ @ 00:04:45])"
+          "source": "m365 Show | [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45]"
         }
       ],
       "sections": [
@@ -1117,7 +1129,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "e856d26a3e1d8560"
+      "revision": "3f90cfe73d35a1a5"
     },
     {
       "id": "Q2",
@@ -1131,7 +1143,7 @@
       "subtitle": "Microsoft Commerce Incentives enrollment and eligibility, cashback rebate qualifications, co-op fund claims, Claiming Partner of Record associations, FY27 Start for Partners and Pax8 monthly program updates, selling M365 to enterprise buyers on value instead of price, and the Pax8 MIP and managed-intelligence stack for SMB AI adoption",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Pax8 and Microsoft operators converge on one playbook: get enrolled in Microsoft Commerce Incentives early, clear the $25K trailing-12-month revenue floor plus a designation or 25 skilling-driven capability points, and stop leaning on the core incentive, which FY27 strips from Modern Work and Business Apps. Money now sits in Tier 2 strategic SKUs at 7%, the growth accelerator jumping from 7.5% to 12.5%, and tiered Azure growth at 12/10/7%. Payout splits 60% rebate to 40% co-op, with first payment roughly 75 days out. CPOR claims double Modern Work deployment points without touching CSP rebates. The managed intelligence pivot layers fixed-fee assessments, scoped builds and workflow-priced management on Copilot and Agent 365, though David Shaffron expects only 5% of MSPs to go all-in while 90% bolt it onto existing services.",
+      "executive_summary": "Pax8 and Microsoft operators converge on one playbook: get enrolled in Microsoft Commerce Incentives early, clear the $25K trailing-12-month revenue floor plus a designation or 25 skilling-driven capability points, and stop leaning on the core incentive, which FY27 strips from Modern Work and Business Apps. Money now sits in Tier 2 strategic SKUs at 7%, the growth accelerator jumping from 7.5% to 12.5%, and tiered Azure growth at 12/10/7%. Payout splits 60% rebate to 40% co-op, with first payment roughly 75 days out. CPOR claims double Modern Work deployment points without touching CSP rebates. The managed intelligence pivot layers fixed-fee assessments, scoped builds and workflow-priced management on Copilot and Agent 365, though David Shaffron expects only 5% of MSPs to go all-in while 90% bolt it onto existing services. [Pax8 — 1RKZdigqOf4 @ 00:09:52]",
       "key_metrics": [
         {
           "label": "MCI payout split",
@@ -1139,7 +1151,7 @@
           "value": "60% rebate / 40% co-op",
           "confidence": "attributed_practitioner_claim",
           "context": "Rebate is profit earned and paid monthly; co-op is marketing funds that accrue for six months before use.",
-          "source": "Inside Microsoft AI Cloud Partner Program ([jcYTmMdEGPo @ 00:01:58])"
+          "source": "[Inside Microsoft AI Cloud Partner Program — jcYTmMdEGPo @ 00:01:58]"
         },
         {
           "label": "Incentive revenue floor",
@@ -1147,7 +1159,7 @@
           "value": "$25K trailing 12-month revenue per location ID",
           "confidence": "attributed_practitioner_claim",
           "context": "Stacked with CSP indirect enrollment, MCI enrollment, and a designation, specialization or 25 capability points.",
-          "source": "Pax8 ([tsL0gg_Jy9U @ 00:11:07])"
+          "source": "[Pax8 — tsL0gg_Jy9U @ 00:11:07]"
         },
         {
           "label": "CPOR Modern Work SMB deployment points",
@@ -1155,7 +1167,7 @@
           "value": "5 points versus 2.5 for CSP",
           "confidence": "attributed_practitioner_claim",
           "context": "Usage growth also scores 0.06 under CPOR versus 0.015 under CSP on the Modern Work SMB scorecard.",
-          "source": "Inside Microsoft AI Cloud Partner Program ([uHFljjNXztI @ 00:04:19])"
+          "source": "[Inside Microsoft AI Cloud Partner Program — uHFljjNXztI @ 00:04:19]"
         },
         {
           "label": "CSP growth accelerator",
@@ -1163,7 +1175,7 @@
           "value": "12.5%, up from 7.5%",
           "confidence": "attributed_practitioner_claim",
           "context": "FY27 change paired with elimination of core incentives for Modern Work and Dynamics.",
-          "source": "Pax8 ([1RKZdigqOf4 @ 00:12:20])"
+          "source": "[Pax8 — 1RKZdigqOf4 @ 00:12:20]"
         }
       ],
       "sections": [
@@ -1782,7 +1794,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "f418ccb0aed435ac"
+      "revision": "7a6d911491ec8172"
     },
     {
       "id": "Q3",
@@ -1796,7 +1808,7 @@
       "subtitle": "Pax8 as a cloud distributor and marketplace demo, MSP integrations, portfolio-based margin analysis, go-to-market design, packaging security add-ons into services, cybersecurity attach-rate sales, Ingram Micro reseller transformations with Cisco and IBM/AWS, and the debate over whether value-added resellers earn their margin",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Distributor practitioners converge on one engine: the MSP buys Microsoft and third-party cloud through a marketplace like Pax8 or Ingram Micro, then earns its real margin on wrapped services, not on the licence. Pax8's co-founder cites IDC's $4.14 of services attached per $1 of Microsoft cloud, while the Pax8 profitability playbook demands at least 30% margin on security, RMM and non-Microsoft licensing and 60% on managed support. Street mechanics centre on reconciling the M365 tenant, billing engine and PSA, where one US client recovered $130,000 a year, plus per-client delta analysis from MSP CFO. Security bundles sold opt-out with a signed waiver push MDR adoption past 90%. Disagreement runs on whether VARs earn their slice: TC2 calls resale low margin and demands markup transparency, while a Tech Field Day panel splits on whether resellers are useless or time-saving brokers.",
+      "executive_summary": "Distributor practitioners converge on one engine: the MSP buys Microsoft and third-party cloud through a marketplace like Pax8 or Ingram Micro, then earns its real margin on wrapped services, not on the licence. Pax8's co-founder cites IDC's $4.14 of services attached per $1 of Microsoft cloud, while the Pax8 profitability playbook demands at least 30% margin on security, RMM and non-Microsoft licensing and 60% on managed support. Street mechanics centre on reconciling the M365 tenant, billing engine and PSA, where one US client recovered $130,000 a year, plus per-client delta analysis from MSP CFO. Security bundles sold opt-out with a signed waiver push MDR adoption past 90%. Disagreement runs on whether VARs earn their slice: TC2 calls resale low margin and demands markup transparency, while a Tech Field Day panel splits on whether resellers are useless or time-saving brokers. [Pax8 — KcmWalqZBzk @ 00:01:54]",
       "key_metrics": [
         {
           "label": "Services Attached Per $1 of Microsoft Cloud",
@@ -1804,7 +1816,7 @@
           "value": "$4.14 of services per $1 of Microsoft cloud sold",
           "confidence": "attributed_practitioner_claim",
           "context": "Pax8 co-founder citing IDC on what successful MSPs attach to every Microsoft cloud dollar they resell.",
-          "source": "Cloud Software Association ([phXe8eJoVeo @ 00:13:15])"
+          "source": "[Cloud Software Association — phXe8eJoVeo @ 00:13:15]"
         },
         {
           "label": "Margin Floor on Security, RMM and Non-Microsoft Licensing",
@@ -1812,7 +1824,7 @@
           "value": "At least 30% margin, not markup",
           "confidence": "attributed_practitioner_claim",
           "context": "Pax8 profitability playbook for MSPs; best-in-class firms also clear at least 60% margin on managed support services.",
-          "source": "Pax8 ([KcmWalqZBzk @ 00:01:54])"
+          "source": "[Pax8 — KcmWalqZBzk @ 00:01:54]"
         },
         {
           "label": "Annual Savings From Tenant, Billing and PSA Reconciliation",
@@ -1820,7 +1832,7 @@
           "value": "$130,000 per year for one US client",
           "confidence": "attributed_practitioner_claim",
           "context": "Pax8 demo team on closing gaps between the M365 tenant, the Xero billing engine and the PSA, gaps that run into tens of thousands.",
-          "source": "Tubblog - The Hub for MSPs ([NVSw5ZYgQzw @ 00:14:03])"
+          "source": "[Tubblog - The Hub for MSPs — NVSw5ZYgQzw @ 00:14:03]"
         },
         {
           "label": "Opt-Out MDR and SOC Campaign Adoption Rate",
@@ -1828,7 +1840,7 @@
           "value": "Over 90% opt-in adoption",
           "confidence": "attributed_practitioner_claim",
           "context": "Blackpoint Europe reporting adoption when customers must sign a waiver to decline MDR and SOC coverage.",
-          "source": "Magic Chats ([fM8cQVJ3oh8 @ 00:08:39])"
+          "source": "[Magic Chats — fM8cQVJ3oh8 @ 00:08:39]"
         }
       ],
       "sections": [
@@ -2447,7 +2459,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "9cf4cc7465df1fc8"
+      "revision": "11d7be5a883d8d4b"
     },
     {
       "id": "Q4",
@@ -2461,7 +2473,7 @@
       "subtitle": "VIP to VIP Marketplace changes, Admin Console and reseller console workflows, Extended VIP agreements, changing resellers, migrating VIP contracts to distributor portals, AppXite automation, weekly invoicing changes, downsizing and auto-renewal settings, and Adobe Teams vs Enterprise plan structures",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Adobe's VIP Marketplace is the forced successor to classic VIP, and every channel operator who spoke treats it as a migrate-or-exit event: Bechtle UK flagged commercial VIP end-of-life for January 2025, AppXite says partners will soon be unable to transact Adobe any other way, and TD SYNNEX Spain opened reselling without certification. The street mechanics are consistent: four price levels keyed to per-customer seat counts, auto-renewal on the anniversary date, a 14-day return window replacing VIP's 30 days, and licenses landing in the admin console within minutes instead of roughly 5 days. Operators split on the transfer itself, with TD SYNNEX running it partner-side without customer involvement while Bechtle requires the customer admin to enter the agreement number, and on how late renewal changes can be pushed: SoftwareOne says two days out, TD SYNNEX says one.",
+      "executive_summary": "Adobe's VIP Marketplace is the forced successor to classic VIP, and every channel operator who spoke treats it as a migrate-or-exit event: Bechtle UK flagged commercial VIP end-of-life for January 2025, AppXite says partners will soon be unable to transact Adobe any other way, and TD SYNNEX Spain opened reselling without certification. The street mechanics are consistent: four price levels keyed to per-customer seat counts, auto-renewal on the anniversary date, a 14-day return window replacing VIP's 30 days, and licenses landing in the admin console within minutes instead of roughly 5 days. Operators split on the transfer itself, with TD SYNNEX running it partner-side without customer involvement while Bechtle requires the customer admin to enter the agreement number, and on how late renewal changes can be pushed: SoftwareOne says two days out, TD SYNNEX says one. [Bechtle UK — v3ZCe1YINus @ 00:03:46]",
       "key_metrics": [
         {
           "label": "VIPMP Volume Level Ladder",
@@ -2469,7 +2481,7 @@
           "value": "Level 1 up to 9 units; price breaks at 10-49, 50-99 and 100+ units",
           "confidence": "attributed_practitioner_claim",
           "context": "David Villanueva described the four per-end-customer volume levels on Stream One, noting Levels 3 and 4 currently carry the same discount.",
-          "source": "TD SYNNEX Spain ([824bcq4wI-Q @ 00:09:09])"
+          "source": "[TD SYNNEX Spain — 824bcq4wI-Q @ 00:09:09]"
         },
         {
           "label": "New License Return Window",
@@ -2477,7 +2489,7 @@
           "value": "14 days (vs. 30 days, or up to 120 days with penalty, under VIP)",
           "confidence": "attributed_practitioner_claim",
           "context": "Villanueva said after the 15th day a VIPMP license cannot be returned, calling it stricter than classic VIP.",
-          "source": "TD SYNNEX Spain ([824bcq4wI-Q @ 00:17:35])"
+          "source": "[TD SYNNEX Spain — 824bcq4wI-Q @ 00:17:35]"
         },
         {
           "label": "Order-to-Console Provisioning Time",
@@ -2485,7 +2497,7 @@
           "value": "About 5 days under VIP vs. minutes under VIPM",
           "confidence": "attributed_practitioner_claim",
           "context": "Bechtle UK said licenses now land in the admin console within minutes of ordering, removing the need for a license buffer.",
-          "source": "Bechtle UK ([v3ZCe1YINus @ 00:11:55])"
+          "source": "[Bechtle UK — v3ZCe1YINus @ 00:11:55]"
         },
         {
           "label": "Buying Cycle Steps",
@@ -2493,7 +2505,7 @@
           "value": "Approximately 8 steps under VIP reduced to 4 under VIPM",
           "confidence": "attributed_practitioner_claim",
           "context": "Zoe Roby counted the steps from quote request through invoicing under each program.",
-          "source": "Bechtle UK ([v3ZCe1YINus @ 00:04:18])"
+          "source": "[Bechtle UK — v3ZCe1YINus @ 00:04:18]"
         }
       ],
       "sections": [
@@ -3098,7 +3110,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "acac6865b6b3d0b3"
+      "revision": "a761d7dcbb707d9f"
     },
     {
       "id": "Q5",
@@ -3112,7 +3124,7 @@
       "subtitle": "Adobe's revenue and pricing upheaval, free-tier and retention offers, plan-picking and student/promotional discounts, Google Partner Advantage reseller enrollment, reasons to resell Workspace, reseller vs direct trade-offs, volume and split-billing licensing, Marketplace channel private offers, verifying legitimate resellers, and whether switching from M365 actually saves money",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Adobe and Google Workspace operators agree that list price is a negotiable anchor. Tech Meets East documents Creative Cloud Pro at $69.99 a month, a $150 million settlement, and Adobe deferring half a billion dollars of planned price increases while pushing free tiers, but only for consumer, prosumer and small business buyers; enterprise renewals absorb 8 to 12 percent hikes. Daniel Studios maps the stack: 50 percent off three months, regional offers like 13-euro Photoshop, and student cuts of 71 to 78 percent verified by school email. On Workspace, itGenius buys wholesale, sells retail, shares off-book discounts above 50 to 100 seats and unlocks split billing from 20 users, while InboxKit warns that sub-$2 seats often ride nonprofit, education or legacy panels Google is suspending. Rook shows a cheaper switch can cost $2,800 more in year one.",
+      "executive_summary": "Adobe and Google Workspace operators agree that list price is a negotiable anchor. Tech Meets East documents Creative Cloud Pro at $69.99 a month, a $150 million settlement, and Adobe deferring half a billion dollars of planned price increases while pushing free tiers, but only for consumer, prosumer and small business buyers; enterprise renewals absorb 8 to 12 percent hikes. Daniel Studios maps the stack: 50 percent off three months, regional offers like 13-euro Photoshop, and student cuts of 71 to 78 percent verified by school email. On Workspace, itGenius buys wholesale, sells retail, shares off-book discounts above 50 to 100 seats and unlocks split billing from 20 users, while InboxKit warns that sub-$2 seats often ride nonprofit, education or legacy panels Google is suspending. Rook shows a cheaper switch can cost $2,800 more in year one. [Tech Meets East — ZnXsR4iADwM @ 00:17:28]",
       "key_metrics": [
         {
           "label": "Adobe Creative Cloud Pro list price",
@@ -3120,7 +3132,7 @@
           "value": "$69.99 per month after the introductory deal, about $840 per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Full Creative Cloud Pro price once intro pricing runs out; Illustrator or Premiere alone at $22.99 annual or $34.49 month-to-month",
-          "source": "Tech Meets East ([xCgcup4z6CI @ 00:02:28])"
+          "source": "[Tech Meets East — xCgcup4z6CI @ 00:02:28]"
         },
         {
           "label": "Adobe student first-year discount peak",
@@ -3128,7 +3140,7 @@
           "value": "77% off the first year of Creative Cloud (Black Friday student sale)",
           "confidence": "attributed_practitioner_claim",
           "context": "Versus the usual roughly 70% student cut; in Europe the 20 euro student price dropped to around 16 euros a month including VAT",
-          "source": "Daniel Studios ([lyQ4gisVObM @ 00:00:12])"
+          "source": "[Daniel Studios — lyQ4gisVObM @ 00:00:12]"
         },
         {
           "label": "Workspace split-billing eligibility floor",
@@ -3136,7 +3148,7 @@
           "value": "20 user accounts (previously more than 100)",
           "confidence": "attributed_practitioner_claim",
           "context": "itGenius reports it can now apply to Google for split licensing on accounts as small as 20 users, mixing premium and light licenses",
-          "source": "itGenius 🤓 Biz Tech Experts ([aAQpTV4Ybnk @ 00:02:25])"
+          "source": "itGenius 🤓 [Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25]"
         },
         {
           "label": "Grey-market nonprofit panel seat price",
@@ -3144,7 +3156,7 @@
           "value": "Under $2 per seat, resold from $0-cost panels holding 500-plus seats",
           "confidence": "attributed_practitioner_claim",
           "context": "InboxKit describes vendors procuring nonprofit Workspace panels at as low as $0 and reselling seats to cold emailers with free seat switching",
-          "source": "InboxKit ([0Vk8NzIt_RM @ 00:00:29])"
+          "source": "[InboxKit — 0Vk8NzIt_RM @ 00:00:29]"
         }
       ],
       "sections": [
@@ -3747,7 +3759,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "263003767122794d"
+      "revision": "59a4dfe61f8bf6cc"
     },
     {
       "id": "Q6",
@@ -3761,7 +3773,7 @@
       "subtitle": "RingCentral IGNITE and Zoom channel programs, agentic AI in contact centers, the Gartner UCaaS Magic Quadrant, Zoom Phone demos, pricing, onboarding, and compliance, CRM integrations for resellers, AI copilots across Microsoft, Zoom, and Webex, and Zoom Phone vs RingCentral comparisons",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners selling UCaaS and CCaaS through the partner channel converge on one play: the broker or advisor owns the deal, the vendor pays the fee, and the customer pays nothing for representation. AeroCom's Mike Smith prices Zoom Phone Unlimited below $10 against a $15 list and Metered near $5 against $10, while Telarus partners chase a 15x SPIFF on RingCX and RingCentral's Channel Harmony limits conflict. Zoom executives size the channel TAM above $200B and push dedicated practices, AI voicebots, and bundled security. Contact center features are sliding into the base UCaaS license, opening $20-$25 add-on upsells. Disagreements are sharp: Brian Nichols attacks RingCentral's Trustpilot and BBB record, analysts call Zoom Contact Center a 1.0 product, and full contact center pricing is quoted anywhere from $69 to $149 per agent.",
+      "executive_summary": "Practitioners selling UCaaS and CCaaS through the partner channel converge on one play: the broker or advisor owns the deal, the vendor pays the fee, and the customer pays nothing for representation. AeroCom's Mike Smith prices Zoom Phone Unlimited below $10 against a $15 list and Metered near $5 against $10, while Telarus partners chase a 15x SPIFF on RingCX and RingCentral's Channel Harmony limits conflict. Zoom executives size the channel TAM above $200B and push dedicated practices, AI voicebots, and bundled security. Contact center features are sliding into the base UCaaS license, opening $20-$25 add-on upsells. Disagreements are sharp: Brian Nichols attacks RingCentral's Trustpilot and BBB record, analysts call Zoom Contact Center a 1.0 product, and full contact center pricing is quoted anywhere from $69 to $149 per agent. [AeroCom Inc — H1SvYMYWK1o @ 00:01:52]",
       "key_metrics": [
         {
           "label": "Zoom Phone Unlimited street price",
@@ -3769,7 +3781,7 @@
           "value": "Below $10/user/month (sometimes $8-$9) against a $15 list price",
           "confidence": "attributed_practitioner_claim",
           "context": "Mike Smith of AeroCom reports what brokered clients pay for the most popular Zoom Phone tier versus list.",
-          "source": "AeroCom Inc ([viRtp8k9GAo @ 00:03:12])"
+          "source": "[AeroCom Inc — viRtp8k9GAo @ 00:03:12]"
         },
         {
           "label": "RingCX partner SPIFF",
@@ -3777,7 +3789,7 @@
           "value": "15x SPIFF plus increased residuals through year-end",
           "confidence": "attributed_practitioner_claim",
           "context": "Brandon Thomas of RingCentral describes the RingCX partner incentive as a \"crazy amount of money\" on the Telarus channel.",
-          "source": "Telarus ([8ge4I4KL5kQ @ 00:10:59])"
+          "source": "[Telarus — 8ge4I4KL5kQ @ 00:10:59]"
         },
         {
           "label": "Zoom channel total addressable market",
@@ -3785,7 +3797,7 @@
           "value": "$200B+ by end of decade",
           "confidence": "attributed_practitioner_claim",
           "context": "Zoom Head of Global Channel Mark Jenkins sizes the partner opportunity and urges partners to build a dedicated Zoom practice.",
-          "source": "UC Today News ([dqTXnYdAKdQ @ 00:10:09])"
+          "source": "[UC Today News — dqTXnYdAKdQ @ 00:10:09]"
         },
         {
           "label": "Customer Engagement Pack vs full contact center",
@@ -3793,7 +3805,7 @@
           "value": "$20/supervisor/month vs $100+/agent/month",
           "confidence": "attributed_practitioner_claim",
           "context": "AeroCom demo positions the queue-analytics add-on as a cheap alternative to full contact center licensing.",
-          "source": "AeroCom Inc ([auYElw4sYi8 @ 00:13:34])"
+          "source": "[AeroCom Inc — auYElw4sYi8 @ 00:13:34]"
         }
       ],
       "sections": [
@@ -4428,7 +4440,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "82b638626ef99d5d"
+      "revision": "d51a65a396f863ef"
     },
     {
       "id": "Q7",
@@ -4442,7 +4454,7 @@
       "subtitle": "GPO definitions and revenue models (admin fees), healthcare and PBM GPOs, GPO contracts and value analysis, the limits for small med-device suppliers, member lock-in and involvement, evaluating savings against solo negotiation, and OMNIA Partners cooperative purchasing for public agencies and universities",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators across healthcare, private-sector, and public-sector GPOs agree on one engine: pool member volume, negotiate tiered pricing nobody could win alone, and get paid by suppliers. Una pitches free membership funded by a small slice of the supplier admin fee, with food savings averaging 18 to 22 percent; Educationleaves cites 20 to 25 percent average savings. Eric Bricker pegs the supplier-paid admin fee at 1.5 to 3 percent of sales and calls it a commission, while Mark Copeland calls the 3 percent the vig. Angelique Beslic breaks down the contract levers: binding letters of commitment at 70 to 90 percent compliance, flexible letters of participation, clinically documented carve-outs, and a 10 to 20 percent sandbox. The split: Una and OMNIA sell second-generation value, while PBM Insider, Beslic, and Copeland warn the fee stream makes the middleman the real winner.",
+      "executive_summary": "Operators across healthcare, private-sector, and public-sector GPOs agree on one engine: pool member volume, negotiate tiered pricing nobody could win alone, and get paid by suppliers. Una pitches free membership funded by a small slice of the supplier admin fee, with food savings averaging 18 to 22 percent; Educationleaves cites 20 to 25 percent average savings. Eric Bricker pegs the supplier-paid admin fee at 1.5 to 3 percent of sales and calls it a commission, while Mark Copeland calls the 3 percent the vig. Angelique Beslic breaks down the contract levers: binding letters of commitment at 70 to 90 percent compliance, flexible letters of participation, clinically documented carve-outs, and a 10 to 20 percent sandbox. The split: Una and OMNIA sell second-generation value, while PBM Insider, Beslic, and Copeland warn the fee stream makes the middleman the real winner. [Una — wRrnU1fw7P0 @ 00:00:47]",
       "key_metrics": [
         {
           "label": "Supplier-paid GPO administrative fee",
@@ -4450,7 +4462,7 @@
           "value": "About 1.5 to 3 percent of manufacturer sales to member hospitals",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Bricker describes the fee manufacturers pay hospital GPOs as a percent of what they sell, noting it sounds like a commission built to incentivize sales.",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([N0B0bUjLrUE @ 00:01:05])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — N0B0bUjLrUE @ 00:01:05]"
         },
         {
           "label": "Average food-category savings through Una",
@@ -4458,7 +4470,7 @@
           "value": "18 to 22 percent",
           "confidence": "attributed_practitioner_claim",
           "context": "Una's food category lead reports average double-digit savings plus long-term price protection, with member-specific numbers set on the onboarding call.",
-          "source": "Una ([vXeviFgIR1I @ 00:00:24])"
+          "source": "[Una — vXeviFgIR1I @ 00:00:24]"
         },
         {
           "label": "PBM-affiliated GPO fees collected in 2022",
@@ -4466,7 +4478,7 @@
           "value": "$7.6 billion",
           "confidence": "attributed_practitioner_claim",
           "context": "Jim Lodge reports GPOs set up by PBM parent companies pocketed this in fees while most rebates were being returned to plan sponsors.",
-          "source": "PBM Insider ([uyVsmq0w3FM @ 00:01:24])"
+          "source": "[PBM Insider — uyVsmq0w3FM @ 00:01:24]"
         },
         {
           "label": "Typical GPO commitment compliance band",
@@ -4474,7 +4486,7 @@
           "value": "80 to 90 percent compliance, leaving 10 to 20 percent wiggle room",
           "confidence": "attributed_practitioner_claim",
           "context": "Angelique Beslic explains most commitment contracts demand this compliance level, with the uncommitted remainder usable as an innovation sandbox.",
-          "source": "Healthcare Supply Chain Hub: Angelique W. Beslic ([K2Slgt-y1wo @ 00:03:39])"
+          "source": "[Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:03:39]"
         }
       ],
       "sections": [
@@ -5077,7 +5089,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "929d3005e9a1178c"
+      "revision": "c845624228c0a3fb"
     },
     {
       "id": "Q8",
@@ -5091,7 +5103,7 @@
       "subtitle": "Contingency-fee expense consulting, consulting cost-cutting frameworks, telecom bill audits with credits, refunds, and forward savings, the role of a TEM specialist, mobile fleet TEM, UCaaS expense management for Zoom, Sage expense automation, and OMNIA spend visibility and private-equity group purchasing",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Contingency cost-reduction shops and telecom expense management (TEM) auditors converge on one pitch: nobody pays until savings land, vendors usually stay in place, and the money hides in auto-paid invoices nobody reads. Auditel pulled an $8,100 back-billing refund off a single $1,200-a-month account and a $165,000 credit on a go-behind audit; brightfin recouped roughly $56,000 from a switch left live in a closed office. Street mechanics run on a 12-month general ledger, rate benchmarking that cut some contract rates by more than 50%, disconnecting zero-usage lines, and policing carrier orders until they bill correctly. Calero MDSL extends the playbook to Zoom and Teams license reclamation. Practitioners split on outsourcing versus internal audits (15-40% versus 3-5% reductions), on fee models from contingency share to retainer and hourly, and on whether to swap suppliers or squeeze incumbents.",
+      "executive_summary": "Contingency cost-reduction shops and telecom expense management (TEM) auditors converge on one pitch: nobody pays until savings land, vendors usually stay in place, and the money hides in auto-paid invoices nobody reads. Auditel pulled an $8,100 back-billing refund off a single $1,200-a-month account and a $165,000 credit on a go-behind audit; brightfin recouped roughly $56,000 from a switch left live in a closed office. Street mechanics run on a 12-month general ledger, rate benchmarking that cut some contract rates by more than 50%, disconnecting zero-usage lines, and policing carrier orders until they bill correctly. Calero MDSL extends the playbook to Zoom and Teams license reclamation. Practitioners split on outsourcing versus internal audits (15-40% versus 3-5% reductions), on fee models from contingency share to retainer and hourly, and on whether to swap suppliers or squeeze incumbents. [Auditel, Inc. Telecom Expense Management — F00NVfaC6Tk @ 00:01:18]",
       "key_metrics": [
         {
           "label": "Single-Account Forward Savings",
@@ -5099,7 +5111,7 @@
           "value": "$68,000/month bill cut to just under $36,000/month (a little under $33,000/month saved)",
           "confidence": "attributed_practitioner_claim",
           "context": "Auditel disconnected months-dead lines, benchmarked renewal rates, and cancelled services at closed satellite offices on one multi-circuit account.",
-          "source": "Auditel, Inc. Telecom Expense Management ([F00NVfaC6Tk @ 00:02:21])"
+          "source": "[Auditel, Inc. Telecom Expense Management — F00NVfaC6Tk @ 00:02:21]"
         },
         {
           "label": "Outsourced vs Internal Audit Reduction",
@@ -5107,7 +5119,7 @@
           "value": "15% to 40% outsourced versus 3% to 5% internal",
           "confidence": "attributed_practitioner_claim",
           "context": "Singlesource Telecom compared typical cost reductions from internally run telecom audits against outsourced auditing.",
-          "source": "singlesourcetelecom ([GcLqzAGpP2s @ 00:02:19])"
+          "source": "[singlesourcetelecom — GcLqzAGpP2s @ 00:02:19]"
         },
         {
           "label": "Go-Behind Audit Credit",
@@ -5115,7 +5127,7 @@
           "value": "$165,000 credit on a single account",
           "confidence": "attributed_practitioner_claim",
           "context": "Auditel re-audited a client that had already been audited twice by other firms and found multiple data-account billing errors.",
-          "source": "Auditel, Inc. Telecom Expense Management ([YAHf-FXxBCM @ 00:01:35])"
+          "source": "[Auditel, Inc. Telecom Expense Management — YAHf-FXxBCM @ 00:01:35]"
         },
         {
           "label": "Contingency Client Average Savings",
@@ -5123,7 +5135,7 @@
           "value": "In excess of 20% per year, savings found for 100% of clients",
           "confidence": "attributed_practitioner_claim",
           "context": "Expense Consulting's shared-savings model with no upfront cost; most clients start saving within weeks.",
-          "source": "Expense Consulting ([o2wyRpIYL0w @ 00:01:34])"
+          "source": "[Expense Consulting — o2wyRpIYL0w @ 00:01:34]"
         }
       ],
       "sections": [
@@ -5728,7 +5740,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "ec8a833e4468ef86"
+      "revision": "e3964e646baa3c9d"
     },
     {
       "id": "Q9",
@@ -5742,7 +5754,7 @@
       "subtitle": "Vendor-count license audits, Airtable audit automation, Zylo, Flexera, and CloudEagle SaaS management, shadow IT discovery and cyber-risk assessment, recurring SaaS review cycles, third-party vendor risk audits, hidden SaaS waste, shelfware, ServiceNow SAM contract tracking, and identity-based license rightsizing",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree that leadership underestimates its SaaS estate by two to four times, that shadow IT makes up 15 to 30% of real spend, and that roughly a third of spend is waste, with Zylo measuring 44% of licenses idle in any 30-day window. The street build order is money first (12 months of ERP, invoice and Concur data), identity second (SSO, Entra ID, Okta, HRIS), then cost per active user and a three-band triage that cancels sub-20% tools, right-sizes the middle 90 days before renewal and negotiates the rest. Reclaim runs on Airtable forms, YouAttest manager campaigns, Flexera E5-to-E1 downgrades and help desk ticket mining that saved a MetrixData 360 client over $250K a year. The split: platform vendors sell automation, while Mike Austin insists tools do not equal transformation and Adobe-style assignment history can bite back.",
+      "executive_summary": "Practitioners agree that leadership underestimates its SaaS estate by two to four times, that shadow IT makes up 15 to 30% of real spend, and that roughly a third of spend is waste, with Zylo measuring 44% of licenses idle in any 30-day window. The street build order is money first (12 months of ERP, invoice and Concur data), identity second (SSO, Entra ID, Okta, HRIS), then cost per active user and a three-band triage that cancels sub-20% tools, right-sizes the middle 90 days before renewal and negotiates the rest. Reclaim runs on Airtable forms, YouAttest manager campaigns, Flexera E5-to-E1 downgrades and help desk ticket mining that saved a MetrixData 360 client over $250K a year. The split: platform vendors sell automation, while Mike Austin insists tools do not equal transformation and Adobe-style assignment history can bite back. [CloudEagle — M0ICfl_2HyY @ 00:03:15]",
       "key_metrics": [
         {
           "label": "Vendor Count Underestimate",
@@ -5750,7 +5762,7 @@
           "value": "2-4x the 40-70 vendors leaders estimate",
           "confidence": "attributed_practitioner_claim",
           "context": "Leaders guess 40 to 70 SaaS vendors; a proper audit finds two to four times more, driven by shadow IT, departmental buys and free trials auto-renewing on a credit card.",
-          "source": "SaaS Procurement Insider ([udHdwtjP7yM @ 00:00:00])"
+          "source": "[SaaS Procurement Insider — udHdwtjP7yM @ 00:00:00]"
         },
         {
           "label": "Licenses Wasted per 30-Day Period",
@@ -5758,7 +5770,7 @@
           "value": "44%",
           "confidence": "attributed_practitioner_claim",
           "context": "Zylo SaaS Management Index figure presented with SAP Concur, alongside average annual software spend of about $50M and 37% of apps bought by employees and expensed.",
-          "source": "SAP Concur ([ARjBgExQ3oQ @ 00:09:33])"
+          "source": "[SAP Concur — ARjBgExQ3oQ @ 00:09:33]"
         },
         {
           "label": "Shadow IT Share of Actual Spend",
@@ -5766,7 +5778,7 @@
           "value": "15-30%",
           "confidence": "attributed_practitioner_claim",
           "context": "Shadow IT detected by SaaS management platforms monitoring Azure AD and Google Workspace logins plus browser extensions; first-90-day savings cover platform cost many times over.",
-          "source": "SaaS Procurement Insider ([udHdwtjP7yM @ 00:03:10])"
+          "source": "[SaaS Procurement Insider — udHdwtjP7yM @ 00:03:10]"
         },
         {
           "label": "Help Desk Ticket Reclaim Savings",
@@ -5774,7 +5786,7 @@
           "value": "Over $250K per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Mind-mapping software bought 150 times in 60 days inside an estate of 1,500 licenses with 750 unused for over six months; fixed with a volume agreement, 90-day reclaim and shared pool.",
-          "source": "MetrixData 360 ([lB5ThkY4hMA @ 00:26:16])"
+          "source": "[MetrixData 360 — lB5ThkY4hMA @ 00:26:16]"
         }
       ],
       "sections": [
@@ -6389,7 +6401,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "306b7f620c97deb4"
+      "revision": "1032c67598060d32"
     },
     {
       "id": "Q10",
@@ -6403,7 +6415,7 @@
       "subtitle": "Six-step software negotiation, key contract terms and attorney-flagged gotchas, renewal traps, price caps multiplied by term length, auto-renewal review, unused-seat renewal strategy, HubSpot downgrade windows, Salesforce renewal tips, Microsoft EA true-up flexibility, Oracle market-rate benchmarking, and the most underrated negotiation tactic",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Buy-side SaaS operators converge on one rule: renewals are won before the vendor's clock runs out. Tropic starts 60 to 90 days ahead, Marcus Harris sets a 60-day floor, and The Negotiator Guru plans Salesforce six months out with the real negotiation landing three months prior. The usage baseline is the weapon: 8 out of 10 Negotiator Guru clients are over-licensed, and fynk's case shows 40 seats renewed at €19,200 with only 12 actual users. Street mechanics include flat renewal quotes, scenario pricing, low anchors, 3 to 5% uplift caps, 40% benchmark discounts on Oracle ERP cloud, and Microsoft seat-reduction rights traded for new spend. The fights are in the fine print: UpperEdge exposes caps multiplied by term length, Harris dissects volume, spend, and term conditions on caps, and Zylo argues value concessions beat beating vendors up on price.",
+      "executive_summary": "Buy-side SaaS operators converge on one rule: renewals are won before the vendor's clock runs out. Tropic starts 60 to 90 days ahead, Marcus Harris sets a 60-day floor, and The Negotiator Guru plans Salesforce six months out with the real negotiation landing three months prior. The usage baseline is the weapon: 8 out of 10 Negotiator Guru clients are over-licensed, and fynk's case shows 40 seats renewed at €19,200 with only 12 actual users. Street mechanics include flat renewal quotes, scenario pricing, low anchors, 3 to 5% uplift caps, 40% benchmark discounts on Oracle ERP cloud, and Microsoft seat-reduction rights traded for new spend. The fights are in the fine print: UpperEdge exposes caps multiplied by term length, Harris dissects volume, spend, and term conditions on caps, and Zylo argues value concessions beat beating vendors up on price. [Tropic — veu6EUBTdBE @ 00:04:24]",
       "key_metrics": [
         {
           "label": "Renewal Kickoff Window",
@@ -6411,7 +6423,7 @@
           "value": "60 to 90 days before the renewal date",
           "confidence": "attributed_practitioner_claim",
           "context": "Courtney Mahar's step one: enough runway for multiple negotiation rounds, approvals, and using rep commitment dates as leverage.",
-          "source": "Tropic ([veu6EUBTdBE @ 00:00:49])"
+          "source": "[Tropic — veu6EUBTdBE @ 00:00:49]"
         },
         {
           "label": "Target Renewal Price Cap",
@@ -6419,7 +6431,7 @@
           "value": "3 to 5% cap versus vendor language allowing 5 up to 25% increases",
           "confidence": "attributed_practitioner_claim",
           "context": "Annie McGovern reports supplier terms permitting 5 to 25% renewal increases and recommends negotiating a 3 to 5% cap for pricing predictability.",
-          "source": "Tropic ([FESALIJcxS0 @ 00:02:00])"
+          "source": "[Tropic — FESALIJcxS0 @ 00:02:00]"
         },
         {
           "label": "Over-Licensed Customer Rate",
@@ -6427,7 +6439,7 @@
           "value": "8 out of 10 customers",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of The Negotiator Guru's Salesforce clients paying for licenses with greater capability than they need, surfaced through its right-sizing process.",
-          "source": "The Negotiator Guru ([dOTg4A37x5g @ 00:00:38])"
+          "source": "[The Negotiator Guru — dOTg4A37x5g @ 00:00:38]"
         },
         {
           "label": "Automatic Renewal Share",
@@ -6435,7 +6447,7 @@
           "value": "Roughly 70% of SaaS contracts",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of SaaS contracts that renew automatically if nobody acts, which is why fynk works backward from the notice deadline rather than the renewal date.",
-          "source": "fynk ([QLqtDhk3PoI @ 00:03:07])"
+          "source": "[fynk — QLqtDhk3PoI @ 00:03:07]"
         }
       ],
       "sections": [
@@ -7056,7 +7068,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "35c61b65f9c749ec"
+      "revision": "66b01fe66268ad5f"
     },
     {
       "id": "Q11",
@@ -7070,7 +7082,7 @@
       "subtitle": "Cold-calling masterclasses and scripts, negotiating with procurement without discounting, SaaS negotiation and sales tips, SDR/AE quota and OTE benchmarks, compensation plan design, hitting quota monthly, rep career levels, Salesforce offer negotiation, automated renewal deals in HubSpot and DocuSign, and RingCentral/AgencyZoom call-note automation",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on a numbers-first playbook for selling SaaS. Cold calling runs on volume and structure: 40 calls an hour, 200 a week for two meetings, a permission opener that wins the first 60-90 seconds, and selling the meeting rather than the product. Against procurement, Caliber's operators keep price as the final issue, bring the champion into the room, and turned a $200k budget into a signed $385k Gong deal with a $3.2M ARR business case. Quota math anchors on OTE multiples, from SaasRise's 5x to QuotaPath's 5.6-6.1x, with GrowthSpree benchmarks for SDR and AE loads. CRM automation handles renewals and call notes through HubSpot, Docusign, Zapier, and RingCentral. Disagreements surface on whether pain must exist before pitching, whether self-sourced pipeline earns accelerators, and when to offer payment terms.",
+      "executive_summary": "Practitioners converge on a numbers-first playbook for selling SaaS. Cold calling runs on volume and structure: 40 calls an hour, 200 a week for two meetings, a permission opener that wins the first 60-90 seconds, and selling the meeting rather than the product. Against procurement, Caliber's operators keep price as the final issue, bring the champion into the room, and turned a $200k budget into a signed $385k Gong deal with a $3.2M ARR business case. Quota math anchors on OTE multiples, from SaasRise's 5x to QuotaPath's 5.6-6.1x, with GrowthSpree benchmarks for SDR and AE loads. CRM automation handles renewals and call notes through HubSpot, Docusign, Zapier, and RingCentral. Disagreements surface on whether pain must exist before pitching, whether self-sourced pipeline earns accelerators, and when to offer payment terms. [Dylan Rich — D_gkFglCscs @ 00:02:54]",
       "key_metrics": [
         {
           "label": "Cold Call Volume to Meetings",
@@ -7078,7 +7090,7 @@
           "value": "40 calls/hour; 200 calls/week at one hour/day yields at least 2 meetings/week",
           "confidence": "attributed_practitioner_claim",
           "context": "Sell Better panel baseline for how much daily dialing produces a steady weekly meeting count.",
-          "source": "Sell Better ([aW8jAYnvqyI @ 00:00:13])"
+          "source": "[Sell Better — aW8jAYnvqyI @ 00:00:13]"
         },
         {
           "label": "Procurement Business Case Return",
@@ -7086,7 +7098,7 @@
           "value": "$3.2M ARR return against $385k spend (80 new AEs x $40k ARR for a one-month-faster ramp)",
           "confidence": "attributed_practitioner_claim",
           "context": "Gong deal in Q4 2021 where procurement held a $200k budget; signed six hours later without discounting.",
-          "source": "Caliber (Formerly pclub.io) ([lmaQjDuWaSY @ 00:03:57])"
+          "source": "Caliber (Formerly pclub.io) ([Practitioner — lmaQjDuWaSY @ 00:03:57])"
         },
         {
           "label": "Quota-to-OTE Multiple",
@@ -7094,7 +7106,7 @@
           "value": "Quota = 5x OTE; $200K median OTE rep should bring in about $1M; Bridge median 4.6x, up from 4.2x",
           "confidence": "attributed_practitioner_claim",
           "context": "Bridge Group data on 158 companies with 48% of reps at quota, down from about 51%.",
-          "source": "SaasRise ([3enRkyZlcQk @ 00:00:36])"
+          "source": "[SaasRise — 3enRkyZlcQk @ 00:00:36]"
         },
         {
           "label": "Cold Call Success Rate",
@@ -7102,7 +7114,7 @@
           "value": "1.48% average success rate; top reps 30%+",
           "confidence": "attributed_practitioner_claim",
           "context": "Gong benchmark cited to open the cold calling course, alongside a 55/45 talk ratio.",
-          "source": "Sell Better ([m2z1tgfv8Kc @ 00:00:03])"
+          "source": "[Sell Better — m2z1tgfv8Kc @ 00:00:03]"
         }
       ],
       "sections": [
@@ -7721,7 +7733,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "c2791be1ecd2f6fa"
+      "revision": "abb6519ea418d4af"
     },
     {
       "id": "Q12",
@@ -7735,7 +7747,7 @@
       "subtitle": "Pricing structure and packaging, pricing-metric viability, common SaaS pricing models, B2B pricing strategies and validation, good-pricing signals, hybrid seat/usage pricing in the AI era, Atlassian Rovo credits, Zendesk/HubSpot token pricing, enterprise pushback on AI pricing, benchmarking, automated renewal price uplifts, and subscription billing",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the seat is no longer the whole price; it survives as a base fee wrapped in credits, metered overage, and contractual uplifts. Hybrid models are gaining share, with one Growth Unhinged cut showing hybrid rising from 27% to 41% and posting 105% net revenue retention, while AI drags classical 85% to 95% gross margins toward roughly 50%. The heaviest users drive losses: a P90 user can cost five times a P50 user, and unlimited AI let about 5% of heavy users bleed an image-generation company. Street mechanics include fixed or maximum renewal uplifts enforced in quoting software, 3% to 7% escalators that open at seven, 60% gross margin targets at P50, 90-day repricing, and price-last validation decks. Disagreement centers on repricing cadence, whether outcome pricing works, and whether hybrids simply revive shelfware risk.",
+      "executive_summary": "Practitioners agree the seat is no longer the whole price; it survives as a base fee wrapped in credits, metered overage, and contractual uplifts. Hybrid models are gaining share, with one Growth Unhinged cut showing hybrid rising from 27% to 41% and posting 105% net revenue retention, while AI drags classical 85% to 95% gross margins toward roughly 50%. The heaviest users drive losses: a P90 user can cost five times a P50 user, and unlimited AI let about 5% of heavy users bleed an image-generation company. Street mechanics include fixed or maximum renewal uplifts enforced in quoting software, 3% to 7% escalators that open at seven, 60% gross margin targets at P50, 90-day repricing, and price-last validation decks. Disagreement centers on repricing cadence, whether outcome pricing works, and whether hybrids simply revive shelfware risk. [The Innovation Attorney — ubYfOw6FSPA @ 00:10:16]",
       "key_metrics": [
         {
           "label": "Hybrid pricing net revenue retention",
@@ -7743,7 +7755,7 @@
           "value": "105% (vs 102% subscription, 100% outcome, 99% consumption)",
           "confidence": "attributed_practitioner_claim",
           "context": "Net revenue retention compared across pricing models; hybrid leads, pure consumption trails",
-          "source": "The Innovation Attorney ([ubYfOw6FSPA @ 00:09:42])"
+          "source": "[The Innovation Attorney — ubYfOw6FSPA @ 00:09:42]"
         },
         {
           "label": "AI-era gross margin compression",
@@ -7751,7 +7763,7 @@
           "value": "85% to 95% classical SaaS gross margin falls to about 50% with AI",
           "confidence": "attributed_practitioner_claim",
           "context": "Variable inference cost erodes the near-zero marginal cost that classical SaaS margins were built on",
-          "source": "Champion Leadership ([jOL79tUtq3o @ 00:06:14])"
+          "source": "[Champion Leadership — jOL79tUtq3o @ 00:06:14]"
         },
         {
           "label": "Post-2020 startups on usage or outcome pricing",
@@ -7759,7 +7771,7 @@
           "value": "56%",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of companies founded after 2020 using usage or outcome pricing, from 160 coded startups",
-          "source": "Andrew Garberson ([l1Q6q8yDjTQ @ 00:01:21])"
+          "source": "[Andrew Garberson — l1Q6q8yDjTQ @ 00:01:21]"
         },
         {
           "label": "Contract price escalator range",
@@ -7767,7 +7779,7 @@
           "value": "3% to 7% per year (Salesforce runs 7%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Annual uplift founders are told to bake into contracts; uplift outweighs churn by a multiple",
-          "source": "Champion Leadership ([jOL79tUtq3o @ 00:29:27])"
+          "source": "[Champion Leadership — jOL79tUtq3o @ 00:29:27]"
         }
       ],
       "sections": [
@@ -8388,11 +8400,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "e31358875d5e5e30"
+      "revision": "7f8cfb7b7fb169c7"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 71925,
+  "total_word_count": 72004,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol037_saas_discount_and_gpo_arbitrage_corpus.json.",
-  "updated_at": "2026-11-24T23:07:52Z"
+  "updated_at": "2026-11-25T14:41:04Z"
 }

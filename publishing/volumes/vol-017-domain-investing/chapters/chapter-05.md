@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokers and SEO operators agree that generic exact-match and one-word .coms are scarce assets whose power now comes from consumer trust and click share more than algorithm favoritism. Andrew Rosener values them from exact-match AdWords volume above 1,000 monthly searches, CPC and an 85% top-organic capture rate, then pitches buyers on lost revenue and bridges budget gaps with option-plus-lease deals carrying $25-50K deposits on $500K names. Michael Gargiulo paid $1M for vpn.com after four years and claims his dollar of spend equals a rival's ten. SEO operators run cheap satellite EMDs capped near $400 and still insist content, links and reviews do the ranking. Disagreement is sharp: PPC Better says EMDs have had no SEO benefit since 2012, while Rosener predicts a rebound and Quaid calls the advantage massive.
+Brokers and SEO operators agree that generic exact-match and one-word .coms are scarce assets whose power now comes from consumer trust and click share more than algorithm favoritism. Andrew Rosener values them from exact-match AdWords volume above 1,000 monthly searches, CPC and an 85% top-organic capture rate, then pitches buyers on lost revenue and bridges budget gaps with option-plus-lease deals carrying $25-50K deposits on $500K names. Michael Gargiulo paid $1M for vpn.com after four years and claims his dollar of spend equals a rival's ten. SEO operators run cheap satellite EMDs capped near $400 and still insist content, links and reviews do the ranking. Disagreement is sharp: PPC Better says EMDs have had no SEO benefit since 2012, while Rosener predicts a rebound and Quaid calls the advantage massive. [Edward Sturm — MvbVisdUAZ0 @ 00:25:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Exact-Match Search Volume Floor | More than 1,000 exact-match searches per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | domainsherpa ([HfWOYwPZ1HU @ 00:11:38]) |
-| Top Organic Click Capture | 75-90% of clicks, roughly 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | domainsherpa ([HfWOYwPZ1HU @ 00:13:01]) |
-| EMD Spend Leverage | $1 of EMD spend equals $10 for a non-exact-match brand | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | domainsherpa ([J6_UP-VNOco @ 00:14:45]) |
-| Purchase Option Deposit | $25-50K on a $500K domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MarkUpgrade ([8mDbRg8x4DA @ 00:33:51]) |
+| Exact-Match Search Volume Floor | More than 1,000 exact-match searches per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [domainsherpa — HfWOYwPZ1HU @ 00:11:38] |
+| Top Organic Click Capture | 75-90% of clicks, roughly 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [domainsherpa — HfWOYwPZ1HU @ 00:13:01] |
+| EMD Spend Leverage | $1 of EMD spend equals $10 for a non-exact-match brand | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [domainsherpa — J6_UP-VNOco @ 00:14:45] |
+| Purchase Option Deposit | $25-50K on a $500K domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MarkUpgrade — 8mDbRg8x4DA @ 00:33:51] |
 
 ## Section 1: The Practitioner Consensus
 

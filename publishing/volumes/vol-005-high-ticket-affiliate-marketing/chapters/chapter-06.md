@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on buyer-specific answers, visible product evidence, sound SEO foundations, and mentions beyond the operator's website. Ecom Chief pitches recurring SaaS referrals at 20–50% commissions; Rob Hoffman reports roughly ten qualified weekly demos from comparison pages. The execution runs through competitor research, attribute-specific comparisons, current prices, screenshots, testimonials, crawl access, and repeated checks across AI engines. Berlin presenters report approximately 800 citations five days after placing external content. The disagreements matter: CXL advocates hundreds or thousands of comparison combinations, while Kasra Dash rejects generic content scale. Craig Campbell has left Amazon affiliate sites for other cash-flow models. Chipp discusses manufactured third-party mentions; Da Hoang favors journalist-led digital PR. Their scoreboards also differ, from answer inclusion to qualified leads and sales.
+Practitioners converge on buyer-specific answers, visible product evidence, sound SEO foundations, and mentions beyond the operator's website. Ecom Chief pitches recurring SaaS referrals at 20–50% commissions; Rob Hoffman reports roughly ten qualified weekly demos from comparison pages. The execution runs through competitor research, attribute-specific comparisons, current prices, screenshots, testimonials, crawl access, and repeated checks across AI engines. Berlin presenters report approximately 800 citations five days after placing external content. The disagreements matter: CXL advocates hundreds or thousands of comparison combinations, while Kasra Dash rejects generic content scale. Craig Campbell has left Amazon affiliate sites for other cash-flow models. Chipp discusses manufactured third-party mentions; Da Hoang favors journalist-led digital PR. Their scoreboards also differ, from answer inclusion to qualified leads and sales. [Ecom Chief — iVK1QrJwylk @ 00:02:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| AI SaaS affiliate commission range | 20–50%; $50–$500 per sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ecom Chief ([iVK1QrJwylk @ 00:01:09]) |
-| Comparison-page qualified demos | Roughly 10 qualified demos every week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rob Hoffman ([mPeQxVCunPU @ 00:32:55]) |
-| External-source citation test | Approximately 800 citations after 5 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | E-commerce Berlin Expo ([ELiV_0RMFr4 @ 00:19:12]) |
-| ZeroRank AI engine coverage | 17 AI engines | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 🔥 TOP Digital Products 🔥 ([J_fDLt9cLEg @ 00:02:35]) |
+| AI SaaS affiliate commission range | 20–50%; $50–$500 per sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ecom Chief — iVK1QrJwylk @ 00:01:09] |
+| Comparison-page qualified demos | Roughly 10 qualified demos every week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rob Hoffman — mPeQxVCunPU @ 00:32:55] |
+| External-source citation test | Approximately 800 citations after 5 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [E-commerce Berlin Expo — ELiV_0RMFr4 @ 00:19:12] |
+| ZeroRank AI engine coverage | 17 AI engines | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 🔥 TOP Digital Products 🔥 ([Practitioner — J_fDLt9cLEg @ 00:02:35]) |
 
 ## The Practitioner Consensus
 

@@ -60,7 +60,7 @@
   "title": "LAND FLIPPING",
   "subtitle": "Buy Deep, Scrub Hard, Sell on Terms: Practitioner Playbooks for Priced Mail and Texting, Per-Acre Comping, Perc and Access Checks, Subdivides and Double Closes, Seller Financing, and RV and Energy Land Plays",
   "chapter_count": 12,
-  "total_word_count": 72342,
+  "total_word_count": 72419,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:31Z",
+  "provenance_verification": {
+    "volume_id": "vol-018-land-flipping",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "45358bc3b615d786b89fe1c09c1bfffb94ebfc8189cc777d8574c000bd7ef264",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Land flippers agree on the core trade: buy vacant parcels from apathetic, free-and-clear owners, often inherited or abse",
+        "references": [
+          {
+            "channel": "Hidden Money",
+            "video_id": "hWcjM0400as",
+            "cited_sec": 343,
+            "ceil_bound": 509,
+            "lexical_overlap": 47
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "First-Year Land Flipping Profit About $700K profit in year one Ron Apke and their brother started the land company in 20",
+        "references": [
+          {
+            "channel": "Real Estate Pros Show",
+            "video_id": "Z_ZynszdCFo",
+            "cited_sec": 122,
+            "ceil_bound": 917,
+            "lexical_overlap": 23
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Texting vs Mail Return on Ad Spend About 9x for texting, about 3x for mail Landon Bleau runs about 50K texts a week plus",
+        "references": [
+          {
+            "channel": "REtipster",
+            "video_id": "Uaqe67xWZN0",
+            "cited_sec": 2335,
+            "ceil_bound": 4431,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Marketing Volume Per Deal 6,000 to 8,000 mailers or 30,000 to 40,000 texts per deal, about $25K average profit Clayton H",
+        "references": [
+          {
+            "channel": "DealMachine Podcast",
+            "video_id": "HE45qWS8txg",
+            "cited_sec": 578,
+            "ceil_bound": 889,
+            "lexical_overlap": 19
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Minimum County Land Sales At least 200 land sales per year Thomas only pulls lists in counties with at least 200 land sa",
+        "references": [
+          {
+            "channel": "Land Flipping",
+            "video_id": "ZfyoS572Kbk",
+            "cited_sec": 3176,
+            "ceil_bound": 18369,
+            "lexical_overlap": 13
+          }
+        ]
+      }
+    ]
+  }
 }

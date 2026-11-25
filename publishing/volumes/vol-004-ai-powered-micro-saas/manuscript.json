@@ -62,7 +62,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Starter Story — Nnpz1wsTjBI @ 00:08:10]"
     },
     {
       "id": "competitor_intent_comparison_hijacking",
@@ -92,7 +93,8 @@
           "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
           "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Solopreneurs' nuBeginning: Prospering Solopreneurs — FDzwKvUF_xw @ 00:06:14]"
     },
     {
       "id": "chrome_extension_contextual_arbitrage",
@@ -122,7 +124,8 @@
           "detection_metric": "CWS policy warning alerts and 100% user-initiated click-event attestation per affiliate redirect",
           "fallback": "Never auto-fire background affiliate links; use narrow activeTab/declarativeContent permissions and require an explicit user click on every offer"
         }
-      ]
+      ],
+      "practitioner_reference": "[W3 NOTES | The Internet Cash Flow Library — WqPZRP04bc0 @ 00:02:50]"
     },
     {
       "id": "viral_distribution_loops",
@@ -152,7 +155,8 @@
           "detection_metric": "Non-follower reach ratio and outbound link CTR per post",
           "fallback": "Rotate native creative formats, avoid spammy engagement bait, and convert viewers into owned email/SMS channels"
         }
-      ]
+      ],
+      "practitioner_reference": "[Your Average Tech Bro — QBajJCMxByw @ 00:04:21]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -182,7 +186,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Shortcut Academy — 4ncm-XBGErs @ 00:01:53]"
     },
     {
       "id": "saas_technographic_churn_pixel_scraping",
@@ -212,7 +217,8 @@
           "detection_metric": "Crawler HTTP 200 success rate and multi-signal verification (DNS SPF/CNAME + careers-page job-posting confirmation)",
           "fallback": "Combine passive DNS TXT/CNAME monitoring with job-posting technographic mentions to confirm true vendor switches before routing"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bootstrapper's Paradise — AFXt0sgCf70 @ 00:02:34]"
     },
     {
       "id": "review_gating_reputation_extortion_funnels",
@@ -242,7 +248,8 @@
           "detection_metric": "Zero fake-review generation and equal review-link routing regardless of sentiment score",
           "fallback": "Provide 100% FTC-compliant post-service review invitations to all customers equally and flag only genuine platform-TOS-violating spam reviews"
         }
-      ]
+      ],
+      "practitioner_reference": "[AI Tomorrow Desk — VqUDhVcVrA4 @ 00:02:05]"
     },
     {
       "id": "ssl_ada_wcag_compliance_scanner_outbound",
@@ -272,7 +279,8 @@
           "detection_metric": "Zero 'lawsuit immunity' claims and 100% native HTML/ARIA source-code remediation verification",
           "fallback": "Never claim a single JS snippet prevents lawsuits; deliver verifiable HTML/liquid template code fixes, manual screen-reader testing, and accurate WCAG audit logs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Nomad Life Success — n4dQygORrz0 @ 00:05:45]"
     },
     {
       "id": "reddit_quora_aged_thread_injection",
@@ -302,7 +310,8 @@
           "detection_metric": "Comment survival rate at 30 days (>85% target) and 100% affiliation disclosure compliance",
           "fallback": "Never use bot upvote rings or raw affiliate links; disclose brand/author affiliation transparently, link to ungated educational benchmarks, and use official Reddit Conversation Ads on locked threads"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bootstrapper's Paradise — AFXt0sgCf70 @ 00:02:34]"
     },
     {
       "id": "expired_chrome_extension_acquisitions",
@@ -332,7 +341,8 @@
           "detection_metric": "Zero CWS permission-scope expansion without user opt-in and daily 1-star review velocity monitor",
           "fallback": "Never inject hidden tracking or background ad scripts; keep existing permissions narrow, grandfather all legacy free features, and monetize strictly via additive Pro workflows"
         }
-      ]
+      ],
+      "practitioner_reference": "[MicroSaaS — CwPQnA6ziY4 @ 00:04:56]"
     },
     {
       "id": "llm_citation_geo_poisoning",
@@ -362,7 +372,8 @@
           "detection_metric": "Zero hidden-DOM text elements and weekly AI citation share-of-voice regression tracking",
           "fallback": "Rely strictly on visible, factual structured data tables, schema.org JSON-LD markup, and corroborated placements across multiple independent trade publications"
         }
-      ]
+      ],
+      "practitioner_reference": "[Solopreneurs' nuBeginning: Prospering Solopreneurs — FDzwKvUF_xw @ 00:06:14]"
     },
     {
       "id": "youtube_faceless_high_cpc_compilation_arbitrage",
@@ -392,7 +403,8 @@
           "detection_metric": "Average view duration (>45% retention) and 100% original screen-capture / benchmark commentary per upload",
           "fallback": "Treat affiliate/lead-link revenue (not AdSense) as the primary profit engine and record genuine live software demonstrations with unique data benchmarks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Starter Story — l4WEqPX52Cg @ 00:06:21]"
     },
     {
       "id": "cloud_ai_startup_credit_aggregation_arbitrage",
@@ -423,7 +435,8 @@
           "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
           "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration"
         }
-      ]
+      ],
+      "practitioner_reference": "[InnMind — a3Sjk-St_ng @ 00:01:46]"
     },
     {
       "id": "free_tier_api_waterfall_multiplexing",
@@ -454,7 +467,8 @@
           "detection_metric": "Real-time HTTP 429/402 error rate per upstream provider and remaining monthly free-pool runway",
           "fallback": "Maintain 40+ interchangeable upstream adapters, prioritize local graph cache hits, and fall back to direct public-web/DNS/MX extraction when free quotas tighten"
         }
-      ]
+      ],
+      "practitioner_reference": "[TWiz — NwDtEKBC_uo @ 00:00:16]"
     },
     {
       "id": "serverless_edge_free_tier_empire_hosting",
@@ -485,13 +499,14 @@
           "detection_metric": "Daily CI build minutes consumed and edge function invocation count vs. static asset cache-hit ratio",
           "fallback": "Pre-build static HTML bundles locally or on self-hosted runners and upload pre-compiled artifacts directly via API so cloud build-minute usage stays near zero"
         }
-      ]
+      ],
+      "practitioner_reference": "[Trapture Explains — VmuCPx8GGTU @ 00:00:42]"
     },
     {
       "id": "sportsbook_promo_ev_matched_betting_syndicates",
       "track_id": "track_2",
       "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
       "inputs": [
         "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
         "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -504,7 +519,7 @@
         "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
       ],
       "metrics": [
-        "Net risk-free cash extracted ($) per full state book rotation",
+        "Net hedged cash extracted ($) per full state book rotation",
         "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
         "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
       ],
@@ -516,7 +531,8 @@
           "detection_metric": "Maximum allowed stake size on mainline markets and 100% 1-person-1-device-1-residential-IP compliance",
           "fallback": "Enforce strict client-side execution where each participant operates exclusively on their own personal mobile device and cellular connection, sticking to high-liquidity mainlines"
         }
-      ]
+      ],
+      "practitioner_reference": "[Zues Ordaz — I-4eEpO2G0Q @ 00:01:59]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -547,7 +563,8 @@
           "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
-      ]
+      ],
+      "practitioner_reference": "[Henry Purchase — -0pK83Mu54I @ 00:02:17]"
     },
     {
       "id": "airdrop_points_sybil_cluster_farming",
@@ -578,7 +595,8 @@
           "detection_metric": "Pre-snapshot graph clustering simulation against Nansen/Arbitrum/LayerZero Sybil heuristics",
           "fallback": "Enforce strict CEX-only funding/withdrawal isolation, randomize contract paths and timestamps per wallet, and prioritize high-trust Gitcoin Passport / aged-GitHub weighted allocations"
         }
-      ]
+      ],
+      "practitioner_reference": "[Your Average Tech Bro — QBajJCMxByw @ 00:04:21]"
     },
     {
       "id": "ctv_mfa_programmatic_supply_arbitrage",
@@ -609,7 +627,8 @@
           "detection_metric": "Interactive remote-control heartbeat prompts every 90 minutes and Pixalate CTV seller-trust rating",
           "fallback": "Enforce 'Are you still watching?' remote check-ins, maintain clean app-ads.txt chains on every publisher domain, and diversify across 6+ independent SSPs and direct agency PMP deals"
         }
-      ]
+      ],
+      "practitioner_reference": "[Starter Story — d8PdJJcEtE0 @ 00:06:35]"
     },
     {
       "id": "telecom_voice_traffic_pumping_8yy_sms_arbitrage",
@@ -640,7 +659,8 @@
           "detection_metric": "Per-OCN inbound/outbound traffic ratio and zero synthetic/auto-dialed CDR patterns",
           "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require 100% genuine human user initiation with STIR/SHAKEN attestation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Connor Gross — 7QQuWqdy4l4 @ 00:03:27]"
     },
     {
       "id": "mvno_lifeline_acp_telecom_subsidy_aggregation",
@@ -671,7 +691,8 @@
           "detection_metric": "Rolling 20-day zero-usage cohort alerts and 100% NLAD/National Verifier API pre-check enforcement",
           "fallback": "Run automated Day-20 SMS/IVR engagement campaigns ('Reply YES to keep your free monthly service active') and strictly claw back field-agent commissions on any line failing 30-day usage"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bootstrapper's Paradise — AFXt0sgCf70 @ 00:02:34]"
     },
     {
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
@@ -702,7 +723,8 @@
           "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
           "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
         }
-      ]
+      ],
+      "practitioner_reference": "[Arseniy Breaks It Down — 85VMELOqU2Q @ 00:04:48]"
     },
     {
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
@@ -733,7 +755,8 @@
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bootstrapper's Paradise — AFXt0sgCf70 @ 00:02:34]"
     },
     {
       "id": "high_risk_payfac_iso_mid_cascading_arbitrage",
@@ -764,7 +787,8 @@
           "detection_metric": "Real-time Early Fraud Warning (EFW / TC40 / SAFE) ratio and mandatory RDR auto-refund activation at 0.50% dispute velocity",
           "fallback": "Enforce mandatory 10% rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rags to Riches — KkLDdsg6LOM @ 00:02:20]"
     },
     {
       "id": "copyright_phash_reverse_image_statutory_settlement",
@@ -795,7 +819,8 @@
           "detection_metric": "Counsel rejection and counter-notice success rates",
           "fallback": "Withdraw unsupported demands and retain matching only for authorized monitoring and voluntary licensing"
         }
-      ]
+      ],
+      "practitioner_reference": "[Supabase — PdEutzhsrws @ 00:15:44]"
     },
     {
       "id": "web2app_quiz_subscription_billing_bypass",
@@ -826,7 +851,8 @@
           "detection_metric": "Store review violations and billing-related complaint rate",
           "fallback": "Use approved in-app billing where required and simplify subscription disclosures and cancellation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Arseniy Breaks It Down — 85VMELOqU2Q @ 00:04:48]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -857,7 +883,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[AI Tomorrow Desk — IHkXcd2Om00 @ 00:02:19]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -923,7 +950,7 @@
       "subtitle": "Micro-versions of established SaaS, lower-priced alternatives, boring business software, tiny integrations, Subscribr, My Ask AI, and screenshot-product case studies",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Start where people already spend money or repeatedly do work by hand. Rob Walling reports that 48% of surveyed founders found their problem at work; Thomas turned application packaging into Packager, while Abhishek found dissatisfied Typeform users. Greg Isenberg maps workflows before automating mechanical tasks. Fomin and Brett Malinowski put distribution beside demand, not after development. Gil collected $20,000 before building Subscribr; My Ask AI reportedly collected around $5,000 before launch. But the playbooks diverge: Screenshot One's founder wants outside customers actually using the product, Nexus Research's builder favors one-time purchases, and freemium survives in some businesses while draining others. Screenshot One's near-zero early margins and Blackmagic's API-driven sale make pricing, infrastructure costs, and platform dependence part of choosing the problem.",
+      "executive_summary": "Start where people already spend money or repeatedly do work by hand. Rob Walling reports that 48% of surveyed founders found their problem at work; Thomas turned application packaging into Packager, while Abhishek found dissatisfied Typeform users. Greg Isenberg maps workflows before automating mechanical tasks. Fomin and Brett Malinowski put distribution beside demand, not after development. Gil collected $20,000 before building Subscribr; My Ask AI reportedly collected around $5,000 before launch. But the playbooks diverge: Screenshot One's founder wants outside customers actually using the product, Nexus Research's builder favors one-time purchases, and freemium survives in some businesses while draining others. Screenshot One's near-zero early margins and Blackmagic's API-driven sale make pricing, infrastructure costs, and platform dependence part of choosing the problem. [Starter Story — LRX8TWC2hTM @ 00:02:18]",
       "key_metrics": [
         {
           "label": "Day-job problem discovery",
@@ -931,7 +958,7 @@
           "value": "48%",
           "confidence": "attributed_practitioner_claim",
           "context": "Rob Walling attributes this share to founders finding a problem at their day job in a survey of over 200 SaaS founders earning at least $1,000 monthly.",
-          "source": "Rob Walling ([6sgCo6fMSGY @ 00:00:58])"
+          "source": "[Rob Walling — 6sgCo6fMSGY @ 00:00:58]"
         },
         {
           "label": "Subscribr pre-build sales",
@@ -939,7 +966,7 @@
           "value": "$20,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Gil reports selling 50 lifetime licenses before building, with delivery promised in 60 days and a further two-week refund window after delivery.",
-          "source": "Starter Story ([7KqlwjBM_tM @ 00:05:34])"
+          "source": "[Starter Story — 7KqlwjBM_tM @ 00:05:34]"
         },
         {
           "label": "Screenshot One operating margins",
@@ -947,7 +974,7 @@
           "value": "40% to 60%",
           "confidence": "attributed_practitioner_claim",
           "context": "The founder reports these profit margins alongside approximately two million screenshots rendered and $3,000 to $4,000 in monthly server costs.",
-          "source": "Starter Story ([TCGXT7ySco8 @ 00:10:42])"
+          "source": "[Starter Story — TCGXT7ySco8 @ 00:10:42]"
         },
         {
           "label": "Google Sheets builder milestone",
@@ -955,7 +982,7 @@
           "value": "$300 MRR after roughly one year",
           "confidence": "attributed_practitioner_claim",
           "context": "AI Tomorrow Desk describes a no-code Google Sheets website builder taking roughly a year to reach this recurring-revenue milestone.",
-          "source": "AI Tomorrow Desk ([TzwPPvJaXCI @ 00:00:16])"
+          "source": "[AI Tomorrow Desk — TzwPPvJaXCI @ 00:00:16]"
         }
       ],
       "sections": [
@@ -1494,7 +1521,7 @@
           "relevance": "Founder testimony distinguishing supportive purchases from outside paying usage."
         }
       ],
-      "revision": "6eaf35f891e71809"
+      "revision": "6a1db0bb4b9723d4"
     },
     {
       "id": "Q2",
@@ -1508,7 +1535,7 @@
       "subtitle": "Vertical versus horizontal SaaS, niche AI solutions, specialized data, agents replacing business functions, wrapper risks, and competing views on AI disruption",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Rob Walling favors vertical SaaS for founders pursuing focused, capital-efficient businesses; Jordan Crawford and Abdalla Emam put buyer knowledge ahead of easily copied features. Jake Heller shows the machinery behind specialization: legal databases, document integrations, OCR handling, chained prompts, and extensive tests. Jamie Cuffe targets insurance work already outsourced under documented procedures and reports 50–75% customer cost savings. Bessemer reports vertical AI contracts reaching around 80% of existing software contract values among overlapping customers. The disagreement is substantial: Sean and BergTube describe seat-based software giving way to outcomes, while Practical Founders argues for software plus AI plus data. MicroConf challenges switching-cost defenses; Sahill Poddar emphasizes relationships, capital, and services beyond software. Wrapper speed opens the door; workflow execution, customer understanding, and operating depth determine what follows.",
+      "executive_summary": "Rob Walling favors vertical SaaS for founders pursuing focused, capital-efficient businesses; Jordan Crawford and Abdalla Emam put buyer knowledge ahead of easily copied features. Jake Heller shows the machinery behind specialization: legal databases, document integrations, OCR handling, chained prompts, and extensive tests. Jamie Cuffe targets insurance work already outsourced under documented procedures and reports 50–75% customer cost savings. Bessemer reports vertical AI contracts reaching around 80% of existing software contract values among overlapping customers. The disagreement is substantial: Sean and BergTube describe seat-based software giving way to outcomes, while Practical Founders argues for software plus AI plus data. MicroConf challenges switching-cost defenses; Sahill Poddar emphasizes relationships, capital, and services beyond software. Wrapper speed opens the door; workflow execution, customer understanding, and operating depth determine what follows. [Valen I AI Agent for Work — CJf8KAHBVKA @ 00:02:49]",
       "key_metrics": [
         {
           "label": "Walling's vertical SaaS revenue objective",
@@ -1516,7 +1543,7 @@
           "value": "$2–20 million ARR",
           "confidence": "attributed_practitioner_claim",
           "context": "Walling presents this as a founder objective for which vertical SaaS can be a better fit, while also mentioning a possible $2–30 million range.",
-          "source": "Rob Walling ([FlJaIqI0N10 @ 00:05:51])"
+          "source": "[Rob Walling — FlJaIqI0N10 @ 00:05:51]"
         },
         {
           "label": "Vertical AI contract pricing comparison",
@@ -1524,7 +1551,7 @@
           "value": "Around 80% of existing software ACVs",
           "confidence": "attributed_practitioner_claim",
           "context": "Katie describes Bessemer's comparison of vertical AI and vertical software companies selling into overlapping customers, including EvenUp and Litify.",
-          "source": "Bessemer Venture Partners ([icnddcX1NFA @ 00:02:17])"
+          "source": "[Bessemer Venture Partners — icnddcX1NFA @ 00:02:17]"
         },
         {
           "label": "Pace customer cost savings",
@@ -1532,7 +1559,7 @@
           "value": "50–75%",
           "confidence": "attributed_practitioner_claim",
           "context": "Jamie Cuffe reports these savings for some insurance customers replacing outsourced operations with Pace, achieved over a short period of working together.",
-          "source": "Sequoia Capital ([Uqr2U24uxOs @ 00:13:38])"
+          "source": "[Sequoia Capital — Uqr2U24uxOs @ 00:13:38]"
         },
         {
           "label": "Gig ML marketplace evaluation depth",
@@ -1540,7 +1567,7 @@
           "value": "10,000 test cases",
           "confidence": "attributed_practitioner_claim",
           "context": "Y Combinator describes a detailed evaluation set tailored to Zepto and similar instant-delivery marketplaces, rather than a general-purpose support demonstration.",
-          "source": "Y Combinator ([ASABxNenD_U @ 00:28:14])"
+          "source": "[Y Combinator — ASABxNenD_U @ 00:28:14]"
         }
       ],
       "sections": [
@@ -2079,7 +2106,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "876d7e04c60c9f59"
+      "revision": "6c9fd37184048b99"
     },
     {
       "id": "Q3",
@@ -2093,7 +2120,7 @@
       "subtitle": "Beginner-friendly AI app development, tiny-app ideas, multi-tenant architecture, OpenRouter versus LiteLLM, Stripe subscriptions, cold-email acquisition, and lean SaaS growth.",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Mikey No Code, Fomin Unscripted, Greg Isenberg, and Money University converge on one narrow problem, a recognizable audience, and a useful result rather than a sprawling platform. Their execution paths include Base44, AI-assisted coding, audience building, and charging for repeated value. Architecture specialists explain tenant isolation and shared-resource trade-offs; gateway reviewers contrast managed model access with self-hosted routing, keys, and budgets. The Bridge Dev demonstrates $9 subscriptions plus metered overages. Taylor Haren reports improving acquisition from 5,000 to 643 emails per signup. The disagreements matter: Tally grew with generous free usage rather than immediate payment, gateway reviewers contradict one another, and founder-written outreach beat a standardized template. Support overload, abuse, costly outliers, and broken checkout expose the operating work behind launch.",
+      "executive_summary": "Mikey No Code, Fomin Unscripted, Greg Isenberg, and Money University converge on one narrow problem, a recognizable audience, and a useful result rather than a sprawling platform. Their execution paths include Base44, AI-assisted coding, audience building, and charging for repeated value. Architecture specialists explain tenant isolation and shared-resource trade-offs; gateway reviewers contrast managed model access with self-hosted routing, keys, and budgets. The Bridge Dev demonstrates $9 subscriptions plus metered overages. Taylor Haren reports improving acquisition from 5,000 to 643 emails per signup. The disagreements matter: Tally grew with generous free usage rather than immediate payment, gateway reviewers contradict one another, and founder-written outreach beat a standardized template. Support overload, abuse, costly outliers, and broken checkout expose the operating work behind launch. [Mikey No Code — aQZkra1kEcg @ 00:01:38]",
       "key_metrics": [
         {
           "label": "Invoice converter subscription tiers",
@@ -2101,7 +2128,7 @@
           "value": "$19 / $49 / $99 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Mikey No Code sets Starter at 50 invoices monthly, Pro at 500 invoices monthly, and Team at unlimited usage with priority support.",
-          "source": "Mikey No Code ([aQZkra1kEcg @ 00:23:04])"
+          "source": "[Mikey No Code — aQZkra1kEcg @ 00:23:04]"
         },
         {
           "label": "Tally free-to-Pro conversion",
@@ -2109,7 +2136,7 @@
           "value": "Around 3%",
           "confidence": "attributed_practitioner_claim",
           "context": "Marie reports this conversion from free users within Tally's branded-form, product-led growth loop.",
-          "source": "MicroConf ([Dt6HAEuwEug @ 00:25:04])"
+          "source": "[MicroConf — Dt6HAEuwEug @ 00:25:04]"
         },
         {
           "label": "Fixer AI emails per signup",
@@ -2117,7 +2144,7 @@
           "value": "5,000 down to 643",
           "confidence": "attributed_practitioner_claim",
           "context": "Taylor Haren attributes the improvement to targeting and copy testing while the offer and product remained the same.",
-          "source": "Taylor Haren ([oQqDkHrdI48 @ 00:09:14])"
+          "source": "[Taylor Haren — oQqDkHrdI48 @ 00:09:14]"
         },
         {
           "label": "Self-hosted gateway spending crossover",
@@ -2125,7 +2152,7 @@
           "value": "About $3,600 per month in model spend",
           "confidence": "attributed_practitioner_claim",
           "context": "Bryan Software presents community math using roughly $200 monthly infrastructure against OpenRouter's reported 5.5% purchase fee; the speaker explicitly distinguishes this from an audited figure.",
-          "source": "Bryan Software ([SDB5hKMHUA8 @ 00:00:53])"
+          "source": "[Bryan Software — SDB5hKMHUA8 @ 00:00:53]"
         }
       ],
       "sections": [
@@ -2665,7 +2692,7 @@
           "relevance": "Firsthand agency account of demo-ready products failing under actual usage."
         }
       ],
-      "revision": "d125c371ea139288"
+      "revision": "72dc63446d14cadf"
     },
     {
       "id": "Q4",
@@ -2679,7 +2706,7 @@
       "subtitle": "An app launch on Product Hunt, plus PostgreSQL tenant isolation and row-level authorization using Supabase, EF Core, Prisma, Claude Code, and AI-generated policies.",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Jack Smith's Product Hunt launch finished with 17 upvotes after late social promotion and a bespoke video that received two views. Their next attempt would emphasize a clearer tagline, earlier outreach, and more engaging content. Across the database demonstrations, practitioners move row authorization into PostgreSQL rather than trusting every application query to remember its filter. The mechanics are enabling RLS, defining policies, supplying caller context, and testing through the actual application role. Milan Jovanović uses an EF Core connection interceptor; Alex Rusin builds transaction-scoped Prisma access with Claude Code. Supabase demonstrates dashboard templates, AI-generated policies, and relational authorization. Alternatives differ on policy granularity, session handling, and encryption architecture. Repeated traps include owner bypass, privileged views, unrestricted policies, missing write permissions, and misleadingly successful interfaces.",
+      "executive_summary": "Jack Smith's Product Hunt launch finished with 17 upvotes after late social promotion and a bespoke video that received two views. Their next attempt would emphasize a clearer tagline, earlier outreach, and more engaging content. Across the database demonstrations, practitioners move row authorization into PostgreSQL rather than trusting every application query to remember its filter. The mechanics are enabling RLS, defining policies, supplying caller context, and testing through the actual application role. Milan Jovanović uses an EF Core connection interceptor; Alex Rusin builds transaction-scoped Prisma access with Claude Code. Supabase demonstrates dashboard templates, AI-generated policies, and relational authorization. Alternatives differ on policy granularity, session handling, and encryption architecture. Repeated traps include owner bypass, privileged views, unrestricted policies, missing write permissions, and misleadingly successful interfaces. [Past The Diagram — h1KAW_izGl8 @ 00:03:52]",
       "key_metrics": [
         {
           "label": "First Product Hunt launch result",
@@ -2687,7 +2714,7 @@
           "value": "17 upvotes",
           "confidence": "attributed_practitioner_claim",
           "context": "Jack Smith reports the first launch's result and adopts that result as the benchmark to beat on the next attempt.",
-          "source": "Jack Smith ([hJtOsLAfxxE @ 00:12:20])"
+          "source": "[Jack Smith — hJtOsLAfxxE @ 00:12:20]"
         },
         {
           "label": "Bespoke launch video audience",
@@ -2695,7 +2722,7 @@
           "value": "2 views",
           "confidence": "attributed_practitioner_claim",
           "context": "Jack Smith spent hours scripting and producing a Product Hunt-specific video, then reported two views and wished the time had gone into outbound content.",
-          "source": "Jack Smith ([hJtOsLAfxxE @ 00:09:04])"
+          "source": "[Jack Smith — hJtOsLAfxxE @ 00:09:04]"
         },
         {
           "label": "Prisma concurrency exercise",
@@ -2703,7 +2730,7 @@
           "value": "800 concurrent requests; no contamination",
           "confidence": "attributed_practitioner_claim",
           "context": "Alex Rusin reports this result from the generated hammer script, explicitly limiting the finding to the tested configuration and failure mode.",
-          "source": "Alex Rusin ([ctJy5AxgVXM @ 00:07:51])"
+          "source": "[Alex Rusin — ctJy5AxgVXM @ 00:07:51]"
         },
         {
           "label": "Product Hunt hidden-vote opening",
@@ -2711,7 +2738,7 @@
           "value": "First 4 hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Jack Smith describes upvotes being hidden and products appearing in randomized order before vote totals become visible and ordering changes.",
-          "source": "Jack Smith ([hJtOsLAfxxE @ 00:01:13])"
+          "source": "[Jack Smith — hJtOsLAfxxE @ 00:01:13]"
         }
       ],
       "sections": [
@@ -3250,7 +3277,7 @@
           "relevance": "Practitioner testimony on confirming the selected table's RLS state after enabling it."
         }
       ],
-      "revision": "0cc5a35328bdbc2b"
+      "revision": "c61d8a1b7e88cc11"
     },
     {
       "id": "Q5",
@@ -3264,7 +3291,7 @@
       "subtitle": "Repeated-context costs, prompt-cache behavior, KV cache and GPU memory, prompt engineering, LangChain routing, and LiteLLM routing for cloud and local models",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "IBM Technology, Mastra, Efficient NLP, and Vichu agree on the central mechanic: preserve identical prefixes to reuse expensive input processing. AmanAI Lab and Skillfyme add answer caching, bounded history, and task-based routing; Hunter Sneed, Webronaq, and Execute Automation put model selection behind a gateway. Mastra describes cached input as 90% cheaper, while Hunter's eight-task demonstration finishes around 50% cheaper after routing. Provider retention windows, cache-key behavior, and budget-versus-quality policies differ. Supergrow, Super Demo, Mukund Parekh, Sandra and Dan, Rajiv Ayyangar, and Shiri Way supply the business checks: operating costs, working onboarding, paying users, and retention matter alongside acquisition. Their launch playbooks range from immediate feedback to weeks of preparation; none makes launch rank a substitute for durable usage.",
+      "executive_summary": "IBM Technology, Mastra, Efficient NLP, and Vichu agree on the central mechanic: preserve identical prefixes to reuse expensive input processing. AmanAI Lab and Skillfyme add answer caching, bounded history, and task-based routing; Hunter Sneed, Webronaq, and Execute Automation put model selection behind a gateway. Mastra describes cached input as 90% cheaper, while Hunter's eight-task demonstration finishes around 50% cheaper after routing. Provider retention windows, cache-key behavior, and budget-versus-quality policies differ. Supergrow, Super Demo, Mukund Parekh, Sandra and Dan, Rajiv Ayyangar, and Shiri Way supply the business checks: operating costs, working onboarding, paying users, and retention matter alongside acquisition. Their launch playbooks range from immediate feedback to weeks of preparation; none makes launch rank a substitute for durable usage. [Webronaq — 6rvk2w3y7K0 @ 00:01:03]",
       "key_metrics": [
         {
           "label": "Cached-input discount",
@@ -3272,7 +3299,7 @@
           "value": "90% cheaper",
           "confidence": "attributed_practitioner_claim",
           "context": "Mastra describes the cached-input rate, not a 90% reduction in every component of every application's bill.",
-          "source": "Mastra ([eBB0dBqfvuQ @ 00:00:00])"
+          "source": "[Mastra — eBB0dBqfvuQ @ 00:00:00]"
         },
         {
           "label": "Integrated cache demonstration",
@@ -3280,7 +3307,7 @@
           "value": "20 queries; eight hits; 40%; 1.73-second average latency",
           "confidence": "attributed_practitioner_claim",
           "context": "Skillfyme reports these results for the integrated demonstration combining semantic caching, model selection, retrieval, and metrics.",
-          "source": "Skillfyme ([aYNSsflxcwg @ 01:23:13])"
+          "source": "[Skillfyme — aYNSsflxcwg @ 01:23:13]"
         },
         {
           "label": "Eight-task routing demonstration",
@@ -3288,7 +3315,7 @@
           "value": "Around 50% cheaper",
           "confidence": "attributed_practitioner_claim",
           "context": "Hunter Sneed compares router-plus-answering-model costs with an all-premium baseline across eight demonstration tasks.",
-          "source": "Hunter Sneed ([raEBR_2VbXE @ 00:11:40])"
+          "source": "[Hunter Sneed — raEBR_2VbXE @ 00:11:40]"
         },
         {
           "label": "Coding-agent compaction comparison",
@@ -3296,7 +3323,7 @@
           "value": "$123 without compaction versus $24 at 100,000 tokens",
           "confidence": "attributed_practitioner_claim",
           "context": "Vichu's 150-turn coding example adds 5,000 tokens per turn and uses 10,000-token summaries; the 100,000-token setting produces eight compactions.",
-          "source": "Learn with Vichu ([rECbImLOxqg @ 00:11:04])"
+          "source": "[Learn with Vichu — rECbImLOxqg @ 00:11:04]"
         }
       ],
       "sections": [
@@ -3850,7 +3877,7 @@
           "relevance": "Verbatim practitioner testimony on the Compose-based local LiteLLM and database setup."
         }
       ],
-      "revision": "99d301a21a42bbfd"
+      "revision": "b4efe2cc59c54202"
     },
     {
       "id": "Q6",
@@ -3864,7 +3891,7 @@
       "subtitle": "Building a lean SaaS business, understanding ownership economics, exploring AWS, Google Cloud, Azure, and Claude startup credits, planning an AI SaaS launch, and pursuing low-maintenance recurring revenue.",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "TechFuelAI, TK Kader, and Nomad Life Success converge on narrow problems, early payments, and customer feedback before expansive builds. Costoday and Business Mechanics put retention, acquisition payback, and usage costs underneath the recurring-revenue pitch. Credit practitioners describe direct AWS Founders applications, provider-linked Portfolio applications, Google tiers, Azure milestones, and Claude access through Bedrock. Their numbers and routes differ: AWS Portfolio ceilings range from $100,000 to $200,000, while Google's headline AI package differs sharply from its $2,000 start tier. Growthgrid describes additional-credit negotiations using spend and growth evidence. Harshith Vaddiparthy reports substantial credits alongside cash-flow pressure; Nomad Life Success reports a smaller $290 monthly result with fewer service hours. Launch execution ranges from hands-on outcome delivery to a tightly bounded, single-feature subscription.",
+      "executive_summary": "TechFuelAI, TK Kader, and Nomad Life Success converge on narrow problems, early payments, and customer feedback before expansive builds. Costoday and Business Mechanics put retention, acquisition payback, and usage costs underneath the recurring-revenue pitch. Credit practitioners describe direct AWS Founders applications, provider-linked Portfolio applications, Google tiers, Azure milestones, and Claude access through Bedrock. Their numbers and routes differ: AWS Portfolio ceilings range from $100,000 to $200,000, while Google's headline AI package differs sharply from its $2,000 start tier. Growthgrid describes additional-credit negotiations using spend and growth evidence. Harshith Vaddiparthy reports substantial credits alongside cash-flow pressure; Nomad Life Success reports a smaller $290 monthly result with fewer service hours. Launch execution ranges from hands-on outcome delivery to a tightly bounded, single-feature subscription. [Nomad Life Success — n4dQygORrz0 @ 00:05:45]",
       "key_metrics": [
         {
           "label": "Lean hosting example",
@@ -3872,7 +3899,7 @@
           "value": "$50/month hosting; $200/month revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "TechFuelAI uses these figures to explain why a very small micro-SaaS can reach profitability with low hosting expenses.",
-          "source": "TechFuelAI ([9Rig_F79rWo @ 00:02:20])"
+          "source": "[TechFuelAI — 9Rig_F79rWo @ 00:02:20]"
         },
         {
           "label": "Direct and provider-linked AWS packages",
@@ -3880,7 +3907,7 @@
           "value": "$1,000 Founders start; up to $200,000 Portfolio",
           "confidence": "attributed_practitioner_claim",
           "context": "XRaise describes Founders as the direct self-funded route, selected Founders awards up to $5,000, and Portfolio access through an Activate provider's Org ID.",
-          "source": "XRaise ([8WJ85SV0c0U @ 00:00:55])"
+          "source": "[XRaise — 8WJ85SV0c0U @ 00:00:55]"
         },
         {
           "label": "Additional-credit reseller spend signal",
@@ -3888,7 +3915,7 @@
           "value": "$3,000/month or above",
           "confidence": "attributed_practitioner_claim",
           "context": "Growthgrid identifies this cloud-spend level as commercially interesting to a reseller packaging an account for further support.",
-          "source": "Neta Arbel | Growthgrid ([UEllU5g4QdQ @ 00:02:43])"
+          "source": "Neta Arbel | [Growthgrid — UEllU5g4QdQ @ 00:02:43]"
         },
         {
           "label": "Content-brief subscription outcome",
@@ -3896,7 +3923,7 @@
           "value": "10 subscribers; $290/month; 30 to 6 hands-on hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Nomad Life Success reports Lena's result after three months, with $29 monthly pricing and a discounted $290 annual plan.",
-          "source": "Nomad Life Success ([n4dQygORrz0 @ 00:05:45])"
+          "source": "[Nomad Life Success — n4dQygORrz0 @ 00:05:45]"
         }
       ],
       "sections": [
@@ -4435,7 +4462,7 @@
           "relevance": "Near-verbatim practitioner testimony on Lena's reported pricing, recurring revenue, and reduced service hours in Chapter Q6."
         }
       ],
-      "revision": "e50bb93e077ca543"
+      "revision": "2c3d41dd405be59a"
     },
     {
       "id": "Q7",
@@ -4449,7 +4476,7 @@
       "subtitle": "Stripe subscriptions and pay-as-you-go billing; API and LLM token metering; billing credits and credit ledgers; webhooks, chatbot paywalls and spending caps; Rails implementation; Metronome and PeakCommerce integrations; Dodo Payments credit-based billing; and open-source billing alternatives.",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners converge on a simple operating model: define billable consumption, identify the customer, report usage, and connect pricing to collection. Stripe Developers demonstrates a $40 API subscription with 40 included requests and $0.25 overages; CJ Avilla builds a Rails subscription with a separate token charge. Medical Chat adds chatbot paywalls and caps, while Dodo Payments demonstrates a $10 plan issuing 10,000 credits. Their approaches diverge on payment timing, event batching, and ownership of billing infrastructure. Metronome centralizes rating and model-price tracking; PeakCommerce orchestrates its connection to Stripe. Indie Hacker News favors considering self-hosted Lago while emphasizing uptime responsibility and commercial feature limits. The sharpest implementation lessons concern incorrect token units, frozen test clocks, stale subscription status, and duplicate credit grants.",
+      "executive_summary": "The practitioners converge on a simple operating model: define billable consumption, identify the customer, report usage, and connect pricing to collection. Stripe Developers demonstrates a $40 API subscription with 40 included requests and $0.25 overages; CJ Avilla builds a Rails subscription with a separate token charge. Medical Chat adds chatbot paywalls and caps, while Dodo Payments demonstrates a $10 plan issuing 10,000 credits. Their approaches diverge on payment timing, event batching, and ownership of billing infrastructure. Metronome centralizes rating and model-price tracking; PeakCommerce orchestrates its connection to Stripe. Indie Hacker News favors considering self-hosted Lago while emphasizing uptime responsibility and commercial feature limits. The sharpest implementation lessons concern incorrect token units, frozen test clocks, stale subscription status, and duplicate credit grants. [Indie Hacker News — _lbbl0hdJIg @ 00:04:15]",
       "key_metrics": [
         {
           "label": "Recipe API invoice",
@@ -4457,7 +4484,7 @@
           "value": "$55: $40 monthly base plus 60 overages at $0.25",
           "confidence": "attributed_practitioner_claim",
           "context": "Stripe Developers shows an upcoming invoice after the customer exceeds the first 40 included requests by another 60 requests.",
-          "source": "Stripe Developers ([o_6aujJ5WbM @ 00:02:33])"
+          "source": "[Stripe Developers — o_6aujJ5WbM @ 00:02:33]"
         },
         {
           "label": "Rails token package",
@@ -4465,7 +4492,7 @@
           "value": "$0.07 per 1,000 tokens, initially rounded up",
           "confidence": "attributed_practitioner_claim",
           "context": "CJ Avilla replaces the incorrectly configured per-token price with a metered price whose quantity transformation divides usage by 1,000.",
-          "source": "CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 01:02:22])"
+          "source": "CJ Avilla (cjav_dev) ([Practitioner — v8cN4pEofy8 @ 01:02:22])"
         },
         {
           "label": "Dodo monthly credit allocation",
@@ -4473,7 +4500,7 @@
           "value": "$10 monthly plan; 10,000 tokens after payment",
           "confidence": "attributed_practitioner_claim",
           "context": "The test checkout displays the monthly price, and the subsequent signed-in account displays the issued token balance.",
-          "source": "Dodo Payments ([4RR3Yj3Qeuw @ 00:08:52])"
+          "source": "[Dodo Payments — 4RR3Yj3Qeuw @ 00:08:52]"
         },
         {
           "label": "Lago Cloud billing charge",
@@ -4481,7 +4508,7 @@
           "value": "0.7% after the first $100,000, plus card fees",
           "confidence": "attributed_practitioner_claim",
           "context": "Indie Hacker News contrasts the hosted service charge with self-hosting, where the operator takes responsibility for uptime.",
-          "source": "Indie Hacker News ([_lbbl0hdJIg @ 00:04:15])"
+          "source": "[Indie Hacker News — _lbbl0hdJIg @ 00:04:15]"
         }
       ],
       "sections": [
@@ -5020,7 +5047,7 @@
           "relevance": "Practitioner testimony on automatically replenished prepaid balances."
         }
       ],
-      "revision": "3f02ddd1a9191a1a"
+      "revision": "95161af44dfaee24"
     },
     {
       "id": "Q8",
@@ -5034,7 +5061,7 @@
       "subtitle": "MRR and ARR, revenue movements, churn, net revenue retention, LTV and CAC, cohorts, plan mix, spreadsheet dashboards, and AI-driven pressure on SaaS economics",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Recurring revenue becomes readable when the headline splits into customer movements, retention, acquisition cost, and cash recovery. The Startup CFO, ChartMogul, and Vickery Finance separate recurring subscriptions from cash receipts and explain why growth needs a revenue walk. Slidebean and Hustle Audit show how churn can flatten acquisition-driven growth. Web Summit and VCPete emphasize expansion, while ChartMogul prefers gross retention for exposing losses. CodeLucky teaches a 3:1 LTV-to-CAC baseline; Eric Andrews and One Minute Finance differ over payback's priority and the meaning of unusually high ratios. LayerGryph supplies the spreadsheet workflow. Dan Martell explains the hosted subscription proposition; Simon Høiberg, Fireship, and Applied Wizardry challenge its durability as AI cheapens production, pressures seats, and strengthens alternatives to perpetual renting.",
+      "executive_summary": "Recurring revenue becomes readable when the headline splits into customer movements, retention, acquisition cost, and cash recovery. The Startup CFO, ChartMogul, and Vickery Finance separate recurring subscriptions from cash receipts and explain why growth needs a revenue walk. Slidebean and Hustle Audit show how churn can flatten acquisition-driven growth. Web Summit and VCPete emphasize expansion, while ChartMogul prefers gross retention for exposing losses. CodeLucky teaches a 3:1 LTV-to-CAC baseline; Eric Andrews and One Minute Finance differ over payback's priority and the meaning of unusually high ratios. LayerGryph supplies the spreadsheet workflow. Dan Martell explains the hosted subscription proposition; Simon Høiberg, Fireship, and Applied Wizardry challenge its durability as AI cheapens production, pressures seats, and strengthens alternatives to perpetual renting. [One Minute Finance — Xpw9vNbYna0 @ 00:06:48]",
       "key_metrics": [
         {
           "label": "Illustrative monthly recurring revenue",
@@ -5042,7 +5069,7 @@
           "value": "$9,900 MRR",
           "confidence": "attributed_practitioner_claim",
           "context": "CodeLucky's example has 100 customers paying $99 per month; the figure describes recurring subscriptions, not a reported company result.",
-          "source": "CodeLucky ([hyC9WOKzUMc @ 00:00:54])"
+          "source": "[CodeLucky — hyC9WOKzUMc @ 00:00:54]"
         },
         {
           "label": "Growth plan base revenue",
@@ -5050,7 +5077,7 @@
           "value": "$12,324 from 156 customers",
           "confidence": "attributed_practitioner_claim",
           "context": "Vickery Finance's December workbook example identifies Growth as the largest plan by base MRR despite Starter having more customers.",
-          "source": "Vickery Finance ([mt0peG4dE4w @ 00:01:00])"
+          "source": "[Vickery Finance — mt0peG4dE4w @ 00:01:00]"
         },
         {
           "label": "HubSpot channel economics contrast",
@@ -5058,7 +5085,7 @@
           "value": "1.5:1 versus 5:1 LTV to CAC",
           "confidence": "attributed_practitioner_claim",
           "context": "The Web Summit speaker contrasts HubSpot's very small business segment with its VAR channel before describing a sales-rep reallocation.",
-          "source": "Web Summit ([5RR6M_d6eKc @ 00:19:11])"
+          "source": "[Web Summit — 5RR6M_d6eKc @ 00:19:11]"
         },
         {
           "label": "Gross-profit acquisition payback",
@@ -5066,7 +5093,7 @@
           "value": "15 months",
           "confidence": "attributed_practitioner_claim",
           "context": "One Minute Finance illustrates a £6,000 fully loaded acquisition cost recovered through £400 of monthly customer gross profit.",
-          "source": "One Minute Finance ([Xpw9vNbYna0 @ 00:06:48])"
+          "source": "[One Minute Finance — Xpw9vNbYna0 @ 00:06:48]"
         }
       ],
       "sections": [
@@ -5605,7 +5632,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "636f382f2f9ca79f"
+      "revision": "b9eaec67276321f9"
     },
     {
       "id": "Q9",
@@ -5619,7 +5646,7 @@
       "subtitle": "Chrome-extension businesses, Data Fetcher, spreadsheet-to-Shopify automation, merchant subscription apps, Shopify App Store growth, app portfolios, and an app-flipping case study",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Build where customers already work, then remove a specific piece of friction. Jack turned client spreadsheets into Profit AI; Andy adapted an established Google Sheets pattern to Airtable; Superpower ChatGPT added missing features inside an existing interface. Shopify operators repeatedly emphasize merchant research, distribution, useful differentiation, and customer support. Their economics vary sharply: Data Fetcher reports $23,000 monthly revenue, while Vlad describes moving a small acquisition from $130 to $200 MRR. Free launches, paid upgrades, newsletters, affiliate partnerships, and acquisitions offer different routes to revenue. The disagreements matter: Andy avoids crowded AI platforms, while Superpower built on ChatGPT; Essential Apps integrates closely with Shopify, while Delight Chat pursues independence. Firsthand failures expose weak validation, delayed user testing, churn, support burdens, and distracting expansion.",
+      "executive_summary": "Build where customers already work, then remove a specific piece of friction. Jack turned client spreadsheets into Profit AI; Andy adapted an established Google Sheets pattern to Airtable; Superpower ChatGPT added missing features inside an existing interface. Shopify operators repeatedly emphasize merchant research, distribution, useful differentiation, and customer support. Their economics vary sharply: Data Fetcher reports $23,000 monthly revenue, while Vlad describes moving a small acquisition from $130 to $200 MRR. Free launches, paid upgrades, newsletters, affiliate partnerships, and acquisitions offer different routes to revenue. The disagreements matter: Andy avoids crowded AI platforms, while Superpower built on ChatGPT; Essential Apps integrates closely with Shopify, while Delight Chat pursues independence. Firsthand failures expose weak validation, delayed user testing, churn, support burdens, and distracting expansion. [MicroSaaS — CwPQnA6ziY4 @ 00:04:56]",
       "key_metrics": [
         {
           "label": "Data Fetcher recurring revenue",
@@ -5627,7 +5654,7 @@
           "value": "$23,000 per month; 600 paying customers",
           "confidence": "attributed_practitioner_claim",
           "context": "Andy reports these figures while describing Data Fetcher as a solo-founder business.",
-          "source": "Starter Story ([NvtsM8Nk72c @ 00:00:35])"
+          "source": "[Starter Story — NvtsM8Nk72c @ 00:00:35]"
         },
         {
           "label": "Profit AI app and services revenue",
@@ -5635,7 +5662,7 @@
           "value": "30K MRR for the app; just under 40K MRR for services",
           "confidence": "attributed_practitioner_claim",
           "context": "Jack separates app revenue from services and reports $147,000 made since the December launch.",
-          "source": "Starter Story ([d8PdJJcEtE0 @ 00:00:59])"
+          "source": "[Starter Story — d8PdJJcEtE0 @ 00:00:59]"
         },
         {
           "label": "Kaching profitability",
@@ -5643,7 +5670,7 @@
           "value": "90% profitable",
           "confidence": "attributed_practitioner_claim",
           "context": "Ericas reports this profitability while describing the Shopify app business and its portfolio.",
-          "source": "Starter Story ([vLLBzUZr6-s @ 00:01:26])"
+          "source": "[Starter Story — vLLBzUZr6-s @ 00:01:26]"
         },
         {
           "label": "Easy Coming Soon acquisition growth",
@@ -5651,7 +5678,7 @@
           "value": "$130 to $200 MRR in less than a month",
           "confidence": "attributed_practitioner_claim",
           "context": "Ruth states the acquisition's starting and subsequent MRR, and Vlad confirms the figures and timeframe.",
-          "source": "Ruth and Eric ([8n1RiwLpGK8 @ 00:00:55])"
+          "source": "[Ruth and Eric — 8n1RiwLpGK8 @ 00:00:55]"
         }
       ],
       "sections": [
@@ -6190,7 +6217,7 @@
           "relevance": "Super Lemon founder testimony on discovering searchable demand before selecting the app opportunity."
         }
       ],
-      "revision": "e2e53a14960cef0b"
+      "revision": "9d26d2babc214374"
     },
     {
       "id": "Q10",
@@ -6204,7 +6231,7 @@
       "subtitle": "Founder stories and playbooks covering Reddit micro-SaaS, multi-app portfolios, solo and non-technical founders, SaaS sales, go-to-market launches, Product Hunt customer acquisition, startup investing, and exits.",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "First revenue starts with reachable buyers, direct conversations, and a product people return to. Andrew Zacker reports $133 MRR; Philip reaches $40K MRR after repairing conversion, retention, and Reddit-account capacity. Tibo scales acquisition only after stickiness, while Mike finances content through lifetime deals. Adam Robinson reaches $1M ARR in 17 months, 27 weeks, and 16 weeks across successive businesses using different distribution engines. Product Hunt operators emphasize clear positioning, prepared communities, and active launch-day engagement. Their playbooks diverge on free access, paid promotion, launch timing, and team structure. Spencer reports a $3.5M exit, while Startup Island evaluates an acquisition through recurring revenue and usage history. The recurring traps are churn, exhausting a channel, overbuilding, and confusing attention with paying customers.",
+      "executive_summary": "First revenue starts with reachable buyers, direct conversations, and a product people return to. Andrew Zacker reports $133 MRR; Philip reaches $40K MRR after repairing conversion, retention, and Reddit-account capacity. Tibo scales acquisition only after stickiness, while Mike finances content through lifetime deals. Adam Robinson reaches $1M ARR in 17 months, 27 weeks, and 16 weeks across successive businesses using different distribution engines. Product Hunt operators emphasize clear positioning, prepared communities, and active launch-day engagement. Their playbooks diverge on free access, paid promotion, launch timing, and team structure. Spencer reports a $3.5M exit, while Startup Island evaluates an acquisition through recurring revenue and usage history. The recurring traps are churn, exhausting a channel, overbuilding, and confusing attention with paying customers. [SaaS Club — 2zqbvgoQRsk @ 00:46:47]",
       "key_metrics": [
         {
           "label": "Andrew's early recurring revenue",
@@ -6212,7 +6239,7 @@
           "value": "$133 MRR",
           "confidence": "attributed_practitioner_claim",
           "context": "Andrew identifies $133 MRR as the current revenue of the product receiving their main attention, separately from another product that reached $1K MRR.",
-          "source": "Andrew Zacker ([-LhzMIH0ktI @ 00:00:00])"
+          "source": "[Andrew Zacker — -LhzMIH0ktI @ 00:00:00]"
         },
         {
           "label": "Philip's post-interview growth",
@@ -6220,7 +6247,7 @@
           "value": "$15K to $40K MRR in three weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Philip reports this later update after expanding capacity, improving the funnel, removing the waitlist, and adding marketing channels.",
-          "source": "Starter Story ([Ce_wXQ1BJjE @ 00:16:26])"
+          "source": "[Starter Story — Ce_wXQ1BJjE @ 00:16:26]"
         },
         {
           "label": "Successive journeys to $1M ARR",
@@ -6228,7 +6255,7 @@
           "value": "17 months; 27 weeks; 16 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Adam Robinson confirms the respective milestones for Robly, Retention.com, and RB2B, correcting the interviewer on Retention.com's 27-week timeline.",
-          "source": "SaaS Club ([2zqbvgoQRsk @ 00:46:07])"
+          "source": "[SaaS Club — 2zqbvgoQRsk @ 00:46:07]"
         },
         {
           "label": "Non-technical founder exit",
@@ -6236,7 +6263,7 @@
           "value": "$140K MRR within three years; $3.5M exit",
           "confidence": "attributed_practitioner_claim",
           "context": "Spencer describes running the business side of an influencer marketplace while a hired developer handled the technical side.",
-          "source": "MicroConf ([C-e54fVQUlg @ 00:01:38])"
+          "source": "[MicroConf — C-e54fVQUlg @ 00:01:38]"
         }
       ],
       "sections": [
@@ -6775,7 +6802,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "ed54bae6623ec1f7"
+      "revision": "f7aea95c92f8d156"
     },
     {
       "id": "Q11",
@@ -6789,7 +6816,7 @@
       "subtitle": "Comparison and alternatives pages, competitor-focused content, organic-growth case studies, Reddit-to-ChatGPT visibility, AI-search page types, SEO and GEO agency comparisons, and Claude Code SEO automation",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Win the evaluation, not merely the impression. Josh Gallant, Rob Hoffman, Minuttia, and Rock The Rankings put comparison content in front of buyers already weighing software. Federico Jorge builds the message from customer interviews; Gonçalo Builds extends discovery through solutions, case studies, and integrations. Sabyr Nurgaliyev reports Reddit-driven ChatGPT citations without website changes. Paul Ogonowski pairs owned pages with buyer-reported attribution. The economics vary sharply: Micael Coutinho reached €300 MRR after nine months, while Hoffman reports roughly ten qualified weekly demos from comparison pages. Execution divides the field: Vasco advocates automated publishing, Coutinho favors weekly indexing work, and MicroConf challenges feature-table selling. Agency rankings also disagree on providers and pricing; both ask operators to judge pipeline rather than traffic.",
+      "executive_summary": "Win the evaluation, not merely the impression. Josh Gallant, Rob Hoffman, Minuttia, and Rock The Rankings put comparison content in front of buyers already weighing software. Federico Jorge builds the message from customer interviews; Gonçalo Builds extends discovery through solutions, case studies, and integrations. Sabyr Nurgaliyev reports Reddit-driven ChatGPT citations without website changes. Paul Ogonowski pairs owned pages with buyer-reported attribution. The economics vary sharply: Micael Coutinho reached €300 MRR after nine months, while Hoffman reports roughly ten qualified weekly demos from comparison pages. Execution divides the field: Vasco advocates automated publishing, Coutinho favors weekly indexing work, and MicroConf challenges feature-table selling. Agency rankings also disagree on providers and pricing; both ask operators to judge pipeline rather than traffic. [Agency Review Insider — 7smrgVmHACQ @ 00:07:56]",
       "key_metrics": [
         {
           "label": "Mock Clip recurring revenue",
@@ -6797,7 +6824,7 @@
           "value": "€300 MRR after 9 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Micael Coutinho reports reaching this recurring revenue with Mock Clip, with most or all traffic coming through SEO.",
-          "source": "Micael Coutinho ([KYpd0fJp3Qw @ 00:00:45])"
+          "source": "[Micael Coutinho — KYpd0fJp3Qw @ 00:00:45]"
         },
         {
           "label": "Viewst AI visibility movement",
@@ -6805,7 +6832,7 @@
           "value": "ChatGPT citations: 0 to 2; Google AI Overviews: 4 to 11",
           "confidence": "attributed_practitioner_claim",
           "context": "Sabyr Nurgaliyev reports these changes for a Reddit campaign presented as a 30-day engagement without website changes.",
-          "source": "Sabyr Nurgaliyev ([YVRP3QoP6bs @ 00:03:33])"
+          "source": "[Sabyr Nurgaliyev — YVRP3QoP6bs @ 00:03:33]"
         },
         {
           "label": "AI discovery attribution gap",
@@ -6813,7 +6840,7 @@
           "value": "2% of visits in analytics; 23% of new signups reporting AI",
           "confidence": "attributed_practitioner_claim",
           "context": "Paul Ogonowski contrasts analytics attribution with signup answers at a US company where they ran growth. The figures describe visits and signups, respectively.",
-          "source": "Paul Ogonowski ([smAcRrXdcgw @ 00:00:41])"
+          "source": "[Paul Ogonowski — smAcRrXdcgw @ 00:00:41]"
         },
         {
           "label": "Team Town comparison-page demos",
@@ -6821,7 +6848,7 @@
           "value": "Roughly 10 qualified demos every week",
           "confidence": "attributed_practitioner_claim",
           "context": "Rob Hoffman reports qualified demos from ideal customers through specific comparison pages and says the team tracks the activity using GA4.",
-          "source": "Rob Hoffman ([mPeQxVCunPU @ 00:32:55])"
+          "source": "[Rob Hoffman — mPeQxVCunPU @ 00:32:55]"
         }
       ],
       "sections": [
@@ -7360,7 +7387,7 @@
           "relevance": "Practitioner testimony describing the Claude Code research output used before automated page production."
         }
       ],
-      "revision": "1ca4ae82396c85fc"
+      "revision": "820298fb8f5d572b"
     },
     {
       "id": "Q12",
@@ -7374,7 +7401,7 @@
       "subtitle": "Onboarding to first value, cancellation flows, at-risk customer identification, churn prediction, dunning windows, payment recovery, and Churnkey, Dodo, GoHighLevel, Freemius, Gravy, and Recurly approaches",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "RonBuilds separates deliberate cancellations from failed-card losses, then checks activation, engagement, and acquisition channel before choosing a fix. Hormozi pushes hands-on onboarding; Dan Martell adds cohort instrumentation and at-risk monitoring. CSM Practice balances outcomes with relationships, while Gamify Data tests prediction against existing rules. Churnkey, Dodo, GoHighLevel, and Freemius combine retries with payment-update messages; Churnkey adds in-app recovery walls. Recurly reports 47% median recovery for one-to-seven-day windows versus 57.7% for fifteen-to-twenty-one-day windows. The approaches diverge: Gravy emphasizes dedicated human follow-up, while Churnkey promotes automated recovery. Vasco Aires builds a multistep cancellation sequence; Raaft emphasizes reason-matched offers and fixing broken cancellation paths. Ask a VC keeps gross losses visible even when account expansion makes net churn look better.",
+      "executive_summary": "RonBuilds separates deliberate cancellations from failed-card losses, then checks activation, engagement, and acquisition channel before choosing a fix. Hormozi pushes hands-on onboarding; Dan Martell adds cohort instrumentation and at-risk monitoring. CSM Practice balances outcomes with relationships, while Gamify Data tests prediction against existing rules. Churnkey, Dodo, GoHighLevel, and Freemius combine retries with payment-update messages; Churnkey adds in-app recovery walls. Recurly reports 47% median recovery for one-to-seven-day windows versus 57.7% for fifteen-to-twenty-one-day windows. The approaches diverge: Gravy emphasizes dedicated human follow-up, while Churnkey promotes automated recovery. Vasco Aires builds a multistep cancellation sequence; Raaft emphasizes reason-matched offers and fixing broken cancellation paths. Ask a VC keeps gross losses visible even when account expansion makes net churn look better. [Churnkey — vp4SwMY-QrM @ 00:02:21]",
       "key_metrics": [
         {
           "label": "Initial video activation",
@@ -7382,7 +7409,7 @@
           "value": "Around 50% in the first week",
           "confidence": "attributed_practitioner_claim",
           "context": "The founder speaking with Hormozi reports that around half of new users create their first video during the first week; only 10% edit their first photo.",
-          "source": "Business Beast Mode ([iGqudu6WmHs @ 00:00:51])"
+          "source": "[Business Beast Mode — iGqudu6WmHs @ 00:00:51]"
         },
         {
           "label": "Churnkey multichannel payment recovery",
@@ -7390,7 +7417,7 @@
           "value": "Up to 89%",
           "confidence": "attributed_practitioner_claim",
           "context": "Churnkey attributes this recovery claim to its combined recovery channels, including email, SMS, payment walls, and routing to the appropriate billing contact.",
-          "source": "Churnkey ([vp4SwMY-QrM @ 00:02:21])"
+          "source": "[Churnkey — vp4SwMY-QrM @ 00:02:21]"
         },
         {
           "label": "Gravy failed-revenue recovery",
@@ -7398,7 +7425,7 @@
           "value": "Average 51% within 30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Gravy reports this result for its payment-recovery framework, which emphasizes full-time focus, personalized follow-up, and visibility.",
-          "source": "Gravy ([7MuS7PqfUyo @ 00:01:20])"
+          "source": "[Gravy — 7MuS7PqfUyo @ 00:01:20]"
         },
         {
           "label": "Recurly recovery by dunning window",
@@ -7406,7 +7433,7 @@
           "value": "47% at 1–7 days; 57.7% at 15–21 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Recurly presents these merchant median recovery rates and recommends experimenting with window lengths for the individual business.",
-          "source": "Recurly ([eBy7DfSz09g @ 00:00:21])"
+          "source": "[Recurly — eBy7DfSz09g @ 00:00:21]"
         }
       ],
       "sections": [
@@ -7960,11 +7987,11 @@
           "relevance": "Practitioner testimony on comparing churn prediction with an existing operational rule."
         }
       ],
-      "revision": "6f05f2e2bf6c4f75"
+      "revision": "358769cfa3d9ec5f"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 68323,
+  "total_word_count": 68403,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol004_ai_micro_saas_corpus.json.",
-  "updated_at": "2026-11-24T15:53:32Z"
+  "updated_at": "2026-11-25T14:39:55Z"
 }

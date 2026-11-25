@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners split the intermediary ladder by deal size and buyer pool. Main Street business brokers sell owner-operated companies, mostly under $1 million in SDE or under $2 million to $5 million in value, to individual buyers through web listings, real-estate-style licensing and 10% to 15% success fees with nothing upfront. M&A advisors take over from roughly $5 million in value or $1 million-plus EBITDA, running structured auctions to private equity and strategic buyers, charging $5,000 to $25,000 upfront plus double Lehman success fees of 10-8-6-4-2. Investment bankers enter near $100 million with monthly retainers and $1 million to $2 million minimum success fees. Brokers lean on listing volume against a roughly 20% national close rate, while hybrid operators like Trent Lee and Michael Wildeveld import M&A-grade underwriting, CRM automation and proprietary buyer databases into Main Street deals.
+Practitioners split the intermediary ladder by deal size and buyer pool. Main Street business brokers sell owner-operated companies, mostly under $1 million in SDE or under $2 million to $5 million in value, to individual buyers through web listings, real-estate-style licensing and 10% to 15% success fees with nothing upfront. M&A advisors take over from roughly $5 million in value or $1 million-plus EBITDA, running structured auctions to private equity and strategic buyers, charging $5,000 to $25,000 upfront plus double Lehman success fees of 10-8-6-4-2. Investment bankers enter near $100 million with monthly retainers and $1 million to $2 million minimum success fees. Brokers lean on listing volume against a roughly 20% national close rate, while hybrid operators like Trent Lee and Michael Wildeveld import M&A-grade underwriting, CRM automation and proprietary buyer databases into Main Street deals. [American Business Intermediaries — LRGkOAsiUdQ @ 00:04:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Business broker nationwide success rate | About 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Business Intermediaries ([LRGkOAsiUdQ @ 00:04:06]) |
-| Double Lehman M&A success fee | 10% / 8% / 6% / 4% / 2% of purchase price by million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CompassPointCapital ([bjJIoxsFNY8 @ 00:01:33]) |
-| M&A advisor upfront fee | $15,000 to $25,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Digital Merchant ([NTugAc75tOg @ 00:04:28]) |
-| Private equity interest floor | Under $3 million to $5 million EBITDA, most PE groups not interested | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Exit On Your Terms ([Dx_mEuS7ipk @ 00:03:26]) |
+| Business broker nationwide success rate | About 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [American Business Intermediaries — LRGkOAsiUdQ @ 00:04:06] |
+| Double Lehman M&A success fee | 10% / 8% / 6% / 4% / 2% of purchase price by million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CompassPointCapital — bjJIoxsFNY8 @ 00:01:33] |
+| M&A advisor upfront fee | $15,000 to $25,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Digital Merchant — NTugAc75tOg @ 00:04:28] |
+| Private equity interest floor | Under $3 million to $5 million EBITDA, most PE groups not interested | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Exit On Your Terms — Dx_mEuS7ipk @ 00:03:26] |
 
 ## The Practitioner Consensus
 

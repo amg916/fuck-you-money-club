@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Imaging resale operators agree on one rule: a magnet bound for the secondhand market is deinstalled cold and energized, never quenched, because thermal shock can kill it and the helium bill is brutal. Block Imaging prices replacement helium at $20 to $30 a liter on magnets holding about 2,000 liters and wants levels kept above 70 percent. MRIPETCTSOURCE puts a 1.5T or 3T fill at 1,200 to 1,500 liters, about $60,000, with older units boiling off 5 to 10 liters a day. Buyers are told to purchase the whole system (coils, software, service records, room, and support), not the magnet photo, with extended contracts running one, three, or five years past warranty. Practitioners split on planned quenches for relocation, legacy helium magnets versus sealed 7-liter designs, and how far to trust manufacturer quench-pipe details.
+Imaging resale operators agree on one rule: a magnet bound for the secondhand market is deinstalled cold and energized, never quenched, because thermal shock can kill it and the helium bill is brutal. Block Imaging prices replacement helium at $20 to $30 a liter on magnets holding about 2,000 liters and wants levels kept above 70 percent. MRIPETCTSOURCE puts a 1.5T or 3T fill at 1,200 to 1,500 liters, about $60,000, with older units boiling off 5 to 10 liters a day. Buyers are told to purchase the whole system (coils, software, service records, room, and support), not the magnet photo, with extended contracts running one, three, or five years past warranty. Practitioners split on planned quenches for relocation, legacy helium magnets versus sealed 7-liter designs, and how far to trust manufacturer quench-pipe details. [Reclaim Atlas — XEbn26lA8EE @ 00:05:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Replacement Helium Price per Liter | $20 to $30 per liter on magnets holding around 2,000 liters | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Block Imaging ([_-e12TPIFxw @ 00:02:59]) |
-| Older-System Helium Boil-Off | 5 to 10 liters per day, up to $500 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MRIPETCTSOURCE ([Bu466hadTu0 @ 00:00:40]) |
-| Minimum Safe Helium Level | Above 70 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Block Imaging ([_-e12TPIFxw @ 00:03:19]) |
-| Sealed Magnet Helium Charge | 7 liters, filled at manufacturing and sealed for life | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | JHL SOLUTIONS ([1GAyLn0XcLI @ 00:03:22]) |
+| Replacement Helium Price per Liter | $20 to $30 per liter on magnets holding around 2,000 liters | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Block Imaging — _-e12TPIFxw @ 00:02:59] |
+| Older-System Helium Boil-Off | 5 to 10 liters per day, up to $500 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MRIPETCTSOURCE — Bu466hadTu0 @ 00:00:40] |
+| Minimum Safe Helium Level | Above 70 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Block Imaging — _-e12TPIFxw @ 00:03:19] |
+| Sealed Magnet Helium Charge | 7 liters, filled at manufacturing and sealed for life | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [JHL SOLUTIONS — 1GAyLn0XcLI @ 00:03:22] |
 
 ## The Practitioner Consensus: Keep the Magnet Cold, Sell the Whole System
 

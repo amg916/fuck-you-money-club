@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on a blunt reality: roughly 90% of commercial prospects already have a cleaner, so the first contract is won on dependability, pain diagnosis and follow-through rather than the lowest bid. AJ Simmons runs a phone-first machine of 100 calls a day, projecting 10-20 appointments and 1-2 closes a month, while Mike Mak and Commercial Cleaning CEO lean on power-base referrals, BNI and free proof cleans. Pricing runs on production rates, not square footage: Joseph D Adams uses 3,500-4,000 sq ft per hour for offices and targets a 30% margin. OctoClean Media pushes a pain-decision-budget qualification and floats a number 25-30% higher when budgets stall. The splits: AJ's relentless 'wearsome' follow-up versus Clean Ops Guide's respect for the client's timeline, and whether a website and Google profile matter at all.
+Practitioners converge on a blunt reality: roughly 90% of commercial prospects already have a cleaner, so the first contract is won on dependability, pain diagnosis and follow-through rather than the lowest bid. AJ Simmons runs a phone-first machine of 100 calls a day, projecting 10-20 appointments and 1-2 closes a month, while Mike Mak and Commercial Cleaning CEO lean on power-base referrals, BNI and free proof cleans. Pricing runs on production rates, not square footage: Joseph D Adams uses 3,500-4,000 sq ft per hour for offices and targets a 30% margin. OctoClean Media pushes a pain-decision-budget qualification and floats a number 25-30% higher when budgets stall. The splits: AJ's relentless 'wearsome' follow-up versus Clean Ops Guide's respect for the client's timeline, and whether a website and Google profile matter at all. [AJ SIMMONS — ZDdd0TDbbFo @ 00:03:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cold-Call Funnel Output | 100 calls/day = 2,000/month -> 10-20 appointments -> at least 1-2 closes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AJ SIMMONS ([ZDdd0TDbbFo @ 00:03:56]) |
-| Office Production Rate | 3,500-4,000 sq ft per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ONLY MAIDS PODCAST ([aQj7G__L-iE @ 00:05:57]) |
-| Target Contract Margin | 30% ($2,100 cost -> $3,000 price -> $900 profit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ONLY MAIDS PODCAST ([aQj7G__L-iE @ 00:07:34]) |
-| Closing Rate Lift | From 10% to 25-35% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cleaning Launch ([V84a_KWRYU4 @ 00:01:22]) |
+| Cold-Call Funnel Output | 100 calls/day = 2,000/month -> 10-20 appointments -> at least 1-2 closes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AJ SIMMONS — ZDdd0TDbbFo @ 00:03:56] |
+| Office Production Rate | 3,500-4,000 sq ft per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:05:57] |
+| Target Contract Margin | 30% ($2,100 cost -> $3,000 price -> $900 profit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:07:34] |
+| Closing Rate Lift | From 10% to 25-35% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cleaning Launch — V84a_KWRYU4 @ 00:01:22] |
 
 ## 1. The Practitioner Consensus
 

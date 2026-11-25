@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Super Bowl premium hospitality is sold as access, not seats. On Location president Paul Caine reports Super Bowl LX premium hospitality launched in May and sold out long before game week, with a thousand guests taken onto the field after the trophy ceremony, while the rest of the market reprices once the teams are set. Bloomberg ties price to matchup and venue, citing Super Bowl 58's average ticket of more than $9,000. GQ's Allegiant walkthrough brackets the ladder: $20,000 to $50,000 lower-bowl seats, $300,000 to $2.5 million suites and a $700,000 Wynn Field Club table. Forbes, Sportico and Morning Brew describe fewer, tiered suites kept as retained team revenue. Power Raider and Dave Chung run PSL and resale math around 10% fees, while MMG calls the Super Bowl one of the worst games to attend because the crowd is not die-hard.
+Super Bowl premium hospitality is sold as access, not seats. On Location president Paul Caine reports Super Bowl LX premium hospitality launched in May and sold out long before game week, with a thousand guests taken onto the field after the trophy ceremony, while the rest of the market reprices once the teams are set. Bloomberg ties price to matchup and venue, citing Super Bowl 58's average ticket of more than $9,000. GQ's Allegiant walkthrough brackets the ladder: $20,000 to $50,000 lower-bowl seats, $300,000 to $2.5 million suites and a $700,000 Wynn Field Club table. Forbes, Sportico and Morning Brew describe fewer, tiered suites kept as retained team revenue. Power Raider and Dave Chung run PSL and resale math around 10% fees, while MMG calls the Super Bowl one of the worst games to attend because the crowd is not die-hard. [Front Office Sports News — 6ufb5u4PcIQ @ 00:05:16]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Super Bowl suite price range at Allegiant Stadium | $300,000 to $2.5 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GQ ([nT-DpxVmqC0 @ 00:07:04]) |
-| Super Bowl 58 average ticket price | Over $9,000 average; $12,000 secondary; $5,000 to $7,000 cheapest | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bloomberg Television ([zXgujuB9yXw @ 00:01:31]) |
-| Allegiant Stadium secondary PSL transaction fee | 10% of the negotiated PSL price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Power Raider ([o_WpoJl9phM @ 00:04:19]) |
-| SoFi terrace suite versus top-section ticket | $41,000 per game suite (no alcohol) = 221 tickets at $185 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Morning Brew ([ow9KXpcvvEg @ 00:04:56]) |
+| Super Bowl suite price range at Allegiant Stadium | $300,000 to $2.5 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GQ — nT-DpxVmqC0 @ 00:07:04] |
+| Super Bowl 58 average ticket price | Over $9,000 average; $12,000 secondary; $5,000 to $7,000 cheapest | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bloomberg Television — zXgujuB9yXw @ 00:01:31] |
+| Allegiant Stadium secondary PSL transaction fee | 10% of the negotiated PSL price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Power Raider — o_WpoJl9phM @ 00:04:19] |
+| SoFi terrace suite versus top-section ticket | $41,000 per game suite (no alcohol) = 221 tickets at $185 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Morning Brew — ow9KXpcvvEg @ 00:04:56] |
 
 ## Section 1: The Practitioner Consensus
 

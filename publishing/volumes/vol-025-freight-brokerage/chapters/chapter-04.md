@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Freight agents and brokers split the same load differently. Practitioners agree the broker holds MC authority, the $75K bond, the back office and the credit risk. The agent is the front-end salesperson, paid a share of margin and never of gross. Splits cluster at 50 to 70%: new agents sit near 50%, while agents who bring shippers or volume reach 60 to 70%. In Matt Krause's math, a $300 margin pays an agent $180. Five shippers pay an agent $4,500 a week against $7,500 for an owner, but the owner carries $2,500 to $3,500 in startup costs plus factoring, insurance and receivables that can stretch to 65 days. Dennis Brown pegs top-100 broker margins at 14.99%. The disagreements center on book ownership, non-competes, Eagle Express's 100% commission with a 5% gross fee, and whether new brokers should ever recruit agents.
+Freight agents and brokers split the same load differently. Practitioners agree the broker holds MC authority, the $75K bond, the back office and the credit risk. The agent is the front-end salesperson, paid a share of margin and never of gross. Splits cluster at 50 to 70%: new agents sit near 50%, while agents who bring shippers or volume reach 60 to 70%. In Matt Krause's math, a $300 margin pays an agent $180. Five shippers pay an agent $4,500 a week against $7,500 for an owner, but the owner carries $2,500 to $3,500 in startup costs plus factoring, insurance and receivables that can stretch to 65 days. Dennis Brown pegs top-100 broker margins at 14.99%. The disagreements center on book ownership, non-competes, Eagle Express's 100% commission with a 5% gross fee, and whether new brokers should ever recruit agents. [Matt Krause — hhT4X32MspU @ 00:03:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Agent Take on a $300 Margin | $180 to the agent, $120 to the brokerage at a 60% split | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Krause ([hhT4X32MspU @ 00:01:29]) |
-| Top-100 Brokerage Average Margin | 14.99% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FreightBrokers ([6bYvpf5qJSY @ 00:10:08]) |
-| Owner Startup Cost vs Agent Startup Cost | $2,500 to $3,500 for an owner vs roughly $0 for an agent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Krause ([hhT4X32MspU @ 00:08:29]) |
-| Veteran Agent Split | About 67% of profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FreightBrokers ([jgNUpO0VPws @ 01:04:08]) |
+| Agent Take on a $300 Margin | $180 to the agent, $120 to the brokerage at a 60% split | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Krause — hhT4X32MspU @ 00:01:29] |
+| Top-100 Brokerage Average Margin | 14.99% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FreightBrokers — 6bYvpf5qJSY @ 00:10:08] |
+| Owner Startup Cost vs Agent Startup Cost | $2,500 to $3,500 for an owner vs roughly $0 for an agent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Krause — hhT4X32MspU @ 00:08:29] |
+| Veteran Agent Split | About 67% of profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FreightBrokers — jgNUpO0VPws @ 01:04:08] |
 
 ## Section 1: The Practitioner Consensus
 

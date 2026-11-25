@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Neocloud operators and multi-cloud brokers converge on one law: idle or stalled GPUs bleed money, so utilization, scheduling and portability decide who survives. Caleb Writes Code models a $25K H100 rented at $2.30/hr returning a 28% CAGR only at full utilization, with broad stocks winning below roughly 55%. Neoclouds list GPUs at roughly half to two-thirds of hyperscaler prices and up to 30-50% cheaper on contract, while SkyPilot's broker finds up to 3x on-demand and 9x spot price spreads across zones. Street mechanics center on queues with priority preemption, checkpointed spot runs saved near a 34-minute interval, and one YAML spec that fails over across clouds. Disagreement persists over provider picks, Slurm versus Kubernetes, and whether neocloud debt echoes the telecom bust, where a NY-LA circuit collapsed from $1.8M to under $150K a year.
+Neocloud operators and multi-cloud brokers converge on one law: idle or stalled GPUs bleed money, so utilization, scheduling and portability decide who survives. Caleb Writes Code models a $25K H100 rented at $2.30/hr returning a 28% CAGR only at full utilization, with broad stocks winning below roughly 55%. Neoclouds list GPUs at roughly half to two-thirds of hyperscaler prices and up to 30-50% cheaper on contract, while SkyPilot's broker finds up to 3x on-demand and 9x spot price spreads across zones. Street mechanics center on queues with priority preemption, checkpointed spot runs saved near a 34-minute interval, and one YAML spec that fails over across clouds. Disagreement persists over provider picks, Slurm versus Kubernetes, and whether neocloud debt echoes the telecom bust, where a NY-LA circuit collapsed from $1.8M to under $150K a year. [The gpuMaster — _tV0Elv_jIk @ 00:04:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Neocloud Break-Even Utilization | At or below ~55% utilization, broad stocks beat the neocloud | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Caleb Writes Code ([9u2hCf8FlW0 @ 00:01:22]) |
-| Cross-Cloud GPU Price Spread | Up to 3x on-demand and up to 9x spot | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | USENIX ([3Edw88b1bRg @ 00:07:21]) |
-| Scheduler Utilization Gap | ~45% default Kubernetes vs ~85% workload-aware, worth ~$150k per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Codemia ([a_zou7QahAo @ 00:04:38]) |
-| Optimal Spot Checkpoint Interval | ~34 minutes (square root of 2 x MTBI x save cost) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Code Notebook ([IZtzUfhm8LU @ 00:10:20]) |
+| Neocloud Break-Even Utilization | At or below ~55% utilization, broad stocks beat the neocloud | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Caleb Writes Code — 9u2hCf8FlW0 @ 00:01:22] |
+| Cross-Cloud GPU Price Spread | Up to 3x on-demand and up to 9x spot | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [USENIX — 3Edw88b1bRg @ 00:07:21] |
+| Scheduler Utilization Gap | ~45% default Kubernetes vs ~85% workload-aware, worth ~$150k per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Codemia — a_zou7QahAo @ 00:04:38] |
+| Optimal Spot Checkpoint Interval | ~34 minutes (square root of 2 x MTBI x save cost) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Code Notebook — IZtzUfhm8LU @ 00:10:20] |
 
 ## The Practitioner Consensus
 
@@ -77,7 +77,7 @@ The brokerage layer itself is mostly scheduling and provisioning plumbing. SkyPi
 > The operators who win on GPU arbitrage test before they sign, request capabilities instead of clusters, and price work rather than sticker hours.
 > - Run your own end-to-end workload in a roughly week-long POC before signing, and use multicloud optionality as negotiating leverage [Toronto Machine Learning Society (TMLS) — _oWJ0t-RW7o @ 00:07:47].
 > - Never build a plan around a chip that is only announced, and always test your own workload before you sign anything [The Code Notebook — IZtzUfhm8LU @ 00:04:26].
-> - Request intent, not hardware: a `network_tier: best` field gets translated to EFA or GPUDirect per cloud, with raw pod specs kept as an escape hatch [CNCF [Cloud Native Computing Foundation] — -czZES1U_Us @ 00:12:15].
+> - Request intent, not hardware: a `network_tier: best` field gets translated to EFA or GPUDirect per cloud, with raw pod specs kept as an escape hatch [CNCF [Cloud Native Computing Foundation] — -czZES1U_Us @ 00:12:15]. [CNCF (Cloud Native Computing Foundation) — -czZES1U_Us @ 00:13:11]
 > - Declare requirements, not clusters: the deployment asked for 8 GPUs with at least 140GB VRAM on vLLM, never named the cluster, and placed 2 replicas across AWS and CoreWeave [Modelplane — Wq9Ov_jlxlM @ 00:03:54].
 
 ## Where Practitioners Disagree & Alternative Playbooks
@@ -98,7 +98,7 @@ The third split is how to buy time on the iron. Caleb Writes Code treats contrac
 | Committed reservations versus chasing spot price spreads | Commit only when utilization exceeds one minus the discount offered | Chase up to nine times spot spreads across zones with ILP | The Code Notebook ([IZtzUfhm8LU @ 00:07:33]); USENIX ([3Edw88b1bRg @ 00:07:21]) |
 | Slurm versus Kubernetes as the cluster control plane | Run Slurm on Kubernetes through SUNK with backfill and priority scheduling | Managed Kubernetes plus VMs because Slurm limits isolation and serving | SkyPilot ([vdP0fhqpYZs @ 00:01:56]); Toronto Machine Learning Society (TMLS) ([_oWJ0t-RW7o @ 00:11:41]) |
 | Proprietary integrated stack versus an open fleet layer | Use the vendor-integrated stack that claims jobs run better there | Keep the multi-cloud layer open, Apache-licensed and built on Crossplane | SkyPilot ([vdP0fhqpYZs @ 00:15:59]); Modelplane ([Wq9Ov_jlxlM @ 00:02:46]) |
-| Which cost metric should drive GPU procurement decisions | Market rate cards from $1 to $5 per GPU-hour set pricing | Track cost per training run, per token and per request instead | Caleb Writes Code ([9u2hCf8FlW0 @ 00:00:32]); The gpuMaster ([_tV0Elv_jIk @ 00:07:32]) |
+| Which cost metric should drive GPU procurement decisions | Market rate cards from $1 to $5 per GPU-hour set pricing | Track cost per training run, per token and per request instead | Caleb Writes Code ([9u2hCf8FlW0 @ 00:00:32]); [The gpuMaster — _tV0Elv_jIk @ 00:07:32] |
 
 ## Firsthand Failure Modes, Traps & Economics Checks
 

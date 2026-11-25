@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Forwarders, customs brokers, inventory-software operators and e-commerce finance modelers agree on one rule: the supplier invoice is only the starting point. Landed cost per unit is goods plus freight, insurance, duty, taxes, fees and delivery, divided by units received. CandiMentor's worked example turns a $10 supplier price into $12 per unit. Trade Counsel stacks 3.4%, 7.5% and 12.5% layers into 23.4% duty on Chinese plastic bins. ICandT shows a $100 China gearbox quote landing at $190.17. SKUio puts estimated duty into stock cost at receipt and corrects it once the broker's bill arrives. The practitioners split on three questions: FOB-valuation countries like the US versus CIF-valuation countries, DDP quotes versus export pricing, and whether to allocate shared freight by value or by weight. Racklify adds a parcel point: dimensional-weight pricing means you pay for the whole box, so fill it.
+Forwarders, customs brokers, inventory-software operators and e-commerce finance modelers agree on one rule: the supplier invoice is only the starting point. Landed cost per unit is goods plus freight, insurance, duty, taxes, fees and delivery, divided by units received. CandiMentor's worked example turns a $10 supplier price into $12 per unit. Trade Counsel stacks 3.4%, 7.5% and 12.5% layers into 23.4% duty on Chinese plastic bins. ICandT shows a $100 China gearbox quote landing at $190.17. SKUio puts estimated duty into stock cost at receipt and corrects it once the broker's bill arrives. The practitioners split on three questions: FOB-valuation countries like the US versus CIF-valuation countries, DDP quotes versus export pricing, and whether to allocate shared freight by value or by weight. Racklify adds a parcel point: dimensional-weight pricing means you pay for the whole box, so fill it. [RRA Group | Freight Forwarding & Logistics — 007vdtJ5XrY @ 00:01:18]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| True unit cost versus supplier price | $12 per unit versus $10 supplier price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Intel by CandiMentor ([CvHvBnjwlJg @ 00:05:57]) |
-| Stacked US duty on Chinese plastic bins | 23.4% ($2,340 on $10,000 of goods) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Trade Counsel ([-WXoF_u08g0 @ 00:01:56]) |
-| Offshore gearbox landed cost | $100 China quote lands at $190.17 versus $117.63 from a US supplier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ICandT ([ebKN15qGOxo @ 00:05:45]) |
-| Customs duty share of jewelry landed cost | $1.65 of an $11.93 unit landed cost, close to 14% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SKUio ([DFZ8XDRkuCE @ 00:04:33]) |
+| True unit cost versus supplier price | $12 per unit versus $10 supplier price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Intel by CandiMentor — CvHvBnjwlJg @ 00:05:57] |
+| Stacked US duty on Chinese plastic bins | 23.4% ($2,340 on $10,000 of goods) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Trade Counsel — -WXoF_u08g0 @ 00:01:56] |
+| Offshore gearbox landed cost | $100 China quote lands at $190.17 versus $117.63 from a US supplier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ICandT — ebKN15qGOxo @ 00:05:45] |
+| Customs duty share of jewelry landed cost | $1.65 of an $11.93 unit landed cost, close to 14% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SKUio — DFZ8XDRkuCE @ 00:04:33] |
 
 ## The Practitioner Consensus
 

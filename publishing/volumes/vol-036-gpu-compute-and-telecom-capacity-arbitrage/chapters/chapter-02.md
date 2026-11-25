@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one verdict: in data-center AI silicon, memory capacity and bandwidth price the asset, not headline teraflops. Hitesh C., Screwdriver Science and AI Andrew all show H100-class parts starving at under one percent utilization during decode, while Cloud Ninjas and Supermicro confirm the tradeable unit is an 8-GPU SXM/HGX baseboard with a 1:1 GPU-to-NIC ratio. Street mechanics run from SysTelligence's ipmitool fan override and a 1,000-hour payback on a $250K box, to LOCKBREAK's $8 voltage-glitch board turning a $2,500 CMP 170HX into 80 GB and 85.9 TF. Disagreements are sharp: Cyfuture AI claims the H200 runs up to 45% faster, Gimel12 measured near-parity on Ollama, and AI Andrew plus Tomorrow Engineered argue challenger chips beat GPUs on energy per token.
+Practitioners converge on one verdict: in data-center AI silicon, memory capacity and bandwidth price the asset, not headline teraflops. Hitesh C., Screwdriver Science and AI Andrew all show H100-class parts starving at under one percent utilization during decode, while Cloud Ninjas and Supermicro confirm the tradeable unit is an 8-GPU SXM/HGX baseboard with a 1:1 GPU-to-NIC ratio. Street mechanics run from SysTelligence's ipmitool fan override and a 1,000-hour payback on a $250K box, to LOCKBREAK's $8 voltage-glitch board turning a $2,500 CMP 170HX into 80 GB and 85.9 TF. Disagreements are sharp: Cyfuture AI claims the H200 runs up to 45% faster, Gimel12 measured near-parity on Ollama, and AI Andrew plus Tomorrow Engineered argue challenger chips beat GPUs on energy per token. [Hitesh C. — fKrvPg4P6KY @ 00:00:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Hardware-unlocked CMP 170HX OpenCL FP16 throughput | 85.9 TF versus 72.5 TF retail A100 and 50.1 TF software-only unlock | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LOCKBREAK ([k-M24u2WcZw @ 00:05:44]) |
-| Bare-metal 8-GPU server payback against rental pricing | ~$250K server versus $30/GPU-hr ($240/hr) pays back in ~1,000 hours, about 6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SysTelligence ([2tGJAc9AgQI @ 00:11:58]) |
-| Measured H200 versus H100 decode throughput on Ollama | H100 at 36.6 tok/s against an H200 showing effectively no gain, both near 600 W | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gimel12 ([gD-lTOjHc04 @ 00:03:51]) |
-| NorthPole energy per token against H100 | 72.7x less energy per token, 288 cards at ~30 kW air-cooled versus NVL72 at ~120 kW liquid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AI Andrew ([vj8GAlW7mQo @ 00:00:52]) |
+| Hardware-unlocked CMP 170HX OpenCL FP16 throughput | 85.9 TF versus 72.5 TF retail A100 and 50.1 TF software-only unlock | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LOCKBREAK — k-M24u2WcZw @ 00:05:44] |
+| Bare-metal 8-GPU server payback against rental pricing | ~$250K server versus $30/GPU-hr ($240/hr) pays back in ~1,000 hours, about 6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SysTelligence — 2tGJAc9AgQI @ 00:11:58] |
+| Measured H200 versus H100 decode throughput on Ollama | H100 at 36.6 tok/s against an H200 showing effectively no gain, both near 600 W | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Gimel12 — gD-lTOjHc04 @ 00:03:51] |
+| NorthPole energy per token against H100 | 72.7x less energy per token, 288 cards at ~30 kW air-cooled versus NVL72 at ~120 kW liquid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AI Andrew — vj8GAlW7mQo @ 00:00:52] |
 
 ## Section 1 - The Practitioner Consensus
 

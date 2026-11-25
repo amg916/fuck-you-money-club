@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Medical courier operators agree the specialized lanes, STAT, cold chain, specimens, and organs, pay more but gate entry behind certifications, OSHA-compliant coolers, and relationships. HIPAA and bloodborne pathogen training are the baseline, with stacks running to ten credentials and a $90 seven-course pack. Coolers must be leak proof, puncture resistant, and biohazard marked, carrying a spill kit, baggies, gloves, and alcohol-based rubs, with dry ice or frozen cool packs layered by temperature. The money mechanic for solo drivers is stacking STAT runs onto paid routes only when the detour stays short, since a $50 STAT 40 miles out can be a trap. Pay climbs from $16 to $22 hourly employed to $28 to $65 hourly on direct facility contracts, while practitioners split on a two-certificate minimum versus a ten-credential stack and warn of dry ice asphyxiation and on-call strain.
+Medical courier operators agree the specialized lanes, STAT, cold chain, specimens, and organs, pay more but gate entry behind certifications, OSHA-compliant coolers, and relationships. HIPAA and bloodborne pathogen training are the baseline, with stacks running to ten credentials and a $90 seven-course pack. Coolers must be leak proof, puncture resistant, and biohazard marked, carrying a spill kit, baggies, gloves, and alcohol-based rubs, with dry ice or frozen cool packs layered by temperature. The money mechanic for solo drivers is stacking STAT runs onto paid routes only when the detour stays short, since a $50 STAT 40 miles out can be a trap. Pay climbs from $16 to $22 hourly employed to $28 to $65 hourly on direct facility contracts, while practitioners split on a two-certificate minimum versus a ten-credential stack and warn of dry ice asphyxiation and on-call strain. [Medical Courier Connection — oF-_Ka8kNzk @ 00:03:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Direct Facility Contract Hourly Rate | $28 to $65 an hour or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MONEY CENTRAL ([GN6voRihdrc @ 00:03:18]) |
-| Monthly Income With Three-Plus Direct Contracts | $5,000 to $9,000 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MONEY CENTRAL ([GN6voRihdrc @ 00:03:34]) |
-| Independent Setup Cost | $300 to $600 total | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MONEY CENTRAL ([GN6voRihdrc @ 00:03:34]) |
-| Medical Courier Certification Pack Price | $90 for seven self-paced courses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HIPAA Training ([zLJq8PlUMDQ @ 00:01:10]) |
+| Direct Facility Contract Hourly Rate | $28 to $65 an hour or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MONEY CENTRAL — GN6voRihdrc @ 00:03:18] |
+| Monthly Income With Three-Plus Direct Contracts | $5,000 to $9,000 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MONEY CENTRAL — GN6voRihdrc @ 00:03:34] |
+| Independent Setup Cost | $300 to $600 total | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MONEY CENTRAL — GN6voRihdrc @ 00:03:34] |
+| Medical Courier Certification Pack Price | $90 for seven self-paced courses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HIPAA Training — zLJq8PlUMDQ @ 00:01:10] |
 
 ## Section 1: The Practitioner Consensus
 

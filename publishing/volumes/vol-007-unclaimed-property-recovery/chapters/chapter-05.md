@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners hunting business-name unclaimed funds agree on one core truth: the money sits in perpetual state custody, the search is free, and most misses come from searching wrong. Как се прави walkthroughs in North Dakota, Minnesota, South Carolina and Oklahoma hammer the same portal trap: put the company in the last-name field and leave first name blank, or commercial records vanish. Every operator stacks name variants (DBAs, truncations, dropped suffixes, acquired entities, old zip codes) and backs claims with FEIN proof, officer authority and a historical-address link. Numbers run from Colorado's 10 MB, five-file upload rules and 6 to 12 month merger cycles to Georgia's 10% agent cap versus 30% CDR cap. The sharpest split: explainer channels tell owners to skip locators, while David Church works business lists as a locator, targeting 15 to 20 corporations to land two or three.
+Practitioners hunting business-name unclaimed funds agree on one core truth: the money sits in perpetual state custody, the search is free, and most misses come from searching wrong. Как се прави walkthroughs in North Dakota, Minnesota, South Carolina and Oklahoma hammer the same portal trap: put the company in the last-name field and leave first name blank, or commercial records vanish. Every operator stacks name variants (DBAs, truncations, dropped suffixes, acquired entities, old zip codes) and backs claims with FEIN proof, officer authority and a historical-address link. Numbers run from Colorado's 10 MB, five-file upload rules and 6 to 12 month merger cycles to Georgia's 10% agent cap versus 30% CDR cap. The sharpest split: explainer channels tell owners to skip locators, while David Church works business lists as a locator, targeting 15 to 20 corporations to land two or three. [Как се прави — M3F5IgHI7Ow @ 00:02:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Locator Volume Conversion Rate | 2 to 3 collections per 15 to 20 corporations contacted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([EFuzXe23Q7I @ 00:15:44]) |
-| Colorado Claim Upload Hard Limits | 10 MB per file, 5 files per upload session | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Как се прави ([2_XKdBsmJ5c @ 00:04:44]) |
-| Merged or Dissolved Entity Claim Cycle | 6 to 12 months (vs 90 to 150 days for standard cash claims under $5,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Как се прави ([2_XKdBsmJ5c @ 00:03:58]) |
-| Georgia General Agent Fee Cap | 10% maximum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Как се прави ([WHTvjELqLw0 @ 00:06:40]) |
+| Locator Volume Conversion Rate | 2 to 3 collections per 15 to 20 corporations contacted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — EFuzXe23Q7I @ 00:15:44] |
+| Colorado Claim Upload Hard Limits | 10 MB per file, 5 files per upload session | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Как се прави ([Practitioner — 2_XKdBsmJ5c @ 00:04:44]) |
+| Merged or Dissolved Entity Claim Cycle | 6 to 12 months (vs 90 to 150 days for standard cash claims under $5,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Как се прави ([Practitioner — 2_XKdBsmJ5c @ 00:03:58]) |
+| Georgia General Agent Fee Cap | 10% maximum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Как се прави ([Practitioner — WHTvjELqLw0 @ 00:06:40]) |
 
 ## Section 1: The Practitioner Consensus
 

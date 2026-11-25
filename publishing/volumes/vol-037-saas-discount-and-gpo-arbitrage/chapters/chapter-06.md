@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners selling UCaaS and CCaaS through the partner channel converge on one play: the broker or advisor owns the deal, the vendor pays the fee, and the customer pays nothing for representation. AeroCom's Mike Smith prices Zoom Phone Unlimited below $10 against a $15 list and Metered near $5 against $10, while Telarus partners chase a 15x SPIFF on RingCX and RingCentral's Channel Harmony limits conflict. Zoom executives size the channel TAM above $200B and push dedicated practices, AI voicebots, and bundled security. Contact center features are sliding into the base UCaaS license, opening $20-$25 add-on upsells. Disagreements are sharp: Brian Nichols attacks RingCentral's Trustpilot and BBB record, analysts call Zoom Contact Center a 1.0 product, and full contact center pricing is quoted anywhere from $69 to $149 per agent.
+Practitioners selling UCaaS and CCaaS through the partner channel converge on one play: the broker or advisor owns the deal, the vendor pays the fee, and the customer pays nothing for representation. AeroCom's Mike Smith prices Zoom Phone Unlimited below $10 against a $15 list and Metered near $5 against $10, while Telarus partners chase a 15x SPIFF on RingCX and RingCentral's Channel Harmony limits conflict. Zoom executives size the channel TAM above $200B and push dedicated practices, AI voicebots, and bundled security. Contact center features are sliding into the base UCaaS license, opening $20-$25 add-on upsells. Disagreements are sharp: Brian Nichols attacks RingCentral's Trustpilot and BBB record, analysts call Zoom Contact Center a 1.0 product, and full contact center pricing is quoted anywhere from $69 to $149 per agent. [AeroCom Inc — H1SvYMYWK1o @ 00:01:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Zoom Phone Unlimited street price | Below $10/user/month (sometimes $8-$9) against a $15 list price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AeroCom Inc ([viRtp8k9GAo @ 00:03:12]) |
-| RingCX partner SPIFF | 15x SPIFF plus increased residuals through year-end | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Telarus ([8ge4I4KL5kQ @ 00:10:59]) |
-| Zoom channel total addressable market | $200B+ by end of decade | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UC Today News ([dqTXnYdAKdQ @ 00:10:09]) |
-| Customer Engagement Pack vs full contact center | $20/supervisor/month vs $100+/agent/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AeroCom Inc ([auYElw4sYi8 @ 00:13:34]) |
+| Zoom Phone Unlimited street price | Below $10/user/month (sometimes $8-$9) against a $15 list price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AeroCom Inc — viRtp8k9GAo @ 00:03:12] |
+| RingCX partner SPIFF | 15x SPIFF plus increased residuals through year-end | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Telarus — 8ge4I4KL5kQ @ 00:10:59] |
+| Zoom channel total addressable market | $200B+ by end of decade | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UC Today News — dqTXnYdAKdQ @ 00:10:09] |
+| Customer Engagement Pack vs full contact center | $20/supervisor/month vs $100+/agent/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AeroCom Inc — auYElw4sYi8 @ 00:13:34] |
 
 ## The Practitioner Consensus
 

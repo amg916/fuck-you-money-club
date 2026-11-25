@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Benefits lawyers, brokers and compliance shops converge on one message: the CAA makes every ERISA health plan sponsor, fully insured groups included, a fiduciary who can delegate tasks but never liability. The street playbook is to strip gag clauses from carrier, ASO and PBM contracts, attest every year, force brokers and consultants expecting more than $1,000 to disclose direct and indirect compensation in dollars and cents, and terminate holdouts within 90 days after a missed 30-day disclosure window. The numbers set the stakes: $100 per day per employee in penalties, a Florida school system that expected about $195,000 in provider pay and found roughly $4 million, and DFVCP cutting late Form 5500 penalties from $2,739 to $10 a day. Practitioners split on the attestation date (December 27 versus December 31), on the bill's length (1,100 versus 6,000 pages), and on whether vendor payments can ever lower a sponsor's fees.
+Benefits lawyers, brokers and compliance shops converge on one message: the CAA makes every ERISA health plan sponsor, fully insured groups included, a fiduciary who can delegate tasks but never liability. The street playbook is to strip gag clauses from carrier, ASO and PBM contracts, attest every year, force brokers and consultants expecting more than $1,000 to disclose direct and indirect compensation in dollars and cents, and terminate holdouts within 90 days after a missed 30-day disclosure window. The numbers set the stakes: $100 per day per employee in penalties, a Florida school system that expected about $195,000 in provider pay and found roughly $4 million, and DFVCP cutting late Form 5500 penalties from $2,739 to $10 a day. Practitioners split on the attestation date (December 27 versus December 31), on the bill's length (1,100 versus 6,000 pages), and on whether vendor payments can ever lower a sponsor's fees. [Clear Value Benefit Compliance — wEKxSVkV2NA @ 00:01:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Statutory Penalty Exposure Per Employee | $100 per day per employee; a 1,000-employee group faces $100,000 a day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Self-Funded ([I7g6idLkgrc @ 00:37:43]) |
-| DFVCP Late Form 5500 Penalty Spread | $2,739 per day per plan outside DFVCP versus $10 per day inside, capped at $1,500 small / $4,000 large | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HR Service, Inc. ([K_Kmaqdjrns @ 00:09:00]) |
-| Broker and Consultant Disclosure Trigger | More than $1,000 in expected direct or indirect compensation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Leapfrog Group ([QU7rxyEAEjQ @ 00:10:51]) |
-| Hidden Service-Provider Compensation Found | About $195,000 expected versus about $4 million actual over four years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OneVision ([ks-F1VjDtk4 @ 00:17:25]) |
+| Statutory Penalty Exposure Per Employee | $100 per day per employee; a 1,000-employee group faces $100,000 a day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Self-Funded — I7g6idLkgrc @ 00:37:43] |
+| DFVCP Late Form 5500 Penalty Spread | $2,739 per day per plan outside DFVCP versus $10 per day inside, capped at $1,500 small / $4,000 large | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HR Service, Inc. — K_Kmaqdjrns @ 00:09:00] |
+| Broker and Consultant Disclosure Trigger | More than $1,000 in expected direct or indirect compensation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Leapfrog Group — QU7rxyEAEjQ @ 00:10:51] |
+| Hidden Service-Provider Compensation Found | About $195,000 expected versus about $4 million actual over four years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OneVision — ks-F1VjDtk4 @ 00:17:25] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators running mass-tort and PI volume on Filevine, Litify and Case Cube converge on one rule: the case-management platform must be the single system of record, with intake, medicals, liens, trust and settlement inside one controlled stack. LawAccounting shows a $2M IOLTA wire auto-allocated by demand into 12 receipts, a check run producing 48 checks, and fee codes that block progress unless they total 100%. Vineskills engineers price Zapier at about $30/month for 750 tasks versus roughly $3,300/month near 1M tasks at mass-tort volume, and warn that on-save triggers, loops and bulk live-environment writes burn tasks or spawn ten thousand items. Disagreement centers on walled-garden client portals, how far to trust AI chronologies, and whether native automation, Workato or Zapier comes first.
+Operators running mass-tort and PI volume on Filevine, Litify and Case Cube converge on one rule: the case-management platform must be the single system of record, with intake, medicals, liens, trust and settlement inside one controlled stack. LawAccounting shows a $2M IOLTA wire auto-allocated by demand into 12 receipts, a check run producing 48 checks, and fee codes that block progress unless they total 100%. Vineskills engineers price Zapier at about $30/month for 750 tasks versus roughly $3,300/month near 1M tasks at mass-tort volume, and warn that on-save triggers, loops and bulk live-environment writes burn tasks or spawn ten thousand items. Disagreement centers on walled-garden client portals, how far to trust AI chronologies, and whether native automation, Workato or Zapier comes first. [LawAccounting — dqv7XkRgaQQ @ 00:08:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Zapier Professional Plan Cost and Capacity | About $30/month (monthly billing) for 750 tasks, roughly 250 cases/month at 2-3 tasks per case | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vineskills ([oNoHY7832hw @ 00:31:13]) |
-| Mass-Tort Automation Task Volume | About 1M tasks or more, costing about $3,300/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vineskills ([oNoHY7832hw @ 00:31:30]) |
-| Bulk Settlement Check Run Output | 48 checks from a $393,000 spread with cap-override % | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LawAccounting ([dqv7XkRgaQQ @ 00:11:11]) |
-| AI Fields Medical Record Processing Time | About 5-10 minutes for a couple hundred pages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Levinson and Stefani Injury Lawyers ([TrEm-Mk2jeQ @ 00:19:47]) |
+| Zapier Professional Plan Cost and Capacity | About $30/month (monthly billing) for 750 tasks, roughly 250 cases/month at 2-3 tasks per case | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vineskills — oNoHY7832hw @ 00:31:13] |
+| Mass-Tort Automation Task Volume | About 1M tasks or more, costing about $3,300/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vineskills — oNoHY7832hw @ 00:31:30] |
+| Bulk Settlement Check Run Output | 48 checks from a $393,000 spread with cap-override % | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LawAccounting — dqv7XkRgaQQ @ 00:11:11] |
+| AI Fields Medical Record Processing Time | About 5-10 minutes for a couple hundred pages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Levinson and Stefani Injury Lawyers — TrEm-Mk2jeQ @ 00:19:47] |
 
 ## Section 1: The Practitioner Consensus
 

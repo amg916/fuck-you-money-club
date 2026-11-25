@@ -62,7 +62,8 @@
           "detection_metric": "County/state rejection notice rate and days-to-payout variance",
           "fallback": "Diversify across multi-state dockets and use attorney-backed filing partnerships where required"
         }
-      ]
+      ],
+      "practitioner_reference": "[Newton Campos — LOtte4Lq1OY @ 00:14:40]"
     },
     {
       "id": "expired_chrome_extension_acquisitions",
@@ -92,7 +93,8 @@
           "detection_metric": "Zero CWS permission-scope expansion without user opt-in and daily 1-star review velocity monitor",
           "fallback": "Never inject hidden tracking or background ad scripts; keep existing permissions narrow, grandfather all legacy free features, and monetize strictly via additive Pro workflows"
         }
-      ]
+      ],
+      "practitioner_reference": "[jackhaigh — _m1Q0kLTooU @ 00:03:43]"
     },
     {
       "id": "chapter11_trade_claim_convenience_class_rollup",
@@ -123,7 +125,8 @@
           "detection_metric": "Objection rate and eligible allowed value per portfolio",
           "fallback": "Stop affected purchases, enforce documented seller recourse where available, and price only supported general-unsecured recoveries"
         }
-      ]
+      ],
+      "practitioner_reference": "[Escamilla Law Office — ZGklOUqHKYg @ 00:15:25]"
     },
     {
       "id": "aged_shelf_corp_tradeline_credit_stacking",
@@ -154,7 +157,8 @@
           "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
           "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[CandiMentor — siH_wi11PX8 @ 00:04:52]"
     },
     {
       "id": "ferc_grid_interconnection_queue_land_speculation",
@@ -185,7 +189,8 @@
           "detection_metric": "Study cost revisions and unresolved interconnection milestones",
           "fallback": "Let contingent options lapse or reposition land for independently viable uses without claiming secured power"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bridgeyard — wjVsYwI5G_E @ 00:01:40]"
     },
     {
       "id": "wotc_hourly_payroll_tax_credit_contingency_engine",
@@ -216,7 +221,8 @@
           "detection_metric": "Deadline exceptions, certification denials, and unsupported expense share",
           "fallback": "Exclude unsupported claims and use compliant fixed-fee payroll and research-documentation services under independent tax review"
         }
-      ]
+      ],
+      "practitioner_reference": "[Hans Goldstein: Tax & Exit Planning — I8L23gqP5to @ 00:02:19]"
     },
     {
       "id": "solar_tax_equity_depreciation_strip_syndication",
@@ -247,7 +253,8 @@
           "detection_metric": "Unresolved tax opinion conditions and securities compliance exceptions",
           "fallback": "Suspend solicitation and closing, use appropriately licensed intermediaries, and restructure only as independently reviewed genuine equity ownership"
         }
-      ]
+      ],
+      "practitioner_reference": "[SBA Ray — BJojYQ4nJho @ 00:05:41]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -311,7 +318,7 @@
       "subtitle": "ETA defined by professors, brokers, and attorneys; search funds vs. buying outright; startup failure risk vs. acquired cash flow; who ETA fits; and university ETA programs from HBS, Booth, MIT-adjacent, INSEAD, UW, and Texas A&M",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from HBS, Booth, INSEAD, the brokerage desk and the M&A bar converge on one thesis: buy a cash-flowing small business rather than build one. Startups fail at roughly one in five in year one and half by year five, while the SBA default rate sits at 2%, and small firms trade at a half to a third of private equity multiples. The street mechanics are specific: source through brokers, trade-show lists and direct outreach; screen at about 4x cash flow; close on an LOI, 60 days of diligence and a QoE; and fund with SBA 7(a) debt up to $5M, a seller note and $100-150K of working capital. Disagreements center on brokers, who are fertile ground to one buyer and picked over to another; deal-size floors; entry multiples of 4x versus 6.3x; and whether to take investor money.",
+      "executive_summary": "Practitioners from HBS, Booth, INSEAD, the brokerage desk and the M&A bar converge on one thesis: buy a cash-flowing small business rather than build one. Startups fail at roughly one in five in year one and half by year five, while the SBA default rate sits at 2%, and small firms trade at a half to a third of private equity multiples. The street mechanics are specific: source through brokers, trade-show lists and direct outreach; screen at about 4x cash flow; close on an LOI, 60 days of diligence and a QoE; and fund with SBA 7(a) debt up to $5M, a seller note and $100-150K of working capital. Disagreements center on brokers, who are fertile ground to one buyer and picked over to another; deal-size floors; entry multiples of 4x versus 6.3x; and whether to take investor money. [Acquiring Minds — c1OtHjDpymM @ 00:06:00]",
       "key_metrics": [
         {
           "label": "Average ETA Return on Investment",
@@ -319,7 +326,7 @@
           "value": "34% average ROI versus about 9-10% for the stock market",
           "confidence": "attributed_practitioner_claim",
           "context": "Stanford data cited at the William & Mary ETA session as the average return across the ETA ecosystem.",
-          "source": "Joel Ankney ([cl31TiHq92Y @ 00:06:23])"
+          "source": "[Joel Ankney — cl31TiHq92Y @ 00:06:23]"
         },
         {
           "label": "Small-Firm Multiple Discount",
@@ -327,7 +334,7 @@
           "value": "$1M EBITDA sells for about $4M; $10M EBITDA sells for $100M at 10x",
           "confidence": "attributed_practitioner_claim",
           "context": "Ruback and Yudkoff on small-firm multiples running roughly half to a third of private equity multiples, their 'magic is in the multiples' thesis.",
-          "source": "Acquiring Minds ([c1OtHjDpymM @ 00:07:37])"
+          "source": "[Acquiring Minds — c1OtHjDpymM @ 00:07:37]"
         },
         {
           "label": "SBA Default Rate vs Startup Failure",
@@ -335,7 +342,7 @@
           "value": "2% SBA default rate versus 20% startup failure in year one",
           "confidence": "attributed_practitioner_claim",
           "context": "Dallas M&A attorney Kevin Henderson comparing acquisition loan defaults with first-year startup mortality.",
-          "source": "Kevin Henderson ([YXFpxJrIjD0 @ 00:08:33])"
+          "source": "[Kevin Henderson — YXFpxJrIjD0 @ 00:08:33]"
         },
         {
           "label": "Search Fund Loss Distribution",
@@ -343,7 +350,7 @@
           "value": "About 20% partial loss and 10% total loss; search fund IRR 25-35% versus VC 13-15%",
           "confidence": "attributed_practitioner_claim",
           "context": "INSEAD citing Stanford, PitchBook and Cambridge Associates data, contrasted with VC total-loss rates of up to 90%.",
-          "source": "INSEAD ([i7FBr84AUfY @ 00:07:55])"
+          "source": "[INSEAD — i7FBr84AUfY @ 00:07:55]"
         }
       ],
       "sections": [
@@ -980,7 +987,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "d443ab672806bee3"
+      "revision": "e935838be9ecdab2"
     },
     {
       "id": "Q2",
@@ -994,7 +1001,7 @@
       "subtitle": "Walker Deibel's acquisition-entrepreneurship framework, the four paths of acquisition, acquiring vs. innovating, buying retiring boomers' businesses with little cash down, rookie buyer mistakes, Hormozi's warning on holdcos and hired operators, and the step-by-step buy-side process",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Walker Deibel, Alex Hormozi, Neil Rice and Jonathan Jay all treat buying an existing, cash-flowing company as the play. Deibel pegs acquisition-entrepreneur success at 98% against roughly 10% for startups. SBA acquisition loans default under 1.7%, while 75% of VC-backed startups go to zero. Boomers retiring at 11,000 a day, with about $10T in business value changing hands, supply the deals. The mechanics are specific: target $1-5M revenue, pay 2.5-4.5x earnings, and finance up to 90% with SBA debt capped at $5M plus a personal guarantee. Run diligence legal first, then financial, then operational, and change processes in months 3-7. Deibel sends buyers to brokers to save two years; Jay sends beginners off-market. Rice leans on seller financing; Deibel has never used it. Hormozi and Deibel attack no-money-down; Jay sells training on it.",
+      "executive_summary": "Walker Deibel, Alex Hormozi, Neil Rice and Jonathan Jay all treat buying an existing, cash-flowing company as the play. Deibel pegs acquisition-entrepreneur success at 98% against roughly 10% for startups. SBA acquisition loans default under 1.7%, while 75% of VC-backed startups go to zero. Boomers retiring at 11,000 a day, with about $10T in business value changing hands, supply the deals. The mechanics are specific: target $1-5M revenue, pay 2.5-4.5x earnings, and finance up to 90% with SBA debt capped at $5M plus a personal guarantee. Run diligence legal first, then financial, then operational, and change processes in months 3-7. Deibel sends buyers to brokers to save two years; Jay sends beginners off-market. Rice leans on seller financing; Deibel has never used it. Hormozi and Deibel attack no-money-down; Jay sells training on it. [Making Billions with Ryan Miller — iYE-lc1tFUI @ 00:42:03]",
       "key_metrics": [
         {
           "label": "Acquisition Entrepreneur Success Rate",
@@ -1002,7 +1009,7 @@
           "value": "98% (vs. about 10% for startups and 25% for VC-backed companies)",
           "confidence": "attributed_practitioner_claim",
           "context": "Deibel lines up success rates for startups, VC-backed companies and acquisition entrepreneurs side by side to argue buying beats starting.",
-          "source": "Jake & Gino ([xpFa8hcRy_k @ 00:04:53])"
+          "source": "[Jake & Gino — xpFa8hcRy_k @ 00:04:53]"
         },
         {
           "label": "SBA Acquisition Financing Ceiling",
@@ -1010,7 +1017,7 @@
           "value": "Up to $5M for up to 90% of purchase price, personal guarantee required",
           "confidence": "attributed_practitioner_claim",
           "context": "Deibel describes the 2016 SBA change that lets first-time buyers close with about 10% down and no hard-asset collateral.",
-          "source": "Making Billions with Ryan Miller ([iYE-lc1tFUI @ 00:41:01])"
+          "source": "[Making Billions with Ryan Miller — iYE-lc1tFUI @ 00:41:01]"
         },
         {
           "label": "Searchers Who Never Close",
@@ -1018,7 +1025,7 @@
           "value": "90% of people who start looking for a business never buy one",
           "confidence": "attributed_practitioner_claim",
           "context": "Deibel blames missing target statements and missing urgency, noting a focused buyer could own a company within 6 months.",
-          "source": "DigitalTriggers ([u2bZWIf9b5k @ 00:58:38])"
+          "source": "[DigitalTriggers — u2bZWIf9b5k @ 00:58:38]"
         },
         {
           "label": "Small Business Valuation Multiple",
@@ -1026,7 +1033,7 @@
           "value": "2.5-4.5x earnings (vs. 19-28x for public companies)",
           "confidence": "attributed_practitioner_claim",
           "context": "Deibel contrasts Main Street pricing with public-market multiples to show the arbitrage available to small-company buyers.",
-          "source": "Jake & Gino ([xpFa8hcRy_k @ 00:17:02])"
+          "source": "[Jake & Gino — xpFa8hcRy_k @ 00:17:02]"
         }
       ],
       "sections": [
@@ -1631,7 +1638,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "d1a18b2cc5d3fd61"
+      "revision": "b19005c2e7b0d4e2"
     },
     {
       "id": "Q3",
@@ -1645,7 +1652,7 @@
       "subtitle": "Traditional vs. self-funded search models, investor-backed searcher economics, the Harvard professors' buyer playbook, convincing owners to sell, favored searcher industries, search-fund financial projections, Booth's search and deal-structuring sessions, legal guidance for small-business buyers, the 8-stage M&A process, and an ETA reality check on SBA lending and deal killers",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners running and backing searches agree the job is a high-volume relationship grind: Pete Seligman's funnel ran 200 companies to 50 IMs to 20 conversations to 5 offers to 1 purchase, and Coley Andrews describes thousands of outreaches for one deal. Targets are healthy, cash-generative, recurring-revenue businesses priced around 4-6x cash flow, financed with roughly half bank debt plus seller notes and equity. Traditional funds raise about $400-700K of search capital for a two-year runway and hand the searcher 20-30% equity in thirds; self-funded searchers keep 60-73% but carry the runway themselves. The sharpest split is Robert Graham versus Greg Geronimus on whether traditional capital is a win-win or 'more expensive than a payday loan,' while Peter and Garrett reject mass broker spam in favor of authentic follow-ups every couple of weeks.",
+      "executive_summary": "Practitioners running and backing searches agree the job is a high-volume relationship grind: Pete Seligman's funnel ran 200 companies to 50 IMs to 20 conversations to 5 offers to 1 purchase, and Coley Andrews describes thousands of outreaches for one deal. Targets are healthy, cash-generative, recurring-revenue businesses priced around 4-6x cash flow, financed with roughly half bank debt plus seller notes and equity. Traditional funds raise about $400-700K of search capital for a two-year runway and hand the searcher 20-30% equity in thirds; self-funded searchers keep 60-73% but carry the runway themselves. The sharpest split is Robert Graham versus Greg Geronimus on whether traditional capital is a win-win or 'more expensive than a payday loan,' while Peter and Garrett reject mass broker spam in favor of authentic follow-ups every couple of weeks. [Acquiring Minds — 0lg8Gh_uAPU @ 00:18:28]",
       "key_metrics": [
         {
           "label": "Search-to-purchase funnel",
@@ -1653,7 +1660,7 @@
           "value": "About 200 companies to 50 IMs to 20 conversations to 5 offers to 1 purchase",
           "confidence": "attributed_practitioner_claim",
           "context": "Pete Seligman's own sourcing funnel before buying SRO, worked through online and offline brokers.",
-          "source": "David Nazeem Aboud ([_exEOi-Wxuk @ 00:15:24])"
+          "source": "[David Nazeem Aboud — _exEOi-Wxuk @ 00:15:24]"
         },
         {
           "label": "Median search capital raise",
@@ -1661,7 +1668,7 @@
           "value": "$500-550K median; $400-700K typical; $800-900K for two searchers",
           "confidence": "attributed_practitioner_claim",
           "context": "Peter Harris on traditional search capital covering about two years of salary, interns, legal, travel, bankers and diligence.",
-          "source": "VCPete ([i_Ownd9smbk @ 00:02:31])"
+          "source": "[VCPete — i_Ownd9smbk @ 00:02:31]"
         },
         {
           "label": "LOIs per closed self-funded acquirer",
@@ -1669,7 +1676,7 @@
           "value": "6.9 LOIs submitted, 2.4 executed",
           "confidence": "attributed_practitioner_claim",
           "context": "Robert Graham and Jordan Carter's survey of 270+ self-funded searchers; median find-to-close time was 4-6 months.",
-          "source": "Acquiring Minds ([KT5T3j2jVQ4 @ 00:45:01])"
+          "source": "[Acquiring Minds — KT5T3j2jVQ4 @ 00:45:01]"
         },
         {
           "label": "Lender DSCR floor",
@@ -1677,7 +1684,7 @@
           "value": "At least 1.25; sample model shows 4.64 in year one",
           "confidence": "attributed_practitioner_claim",
           "context": "Adam of ProjectionHub on the debt service coverage ratio lenders expect in a search fund acquisition model.",
-          "source": "ProjectionHub ([uXEbfHnDSes @ 00:01:53])"
+          "source": "[ProjectionHub — uXEbfHnDSes @ 00:01:53]"
         }
       ],
       "sections": [
@@ -2280,7 +2287,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "8dbdc39805d46185"
+      "revision": "f87c8813e06f9618"
     },
     {
       "id": "Q4",
@@ -2294,7 +2301,7 @@
       "subtitle": "Codie Sanchez's hidden-business playbook, finding boomer businesses with no competition, step-by-step sourcing, off-market HVAC and search-fund origination case studies (5–10 seller meetings a month, sourcing without cold calling), a roll-up origination system built in 4 weeks, studying closed deals before calling brokers, buying and selling on Acquire.com, and cold-calling, CRM, and outbound stacks (HubSpot, Apollo, Clay, Smartlead, Pipedrive, Close)",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the best small businesses aren't publicly listed: roughly 10,000 boomers retire daily, the average owner is 67, and the 7 Ds drive exits, so operators win by being the first call. Off-market mechanics range from Sales Navigator lists worked by an assistant to Avi's Apify-to-Instantly pipeline that produced 23 qualified HVAC opportunities and 3 deals in diligence in under three weeks on 500 emails a day. On-market, Kenny Finance cut 1,500 BizBuySell listings to 72, Codie Sanchez targets 50-100 reviewed deals, 30-50 NDAs and LOIs on about 20%, and Acquire.com accepts about 46% of submissions behind escrow and ID checks. Disagreements center on marketplace fees, quoted as a 4% success fee versus 8%, 7% and 6% tiers, on HubSpot versus Pipedrive or Close, and on done-for-you versus done-with-you origination.",
+      "executive_summary": "Practitioners agree the best small businesses aren't publicly listed: roughly 10,000 boomers retire daily, the average owner is 67, and the 7 Ds drive exits, so operators win by being the first call. Off-market mechanics range from Sales Navigator lists worked by an assistant to Avi's Apify-to-Instantly pipeline that produced 23 qualified HVAC opportunities and 3 deals in diligence in under three weeks on 500 emails a day. On-market, Kenny Finance cut 1,500 BizBuySell listings to 72, Codie Sanchez targets 50-100 reviewed deals, 30-50 NDAs and LOIs on about 20%, and Acquire.com accepts about 46% of submissions behind escrow and ID checks. Disagreements center on marketplace fees, quoted as a 4% success fee versus 8%, 7% and 6% tiers, on HubSpot versus Pipedrive or Close, and on done-for-you versus done-with-you origination. [jackhaigh — _m1Q0kLTooU @ 00:03:43]",
       "key_metrics": [
         {
           "label": "Off-Market HVAC Opportunities Generated",
@@ -2302,7 +2309,7 @@
           "value": "23 qualified opportunities and 3 deals in due diligence in under 3 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Private equity HVAC/MEP campaign across 19 states using exit-trigger targeting, operator-buyer copy and spread sending risk",
-          "source": "Avi ([cS2OjyHbq8U @ 00:21:43])"
+          "source": "[Avi — cS2OjyHbq8U @ 00:21:43]"
         },
         {
           "label": "Acquire.com Listing Acceptance Rate",
@@ -2310,7 +2317,7 @@
           "value": "About 46% of submitted startups accepted",
           "confidence": "attributed_practitioner_claim",
           "context": "Andrew Gazdecki on how many startups submitted to the marketplace pass vetting and get listed",
-          "source": "acquiredotcom ([nu3zh5FOFME @ 00:10:16])"
+          "source": "[acquiredotcom — nu3zh5FOFME @ 00:10:16]"
         },
         {
           "label": "Daily Deal Funnel Targets",
@@ -2318,7 +2325,7 @@
           "value": "50-100 reviewed, 30-50 NDAs, LOIs on about 20%, 10-20 minutes per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Codie Sanchez's funnel benchmarks for a buyer working listings and off-market targets consistently",
-          "source": "Codie Sanchez ([3mtS8rOAqoM @ 01:13:51])"
+          "source": "[Codie Sanchez — 3mtS8rOAqoM @ 01:13:51]"
         },
         {
           "label": "Search Fund Qualified Seller Meetings",
@@ -2326,7 +2333,7 @@
           "value": "5-10 qualified appointments per month, sustained over multiple months",
           "confidence": "attributed_practitioner_claim",
           "context": "CGS Partners search fund targeting Illinois and Indiana specialty distribution and HVAC via calls, LinkedIn and email",
-          "source": "Marco Palmero ([iPMw4FjbyRQ @ 00:02:48])"
+          "source": "[Marco Palmero — iPMw4FjbyRQ @ 00:02:48]"
         }
       ],
       "sections": [
@@ -2913,7 +2920,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "6a0552083e565722"
+      "revision": "fc71b8d474e51b3d"
     },
     {
       "id": "Q5",
@@ -2927,7 +2934,7 @@
       "subtitle": "7(a) mechanics and pros and cons, equity injection minimums (a $1M business with about $57K down), the October 1 rule changes and technical updates, lender underwriting and the acquisition application, QoE expectations, what sellers must prepare, buying the business plus the building, and SBDC and lender training on change-of-ownership loans",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Lenders, brokers, CPAs and SBA policy staff converge on one message: SOP 50 10 8.1 makes historical cash flow the ceiling on acquisition debt. The DSCR floor moves from 1.15x to 1.25x on historical financials. The 10% injection on initial acquisitions cannot be reduced, and full-standby seller debt can cover at most half of it, which kills the old zero-cash structure. A lender-commissioned or vendor-reviewed QoE is mandatory at a $3M business purchase price, with quotes running $5,000 to $30,000. In one worked example, a $1M deal closes with roughly $57,500 of buyer cash. In another, a target earning $185K fails a 1.25x test that requires $196.2K. Practitioners split on three points: whether a buyer QoE can be reused, which deal costs count as equity, and how the $3M trigger is measured.",
+      "executive_summary": "Lenders, brokers, CPAs and SBA policy staff converge on one message: SOP 50 10 8.1 makes historical cash flow the ceiling on acquisition debt. The DSCR floor moves from 1.15x to 1.25x on historical financials. The 10% injection on initial acquisitions cannot be reduced, and full-standby seller debt can cover at most half of it, which kills the old zero-cash structure. A lender-commissioned or vendor-reviewed QoE is mandatory at a $3M business purchase price, with quotes running $5,000 to $30,000. In one worked example, a $1M deal closes with roughly $57,500 of buyer cash. In another, a target earning $185K fails a 1.25x test that requires $196.2K. Practitioners split on three points: whether a buyer QoE can be reused, which deal costs count as equity, and how the $3M trigger is measured. [Exit Ready Valuation — Tt3Ae9PDn8A @ 00:01:32]",
       "key_metrics": [
         {
           "label": "Minimum Acquisition DSCR",
@@ -2935,7 +2942,7 @@
           "value": "1.25x on historical financials (up from 1.15x, which could use projections)",
           "confidence": "attributed_practitioner_claim",
           "context": "Pioneer Capital Advisory reports that the floor moves to 1.25 on historical financials, and that deals over $3M must base the calculation on the QoE.",
-          "source": "Pioneer Capital Advisory LLC ([WF2-6ODNQms @ 00:06:24])"
+          "source": "[Pioneer Capital Advisory LLC — WF2-6ODNQms @ 00:06:24]"
         },
         {
           "label": "QoE Trigger on Business Purchase Price",
@@ -2943,7 +2950,7 @@
           "value": "$3M or more (PSA price minus appraised owner-occupied real estate)",
           "confidence": "attributed_practitioner_claim",
           "context": "Lion Business Advisors' example: a $4.2M price minus $1M of real estate equals $3.2M, so a QoE is required even on a $2.7M loan.",
-          "source": "Lion Business Advisors ([orHTcAJcuAM @ 00:07:05])"
+          "source": "[Lion Business Advisors — orHTcAJcuAM @ 00:07:05]"
         },
         {
           "label": "Buyer Cash on a $1M Acquisition",
@@ -2951,7 +2958,7 @@
           "value": "$57,500 buyer cash plus $57,500 seller full-standby note on a $1.15M project",
           "confidence": "attributed_practitioner_claim",
           "context": "Exit Ready Valuation applies the 10% injection to the whole project, then splits it evenly between a seller full-standby note and buyer cash.",
-          "source": "Exit Ready Valuation ([Tt3Ae9PDn8A @ 00:00:54])"
+          "source": "[Exit Ready Valuation — Tt3Ae9PDn8A @ 00:00:54]"
         },
         {
           "label": "Quoted QoE Engagement Cost",
@@ -2959,7 +2966,7 @@
           "value": "$5,000 to $30,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Price range Pioneer Capital Advisory and Midwest CPA have seen quoted for QoE engagements now that a QoE is mandatory above $3M.",
-          "source": "Pioneer Capital Advisory LLC ([WF2-6ODNQms @ 00:32:42])"
+          "source": "[Pioneer Capital Advisory LLC — WF2-6ODNQms @ 00:32:42]"
         }
       ],
       "sections": [
@@ -3572,7 +3579,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "4945df9a2ae80544"
+      "revision": "618fef900254f791"
     },
     {
       "id": "Q6",
@@ -3586,7 +3593,7 @@
       "subtitle": "Seller notes alongside SBA loans, full-standby rule changes and the new 5% minimum, whether a seller note can cover the down payment, pairing 7(a) with seller finance, why sellers agree to carry paper, structuring and documenting earnouts vs. seller financing, all-cash vs. structured deals, SBA personal guarantees, and what to do when the bank declines after the LOI",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "SBA lenders, brokers, and deal attorneys agree that the seller note is the most-used bridge between buyer cash and the purchase price. It keeps the seller's skin in the game, keeps the old owner answering the phone, and lowers the bank's exposure. The street baseline is a 90% SBA loan, 5% buyer cash, and a 5% seller note. Under the latest rule swing, that note only counts toward equity if it sits on full standby for the life of the loan and covers no more than half the required injection. Operators bridge the 10-year wait by grossing up the price by 5%, offering interest-only where the bank allows, or splitting large notes in two. Earnouts divide the room. Roland Frasier prefers them over any note, while Jason Paul Rogers says formal earnouts will not work with SBA and substitutes a consulting agreement.",
+      "executive_summary": "SBA lenders, brokers, and deal attorneys agree that the seller note is the most-used bridge between buyer cash and the purchase price. It keeps the seller's skin in the game, keeps the old owner answering the phone, and lowers the bank's exposure. The street baseline is a 90% SBA loan, 5% buyer cash, and a 5% seller note. Under the latest rule swing, that note only counts toward equity if it sits on full standby for the life of the loan and covers no more than half the required injection. Operators bridge the 10-year wait by grossing up the price by 5%, offering interest-only where the bank allows, or splitting large notes in two. Earnouts divide the room. Roland Frasier prefers them over any note, while Jason Paul Rogers says formal earnouts will not work with SBA and substitutes a consulting agreement. [Loan To Launch — OSZgayF9jHw @ 00:03:06]",
       "key_metrics": [
         {
           "label": "Most Common SBA Capital Stack",
@@ -3594,7 +3601,7 @@
           "value": "90% SBA loan / 5% buyer cash / 5% seller note",
           "confidence": "attributed_practitioner_claim",
           "context": "Keira Hamilton calls the 5/5 split the most common structure. She sees a full 10% seller note covering the injection mostly for insiders or deep industry operators.",
-          "source": "Keira Hamilton ([7RAyVC1b9Pg @ 00:01:27])"
+          "source": "[Keira Hamilton — 7RAyVC1b9Pg @ 00:01:27]"
         },
         {
           "label": "Seller Note Cap Toward Equity Injection",
@@ -3602,7 +3609,7 @@
           "value": "No more than 50% of the required injection, on full standby for the life of the loan",
           "confidence": "attributed_practitioner_claim",
           "context": "Allan Peterson, an SBA lender who closed over $70 million in acquisition financing last year, describes the rule that replaced the old 2-year standby structure.",
-          "source": "JackQuisitions ([I6M8wAaqm5s @ 00:22:18])"
+          "source": "[JackQuisitions — I6M8wAaqm5s @ 00:22:18]"
         },
         {
           "label": "Combined Debt Service Coverage Floor",
@@ -3610,7 +3617,7 @@
           "value": "1.25x across SBA note plus seller note payments",
           "confidence": "attributed_practitioner_claim",
           "context": "Josh Kim says a non-equity seller note can be structured freely only if the combined SBA and seller payments still leave 1.25x debt service coverage.",
-          "source": "Josh Kim ([W3nhTnkKZcU @ 00:04:29])"
+          "source": "[Josh Kim — W3nhTnkKZcU @ 00:04:29]"
         },
         {
           "label": "Earnout Affordability Ceiling",
@@ -3618,7 +3625,7 @@
           "value": "About 50% of available profit after debt service",
           "confidence": "attributed_practitioner_claim",
           "context": "Roland Frasier models a $4 million profit business with roughly $2 million going to SBA debt service. He caps earnout payouts near half of what remains.",
-          "source": "Roland Frasier ([onN8dTJIXAM @ 00:07:30])"
+          "source": "[Roland Frasier — onN8dTJIXAM @ 00:07:30]"
         }
       ],
       "sections": [
@@ -4239,7 +4246,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "127a1c19ff3bdb87"
+      "revision": "62eabefdd896ae4e"
     },
     {
       "id": "Q7",
@@ -4253,7 +4260,7 @@
       "subtitle": "Whether LOIs are necessary, binding vs. non-binding terms, the LOI's components and anatomy, terms to settle before diligence, structuring a winning small-business LOI, lawyer guidance on LOIs, the LOI's place among the M&A milestones, Acquire.com's LOI builder, and what an LOI does in a buy-sell process",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from law firms, investment banks and acquisition marketplaces treat the LOI as a short, mostly non-binding letter that locks price, structure, payment form, working capital, timing and closing conditions before anyone pays for diligence, with exclusivity and confidentiality carrying the binding weight. The street numbers are concrete: exclusivity of 60 to 90 days, purchase agreements of 40 to 70 pages waiting downstream, 80/10/10 payment structures, seller notes at 6 to 10%, a $5M working capital target that swings price $1M either way, targeted escrows of $500K to $1M, and a 72-hour expiration. A buyer who skipped the LOI lost three weeks and an $8,000 environmental report. Disagreements center on 60 versus 90 day closing dates, setting the working capital target in the LOI versus deferring it to the QoE, and whether an LOI is needed at all.",
+      "executive_summary": "Practitioners from law firms, investment banks and acquisition marketplaces treat the LOI as a short, mostly non-binding letter that locks price, structure, payment form, working capital, timing and closing conditions before anyone pays for diligence, with exclusivity and confidentiality carrying the binding weight. The street numbers are concrete: exclusivity of 60 to 90 days, purchase agreements of 40 to 70 pages waiting downstream, 80/10/10 payment structures, seller notes at 6 to 10%, a $5M working capital target that swings price $1M either way, targeted escrows of $500K to $1M, and a 72-hour expiration. A buyer who skipped the LOI lost three weeks and an $8,000 environmental report. Disagreements center on 60 versus 90 day closing dates, setting the working capital target in the LOI versus deferring it to the QoE, and whether an LOI is needed at all. [Brett Cenkus — aNioqOmfOe4 @ 00:02:47]",
       "key_metrics": [
         {
           "label": "Standard Exclusivity Window",
@@ -4261,7 +4268,7 @@
           "value": "60 or 90 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Brett Cenkus describes exclusivity as the seller agreeing not to talk to other parties or keep shopping the deal, commonly for 60 or 90 days, on $0.5M to $20M deals.",
-          "source": "Brett Cenkus ([aNioqOmfOe4 @ 00:02:47])"
+          "source": "[Brett Cenkus — aNioqOmfOe4 @ 00:02:47]"
         },
         {
           "label": "Downstream Purchase Agreement Length",
@@ -4269,7 +4276,7 @@
           "value": "40 to 70 pages",
           "confidence": "attributed_practitioner_claim",
           "context": "SMB Law Group sizes the purchase agreement that follows the LOI at 40 to 70 pages, the reason to settle business terms in a short letter first.",
-          "source": "SMB Law Group LLP ([OIcTvUbSEgM @ 00:05:21])"
+          "source": "[SMB Law Group LLP — OIcTvUbSEgM @ 00:05:21]"
         },
         {
           "label": "Working Capital True-Up Swing",
@@ -4277,7 +4284,7 @@
           "value": "$1M up or down on a $5M target",
           "confidence": "attributed_practitioner_claim",
           "context": "Mike Rosendahl shows that delivering $6M against a $5M target pays the seller $1M more, while delivering $4M cuts $1M from the price after close.",
-          "source": "PCE Investment Bankers ([n_gxsr8QgBM @ 00:04:31])"
+          "source": "[PCE Investment Bankers — n_gxsr8QgBM @ 00:04:31]"
         },
         {
           "label": "Cost of Skipping the LOI",
@@ -4285,7 +4292,7 @@
           "value": "3 weeks plus an $8,000 environmental report",
           "confidence": "attributed_practitioner_claim",
           "context": "A buyer negotiated price verbally for three weeks and paid for an environmental report, then lost the deal to a higher offer with no LOI and no exclusivity.",
-          "source": "Letters of Intent ([VuuLz-8NiYg @ 00:00:00])"
+          "source": "[Letters of Intent — VuuLz-8NiYg @ 00:00:00]"
         }
       ],
       "sections": [
@@ -4888,7 +4895,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "771be4bbdd9680df"
+      "revision": "82d8cc1498249992"
     },
     {
       "id": "Q8",
@@ -4902,7 +4909,7 @@
       "subtitle": "QoE vs. reported EBITDA, a step-by-step QoE analysis and databook walkthrough, reading a QoE as a practitioner, how lenders read QoE reports and why banks reject seller EBITDA, QoE cost, financial due diligence fundamentals, common seller and inventory mistakes, and the diligence failures that kill deals",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Acquira's TreeWalk QoE desk, John Colley, Elliott Holland, CandiMentor, and lender-focused QoE shops agree that the purchase price is a multiple of EBITDA, so the QoE exists to prove which earnings are real, recurring, and transferable. Every add-back needs an invoice, payroll record, or genuine one-time event, and a cost recurring three years running gets rejected. Street mechanics start with proof of cash tied to bank statements and tax returns, run a three-column bridge from reported to normalized EBITDA, and set a debt-free, cash-free working capital peg from monthly data. Colley's Summit case shows a $2.3 million gap becoming $23 million at 10x; TreeWalk reports roughly half of QoEs come back clean and 20 to 25% kill the deal. Practitioners split on cost and scope, from $12,000 fixed-fee reports to $500,000 Big Four engagements.",
+      "executive_summary": "Practitioners from Acquira's TreeWalk QoE desk, John Colley, Elliott Holland, CandiMentor, and lender-focused QoE shops agree that the purchase price is a multiple of EBITDA, so the QoE exists to prove which earnings are real, recurring, and transferable. Every add-back needs an invoice, payroll record, or genuine one-time event, and a cost recurring three years running gets rejected. Street mechanics start with proof of cash tied to bank statements and tax returns, run a three-column bridge from reported to normalized EBITDA, and set a debt-free, cash-free working capital peg from monthly data. Colley's Summit case shows a $2.3 million gap becoming $23 million at 10x; TreeWalk reports roughly half of QoEs come back clean and 20 to 25% kill the deal. Practitioners split on cost and scope, from $12,000 fixed-fee reports to $500,000 Big Four engagements. [John Colley | The Investment Banking Practitioner — zQE4R-z6Yww @ 00:05:50]",
       "key_metrics": [
         {
           "label": "QoE Outcome Split Across 50+ Deals",
@@ -4910,7 +4917,7 @@
           "value": "45-50% clean; 20-25% deal-killers; ~20% gray-area renegotiation",
           "confidence": "attributed_practitioner_claim",
           "context": "The TreeWalk Consulting QoE lead's breakdown of last year's 50-plus transactions: about half came back clean, 20 to 25% surfaced major mistakes that stopped the deal, and the rest carried downward EBITDA pressure requiring earnouts, seller notes, or repricing.",
-          "source": "Acquira ([g_fy5eeJpHE @ 00:27:49])"
+          "source": "[Acquira — g_fy5eeJpHE @ 00:27:49]"
         },
         {
           "label": "Small-Business QoE Fixed-Fee Pricing Tiers",
@@ -4918,7 +4925,7 @@
           "value": "$12,000-$15,000 (<$2.5M revenue); $14,000-$20,000/$23,000 (<$10M EV); $25,000+ (>$10M EV)",
           "confidence": "attributed_practitioner_claim",
           "context": "Midwest CPA's budgeting guide, with simple single-location businesses at the bottom tier and custom scopes above $10 million enterprise value, always billed as a fixed fee.",
-          "source": "Chris Barrett, CPA ([36OTOiIXSrk @ 00:01:31])"
+          "source": "[Chris Barrett, CPA — 36OTOiIXSrk @ 00:01:31]"
         },
         {
           "label": "Summit Normalization Gap And Price Swing",
@@ -4926,7 +4933,7 @@
           "value": "$18.5M reported to $16.2M normalized; $2.3M gap = $23M at 10x",
           "confidence": "attributed_practitioner_claim",
           "context": "Colley's Summit Industrial Services case: a trimmed founder salary add-back, rejected recurring consulting fees, and a missed below-market related-party lease reset.",
-          "source": "John Colley | The Investment Banking Practitioner ([zQE4R-z6Yww @ 00:03:17])"
+          "source": "John Colley | [The Investment Banking Practitioner — zQE4R-z6Yww @ 00:03:17]"
         },
         {
           "label": "Lender Minimum Debt Service Coverage",
@@ -4934,7 +4941,7 @@
           "value": "At least 1.25x",
           "confidence": "attributed_practitioner_claim",
           "context": "Adjusted cash flow divided by annual debt payments is the key number lenders pull from the QoE before approving acquisition debt.",
-          "source": "QoE and Financial Modeling Practice ([SBILxsNgW-o @ 00:01:02])"
+          "source": "[QoE and Financial Modeling Practice — SBILxsNgW-o @ 00:01:02]"
         }
       ],
       "sections": [
@@ -5539,7 +5546,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "4691bda9b1ae9599"
+      "revision": "30d7da965d0be3c3"
     },
     {
       "id": "Q9",
@@ -5553,7 +5560,7 @@
       "subtitle": "Qualifying vs. rejected EBITDA add-backs, common SDE add-backs, the three-question add-back test, QoE adjustments, why 'EBITDA is an opinion, cash flow is a fact', defining working capital for the peg, calculating NWC, financial-diligence working capital analysis, the indirect-method sign logic, and common working-capital issues",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from growthink, The Finance Lab, Transact Capital, A Simple Model and John Colley converge on one operating truth: adjusted EBITDA sets the price, but working capital and cash conversion decide what the buyer actually gets. growthink shows $250,000 of accepted add-backs worth about $1.5 million at six times, with the burden of proof on the seller. The Finance Lab's three-question test caps credible add-backs near 15 to 20 percent of reported EBITDA and sizes owner pay against a replacement salary. Transact Capital adjusts $1.8 million of reported working capital to $1.85 million, sets a $1.6 million twelve-month target, and books a $143,000 closing excess. Colley's bridge turns $20.7 million of EBITDA into $8.1 million of free cash flow. Fault lines run through owner-salary add-backs, debt-like liabilities, deferred revenue and lookback periods.",
+      "executive_summary": "Practitioners from growthink, The Finance Lab, Transact Capital, A Simple Model and John Colley converge on one operating truth: adjusted EBITDA sets the price, but working capital and cash conversion decide what the buyer actually gets. growthink shows $250,000 of accepted add-backs worth about $1.5 million at six times, with the burden of proof on the seller. The Finance Lab's three-question test caps credible add-backs near 15 to 20 percent of reported EBITDA and sizes owner pay against a replacement salary. Transact Capital adjusts $1.8 million of reported working capital to $1.85 million, sets a $1.6 million twelve-month target, and books a $143,000 closing excess. Colley's bridge turns $20.7 million of EBITDA into $8.1 million of free cash flow. Fault lines run through owner-salary add-backs, debt-like liabilities, deferred revenue and lookback periods. [CandiMentor — siH_wi11PX8 @ 00:04:52]",
       "key_metrics": [
         {
           "label": "Enterprise value of accepted add-backs at 6x",
@@ -5561,7 +5568,7 @@
           "value": "$250,000 of add-backs = roughly $1.5 million of enterprise value",
           "confidence": "attributed_practitioner_claim",
           "context": "Jeff Jones on an LOI valued at six times trailing-twelve-month EBITDA when the seller gets full credit for the adjustments",
-          "source": "growthink ([UfQ-Ho_j61s @ 00:03:52])"
+          "source": "[growthink — UfQ-Ho_j61s @ 00:03:52]"
         },
         {
           "label": "Add-back structural warning threshold",
@@ -5569,7 +5576,7 @@
           "value": "15% to 20% of reported EBITDA",
           "confidence": "attributed_practitioner_claim",
           "context": "A business reporting $5 million of EBITDA with $1.5 million of add-backs needs a full forensic review before the numbers can be relied on",
-          "source": "The Finance Lab ([hIU9zSg4cQg @ 00:00:59])"
+          "source": "[The Finance Lab — hIU9zSg4cQg @ 00:00:59]"
         },
         {
           "label": "Healthy free cash flow conversion for industrials",
@@ -5577,7 +5584,7 @@
           "value": "60% to 80% (Summit case: 39%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Free cash flow divided by EBITDA; below 50% demands an explanation, and Summit converted $20.7 million of normalized EBITDA into $8.1 million of free cash flow",
-          "source": "John Colley | The Investment Banking Practitioner ([ha9dRzcYak4 @ 00:03:17])"
+          "source": "John Colley | [The Investment Banking Practitioner — ha9dRzcYak4 @ 00:03:17]"
         },
         {
           "label": "Working capital excess delivered at closing",
@@ -5585,7 +5592,7 @@
           "value": "$143,000 excess lifts a $20 million price to $20.14 million",
           "confidence": "attributed_practitioner_claim",
           "context": "Estimated closing working capital of $1.75 million against a roughly $1.6 million twelve-month target, adjusted dollar for dollar",
-          "source": "Transact Capital ([YAk3dxgnsBU @ 00:11:52])"
+          "source": "[Transact Capital — YAk3dxgnsBU @ 00:11:52]"
         }
       ],
       "sections": [
@@ -6188,7 +6195,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "271255cf3b442f8f"
+      "revision": "36381b19ad7ab5a8"
     },
     {
       "id": "Q10",
@@ -6202,7 +6209,7 @@
       "subtitle": "Working capital adjustments in asset sales, targets and true-up calculations, WC adjustments vs. the locked-box approach, negotiating NWC in lower-middle-market deals, how sellers capture value through the peg, buyer's cash vs. seller's cash, plus negotiating LOI terms such as exclusivity, shifting leverage, and seller-side lessons",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from David C Barnett to John Colley converge on one hard truth: the headline price is not the check at closing. Deals are priced cash-free/debt-free with a normal working capital peg, and every dollar delivered short of that peg comes off the seller's proceeds dollar for dollar, trued up 60 to 90 days post-close against escrow or seller notes. Street numbers: Anchor Partners' Westbrook owner lost a net $100K by pushing collections and stretching suppliers against a $900K peg; Colley's Summit case swung $900K on seasonal timing. On the LOI side, exclusivity is the seller's last real leverage, typically 30 to 120 days. The fights: whether the peg belongs in the LOI or after diligence, whether historical averages or zero is the right opening anchor, and closing-accounts true-ups versus locked box.",
+      "executive_summary": "Practitioners from David C Barnett to John Colley converge on one hard truth: the headline price is not the check at closing. Deals are priced cash-free/debt-free with a normal working capital peg, and every dollar delivered short of that peg comes off the seller's proceeds dollar for dollar, trued up 60 to 90 days post-close against escrow or seller notes. Street numbers: Anchor Partners' Westbrook owner lost a net $100K by pushing collections and stretching suppliers against a $900K peg; Colley's Summit case swung $900K on seasonal timing. On the LOI side, exclusivity is the seller's last real leverage, typically 30 to 120 days. The fights: whether the peg belongs in the LOI or after diligence, whether historical averages or zero is the right opening anchor, and closing-accounts true-ups versus locked box. [Anchor Partners — ob7Q-yxAsNs @ 00:01:06]",
       "key_metrics": [
         {
           "label": "Westbrook Peg Shortfall Net Loss",
@@ -6210,7 +6217,7 @@
           "value": "$900K peg, $550K delivered, net $100K loss to seller",
           "confidence": "attributed_practitioner_claim",
           "context": "Owner pushed collections and stretched suppliers by $100K before close; price dropped $350K against $250K of cash kept, a net $100K loss plus lost buyer trust.",
-          "source": "Anchor Partners ([ob7Q-yxAsNs @ 00:01:25])"
+          "source": "[Anchor Partners — ob7Q-yxAsNs @ 00:01:25]"
         },
         {
           "label": "Summit Industrial Peg Swing",
@@ -6218,7 +6225,7 @@
           "value": "$8.3M buyer peg vs $9.2M seller peg, a $900K difference",
           "confidence": "attributed_practitioner_claim",
           "context": "NWC ranged from $7.8M in February to $11.0M in August and the seller chose an August close; excluding Aug/Sep, a $400K insurance receivable and $600K of accelerated collections produced the gap.",
-          "source": "John Colley | The Investment Banking Practitioner ([x_72u8PgHpc @ 00:06:34])"
+          "source": "John Colley | [The Investment Banking Practitioner — x_72u8PgHpc @ 00:06:34]"
         },
         {
           "label": "NWC as Percentage of TTM Revenue",
@@ -6226,7 +6233,7 @@
           "value": "Typically 5-6%, up to 15-20%",
           "confidence": "attributed_practitioner_claim",
           "context": "Benchmark range used when tracking net working capital against trailing-twelve-month revenue across 24-36 months of monthly statements.",
-          "source": "FinanceKid ([8AOvKeCdAH0 @ 00:28:44])"
+          "source": "[FinanceKid — 8AOvKeCdAH0 @ 00:28:44]"
         },
         {
           "label": "Typical LOI Exclusivity Window",
@@ -6234,7 +6241,7 @@
           "value": "30 to 90 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Exclusivity length McGuireWoods deal lawyers usually see negotiated; extensions are common but must be negotiated up front with black-and-white triggers.",
-          "source": "McGuireWoods LLP ([OzPzqbUSgPw @ 00:30:31])"
+          "source": "[McGuireWoods LLP — OzPzqbUSgPw @ 00:30:31]"
         }
       ],
       "sections": [
@@ -6855,7 +6862,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "62bcd3d7b4462e29"
+      "revision": "e0418e1b2413f8f7"
     },
     {
       "id": "Q11",
@@ -6869,7 +6876,7 @@
       "subtitle": "Asset vs. share purchases and buyer/seller preferences, inherited liabilities, IRS Form 8594 and Section 1060 allocation, what a seller note can't spread, fixed-asset accounting for asset acquisitions, QSBS and F-reorgs, the three primary deal structures, representations and warranties, and set-off rights against seller notes",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners line up on one rule: sellers want to sell stock for capital-gains treatment, buyers want to buy assets for liability protection and a stepped-up basis, and almost every main street and lower middle market deal closes as an asset sale. Stock deals hand the buyer the entity's full history, so they demand heavier diligence; asset deals leave old debts with the seller but force third-party consents, new bank accounts, rehired staff, and a matching Form 8594 allocation. Hard numbers: a $1M intangible amortizes over 15 years, a standalone C Corp seller eats roughly 21% twice, and SMB protection runs on 10-15% indemnity caps, escrows, holdbacks, and set-off against the seller note. Disagreement centers on whether share purchases are administratively easier, whether asset buyers inherit liabilities, and whether reps and warranties are worth anything without a note to offset.",
+      "executive_summary": "Practitioners line up on one rule: sellers want to sell stock for capital-gains treatment, buyers want to buy assets for liability protection and a stepped-up basis, and almost every main street and lower middle market deal closes as an asset sale. Stock deals hand the buyer the entity's full history, so they demand heavier diligence; asset deals leave old debts with the seller but force third-party consents, new bank accounts, rehired staff, and a matching Form 8594 allocation. Hard numbers: a $1M intangible amortizes over 15 years, a standalone C Corp seller eats roughly 21% twice, and SMB protection runs on 10-15% indemnity caps, escrows, holdbacks, and set-off against the seller note. Disagreement centers on whether share purchases are administratively easier, whether asset buyers inherit liabilities, and whether reps and warranties are worth anything without a note to offset. [Brett Cenkus — ASUM5illI98 @ 00:01:56]",
       "key_metrics": [
         {
           "label": "Lower middle market escrow prevalence",
@@ -6877,7 +6884,7 @@
           "value": "89% of deals carry an escrow, median 10%; SMB deal escrows likely under 5%",
           "confidence": "attributed_practitioner_claim",
           "context": "SMB Law Group LLP citing the Aquiem study on lower middle market deal terms versus smaller SMB deals",
-          "source": "SMB Law Group LLP ([iNOj__jXGpE @ 00:43:34])"
+          "source": "[SMB Law Group LLP — iNOj__jXGpE @ 00:43:34]"
         },
         {
           "label": "Intangible amortization period on an asset purchase",
@@ -6885,7 +6892,7 @@
           "value": "15 years on a $1M intangible-only purchase price",
           "confidence": "attributed_practitioner_claim",
           "context": "Same $1M bought as stock stays trapped in stock basis until exit, for example 5 years later",
-          "source": "Tax Hack Accounting Group ([Wd1__Z4Nz6k @ 00:02:32])"
+          "source": "[Tax Hack Accounting Group — Wd1__Z4Nz6k @ 00:02:32]"
         },
         {
           "label": "SMB indemnity cap and matching seller note size",
@@ -6893,7 +6900,7 @@
           "value": "Indemnity cap 10-15%; deductible 0.5-1%; seller note sized at 10-15% to match the cap",
           "confidence": "attributed_practitioner_claim",
           "context": "Market terms reported across roughly 130+ deals last year; survival periods 12-24 months, 12-18 the norm",
-          "source": "SMB Law Group LLP ([iNOj__jXGpE @ 00:26:54])"
+          "source": "[SMB Law Group LLP — iNOj__jXGpE @ 00:26:54]"
         },
         {
           "label": "Substantially all screen test threshold",
@@ -6901,7 +6908,7 @@
           "value": "Around 90% of gross asset fair value in one asset or group of similar assets",
           "confidence": "attributed_practitioner_claim",
           "context": "No bright line; near 90% means running the full framework to separate an asset acquisition from a business",
-          "source": "PwC US ([b43cWRS8RKE @ 00:05:35])"
+          "source": "[PwC US — b43cWRS8RKE @ 00:05:35]"
         }
       ],
       "sections": [
@@ -7514,7 +7521,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "abce88137836f006"
+      "revision": "14b6f4d6d5baccd6"
     },
     {
       "id": "Q12",
@@ -7528,7 +7535,7 @@
       "subtitle": "First 30/90/100-day plans, financial controls and cash visibility, finance and IT integration decisions, why acquisitions underperform, a new owner's firsthand first 100 days, post-acquisition marketing, integration case studies (40+ mergers at a $3B multinational), middle-market integration, and scaling from $100K to $50M via acquisitions and a $60M SBA-started freight roll-up",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators converge on one rule for the first 100 days: don't break the business. Stabilize cash, people and controls before accelerating, tell employees before customers, and keep the market from seeing a blackout. Lighthouse Capital wants a 13-week cash forecast live within two weeks, dual bank signatures by Day 15, and a close of 10 business days or less for three straight months by Day 100. Walker Deibel reports revenue fell 5-10% in the year after each of seven acquisitions, so the plan must survive a stress test. Deibel's roll-up model centralizes back office, buys at 4-5x and targets 7-7.5x exits. The fights are about timing: Deibel has watched drastic early change both create value and wreck a personally guaranteed loan, while Middle Market Smart warns that delaying hard decisions is a top integration mistake.",
+      "executive_summary": "Operators converge on one rule for the first 100 days: don't break the business. Stabilize cash, people and controls before accelerating, tell employees before customers, and keep the market from seeing a blackout. Lighthouse Capital wants a 13-week cash forecast live within two weeks, dual bank signatures by Day 15, and a close of 10 business days or less for three straight months by Day 100. Walker Deibel reports revenue fell 5-10% in the year after each of seven acquisitions, so the plan must survive a stress test. Deibel's roll-up model centralizes back office, buys at 4-5x and targets 7-7.5x exits. The fights are about timing: Deibel has watched drastic early change both create value and wreck a personally guaranteed loan, while Middle Market Smart warns that delaying hard decisions is a top integration mistake. [Walker Deibel — fFDPLnXTi0o @ 00:03:19]",
       "key_metrics": [
         {
           "label": "13-Week Cash Forecast Go-Live Deadline",
@@ -7536,7 +7543,7 @@
           "value": "Live within 2 weeks of closing; red flag at a gap above 10% for two consecutive weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Forecast updated weekly against actuals with every gap explained in writing, set as the first financial control after close",
-          "source": "Lighthouse Capital ([OwAOc9xgv9U @ 00:00:51])"
+          "source": "[Lighthouse Capital — OwAOc9xgv9U @ 00:00:51]"
         },
         {
           "label": "Month-End Close Target By Day 100",
@@ -7544,7 +7551,7 @@
           "value": "10 business days or less for 3 consecutive months; red flag above 15 business days",
           "confidence": "attributed_practitioner_claim",
           "context": "Close-speed benchmark an investor should see proven by Day 100 alongside the Day 30 Control Memo",
-          "source": "Lighthouse Capital ([OwAOc9xgv9U @ 00:01:55])"
+          "source": "[Lighthouse Capital — OwAOc9xgv9U @ 00:01:55]"
         },
         {
           "label": "Post-Acquisition Revenue Dip",
@@ -7552,7 +7559,7 @@
           "value": "Revenue fell 5-10% in the year after every one of 7 acquisitions",
           "confidence": "attributed_practitioner_claim",
           "context": "Deibel's own deal history, used to argue for stress-testing the P&L and never showing a bank declining revenue",
-          "source": "Walker Deibel ([fFDPLnXTi0o @ 00:06:22])"
+          "source": "[Walker Deibel — fFDPLnXTi0o @ 00:06:22]"
         },
         {
           "label": "Lead Flow Loss From Going Dark",
@@ -7560,7 +7567,7 @@
           "value": "Lead flow dipped 40% within 3 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "The Jen case: closed Friday, press release Monday, then silence; stabilized within 10 days of intervention but trust took months to rebuild",
-          "source": "Strategy Leaders Inc. ([OeJwN9bz5dE @ 00:12:31])"
+          "source": "[Strategy Leaders Inc. — OeJwN9bz5dE @ 00:12:31]"
         }
       ],
       "sections": [
@@ -8159,11 +8166,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "5e36593b794191c9"
+      "revision": "01b629cc43f8f59b"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74376,
+  "total_word_count": 74455,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol027_business_acquisition_corpus.json.",
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:45Z"
 }

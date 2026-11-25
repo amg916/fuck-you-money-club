@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Judgment-recovery operators converge on one rule: build the asset map from records before the debtor knows you are coming. Joe Dickerson pegs uncollected civil judgments at 80 percent and attacks them with 24-to-36-month bank subpoenas, UCC lender trails, mortgage-escrow insurance schedules and coordinated multi-county subpoena days. Tim Santoni layers trash pulls and 4-7 days of surveillance on top of baseline property and lien searches. Data operators at Arbeit U and Receivables Info warn that skip tracing is an agency's second-largest expense, so vendors must be waterfall-ranked, re-skipped and cut on portfolio-level KPIs. On the court-record side, PACER runs roughly 10 cents a page with fees waived under $30 a quarter, while CourtListener's RECAP archive is free. Disagreements center on PACER's free threshold, database-only skipping versus field work, and free one-at-a-time lookups versus paid bulk data.
+Judgment-recovery operators converge on one rule: build the asset map from records before the debtor knows you are coming. Joe Dickerson pegs uncollected civil judgments at 80 percent and attacks them with 24-to-36-month bank subpoenas, UCC lender trails, mortgage-escrow insurance schedules and coordinated multi-county subpoena days. Tim Santoni layers trash pulls and 4-7 days of surveillance on top of baseline property and lien searches. Data operators at Arbeit U and Receivables Info warn that skip tracing is an agency's second-largest expense, so vendors must be waterfall-ranked, re-skipped and cut on portfolio-level KPIs. On the court-record side, PACER runs roughly 10 cents a page with fees waived under $30 a quarter, while CourtListener's RECAP archive is free. Disagreements center on PACER's free threshold, database-only skipping versus field work, and free one-at-a-time lookups versus paid bulk data. [ShadowAnyone — esyMX8o3OR0 @ 00:02:53]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Uncollected Civil Judgments | 80 percent of US civil judgments are never collected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hanna Hasl-Kelchner ([ha0J206Xt6k @ 00:05:21]) |
-| Bank Subpoena Lookback Before Garnishing | At least 24 to 36 months of credits and debits, including wire transfers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hanna Hasl-Kelchner ([ha0J206Xt6k @ 00:13:28]) |
-| Skip Tracing Cost Rank | Second-largest collection agency expense after personnel | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Arbeit U ([d5DXPK2ggSk @ 00:04:30]) |
-| PACER Page Cost and Waiver | About 10 cents per page, waived at $30 or less per quarter | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | County Portal ([IDWN8CuNtfA @ 00:00:51]) |
+| Uncollected Civil Judgments | 80 percent of US civil judgments are never collected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hanna Hasl-Kelchner — ha0J206Xt6k @ 00:05:21] |
+| Bank Subpoena Lookback Before Garnishing | At least 24 to 36 months of credits and debits, including wire transfers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hanna Hasl-Kelchner — ha0J206Xt6k @ 00:13:28] |
+| Skip Tracing Cost Rank | Second-largest collection agency expense after personnel | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Arbeit U — d5DXPK2ggSk @ 00:04:30] |
+| PACER Page Cost and Waiver | About 10 cents per page, waived at $30 or less per quarter | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [County Portal — IDWN8CuNtfA @ 00:00:51] |
 
 ## Section 1: The Practitioner Consensus
 

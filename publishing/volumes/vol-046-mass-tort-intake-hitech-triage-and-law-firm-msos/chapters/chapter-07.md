@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Mass tort intake operators agree the money leaks at the phone, not the ad. Saad Khan says missing a 60-second callback cuts conversion by over 70%. Alert Communications wants outbound contact within 1 to 3 minutes and reports a 5x drop inside 5 minutes for injured callers. K'Lee Terrazas cites a Google report showing 28% of Google Business Profile calls missed on the first attempt. Alert's floor converts 70% of leads into qualified leads and says broken intake converts only 20% to 40%. The mechanics include 3-ring overflow ladders, redials at varied times that lift contact to 75% to 80%, tort-specific questionnaires that grew from 4 to 50 questions, and retainers e-signed while the caller is still on the line. Practitioners split on AI agents at $1 per minute versus 24/7 human answering. They also split on Harvard's one-hour response window, which Alert calls too long.
+Mass tort intake operators agree the money leaks at the phone, not the ad. Saad Khan says missing a 60-second callback cuts conversion by over 70%. Alert Communications wants outbound contact within 1 to 3 minutes and reports a 5x drop inside 5 minutes for injured callers. K'Lee Terrazas cites a Google report showing 28% of Google Business Profile calls missed on the first attempt. Alert's floor converts 70% of leads into qualified leads and says broken intake converts only 20% to 40%. The mechanics include 3-ring overflow ladders, redials at varied times that lift contact to 75% to 80%, tort-specific questionnaires that grew from 4 to 50 questions, and retainers e-signed while the caller is still on the line. Practitioners split on AI agents at $1 per minute versus 24/7 human answering. They also split on Harvard's one-hour response window, which Alert calls too long. [Alert Communications — PJEVefyQCxA @ 00:38:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Qualified Lead Conversion Rate | 140 of 200 qualified out of 600 leads = 70%, can reach 80-85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alert Communications ([PJEVefyQCxA @ 00:14:18]) |
-| Injured-Caller Speed Decay | 5x drop within 5 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alert Communications ([PJEVefyQCxA @ 00:23:15]) |
-| AI Intake Agent Per-Minute Price | $1/minute at 1,000 minutes or less vs. $2-$5/minute for call centers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Legal Lead Sharks Podcast \| K'Lee Terrazas ([e67Bx9d5FBc @ 00:00:46]) |
-| Lost-Client Reconnection Rate | 20-30% connection rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kayse AI ([kjUaKK45Ahg @ 00:01:00]) |
+| Qualified Lead Conversion Rate | 140 of 200 qualified out of 600 leads = 70%, can reach 80-85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alert Communications — PJEVefyQCxA @ 00:14:18] |
+| Injured-Caller Speed Decay | 5x drop within 5 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alert Communications — PJEVefyQCxA @ 00:23:15] |
+| AI Intake Agent Per-Minute Price | $1/minute at 1,000 minutes or less vs. $2-$5/minute for call centers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Legal Lead Sharks Podcast \| [K'Lee Terrazas — e67Bx9d5FBc @ 00:00:46] |
+| Lost-Client Reconnection Rate | 20-30% connection rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kayse AI — kjUaKK45Ahg @ 00:01:00] |
 
 ## The Practitioner Consensus
 
@@ -134,12 +134,12 @@ Some failures sit downstream of the phone. Modern Legal Ops watched volume rough
 
 ## Action Checklist
 
-- [ ] Fire an instant text to every web lead, then call and email; a lead at 8 pm called the next day means conversions just die (Alert Communications, PJEVefyQCxA @ 00:11:27).
-- [ ] Close on the live call by texting the retainer for e-sign, then email it, and mail packets only for older claimants such as hernia mesh (Alert Communications, PJEVefyQCxA @ 00:37:21).
-- [ ] Track every mailed packet, which adds about 15% to conversion (Alert Communications, PJEVefyQCxA @ 00:41:10).
-- [ ] Set a follow-up SLA of pre-suit paralegal contact within 24 hours and pre-suit attorney contact within 48 hours (Legal Lead Sharks Podcast | K'Lee Terrazas, lW3uPdauQrA @ 00:22:47).
-- [ ] Build one branching questionnaire per case type with CQC rules that auto-turn-down non-qualifying cases and auto-map answers to fields (Litify, 5eCAkl3wUBg @ 00:39:38).
-- [ ] Push every lead to CRM, send daily reports, and compare vendors separately on ratios such as 12:1 versus 6:1 (Alert Communications, PJEVefyQCxA @ 00:48:26).
+- [ ] Fire an instant text to every web lead, then call and email; a lead at 8 pm called the next day means conversions just die (Alert Communications, PJEVefyQCxA @ 00:11:27). [Alert Communications — PJEVefyQCxA @ 00:38:52]
+- [ ] Close on the live call by texting the retainer for e-sign, then email it, and mail packets only for older claimants such as hernia mesh (Alert Communications, PJEVefyQCxA @ 00:37:21). [Alert Communications — PJEVefyQCxA @ 00:38:52]
+- [ ] Track every mailed packet, which adds about 15% to conversion (Alert Communications, PJEVefyQCxA @ 00:41:10). [Alert Communications — PJEVefyQCxA @ 00:38:52]
+- [ ] Set a follow-up SLA of pre-suit paralegal contact within 24 hours and pre-suit attorney contact within 48 hours (Legal Lead Sharks Podcast | K'Lee Terrazas, lW3uPdauQrA @ 00:22:47). [Legal Lead Sharks Podcast | K'Lee Terrazas — lW3uPdauQrA @ 00:22:05]
+- [ ] Build one branching questionnaire per case type with CQC rules that auto-turn-down non-qualifying cases and auto-map answers to fields (Litify, 5eCAkl3wUBg @ 00:39:38). [Litify — 5eCAkl3wUBg @ 00:46:15]
+- [ ] Push every lead to CRM, send daily reports, and compare vendors separately on ratios such as 12:1 versus 6:1 (Alert Communications, PJEVefyQCxA @ 00:48:26). [Lieff Cabraser — FDvupUZzCbU @ 00:01:18]
 
 ## Statutory & Primary Authorities
 

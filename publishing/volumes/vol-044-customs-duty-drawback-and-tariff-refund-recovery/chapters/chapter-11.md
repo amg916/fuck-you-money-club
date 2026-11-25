@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Licensed brokers, compliance attorneys, exam coaches and forwarder executives converge on one operating truth: the broker is a federally licensed agent whose authority flows entirely from a direct, properly executed power of attorney, and whose license survives only through demonstrable responsible supervision and control. The December 19 Part 111 overhaul killed district permits for a national permit, raised the individual license fee from $200 to $300, imposed 72-hour breach reporting, and forced direct POAs by February 17, 2023. Street economics run $150-250 per standard US entry and $250-400 for complex work, but the margin lives in add-on services. The CBLE demands 60 of 80 correct in 4.5 hours, open book, with pass rates reported from under 4% to 22%. Practitioners split on temp reporting, whether corrective advice is documented or reported, and minimum age.
+Licensed brokers, compliance attorneys, exam coaches and forwarder executives converge on one operating truth: the broker is a federally licensed agent whose authority flows entirely from a direct, properly executed power of attorney, and whose license survives only through demonstrable responsible supervision and control. The December 19 Part 111 overhaul killed district permits for a national permit, raised the individual license fee from $200 to $300, imposed 72-hour breach reporting, and forced direct POAs by February 17, 2023. Street economics run $150-250 per standard US entry and $250-400 for complex work, but the margin lives in add-on services. The CBLE demands 60 of 80 correct in 4.5 hours, open book, with pass rates reported from under 4% to 22%. Practitioners split on temp reporting, whether corrective advice is documented or reported, and minimum age. [Factory Floor Economics — YhiuYAa1Byw @ 00:08:01]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| CBLE Passing Threshold | 60 of 80 questions correct (75%) in 4.5 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nadeem Virk ([HpYKRw5D1YQ @ 00:05:15]) |
-| US Entry Brokerage Fee Band | $150–250 standard; $250–400 complex; $149.95 flat ocean entry | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Factory Floor Economics ([YhiuYAa1Byw @ 00:06:06]) |
-| Broker Cyber Breach Reporting Window | 72 hours to CBP | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CONECT Recorded Webinars ([jMlTHY21lng @ 00:07:14]) |
-| Broker License Application Fee | $200 rising to $300; permit stays $100; corporate stays $500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Braumiller Law Group, PLLC ([9rfRsbrSbPw @ 00:03:07]) |
+| CBLE Passing Threshold | 60 of 80 questions correct (75%) in 4.5 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nadeem Virk — HpYKRw5D1YQ @ 00:05:15] |
+| US Entry Brokerage Fee Band | $150–250 standard; $250–400 complex; $149.95 flat ocean entry | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Factory Floor Economics — YhiuYAa1Byw @ 00:06:06] |
+| Broker Cyber Breach Reporting Window | 72 hours to CBP | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CONECT Recorded Webinars — jMlTHY21lng @ 00:07:14] |
+| Broker License Application Fee | $200 rising to $300; permit stays $100; corporate stays $500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Braumiller Law Group, PLLC — 9rfRsbrSbPw @ 00:03:07] |
 
 ## Section 1: The Practitioner Consensus — POA Authority, Licensing and Supervision
 

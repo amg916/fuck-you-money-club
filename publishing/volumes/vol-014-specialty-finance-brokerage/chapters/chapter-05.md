@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Equipment-finance practitioners agree the machine secures its own deal: lenders buy from a verified vendor, lease or lend against the unit, and repossess on default, so the asset must hold resale value. Small-ticket files up to $250,000 underwrite mostly on personal and business credit, with ROK Financial reporting 12 to 24 hour approvals, three to five day closings, startup approvals up to $150,000 on 700-plus credit with comparable past debt, and splitting a roughly $700,000 truck invoice across three lenders. Joe Camberato cites application-only leases to about $150,000 at a 620 score and PO money at one to three percent monthly. Surety Bonds Direct prices performance bonds from 3 percent. Disagreements run hot: Finimpact says credit is not a deciding factor while The Banking Podcast demands 700, and ROK says banks resist used equipment its lenders fund.
+Equipment-finance practitioners agree the machine secures its own deal: lenders buy from a verified vendor, lease or lend against the unit, and repossess on default, so the asset must hold resale value. Small-ticket files up to $250,000 underwrite mostly on personal and business credit, with ROK Financial reporting 12 to 24 hour approvals, three to five day closings, startup approvals up to $150,000 on 700-plus credit with comparable past debt, and splitting a roughly $700,000 truck invoice across three lenders. Joe Camberato cites application-only leases to about $150,000 at a 620 score and PO money at one to three percent monthly. Surety Bonds Direct prices performance bonds from 3 percent. Disagreements run hot: Finimpact says credit is not a deciding factor while The Banking Podcast demands 700, and ROK says banks resist used equipment its lenders fund. [ROK Financial — EelcRfosnt8 @ 00:34:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Startup Equipment Financing Ceiling | Up to $150,000 with 700-plus credit and comparable past debt at 60 to 70 percent of the request | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ROK Financial ([EelcRfosnt8 @ 00:19:21]) |
-| Application-Only Equipment Lease Limit | About $100,000 to $150,000 with a 620 credit score or higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Camberato ([H6xXORaU7Jo @ 00:03:29]) |
-| Purchase Order Funding Cost of Capital | 1 to 3 percent per month while the money is outstanding | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Camberato ([PB-h1pXLzhg @ 00:03:34]) |
-| Performance and Payment Bond Premium | Starts at 3 percent of the bid, dropping to about 1 to 2 percent with a completed-project portfolio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surety Bonds Direct ([ttoT3V6duzU @ 00:03:22]) |
+| Startup Equipment Financing Ceiling | Up to $150,000 with 700-plus credit and comparable past debt at 60 to 70 percent of the request | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ROK Financial — EelcRfosnt8 @ 00:19:21] |
+| Application-Only Equipment Lease Limit | About $100,000 to $150,000 with a 620 credit score or higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Camberato — H6xXORaU7Jo @ 00:03:29] |
+| Purchase Order Funding Cost of Capital | 1 to 3 percent per month while the money is outstanding | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Camberato — PB-h1pXLzhg @ 00:03:34] |
+| Performance and Payment Bond Premium | Starts at 3 percent of the bid, dropping to about 1 to 2 percent with a completed-project portfolio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surety Bonds Direct — ttoT3V6duzU @ 00:03:22] |
 
 ## The Practitioner Consensus: The Asset Carries the Deal
 

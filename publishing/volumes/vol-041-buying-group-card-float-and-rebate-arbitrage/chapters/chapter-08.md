@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners treat the no-fee Ink Cash and Ink Unlimited as the entry rung of a Chase business stack: sole proprietors apply on an SSN, balances stay off personal reports, and 0% APR covers the first 12 months. Both cards were pushed to an all-time-high 100,000-point bonus on $8,000 spend in 4 months, and speaker after speaker routes the points into a Sapphire or Ink Preferred to unlock Hyatt, Aeroplan and Air France transfers. Street mechanics center on the Ink Cash 5x bucket: phone and internet autopay, office-supply gift cards bought fee-free, and a 125,000-point annual ceiling. Disagreement runs on which card comes first, with John Liang and Credit4CEO's split on Unlimited simplicity versus Cash categories, while Spencer Johnson logs roughly 5,000 points a year after the bonus and The Rewards Master reports the Ink Train being shut down.
+Practitioners treat the no-fee Ink Cash and Ink Unlimited as the entry rung of a Chase business stack: sole proprietors apply on an SSN, balances stay off personal reports, and 0% APR covers the first 12 months. Both cards were pushed to an all-time-high 100,000-point bonus on $8,000 spend in 4 months, and speaker after speaker routes the points into a Sapphire or Ink Preferred to unlock Hyatt, Aeroplan and Air France transfers. Street mechanics center on the Ink Cash 5x bucket: phone and internet autopay, office-supply gift cards bought fee-free, and a 125,000-point annual ceiling. Disagreement runs on which card comes first, with John Liang and Credit4CEO's split on Unlimited simplicity versus Cash categories, while Spencer Johnson logs roughly 5,000 points a year after the bonus and The Rewards Master reports the Ink Train being shut down. [CardsChooser — pie5mBLwycU @ 00:00:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Ink Cash 5x Annual Point Ceiling | 125,000 points per year on the $25,000 cap | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Miles with Mary - Points & Miles Travel ([E07WIJs8BE0 @ 00:02:58]) |
-| Office-Store Gift Card Monthly Yield | 6,000 points from $1,200 of gift cards in one month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Leen on Travel ([zK3uQ4upb_4 @ 00:00:43]) |
-| Welcome Bonus Return on Spend | 12.5% floor up to 31.25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ask Sebby Business ([oH1xNl2vB28 @ 00:02:17]) |
-| Relationship Manager Credit Limits | $50,000 to $75,000 on a single Ink Unlimited | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Just Money Ish ([04bDgAQcsYs @ 00:05:43]) |
+| Ink Cash 5x Annual Point Ceiling | 125,000 points per year on the $25,000 cap | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Miles with Mary - Points & Miles Travel — E07WIJs8BE0 @ 00:02:58] |
+| Office-Store Gift Card Monthly Yield | 6,000 points from $1,200 of gift cards in one month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Leen on Travel — zK3uQ4upb_4 @ 00:00:43] |
+| Welcome Bonus Return on Spend | 12.5% floor up to 31.25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ask Sebby Business — oH1xNl2vB28 @ 00:02:17] |
+| Relationship Manager Credit Limits | $50,000 to $75,000 on a single Ink Unlimited | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Just Money Ish — 04bDgAQcsYs @ 00:05:43] |
 
 ## The Practitioner Consensus
 

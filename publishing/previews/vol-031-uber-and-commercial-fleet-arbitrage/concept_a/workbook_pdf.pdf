@@ -52,7 +52,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3704 >>
+<< /Length 3911 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -61,35 +61,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn the Uber Fleet Partner Program into a working back office and choose the first revenue vehicle on hard numbers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Set up the account, fund a real reserve, quote insurance off the VIN, price the weekly rate, vet renters, and stack the full) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (monthly cost before signing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Complete every field in order, because the cash reserve, insurance quote, and monthly cost stack decide whether the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (vehicle choice and rate card further down are even affordable.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Use your own market numbers wherever possible, and set each figure beside the practitioner benchmark cited in the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (example so the gap between your plan and street reality is visible.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Write dollar amounts per week and per month, not as ranges, so the payback horizon and weekly rate card can be) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (checked with simple arithmetic later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Treat every operator gate as a hard stop: no limousine license, no full payment, no VIN insurance quote, or no funded) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (reserve means the launch waits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Revisit this worksheet after your first eight weeks of operation and replace every estimate with actual dashboard) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (earnings, insurance invoices, and fuel receipts.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: fleet_account_setup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: List every step you still need to complete to open your Uber Fleet account and business setup, including tax) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (information entry, dashboard access, and how weekly driver earnings will route into your account before you pay each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (driver their share.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Enter tax information carefully and double-check it before continuing, per Norman Tutorials [Norman) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Tutorials - 70EXcECzC70 @ 00:01:33]. Then mirror the Khushnud Numonov flow: earnings arrive weekly in the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (checking account, the owner keeps their part and sends the rest to the driver [Khushnud Numonov - i1B7HEM_kcM @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (00:01:21]. My checklist: tax ID entered, bank linked, Fleet app installed, driver invite drafted.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn the Uber Fleet Partner Program into a working back office and choose the first revenue vehicle on hard numbers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (Set up the account, fund a real reserve, quote insurance off the VIN, price the weekly rate, vet renters, and stack the full) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (monthly cost before signing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Complete every field in order, because the cash reserve, insurance quote, and monthly cost stack decide whether the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (vehicle choice and rate card further down are even affordable.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Use your own market numbers wherever possible, and set each figure beside the practitioner benchmark cited in the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (example so the gap between your plan and street reality is visible.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Write dollar amounts per week and per month, not as ranges, so the payback horizon and weekly rate card can be) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (checked with simple arithmetic later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Treat every operator gate as a hard stop: no limousine license, no full payment, no VIN insurance quote, or no funded) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (reserve means the launch waits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Revisit this worksheet after your first eight weeks of operation and replace every estimate with actual dashboard) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (earnings, insurance invoices, and fuel receipts.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: fleet_account_setup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: List every step you still need to complete to open your Uber Fleet account and business setup, including tax) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (information entry, dashboard access, and how weekly driver earnings will route into your account before you pay each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (driver their share.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Enter tax information carefully and double-check it before continuing, per Norman Tutorials [Norman) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Tutorials - 70EXcECzC70 @ 00:01:33]. Then mirror the Khushnud Numonov flow: earnings arrive weekly in the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (checking account, the owner keeps their part and sends the rest to the driver [Khushnud Numonov - i1B7HEM_kcM @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (00:01:21]. My checklist: tax ID entered, bank linked, Fleet app installed, driver invite drafted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: starting_capital_reserve) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Write down your total launch cash, then split it between the vehicle price and a separate reserve for licensing,) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 82) Tj ET
 endstream
 endobj
@@ -97,53 +98,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5441 >>
+<< /Length 5437 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: starting_capital_reserve) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Write down your total launch cash, then split it between the vehicle price and a separate reserve for licensing,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (permits, insurance, and one surprise repair week. State plainly whether you are starting with exactly one vehicle and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (why.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: TJackk is blunt: if the cash only covers the SUV, do not start, because the reserve must absorb licensing,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (permits, insurance, and a surprise repair week [TJackk - UTnHLaPqh1s @ 00:04:02]. Rideshare Professor adds that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (people buy five vehicles at once when they should start with one [Rideshare Professor - tKKCFcEvdl4 @ 00:05:29].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (My plan: one SUV, reserve funded before purchase.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: commercial_insurance_vin_quote) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Record the exact VINs of every candidate vehicle you are considering and the commercial auto insurance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (quote for each one. Note who will hold the policy, you as fleet owner or the renter, and which candidate quotes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (cheapest.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Quote off the VIN before buying; TJackk found swapping a Tahoe VIN for an Infiniti could come back) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (cheaper, and once the truck is bought you are stuck with it [TJackk - GBM9d0WqM-0 @ 00:20:42]. Renters may not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (carry commercial auto because it is super expensive, so hold it yourself [TJackk - Bf1i8iZKK5M @ 00:05:45]. Log:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Tahoe VIN versus QX80 VIN quotes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: weekly_rate_card) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Build your weekly rate card for each vehicle class you plan to place in the fleet, choosing a flat weekly rental) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (or a 50/50 earnings split, and explain how your rate compares against competitors charging in your market.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Rideshare Professor leases Chevrolet Suburbans at $600 a week and still makes an insane return, takes $100) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (more for Cadillacs, and prices a Sienna at $450, while a competitor asks $800 for a Suburban [Rideshare Professor -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (7e3yD_HEDec @ 00:01:28]. My card: Suburban $600 flat, Escalade $700 flat, Sienna $450 flat, with 50/50 split) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (offered only to proven drivers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: payback_horizon) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Calculate the payback horizon for your first vehicle using purchase price, weekly rate, and realistic net per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (week after Uber commission and driver pay. State the month you expect the vehicle fully paid and profit to begin.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Rideshare Professor targets an auction vehicle fully paid within 15 months, with really good money from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (month 16 onward [Rideshare Professor - 4Y5_eWf85tM @ 00:05:51]. Owners Risk models a tighter case: $1,500 gross) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (weekly fares, 25% Uber commission, $900 kept by the driver, leaving $225 per car weekly [Owners Risk -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (oDmpBy9CTek @ 00:07:27]. My Suburban: payoff month 15.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: renter_vetting_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Write the non-negotiable rules a renter must meet before you add them in the Fleet app, covering licensing,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (payment timing, hardship requests, and what you will do if Uber repeatedly flags their account with an action needed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (notice.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: TJackk's rule: no limousine license and no full payment up front means no car, with pay-you-later requests) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (and hardship discounts off the table [TJackk - 4NPuQA-V4ZA @ 00:04:57]. The first renter TJackk and Camila) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (onboarded ran a bought Uber Black account that Uber kept flagging [TJackk - 4NPuQA-V4ZA @ 00:02:52]. My rule:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (second flag, onboarding stops.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (permits, insurance, and one surprise repair week. State plainly whether you are starting with exactly one vehicle and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (why.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: TJackk is blunt: if the cash only covers the SUV, do not start, because the reserve must absorb licensing,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (permits, insurance, and a surprise repair week [TJackk - UTnHLaPqh1s @ 00:04:02]. Rideshare Professor adds that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (people buy five vehicles at once when they should start with one [Rideshare Professor - tKKCFcEvdl4 @ 00:05:29].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (My plan: one SUV, reserve funded before purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: commercial_insurance_vin_quote) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Record the exact VINs of every candidate vehicle you are considering and the commercial auto insurance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (quote for each one. Note who will hold the policy, you as fleet owner or the renter, and which candidate quotes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (cheapest.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Quote off the VIN before buying; TJackk found swapping a Tahoe VIN for an Infiniti could come back) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (cheaper, and once the truck is bought you are stuck with it [TJackk - GBM9d0WqM-0 @ 00:20:42]. Renters may not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (carry commercial auto because it is super expensive, so hold it yourself [TJackk - Bf1i8iZKK5M @ 00:05:45]. Log:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Tahoe VIN versus QX80 VIN quotes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: weekly_rate_card) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Build your weekly rate card for each vehicle class you plan to place in the fleet, choosing a flat weekly rental) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (or a 50/50 earnings split, and explain how your rate compares against competitors charging in your market.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Rideshare Professor leases Chevrolet Suburbans at $600 a week and still makes an insane return, takes $100) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (more for Cadillacs, and prices a Sienna at $450, while a competitor asks $800 for a Suburban [Rideshare Professor -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (7e3yD_HEDec @ 00:01:28]. My card: Suburban $600 flat, Escalade $700 flat, Sienna $450 flat, with 50/50 split) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (offered only to proven drivers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: payback_horizon) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Calculate the payback horizon for your first vehicle using purchase price, weekly rate, and realistic net per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (week after Uber commission and driver pay. State the month you expect the vehicle fully paid and profit to begin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Rideshare Professor targets an auction vehicle fully paid within 15 months, with really good money from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (month 16 onward [Rideshare Professor - 4Y5_eWf85tM @ 00:05:51]. Owners Risk models a tighter case: $1,500 gross) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (weekly fares, 25% Uber commission, $900 kept by the driver, leaving $225 per car weekly [Owners Risk -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (oDmpBy9CTek @ 00:07:27]. My Suburban: payoff month 15.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: renter_vetting_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Write the non-negotiable rules a renter must meet before you add them in the Fleet app, covering licensing,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (payment timing, hardship requests, and what you will do if Uber repeatedly flags their account with an action needed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (notice.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: TJackk's rule: no limousine license and no full payment up front means no car, with pay-you-later requests) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (and hardship discounts off the table [TJackk - 4NPuQA-V4ZA @ 00:04:57]. The first renter TJackk and Camila) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (onboarded ran a bought Uber Black account that Uber kept flagging [TJackk - 4NPuQA-V4ZA @ 00:02:52]. My rule:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (second flag, onboarding stops.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: driver_monitoring_policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Describe how you will monitor driving style and account activity once a renter is on the road, including the) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 82) Tj ET
 endstream
 endobj
@@ -151,49 +152,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4814 >>
+<< /Length 4587 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: driver_monitoring_policy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Describe how you will monitor driving style and account activity once a renter is on the road, including the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (tracking app you use, the speed threshold that triggers a warning, and the exact point a driver is removed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Rideshare Professor watches driving style with tracking apps: speeding over 80 earns one warning, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (second time the driver is out [Rideshare Professor - 4Y5_eWf85tM @ 00:13:13]. Drivers need only one Uber trip a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (month to keep the fleet account active, so private trips may run on the car otherwise [Rideshare Professor -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (4Y5_eWf85tM @ 00:12:18]. My policy: written warning, then removal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: vehicle_class_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Choose the revenue vehicle class for your first unit, naming seat count, tier, and the ride types it unlocks.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Explain why that class fits the job you plan to run rather than simply the vehicle you personally prefer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: TJackk warns against a five-seater SUV for chauffeur or Uber Black work and says get a seven-seater) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ([TJackk - -QE8dzRh7To @ 00:02:57]. Their Infiniti QX80 unlocked X, Comfort, XL, Black and Black SUV for about) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (a $300 daily floor, and one Black SUV ride paid $150 for an hour [TJackk - E0a86uKzcuk @ 00:03:08]. My pick:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (seven-seat large SUV.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: monthly_nut_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Stack your full monthly cost to run the chosen vehicle before signing anything: car note, commercial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (insurance, fuel at realistic miles per gallon, and maintenance. Then note any older car you can rent out to offset that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (total.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: ESCAPE THE MATRIX financed 100% of a $125,000 Navigator at $1,733 a month; with $370 commercial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (liability and $900 to $1,200 gas at about 13 mpg, the nut ran $3,000 to $3,300 [ESCAPE THE MATRIX -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (fPh6slkW9Tk @ 00:06:08]. Renting out the former Tesla clears about $500 a month toward it [ESCAPE THE) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (MATRIX - fPh6slkW9Tk @ 00:09:45].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: credit_and_model_year_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Confirm your market's model-year floor for Uber Black, your current credit score, and the mileage and Carfax) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (standard you will accept on a used SUV. Write the maximum price you will pay and your private clientele plan.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Yusuf Benallal shows a 620 credit score turning a 2025 Escalade into about $3,500 a month with insurance,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (and the NYC call surfaces a 2024-and-newer floor [Yusuf Benallal - xrJ-xGav6Xo @ 00:03:35]. TJackk will pay 40 for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (an SUV with 60 to 80k miles, but the Carfax better be clean [TJackk - CB9UNWu4LMM @ 00:08:05]. My cap: 40) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (with clean Carfax.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Do not move to Worksheet 2 until one vehicle is chosen, its VIN has a commercial insurance quote in hand, the reserve) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (covers licensing, permits, insurance, and a surprise repair week, and the weekly rate card produces a written payback) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (month.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (tracking app you use, the speed threshold that triggers a warning, and the exact point a driver is removed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Rideshare Professor watches driving style with tracking apps: speeding over 80 earns one warning, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (second time the driver is out [Rideshare Professor - 4Y5_eWf85tM @ 00:13:13]. Drivers need only one Uber trip a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (month to keep the fleet account active, so private trips may run on the car otherwise [Rideshare Professor -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (4Y5_eWf85tM @ 00:12:18]. My policy: written warning, then removal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: vehicle_class_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Choose the revenue vehicle class for your first unit, naming seat count, tier, and the ride types it unlocks.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Explain why that class fits the job you plan to run rather than simply the vehicle you personally prefer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: TJackk warns against a five-seater SUV for chauffeur or Uber Black work and says get a seven-seater) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ([TJackk - -QE8dzRh7To @ 00:02:57]. Their Infiniti QX80 unlocked X, Comfort, XL, Black and Black SUV for about) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (a $300 daily floor, and one Black SUV ride paid $150 for an hour [TJackk - E0a86uKzcuk @ 00:03:08]. My pick:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (seven-seat large SUV.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: monthly_nut_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Stack your full monthly cost to run the chosen vehicle before signing anything: car note, commercial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (insurance, fuel at realistic miles per gallon, and maintenance. Then note any older car you can rent out to offset that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (total.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: ESCAPE THE MATRIX financed 100% of a $125,000 Navigator at $1,733 a month; with $370 commercial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (liability and $900 to $1,200 gas at about 13 mpg, the nut ran $3,000 to $3,300 [ESCAPE THE MATRIX -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (fPh6slkW9Tk @ 00:06:08]. Renting out the former Tesla clears about $500 a month toward it [ESCAPE THE) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (MATRIX - fPh6slkW9Tk @ 00:09:45].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: credit_and_model_year_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Confirm your market's model-year floor for Uber Black, your current credit score, and the mileage and Carfax) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (standard you will accept on a used SUV. Write the maximum price you will pay and your private clientele plan.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Yusuf Benallal shows a 620 credit score turning a 2025 Escalade into about $3,500 a month with insurance,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (and the NYC call surfaces a 2024-and-newer floor [Yusuf Benallal - xrJ-xGav6Xo @ 00:03:35]. TJackk will pay 40 for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (an SUV with 60 to 80k miles, but the Carfax better be clean [TJackk - CB9UNWu4LMM @ 00:08:05]. My cap: 40) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (with clean Carfax.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Do not move to Worksheet 2 until one vehicle is chosen, its VIN has a commercial insurance quote in hand, the reserve) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (covers licensing, permits, insurance, and a surprise repair week, and the weekly rate card produces a written payback) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (month.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 82) Tj ET
 endstream
 endobj
@@ -201,21 +200,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 15 0 R >>
 endobj
 15 0 obj
-<< /Length 741 >>
+<< /Length 607 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 5 of 82) Tj ET
 endstream
 endobj
@@ -223,7 +220,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3626 >>
+<< /Length 3899 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -232,35 +229,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Measure what a premium shift actually earns after fixed daily burn, filter requests by dollars per mile, plan days and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (airports around penalties, and lock down the plates or permits the market demands so every dollar earned is earned) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (legally and kept.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Start with the fixed daily burn, because every shift benchmark, rate comparison, and acceptance filter below only) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (makes sense once you know how far negative you begin each morning.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Log real shifts rather than hoped-for shifts, recording hours online, hours active, trip count, gross, tolls, and gas for at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (least three consecutive working days.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Write airport rules, decline penalties, and pickup fees for every lot you plan to work, and update them whenever a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (practitioner warning or new charge appears.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Complete only the licensing field that matches your market, New York City plates or California TCP permits, and mark) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (every step with its cost, deadline, and current status.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Treat any missing permit, commercial registration, or airport credential as a reason to park the vehicle, because fines,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (arrest, and impound erase weeks of shift earnings.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: daily_fixed_burn) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Price your fixed daily burn before the first ride of a shift: inspection, gas, car wash, tolls, and your share of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (weekly rent or note. Write the dollar figure you are already down when you log online each morning.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: maxxito sat on negative $91 before the first ride once inspection, gas, and wash hit one NYC shift [maxxito -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (GsXJ5ED0hT8 @ 00:00:03]. ESCAPE THE MATRIX spent over $200 before starting work, with one charge at 103) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (including tax [ESCAPE THE MATRIX - q6qypIL66TM @ 00:02:45]. My burn: $86 rent share, $45 gas, $15 wash.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: rate_card_comparison) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Measure what a premium shift actually earns after fixed daily burn, filter requests by dollars per mile, plan days and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (airports around penalties, and lock down the plates or permits the market demands so every dollar earned is earned) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (legally and kept.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start with the fixed daily burn, because every shift benchmark, rate comparison, and acceptance filter below only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (makes sense once you know how far negative you begin each morning.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Log real shifts rather than hoped-for shifts, recording hours online, hours active, trip count, gross, tolls, and gas for at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (least three consecutive working days.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Write airport rules, decline penalties, and pickup fees for every lot you plan to work, and update them whenever a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (practitioner warning or new charge appears.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Complete only the licensing field that matches your market, New York City plates or California TCP permits, and mark) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (every step with its cost, deadline, and current status.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Treat any missing permit, commercial registration, or airport credential as a reason to park the vehicle, because fines,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (arrest, and impound erase weeks of shift earnings.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: daily_fixed_burn) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Price your fixed daily burn before the first ride of a shift: inspection, gas, car wash, tolls, and your share of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (weekly rent or note. Write the dollar figure you are already down when you log online each morning.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: maxxito sat on negative $91 before the first ride once inspection, gas, and wash hit one NYC shift [maxxito -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (GsXJ5ED0hT8 @ 00:00:03]. ESCAPE THE MATRIX spent over $200 before starting work, with one charge at 103) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (including tax [ESCAPE THE MATRIX - q6qypIL66TM @ 00:02:45]. My burn: $86 rent share, $45 gas, $15 wash.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: rate_card_comparison) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Write the per-mile, per-minute, and minimum fare for Uber Black and UberX in your market side by side.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Calculate how many UberX trips equal one typical Black trip and whether that multiple justifies the premium vehicle) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (cost.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 82) Tj ET
 endstream
 endobj
@@ -268,53 +266,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5455 >>
+<< /Length 5551 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Write the per-mile, per-minute, and minimum fare for Uber Black and UberX in your market side by side.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Calculate how many UberX trips equal one typical Black trip and whether that multiple justifies the premium vehicle) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: The Startup Hub logs UberX at $0.80 a mile, $0.28 a minute, $6.50 minimum, against Black at $2.90 a mile,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ($0.71 a minute, $15.75 minimum [The Startup Hub - aykNFM9361U @ 00:02:11]. ESCAPE THE MATRIX trades 20) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (UberX rides for five to 10 Black rides at similar money [ESCAPE THE MATRIX - fPh6slkW9Tk @ 00:05:15]. My) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (multiple: roughly 3.6 per mile.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: shift_log_benchmark) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Log your last three premium shifts with hours online, hours active, trip count, and gross. Compare each against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (a practitioner benchmark and write your earnings per online hour, earnings per active hour, and the gap to your target.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Khushnud Numonov's first full Black shift in a rented 2016 Suburban: 12 hours online, six active, 18 trips,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ($544, about $45 an hour online and $90 active [Khushnud Numonov - -SDfxVQEXXs @ 00:03:09]. GigCalifornia ran) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (15 hours in San Francisco for $550, about $36.67 an hour, against an $800 target [GigCalifornia - OMCcnT_Aer8 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (00:06:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: dollars_per_mile_filter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Set your dollars-per-mile acceptance threshold for premium requests and write three real request examples you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (would reject and three you would accept. Explain how the filter protects mileage, fuel, and wear on a high-cost vehicle) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (every shift.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: TJackk checks dollars per mile on every request: reject $8 for 17 miles and take $10 for 7 miles [TJackk -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (iCdSnX4vLHI @ 00:08:43]. Starting at 4am around River Oaks and Post Oak, a $34-35 Comfort airport run set up a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ($107 hotel Black pickup [TJackk - iCdSnX4vLHI @ 00:05:16]. My floor: $1.40 per mile.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: calendar_and_zone_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Map your weekly schedule by day and zone, naming the days, start times, neighborhoods, and event loops you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (will work. Note which holidays or event nights you will prioritize and which slow days you will treat as rest.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Khushnud Numonov works Tuesdays, Wednesdays and holidays; one holiday paid $900 while the following) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (day paid only $200 [Khushnud Numonov - uhkmLcXXwMk @ 00:30:17]. Frankie runs Fort Worth) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Stockyards-to-TCU loops after events for a $600-800 day with no traffic, noting people have money in Dallas [Frankie) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (- gMeI77Gf16I @ 00:10:33]. My plan: Tuesday, Wednesday, event Saturdays.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: airport_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: List every airport you plan to serve and write its queue rules, decline penalties, pickup fees, and permit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (requirements. Identify any airport where an extra pickup charge or ban changes whether working that lot is worth the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (wait.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Mr SharK warns that declining two or three jobs in Heathrow Express waiting gets you kicked out, charged) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (GBP 7.50 parking, and sent to the back of the queue [Mr SharK - V5kch9SIAjI @ 00:03:40]. In Detroit, drivers paid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm ($10 per pickup, essentially double paying since Uber also takes $10 [FOX 2 Detroit - rvid3s_9KZA @ 00:00:47]. My) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (note: no declines.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: fleet_owner_fare_transparency) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: If you drive for another fleet owner or platform, record the real fare a rider pays, the amount the owner quotes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: The Startup Hub logs UberX at $0.80 a mile, $0.28 a minute, $6.50 minimum, against Black at $2.90 a mile,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ($0.71 a minute, $15.75 minimum [The Startup Hub - aykNFM9361U @ 00:02:11]. ESCAPE THE MATRIX trades 20) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (UberX rides for five to 10 Black rides at similar money [ESCAPE THE MATRIX - fPh6slkW9Tk @ 00:05:15]. My) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (multiple: roughly 3.6 per mile.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: shift_log_benchmark) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Log your last three premium shifts with hours online, hours active, trip count, and gross. Compare each against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (a practitioner benchmark and write your earnings per online hour, earnings per active hour, and the gap to your target.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Khushnud Numonov's first full Black shift in a rented 2016 Suburban: 12 hours online, six active, 18 trips,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ($544, about $45 an hour online and $90 active [Khushnud Numonov - -SDfxVQEXXs @ 00:03:09]. GigCalifornia ran) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (15 hours in San Francisco for $550, about $36.67 an hour, against an $800 target [GigCalifornia - OMCcnT_Aer8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (00:06:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: dollars_per_mile_filter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Set your dollars-per-mile acceptance threshold for premium requests and write three real request examples you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (would reject and three you would accept. Explain how the filter protects mileage, fuel, and wear on a high-cost vehicle) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (every shift.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: TJackk checks dollars per mile on every request: reject $8 for 17 miles and take $10 for 7 miles [TJackk -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (iCdSnX4vLHI @ 00:08:43]. Starting at 4am around River Oaks and Post Oak, a $34-35 Comfort airport run set up a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ($107 hotel Black pickup [TJackk - iCdSnX4vLHI @ 00:05:16]. My floor: $1.40 per mile.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: calendar_and_zone_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Map your weekly schedule by day and zone, naming the days, start times, neighborhoods, and event loops you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (will work. Note which holidays or event nights you will prioritize and which slow days you will treat as rest.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Khushnud Numonov works Tuesdays, Wednesdays and holidays; one holiday paid $900 while the following) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (day paid only $200 [Khushnud Numonov - uhkmLcXXwMk @ 00:30:17]. Frankie runs Fort Worth) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Stockyards-to-TCU loops after events for a $600-800 day with no traffic, noting people have money in Dallas [Frankie) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (- gMeI77Gf16I @ 00:10:33]. My plan: Tuesday, Wednesday, event Saturdays.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: airport_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: List every airport you plan to serve and write its queue rules, decline penalties, pickup fees, and permit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (requirements. Identify any airport where an extra pickup charge or ban changes whether working that lot is worth the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (wait.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Mr SharK warns that declining two or three jobs in Heathrow Express waiting gets you kicked out, charged) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (GBP 7.50 parking, and sent to the back of the queue [Mr SharK - V5kch9SIAjI @ 00:03:40]. In Detroit, drivers paid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm ($10 per pickup, essentially double paying since Uber also takes $10 [FOX 2 Detroit - rvid3s_9KZA @ 00:00:47]. My) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (note: no declines.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: fleet_owner_fare_transparency) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: If you drive for another fleet owner or platform, record the real fare a rider pays, the amount the owner quotes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (you, and the percentage taken. Write the written proof you will demand before accepting any assigned premium job.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Khushnud Numonov warns that some fleet owners quote $70 on a $90 Blacklane ride and still take 15) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (percent, so get the real fare in writing [Khushnud Numonov - uhkmLcXXwMk @ 00:17:34]. Their LA weekly floor) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 82) Tj ET
 endstream
 endobj
@@ -322,49 +320,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4815 >>
+<< /Length 4352 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (you, and the percentage taken. Write the written proof you will demand before accepting any assigned premium job.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Khushnud Numonov warns that some fleet owners quote $70 on a $90 Blacklane ride and still take 15) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (percent, so get the real fare in writing [Khushnud Numonov - uhkmLcXXwMk @ 00:17:34]. Their LA weekly floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (across Uber, Lyft, private clients and other companies is at least $3,000 [Khushnud Numonov - uhkmLcXXwMk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (00:04:52]. My demand: screenshot of rider fare.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: used_vehicle_inspection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: For each used premium candidate, write the model year against your market's age limit, the mileage,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (transmission history, and the mechanic you will pay to inspect it. Flag any pending repair bill before you commit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (money.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: The Startup Hub says pay a mechanic $50-100 to inspect any used Black candidate and treat transmissions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (past 100,000-120,000 miles as a pending bill [The Startup Hub - aykNFM9361U @ 00:07:20]. Operators buy used) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (vehicles under the seven-year age limit to stay eligible. My candidate: 2021 Suburban, 88,000 miles, inspection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (booked, transmission record requested from seller.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: nyc_plate_strategy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: If you operate in New York City, choose your plate path: plating your own car, renting a plate, or the WAV) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (route. Write the application cost, DMV pickup deadline, weekly plate rate, deposit, and who appears on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (registration.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Soniclove21 prices plating your own car at about $650 at TLC plus $425-$450 at the DMV within 20 days) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ([Soniclove21 - TwvZcpkzAxo @ 00:03:13]. FastTrack rents plate plus insurance at $289 a week for 56 weeks against a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm ($1,000 deposit, and AutoMarketplace warns a title holder who is not the registrant cannot pull a car from impound) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([AutoMarketplace - DiLCf_drK0E @ 00:18:16].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: tcp_permit_sequence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: If you operate in California, write your TCP filing sequence in order: entity, DMV EPN, commercial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (registration, lienholder approval, permit class, pending TCP number, insurance binding, and airport permits. Mark each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (step with its cost and status.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Khushnud Numonov orders the DMV EPN on day one, about $15 and one to two weeks, then pays $1,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (for Class B or $1,500 for Class A [Khushnud Numonov - 67saVKNzHxc @ 00:10:24]. BusinessRocket says ask for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (commercial registration in those exact words and hold off binding insurance until the pending TCP number issues) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm ([BusinessRocket - s51s14MY4hI @ 00:00:42]. My status: LLC formed, EPN ordered.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Do not move to Worksheet 3 until three real shifts are logged against benchmarks, a written dollars-per-mile floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (exists, every airport you serve has its penalties recorded, and your plate or TCP sequence shows every step either) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (complete or dated.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.60 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (across Uber, Lyft, private clients and other companies is at least $3,000 [Khushnud Numonov - uhkmLcXXwMk @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (00:04:52]. My demand: screenshot of rider fare.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: used_vehicle_inspection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: For each used premium candidate, write the model year against your market's age limit, the mileage,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (transmission history, and the mechanic you will pay to inspect it. Flag any pending repair bill before you commit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (money.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: The Startup Hub says pay a mechanic $50-100 to inspect any used Black candidate and treat transmissions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (past 100,000-120,000 miles as a pending bill [The Startup Hub - aykNFM9361U @ 00:07:20]. Operators buy used) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (vehicles under the seven-year age limit to stay eligible. My candidate: 2021 Suburban, 88,000 miles, inspection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (booked, transmission record requested from seller.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: nyc_plate_strategy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: If you operate in New York City, choose your plate path: plating your own car, renting a plate, or the WAV) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (route. Write the application cost, DMV pickup deadline, weekly plate rate, deposit, and who appears on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (registration.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Soniclove21 prices plating your own car at about $650 at TLC plus $425-$450 at the DMV within 20 days) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ([Soniclove21 - TwvZcpkzAxo @ 00:03:13]. FastTrack rents plate plus insurance at $289 a week for 56 weeks against a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ($1,000 deposit, and AutoMarketplace warns a title holder who is not the registrant cannot pull a car from impound) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([AutoMarketplace - DiLCf_drK0E @ 00:18:16].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: tcp_permit_sequence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: If you operate in California, write your TCP filing sequence in order: entity, DMV EPN, commercial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (registration, lienholder approval, permit class, pending TCP number, insurance binding, and airport permits. Mark each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (step with its cost and status.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Khushnud Numonov orders the DMV EPN on day one, about $15 and one to two weeks, then pays $1,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (for Class B or $1,500 for Class A [Khushnud Numonov - 67saVKNzHxc @ 00:10:24]. BusinessRocket says ask for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (commercial registration in those exact words and hold off binding insurance until the pending TCP number issues) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([BusinessRocket - s51s14MY4hI @ 00:00:42]. My status: LLC formed, EPN ordered.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Do not move to Worksheet 3 until three real shifts are logged against benchmarks, a written dollars-per-mile floor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (exists, every airport you serve has its penalties recorded, and your plate or TCP sequence shows every step either) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (complete or dated.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 129.27 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 82) Tj ET
 endstream
 endobj
@@ -372,20 +367,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 671 >>
+<< /Length 607 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 9 of 82) Tj ET
 endstream
 endobj
@@ -393,7 +387,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3664 >>
+<< /Length 3865 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -402,35 +396,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Convert app riders into private clients priced by the day, build referral partners and a real dispatch system, then add a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (second income line by renting cheap paid-off cars to gig drivers weekly, with honest net math, strict screening, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (tracker protection on every car.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Work the private chauffeur fields first, because direct clients keep the full fare while the app takes a cut that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (practitioners report anywhere from 10 to 70 percent.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Name real people and businesses in the referral field, not categories, and record the date you contacted each one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (alongside the follow-up you sent.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Build the gig rental fields around one specific car you could buy this month, using its actual purchase price, insurance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (quote, and weekly rent rather than a generic fleet average.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Write every screening and handoff rule as a yes-or-no check so a helper or virtual assistant could run the handoff) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (without calling you for judgment.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Recalculate the true net math every quarter using real insurance, maintenance, and loss figures, and raise or cut weekly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (rent based on that result, not on competitor posts.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: private_client_conversion) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Describe the exact service standard you will deliver on every app ride to convert riders into direct clients:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (temperature, cleanliness, hospitality, and how you hand over contact details. Write the private rate you will quote) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (returning riders.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: TJackk treats every Uber Black ride as a free lead, using hospitality, the right AC temperature, and a clean) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (car, because people come back off experience, not just a ride [TJackk - Yr0mmM9YyTc @ 00:05:08]. Rideshare) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Professor reminds operators that $180 is always $200 [Rideshare Professor - vavDFZYcydE @ 00:05:04]. My quote:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm ($200 airport transfer, cash or card.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Convert app riders into private clients priced by the day, build referral partners and a real dispatch system, then add a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (second income line by renting cheap paid-off cars to gig drivers weekly, with honest net math, strict screening, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (tracker protection on every car.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Work the private chauffeur fields first, because direct clients keep the full fare while the app takes a cut that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (practitioners report anywhere from 10 to 70 percent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Name real people and businesses in the referral field, not categories, and record the date you contacted each one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (alongside the follow-up you sent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Build the gig rental fields around one specific car you could buy this month, using its actual purchase price, insurance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (quote, and weekly rent rather than a generic fleet average.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Write every screening and handoff rule as a yes-or-no check so a helper or virtual assistant could run the handoff) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (without calling you for judgment.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Recalculate the true net math every quarter using real insurance, maintenance, and loss figures, and raise or cut weekly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (rent based on that result, not on competitor posts.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: private_client_conversion) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Describe the exact service standard you will deliver on every app ride to convert riders into direct clients:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (temperature, cleanliness, hospitality, and how you hand over contact details. Write the private rate you will quote) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (returning riders.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: TJackk treats every Uber Black ride as a free lead, using hospitality, the right AC temperature, and a clean) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (car, because people come back off experience, not just a ride [TJackk - Yr0mmM9YyTc @ 00:05:08]. Rideshare) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Professor reminds operators that $180 is always $200 [Rideshare Professor - vavDFZYcydE @ 00:05:04]. My quote:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm ($200 airport transfer, cash or card.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: day_rate_pricing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Calculate the daily revenue you must clear to cover your vehicle cost, then set your direct hourly rate, affiliate) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 10 of 82) Tj ET
 endstream
 endobj
@@ -438,53 +433,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5543 >>
+<< /Length 5538 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: day_rate_pricing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Calculate the daily revenue you must clear to cover your vehicle cost, then set your direct hourly rate, affiliate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (hourly rate, minimum booking length, and fees such as smoking. Explain why you price the day, not the ride.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Black Truck Mick needed $300 a day to cover a rented SUV and admits $40 for six riders was too little) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ([Black Truck Mick - uODRGjORQF4 @ 00:10:28]. After raising prices from $75 an hour, they bill $100 direct, $80 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (affiliates, and lifted the smoking fee from $100 to $150 [Black Truck Mick - uODRGjORQF4 @ 00:14:11].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: referral_partner_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Name ten specific referral partners in your market, sorted into hotel concierges, event planners, and corporate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (assistants. For each, write how you will introduce yourself, what you will show them, and how you will thank them) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (after referrals.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: My Chauffeur Life says most of their best clients did not come from ads or social media, and works hotel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (concierges, event planners, and corporate assistants with a thank-you text after every referral [My Chauffeur Life -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Y-1AudoR8JA @ 00:05:13]. Limo Anywhere suggests showing the hotel a branded portal and QR flyer to replace its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Uber Black kiosk [Limo Anywhere - 2s7phAWCEE4 @ 00:13:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: dispatch_system) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Describe the booking and dispatch system that will hold every reservation, replacing WhatsApp and text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (threads. List the features you need and who enters bookings, such as flight tracking, confirmation emails, pickup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (instructions, review surveys, and airport zone pricing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Luxury Transportation Academy warns that reservations kept in WhatsApp and text threads get lost nine) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (times out of 10, so move them into a CRM or booking system [Luxury Transportation Academy / Podcast -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (yg-RtCxYcG8 @ 00:09:02]. Limo Anywhere stores airport pickup instructions with stars, such as meet at the bottom of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (the escalator [Limo Anywhere: Livery Software & Training - WYw2hH-qD54 @ 00:01:12].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: permits_and_reserve) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: List every permit and airport credential required before your first private booking, then set the weekly dollar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (amount you will move into a repair reserve. Write how you will track every expense so one luxury repair cannot park) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (the business.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Business with Mide states plainly that operating without the TCP is illegal [Business with Mide -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (4TzKcRuyrHY @ 00:00:44]. Fares and Frustrations warns that the wrong airport permit or credential means lost) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (bookings, and My Chauffeur Life funds a weekly reserve before a luxury repair costing thousands parks the car for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (weeks [My Chauffeur Life - Y-1AudoR8JA @ 00:04:09]. My reserve: $250 weekly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: rental_car_buy_box) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Define your buy box for weekly gig rental cars: models, purchase price ceiling, paid-off versus financed,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (interior color, and features to avoid. Write where you will source cars and the inspection red flags that end a deal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (immediately.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Alex Auto calls financing the first car instead of buying it very cheap their very first mistake [Alex Auto -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (G-0j82EXJlk @ 00:01:46]. Mr Jay Hill Network buys economy cars with a dark interior and skips sunroofs and leather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (because darker interiors hide stains [Mr Jay Hill Network - fqYaTfdZsQ8 @ 00:30:41]. My box: cash Corolla or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Camry, $3,000 to $6,000.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (hourly rate, minimum booking length, and fees such as smoking. Explain why you price the day, not the ride.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Black Truck Mick needed $300 a day to cover a rented SUV and admits $40 for six riders was too little) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm ([Black Truck Mick - uODRGjORQF4 @ 00:10:28]. After raising prices from $75 an hour, they bill $100 direct, $80 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (affiliates, and lifted the smoking fee from $100 to $150 [Black Truck Mick - uODRGjORQF4 @ 00:14:11].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: referral_partner_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Name ten specific referral partners in your market, sorted into hotel concierges, event planners, and corporate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (assistants. For each, write how you will introduce yourself, what you will show them, and how you will thank them) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (after referrals.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: My Chauffeur Life says most of their best clients did not come from ads or social media, and works hotel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (concierges, event planners, and corporate assistants with a thank-you text after every referral [My Chauffeur Life -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Y-1AudoR8JA @ 00:05:13]. Limo Anywhere suggests showing the hotel a branded portal and QR flyer to replace its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Uber Black kiosk [Limo Anywhere - 2s7phAWCEE4 @ 00:13:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: dispatch_system) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Describe the booking and dispatch system that will hold every reservation, replacing WhatsApp and text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (threads. List the features you need and who enters bookings, such as flight tracking, confirmation emails, pickup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (instructions, review surveys, and airport zone pricing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Luxury Transportation Academy warns that reservations kept in WhatsApp and text threads get lost nine) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (times out of 10, so move them into a CRM or booking system [Luxury Transportation Academy / Podcast -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (yg-RtCxYcG8 @ 00:09:02]. Limo Anywhere stores airport pickup instructions with stars, such as meet at the bottom of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the escalator [Limo Anywhere: Livery Software & Training - WYw2hH-qD54 @ 00:01:12].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: permits_and_reserve) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: List every permit and airport credential required before your first private booking, then set the weekly dollar) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (amount you will move into a repair reserve. Write how you will track every expense so one luxury repair cannot park) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (the business.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Business with Mide states plainly that operating without the TCP is illegal [Business with Mide -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (4TzKcRuyrHY @ 00:00:44]. Fares and Frustrations warns that the wrong airport permit or credential means lost) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (bookings, and My Chauffeur Life funds a weekly reserve before a luxury repair costing thousands parks the car for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (weeks [My Chauffeur Life - Y-1AudoR8JA @ 00:04:09]. My reserve: $250 weekly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: rental_car_buy_box) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Define your buy box for weekly gig rental cars: models, purchase price ceiling, paid-off versus financed,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (interior color, and features to avoid. Write where you will source cars and the inspection red flags that end a deal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (immediately.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Alex Auto calls financing the first car instead of buying it very cheap their very first mistake [Alex Auto -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (G-0j82EXJlk @ 00:01:46]. Mr Jay Hill Network buys economy cars with a dark interior and skips sunroofs and leather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (because darker interiors hide stains [Mr Jay Hill Network - fqYaTfdZsQ8 @ 00:30:41]. My box: cash Corolla or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Camry, $3,000 to $6,000.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: weekly_rent_pricing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Set your weekly rent for each car in the fleet, your opening rate on older cars, and your daily-payer premium.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 11 of 82) Tj ET
 endstream
 endobj
@@ -492,49 +487,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4943 >>
+<< /Length 4723 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: weekly_rent_pricing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Set your weekly rent for each car in the fleet, your opening rate on older cars, and your daily-payer premium.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Explain how you will adjust price if a car sits empty and how upfront payment is collected every week.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Etienne Elsaesser puts the market at $350 to $450 a week on a Corolla bought for $3,000 to $6,000 [Etienne) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Elsaesser - l8b3Oi2g48I @ 00:00:00]. King of Rentals opens older cars at $400 to $500 and cuts gradually, such as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ($500 down to $450, and charges daily payers a 20% premium [King of Rentals - zIGomHkXMms @ 00:04:27].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: true_net_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Strip the influencer math down to your real monthly net per car: gross rent minus insurance, maintenance,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (processing, cleaning, and a total-loss reserve. Then compute months to payback and compare it with a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (three-to-four-month target that other operators pitch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Etienne Elsaesser takes $1,600 gross, subtracts $300-plus insurance, about $200 maintenance, processing and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (cleaning, and a $200 total-loss reserve, landing near $700 net per car monthly [Etienne Elsaesser - amfsF8yd5hg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (00:06:15]. Alex Auto counts on rentals averaging about three and a half months [Alex Auto - Sukdr8-ecMM @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (00:05:14]. My Corolla: $4,200 cost, six-month payback.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: renter_screening_handoff) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Write your renter screening and handoff procedure step by step: background check, license verification,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (liability coverage in the renter's name, card ownership, deposit, and in-person pickup. Note what single failure cancels) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (a handoff on the spot.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Etienne Elsaesser calls renter-side liability bound in the renter's own name non-negotiable [Etienne Elsaesser) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (- amfsF8yd5hg @ 00:08:56]. King of Rentals takes payment only on a card in the renter's name, never a Zelle on their) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (word [King of Rentals - qwQ8yQbhunw @ 01:09:58], and Alex Auto matches face to license in person [Alex Auto -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Q9fRvJfTKk0 @ 00:06:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: tracker_and_platform_approval) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Specify the tracking hardware installed on every car before its first rental: number of trackers, kill switch, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (remote cut-off. Then confirm each car is an approved rideshare option where you live, and record how you verified it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Alex Auto warns that without trackers and kill switches you will lose your car [Alex Auto - bHUp-OA4bH8) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (@ 00:08:40]. darius benders runs two trackers per car, sometimes three, with a remote cut-off [darius benders -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (NFLtPz5bUp4 @ 00:13:20]. RevHostHQ says check that the car is an approved option where you live before a driver) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (logs in [RevHostHQ - 3jfvZ2LM8zM @ 00:00:52].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (This worksheet is complete only when a day-rate price sheet exists, ten named referral partners have been contacted,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (every reservation lives in one booking system, and each rental car shows a written net figure, tracker with kill switch,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (and platform approval check.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Explain how you will adjust price if a car sits empty and how upfront payment is collected every week.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Etienne Elsaesser puts the market at $350 to $450 a week on a Corolla bought for $3,000 to $6,000 [Etienne) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Elsaesser - l8b3Oi2g48I @ 00:00:00]. King of Rentals opens older cars at $400 to $500 and cuts gradually, such as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ($500 down to $450, and charges daily payers a 20% premium [King of Rentals - zIGomHkXMms @ 00:04:27].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: true_net_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Strip the influencer math down to your real monthly net per car: gross rent minus insurance, maintenance,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (processing, cleaning, and a total-loss reserve. Then compute months to payback and compare it with a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (three-to-four-month target that other operators pitch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Etienne Elsaesser takes $1,600 gross, subtracts $300-plus insurance, about $200 maintenance, processing and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (cleaning, and a $200 total-loss reserve, landing near $700 net per car monthly [Etienne Elsaesser - amfsF8yd5hg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (00:06:15]. Alex Auto counts on rentals averaging about three and a half months [Alex Auto - Sukdr8-ecMM @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (00:05:14]. My Corolla: $4,200 cost, six-month payback.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: renter_screening_handoff) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Write your renter screening and handoff procedure step by step: background check, license verification,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (liability coverage in the renter's name, card ownership, deposit, and in-person pickup. Note what single failure cancels) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (a handoff on the spot.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Etienne Elsaesser calls renter-side liability bound in the renter's own name non-negotiable [Etienne Elsaesser) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (- amfsF8yd5hg @ 00:08:56]. King of Rentals takes payment only on a card in the renter's name, never a Zelle on their) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (word [King of Rentals - qwQ8yQbhunw @ 01:09:58], and Alex Auto matches face to license in person [Alex Auto -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Q9fRvJfTKk0 @ 00:06:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: tracker_and_platform_approval) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Specify the tracking hardware installed on every car before its first rental: number of trackers, kill switch, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (remote cut-off. Then confirm each car is an approved rideshare option where you live, and record how you verified it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Alex Auto warns that without trackers and kill switches you will lose your car [Alex Auto - bHUp-OA4bH8) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (@ 00:08:40]. darius benders runs two trackers per car, sometimes three, with a remote cut-off [darius benders -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (NFLtPz5bUp4 @ 00:13:20]. RevHostHQ says check that the car is an approved option where you live before a driver) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (logs in [RevHostHQ - 3jfvZ2LM8zM @ 00:00:52].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (This worksheet is complete only when a day-rate price sheet exists, ten named referral partners have been contacted,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (every reservation lives in one booking system, and each rental car shows a written net figure, tracker with kill switch,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (and platform approval check.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 12 of 82) Tj ET
 endstream
 endobj
@@ -542,21 +535,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 31 0 R >>
 endobj
 31 0 obj
-<< /Length 742 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 13 of 82) Tj ET
 endstream
 endobj
@@ -564,7 +555,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3607 >>
+<< /Length 3908 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -573,35 +564,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn cheap cash-bought economy cars into weekly gig-driver rentals that pay back inside 90 days. Then decide) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (whether, and on what written terms, you will manage other owners' cars for a cut of gross revenue.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Complete every field using real numbers from cars you own, are buying this month, or have priced on Facebook) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Marketplace.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Run the 90-day payback test on each car before you list it, and drop any car that misses the target.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Cite the practitioner benchmark beside each number you commit to so you can audit the logic later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Finish the private rental fields before touching the co-hosting fields, because owner cars come after your own operating) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (record.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Put every co-hosting term into a signed written agreement before an owner hands you keys.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: weekly_rate_band) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Write the weekly rate you will charge on each cash-bought economy car in your private rental lineup,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (including the purchase price, the planned all-in cap, and the reason your number sits inside or outside the band that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (practitioners quote.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: 2014 Corolla bought for $3,800 cash, all-in cap of $6,000 after tires and brakes, listed at $400 per week. Kel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (King prices $350-450 per week on $3K-4K cars [Kel King - BD6Xfj5F-Fk @ 00:11:47], so $400 sits mid-band,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (leaving room to open higher on newer units and still undercut nearby rideshare rental lots.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: payback_clock) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: Calculate how many days each car needs to return its full purchase price at your weekly rate, then mark) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (whether it clears the 90-day rule, and name the specific car you would refuse to buy because it fails.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Example: Corolla at $3,800 renting for $400 weekly returns its price in roughly 67 days, clearing the 90-day golden) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn cheap cash-bought economy cars into weekly gig-driver rentals that pay back inside 90 days. Then decide) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (whether, and on what written terms, you will manage other owners' cars for a cut of gross revenue.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Complete every field using real numbers from cars you own, are buying this month, or have priced on Facebook) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Marketplace.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Run the 90-day payback test on each car before you list it, and drop any car that misses the target.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Cite the practitioner benchmark beside each number you commit to so you can audit the logic later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Finish the private rental fields before touching the co-hosting fields, because owner cars come after your own operating) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (record.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Put every co-hosting term into a signed written agreement before an owner hands you keys.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: weekly_rate_band) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Write the weekly rate you will charge on each cash-bought economy car in your private rental lineup,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (including the purchase price, the planned all-in cap, and the reason your number sits inside or outside the band that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (practitioners quote.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: 2014 Corolla bought for $3,800 cash, all-in cap of $6,000 after tires and brakes, listed at $400 per week. Kel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (King prices $350-450 per week on $3K-4K cars [Kel King - BD6Xfj5F-Fk @ 00:11:47], so $400 sits mid-band,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (leaving room to open higher on newer units and still undercut nearby rideshare rental lots.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: payback_clock) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Calculate how many days each car needs to return its full purchase price at your weekly rate, then mark) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (whether it clears the 90-day rule, and name the specific car you would refuse to buy because it fails.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: Corolla at $3,800 renting for $400 weekly returns its price in roughly 67 days, clearing the 90-day golden) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (rule [Kel King - 7l7A5buuie0 @ 00:41:31]. A financed $14,000 Camry at the same rate would need about 245 days, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (it is rejected; Alex Auto names financing the first car as the very first mistake [Alex Auto - G-0j82EXJlk @ 00:01:46].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Name: private_vs_turo_math) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 14 of 82) Tj ET
 endstream
 endobj
@@ -609,53 +601,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5631 >>
+<< /Length 5469 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (rule [Kel King - 7l7A5buuie0 @ 00:41:31]. A financed $14,000 Camry at the same rate would need about 245 days, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (it is rejected; Alex Auto names financing the first car as the very first mistake [Alex Auto - G-0j82EXJlk @ 00:01:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: private_vs_turo_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Lay out the monthly revenue, monthly costs, and net profit for one car rented privately to gig drivers, then set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (the same car's expected Turo net beside it and explain which channel you will build around and why.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Private channel: $1,500 monthly revenue minus about $500 in costs leaves $1,000 net per car, against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (roughly $500 on Turo [King of Rentals - DOrgMXhPDXs @ 00:07:36]. Rideshare renters hold cars about 60 days) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (versus 3 days for Turo guests, cutting cleaning turns sharply [King of Rentals - DOrgMXhPDXs @ 00:04:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Decision: build around weekly private renters.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: marketplace_lead_post) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Draft the exact title and body of your free Facebook Marketplace listing, including the features you promise) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (renters, the walkaround video you will attach, and the second lead channel you will run alongside it to keep inquiries) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (steady.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Title: 'cars for rideshare.' Body: unlimited miles, insurance included, maintenance included, plus a full) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (walkaround video, with wording kept exactly as taught and never remixed [Kel King - UCJIebqFEj0 @ 00:13:53].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Second channel: a Google Business profile and a $10/day Messenger ad, with inquiries screened by a $3-5/hr overseas) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (VA before any call is booked.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: car_inspection_buy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Describe the inspection routine you will run on every used economy car before paying cash, including the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (fluids you check, the warning signs that end the deal, and how you will use needed repairs to negotiate the price down.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Pull the dipstick and oil cap on every Ford Fusion; creamy oil means a blown head gasket and an instant) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (walk-away. On clean cars, itemize every needed repair to the seller line by line to drive the price down [Demario) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Mccowan - -HtlfCgxxtg @ 01:27:39]. Skip the auction lane entirely and source locally instead [Kel King -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (BD6Xfj5F-Fk @ 00:13:53].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: deposit_payment_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Set your deposit amount, first-payment method, accepted payment rails, minimum renter age, and the rental) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (agreement clauses you will enforce, noting where practitioners disagree on card payments and how your policy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (resolves that disagreement for every renter.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Flat $300 deposit plus the first week up front, renters 23 and older only [Demario Mccowan - taXFg2qEMew) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (@ 00:35:57]. First payment by Zelle or ACH with a $1 hold on a card kept on file, since card disputes are a 50/50 [Car) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Rental Coach - sP0LfwE7elc @ 00:27:50]. Agreement includes $250 smoking and $200 cleaning fees.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: insurance_stance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: State which insurance structure you will run on private rentals, personal policy with permissible-driver framing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (or commercial coverage, explain how you will keep your loss run report clean when a renter damages a car, and name) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (the practitioner warning that settled your choice.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Commercial coverage that explicitly allows private rentals, bound before the first handoff. Mo got) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (commercial insurance right off rip after a personal-policy rental totaled their car [Demario Mccowan - -HtlfCgxxtg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (01:34:49]. Small damage gets paid out of pocket, and insurance only handles events outside my control, keeping the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Lay out the monthly revenue, monthly costs, and net profit for one car rented privately to gig drivers, then set) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (the same car's expected Turo net beside it and explain which channel you will build around and why.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Private channel: $1,500 monthly revenue minus about $500 in costs leaves $1,000 net per car, against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (roughly $500 on Turo [King of Rentals - DOrgMXhPDXs @ 00:07:36]. Rideshare renters hold cars about 60 days) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (versus 3 days for Turo guests, cutting cleaning turns sharply [King of Rentals - DOrgMXhPDXs @ 00:04:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Decision: build around weekly private renters.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: marketplace_lead_post) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Draft the exact title and body of your free Facebook Marketplace listing, including the features you promise) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (renters, the walkaround video you will attach, and the second lead channel you will run alongside it to keep inquiries) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (steady.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Title: 'cars for rideshare.' Body: unlimited miles, insurance included, maintenance included, plus a full) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (walkaround video, with wording kept exactly as taught and never remixed [Kel King - UCJIebqFEj0 @ 00:13:53].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Second channel: a Google Business profile and a $10/day Messenger ad, with inquiries screened by a $3-5/hr overseas) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (VA before any call is booked.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: car_inspection_buy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Describe the inspection routine you will run on every used economy car before paying cash, including the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (fluids you check, the warning signs that end the deal, and how you will use needed repairs to negotiate the price down.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Pull the dipstick and oil cap on every Ford Fusion; creamy oil means a blown head gasket and an instant) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (walk-away. On clean cars, itemize every needed repair to the seller line by line to drive the price down [Demario) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Mccowan - -HtlfCgxxtg @ 01:27:39]. Skip the auction lane entirely and source locally instead [Kel King -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (BD6Xfj5F-Fk @ 00:13:53].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: deposit_payment_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Set your deposit amount, first-payment method, accepted payment rails, minimum renter age, and the rental) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (agreement clauses you will enforce, noting where practitioners disagree on card payments and how your policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (resolves that disagreement for every renter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Flat $300 deposit plus the first week up front, renters 23 and older only [Demario Mccowan - taXFg2qEMew) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (@ 00:35:57]. First payment by Zelle or ACH with a $1 hold on a card kept on file, since card disputes are a 50/50 [Car) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Rental Coach - sP0LfwE7elc @ 00:27:50]. Agreement includes $250 smoking and $200 cleaning fees.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: insurance_stance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: State which insurance structure you will run on private rentals, personal policy with permissible-driver framing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (or commercial coverage, explain how you will keep your loss run report clean when a renter damages a car, and name) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (the practitioner warning that settled your choice.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Commercial coverage that explicitly allows private rentals, bound before the first handoff. Mo got) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (commercial insurance right off rip after a personal-policy rental totaled their car [Demario Mccowan - -HtlfCgxxtg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (01:34:49]. Small damage gets paid out of pocket, and insurance only handles events outside my control, keeping the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (loss run clean [Demario Mccowan - -HtlfCgxxtg @ 01:37:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: cohost_split_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 15 of 82) Tj ET
 endstream
 endobj
@@ -663,45 +655,41 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 4186 >>
+<< /Length 3888 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (loss run clean [Demario Mccowan - -HtlfCgxxtg @ 01:37:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: cohost_split_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Write the co-hosting revenue split you will offer car owners, the base the percentage is calculated from, any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (monthly fee floor, and the document that will hold every term so nothing rests on a handshake with owners or partners.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: 30% of gross or $400 per car per month, whichever is higher, mirroring Brandon Bartron's $398 per-car) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (break-even [King of Rentals - xCgsQFz-kOM @ 00:02:46]. The cut comes off gross, never net, after net deals paid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (only $200-300 per car [Demario Mccowan - b4HG8nxaQlU @ 00:06:17]. Every fee lives in a signed written) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (agreement.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: owner_pitch_return) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Build the owner-facing return example you will show a passive car investor, including vehicle cost, months on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (the platform, gross revenue, net, the owner share, and the annualized percentage, without promising future profit as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (guaranteed to that owner.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Reference case: a 2022 GMC Yukon grossed $14.5k over 8 months and netted $9,672; under a 70/30 split the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (owner received $6,770 on $44,680 invested, a 23% annualized return [Peak Auto Academy - 3kqux9OEEfY @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (00:02:47]. My pitch shows this as a past result only, then walks the owner through deductibles, downtime, and claim) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (timelines.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: cohost_readiness_ops) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Confirm your readiness to run other people's cars by listing the cars you have personally operated, your weekly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (schedule flexibility, your partner-car shipping checklist, and your claim photo timing rule for every single returned trip) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (on the platform.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Operated two of my own cars for six months first, since running someone else's car before that is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (irresponsible [Aubrey Janik - Yjwp4WMIjbc @ 00:03:51]. Shipping checklist: plates off and into the trunk to stop late) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (toll tickets [Delano Green - C5WI_82-JuI @ 00:03:51]. Photos uploaded within 24 hours, because 26-hour uploads are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (not covered [Delano Green - xTVl-1-TkSI @ 00:13:38].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Every car on your list clears the 90-day payback test, has a written deposit and payment policy, and carries coverage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (that explicitly allows private rentals. No co-hosted car is accepted until you have operated your own cars and the owner) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (has signed a gross-based written agreement.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.72 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.50 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Write the co-hosting revenue split you will offer car owners, the base the percentage is calculated from, any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (monthly fee floor, and the document that will hold every term so nothing rests on a handshake with owners or partners.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: 30% of gross or $400 per car per month, whichever is higher, mirroring Brandon Bartron's $398 per-car) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (break-even [King of Rentals - xCgsQFz-kOM @ 00:02:46]. The cut comes off gross, never net, after net deals paid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (only $200-300 per car [Demario Mccowan - b4HG8nxaQlU @ 00:06:17]. Every fee lives in a signed written) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (agreement.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: owner_pitch_return) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Build the owner-facing return example you will show a passive car investor, including vehicle cost, months on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (the platform, gross revenue, net, the owner share, and the annualized percentage, without promising future profit as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (guaranteed to that owner.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Reference case: a 2022 GMC Yukon grossed $14.5k over 8 months and netted $9,672; under a 70/30 split the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (owner received $6,770 on $44,680 invested, a 23% annualized return [Peak Auto Academy - 3kqux9OEEfY @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (00:02:47]. My pitch shows this as a past result only, then walks the owner through deductibles, downtime, and claim) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (timelines.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: cohost_readiness_ops) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Confirm your readiness to run other people's cars by listing the cars you have personally operated, your weekly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (schedule flexibility, your partner-car shipping checklist, and your claim photo timing rule for every single returned trip) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (on the platform.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Operated two of my own cars for six months first, since running someone else's car before that is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (irresponsible [Aubrey Janik - Yjwp4WMIjbc @ 00:03:51]. Shipping checklist: plates off and into the trunk to stop late) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (toll tickets [Delano Green - C5WI_82-JuI @ 00:03:51]. Photos uploaded within 24 hours, because 26-hour uploads are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (not covered [Delano Green - xTVl-1-TkSI @ 00:13:38].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 343.60 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Every car on your list clears the 90-day payback test, has a written deposit and payment policy, and carries coverage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (that explicitly allows private rentals. No co-hosted car is accepted until you have operated your own cars and the owner) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (has signed a gross-based written agreement.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 259.27 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 227.62 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 205.40 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 16 of 82) Tj ET
 endstream
 endobj
@@ -729,7 +717,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3766 >>
+<< /Length 3959 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -738,35 +726,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Close every coverage gap between personal, rideshare, rental, and commercial policies before a claim exposes it, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (lock each car down with a tracker and kill switch setup matched to the renter risk it actually carries.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Fill this worksheet with the actual quotes, declarations pages, and device invoices on your desk, not estimates.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Run every candidate VIN past your insurer's underwriters before you pay a seller or dealer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Get each coverage confirmation in writing, with the endorsement or policy name, and file it with the car's records.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Install and crank-test the tracker and kill switch before the car's first rental, never after.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Revisit the insurance and tracker fields every renewal and every time a car changes renter profile.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 316.62 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 284.97 Tm (Name: coverage_ladder_tier) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Prompt: Identify which rung of the coverage ladder each vehicle sits on today, from personal policy through rideshare) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (endorsement, all-in rideshare insurance, and commercial, and write the monthly or yearly cost you were actually quoted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (for it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Example: Prius driven personally: rideshare endorsement in the $15 to $40 per month band, matching the example) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (driver who paid an extra $340 a year on a $1,480 base premium [Freelancer's Wealth Blueprint - Hxl9pLAo8c0 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (00:02:17]. Fleet cars: commercial, since a full-time operation is where $3 to $5,000 a year makes sense [The Rideshare) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Guy - F6U-c7e7avY @ 00:02:55].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Name: premium_payment_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Prompt: Record the full cash price of your commercial premium, the down payment the carrier requested, the APR and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (finance charges on any balance, and the method you will use to pay upfront instead of financing the policy.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Example: Lancer quote for an Uber Black sedan: $8,161 cash price, $2,155 down, financed balance at 23.8 percent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (APR with $611 in finance charges [Khushnud Numonov - IqvMzwtwzrI @ 00:05:26]. Plan: pay upfront on a 0 percent) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Close every coverage gap between personal, rideshare, rental, and commercial policies before a claim exposes it, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (lock each car down with a tracker and kill switch setup matched to the renter risk it actually carries.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Fill this worksheet with the actual quotes, declarations pages, and device invoices on your desk, not estimates.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Run every candidate VIN past your insurer's underwriters before you pay a seller or dealer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Get each coverage confirmation in writing, with the endorsement or policy name, and file it with the car's records.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Install and crank-test the tracker and kill switch before the car's first rental, never after.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Revisit the insurance and tracker fields every renewal and every time a car changes renter profile.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 370.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Name: coverage_ladder_tier) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Prompt: Identify which rung of the coverage ladder each vehicle sits on today, from personal policy through rideshare) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (endorsement, all-in rideshare insurance, and commercial, and write the monthly or yearly cost you were actually quoted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (for it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: Prius driven personally: rideshare endorsement in the $15 to $40 per month band, matching the example) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (driver who paid an extra $340 a year on a $1,480 base premium [Freelancer's Wealth Blueprint - Hxl9pLAo8c0 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (00:02:17]. Fleet cars: commercial, since a full-time operation is where $3 to $5,000 a year makes sense [The Rideshare) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Guy - F6U-c7e7avY @ 00:02:55].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Name: premium_payment_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Prompt: Record the full cash price of your commercial premium, the down payment the carrier requested, the APR and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (finance charges on any balance, and the method you will use to pay upfront instead of financing the policy.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Example: Lancer quote for an Uber Black sedan: $8,161 cash price, $2,155 down, financed balance at 23.8 percent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (APR with $611 in finance charges [Khushnud Numonov - IqvMzwtwzrI @ 00:05:26]. Plan: pay upfront on a 0 percent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (APR card, absorbing a $340 card fee but earning $170 cash back, saving about $441 [Khushnud Numonov -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (IqvMzwtwzrI @ 00:10:07].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Name: rental_fleet_policy) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 82) Tj ET
 endstream
 endobj
@@ -774,53 +763,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5584 >>
+<< /Length 5480 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (APR card, absorbing a $340 card fee but earning $170 cash back, saving about $441 [Khushnud Numonov -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (IqvMzwtwzrI @ 00:10:07].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: rental_fleet_policy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Choose the coverage model for your rental cars, Period X gap cover, a Lula fleet policy, or commercial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (liability with renter-paid damage waivers, and write the per-car monthly cost, the deductibles, and how renters will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (offset it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Lula commercial fleet policy at about $130 per car per month at two cars, dropping under $100 at six to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (seven cars, with a $1,000 collision and $3,000 comprehensive deductible [Mike_Thebusinessman - XGJGK0LyMno @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:13:30]. Renters pay $30 per day for coverage, turning the premium into a profit line [Mike_Thebusinessman -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (XGJGK0LyMno @ 00:13:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: underwriter_vin_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Before buying the next fleet car, write the VIN you sent to the insurer's underwriters, the database they used to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (check title history, and the result, including whether the car was accepted, rejected, or flagged as salvage or rebuilt.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: VIN sent to Lula underwriters, who ran it on their Black Book database rather than relying on Carfax or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (AutoCheck, which can miss salvage titles [Mike_Thebusinessman - XGJGK0LyMno @ 00:15:12]. Result: rejected as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (salvage despite a clean dealer report, so the deal was canceled. For the Black SUV, the commercial quote also ran off) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (the exact VIN first [TJackk - GBM9d0WqM-0 @ 00:20:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: gap_and_dmv_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: List every coverage gap you have confirmed in writing, including Period 1 app-on waiting, contingent physical) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (damage deductibles, coverage after a rental ends, and whether your policy reports insurance to the DMV to protect each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (car's registration status.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Platform contingent damage carries a $2,500 deductible and applies only if I hold comprehensive and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (collision [Fin Saint - kyXtImFfyxA @ 00:01:38]. Agent confirmed in writing, endorsement named, that app-on waiting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (and active trips are covered [Fin Saint - kyXtImFfyxA @ 00:04:36]. HyreCar coverage alone does not report to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (DMV, so a separate policy is kept [Conrad Layn - ePOpmhuk-EQ @ 00:10:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: claim_reserve_tax) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Set the cash reserve you will hold for small accidents so the fleet never files an early claim, and explain how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (you will measure business-use percentage and handle the insurance deduction under your chosen mileage method.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Reserve of $3,000 held out of pocket so a thin fleet never files the early claim that gets it dropped) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm ([DGOTEXOTICS - 7d0XER3HAlQ @ 00:08:33]. Odometer logged on January 1 and December 31, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (endorsement's dollar increase written down [Freelancer's Wealth Blueprint - Hxl9pLAo8c0 @ 00:07:03]. Standard) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (mileage blocks any insurance deduction, so actual expenses are compared first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: tracker_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Name the tracker you will run in each car, plug-in Bouncie, hardwired Gold Star, or another unit, along with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (the device price, install cost, and monthly service fee, and justify the choice against that car's renter risk.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Rideshare rental Corollas: hardwired Gold Star with kill switch, about $600 for five units [Alex Auto -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (6_-L6DOOZog @ 00:19:18], since an OBD plug-in alone can simply be unplugged [Alex Auto - 6_-L6DOOZog @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (00:19:52]. Install budget $100 to $200 per device and service at $8 to $30 monthly [King of Rentals - 294HBi50ud8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Choose the coverage model for your rental cars, Period X gap cover, a Lula fleet policy, or commercial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (liability with renter-paid damage waivers, and write the per-car monthly cost, the deductibles, and how renters will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (offset it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Lula commercial fleet policy at about $130 per car per month at two cars, dropping under $100 at six to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (seven cars, with a $1,000 collision and $3,000 comprehensive deductible [Mike_Thebusinessman - XGJGK0LyMno @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (00:13:30]. Renters pay $30 per day for coverage, turning the premium into a profit line [Mike_Thebusinessman -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (XGJGK0LyMno @ 00:13:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: underwriter_vin_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Before buying the next fleet car, write the VIN you sent to the insurer's underwriters, the database they used to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (check title history, and the result, including whether the car was accepted, rejected, or flagged as salvage or rebuilt.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: VIN sent to Lula underwriters, who ran it on their Black Book database rather than relying on Carfax or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (AutoCheck, which can miss salvage titles [Mike_Thebusinessman - XGJGK0LyMno @ 00:15:12]. Result: rejected as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (salvage despite a clean dealer report, so the deal was canceled. For the Black SUV, the commercial quote also ran off) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (the exact VIN first [TJackk - GBM9d0WqM-0 @ 00:20:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: gap_and_dmv_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: List every coverage gap you have confirmed in writing, including Period 1 app-on waiting, contingent physical) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (damage deductibles, coverage after a rental ends, and whether your policy reports insurance to the DMV to protect each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (car's registration status.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Platform contingent damage carries a $2,500 deductible and applies only if I hold comprehensive and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (collision [Fin Saint - kyXtImFfyxA @ 00:01:38]. Agent confirmed in writing, endorsement named, that app-on waiting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (and active trips are covered [Fin Saint - kyXtImFfyxA @ 00:04:36]. HyreCar coverage alone does not report to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (DMV, so a separate policy is kept [Conrad Layn - ePOpmhuk-EQ @ 00:10:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: claim_reserve_tax) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Set the cash reserve you will hold for small accidents so the fleet never files an early claim, and explain how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (you will measure business-use percentage and handle the insurance deduction under your chosen mileage method.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Reserve of $3,000 held out of pocket so a thin fleet never files the early claim that gets it dropped) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm ([DGOTEXOTICS - 7d0XER3HAlQ @ 00:08:33]. Odometer logged on January 1 and December 31, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (endorsement's dollar increase written down [Freelancer's Wealth Blueprint - Hxl9pLAo8c0 @ 00:07:03]. Standard) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (mileage blocks any insurance deduction, so actual expenses are compared first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: tracker_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Name the tracker you will run in each car, plug-in Bouncie, hardwired Gold Star, or another unit, along with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (the device price, install cost, and monthly service fee, and justify the choice against that car's renter risk.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Rideshare rental Corollas: hardwired Gold Star with kill switch, about $600 for five units [Alex Auto -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (6_-L6DOOZog @ 00:19:18], since an OBD plug-in alone can simply be unplugged [Alex Auto - 6_-L6DOOZog @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (00:19:52]. Install budget $100 to $200 per device and service at $8 to $30 monthly [King of Rentals - 294HBi50ud8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (00:06:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: concealment_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 82) Tj ET
 endstream
 endobj
@@ -828,45 +817,41 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4149 >>
+<< /Length 3901 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (00:06:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: concealment_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Describe how you will conceal any plug-in tracker from renters, including the splitter or extension cable, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (false-front port, and how you will secure the device so features like accident notification keep working reliably on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (every rental.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Backup Bouncie at $89 new or $60 to $70 used [King of Rentals - QpyPtquGmrk @ 00:00:11], hidden) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (behind a $12 OBD2 splitter so renters reaching under the dash find a dead port. The device gets zip-tied firm at the end) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (of the extension cable, because a loose unit may not send accident notifications [CentraliaUS - YflWar_YuYg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:03:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: hardwire_install_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Log the hardwired install for each car, listing the constant 12V, ignition sense, and chassis ground sources,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (where the starter relay is spliced, how the trigger wire is protected, and the schematic source you checked before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (cutting.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Camry: constant 12V and ignition sense located with a multimeter, ignition lead pulled from the cigarette) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (lighter since the radio harness was buried [Car Sharing Jho - 1_yscjNU-oM @ 00:08:58]. Wiring schematic confirmed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (through an O'Reilly commercial account [Pitstop to Profits - x4wy8hXqVbk @ 00:14:07]. Trigger wire crimped and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (heat-shrunk [Pitstop to Profits - x4wy8hXqVbk @ 00:11:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: kill_switch_test_policy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Write your kill switch testing routine and usage policy, covering the app crank test in both states before panels) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (close, which renters and booking types require kill switch hardware, and whether keys stay in cars for verified renters.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Every install gets crank-tested from the app in both kill and unkill states before panels go back on [Wires747) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (- YbO6R8RKS_8 @ 00:04:44]. Kill switches required on local rideshare renters and late-night airport bookings [King) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (of Rentals - 294HBi50ud8 @ 00:03:04]. Verified renters find keys inside, and the car is turned on remotely before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (pickup [Alex Auto - 6_-L6DOOZog @ 00:21:41].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Every car has a written coverage confirmation naming the policy or endorsement, an underwriter-cleared VIN, a funded) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (small-claim reserve, and a tracker that has passed a live kill and unkill crank test. Any car missing one of these stays) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (parked.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.72 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.50 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Describe how you will conceal any plug-in tracker from renters, including the splitter or extension cable, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (false-front port, and how you will secure the device so features like accident notification keep working reliably on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (every rental.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Backup Bouncie at $89 new or $60 to $70 used [King of Rentals - QpyPtquGmrk @ 00:00:11], hidden) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (behind a $12 OBD2 splitter so renters reaching under the dash find a dead port. The device gets zip-tied firm at the end) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (of the extension cable, because a loose unit may not send accident notifications [CentraliaUS - YflWar_YuYg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (00:03:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: hardwire_install_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Log the hardwired install for each car, listing the constant 12V, ignition sense, and chassis ground sources,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (where the starter relay is spliced, how the trigger wire is protected, and the schematic source you checked before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (cutting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Camry: constant 12V and ignition sense located with a multimeter, ignition lead pulled from the cigarette) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (lighter since the radio harness was buried [Car Sharing Jho - 1_yscjNU-oM @ 00:08:58]. Wiring schematic confirmed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (through an O'Reilly commercial account [Pitstop to Profits - x4wy8hXqVbk @ 00:14:07]. Trigger wire crimped and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (heat-shrunk [Pitstop to Profits - x4wy8hXqVbk @ 00:11:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: kill_switch_test_policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Write your kill switch testing routine and usage policy, covering the app crank test in both states before panels) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (close, which renters and booking types require kill switch hardware, and whether keys stay in cars for verified renters.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Every install gets crank-tested from the app in both kill and unkill states before panels go back on [Wires747) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (- YbO6R8RKS_8 @ 00:04:44]. Kill switches required on local rideshare renters and late-night airport bookings [King) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (of Rentals - 294HBi50ud8 @ 00:03:04]. Verified renters find keys inside, and the car is turned on remotely before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (pickup [Alex Auto - 6_-L6DOOZog @ 00:21:41].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 343.60 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Every car has a written coverage confirmation naming the policy or endorsement, an underwriter-cleared VIN, a funded) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (small-claim reserve, and a tracker that has passed a live kill and unkill crank test. Any car missing one of these stays) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (parked.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 259.27 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 227.62 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 205.40 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 82) Tj ET
 endstream
 endobj
@@ -894,7 +879,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3804 >>
+<< /Length 3949 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -903,35 +888,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Own the booking pipe with software that cannot be switched off by a platform, then prove your processes, team model,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (and unit economics can carry the next block of cars before a single one is added.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Answer each field with your current fleet numbers first, then the target you are building toward.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Test your booking site end to end, from payment link to signed agreement, before you route renters to it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Write handover and verification steps as checklists a 1099 vendor could follow without calling you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Model profit at your next car-count milestone before buying, and name the assumption that breaks it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Freeze fleet growth until the broken process named in the final field is fixed and running clean.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 316.62 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 284.97 Tm (Name: booking_platform_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Prompt: Name the booking and rental management platform you will run off Turo, its monthly price at your current car) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (count, any setup fee, and whether the plan caps vehicle count or staff accounts as you grow.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Example: Fleetwire at about $20 a month for five cars, with two staff accounts and payment links, scaling to roughly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm ($240-$250 at 150 cars [Alex Auto - 0Q8BZGkkigM @ 00:01:39]. HQ Rentals was ruled out over its $450 to $500) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (setup fee [Alex Auto - 0Q8BZGkkigM @ 00:05:17] and the car cap that forced a migration [Mike_Thebusinessman -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (1Va2FwAMf2A @ 00:06:27].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Name: turo_dependency_exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Prompt: Describe how much of your booking flow still depends on Turo sync today, what breaks if Turo revokes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (access again, and the steps you will take to move guests and reviews onto your own direct booking site.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Example: Calendar blocking and message automations ran through the unofficial API that Turo shut off for Fleetwire) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (and CarSync [Fleet Brothers - VCL-xD3r5VU @ 00:01:08]. Fleetwire's owner sized about 25% of accounts as hybrid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm ([Fleet Brothers - VCL-xD3r5VU @ 00:01:39]. Exit step: screenshot Turo testimonials and post them as images on the) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Own the booking pipe with software that cannot be switched off by a platform, then prove your processes, team model,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (and unit economics can carry the next block of cars before a single one is added.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Answer each field with your current fleet numbers first, then the target you are building toward.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Test your booking site end to end, from payment link to signed agreement, before you route renters to it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Write handover and verification steps as checklists a 1099 vendor could follow without calling you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Model profit at your next car-count milestone before buying, and name the assumption that breaks it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Freeze fleet growth until the broken process named in the final field is fixed and running clean.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 370.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Name: booking_platform_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Prompt: Name the booking and rental management platform you will run off Turo, its monthly price at your current car) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (count, any setup fee, and whether the plan caps vehicle count or staff accounts as you grow.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Example: Fleetwire at about $20 a month for five cars, with two staff accounts and payment links, scaling to roughly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm ($240-$250 at 150 cars [Alex Auto - 0Q8BZGkkigM @ 00:01:39]. HQ Rentals was ruled out over its $450 to $500) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (setup fee [Alex Auto - 0Q8BZGkkigM @ 00:05:17] and the car cap that forced a migration [Mike_Thebusinessman -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (1Va2FwAMf2A @ 00:06:27].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Name: turo_dependency_exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Prompt: Describe how much of your booking flow still depends on Turo sync today, what breaks if Turo revokes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (access again, and the steps you will take to move guests and reviews onto your own direct booking site.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Example: Calendar blocking and message automations ran through the unofficial API that Turo shut off for Fleetwire) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (and CarSync [Fleet Brothers - VCL-xD3r5VU @ 00:01:08]. Fleetwire's owner sized about 25% of accounts as hybrid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm ([Fleet Brothers - VCL-xD3r5VU @ 00:01:39]. Exit step: screenshot Turo testimonials and post them as images on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (new booking site [DigiTree - Official - 9tsE8zvyMoY @ 00:02:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Name: deposit_hold_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 82) Tj ET
 endstream
 endobj
@@ -939,53 +925,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5550 >>
+<< /Length 5614 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (new booking site [DigiTree - Official - 9tsE8zvyMoY @ 00:02:33].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: deposit_hold_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Write your deposit handling rules by rental length, stating when you hold a deposit on Stripe without charging) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (it, when you capture it or take cash instead, and the merchant fee you avoid or accept in each case.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Rentals under seven days: deposit held on Stripe, not charged, dodging the 2.7 to 2.8 percent merchant fee) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ([Mike_Thebusinessman - 1Va2FwAMf2A @ 00:16:47]. Rentals longer than seven days: deposit captured upfront or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (taken in cash, because the Stripe hold falls off on the seventh day [Mike_Thebusinessman - 1Va2FwAMf2A @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (00:17:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: handover_evidence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Define the evidence you capture at every handover and return, including odometer, fuel level, and condition) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (photos, how the signed agreement reaches both parties, and the fluid checks done before a car goes back out to renters.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Odometer, fuel, and condition photos at every handover, with the signed agreement and photos sent to both) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (parties [Web Development Experts - uwU6N7flfU8 @ 00:01:50]. Every returned car is opened for oil, coolant, washer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (fluid, and wipers before relisting [Car Rental Coach - lOTgf5qQVJ8 @ 00:02:35]. Listings include color and plate to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (separate identical models [Brandon Duff - c8x4Whu0UNg @ 00:05:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: guest_insurance_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Write the guest verification script you will follow before releasing any car, covering payment before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (reservation, the separate coverage lines you verify, the questions you ask the guest's insurer directly, and the document) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (you require on file.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: No reservation without payment; liability, comprehensive, and collision verified separately, and the security) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (deposit taken on rental day [Etienne Elsaesser - 3dvvSrh_cus @ 00:06:44]. Call the guest's insurer directly, confirm the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (policy is not brand new, ask about exclusions, and pull a binder before release [Etienne Elsaesser - VUKM00PHEmI @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:25:20]. No binder means the keys stay put.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: utilization_target) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Write your current fleet utilization, your target utilization, and the effective number of cars actually working,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (then name the channel shift or pricing change you will use to close the gap between the two utilization figures this) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (quarter.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Current: 10 cars at 60% utilization, really only running six, just as a 50-car fleet at 60% is really only running) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (30 cars [Bluebird Auto Rental Systems - 1Bh5Wvanfss @ 00:01:34]. Target: 84%, the average King of Rentals hit after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (shifting to roughly 60-day rideshare rentals versus 65-70% on Turo [King of Rentals - NQzlTWjz8a0 @ 00:06:38].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: vendor_team_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Describe how cleaning, delivery, and repair work will get done without you, including whether you hire) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (employees or pay 1099 vendors per job, what the operations manager may approve alone, and your weekly check-in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (hours as owner.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: No employees; every cleaner, driver, and mechanic is a 1099 vendor paid per job [Etienne Elsaesser -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (3dvvSrh_cus @ 00:20:01] [Etienne Elsaesser - 3dvvSrh_cus @ 00:09:28]. The operations manager can only approve) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (things already approved before [Delano Green - ziuX0-egB7Y @ 00:06:33]. Owner reviews on Mondays, since the late) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (shift otherwise runs till midnight [Russ Unlocked - y_X4A98Zuec @ 00:24:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Write your deposit handling rules by rental length, stating when you hold a deposit on Stripe without charging) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (it, when you capture it or take cash instead, and the merchant fee you avoid or accept in each case.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Rentals under seven days: deposit held on Stripe, not charged, dodging the 2.7 to 2.8 percent merchant fee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ([Mike_Thebusinessman - 1Va2FwAMf2A @ 00:16:47]. Rentals longer than seven days: deposit captured upfront or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (taken in cash, because the Stripe hold falls off on the seventh day [Mike_Thebusinessman - 1Va2FwAMf2A @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (00:17:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: handover_evidence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Define the evidence you capture at every handover and return, including odometer, fuel level, and condition) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (photos, how the signed agreement reaches both parties, and the fluid checks done before a car goes back out to renters.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Odometer, fuel, and condition photos at every handover, with the signed agreement and photos sent to both) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (parties [Web Development Experts - uwU6N7flfU8 @ 00:01:50]. Every returned car is opened for oil, coolant, washer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (fluid, and wipers before relisting [Car Rental Coach - lOTgf5qQVJ8 @ 00:02:35]. Listings include color and plate to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (separate identical models [Brandon Duff - c8x4Whu0UNg @ 00:05:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: guest_insurance_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Write the guest verification script you will follow before releasing any car, covering payment before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (reservation, the separate coverage lines you verify, the questions you ask the guest's insurer directly, and the document) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (you require on file.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: No reservation without payment; liability, comprehensive, and collision verified separately, and the security) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (deposit taken on rental day [Etienne Elsaesser - 3dvvSrh_cus @ 00:06:44]. Call the guest's insurer directly, confirm the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (policy is not brand new, ask about exclusions, and pull a binder before release [Etienne Elsaesser - VUKM00PHEmI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (00:25:20]. No binder means the keys stay put.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: utilization_target) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Write your current fleet utilization, your target utilization, and the effective number of cars actually working,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (then name the channel shift or pricing change you will use to close the gap between the two utilization figures this) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (quarter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Current: 10 cars at 60% utilization, really only running six, just as a 50-car fleet at 60% is really only running) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (30 cars [Bluebird Auto Rental Systems - 1Bh5Wvanfss @ 00:01:34]. Target: 84%, the average King of Rentals hit after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (shifting to roughly 60-day rideshare rentals versus 65-70% on Turo [King of Rentals - NQzlTWjz8a0 @ 00:06:38].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: vendor_team_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Describe how cleaning, delivery, and repair work will get done without you, including whether you hire) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (employees or pay 1099 vendors per job, what the operations manager may approve alone, and your weekly check-in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (hours as owner.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: No employees; every cleaner, driver, and mechanic is a 1099 vendor paid per job [Etienne Elsaesser -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (3dvvSrh_cus @ 00:20:01] [Etienne Elsaesser - 3dvvSrh_cus @ 00:09:28]. The operations manager can only approve) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (things already approved before [Delano Green - ziuX0-egB7Y @ 00:06:33]. Owner reviews on Mondays, since the late) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (shift otherwise runs till midnight [Russ Unlocked - y_X4A98Zuec @ 00:24:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: scale_economics_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Model your fleet at your next size milestone, listing car count, revenue, total costs, resale loss, operating profit,) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 82) Tj ET
 endstream
 endobj
@@ -993,41 +979,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 3876 >>
+<< /Length 3859 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: scale_economics_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Model your fleet at your next size milestone, listing car count, revenue, total costs, resale loss, operating profit,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (margin, and lot overhead per car, and mark which single assumption would wipe out the profit if wrong.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Benchmark: 100 cars at $28K, 80% financed at 6%, 75% utilization at $55/day plus $18/day extras, about) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ($2M revenue and $240K operating profit at a 12% margin, with a $230K resale loss in the model [Money Prism -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (tNUrWA8I5bI @ 00:19:23]. Lot overhead runs $50 per car at 20 cars [King of Rentals - by_FGx_s0B0 @ 00:04:58].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Fragile assumption: resale value.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: turo_account_safety) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: List the platform settings and habits that protect your host account from a ban, including how you handle trips) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (you cannot fulfill, your minimum discount settings, and how much revenue you still give a middleman each month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Never cancel from the host side; two or three host cancellations can get the account banned, so Turo gets a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (phone call and cancels instead [Etienne Elsaesser - VUKM00PHEmI @ 00:07:36]. Minimum discount settings stay on.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Middleman share currently sits near the 25 to 30% of revenue Private Keys reports giving away [Private Keys -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (LI8272h_0Ns @ 00:08:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: process_before_scale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Name the broken process you must fix before adding another car, the evidence showing it is broken, the fix) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (you will install, and the in-house repair or purchasing upgrade you will make once the fleet justifies it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Broken process: returns sit unchecked for two days. Adding cars to a bad process just adds fuel to the fire) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm ([King of Rentals - 706e4cdleYQ @ 00:00:22]. Later upgrade: a $10K pop-up building on a $10K cement pad with a lift) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (and part-time mechanic, which saved over $60-70K in repairs [Car Rental Coach - lOTgf5qQVJ8 @ 00:12:08].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 358.82 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (Your booking site takes payment, issues signed agreements, and blocks double bookings without any Turo sync.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Handover and guest verification checklists run without you, the next-milestone profit model survives a bad resale year,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (and the named broken process is fixed before another car is bought.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 274.50 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 242.85 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.62 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.40 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (margin, and lot overhead per car, and mark which single assumption would wipe out the profit if wrong.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Benchmark: 100 cars at $28K, 80% financed at 6%, 75% utilization at $55/day plus $18/day extras, about) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm ($2M revenue and $240K operating profit at a 12% margin, with a $230K resale loss in the model [Money Prism -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (tNUrWA8I5bI @ 00:19:23]. Lot overhead runs $50 per car at 20 cars [King of Rentals - by_FGx_s0B0 @ 00:04:58].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Fragile assumption: resale value.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: turo_account_safety) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: List the platform settings and habits that protect your host account from a ban, including how you handle trips) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (you cannot fulfill, your minimum discount settings, and how much revenue you still give a middleman each month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Never cancel from the host side; two or three host cancellations can get the account banned, so Turo gets a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (phone call and cancels instead [Etienne Elsaesser - VUKM00PHEmI @ 00:07:36]. Minimum discount settings stay on.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Middleman share currently sits near the 25 to 30% of revenue Private Keys reports giving away [Private Keys -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (LI8272h_0Ns @ 00:08:49].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: process_before_scale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Name the broken process you must fix before adding another car, the evidence showing it is broken, the fix) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (you will install, and the in-house repair or purchasing upgrade you will make once the fleet justifies it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Broken process: returns sit unchecked for two days. Adding cars to a bad process just adds fuel to the fire) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ([King of Rentals - 706e4cdleYQ @ 00:00:22]. Later upgrade: a $10K pop-up building on a $10K cement pad with a lift) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (and part-time mechanic, which saved over $60-70K in repairs [Car Rental Coach - lOTgf5qQVJ8 @ 00:12:08].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 404.50 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 372.85 Tm (Your booking site takes payment, issues signed agreements, and blocks double bookings without any Turo sync.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 357.62 Tm (Handover and guest verification checklists run without you, the next-milestone profit model survives a bad resale year,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 342.40 Tm (and the named broken process is fixed before another car is bought.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 320.17 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 288.52 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 266.30 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 94.65 504.00 140.00 re S Q
+0.6 w 62.00 214.65 m 550.00 214.65 l S
+0.6 w 62.00 194.65 m 550.00 194.65 l S
+0.6 w 62.00 174.65 m 550.00 174.65 l S
+0.6 w 62.00 154.65 m 550.00 154.65 l S
+0.6 w 62.00 134.65 m 550.00 134.65 l S
+0.6 w 62.00 114.65 m 550.00 114.65 l S
+BT /F0 10 Tf 1 0 0 1 54.00 79.65 Tm (Statutory & source citations) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 82) Tj ET
 endstream
 endobj
@@ -1035,19 +1025,11 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 608 >>
+<< /Length 255 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
-0.6 w 62.00 696.00 m 550.00 696.00 l S
-0.6 w 62.00 676.00 m 550.00 676.00 l S
-0.6 w 62.00 656.00 m 550.00 656.00 l S
-0.6 w 62.00 636.00 m 550.00 636.00 l S
-0.6 w 62.00 616.00 m 550.00 616.00 l S
-0.6 w 62.00 596.00 m 550.00 596.00 l S
-BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 716.00 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 82) Tj ET
 endstream
 endobj
@@ -5924,584 +5906,584 @@ xref
 0000001178 00000 n 
 0000001975 00000 n 
 0000002121 00000 n 
-0000005877 00000 n 
-0000006025 00000 n 
-0000011519 00000 n 
-0000011667 00000 n 
-0000016534 00000 n 
-0000016682 00000 n 
-0000017475 00000 n 
-0000017623 00000 n 
-0000021302 00000 n 
-0000021450 00000 n 
-0000026958 00000 n 
-0000027106 00000 n 
-0000031974 00000 n 
-0000032122 00000 n 
-0000032845 00000 n 
-0000032993 00000 n 
-0000036710 00000 n 
-0000036858 00000 n 
-0000042454 00000 n 
-0000042602 00000 n 
-0000047598 00000 n 
-0000047746 00000 n 
-0000048540 00000 n 
-0000048688 00000 n 
-0000052348 00000 n 
-0000052496 00000 n 
-0000058180 00000 n 
-0000058328 00000 n 
-0000062567 00000 n 
-0000062715 00000 n 
-0000063375 00000 n 
-0000063523 00000 n 
-0000067342 00000 n 
-0000067490 00000 n 
-0000073127 00000 n 
-0000073275 00000 n 
-0000077477 00000 n 
-0000077625 00000 n 
-0000078285 00000 n 
-0000078433 00000 n 
-0000082290 00000 n 
-0000082438 00000 n 
-0000088041 00000 n 
-0000088189 00000 n 
-0000092118 00000 n 
-0000092266 00000 n 
-0000092926 00000 n 
-0000093101 00000 n 
-0000093277 00000 n 
-0000093453 00000 n 
-0000093630 00000 n 
-0000093806 00000 n 
-0000093983 00000 n 
-0000094183 00000 n 
-0000099536 00000 n 
-0000099712 00000 n 
-0000099889 00000 n 
-0000100064 00000 n 
-0000100240 00000 n 
-0000100415 00000 n 
-0000100591 00000 n 
-0000100768 00000 n 
-0000100945 00000 n 
-0000101159 00000 n 
-0000106575 00000 n 
-0000106750 00000 n 
-0000106926 00000 n 
-0000107102 00000 n 
-0000107279 00000 n 
-0000107454 00000 n 
-0000107630 00000 n 
-0000107830 00000 n 
-0000113019 00000 n 
-0000113195 00000 n 
-0000113372 00000 n 
-0000113548 00000 n 
-0000113725 00000 n 
-0000113901 00000 n 
-0000114078 00000 n 
-0000114251 00000 n 
-0000114425 00000 n 
-0000114639 00000 n 
-0000119905 00000 n 
-0000120080 00000 n 
-0000120256 00000 n 
-0000120431 00000 n 
-0000120607 00000 n 
-0000120783 00000 n 
-0000120960 00000 n 
-0000121160 00000 n 
-0000126312 00000 n 
-0000126489 00000 n 
-0000126667 00000 n 
-0000126844 00000 n 
-0000127022 00000 n 
-0000127199 00000 n 
-0000127377 00000 n 
-0000127554 00000 n 
-0000127731 00000 n 
-0000127955 00000 n 
-0000133215 00000 n 
-0000133392 00000 n 
-0000133570 00000 n 
-0000133747 00000 n 
-0000133925 00000 n 
-0000134102 00000 n 
-0000134280 00000 n 
-0000134488 00000 n 
-0000139895 00000 n 
-0000140072 00000 n 
-0000140250 00000 n 
-0000140427 00000 n 
-0000140605 00000 n 
-0000140781 00000 n 
-0000140958 00000 n 
-0000141136 00000 n 
-0000141315 00000 n 
-0000141539 00000 n 
-0000146889 00000 n 
-0000147065 00000 n 
-0000147242 00000 n 
-0000147419 00000 n 
-0000147597 00000 n 
-0000147774 00000 n 
-0000147952 00000 n 
-0000148127 00000 n 
-0000148302 00000 n 
-0000148526 00000 n 
-0000153845 00000 n 
-0000154022 00000 n 
-0000154200 00000 n 
-0000154377 00000 n 
-0000154555 00000 n 
-0000154730 00000 n 
-0000154906 00000 n 
-0000155114 00000 n 
-0000159956 00000 n 
-0000160133 00000 n 
-0000160311 00000 n 
-0000160488 00000 n 
-0000160666 00000 n 
-0000160843 00000 n 
-0000161021 00000 n 
-0000161198 00000 n 
-0000161376 00000 n 
-0000161600 00000 n 
-0000166671 00000 n 
-0000166847 00000 n 
-0000167024 00000 n 
-0000167201 00000 n 
-0000167379 00000 n 
-0000167556 00000 n 
-0000167734 00000 n 
-0000167910 00000 n 
-0000168086 00000 n 
-0000168310 00000 n 
-0000173568 00000 n 
-0000173744 00000 n 
-0000173921 00000 n 
-0000174098 00000 n 
-0000174276 00000 n 
-0000174452 00000 n 
-0000174629 00000 n 
-0000174804 00000 n 
-0000175020 00000 n 
-0000180089 00000 n 
-0000180267 00000 n 
-0000180445 00000 n 
-0000180624 00000 n 
-0000180802 00000 n 
-0000180981 00000 n 
-0000181159 00000 n 
-0000181338 00000 n 
-0000181554 00000 n 
-0000186690 00000 n 
-0000186867 00000 n 
-0000187045 00000 n 
-0000187222 00000 n 
-0000187400 00000 n 
-0000187577 00000 n 
-0000187755 00000 n 
-0000187933 00000 n 
-0000188112 00000 n 
-0000188336 00000 n 
-0000193419 00000 n 
-0000193596 00000 n 
-0000193774 00000 n 
-0000193951 00000 n 
-0000194129 00000 n 
-0000194306 00000 n 
-0000194484 00000 n 
-0000194659 00000 n 
-0000194835 00000 n 
-0000195059 00000 n 
-0000200226 00000 n 
-0000200404 00000 n 
-0000200583 00000 n 
-0000200760 00000 n 
-0000200938 00000 n 
-0000201115 00000 n 
-0000201293 00000 n 
-0000201501 00000 n 
-0000206557 00000 n 
-0000206734 00000 n 
-0000206912 00000 n 
-0000207088 00000 n 
-0000207265 00000 n 
-0000207442 00000 n 
-0000207620 00000 n 
-0000207797 00000 n 
-0000207975 00000 n 
-0000208199 00000 n 
-0000213382 00000 n 
-0000213559 00000 n 
-0000213737 00000 n 
-0000213913 00000 n 
-0000214090 00000 n 
-0000214267 00000 n 
-0000214445 00000 n 
-0000214620 00000 n 
-0000214795 00000 n 
-0000215019 00000 n 
-0000220028 00000 n 
-0000220205 00000 n 
-0000220383 00000 n 
-0000220559 00000 n 
-0000220736 00000 n 
-0000220913 00000 n 
-0000221091 00000 n 
-0000221299 00000 n 
-0000226092 00000 n 
-0000226269 00000 n 
-0000226447 00000 n 
-0000226623 00000 n 
-0000226800 00000 n 
-0000226977 00000 n 
-0000227155 00000 n 
-0000227332 00000 n 
-0000227510 00000 n 
-0000227734 00000 n 
-0000232814 00000 n 
-0000232990 00000 n 
-0000233167 00000 n 
-0000233344 00000 n 
-0000233522 00000 n 
-0000233699 00000 n 
-0000233877 00000 n 
-0000234055 00000 n 
-0000234234 00000 n 
-0000234458 00000 n 
-0000239527 00000 n 
-0000239703 00000 n 
-0000239880 00000 n 
-0000240057 00000 n 
-0000240235 00000 n 
-0000240412 00000 n 
-0000240590 00000 n 
-0000240766 00000 n 
-0000240942 00000 n 
-0000241166 00000 n 
-0000246255 00000 n 
-0000246432 00000 n 
-0000246610 00000 n 
-0000246787 00000 n 
-0000246965 00000 n 
-0000247141 00000 n 
-0000247318 00000 n 
-0000247526 00000 n 
-0000252464 00000 n 
-0000252641 00000 n 
-0000252819 00000 n 
-0000252996 00000 n 
-0000253174 00000 n 
-0000253351 00000 n 
-0000253529 00000 n 
-0000253706 00000 n 
-0000253884 00000 n 
-0000254108 00000 n 
-0000258973 00000 n 
-0000259150 00000 n 
-0000259328 00000 n 
-0000259505 00000 n 
-0000259683 00000 n 
-0000259860 00000 n 
-0000260038 00000 n 
-0000260215 00000 n 
-0000260393 00000 n 
-0000260617 00000 n 
-0000265525 00000 n 
-0000265702 00000 n 
-0000265880 00000 n 
-0000266058 00000 n 
-0000266237 00000 n 
-0000266415 00000 n 
-0000266594 00000 n 
-0000266769 00000 n 
-0000266985 00000 n 
-0000272052 00000 n 
-0000272230 00000 n 
-0000272407 00000 n 
-0000272585 00000 n 
-0000272760 00000 n 
-0000272936 00000 n 
-0000273113 00000 n 
-0000273291 00000 n 
-0000273507 00000 n 
-0000278359 00000 n 
-0000278536 00000 n 
-0000278714 00000 n 
-0000278891 00000 n 
-0000279069 00000 n 
-0000279247 00000 n 
-0000279426 00000 n 
-0000279604 00000 n 
-0000279783 00000 n 
-0000280007 00000 n 
-0000284985 00000 n 
-0000285162 00000 n 
-0000285340 00000 n 
-0000285517 00000 n 
-0000285695 00000 n 
-0000285872 00000 n 
-0000286050 00000 n 
-0000286225 00000 n 
-0000286401 00000 n 
-0000286625 00000 n 
-0000291859 00000 n 
-0000292037 00000 n 
-0000292216 00000 n 
-0000292393 00000 n 
-0000292571 00000 n 
-0000292749 00000 n 
-0000292928 00000 n 
-0000293136 00000 n 
-0000298347 00000 n 
-0000298525 00000 n 
-0000298704 00000 n 
-0000298881 00000 n 
-0000299059 00000 n 
-0000299237 00000 n 
-0000299416 00000 n 
-0000299593 00000 n 
-0000299771 00000 n 
-0000299995 00000 n 
-0000304891 00000 n 
-0000305068 00000 n 
-0000305246 00000 n 
-0000305424 00000 n 
-0000305603 00000 n 
-0000305781 00000 n 
-0000305960 00000 n 
-0000306137 00000 n 
-0000306315 00000 n 
-0000306539 00000 n 
-0000311444 00000 n 
-0000311621 00000 n 
-0000311799 00000 n 
-0000311976 00000 n 
-0000312154 00000 n 
-0000312331 00000 n 
-0000312509 00000 n 
-0000312684 00000 n 
-0000312860 00000 n 
-0000313084 00000 n 
-0000318086 00000 n 
-0000318263 00000 n 
-0000318441 00000 n 
-0000318618 00000 n 
-0000318796 00000 n 
-0000318973 00000 n 
-0000319151 00000 n 
-0000319359 00000 n 
-0000324499 00000 n 
-0000324676 00000 n 
-0000324854 00000 n 
-0000325032 00000 n 
-0000325211 00000 n 
-0000325388 00000 n 
-0000325566 00000 n 
-0000325743 00000 n 
-0000325921 00000 n 
-0000326145 00000 n 
-0000331200 00000 n 
-0000331377 00000 n 
-0000331555 00000 n 
-0000331732 00000 n 
-0000331910 00000 n 
-0000332086 00000 n 
-0000332263 00000 n 
-0000332440 00000 n 
-0000332618 00000 n 
-0000332842 00000 n 
-0000337836 00000 n 
-0000338013 00000 n 
-0000338191 00000 n 
-0000338367 00000 n 
-0000338544 00000 n 
-0000338721 00000 n 
-0000338899 00000 n 
-0000339074 00000 n 
-0000339250 00000 n 
-0000339474 00000 n 
-0000344743 00000 n 
-0000344920 00000 n 
-0000345098 00000 n 
-0000345274 00000 n 
-0000345451 00000 n 
-0000345628 00000 n 
-0000345806 00000 n 
-0000346014 00000 n 
-0000351440 00000 n 
-0000351617 00000 n 
-0000351795 00000 n 
-0000351971 00000 n 
-0000352148 00000 n 
-0000352325 00000 n 
-0000352503 00000 n 
-0000352680 00000 n 
-0000352858 00000 n 
-0000353082 00000 n 
-0000358220 00000 n 
-0000358397 00000 n 
-0000358575 00000 n 
-0000358752 00000 n 
-0000358930 00000 n 
-0000359108 00000 n 
-0000359287 00000 n 
-0000359462 00000 n 
-0000359638 00000 n 
-0000359862 00000 n 
-0000365296 00000 n 
-0000365472 00000 n 
-0000365649 00000 n 
-0000365826 00000 n 
-0000366004 00000 n 
-0000366180 00000 n 
-0000366357 00000 n 
-0000366565 00000 n 
-0000371674 00000 n 
-0000371850 00000 n 
-0000372027 00000 n 
-0000372203 00000 n 
-0000372380 00000 n 
-0000372557 00000 n 
-0000372735 00000 n 
-0000372943 00000 n 
-0000378376 00000 n 
-0000378552 00000 n 
-0000378729 00000 n 
-0000378906 00000 n 
-0000379084 00000 n 
-0000379261 00000 n 
-0000379439 00000 n 
-0000379616 00000 n 
-0000379794 00000 n 
-0000380018 00000 n 
-0000385394 00000 n 
-0000385570 00000 n 
-0000385747 00000 n 
-0000385923 00000 n 
-0000386100 00000 n 
-0000386276 00000 n 
-0000386453 00000 n 
-0000386629 00000 n 
-0000386806 00000 n 
-0000387030 00000 n 
-0000392071 00000 n 
-0000392248 00000 n 
-0000392426 00000 n 
-0000392603 00000 n 
-0000392781 00000 n 
-0000392958 00000 n 
-0000393136 00000 n 
-0000393312 00000 n 
-0000393489 00000 n 
-0000393713 00000 n 
-0000398952 00000 n 
-0000399130 00000 n 
-0000399309 00000 n 
-0000399487 00000 n 
-0000399666 00000 n 
-0000399842 00000 n 
-0000400019 00000 n 
-0000400227 00000 n 
-0000405509 00000 n 
-0000405686 00000 n 
-0000405864 00000 n 
-0000406041 00000 n 
-0000406219 00000 n 
-0000406396 00000 n 
-0000406574 00000 n 
-0000406751 00000 n 
-0000406929 00000 n 
-0000407153 00000 n 
-0000412446 00000 n 
-0000412624 00000 n 
-0000412803 00000 n 
-0000412979 00000 n 
-0000413156 00000 n 
-0000413332 00000 n 
-0000413509 00000 n 
-0000413685 00000 n 
-0000413861 00000 n 
-0000414085 00000 n 
-0000419337 00000 n 
-0000419513 00000 n 
-0000419690 00000 n 
-0000419867 00000 n 
-0000420045 00000 n 
-0000420222 00000 n 
-0000420400 00000 n 
-0000420608 00000 n 
-0000426016 00000 n 
-0000426193 00000 n 
-0000426371 00000 n 
-0000426548 00000 n 
-0000426726 00000 n 
-0000426903 00000 n 
-0000427081 00000 n 
-0000427257 00000 n 
-0000427434 00000 n 
-0000427658 00000 n 
-0000432989 00000 n 
-0000433165 00000 n 
-0000433342 00000 n 
-0000433518 00000 n 
-0000433695 00000 n 
-0000433872 00000 n 
-0000434050 00000 n 
-0000434227 00000 n 
-0000434404 00000 n 
-0000434628 00000 n 
-0000439873 00000 n 
-0000440050 00000 n 
-0000440228 00000 n 
-0000440406 00000 n 
-0000440585 00000 n 
-0000440762 00000 n 
-0000440940 00000 n 
-0000441148 00000 n 
-0000445892 00000 n 
-0000446069 00000 n 
-0000446247 00000 n 
-0000446423 00000 n 
-0000446600 00000 n 
-0000446777 00000 n 
-0000446955 00000 n 
-0000447132 00000 n 
-0000447310 00000 n 
-0000447534 00000 n 
-0000452577 00000 n 
-0000452754 00000 n 
-0000452932 00000 n 
-0000453109 00000 n 
-0000453287 00000 n 
-0000453464 00000 n 
-0000453642 00000 n 
-0000453819 00000 n 
-0000453997 00000 n 
-0000454221 00000 n 
-0000459435 00000 n 
-0000459611 00000 n 
-0000459788 00000 n 
-0000459965 00000 n 
-0000460143 00000 n 
-0000460321 00000 n 
-0000460500 00000 n 
-0000460677 00000 n 
-0000460854 00000 n 
-0000461078 00000 n 
-0000466062 00000 n 
-0000466239 00000 n 
-0000466417 00000 n 
-0000466594 00000 n 
-0000466772 00000 n 
-0000466964 00000 n 
+0000006084 00000 n 
+0000006232 00000 n 
+0000011722 00000 n 
+0000011870 00000 n 
+0000016510 00000 n 
+0000016658 00000 n 
+0000017317 00000 n 
+0000017465 00000 n 
+0000021417 00000 n 
+0000021565 00000 n 
+0000027169 00000 n 
+0000027317 00000 n 
+0000031722 00000 n 
+0000031870 00000 n 
+0000032529 00000 n 
+0000032677 00000 n 
+0000036595 00000 n 
+0000036743 00000 n 
+0000042334 00000 n 
+0000042482 00000 n 
+0000047258 00000 n 
+0000047406 00000 n 
+0000048066 00000 n 
+0000048214 00000 n 
+0000052175 00000 n 
+0000052323 00000 n 
+0000057845 00000 n 
+0000057993 00000 n 
+0000061934 00000 n 
+0000062082 00000 n 
+0000062742 00000 n 
+0000062890 00000 n 
+0000066902 00000 n 
+0000067050 00000 n 
+0000072583 00000 n 
+0000072731 00000 n 
+0000076685 00000 n 
+0000076833 00000 n 
+0000077493 00000 n 
+0000077641 00000 n 
+0000081643 00000 n 
+0000081791 00000 n 
+0000087458 00000 n 
+0000087606 00000 n 
+0000091518 00000 n 
+0000091666 00000 n 
+0000091973 00000 n 
+0000092148 00000 n 
+0000092324 00000 n 
+0000092500 00000 n 
+0000092677 00000 n 
+0000092853 00000 n 
+0000093030 00000 n 
+0000093230 00000 n 
+0000098583 00000 n 
+0000098759 00000 n 
+0000098936 00000 n 
+0000099111 00000 n 
+0000099287 00000 n 
+0000099462 00000 n 
+0000099638 00000 n 
+0000099815 00000 n 
+0000099992 00000 n 
+0000100206 00000 n 
+0000105622 00000 n 
+0000105797 00000 n 
+0000105973 00000 n 
+0000106149 00000 n 
+0000106326 00000 n 
+0000106501 00000 n 
+0000106677 00000 n 
+0000106877 00000 n 
+0000112066 00000 n 
+0000112242 00000 n 
+0000112419 00000 n 
+0000112595 00000 n 
+0000112772 00000 n 
+0000112948 00000 n 
+0000113125 00000 n 
+0000113298 00000 n 
+0000113472 00000 n 
+0000113686 00000 n 
+0000118952 00000 n 
+0000119127 00000 n 
+0000119303 00000 n 
+0000119478 00000 n 
+0000119654 00000 n 
+0000119830 00000 n 
+0000120007 00000 n 
+0000120207 00000 n 
+0000125359 00000 n 
+0000125536 00000 n 
+0000125714 00000 n 
+0000125891 00000 n 
+0000126069 00000 n 
+0000126246 00000 n 
+0000126424 00000 n 
+0000126601 00000 n 
+0000126778 00000 n 
+0000127002 00000 n 
+0000132262 00000 n 
+0000132439 00000 n 
+0000132617 00000 n 
+0000132794 00000 n 
+0000132972 00000 n 
+0000133149 00000 n 
+0000133327 00000 n 
+0000133535 00000 n 
+0000138942 00000 n 
+0000139119 00000 n 
+0000139297 00000 n 
+0000139474 00000 n 
+0000139652 00000 n 
+0000139828 00000 n 
+0000140005 00000 n 
+0000140183 00000 n 
+0000140362 00000 n 
+0000140586 00000 n 
+0000145936 00000 n 
+0000146112 00000 n 
+0000146289 00000 n 
+0000146466 00000 n 
+0000146644 00000 n 
+0000146821 00000 n 
+0000146999 00000 n 
+0000147174 00000 n 
+0000147349 00000 n 
+0000147573 00000 n 
+0000152892 00000 n 
+0000153069 00000 n 
+0000153247 00000 n 
+0000153424 00000 n 
+0000153602 00000 n 
+0000153777 00000 n 
+0000153953 00000 n 
+0000154161 00000 n 
+0000159003 00000 n 
+0000159180 00000 n 
+0000159358 00000 n 
+0000159535 00000 n 
+0000159713 00000 n 
+0000159890 00000 n 
+0000160068 00000 n 
+0000160245 00000 n 
+0000160423 00000 n 
+0000160647 00000 n 
+0000165718 00000 n 
+0000165894 00000 n 
+0000166071 00000 n 
+0000166248 00000 n 
+0000166426 00000 n 
+0000166603 00000 n 
+0000166781 00000 n 
+0000166957 00000 n 
+0000167133 00000 n 
+0000167357 00000 n 
+0000172615 00000 n 
+0000172791 00000 n 
+0000172968 00000 n 
+0000173145 00000 n 
+0000173323 00000 n 
+0000173499 00000 n 
+0000173676 00000 n 
+0000173851 00000 n 
+0000174067 00000 n 
+0000179136 00000 n 
+0000179314 00000 n 
+0000179492 00000 n 
+0000179671 00000 n 
+0000179849 00000 n 
+0000180028 00000 n 
+0000180206 00000 n 
+0000180385 00000 n 
+0000180601 00000 n 
+0000185737 00000 n 
+0000185914 00000 n 
+0000186092 00000 n 
+0000186269 00000 n 
+0000186447 00000 n 
+0000186624 00000 n 
+0000186802 00000 n 
+0000186980 00000 n 
+0000187159 00000 n 
+0000187383 00000 n 
+0000192466 00000 n 
+0000192643 00000 n 
+0000192821 00000 n 
+0000192998 00000 n 
+0000193176 00000 n 
+0000193353 00000 n 
+0000193531 00000 n 
+0000193706 00000 n 
+0000193882 00000 n 
+0000194106 00000 n 
+0000199273 00000 n 
+0000199451 00000 n 
+0000199630 00000 n 
+0000199807 00000 n 
+0000199985 00000 n 
+0000200162 00000 n 
+0000200340 00000 n 
+0000200548 00000 n 
+0000205604 00000 n 
+0000205781 00000 n 
+0000205959 00000 n 
+0000206135 00000 n 
+0000206312 00000 n 
+0000206489 00000 n 
+0000206667 00000 n 
+0000206844 00000 n 
+0000207022 00000 n 
+0000207246 00000 n 
+0000212429 00000 n 
+0000212606 00000 n 
+0000212784 00000 n 
+0000212960 00000 n 
+0000213137 00000 n 
+0000213314 00000 n 
+0000213492 00000 n 
+0000213667 00000 n 
+0000213842 00000 n 
+0000214066 00000 n 
+0000219075 00000 n 
+0000219252 00000 n 
+0000219430 00000 n 
+0000219606 00000 n 
+0000219783 00000 n 
+0000219960 00000 n 
+0000220138 00000 n 
+0000220346 00000 n 
+0000225139 00000 n 
+0000225316 00000 n 
+0000225494 00000 n 
+0000225670 00000 n 
+0000225847 00000 n 
+0000226024 00000 n 
+0000226202 00000 n 
+0000226379 00000 n 
+0000226557 00000 n 
+0000226781 00000 n 
+0000231861 00000 n 
+0000232037 00000 n 
+0000232214 00000 n 
+0000232391 00000 n 
+0000232569 00000 n 
+0000232746 00000 n 
+0000232924 00000 n 
+0000233102 00000 n 
+0000233281 00000 n 
+0000233505 00000 n 
+0000238574 00000 n 
+0000238750 00000 n 
+0000238927 00000 n 
+0000239104 00000 n 
+0000239282 00000 n 
+0000239459 00000 n 
+0000239637 00000 n 
+0000239813 00000 n 
+0000239989 00000 n 
+0000240213 00000 n 
+0000245302 00000 n 
+0000245479 00000 n 
+0000245657 00000 n 
+0000245834 00000 n 
+0000246012 00000 n 
+0000246188 00000 n 
+0000246365 00000 n 
+0000246573 00000 n 
+0000251511 00000 n 
+0000251688 00000 n 
+0000251866 00000 n 
+0000252043 00000 n 
+0000252221 00000 n 
+0000252398 00000 n 
+0000252576 00000 n 
+0000252753 00000 n 
+0000252931 00000 n 
+0000253155 00000 n 
+0000258020 00000 n 
+0000258197 00000 n 
+0000258375 00000 n 
+0000258552 00000 n 
+0000258730 00000 n 
+0000258907 00000 n 
+0000259085 00000 n 
+0000259262 00000 n 
+0000259440 00000 n 
+0000259664 00000 n 
+0000264572 00000 n 
+0000264749 00000 n 
+0000264927 00000 n 
+0000265105 00000 n 
+0000265284 00000 n 
+0000265462 00000 n 
+0000265641 00000 n 
+0000265816 00000 n 
+0000266032 00000 n 
+0000271099 00000 n 
+0000271277 00000 n 
+0000271454 00000 n 
+0000271632 00000 n 
+0000271807 00000 n 
+0000271983 00000 n 
+0000272160 00000 n 
+0000272338 00000 n 
+0000272554 00000 n 
+0000277406 00000 n 
+0000277583 00000 n 
+0000277761 00000 n 
+0000277938 00000 n 
+0000278116 00000 n 
+0000278294 00000 n 
+0000278473 00000 n 
+0000278651 00000 n 
+0000278830 00000 n 
+0000279054 00000 n 
+0000284032 00000 n 
+0000284209 00000 n 
+0000284387 00000 n 
+0000284564 00000 n 
+0000284742 00000 n 
+0000284919 00000 n 
+0000285097 00000 n 
+0000285272 00000 n 
+0000285448 00000 n 
+0000285672 00000 n 
+0000290906 00000 n 
+0000291084 00000 n 
+0000291263 00000 n 
+0000291440 00000 n 
+0000291618 00000 n 
+0000291796 00000 n 
+0000291975 00000 n 
+0000292183 00000 n 
+0000297394 00000 n 
+0000297572 00000 n 
+0000297751 00000 n 
+0000297928 00000 n 
+0000298106 00000 n 
+0000298284 00000 n 
+0000298463 00000 n 
+0000298640 00000 n 
+0000298818 00000 n 
+0000299042 00000 n 
+0000303938 00000 n 
+0000304115 00000 n 
+0000304293 00000 n 
+0000304471 00000 n 
+0000304650 00000 n 
+0000304828 00000 n 
+0000305007 00000 n 
+0000305184 00000 n 
+0000305362 00000 n 
+0000305586 00000 n 
+0000310491 00000 n 
+0000310668 00000 n 
+0000310846 00000 n 
+0000311023 00000 n 
+0000311201 00000 n 
+0000311378 00000 n 
+0000311556 00000 n 
+0000311731 00000 n 
+0000311907 00000 n 
+0000312131 00000 n 
+0000317133 00000 n 
+0000317310 00000 n 
+0000317488 00000 n 
+0000317665 00000 n 
+0000317843 00000 n 
+0000318020 00000 n 
+0000318198 00000 n 
+0000318406 00000 n 
+0000323546 00000 n 
+0000323723 00000 n 
+0000323901 00000 n 
+0000324079 00000 n 
+0000324258 00000 n 
+0000324435 00000 n 
+0000324613 00000 n 
+0000324790 00000 n 
+0000324968 00000 n 
+0000325192 00000 n 
+0000330247 00000 n 
+0000330424 00000 n 
+0000330602 00000 n 
+0000330779 00000 n 
+0000330957 00000 n 
+0000331133 00000 n 
+0000331310 00000 n 
+0000331487 00000 n 
+0000331665 00000 n 
+0000331889 00000 n 
+0000336883 00000 n 
+0000337060 00000 n 
+0000337238 00000 n 
+0000337414 00000 n 
+0000337591 00000 n 
+0000337768 00000 n 
+0000337946 00000 n 
+0000338121 00000 n 
+0000338297 00000 n 
+0000338521 00000 n 
+0000343790 00000 n 
+0000343967 00000 n 
+0000344145 00000 n 
+0000344321 00000 n 
+0000344498 00000 n 
+0000344675 00000 n 
+0000344853 00000 n 
+0000345061 00000 n 
+0000350487 00000 n 
+0000350664 00000 n 
+0000350842 00000 n 
+0000351018 00000 n 
+0000351195 00000 n 
+0000351372 00000 n 
+0000351550 00000 n 
+0000351727 00000 n 
+0000351905 00000 n 
+0000352129 00000 n 
+0000357267 00000 n 
+0000357444 00000 n 
+0000357622 00000 n 
+0000357799 00000 n 
+0000357977 00000 n 
+0000358155 00000 n 
+0000358334 00000 n 
+0000358509 00000 n 
+0000358685 00000 n 
+0000358909 00000 n 
+0000364343 00000 n 
+0000364519 00000 n 
+0000364696 00000 n 
+0000364873 00000 n 
+0000365051 00000 n 
+0000365227 00000 n 
+0000365404 00000 n 
+0000365612 00000 n 
+0000370721 00000 n 
+0000370897 00000 n 
+0000371074 00000 n 
+0000371250 00000 n 
+0000371427 00000 n 
+0000371604 00000 n 
+0000371782 00000 n 
+0000371990 00000 n 
+0000377423 00000 n 
+0000377599 00000 n 
+0000377776 00000 n 
+0000377953 00000 n 
+0000378131 00000 n 
+0000378308 00000 n 
+0000378486 00000 n 
+0000378663 00000 n 
+0000378841 00000 n 
+0000379065 00000 n 
+0000384441 00000 n 
+0000384617 00000 n 
+0000384794 00000 n 
+0000384970 00000 n 
+0000385147 00000 n 
+0000385323 00000 n 
+0000385500 00000 n 
+0000385676 00000 n 
+0000385853 00000 n 
+0000386077 00000 n 
+0000391118 00000 n 
+0000391295 00000 n 
+0000391473 00000 n 
+0000391650 00000 n 
+0000391828 00000 n 
+0000392005 00000 n 
+0000392183 00000 n 
+0000392359 00000 n 
+0000392536 00000 n 
+0000392760 00000 n 
+0000397999 00000 n 
+0000398177 00000 n 
+0000398356 00000 n 
+0000398534 00000 n 
+0000398713 00000 n 
+0000398889 00000 n 
+0000399066 00000 n 
+0000399274 00000 n 
+0000404556 00000 n 
+0000404733 00000 n 
+0000404911 00000 n 
+0000405088 00000 n 
+0000405266 00000 n 
+0000405443 00000 n 
+0000405621 00000 n 
+0000405798 00000 n 
+0000405976 00000 n 
+0000406200 00000 n 
+0000411493 00000 n 
+0000411671 00000 n 
+0000411850 00000 n 
+0000412026 00000 n 
+0000412203 00000 n 
+0000412379 00000 n 
+0000412556 00000 n 
+0000412732 00000 n 
+0000412908 00000 n 
+0000413132 00000 n 
+0000418384 00000 n 
+0000418560 00000 n 
+0000418737 00000 n 
+0000418914 00000 n 
+0000419092 00000 n 
+0000419269 00000 n 
+0000419447 00000 n 
+0000419655 00000 n 
+0000425063 00000 n 
+0000425240 00000 n 
+0000425418 00000 n 
+0000425595 00000 n 
+0000425773 00000 n 
+0000425950 00000 n 
+0000426128 00000 n 
+0000426304 00000 n 
+0000426481 00000 n 
+0000426705 00000 n 
+0000432036 00000 n 
+0000432212 00000 n 
+0000432389 00000 n 
+0000432565 00000 n 
+0000432742 00000 n 
+0000432919 00000 n 
+0000433097 00000 n 
+0000433274 00000 n 
+0000433451 00000 n 
+0000433675 00000 n 
+0000438920 00000 n 
+0000439097 00000 n 
+0000439275 00000 n 
+0000439453 00000 n 
+0000439632 00000 n 
+0000439809 00000 n 
+0000439987 00000 n 
+0000440195 00000 n 
+0000444939 00000 n 
+0000445116 00000 n 
+0000445294 00000 n 
+0000445470 00000 n 
+0000445647 00000 n 
+0000445824 00000 n 
+0000446002 00000 n 
+0000446179 00000 n 
+0000446357 00000 n 
+0000446581 00000 n 
+0000451624 00000 n 
+0000451801 00000 n 
+0000451979 00000 n 
+0000452156 00000 n 
+0000452334 00000 n 
+0000452511 00000 n 
+0000452689 00000 n 
+0000452866 00000 n 
+0000453044 00000 n 
+0000453268 00000 n 
+0000458482 00000 n 
+0000458658 00000 n 
+0000458835 00000 n 
+0000459012 00000 n 
+0000459190 00000 n 
+0000459368 00000 n 
+0000459547 00000 n 
+0000459724 00000 n 
+0000459901 00000 n 
+0000460125 00000 n 
+0000465109 00000 n 
+0000465286 00000 n 
+0000465464 00000 n 
+0000465641 00000 n 
+0000465819 00000 n 
+0000466011 00000 n 
 trailer
 << /Size 586 /Root 1 0 R >>
 startxref
-470219
+469266
 %%EOF

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Distribution executives at TD SYNNEX, Pax8 and Ingram Micro Cloud, plus Canalys analyst Jay McBain, agree the money has moved from boxes to services and marketplaces: hardware is down to 16 percent of partner revenue, 80 to 90 percent of 1,400 surveyed partners have or plan services investment, and marketplace growth runs at 86 percent compounded. The street mechanics are billing and quoting automation: ID Sync pushes marketplace mailbox counts into ConnectWise agreements, Digital Bridge connects Autotask, ConnectWise, HubSpot, ServiceNow and QuickBooks Online, and deal registrations become quotes before the partner asks. Expansion pays: a five-day migration grew into full managed services, and a small support deal led to a $5 million-plus, 1,350-user contract. The split: distributors sell white-label delivery, while McBain says buyers now want seven named partners and no single throat to choke.
+Distribution executives at TD SYNNEX, Pax8 and Ingram Micro Cloud, plus Canalys analyst Jay McBain, agree the money has moved from boxes to services and marketplaces: hardware is down to 16 percent of partner revenue, 80 to 90 percent of 1,400 surveyed partners have or plan services investment, and marketplace growth runs at 86 percent compounded. The street mechanics are billing and quoting automation: ID Sync pushes marketplace mailbox counts into ConnectWise agreements, Digital Bridge connects Autotask, ConnectWise, HubSpot, ServiceNow and QuickBooks Online, and deal registrations become quotes before the partner asks. Expansion pays: a five-day migration grew into full managed services, and a small support deal led to a $5 million-plus, 1,350-user contract. The split: distributors sell white-label delivery, while McBain says buyers now want seven named partners and no single throat to choke. [Partner Insight — 3uRf7nlQ_JY @ 00:13:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Hardware Share of Partner Revenue and Profit Mix | 16% of revenue, 13% of profit (84% now software and services) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Channel Partners Events ([SwebwmaZR2I @ 00:02:55]) |
-| Marketplace Compounded Growth Rate | 86% compounded; AWS became a top-10 distributor by end of 2023 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Partner Insight ([3uRf7nlQ_JY @ 00:13:16]) |
-| Growth of Partners Using Distributor Digital Tools | 28% year over year vs. less than 10% in some cases for non-users | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TD SYNNEX ([1Rg0jWCs65Y @ 00:09:51]) |
-| Services Outsourced by a Large UK Services-Led Partner | 60% outsourced to 300+ UK providers; 40% delivered in-house | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TD SYNNEX ([2qmTwyQCa_o @ 00:02:45]) |
+| Hardware Share of Partner Revenue and Profit Mix | 16% of revenue, 13% of profit (84% now software and services) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Channel Partners Events — SwebwmaZR2I @ 00:02:55] |
+| Marketplace Compounded Growth Rate | 86% compounded; AWS became a top-10 distributor by end of 2023 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Partner Insight — 3uRf7nlQ_JY @ 00:13:16] |
+| Growth of Partners Using Distributor Digital Tools | 28% year over year vs. less than 10% in some cases for non-users | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TD SYNNEX — 1Rg0jWCs65Y @ 00:09:51] |
+| Services Outsourced by a Large UK Services-Led Partner | 60% outsourced to 300+ UK providers; 40% delivered in-house | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TD SYNNEX — 2qmTwyQCa_o @ 00:02:45] |
 
 ## Section 1: The Practitioner Consensus
 

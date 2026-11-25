@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Over-the-counter tax liens and deeds are the leftovers: parcels that went to a county tax sale, drew no winning bid, and now sit on a list the treasurer will sell directly, usually for back taxes with no bidding. Ted Thomas, Dustin Hahn, Saen Higgins and the Tax Sale Support hosts agree the edge is asking the county what happens to properties that did not sell, because each state brands the list differently: scavenger, strike off, lands available, forfeited lands, repository. Reported buys run from $36 lots to a $5K Arkansas funeral home, with Florida OTC liens paying the full 18% and Maryland liens paying 20%. The split is over quality: Tax Sale Support calls the garbage label a misperception, while John Lane and Tax Deed Wolf say most leftovers carry major problems or are overpriced.
+Over-the-counter tax liens and deeds are the leftovers: parcels that went to a county tax sale, drew no winning bid, and now sit on a list the treasurer will sell directly, usually for back taxes with no bidding. Ted Thomas, Dustin Hahn, Saen Higgins and the Tax Sale Support hosts agree the edge is asking the county what happens to properties that did not sell, because each state brands the list differently: scavenger, strike off, lands available, forfeited lands, repository. Reported buys run from $36 lots to a $5K Arkansas funeral home, with Florida OTC liens paying the full 18% and Maryland liens paying 20%. The split is over quality: Tax Sale Support calls the garbage label a misperception, while John Lane and Tax Deed Wolf say most leftovers carry major problems or are overpriced. [Tax Deed Wolf — sY8o7KeLptY @ 00:02:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Unsold Share at a Large County Auction | 2,000 properties offered, only 1,500 sold | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ted Thomas ([g0bsPf3Jwo4 @ 00:02:24]) |
-| Owner Redemption Rate on Liens | 95 to 97 percent of owners pay the tax | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ted Thomas ([XLUuBoGUOj8 @ 00:08:01]) |
-| OTC List Hit Rate | 1,000 parcels yields about 100 decent and 5 great | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Support ([5t3VbtPlElc @ 00:39:46]) |
-| Lowest Reported OTC Acquisition Cost | $36 total ($1 offer plus fees) for a half-acre lot | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Support ([5t3VbtPlElc @ 00:06:57]) |
+| Unsold Share at a Large County Auction | 2,000 properties offered, only 1,500 sold | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ted Thomas — g0bsPf3Jwo4 @ 00:02:24] |
+| Owner Redemption Rate on Liens | 95 to 97 percent of owners pay the tax | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ted Thomas — XLUuBoGUOj8 @ 00:08:01] |
+| OTC List Hit Rate | 1,000 parcels yields about 100 decent and 5 great | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Support — 5t3VbtPlElc @ 00:39:46] |
+| Lowest Reported OTC Acquisition Cost | $36 total ($1 offer plus fees) for a half-acre lot | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Support — 5t3VbtPlElc @ 00:06:57] |
 
 ## The Practitioner Consensus
 

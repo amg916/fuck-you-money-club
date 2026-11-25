@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Across these sixteen practitioner accounts, the recurring offer is paid diagnosis before development: interview the people doing the work, map expensive friction, rank feasible improvements, and present a priced roadmap. Antonio sells a $1,500–$3,000 bronze audit; Andrew Dunn describes $5,000–$15,000 engagements and a fourteen-day delivery process. Liam Ottley reports progressing from a free audit that cost $30,000 to a $60,000 engagement. Agreement ends at packaging: Carly Meyers permits audit-only delivery and referrals, while Dunn emphasizes implementation and recurring support. Human interviews compete with Orcus self-service intake; custom infrastructure competes with ready-made tools and non-AI integrations. Clifford Almeida sells visibility assessments around buyer prompts, whereas DataSnipper demonstrates evidence-based Excel procedures. Scheduling, adoption, weak discovery, inconsistent economics, and unreliable inputs remain recurring operational checks.
+Across these sixteen practitioner accounts, the recurring offer is paid diagnosis before development: interview the people doing the work, map expensive friction, rank feasible improvements, and present a priced roadmap. Antonio sells a $1,500–$3,000 bronze audit; Andrew Dunn describes $5,000–$15,000 engagements and a fourteen-day delivery process. Liam Ottley reports progressing from a free audit that cost $30,000 to a $60,000 engagement. Agreement ends at packaging: Carly Meyers permits audit-only delivery and referrals, while Dunn emphasizes implementation and recurring support. Human interviews compete with Orcus self-service intake; custom infrastructure competes with ready-made tools and non-AI integrations. Clifford Almeida sells visibility assessments around buyer prompts, whereas DataSnipper demonstrates evidence-based Excel procedures. Scheduling, adoption, weak discovery, inconsistent economics, and unreliable inputs remain recurring operational checks. [Andrew Dunn | AI Consulting — HPGSE4LXaQA @ 00:02:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Bronze entry-audit price | $1,500–$3,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Belt Course ([YaFtlj9qXQc @ 00:04:30]) |
-| Standard audit delivery cycle | 14 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Andrew Dunn \| AI Consulting ([LSmxwtNHu4k @ 00:00:19]) |
-| First free audit delivery cost | $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Liam Ottley ([noivN2hIXLY @ 00:03:53]) |
-| Existing-client visibility-audit test | 5 personalized emails → 2 paid audits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | My Web Audit ([tT1dV4_aC0M @ 00:00:00]) |
+| Bronze entry-audit price | $1,500–$3,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Belt Course — YaFtlj9qXQc @ 00:04:30] |
+| Standard audit delivery cycle | 14 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Andrew Dunn \| [AI Consulting — LSmxwtNHu4k @ 00:00:19] |
+| First free audit delivery cost | $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Liam Ottley — noivN2hIXLY @ 00:03:53] |
+| Existing-client visibility-audit test | 5 personalized emails → 2 paid audits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [My Web Audit — tT1dV4_aC0M @ 00:00:00] |
 
 ## The Practitioner Consensus
 

@@ -26,13 +26,13 @@
     "low": 92,
     "high": 98
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [ISF Customs Broker — eBt-U9nEjH0 @ 00:00:57].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 25/25. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk.",
-    "profit_margin_potential": "Profit Margin Potential: 24/25. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk.",
-    "team_efficiency": "Team Efficiency: 19/20. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk.",
-    "startup_accessibility": "Startup Accessibility: 14/15. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk.",
-    "automation_potential": "Automation Potential: 13/15. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk."
+    "revenue_potential": "Revenue Potential: 25/25. Retained fee band $110,000–$920,000 USD/yr (gross $110,000–$920,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 32–58% (32–58% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $8,000–$35,000 USD with 1–3 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 88%."
   },
   "economics": {
     "gross_revenue_range": "$110,000–$920,000 USD annually",

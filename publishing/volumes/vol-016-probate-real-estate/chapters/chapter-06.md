@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate specialists working the listing side agree on one core truth: estates in probate produce listing inventory that does not care about rates, and the agent who learns the process wins it. Carolynn Castillo reports counties throwing 20 to 40 leads a week and about 70% of probate leads selling; The Aaron Novello Podcast claims 20% of 2025 California sales were probate. The street mechanics are blunt: control the lead at the courthouse or buy it, skip trace the personal representative, call before you mail, and turn put-offs into permission to send resources. Probate Mastery's backward math needs 480 pipeline people for 24 closings, budgets $61 per resistant PR over 6 to 8 months, and warns three touches fail. Practitioners split on courthouse versus vendor data, mail-heavy versus call-forward models, and signing listing agreements before letters issue.
+Probate specialists working the listing side agree on one core truth: estates in probate produce listing inventory that does not care about rates, and the agent who learns the process wins it. Carolynn Castillo reports counties throwing 20 to 40 leads a week and about 70% of probate leads selling; The Aaron Novello Podcast claims 20% of 2025 California sales were probate. The street mechanics are blunt: control the lead at the courthouse or buy it, skip trace the personal representative, call before you mail, and turn put-offs into permission to send resources. Probate Mastery's backward math needs 480 pipeline people for 24 closings, budgets $61 per resistant PR over 6 to 8 months, and warns three touches fail. Practitioners split on courthouse versus vendor data, mail-heavy versus call-forward models, and signing listing agreements before letters issue. [Carolynn Castillo — ewbkVPWFtKM @ 00:08:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Weekly county probate lead flow | 20 to 40 leads a week per county, about 1 to 2 hours of calling | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Carolynn Castillo ([RR9l10XmnC4 @ 00:16:12]) |
-| Backward pipeline math for 24 closings | 480 pipeline people a year at a 20% or better conversion rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([dzqHqDnAl_E @ 00:01:53]) |
-| Follow-up budget per resistant PR | $61 per resistant PR over 6 to 8 months (about 8 pieces) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([kvSTArlGoMU @ 00:54:45]) |
-| Florida probate filers selling real estate by year | 25% in year 1, 45% cumulative by year 2, about 10% more in each of years 3 and 4 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([7xCfSyqYEys @ 01:25:19]) |
+| Weekly county probate lead flow | 20 to 40 leads a week per county, about 1 to 2 hours of calling | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Carolynn Castillo — RR9l10XmnC4 @ 00:16:12] |
+| Backward pipeline math for 24 closings | 480 pipeline people a year at a 20% or better conversion rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — dzqHqDnAl_E @ 00:01:53] |
+| Follow-up budget per resistant PR | $61 per resistant PR over 6 to 8 months (about 8 pieces) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — kvSTArlGoMU @ 00:54:45] |
+| Florida probate filers selling real estate by year | 25% in year 1, 45% cumulative by year 2, about 10% more in each of years 3 and 4 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — 7xCfSyqYEys @ 01:25:19] |
 
 ## The Practitioner Consensus
 

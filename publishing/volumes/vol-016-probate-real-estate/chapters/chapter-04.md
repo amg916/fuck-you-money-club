@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate operators working Medicaid-encumbered, reverse-mortgaged, and fractured-title houses get a consistent playbook from these practitioners. The consensus: states recover long-term care costs from the estates of recipients 55 and older after death, the paid-off house is the target, and a surviving spouse, a minor or disabled child, a two-year caregiver child, or an undue hardship waiver can stop or delay the claim. Street mechanics include demanding an itemized claim statement before pricing a house, filing hardship waivers inside 30-to-60-day windows, building 24-month caregiver proof files, Lady Bird and transfer on death deeds, and the HECM four-checkpoint screen. Disagreements center on deed strategy: Lady Bird deeds versus irrevocable trusts, DIY deeds versus attorney-drafted ones, and whether title changes even escape recovery in broader-estate states like Virginia.
+Probate operators working Medicaid-encumbered, reverse-mortgaged, and fractured-title houses get a consistent playbook from these practitioners. The consensus: states recover long-term care costs from the estates of recipients 55 and older after death, the paid-off house is the target, and a surviving spouse, a minor or disabled child, a two-year caregiver child, or an undue hardship waiver can stop or delay the claim. Street mechanics include demanding an itemized claim statement before pricing a house, filing hardship waivers inside 30-to-60-day windows, building 24-month caregiver proof files, Lady Bird and transfer on death deeds, and the HECM four-checkpoint screen. Disagreements center on deed strategy: Lady Bird deeds versus irrevocable trusts, DIY deeds versus attorney-drafted ones, and whether title changes even escape recovery in broader-estate states like Virginia. [MarcCormier — t0-A8dVrr1o @ 00:04:01]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Hardship Waiver Response Window | 30 to 60 days after the recovery notice lands | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | นพดล เกิดยิ้ม ([X-vkv-PR3pY @ 00:12:21]) |
-| Long-Term Care Medicaid Home Equity Cap From January 1, 2028 | $1 million with no inflation increases (today $752,000 in Maryland and Virginia, $1.13 million in DC) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MarcCormier ([t0-A8dVrr1o @ 00:05:09]) |
-| Florida Minimum Probate Spend | $3,500 to $4,500 minimum; same assets quoted at $5,000 or $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | National Referral Network ([pryGLjB9I8k @ 00:04:00]) |
-| Heirs Property Partition Buy-In | A 2% share bought for a few hundred dollars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Accidental Executor ([JsLnTFCaOUQ @ 00:01:50]) |
+| Hardship Waiver Response Window | 30 to 60 days after the recovery notice lands | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | นพดล เกิดยิ้ม ([Practitioner — X-vkv-PR3pY @ 00:12:21]) |
+| Long-Term Care Medicaid Home Equity Cap From January 1, 2028 | $1 million with no inflation increases (today $752,000 in Maryland and Virginia, $1.13 million in DC) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MarcCormier — t0-A8dVrr1o @ 00:05:09] |
+| Florida Minimum Probate Spend | $3,500 to $4,500 minimum; same assets quoted at $5,000 or $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [National Referral Network — pryGLjB9I8k @ 00:04:00] |
+| Heirs Property Partition Buy-In | A 2% share bought for a few hundred dollars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Accidental Executor — JsLnTFCaOUQ @ 00:01:50] |
 
 ## The Practitioner Consensus: The Paid-Off House Is the Target, and Paper Decides Who Keeps It
 

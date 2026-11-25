@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree on one law: responsiveness is unforgiving. Bids die at the contracting officer's first gate review on font, page and missing-item non-compliance, well before price matters. The answer is a compliance matrix built before kickoff. It pulls out every shall, must and will, then maps each one to a volume and page, an owner, a status and a Section M evaluation factor. Shannon Lindauer reports 4-10 hours per matrix and an 83% win rate. Promptly cuts the work to four AI prompts at $9.99/month. Point2Pivot drafted a roughly $224K DFO bid in Claude after ChatGPT came back 'very light.' The core mechanics are page budgets weighted by evaluation score, crosswalk headings, seasonal janitorial pricing, and submitting early, because 12:01 for a noon deadline is rejected. Practitioners split on Word versus Excel, on executive summaries, and on how far to trust AI output that invents figures.
+Practitioners agree on one law: responsiveness is unforgiving. Bids die at the contracting officer's first gate review on font, page and missing-item non-compliance, well before price matters. The answer is a compliance matrix built before kickoff. It pulls out every shall, must and will, then maps each one to a volume and page, an owner, a status and a Section M evaluation factor. Shannon Lindauer reports 4-10 hours per matrix and an 83% win rate. Promptly cuts the work to four AI prompts at $9.99/month. Point2Pivot drafted a roughly $224K DFO bid in Claude after ChatGPT came back 'very light.' The core mechanics are page budgets weighted by evaluation score, crosswalk headings, seasonal janitorial pricing, and submitting early, because 12:01 for a noon deadline is rejected. Practitioners split on Word versus Excel, on executive summaries, and on how far to trust AI output that invents figures. [Virtual 24-7 — yH2TsdfzuTM @ 00:02:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Compliance Matrix Build Time | 4-10 hours per matrix | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | THE FEDERAL PROPOSAL EXPERTS ([zeJUuxLmj6s @ 00:12:43]) |
-| Matrix-Driven Win Rate | 83% win rate (rolling 6-month average), 100% compliant submissions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | THE FEDERAL PROPOSAL EXPERTS ([zeJUuxLmj6s @ 00:03:47]) |
-| AI-Drafted DFO Bid Value | About $224K total ($1,850/day x 90 days + $1,925/day x 30 days) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Point2Pivot ([LmEpAxUzd94 @ 00:38:35]) |
-| On-Time Submission Rate | Same-day submission only 10-20% of the time; dates shift 1-3 times | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Presales Talk ([V5HydwGhK8o @ 00:40:18]) |
+| Compliance Matrix Build Time | 4-10 hours per matrix | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [THE FEDERAL PROPOSAL EXPERTS — zeJUuxLmj6s @ 00:12:43] |
+| Matrix-Driven Win Rate | 83% win rate (rolling 6-month average), 100% compliant submissions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [THE FEDERAL PROPOSAL EXPERTS — zeJUuxLmj6s @ 00:03:47] |
+| AI-Drafted DFO Bid Value | About $224K total ($1,850/day x 90 days + $1,925/day x 30 days) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Point2Pivot — LmEpAxUzd94 @ 00:38:35] |
+| On-Time Submission Rate | Same-day submission only 10-20% of the time; dates shift 1-3 times | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Presales Talk — V5HydwGhK8o @ 00:40:18] |
 
 ## Section 1: The Practitioner Consensus
 

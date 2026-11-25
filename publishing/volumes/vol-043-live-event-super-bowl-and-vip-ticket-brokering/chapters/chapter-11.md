@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the concert price war is fought over the gap between polite face value and what the market will bear. More than half of major-event inventory never reaches public sale, brokers historically captured markups averaging 49%, and Live Nation CEO Michael Rapino openly tells artists to price the house better. Artists sign off on dynamic and Official Platinum pricing, which now converts pre-sale seats mid-checkout, turning a $299 floor seat into $799. Fees stack separately: a 27% average primary fee in GAO's sample, 40% to 82% in artist testimony, scaling with ticket price and rebated to venues. The disagreements center on blame and mechanism. Ticketmaster denies algorithmic surge pricing, while promoters and buyers describe millisecond repricing. Brokers also face fee drag on every resale and outright losses when demand collapses, as Beyonce's $35 resale floor showed.
+Practitioners agree the concert price war is fought over the gap between polite face value and what the market will bear. More than half of major-event inventory never reaches public sale, brokers historically captured markups averaging 49%, and Live Nation CEO Michael Rapino openly tells artists to price the house better. Artists sign off on dynamic and Official Platinum pricing, which now converts pre-sale seats mid-checkout, turning a $299 floor seat into $799. Fees stack separately: a 27% average primary fee in GAO's sample, 40% to 82% in artist testimony, scaling with ticket price and rebated to venues. The disagreements center on blame and mechanism. Ticketmaster denies algorithmic surge pricing, while promoters and buyers describe millisecond repricing. Brokers also face fee drag on every resale and outright losses when demand collapses, as Beyonce's $35 resale floor showed. [Follow The Why — cmeE4rZAlVk @ 00:05:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Major-event tickets that never reach the public sale | 54% (16% insider holds + 38% pre-sales) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Follow The Why ([cmeE4rZAlVk @ 00:00:52]) |
-| Platinum share and average price on the 2022 Springsteen tour | About 11% platinum; $262 average ticket; some platinum seats at $5,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Follow The Why ([cmeE4rZAlVk @ 00:05:54]) |
-| Promoter margin on concert revenue | 1% to 5% of all show revenue; artists take 85% to 90% on bigger shows | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Making It Network ([zwZDxD4dEpY @ 00:08:44]) |
-| Ticketmaster fee add-on reported by a touring band | Typically 40% to 50% on top of base price; one show hit 82% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scott Cramer ([kFsH01UthzA @ 00:08:46]) |
+| Major-event tickets that never reach the public sale | 54% (16% insider holds + 38% pre-sales) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Follow The Why — cmeE4rZAlVk @ 00:00:52] |
+| Platinum share and average price on the 2022 Springsteen tour | About 11% platinum; $262 average ticket; some platinum seats at $5,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Follow The Why — cmeE4rZAlVk @ 00:05:54] |
+| Promoter margin on concert revenue | 1% to 5% of all show revenue; artists take 85% to 90% on bigger shows | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Making It Network — zwZDxD4dEpY @ 00:08:44] |
+| Ticketmaster fee add-on reported by a touring band | Typically 40% to 50% on top of base price; one show hit 82% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scott Cramer — kFsH01UthzA @ 00:08:46] |
 
 ## The Practitioner Consensus
 

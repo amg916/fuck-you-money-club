@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Thor Equities, datacenterHawk, CBRE, LandBridge, Foley & Lardner and Zego converge on one rule: power is the site, and acreage follows. Site hunts now start from available megawatts and work backward to land, fiber, water and gas. The street numbers are blunt: 1MW per acre with a 100-acre floor, power run-outs at $20M per mile and fiber at $2M, $30-100k non-refundable utility studies, about $500k to rezone, and $22M posted upfront to lock power on one deal. Powered land trades at 4-5x unpowered, and NoVA ground has hit $3-4M per acre. Developers control dirt through option contracts, from 2-3 year solar options to Stargate's $1 option. The split: LandBridge says go behind-the-meter on cheap Permian gas, while Zego treats grid interconnection privilege itself as the asset.
+Practitioners from Thor Equities, datacenterHawk, CBRE, LandBridge, Foley & Lardner and Zego converge on one rule: power is the site, and acreage follows. Site hunts now start from available megawatts and work backward to land, fiber, water and gas. The street numbers are blunt: 1MW per acre with a 100-acre floor, power run-outs at $20M per mile and fiber at $2M, $30-100k non-refundable utility studies, about $500k to rezone, and $22M posted upfront to lock power on one deal. Powered land trades at 4-5x unpowered, and NoVA ground has hit $3-4M per acre. Developers control dirt through option contracts, from 2-3 year solar options to Stargate's $1 option. The split: LandBridge says go behind-the-meter on cheap Permian gas, while Zego treats grid interconnection privilege itself as the asset. [US Energy Weekly — JwCWz91cMQc @ 00:02:41]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Powered vs Unpowered Land Price Gap | About 4x to 5x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | datacenterHawk ([dTHn2ejpXvM @ 00:18:51]) |
-| AI Data Center Acreage Rule | 1MW per acre, 100-acre minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Franklin Andrew Cruz ([YrpzmGX0-YM @ 00:00:47]) |
-| Power and Fiber Run-Out Cost | $20M per mile (power), $2M per mile (fiber) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Advanta IRA ([3rM3iGzRRUA @ 00:08:27]) |
-| Permian Data Center Ground Lease | About $4,000 per acre plus 5% of net power margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cool Vector ([rab11GilV3g @ 00:08:20]) |
+| Powered vs Unpowered Land Price Gap | About 4x to 5x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [datacenterHawk — dTHn2ejpXvM @ 00:18:51] |
+| AI Data Center Acreage Rule | 1MW per acre, 100-acre minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Franklin Andrew Cruz — YrpzmGX0-YM @ 00:00:47] |
+| Power and Fiber Run-Out Cost | $20M per mile (power), $2M per mile (fiber) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Advanta IRA — 3rM3iGzRRUA @ 00:08:27] |
+| Permian Data Center Ground Lease | About $4,000 per acre plus 5% of net power margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cool Vector — rab11GilV3g @ 00:08:20] |
 
 ## 1. The Practitioner Consensus: Power Is the Site
 

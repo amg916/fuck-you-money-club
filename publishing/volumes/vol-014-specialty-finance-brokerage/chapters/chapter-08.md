@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-SBA lending practitioners agree the agency guarantees, banks lend: a 7(a) lender makes a 90% loan with a 75% federal guarantee, while the 504 stacks a 50% bank first, a 40% CDC debenture second, and 10% down, both tied to 51% owner occupancy. Street mechanics are numeric: 7(a) floats at prime plus up to 2.75%, the 25-year fixed debenture sits near 6.2% to 6.3%, owner-user payments run about $6,000 per million, and Trillant Bank wants 1.25 times coverage off filed tax returns with 10% injection on total project. Only about 150 SBA lenders actively close million-dollar deals. Practitioners split on fit: Bill Ebersole says the 504 almost always wins for real estate, while Beau Eckstein currently steers clients to fixed 7(a) options with three-year prepays, and Ryan Smith claims 7(a) carries no prepayment penalty.
+SBA lending practitioners agree the agency guarantees, banks lend: a 7(a) lender makes a 90% loan with a 75% federal guarantee, while the 504 stacks a 50% bank first, a 40% CDC debenture second, and 10% down, both tied to 51% owner occupancy. Street mechanics are numeric: 7(a) floats at prime plus up to 2.75%, the 25-year fixed debenture sits near 6.2% to 6.3%, owner-user payments run about $6,000 per million, and Trillant Bank wants 1.25 times coverage off filed tax returns with 10% injection on total project. Only about 150 SBA lenders actively close million-dollar deals. Practitioners split on fit: Bill Ebersole says the 504 almost always wins for real estate, while Beau Eckstein currently steers clients to fixed 7(a) options with three-year prepays, and Ryan Smith claims 7(a) carries no prepayment penalty. [Beau Eckstein, Business Ownership Coach — aBEJBn_bUA0 @ 00:01:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| SBA 504 Debenture Rate | About 6.25% fixed for 25 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | My SBA Loan Pro Podcast ([XKIBsDDkBUI @ 00:20:09]) |
-| Acquisition Debt Service Coverage Requirement | At least 1.25x on the most recent tax return and year-to-date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Loan Broker Institute ([8-4I4VOIIqg @ 00:24:44]) |
-| Active Million-Dollar SBA Lenders | About 150 of roughly 1,700 SBA-approved lenders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Loan Broker Institute ([CvS7BttXuu0 @ 00:05:56]) |
-| Owner-User Payment Rule of Thumb | Around $6,000 per month per $1 million borrowed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | My SBA Loan Pro Podcast ([XKIBsDDkBUI @ 00:32:41]) |
+| SBA 504 Debenture Rate | About 6.25% fixed for 25 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [My SBA Loan Pro Podcast — XKIBsDDkBUI @ 00:20:09] |
+| Acquisition Debt Service Coverage Requirement | At least 1.25x on the most recent tax return and year-to-date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Loan Broker Institute — 8-4I4VOIIqg @ 00:24:44] |
+| Active Million-Dollar SBA Lenders | About 150 of roughly 1,700 SBA-approved lenders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Loan Broker Institute — CvS7BttXuu0 @ 00:05:56] |
+| Owner-User Payment Rule of Thumb | Around $6,000 per month per $1 million borrowed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [My SBA Loan Pro Podcast — XKIBsDDkBUI @ 00:32:41] |
 
 ## Section 1: The Practitioner Consensus
 

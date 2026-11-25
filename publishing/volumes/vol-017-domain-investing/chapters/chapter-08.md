@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Sellers working Afternic, Sedo, and Atom converge on one playbook: list once on Afternic to syndicate across a network of 120-plus reseller partners, put a Buy Now price on everything possible, opt into fast transfer, and run a for-sale lander so brokers can work inbound leads. Afternic's sales team reports over 60% of sub-$10,000 sales close within 48 hours, and says a 1,500-name sample climbs from about 2 to 10-13 sales a year once it is priced, fast-transfer enabled, and bannered. Sedo says Buy Now listings sell three times more often than make-offer listings. Commission math splits the field: Afternic drops from 25% to 15% on its nameservers, while Atom charges 7.5% standard. Reza Taheri moved every name to Atom after an Afternic transfer sat pending for 12 days.
+Sellers working Afternic, Sedo, and Atom converge on one playbook: list once on Afternic to syndicate across a network of 120-plus reseller partners, put a Buy Now price on everything possible, opt into fast transfer, and run a for-sale lander so brokers can work inbound leads. Afternic's sales team reports over 60% of sub-$10,000 sales close within 48 hours, and says a 1,500-name sample climbs from about 2 to 10-13 sales a year once it is priced, fast-transfer enabled, and bannered. Sedo says Buy Now listings sell three times more often than make-offer listings. Commission math splits the field: Afternic drops from 25% to 15% on its nameservers, while Atom charges 7.5% standard. Reza Taheri moved every name to Atom after an Afternic transfer sat pending for 12 days. [The How-To Learning Academy — r3zrQNCo_eU @ 00:01:37]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Afternic Commission With Afternic Nameservers | 15% instead of the standard 25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Web Whizz ([UPcwro2bxDg @ 00:04:02]) |
-| Atom Listing Commission Tiers | 7.5% standard vs 15% Plus | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ReviewUP ([Tf5gRH1YWFE @ 00:00:31]) |
-| Priced Sub-$10,000 Sales Closing Fast | Over 60% close within 48 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GoDaddy ([PPJ8y-pwY38 @ 00:07:28]) |
-| Buy Now vs Make Offer Sell-Through | Buy Now listings 3x more likely to sell | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sedo.com, LLC ([XPj2Qjpi55Y @ 00:00:15]) |
+| Afternic Commission With Afternic Nameservers | 15% instead of the standard 25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Web Whizz — UPcwro2bxDg @ 00:04:02] |
+| Atom Listing Commission Tiers | 7.5% standard vs 15% Plus | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ReviewUP — Tf5gRH1YWFE @ 00:00:31] |
+| Priced Sub-$10,000 Sales Closing Fast | Over 60% close within 48 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GoDaddy — PPJ8y-pwY38 @ 00:07:28] |
+| Buy Now vs Make Offer Sell-Through | Buy Now listings 3x more likely to sell | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sedo.com, LLC — XPj2Qjpi55Y @ 00:00:15] |
 
 ## The Practitioner Consensus
 

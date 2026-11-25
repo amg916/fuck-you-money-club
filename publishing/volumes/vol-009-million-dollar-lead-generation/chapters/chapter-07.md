@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from POTOMAC M&A, BW Forsyth, Exit On Your Terms, and a run of bankers converge on one law: competition sets the price, and acquisitions are a tactic that must increase cash flow or cut risk. The working funnel is consistent: roughly 50 buyers contacted, 20-50 NDAs, about 10 IOIs, 5 approved bidders, 3 final bids, and one winner over four to eight months. The process runs on absolute-price IOIs, pooled diligence, buyer-only deadlines, and LOI terms that lock escrow, caps, and baskets before exclusivity kills leverage. Fee mechanics matter as much as rates: broker waterfalls run 10/8/6%, and two identical 2% quotes can differ by EUR 60K. The sharpest split is sourcing. PE operators Ryan Gable and Steve Balaban walk away from banker-shopped deal flow for proprietary, relationship-driven targets, while sell-side bankers build their entire edge on formal auctions.
+Practitioners from POTOMAC M&A, BW Forsyth, Exit On Your Terms, and a run of bankers converge on one law: competition sets the price, and acquisitions are a tactic that must increase cash flow or cut risk. The working funnel is consistent: roughly 50 buyers contacted, 20-50 NDAs, about 10 IOIs, 5 approved bidders, 3 final bids, and one winner over four to eight months. The process runs on absolute-price IOIs, pooled diligence, buyer-only deadlines, and LOI terms that lock escrow, caps, and baskets before exclusivity kills leverage. Fee mechanics matter as much as rates: broker waterfalls run 10/8/6%, and two identical 2% quotes can differ by EUR 60K. The sharpest split is sourcing. PE operators Ryan Gable and Steve Balaban walk away from banker-shopped deal flow for proprietary, relationship-driven targets, while sell-side bankers build their entire edge on formal auctions. [POTOMAC M&A — RLr8PdCZ6U0 @ 00:29:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| NDA-to-IOI Conversion Benchmark | 10 IOIs from 50 NDAs is 'a really good day' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | POTOMAC M&A ([8jBQ3jZnNvY @ 00:39:45]) |
-| Advisor Success-Fee Waterfall | 10% of the first $1M, 8% of the second, 6% of the third | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Exit On Your Terms ([Dx_mEuS7ipk @ 00:05:08]) |
-| Same-Rate Success Fee Gap | EUR 60K (EUR 160K vs EUR 220K at an identical 2%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Saverio Canepa ([kIcxjlHfa74 @ 00:01:46]) |
-| Proprietary-Sourcing PE Annual Return | 18% per year since 2011 (15% target) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | M&A Science ([YxW3Kc2feRY @ 00:26:14]) |
+| NDA-to-IOI Conversion Benchmark | 10 IOIs from 50 NDAs is 'a really good day' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [POTOMAC M&A — 8jBQ3jZnNvY @ 00:39:45] |
+| Advisor Success-Fee Waterfall | 10% of the first $1M, 8% of the second, 6% of the third | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Exit On Your Terms — Dx_mEuS7ipk @ 00:05:08] |
+| Same-Rate Success Fee Gap | EUR 60K (EUR 160K vs EUR 220K at an identical 2%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Saverio Canepa — kIcxjlHfa74 @ 00:01:46] |
+| Proprietary-Sourcing PE Annual Return | 18% per year since 2011 (15% target) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [M&A Science — YxW3Kc2feRY @ 00:26:14] |
 
 ## The Practitioner Consensus
 

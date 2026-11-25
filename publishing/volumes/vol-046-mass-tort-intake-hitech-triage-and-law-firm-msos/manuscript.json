@@ -63,7 +63,8 @@
         "2. Run approved marketing and administrative intake without selling legal recommendations or making merits determinations; match permitted claimant identifiers against authorized internal and Lexis records, minimize SSN exposure, and send possible duplicates or conflicts to the firm's designated reviewer.",
         "3. Submit properly scoped patient requests or authorizations and distinguish patient access from third-party disclosure pathways; apply the relevant fee rules and, for requests governed by § 164.524, track its 30-calendar-day response period and permitted single extension with written notice, while checking shorter applicable state deadlines.",
         "4. Deduplicate and organize received records into source-linked timelines for lawyer review, restrict access and retention, and invoice documented fixed or cost-plus services independently of settlement size, legal fees, or outcome; reconcile service payments against actual delivery costs."
-      ]
+      ],
+      "practitioner_reference": "[Holt Law: For Healthcare Businesses — DNk78wbKy5s @ 00:02:51]"
     },
     {
       "id": "litigation_finance_mass_tort_docket_securitization",
@@ -94,7 +95,8 @@
           "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
           "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders"
         }
-      ]
+      ],
+      "practitioner_reference": "[Nexus Legal Group — 4LdL5Q6T7ds @ 00:01:14]"
     },
     {
       "id": "arizona_abs_mass_tort_cocounsel",
@@ -124,7 +126,8 @@
           "detection_metric": "100% primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
           "fallback": "Ensure licensed ABS attorneys perform substantive legal intake/case-work or pair with an MSO (Management Services Organization) structure in restrictive states, enforce strict primary-document verification before filing, and blend fast-settling single-event injury cases with multi-year institutional dockets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Holt Law: For Healthcare Businesses — DNk78wbKy5s @ 00:02:51]"
     },
     {
       "id": "inbound_rtb_pay_per_call_ping_post_exchange",
@@ -155,7 +158,8 @@
         "2. Screen intent, geography, duplicates and applicable transfer restrictions; obtain required permission before transmitting personal information and send only permitted minimal qualification metadata in bid requests.",
         "3. Run the supported sub-second auction with timeouts and capacity checks, identify the selected recipient and obtain any required recipient-specific permission before transfer, then connect the caller without artificially extending duration.",
         "4. Reconcile buyer acceptance and any 90–120-second billing condition against call records, resolve disputes, suppress invalid sources and settle only genuine, contract-qualified calls."
-      ]
+      ],
+      "practitioner_reference": "[CaptureBilling — GzeUKKWvC0o @ 00:02:11]"
     },
     {
       "id": "social_to_search_ping_post_arbitrage",
@@ -185,7 +189,8 @@
           "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
           "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
         }
-      ]
+      ],
+      "practitioner_reference": "[Blue Sky Legal — n9AQhSIMkNg @ 00:01:24]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -216,7 +221,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Saad Khan | AI Automation — ZkN7hMCBwmQ @ 00:00:34]"
     },
     {
       "id": "cipa_vppa_wiretap_pixel_settlement_arbitrage",
@@ -247,7 +253,8 @@
           "detection_metric": "Counsel rejection rate by coverage and evidence defect",
           "fallback": "Close unsupported matters and offer authorized privacy-remediation audits instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[Mohr Marketing — agO8HeUx95E @ 00:00:40]"
     },
     {
       "id": "paid_to_organic_media_arbitrage",
@@ -277,7 +284,8 @@
           "detection_metric": "Hourly CPC-to-EPC ratio and server-side conversion match rate",
           "fallback": "Enforce automated spend circuit-breakers when spread narrows and rely on first-party newsletter monetization"
         }
-      ]
+      ],
+      "practitioner_reference": "[OfferVault — dlxuHtoqmYw @ 00:09:47]"
     },
     {
       "id": "ad_library_spend_velocity_arbitrage",
@@ -307,7 +315,8 @@
           "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
           "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Legal Lead Sharks Podcast | K'Lee Terrazas — sehjNBEeVbw @ 00:21:42]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -337,7 +346,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Business Box — ET5Xa_RCeM8 @ 00:01:51]"
     },
     {
       "id": "ctv_mfa_programmatic_supply_arbitrage",
@@ -368,7 +378,8 @@
           "detection_metric": "Interactive remote-control heartbeat prompts every 90 minutes and Pixalate CTV seller-trust rating",
           "fallback": "Enforce 'Are you still watching?' remote check-ins, maintain clean app-ads.txt chains on every publisher domain, and diversify across 6+ independent SSPs and direct agency PMP deals"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Leads Warehouse — FlPOncTNHp0 @ 00:02:43]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -399,7 +410,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Cut to the Chase Network — IHvCfh-WJ6E @ 00:18:06]"
     },
     {
       "id": "web2app_quiz_subscription_billing_bypass",
@@ -430,7 +442,8 @@
           "detection_metric": "Store review violations and billing-related complaint rate",
           "fallback": "Use approved in-app billing where required and simplify subscription disclosures and cancellation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Lunch Hour Legal Marketing — 9AejH9lLg90 @ 00:06:00]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -495,7 +508,7 @@
       "subtitle": "Individual claims vs. representative classes, federal multidistrict consolidation, who qualifies, how filing works, and real examples of why payouts differ",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is the injury, while the class action and the MDL are the payout vehicles. Class actions run one case, one representative, uniform damages and automatic opt-out membership, and fit small monetary harms like Brandi's million-person, three-dollar overcharge. Serious injury and death claims go into MDLs, where each plaintiff keeps an individual lawsuit, attorney and verdict after consolidated pretrial work. Searcy puts the JPML trigger at 20 to 50 cases with hundreds or thousands expected, and describes leadership committees self-funding a common fund. Dolman describes 50 to 100 claims pulled into a bellwether pool that feeds a settlement matrix. The live tension: Roberts tells MDL clients they each get their own trial, while Dolman says very few cases are ever tried.",
+      "executive_summary": "Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is the injury, while the class action and the MDL are the payout vehicles. Class actions run one case, one representative, uniform damages and automatic opt-out membership, and fit small monetary harms like Brandi's million-person, three-dollar overcharge. Serious injury and death claims go into MDLs, where each plaintiff keeps an individual lawsuit, attorney and verdict after consolidated pretrial work. Searcy puts the JPML trigger at 20 to 50 cases with hundreds or thousands expected, and describes leadership committees self-funding a common fund. Dolman describes 50 to 100 claims pulled into a bellwether pool that feeds a settlement matrix. The live tension: Roberts tells MDL clients they each get their own trial, while Dolman says very few cases are ever tried. [Randell C. Roberts — ErJCmvkCs0o @ 00:00:41]",
       "key_metrics": [
         {
           "label": "MDL creation threshold",
@@ -503,7 +516,7 @@
           "value": "20 to 50 cases, with some MDLs created on fewer than 20",
           "confidence": "attributed_practitioner_claim",
           "context": "Case count Searcy Law looks for before the Judicial Panel on Multidistrict Litigation grants MDL treatment, paired with an expectation of hundreds or thousands of additional cases; some petitions are denied.",
-          "source": "Searcy Law Video ([yIQ0NYXRsmQ @ 00:01:12])"
+          "source": "[Searcy Law Video — yIQ0NYXRsmQ @ 00:01:12]"
         },
         {
           "label": "Bellwether pool size",
@@ -511,7 +524,7 @@
           "value": "50 to 100 claims, maybe a few more",
           "confidence": "attributed_practitioner_claim",
           "context": "Number of claims Dolman Law Group says gets pulled from a docket of thousands to gather records and pick representative bellwether trial cases.",
-          "source": "Dolman Law Group ([qGQGuFYFCF8 @ 00:00:33])"
+          "source": "[Dolman Law Group — qGQGuFYFCF8 @ 00:00:33]"
         },
         {
           "label": "MDL leadership committee size",
@@ -519,7 +532,7 @@
           "value": "Executive committee of 4-5; steering committee of 2-3 up to 20 in bigger litigations",
           "confidence": "attributed_practitioner_claim",
           "context": "Structure Searcy Law describes under lead or co-lead counsel once the MDL judge appoints plaintiff leadership.",
-          "source": "Searcy Law Video ([yIQ0NYXRsmQ @ 00:03:21])"
+          "source": "[Searcy Law Video — yIQ0NYXRsmQ @ 00:03:21]"
         },
         {
           "label": "Class action small-harm math",
@@ -527,7 +540,7 @@
           "value": "1,000,000 people x $3 overcharge = $3,000,000 netted",
           "confidence": "attributed_practitioner_claim",
           "context": "Brandi Law Firm example of a phone bill overcharge nobody would sue over individually, showing why the class action is the tool for little harms to many people.",
-          "source": "The Brandi Law Firm ([luVb2J9MsQk @ 00:01:26])"
+          "source": "[The Brandi Law Firm — luVb2J9MsQk @ 00:01:26]"
         }
       ],
       "sections": [
@@ -1116,7 +1129,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "8dcf2d1968e75064"
+      "revision": "069794a8efd41792"
     },
     {
       "id": "Q2",
@@ -1130,7 +1143,7 @@
       "subtitle": "MDL stages, the class-action/MDL interplay, defense strategy, mediation, proposed Rule 16.1, amended Rule 702 expert gatekeeping, bellwether trials, eliminating meritless claims, and how plaintiffs are compensated",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Defense, plaintiff, mediator, and bench practitioners agree the MDL is the dominant container for mass harm: LawShelf puts MDLs at 39% of open federal cases, Sullivan & Cromwell says 'closer to 70 percent' of civil cases, and Judge Robreno reports more than 98% of cases never reach trial. Consolidation under §1407 hands one transferee judge discovery, Daubert, and dispositive motions, followed by leadership slates, sworn plaintiff fact sheets, and bellwethers that price the inventory into settlement grids. The street numbers are hard: a testosterone funnel of about 600 cases cut to 8 trials, Vioxx settling for $4.85B with about one-third to fees, and $20–40M in discovery spend. Practitioners split on bellwether selection, Lone Pine orders, remand, and Rule 16.1 coordinating counsel, with defense voices pushing early vetting and plaintiff voices resisting blanket rules.",
+      "executive_summary": "Defense, plaintiff, mediator, and bench practitioners agree the MDL is the dominant container for mass harm: LawShelf puts MDLs at 39% of open federal cases, Sullivan & Cromwell says 'closer to 70 percent' of civil cases, and Judge Robreno reports more than 98% of cases never reach trial. Consolidation under §1407 hands one transferee judge discovery, Daubert, and dispositive motions, followed by leadership slates, sworn plaintiff fact sheets, and bellwethers that price the inventory into settlement grids. The street numbers are hard: a testosterone funnel of about 600 cases cut to 8 trials, Vioxx settling for $4.85B with about one-third to fees, and $20–40M in discovery spend. Practitioners split on bellwether selection, Lone Pine orders, remand, and Rule 16.1 coordinating counsel, with defense voices pushing early vetting and plaintiff voices resisting blanket rules. [Sullivan & Cromwell LLP — X7eQYHQmnm8 @ 00:02:35]",
       "key_metrics": [
         {
           "label": "MDL Share of Open Federal Cases",
@@ -1138,7 +1151,7 @@
           "value": "39%",
           "confidence": "attributed_practitioner_claim",
           "context": "MDL cases as a share of open federal cases, mostly product liability, with more than one in five pending federal cases an MDL mass tort",
-          "source": "LawShelf ([sozfq7mjvKE @ 00:00:25])"
+          "source": "[LawShelf — sozfq7mjvKE @ 00:00:25]"
         },
         {
           "label": "Vioxx Global Settlement and Fee Take",
@@ -1146,7 +1159,7 @@
           "value": "$4.85B, with about one-third going to fees under retainers",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris Seeger citing the Vioxx resolution as proof that MDL transaction costs run high and settlement should be explored early",
-          "source": "The Federalist Society ([vk0M8TfTG9g @ 00:17:07])"
+          "source": "[The Federalist Society — vk0M8TfTG9g @ 00:17:07]"
         },
         {
           "label": "Testosterone Bellwether Selection Funnel",
@@ -1154,7 +1167,7 @@
           "value": "About 600 pool, 100 randomized, 32 in core discovery, 8 tried",
           "confidence": "attributed_practitioner_claim",
           "context": "Bellwether selection funnel with about four depositions per core-discovery case; selected cases could be dismissed only with prejudice",
-          "source": "The Federalist Society ([vk0M8TfTG9g @ 00:35:27])"
+          "source": "[The Federalist Society — vk0M8TfTG9g @ 00:35:27]"
         },
         {
           "label": "Cases That Never Reach Trial",
@@ -1162,7 +1175,7 @@
           "value": "More than 98%",
           "confidence": "attributed_practitioner_claim",
           "context": "Judge Eduardo Robreno on the disappearance of trials, stating 'Trials have disappeared pretty much'",
-          "source": "The Federalist Society ([LVcpWtomEvU @ 00:46:03])"
+          "source": "[The Federalist Society — LVcpWtomEvU @ 00:46:03]"
         }
       ],
       "sections": [
@@ -1781,7 +1794,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "3fc6d59ebe367d0b"
+      "revision": "14d0abcb5be295a0"
     },
     {
       "id": "Q3",
@@ -1795,7 +1808,7 @@
       "subtitle": "How a mass tort is born, why timing beats case strength, Tort Talk power rankings, tier-based case values and ROI, volume-over-verification economics, liability theories, MDL leadership, asbestos fraud lessons, and trial veterans' playbooks",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators converge on one rule: timing beats raw case strength. Joe Fantini maps every tort from triggering event through a 6-9 month emerging phase, 1-2 years of discovery, Daubert and settlement, with entry cost rising like a stock price at each stage. Underwriting runs six gates: legal viability, science (2-3 studies, 100+ subjects), numerosity (25+ cases for the JPML, only 8-10% of viable claimants come forward), defendant, venue and stage. The Jon and Marc power rankings turn that into live windows: hair relaxer 6-9 months, Bard PowerPort almost gone. Buyers quote $5,000 leads against $50K-$250K typical payouts and 2x-10x returns, but Ron Lasorsa and Kate Hoffman report 20%-plus fake claims and zero-good-case dockets, so verification is priced in. The rankings also shift: Fantini projected GLP-1s past 10,000 cases, then doubted they would cross it.",
+      "executive_summary": "Operators converge on one rule: timing beats raw case strength. Joe Fantini maps every tort from triggering event through a 6-9 month emerging phase, 1-2 years of discovery, Daubert and settlement, with entry cost rising like a stock price at each stage. Underwriting runs six gates: legal viability, science (2-3 studies, 100+ subjects), numerosity (25+ cases for the JPML, only 8-10% of viable claimants come forward), defendant, venue and stage. The Jon and Marc power rankings turn that into live windows: hair relaxer 6-9 months, Bard PowerPort almost gone. Buyers quote $5,000 leads against $50K-$250K typical payouts and 2x-10x returns, but Ron Lasorsa and Kate Hoffman report 20%-plus fake claims and zero-good-case dockets, so verification is priced in. The rankings also shift: Fantini projected GLP-1s past 10,000 cases, then doubted they would cross it. [LexHive Podcast (Formerly- The Legal Growth Lab) — jn6XvG1gC9w @ 00:10:00]",
       "key_metrics": [
         {
           "label": "Share of viable claimants who come forward",
@@ -1803,7 +1816,7 @@
           "value": "8-10%",
           "confidence": "attributed_practitioner_claim",
           "context": "Joe Fantini's numerosity math: a 10,000-plus case tort needs roughly 100,000 injured people behind it.",
-          "source": "LexHive Podcast (Formerly- The Legal Growth Lab) ([jn6XvG1gC9w @ 00:21:30])"
+          "source": "LexHive Podcast (Formerly- The Legal Growth Lab) ([Practitioner — jn6XvG1gC9w @ 00:21:30])"
         },
         {
           "label": "Minimum filed cases before the JPML forms an MDL",
@@ -1811,7 +1824,7 @@
           "value": "More than 25 cases",
           "confidence": "attributed_practitioner_claim",
           "context": "Fantini's threshold for what the panel usually needs to see before consolidation.",
-          "source": "LexHive Podcast (Formerly- The Legal Growth Lab) ([jn6XvG1gC9w @ 00:20:19])"
+          "source": "LexHive Podcast (Formerly- The Legal Growth Lab) ([Practitioner — jn6XvG1gC9w @ 00:20:19])"
         },
         {
           "label": "Settlement return on purchased cases",
@@ -1819,7 +1832,7 @@
           "value": "2x-10x the purchase price over the past 5 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Returns reported on the Profit with Law case-investing episode with Smart Reviews founder Kate Hoffman.",
-          "source": "Profit with Law (Moshe Amsel) ([tjuCUb5CKVY @ 00:19:40])"
+          "source": "Profit with Law (Moshe Amsel) ([Practitioner — tjuCUb5CKVY @ 00:19:40])"
         },
         {
           "label": "Fake claims in a 15,000-case mesh docket",
@@ -1827,7 +1840,7 @@
           "value": "Over 20%",
           "confidence": "attributed_practitioner_claim",
           "context": "Ron Lasorsa's own transvaginal mesh docket, sourced from Indian call centers on a $50M loan.",
-          "source": "Moore Injury Funding ([hZFw0Dvtfuk @ 00:10:18])"
+          "source": "[Moore Injury Funding — hZFw0Dvtfuk @ 00:10:18]"
         }
       ],
       "sections": [
@@ -2434,7 +2447,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "bdd5508d74667d94"
+      "revision": "8bb838b374889c4b"
     },
     {
       "id": "Q4",
@@ -2448,7 +2461,7 @@
       "subtitle": "Bard and Covidien hernia mesh verdicts and settlements, the end of sign-and-hold, Bard PowerPort bellwethers, CPAP settlement matrix, NEC baby formula deals, Elmiron, and Depo-Provera bellwethers",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Hernia mesh, PowerPort and NEC operators converge on one screen: a documented complication, a revision or removal surgery, and records naming the exact product. Bard hernia mesh resolved globally at roughly 38,000 cases and $1 billion to $1.5 billion, but administration runs 2 to 3 years, and new Bard intake now faces Lone Pine-style proof-of-use and injury demands that push acquisition toward late-discovery revision claims. Covidien is the live hernia docket, with about 2,500 MDL cases growing roughly 100 a month and an $88 million Patterson bellwether verdict. Bard PowerPort logged a record 400 filings in a month after a $40 million plaintiff verdict. Abbott's NEC inventory deal implied about $80,000 a case, and practitioners split on whether that justifies paid acquisition or only accepting files that arrive on their own.",
+      "executive_summary": "Hernia mesh, PowerPort and NEC operators converge on one screen: a documented complication, a revision or removal surgery, and records naming the exact product. Bard hernia mesh resolved globally at roughly 38,000 cases and $1 billion to $1.5 billion, but administration runs 2 to 3 years, and new Bard intake now faces Lone Pine-style proof-of-use and injury demands that push acquisition toward late-discovery revision claims. Covidien is the live hernia docket, with about 2,500 MDL cases growing roughly 100 a month and an $88 million Patterson bellwether verdict. Bard PowerPort logged a record 400 filings in a month after a $40 million plaintiff verdict. Abbott's NEC inventory deal implied about $80,000 a case, and practitioners split on whether that justifies paid acquisition or only accepting files that arrive on their own. [Mohr Marketing — agO8HeUx95E @ 00:00:40]",
       "key_metrics": [
         {
           "label": "Bard Hernia Mesh Global Settlement Inventory",
@@ -2456,7 +2469,7 @@
           "value": "About 38,000 cases (about 25,000 MDL plus about 13,000 Rhode Island state court); over $1 billion up to $1.5 billion",
           "confidence": "attributed_practitioner_claim",
           "context": "Joe Fantini of Rosen Injury Lawyers on the true global Bard deal covering every filed MDL and Rhode Island case",
-          "source": "Case Works ([oc04hOYvUBA @ 00:01:25])"
+          "source": "[Case Works — oc04hOYvUBA @ 00:01:25]"
         },
         {
           "label": "Implied NEC Per-Case Value in Abbott Inventory Deal",
@@ -2464,7 +2477,7 @@
           "value": "About $80,000 per case (roughly $175 million for about 2,000 cases beyond the $495 million Gill verdict)",
           "confidence": "attributed_practitioner_claim",
           "context": "Fantini's breakdown of the $675 million Abbott NEC inventory settlement involving three law firms",
-          "source": "Jon and Marc ([2lQbSEVsxgE @ 00:03:11])"
+          "source": "[Jon and Marc — 2lQbSEVsxgE @ 00:03:11]"
         },
         {
           "label": "Bard PowerPort Filing Surge",
@@ -2472,7 +2485,7 @@
           "value": "400 new filings in one month, a record and about 10% of inventory, total over 4,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Filing velocity reported after the $40 million plaintiff bellwether verdict, with a third trial underway",
-          "source": "Jon and Marc ([P4L_OgCBmDc @ 00:09:36])"
+          "source": "[Jon and Marc — P4L_OgCBmDc @ 00:09:36]"
         },
         {
           "label": "Covidien Hernia Mesh MDL Size and Filing Pace",
@@ -2480,7 +2493,7 @@
           "value": "Closer to 2,500 cases, on the order of 100 new filings per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Timothy O'Brien of Levin Papantonio on the only major unresolved hernia mesh manufacturer docket",
-          "source": "Cut to the Chase Network ([JlBWnsNpbyc @ 00:11:35])"
+          "source": "[Cut to the Chase Network — JlBWnsNpbyc @ 00:11:35]"
         }
       ],
       "sections": [
@@ -3099,7 +3112,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "c774cc060918b826"
+      "revision": "3976636908f7b71d"
     },
     {
       "id": "Q5",
@@ -3113,7 +3126,7 @@
       "subtitle": "PFAS/AFFF water contamination and individual injury claims, Camp Lejeune, Roundup, paraquat, hair relaxer, Uber, social media addiction and Grok image cases, 95% participation thresholds, and year-end settlement watch",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Broughton Partners, King Law, Napoli Shkolnik and Tort Talk converge on one operating truth: toxic-exposure dockets pay only after defendants can count their liability, so filing deadlines, plaintiff fact sheets and deficiency rounds are the real gatekeepers. The AFFF MDL ballooned to 131,000 filings, was scrubbed toward 80,000 to 90,000, and resolved for about $7.35 billion covering 115,000 to 120,000 claims across six injuries, with Michael Stanisci forecasting first funds around the second half of 2028. Steve Smith pegs the Roundup class average near $70,000 and Depo-Provera at $150,000 to $200,000, and sells a $10,000-a-month Consortium that spreads capital across underwritten torts. Disagreements are sharp: Smith avoids MDLs for state-court premiums while Tort Talk works MDL enrollment mechanics, and Miller & Zois forecasts mid-six-figure AFFF payouts.",
+      "executive_summary": "Practitioners from Broughton Partners, King Law, Napoli Shkolnik and Tort Talk converge on one operating truth: toxic-exposure dockets pay only after defendants can count their liability, so filing deadlines, plaintiff fact sheets and deficiency rounds are the real gatekeepers. The AFFF MDL ballooned to 131,000 filings, was scrubbed toward 80,000 to 90,000, and resolved for about $7.35 billion covering 115,000 to 120,000 claims across six injuries, with Michael Stanisci forecasting first funds around the second half of 2028. Steve Smith pegs the Roundup class average near $70,000 and Depo-Provera at $150,000 to $200,000, and sells a $10,000-a-month Consortium that spreads capital across underwritten torts. Disagreements are sharp: Smith avoids MDLs for state-court premiums while Tort Talk works MDL enrollment mechanics, and Miller & Zois forecasts mid-six-figure AFFF payouts. [Jon and Marc — 08ES8nUZRYk @ 00:01:19]",
       "key_metrics": [
         {
           "label": "AFFF Personal Injury Global Settlement",
@@ -3121,7 +3134,7 @@
           "value": "About $7.35 billion resolving 115,000 to 120,000 personal injury claims",
           "confidence": "attributed_practitioner_claim",
           "context": "Joe Fantini reported the AFFF deal covers the top six injuries: kidney and testicular cancer at the top tier, plus liver cancer, thyroid cancer, ulcerative colitis and thyroid disease.",
-          "source": "Jon and Marc ([08ES8nUZRYk @ 00:00:39])"
+          "source": "[Jon and Marc — 08ES8nUZRYk @ 00:00:39]"
         },
         {
           "label": "AFFF Docket Inflation and Scrub",
@@ -3129,7 +3142,7 @@
           "value": "131,000 filed vs. 60,000-70,000 expected; roughly 80,000-90,000 still qualified",
           "confidence": "attributed_practitioner_claim",
           "context": "Steve Smith reported the filing deadline drew 131,000 cases, the judge postponed the first trial, and the docket was cleaned of dual-rep and qualification problems.",
-          "source": "Cut to the Chase Network ([-H3O5pPP-XA @ 00:07:28])"
+          "source": "[Cut to the Chase Network — -H3O5pPP-XA @ 00:07:28]"
         },
         {
           "label": "Roundup Class Average Case Value",
@@ -3137,7 +3150,7 @@
           "value": "About $70,000 average; about $40,000 residential; 10 tiers from $165,000 to $10,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Steve Smith's census data on cases inside the proposed Roundup class, with Bayer paying over 5 years plus a 16-year latency window.",
-          "source": "Cut to the Chase Network ([IHvCfh-WJ6E @ 00:01:34])"
+          "source": "[Cut to the Chase Network — IHvCfh-WJ6E @ 00:01:34]"
         },
         {
           "label": "Settlement-to-Funds Lag",
@@ -3145,7 +3158,7 @@
           "value": "At least 1.5 years; AFFF funds expected second half of 2028 on a rolling basis",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Stanisci's rule of thumb for mass tort payments, citing estates, prior bankruptcies, special master approval and tranche-based payouts like Bard hernia mesh.",
-          "source": "Michael Stanisci ([_qBek9AFPiI @ 00:00:17])"
+          "source": "[Michael Stanisci — _qBek9AFPiI @ 00:00:17]"
         }
       ],
       "sections": [
@@ -3748,7 +3761,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "0063531925588779"
+      "revision": "5f72f42c28f26fbb"
     },
     {
       "id": "Q6",
@@ -3762,7 +3775,7 @@
       "subtitle": "Optimal moments to seek clients, CPSC research, AI-driven lead scoring, affiliate and SMS campaigns, Google Ads agency pitfalls, cost-per-acquisition breakdowns, vendor feedback loops, barratry risks, and building settlement-ready inventory",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Mass-tort operators agree that the signed retainer is the wrong finish line. The number that matters is cost per retained, settlement-ready case, and timing, audience size, filter alignment and the call center set it more than raw lead price does. Blue Sky Legal reports signed cases ranging from $300 early to six grand or more on crowded torts like Camp Lejeune. Devin Downey warns that a fully vetted $3,000 case is not the reality and that attrition runs 20-40%. John Casto works 3-4% raw-lead-to-retainer conversion against payouts swinging from $1,000 to $2,500, and JP Diaz runs SMS at $3-4 EPC. The disagreements are about three things: broad funnels versus narrow inverted funnels, buying vendor leads versus owning the ad account, and how strict brand and diagnosis criteria should be before signing.",
+      "executive_summary": "Mass-tort operators agree that the signed retainer is the wrong finish line. The number that matters is cost per retained, settlement-ready case, and timing, audience size, filter alignment and the call center set it more than raw lead price does. Blue Sky Legal reports signed cases ranging from $300 early to six grand or more on crowded torts like Camp Lejeune. Devin Downey warns that a fully vetted $3,000 case is not the reality and that attrition runs 20-40%. John Casto works 3-4% raw-lead-to-retainer conversion against payouts swinging from $1,000 to $2,500, and JP Diaz runs SMS at $3-4 EPC. The disagreements are about three things: broad funnels versus narrow inverted funnels, buying vendor leads versus owning the ad account, and how strict brand and diagnosis criteria should be before signing. [Blue Sky Legal — n9AQhSIMkNg @ 00:01:24]",
       "key_metrics": [
         {
           "label": "Signed Mass-Tort Case CPA Spread",
@@ -3770,7 +3783,7 @@
           "value": "$300 to six grand or more for the same signed case",
           "confidence": "attributed_practitioner_claim",
           "context": "Serena of Blue Sky Legal reports that some firms get signed mass tort cases for $300 while others pay six grand or more, depending on audience size, timing, filters and competition.",
-          "source": "Blue Sky Legal ([n9AQhSIMkNg @ 00:00:00])"
+          "source": "[Blue Sky Legal — n9AQhSIMkNg @ 00:00:00]"
         },
         {
           "label": "Normal Mass-Tort Client Attrition Range",
@@ -3778,7 +3791,7 @@
           "value": "20-40% normal; about 30% from 2020 to 2024",
           "confidence": "attributed_practitioner_claim",
           "context": "Devin Downey measured about 30% attrition from 2020 to 2024 and treats 20-40% as normal. One source fell out at twice the rate of another, so cost per retained case is the true measure.",
-          "source": "Case Works ([My_I0OLHPXc @ 00:03:23])"
+          "source": "[Case Works — My_I0OLHPXc @ 00:03:23]"
         },
         {
           "label": "Raw Lead To Retainer Conversion",
@@ -3786,7 +3799,7 @@
           "value": "3-4% typical; 16% on one niche tort",
           "confidence": "attributed_practitioner_claim",
           "context": "John Casto reports typical raw-lead-to-retainer conversion of 3-4%. Adding a DQ filter doubled CPL with no conversion lift, and one niche tort converted at 16% with payouts of a couple thousand dollars.",
-          "source": "Advanced Affiliate ([Tt2FvNxVuCs @ 00:14:53])"
+          "source": "[Advanced Affiliate — Tt2FvNxVuCs @ 00:14:53]"
         },
         {
           "label": "Mass-Tort SMS Earnings Per Click",
@@ -3794,7 +3807,7 @@
           "value": "$3-4 EPC",
           "confidence": "attributed_practitioner_claim",
           "context": "JP Diaz says $3-4 EPC is what to expect on SMS. Textria carries roughly 30 mass-tort clients, each sending 3-4M texts per day.",
-          "source": "OfferVault ([dlxuHtoqmYw @ 00:10:18])"
+          "source": "[OfferVault — dlxuHtoqmYw @ 00:10:18]"
         }
       ],
       "sections": [
@@ -4397,7 +4410,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "f263e55a614d8ba4"
+      "revision": "2a0282761875e750"
     },
     {
       "id": "Q7",
@@ -4411,7 +4424,7 @@
       "subtitle": "Intake scripts and call patching, AI voice agents and Intake EQ, Litify questionnaires and qualification, converting mass-tort leads, the client journey, MDL communication expectations, and shared-cost explanations",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Mass tort intake operators agree the money leaks at the phone, not the ad. Saad Khan says missing a 60-second callback cuts conversion by over 70%. Alert Communications wants outbound contact within 1 to 3 minutes and reports a 5x drop inside 5 minutes for injured callers. K'Lee Terrazas cites a Google report showing 28% of Google Business Profile calls missed on the first attempt. Alert's floor converts 70% of leads into qualified leads and says broken intake converts only 20% to 40%. The mechanics include 3-ring overflow ladders, redials at varied times that lift contact to 75% to 80%, tort-specific questionnaires that grew from 4 to 50 questions, and retainers e-signed while the caller is still on the line. Practitioners split on AI agents at $1 per minute versus 24/7 human answering. They also split on Harvard's one-hour response window, which Alert calls too long.",
+      "executive_summary": "Mass tort intake operators agree the money leaks at the phone, not the ad. Saad Khan says missing a 60-second callback cuts conversion by over 70%. Alert Communications wants outbound contact within 1 to 3 minutes and reports a 5x drop inside 5 minutes for injured callers. K'Lee Terrazas cites a Google report showing 28% of Google Business Profile calls missed on the first attempt. Alert's floor converts 70% of leads into qualified leads and says broken intake converts only 20% to 40%. The mechanics include 3-ring overflow ladders, redials at varied times that lift contact to 75% to 80%, tort-specific questionnaires that grew from 4 to 50 questions, and retainers e-signed while the caller is still on the line. Practitioners split on AI agents at $1 per minute versus 24/7 human answering. They also split on Harvard's one-hour response window, which Alert calls too long. [Alert Communications — PJEVefyQCxA @ 00:38:52]",
       "key_metrics": [
         {
           "label": "Qualified Lead Conversion Rate",
@@ -4419,7 +4432,7 @@
           "value": "140 of 200 qualified out of 600 leads = 70%, can reach 80-85%",
           "confidence": "attributed_practitioner_claim",
           "context": "Alert Communications conversion benchmark from its 425-staff, 55,000 sq ft mass tort intake operation, which adjusts staffing every 15 minutes.",
-          "source": "Alert Communications ([PJEVefyQCxA @ 00:14:18])"
+          "source": "[Alert Communications — PJEVefyQCxA @ 00:14:18]"
         },
         {
           "label": "Injured-Caller Speed Decay",
@@ -4427,7 +4440,7 @@
           "value": "5x drop within 5 minutes",
           "confidence": "attributed_practitioner_claim",
           "context": "Contact-rate decay for injured callers, cited alongside InsideSales/MIT data showing 12,700 reached in the first hour versus 1,190 later.",
-          "source": "Alert Communications ([PJEVefyQCxA @ 00:23:15])"
+          "source": "[Alert Communications — PJEVefyQCxA @ 00:23:15]"
         },
         {
           "label": "AI Intake Agent Per-Minute Price",
@@ -4435,7 +4448,7 @@
           "value": "$1/minute at 1,000 minutes or less vs. $2-$5/minute for call centers",
           "confidence": "attributed_practitioner_claim",
           "context": "Price of the AI voice agent compared with traditional legal call centers, which the speaker calls subpar service after 3 years in the industry.",
-          "source": "Legal Lead Sharks Podcast | K'Lee Terrazas ([e67Bx9d5FBc @ 00:00:46])"
+          "source": "Legal Lead Sharks Podcast | [K'Lee Terrazas — e67Bx9d5FBc @ 00:00:46]"
         },
         {
           "label": "Lost-Client Reconnection Rate",
@@ -4443,7 +4456,7 @@
           "value": "20-30% connection rate",
           "confidence": "attributed_practitioner_claim",
           "context": "Rate at which Aylstock Witkin Kreis & Overholtz reconnected with signed mass tort clients after every other channel had failed; thousands were brought back and paid through settlements.",
-          "source": "Kayse AI ([kjUaKK45Ahg @ 00:01:00])"
+          "source": "[Kayse AI — kjUaKK45Ahg @ 00:01:00]"
         }
       ],
       "sections": [
@@ -4745,12 +4758,12 @@
       "pull_quote": "\"That first consultation with a prospective client is a sales call.\" — Answering Legal, Inc. (2az9KaozXKQ @ 00:16:30).",
       "diagram_id": "diag-01-mass-tort-to-mdl-path",
       "action_checklist": [
-        "Fire an instant text to every web lead, then call and email; a lead at 8 pm called the next day means conversions just die (Alert Communications, PJEVefyQCxA @ 00:11:27).",
-        "Close on the live call by texting the retainer for e-sign, then email it, and mail packets only for older claimants such as hernia mesh (Alert Communications, PJEVefyQCxA @ 00:37:21).",
-        "Track every mailed packet, which adds about 15% to conversion (Alert Communications, PJEVefyQCxA @ 00:41:10).",
-        "Set a follow-up SLA of pre-suit paralegal contact within 24 hours and pre-suit attorney contact within 48 hours (Legal Lead Sharks Podcast | K'Lee Terrazas, lW3uPdauQrA @ 00:22:47).",
-        "Build one branching questionnaire per case type with CQC rules that auto-turn-down non-qualifying cases and auto-map answers to fields (Litify, 5eCAkl3wUBg @ 00:39:38).",
-        "Push every lead to CRM, send daily reports, and compare vendors separately on ratios such as 12:1 versus 6:1 (Alert Communications, PJEVefyQCxA @ 00:48:26)."
+        "Fire an instant text to every web lead, then call and email; a lead at 8 pm called the next day means conversions just die (Alert Communications, PJEVefyQCxA @ 00:11:27). [Alert Communications — PJEVefyQCxA @ 00:38:52]",
+        "Close on the live call by texting the retainer for e-sign, then email it, and mail packets only for older claimants such as hernia mesh (Alert Communications, PJEVefyQCxA @ 00:37:21). [Alert Communications — PJEVefyQCxA @ 00:38:52]",
+        "Track every mailed packet, which adds about 15% to conversion (Alert Communications, PJEVefyQCxA @ 00:41:10). [Alert Communications — PJEVefyQCxA @ 00:38:52]",
+        "Set a follow-up SLA of pre-suit paralegal contact within 24 hours and pre-suit attorney contact within 48 hours (Legal Lead Sharks Podcast | K'Lee Terrazas, lW3uPdauQrA @ 00:22:47). [Legal Lead Sharks Podcast | K'Lee Terrazas — lW3uPdauQrA @ 00:22:05]",
+        "Build one branching questionnaire per case type with CQC rules that auto-turn-down non-qualifying cases and auto-map answers to fields (Litify, 5eCAkl3wUBg @ 00:39:38). [Litify — 5eCAkl3wUBg @ 00:46:15]",
+        "Push every lead to CRM, send daily reports, and compare vendors separately on ratios such as 12:1 versus 6:1 (Alert Communications, PJEVefyQCxA @ 00:48:26). [Lieff Cabraser — FDvupUZzCbU @ 00:01:18]"
       ],
       "statutory_citations": [
         {
@@ -5032,7 +5045,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "d745ed9a7d15b957"
+      "revision": "c662a8af9f360ffd"
     },
     {
       "id": "Q8",
@@ -5046,7 +5059,7 @@
       "subtitle": "Filevine projects, medical tracking and AI tools, Zapier and Workato workflows, paralegal tips, Litify basics, Harvey vs. Filevine, CaseCube/LawAccounting billing, and why small firms adopt Filevine, MyCase and Smokeball",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators running mass-tort and PI volume on Filevine, Litify and Case Cube converge on one rule: the case-management platform must be the single system of record, with intake, medicals, liens, trust and settlement inside one controlled stack. LawAccounting shows a $2M IOLTA wire auto-allocated by demand into 12 receipts, a check run producing 48 checks, and fee codes that block progress unless they total 100%. Vineskills engineers price Zapier at about $30/month for 750 tasks versus roughly $3,300/month near 1M tasks at mass-tort volume, and warn that on-save triggers, loops and bulk live-environment writes burn tasks or spawn ten thousand items. Disagreement centers on walled-garden client portals, how far to trust AI chronologies, and whether native automation, Workato or Zapier comes first.",
+      "executive_summary": "Operators running mass-tort and PI volume on Filevine, Litify and Case Cube converge on one rule: the case-management platform must be the single system of record, with intake, medicals, liens, trust and settlement inside one controlled stack. LawAccounting shows a $2M IOLTA wire auto-allocated by demand into 12 receipts, a check run producing 48 checks, and fee codes that block progress unless they total 100%. Vineskills engineers price Zapier at about $30/month for 750 tasks versus roughly $3,300/month near 1M tasks at mass-tort volume, and warn that on-save triggers, loops and bulk live-environment writes burn tasks or spawn ten thousand items. Disagreement centers on walled-garden client portals, how far to trust AI chronologies, and whether native automation, Workato or Zapier comes first. [LawAccounting — dqv7XkRgaQQ @ 00:08:47]",
       "key_metrics": [
         {
           "label": "Zapier Professional Plan Cost and Capacity",
@@ -5054,7 +5067,7 @@
           "value": "About $30/month (monthly billing) for 750 tasks, roughly 250 cases/month at 2-3 tasks per case",
           "confidence": "attributed_practitioner_claim",
           "context": "Vineskills Zapier engineer David's pricing for running the free Filevine connector on a paid Zapier plan",
-          "source": "Vineskills ([oNoHY7832hw @ 00:31:13])"
+          "source": "[Vineskills — oNoHY7832hw @ 00:31:13]"
         },
         {
           "label": "Mass-Tort Automation Task Volume",
@@ -5062,7 +5075,7 @@
           "value": "About 1M tasks or more, costing about $3,300/month",
           "confidence": "attributed_practitioner_claim",
           "context": "High-volume mass-tort clients David has worked with, where loops get expensive and code blocks cut task use",
-          "source": "Vineskills ([oNoHY7832hw @ 00:31:30])"
+          "source": "[Vineskills — oNoHY7832hw @ 00:31:30]"
         },
         {
           "label": "Bulk Settlement Check Run Output",
@@ -5070,7 +5083,7 @@
           "value": "48 checks from a $393,000 spread with cap-override %",
           "confidence": "attributed_practitioner_claim",
           "context": "LawAccounting's mass-tort settlement check run demo, followed by pre-bill review and approve-and-post-to-trust",
-          "source": "LawAccounting ([dqv7XkRgaQQ @ 00:11:11])"
+          "source": "[LawAccounting — dqv7XkRgaQQ @ 00:11:11]"
         },
         {
           "label": "AI Fields Medical Record Processing Time",
@@ -5078,7 +5091,7 @@
           "value": "About 5-10 minutes for a couple hundred pages",
           "confidence": "attributed_practitioner_claim",
           "context": "Jay Stephanie's firm running Filevine AI Fields on medical records ordered in 3-month batches",
-          "source": "Levinson and Stefani Injury Lawyers ([TrEm-Mk2jeQ @ 00:19:47])"
+          "source": "[Levinson and Stefani Injury Lawyers — TrEm-Mk2jeQ @ 00:19:47]"
         }
       ],
       "sections": [
@@ -5681,7 +5694,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "f2ef3301bde47a06"
+      "revision": "a85ff2df7dc7ce39"
     },
     {
       "id": "Q9",
@@ -5695,7 +5708,7 @@
       "subtitle": "HITECH Act and HIPAA changes, low-cost electronic record requests, retrieval challenges, AI chart review with Supio and Pattern Data, QSF operations, lien resolution, and the processes that delay payouts",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Records lawyers, retrieval vendors, AI founders and settlement administrators converge on one thesis: mass tort is a volume game won by whoever controls medical records and structured data. The New York Injury & Malpractice Law Firm demands digital copies under HITECH, citing a $6.50 federal cap against $0.75-per-page paper billing, and targets 24-hour turnaround through records custodians. Pattern Data's Matt Francis reports 7 to 10x review throughput from litigation-specific AI lenses, while Tor Herman Law runs Supio across a 43,000-page NICU chart and 86 depositions. Archer's Gary Goldberg reports 90% of funds cleared in 10 to 14 months, with VA liens as the long poles, and LitPros claims 99% average lien reductions. The fault lines: who may sign a HITECH request, how far to trust OCR and AI, and whether open AI tools leak client health data.",
+      "executive_summary": "Records lawyers, retrieval vendors, AI founders and settlement administrators converge on one thesis: mass tort is a volume game won by whoever controls medical records and structured data. The New York Injury & Malpractice Law Firm demands digital copies under HITECH, citing a $6.50 federal cap against $0.75-per-page paper billing, and targets 24-hour turnaround through records custodians. Pattern Data's Matt Francis reports 7 to 10x review throughput from litigation-specific AI lenses, while Tor Herman Law runs Supio across a 43,000-page NICU chart and 86 depositions. Archer's Gary Goldberg reports 90% of funds cleared in 10 to 14 months, with VA liens as the long poles, and LitPros claims 99% average lien reductions. The fault lines: who may sign a HITECH request, how far to trust OCR and AI, and whether open AI tools leak client health data. [Jon and Marc — 8CBO3CgHLvA @ 00:22:02]",
       "key_metrics": [
         {
           "label": "HITECH Digital Copy Fee Cap",
@@ -5703,7 +5716,7 @@
           "value": "$6.50 regardless of page volume",
           "confidence": "attributed_practitioner_claim",
           "context": "Maximum federal fee for digital medical record copies, set against New York paper copies at up to $0.75 per page that turn a 3,000 to 5,000 page file into thousands of dollars",
-          "source": "The New York Injury & Malpractice Law Firm, P.C. ([uJITvDxd4jA @ 00:00:39])"
+          "source": "[The New York Injury & Malpractice Law Firm, P.C. — uJITvDxd4jA @ 00:00:39]"
         },
         {
           "label": "AI Case Review Throughput",
@@ -5711,7 +5724,7 @@
           "value": "7 to 10x better throughput",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Francis on throughput Pattern Data reliably sees when its litigation lens reviews mass tort cases versus labor-only review",
-          "source": "The LegalTech Fund ([_HuCGlH6Wyw @ 00:13:03])"
+          "source": "[The LegalTech Fund — _HuCGlH6Wyw @ 00:13:03]"
         },
         {
           "label": "Settlement Fund Clearance Window",
@@ -5719,7 +5732,7 @@
           "value": "90% of funds within 10 to 14 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Gary Goldberg of Archer on how fast mass tort settlement funds are generally cleared and distributed, with VA liens as the long poles",
-          "source": "Jon and Marc ([8CBO3CgHLvA @ 00:22:02])"
+          "source": "[Jon and Marc — 8CBO3CgHLvA @ 00:22:02]"
         },
         {
           "label": "Commingled Patient Records Rate",
@@ -5727,7 +5740,7 @@
           "value": "At least 2% of every project file",
           "confidence": "attributed_practitioner_claim",
           "context": "Jeannie Hennem of ChartFast on files that contain commingled patients from scanning errors, fixed with NPIs plus OCR and actionable feedback to hospitals",
-          "source": "CERIS Health ([Coka2u38__k @ 00:25:57])"
+          "source": "[CERIS Health — Coka2u38__k @ 00:25:57]"
         }
       ],
       "sections": [
@@ -6332,7 +6345,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "4818fc7cb99bae60"
+      "revision": "58d9e00cd49d6fd0"
     },
     {
       "id": "Q10",
@@ -6346,7 +6359,7 @@
       "subtitle": "How funding works, when litigation finance met mass torts, underwriting criteria, plaintiff vs. defendant funding, benefits to law firms, class-action funding, funder risk and returns, and mass-tort funding hot topics",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Mass-tort practitioners agree that funding has shifted from single-case bets to loan-like portfolio facilities lent to law firms, mostly to buy advertising and work up thousands of claims, with the funder paid from the lawyers' 20 to 40 percent fee rather than the plaintiff's share. Ted Farrell prices the workup at about $3,000 per case, or roughly $30 million for 10,000 clients; Bloomberg puts portfolio pricing around a 20 percent interest rate, and Rocade writes $10 million to $50 million facilities with a $10 million minimum. Funders say they take no control, select only 5 to 10 percent of deals, and underwrite by injury subtype because \"Data is everything.\" Disagreement runs through the mechanics: Bloomberg's sources call mass-tort deals win-or-lose repayment loans, while commercial funders sell non-recourse ratchets of 2x to 3x and a 10x value-to-commitment rule.",
+      "executive_summary": "Mass-tort practitioners agree that funding has shifted from single-case bets to loan-like portfolio facilities lent to law firms, mostly to buy advertising and work up thousands of claims, with the funder paid from the lawyers' 20 to 40 percent fee rather than the plaintiff's share. Ted Farrell prices the workup at about $3,000 per case, or roughly $30 million for 10,000 clients; Bloomberg puts portfolio pricing around a 20 percent interest rate, and Rocade writes $10 million to $50 million facilities with a $10 million minimum. Funders say they take no control, select only 5 to 10 percent of deals, and underwrite by injury subtype because \"Data is everything.\" Disagreement runs through the mechanics: Bloomberg's sources call mass-tort deals win-or-lose repayment loans, while commercial funders sell non-recourse ratchets of 2x to 3x and a 10x value-to-commitment rule. [ResTech Solutions — fTOe5KR6QSE @ 00:04:31]",
       "key_metrics": [
         {
           "label": "Mass-Tort Portfolio Funding Rate",
@@ -6354,7 +6367,7 @@
           "value": "Around a 20% interest rate",
           "confidence": "attributed_practitioner_claim",
           "context": "Typical return on loan-like portfolio funding spread across thousands of mass-tort cases, paid from the lawyers' slice rather than the plaintiff's.",
-          "source": "Bloomberg Law ([D9nqJXMXzRI @ 00:06:01])"
+          "source": "[Bloomberg Law — D9nqJXMXzRI @ 00:06:01]"
         },
         {
           "label": "Docket Workup Capital Requirement",
@@ -6362,7 +6375,7 @@
           "value": "$3,000 per case x 10,000 clients = about $30M",
           "confidence": "attributed_practitioner_claim",
           "context": "Ted Farrell's per-case workup math covering filing fees of $400-500, medical records orders, and nurse review across a large mass-tort docket.",
-          "source": "Slarskey LLC ([gdDT2WSKYs0 @ 00:10:38])"
+          "source": "[Slarskey LLC — gdDT2WSKYs0 @ 00:10:38]"
         },
         {
           "label": "Funder Deal Selection Rate",
@@ -6370,7 +6383,7 @@
           "value": "5-10% of deals selected",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of submitted deals that survive underwriting on merits, claim holder, and counsel, with funders offering about 10% of expected recovery.",
-          "source": "TownCenter Partners Litigation Finance ([5XWpCPDxugc @ 00:02:00])"
+          "source": "[TownCenter Partners Litigation Finance — 5XWpCPDxugc @ 00:02:00]"
         },
         {
           "label": "Rocade Law-Firm Facility Size",
@@ -6378,7 +6391,7 @@
           "value": "$10-50M typical; $10M minimum; some deals above $100M",
           "confidence": "attributed_practitioner_claim",
           "context": "Adam Rosen's description of Rocade's bank-like law-firm debt product under a \"low volume, high quality\" posture.",
-          "source": "The Heart of Law Podcast ([Zz1HlCrfQPY @ 00:07:26])"
+          "source": "[The Heart of Law Podcast — Zz1HlCrfQPY @ 00:07:26]"
         }
       ],
       "sections": [
@@ -6997,7 +7010,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "157f367ecfea4679"
+      "revision": "d91420d4772581bd"
     },
     {
       "id": "Q11",
@@ -7011,7 +7024,7 @@
       "subtitle": "Litigation as an asset class, funding market process, portfolio and law-firm financing, investor perspectives, ethics of non-lawyer capital, PE consolidation, and MSOs for contingency-fee firms",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Holland & Knight's Trisha Rich and Josh Port, Lucian Pera, Tim Mackey and the Esquire Bank panel converge on one blueprint. Spin non-lawyer staff, equipment, IP and founder likeness into a Delaware LLC MSO. Lease it back for a fixed monthly or cost-plus fee, with 10-15% markups, validated by a third-party fairness opinion. Keep lawyers, engagement letters, trust accounts, hiring, case selection and settlement inside the firm. Accounting trades near 15x EBITDA versus 4-8x for law firms, and Joe Prencipe pitches buying in at 5x to roll up PI firms running 35% margins. On the funding side, Burford funds 6-8% of reviewed cases at mid-20s IRRs, and 39 funders committed $2.8B in 2025. Disagreements center on mass-tort cash-flow unpredictability, the timing of Am Law deals, securitization, and whether portfolio deals are truly diversified.",
+      "executive_summary": "Holland & Knight's Trisha Rich and Josh Port, Lucian Pera, Tim Mackey and the Esquire Bank panel converge on one blueprint. Spin non-lawyer staff, equipment, IP and founder likeness into a Delaware LLC MSO. Lease it back for a fixed monthly or cost-plus fee, with 10-15% markups, validated by a third-party fairness opinion. Keep lawyers, engagement letters, trust accounts, hiring, case selection and settlement inside the firm. Accounting trades near 15x EBITDA versus 4-8x for law firms, and Joe Prencipe pitches buying in at 5x to roll up PI firms running 35% margins. On the funding side, Burford funds 6-8% of reviewed cases at mid-20s IRRs, and 39 funders committed $2.8B in 2025. Disagreements center on mass-tort cash-flow unpredictability, the timing of Am Law deals, securitization, and whether portfolio deals are truly diversified. [Jon and Marc — U2xFBBUm_IU @ 00:08:35]",
       "key_metrics": [
         {
           "label": "Typical MSO cost-plus markup",
@@ -7019,7 +7032,7 @@
           "value": "10-15%",
           "confidence": "attributed_practitioner_claim",
           "context": "Holland & Knight team describing cost-plus markups on MSO services fees, which must be fixed monthly or cost-plus and never a percentage of profits or revenue",
-          "source": "Confido Legal ([5TjsKzLtyc4 @ 00:25:36])"
+          "source": "[Confido Legal — 5TjsKzLtyc4 @ 00:25:36]"
         },
         {
           "label": "Law firm vs accounting EBITDA multiples",
@@ -7027,7 +7040,7 @@
           "value": "Law firms 4-8x EBITDA vs accounting about 15x 'table stakes'",
           "confidence": "attributed_practitioner_claim",
           "context": "Valuation multiples for accounting firm MSO deals compared with what law firms currently trade at",
-          "source": "Confido Legal ([5TjsKzLtyc4 @ 00:11:15])"
+          "source": "[Confido Legal — 5TjsKzLtyc4 @ 00:11:15]"
         },
         {
           "label": "Burford case acceptance rate",
@@ -7035,7 +7048,7 @@
           "value": "6-8% of cases reviewed",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris Bogart on Burford's selectivity, against a portfolio of about $7-7.5B and over $10B deployed",
-          "source": "TALKSONLAW ([1kAfGIkF10g @ 00:22:54])"
+          "source": "[TALKSONLAW — 1kAfGIkF10g @ 00:22:54]"
         },
         {
           "label": "2025 litigation finance commitments",
@@ -7043,7 +7056,7 @@
           "value": "$2.8B across 346 deals by 39 active funders",
           "confidence": "attributed_practitioner_claim",
           "context": "About 22% above 2024, with averages of 4.5M per single-case deal and 19.6M per portfolio",
-          "source": "The National Law Review ([9teRv9eFpEc @ 00:02:07])"
+          "source": "[The National Law Review — 9teRv9eFpEc @ 00:02:07]"
         }
       ],
       "sections": [
@@ -7646,7 +7659,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "77d2fe0f209329a6"
+      "revision": "f3deb4c8ba5dc5aa"
     },
     {
       "id": "Q12",
@@ -7660,7 +7673,7 @@
       "subtitle": "Healthcare MSO basics and reasons to form one, California and Texas MSO models, law-firm MSO fee traps and advisor views, and Arizona ABS rules, updates, risks, and operator case studies",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Healthcare and law-firm practitioners describe the same split: a licensed professional entity that owns the practice and a management services organization that anyone can own, linked by a management service agreement. Jackson LLP, Holt Law, and Dike Law Group root it in CPOM; Holt ports it to law firms with three guardrails and a Texas bright line: flat monthly fee or cost plus fair margin passes, percentage of revenue is a no-go. Shikhman puts initial monthly figures at $500 to $1,500. Frederick Shelton turned down about 90% of 70-plus PE-backed MSOs and benchmarks offers against 6 to 8x market multiples. Arizona's ABS track lets non-lawyers own 100% under a compliance lawyer and 10% disclosure. Practitioners split on approval speed, from Rodriguez's March-to-August run and three-minute hearing to 6 to 8 month queues, and on whether PE control of intake captures the firm.",
+      "executive_summary": "Healthcare and law-firm practitioners describe the same split: a licensed professional entity that owns the practice and a management services organization that anyone can own, linked by a management service agreement. Jackson LLP, Holt Law, and Dike Law Group root it in CPOM; Holt ports it to law firms with three guardrails and a Texas bright line: flat monthly fee or cost plus fair margin passes, percentage of revenue is a no-go. Shikhman puts initial monthly figures at $500 to $1,500. Frederick Shelton turned down about 90% of 70-plus PE-backed MSOs and benchmarks offers against 6 to 8x market multiples. Arizona's ABS track lets non-lawyers own 100% under a compliance lawyer and 10% disclosure. Practitioners split on approval speed, from Rodriguez's March-to-August run and three-minute hearing to 6 to 8 month queues, and on whether PE control of intake captures the firm. [Holt Law: For Healthcare Businesses — DNk78wbKy5s @ 00:02:51]",
       "key_metrics": [
         {
           "label": "PE-Backed MSO Rejection Rate",
@@ -7668,7 +7681,7 @@
           "value": "Over 60 of 70+ PE-backed MSOs turned down (about 90%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Frederick Shelton's count of PE-backed legal MSOs vetted and rejected on behalf of law-firm clients",
-          "source": "Ten Golden Rules Internet Marketing for Law Firms ([I4F5OYZQJuU @ 00:06:17])"
+          "source": "[Ten Golden Rules Internet Marketing for Law Firms — I4F5OYZQJuU @ 00:06:17]"
         },
         {
           "label": "Law-Firm Profit Multiple",
@@ -7676,7 +7689,7 @@
           "value": "6-8x profit in the market versus a 4x offer",
           "confidence": "attributed_practitioner_claim",
           "context": "Shelton's benchmark for judging whether an MSO buyer's offer on a law firm is light",
-          "source": "Ten Golden Rules Internet Marketing for Law Firms ([I4F5OYZQJuU @ 00:27:11])"
+          "source": "[Ten Golden Rules Internet Marketing for Law Firms — I4F5OYZQJuU @ 00:27:11]"
         },
         {
           "label": "Initial Monthly MSA Figure",
@@ -7684,7 +7697,7 @@
           "value": "$500 to $1,500 a month initially",
           "confidence": "attributed_practitioner_claim",
           "context": "What Sara Shikhman generally sees at med-spa launch, with the medical-director fee renegotiated as the business picks up",
-          "source": "Sara Shikhman, Esq. ([JadIHn9B3vk @ 00:04:28])"
+          "source": "[Sara Shikhman, Esq. — JadIHn9B3vk @ 00:04:28]"
         },
         {
           "label": "Arizona ABS Approval Time",
@@ -7692,7 +7705,7 @@
           "value": "About 4 months, grown to 6-8 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Lynda Shely on time to approval for 100-1,000 page Arizona ABS applications",
-          "source": "Law Leaders ([Tvn12qG9i5s @ 00:12:25])"
+          "source": "[Law Leaders — Tvn12qG9i5s @ 00:12:25]"
         }
       ],
       "sections": [
@@ -7992,12 +8005,12 @@
       "pull_quote": "\"An ABS law firm is a law firm, it is not a referral service.\" — The Heart of Law Podcast (poe1CAsUc4U @ 00:35:25).",
       "diagram_id": "diag-08-mso-abs-roadmap",
       "action_checklist": [
-        "Determine first whether the business counts as the practice of medicine; if it does, set up an MSO with a physician partner (Dike Law Group | Texas Healthcare Law, aZDpDRV6-KA @ 00:01:06).",
-        "Split into two companies: the medical entity employs the doctors, and the MSO runs janitorial, reception, billing and non-medical hiring and firing (Jackson LLP Healthcare Lawyers, wUqthLNx6Ro @ 00:01:00).",
-        "Price the MSA as a flat monthly fee or cost plus a fair margin, never as a percentage of revenue (Holt Law: For Healthcare Businesses, DNk78wbKy5s @ 00:03:05).",
-        "Before filing an Arizona ABS application, disclose every person or company with a 10% or greater interest, including holding companies and decision-makers, and document plans for confidentiality, trust accounting, conflicts and docketing (The Heart of Law Podcast, poe1CAsUc4U @ 00:18:08).",
-        "Build a firewall where the non-lawyer side runs product, operations and capital while only attorneys quote fees and handle engagement letters (LegalTechLIVE, ajveDNkk7dg @ 00:22:41).",
-        "After closing, keep the brand and staff in place and give key non-attorneys equity in the MSO (Ten Golden Rules Internet Marketing for Law Firms, I4F5OYZQJuU @ 00:33:48)."
+        "Determine first whether the business counts as the practice of medicine; if it does, set up an MSO with a physician partner (Dike Law Group | Texas Healthcare Law, aZDpDRV6-KA @ 00:01:06). [Jackson LLP Healthcare Lawyers — wUqthLNx6Ro @ 00:01:00]",
+        "Split into two companies: the medical entity employs the doctors, and the MSO runs janitorial, reception, billing and non-medical hiring and firing (Jackson LLP Healthcare Lawyers, wUqthLNx6Ro @ 00:01:00). [Jackson LLP Healthcare Lawyers — wUqthLNx6Ro @ 00:01:00]",
+        "Price the MSA as a flat monthly fee or cost plus a fair margin, never as a percentage of revenue (Holt Law: For Healthcare Businesses, DNk78wbKy5s @ 00:03:05). [Holt Law: For Healthcare Businesses — DNk78wbKy5s @ 00:02:51]",
+        "Before filing an Arizona ABS application, disclose every person or company with a 10% or greater interest, including holding companies and decision-makers, and document plans for confidentiality, trust accounting, conflicts and docketing (The Heart of Law Podcast, poe1CAsUc4U @ 00:18:08). [Denton Peterson Dunn, PLLC — 5NeidO5OU60 @ 00:00:47]",
+        "Build a firewall where the non-lawyer side runs product, operations and capital while only attorneys quote fees and handle engagement letters (LegalTechLIVE, ajveDNkk7dg @ 00:22:41). [Holt Law: For Healthcare Businesses — DNk78wbKy5s @ 00:02:51]",
+        "After closing, keep the brand and staff in place and give key non-attorneys equity in the MSO (Ten Golden Rules Internet Marketing for Law Firms, I4F5OYZQJuU @ 00:33:48). [Infodash — _P68fUIZN48 @ 00:17:03]"
       ],
       "statutory_citations": [
         {
@@ -8311,11 +8324,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "43903f3afd32e01c"
+      "revision": "78c11770c11dec4a"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 71989,
+  "total_word_count": 72163,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol046_mass_tort_intake_hitech_triage_and_law_firm_msos_corpus.json.",
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:22Z"
 }

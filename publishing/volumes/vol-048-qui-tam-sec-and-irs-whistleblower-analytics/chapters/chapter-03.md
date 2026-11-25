@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the qui tam lifecycle is won or lost under seal. The 60-to-90-day statutory window routinely stretches past 120 days and sometimes to about five years. DOJ intervenes in only 21 to 24 percent of cases, and a declination reflects cost rather than merits. Street mechanics center on a privilege screen before any document reaches the government, targeted evidence instead of folder grabs, and 'boxed fruit' packages of evidence, draft subpoenas, and org charts. The numbers are concrete: $11,665 to $22,331 per claim on top of treble damages, 15 to 30 percent relator shares, and DOJ dismissals climbing from about 6 to about 25 a year. Mediators settle release scope before money and keep fees out of lump-sum offers. Relator counsel split roughly 50/50 on whether to negotiate fees alongside the merits.
+Practitioners agree the qui tam lifecycle is won or lost under seal. The 60-to-90-day statutory window routinely stretches past 120 days and sometimes to about five years. DOJ intervenes in only 21 to 24 percent of cases, and a declination reflects cost rather than merits. Street mechanics center on a privilege screen before any document reaches the government, targeted evidence instead of folder grabs, and 'boxed fruit' packages of evidence, draft subpoenas, and org charts. The numbers are concrete: $11,665 to $22,331 per claim on top of treble damages, 15 to 30 percent relator shares, and DOJ dismissals climbing from about 6 to about 25 a year. Mediators settle release scope before money and keep fees out of lump-sum offers. Relator counsel split roughly 50/50 on whether to negotiate fees alongside the merits. [ABA Criminal Justice Section — JN4iipJiHZM @ 00:47:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| DOJ Qui Tam Dismissals Per Year | About 6 per year rising to about 25 last year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Husch Blackwell ([XAVzMsuvKNE @ 00:00:18]) |
-| DOJ Intervention Rate | 21 to 24 percent of qui tam cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | McGuireWoods LLP ([J3hHvouRce8 @ 00:09:07]) |
-| Real-World Seal Duration | Never less than 120 days; one seal ran about 5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Against The Fraud ([H0ay64A0XXA @ 00:09:43]) |
-| USIS Relator Payout | 20 percent of an about $30M settlement, about $6M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Whistleblower Heroes ([FopC1sCa2y8 @ 00:56:47]) |
+| DOJ Qui Tam Dismissals Per Year | About 6 per year rising to about 25 last year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Husch Blackwell — XAVzMsuvKNE @ 00:00:18] |
+| DOJ Intervention Rate | 21 to 24 percent of qui tam cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [McGuireWoods LLP — J3hHvouRce8 @ 00:09:07] |
+| Real-World Seal Duration | Never less than 120 days; one seal ran about 5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Against The Fraud — H0ay64A0XXA @ 00:09:43] |
+| USIS Relator Payout | 20 percent of an about $30M settlement, about $6M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Whistleblower Heroes — FopC1sCa2y8 @ 00:56:47] |
 
 ## The Practitioner Consensus
 

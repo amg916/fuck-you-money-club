@@ -63,7 +63,8 @@
           "detection_metric": "Count of unresolved wire-verification exceptions and funded closings past contractual repayment deadlines",
           "fallback": "Stop disbursement, independently reverify settlement instructions and obtain counsel-directed escrow recovery before further funding"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Full Deal REI — H-3pmQVYvCI @ 00:06:51]"
     },
     {
       "id": "earnest_money_gator_escrow_lending",
@@ -94,7 +95,8 @@
           "detection_metric": "Deposits approaching contingency expiry without documented assignment or cancellation instructions",
           "fallback": "Freeze additional advances, seek timely authorized cancellation and pursue counsel-reviewed escrow release or contractual remedies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Abdiel Garcia Rodriguez — min0RpX32uc @ 00:03:23]"
     },
     {
       "id": "aged_shelf_corp_tradeline_credit_stacking",
@@ -125,7 +127,8 @@
           "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
           "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Real Estate Explainer — 1UWrNExO1Ak @ 00:17:54]"
     },
     {
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
@@ -156,7 +159,8 @@
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
-      ]
+      ],
+      "practitioner_reference": "[Tom McKay - FlipAnythingUSA — cvQX0jcvIFc @ 00:17:05]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -187,7 +191,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[LearnREInvesting — BbugvWp8qsA @ 00:00:22]"
     },
     {
       "id": "ucc1_expiration_refi_trigger_arbitrage",
@@ -217,7 +222,8 @@
           "detection_metric": "100% DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
           "fallback": "Use direct mail, B2B work-email sequences, and manual human-dialed outreach paired with compliant state commercial financing disclosures"
         }
-      ]
+      ],
+      "practitioner_reference": "[Zach Siegel — Fs38E_kSwxE @ 00:08:14]"
     },
     {
       "id": "mca_ucc_stacking_default_restructure_brokerage",
@@ -248,7 +254,8 @@
           "detection_metric": "Undisclosed fee exceptions and covenant breaches per engagement",
           "fallback": "Stop placement, refund improper fees, and refer the merchant to independent licensed restructuring counsel"
         }
-      ]
+      ],
+      "practitioner_reference": "[Katherine Brough — h1TnczbK_bE @ 00:02:06]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -278,7 +285,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Venus Venture — qHujP7kjj4Y @ 00:01:38]"
     },
     {
       "id": "public_filing_trigger_mail_arbitrage",
@@ -308,7 +316,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Real Estate Lender — Bp3FsnPecRY @ 00:02:26]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -338,7 +347,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Flip Lab — Qk7hhsytc9Y @ 00:06:50]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -369,7 +379,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[Fast Business Lending — -EPbq7NKBZY @ 00:04:00]"
     },
     {
       "id": "free_llc_fintech_bounty_stacking",
@@ -400,7 +411,8 @@
           "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
           "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
         }
-      ]
+      ],
+      "practitioner_reference": "[Naam Wynn — bdodeCpS6JI @ 00:05:22]"
     },
     {
       "id": "chapter11_trade_claim_convenience_class_rollup",
@@ -431,7 +443,8 @@
           "detection_metric": "Objection rate and eligible allowed value per portfolio",
           "fallback": "Stop affected purchases, enforce documented seller recourse where available, and price only supported general-unsecured recoveries"
         }
-      ]
+      ],
+      "practitioner_reference": "[True Title — qsZtsUB4AFM @ 00:02:22]"
     },
     {
       "id": "litigation_finance_mass_tort_docket_securitization",
@@ -462,7 +475,8 @@
           "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
           "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ryan Dossey — UlOFHwYtg7E @ 00:02:21]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -527,7 +541,7 @@
       "subtitle": "Back-to-back, simultaneous, and same-day double closings; A-B/B-C and ABC closings; triple closings; flash cash; double-escrow contracts; REO simultaneous closings; the end buyer funding both sides; and real no-money deal walkthroughs",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Wholesalers, title operators and transactional lenders converge on one structure: two contracts, two independent back-to-back closings, so the seller never sees the resale price and the end buyer never sees the buy price. They reach for it when a spread crosses roughly $10,000 to $20,000, when REO, HUD, hedge-fund or no-assignment paper blocks assignments, and as states and title underwriters shut down pass-through funding and blind HUDs. Funders price at 1% to 3% of purchase, flat $850 to $2,000, or 1% plus $100, wire only after the end buyer's cash sits in escrow, and get repaid on the B-to-C leg, often within an hour. The split: Kevin Tacher and the funders insist leg one closes with outside cash, while Jerry Norton, Luigi Ontiveros, Travis Stagg and Rick use the end buyer's wire to fund both legs.",
+      "executive_summary": "Wholesalers, title operators and transactional lenders converge on one structure: two contracts, two independent back-to-back closings, so the seller never sees the resale price and the end buyer never sees the buy price. They reach for it when a spread crosses roughly $10,000 to $20,000, when REO, HUD, hedge-fund or no-assignment paper blocks assignments, and as states and title underwriters shut down pass-through funding and blind HUDs. Funders price at 1% to 3% of purchase, flat $850 to $2,000, or 1% plus $100, wire only after the end buyer's cash sits in escrow, and get repaid on the B-to-C leg, often within an hour. The split: Kevin Tacher and the funders insist leg one closes with outside cash, while Jerry Norton, Luigi Ontiveros, Travis Stagg and Rick use the end buyer's wire to fund both legs. [Flip Lab — Qk7hhsytc9Y @ 00:06:50]",
       "key_metrics": [
         {
           "label": "Transactional Funding Fee Range",
@@ -535,7 +549,7 @@
           "value": "1% to 3% of the purchase price, plus the wholesaler's closing costs",
           "confidence": "attributed_practitioner_claim",
           "context": "Ricky's quoted rate at Flip Lab Capital for same-day double closes where the end buyer's cash is already with title",
-          "source": "Flip Lab ([Qk7hhsytc9Y @ 00:07:52])"
+          "source": "[Flip Lab — Qk7hhsytc9Y @ 00:07:52]"
         },
         {
           "label": "Bright Closings Pricing Above $75,000",
@@ -543,7 +557,7 @@
           "value": "1% of purchase price plus $100 processing; flat $850 below $75,000",
           "confidence": "attributed_practitioner_claim",
           "context": "A $100,000 purchase costs $1,100, paid out of the second closing with nothing out of pocket",
-          "source": "Jasper Cool ([EUE6UWl2qBA @ 00:03:19])"
+          "source": "[Jasper Cool — EUE6UWl2qBA @ 00:03:19]"
         },
         {
           "label": "Velocity Capital Upfront Initiation Fee",
@@ -551,7 +565,7 @@
           "value": "$250, subtracted from the back-end fee when the deal closes",
           "confidence": "attributed_practitioner_claim",
           "context": "Pete Russell added the fee to filter out wholesalers who submit deals and then back out, keeping pricing low under volume",
-          "source": "Closer Control ([qtTEzFSMqJg @ 00:14:38])"
+          "source": "[Closer Control — qtTEzFSMqJg @ 00:14:38]"
         },
         {
           "label": "Minimum Non-Refundable Buyer Deposit",
@@ -559,7 +573,7 @@
           "value": "$2,500 minimum; $5,000 up to $10,000 preferred",
           "confidence": "attributed_practitioner_claim",
           "context": "Jerry Norton's requirement at contract execution so the cash buyer does not flake on the day of closing",
-          "source": "Flipping Mastery TV ([Jfl-5LgDTaM @ 00:11:13])"
+          "source": "[Flipping Mastery TV — Jfl-5LgDTaM @ 00:11:13]"
         }
       ],
       "sections": [
@@ -1158,7 +1172,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "c3a855d77d226dfc"
+      "revision": "1290510bac8ade18"
     },
     {
       "id": "Q2",
@@ -1172,7 +1186,7 @@
       "subtitle": "Assignment vs. double close vs. double escrow; protecting the spread; state rules (including Michigan); when assignments and double closes aren't allowed; transactional funding basics for wholesalers and realtor-wholesalers; and closing when your cash is tied up",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Wholesalers across these playbooks treat the assignment as the default cheap exit and the double close as the tool for three jobs: no-assignment contracts on bank, REO, HUD and auction inventory; hiding a fat spread from a squirmy seller or salty buyer; and showing up as buyer of record. Transactional funding bankrolls the A-to-B leg for minutes to a day, with no credit check, against a documented end buyer, typically costing 1-3% of the funded amount (quotes run from 0.5% to 4%, or $1,500-$5,000 flat). The switch point is the fight: Jamil Damji moved Key Glee's double-close trigger from $15,000 to $20,000, Brent Daniels and Lex Levinrad set it at $15,000 and $10,000, David Olds assigns up to $100,000, and Biz Matthew says assign no matter what.",
+      "executive_summary": "Wholesalers across these playbooks treat the assignment as the default cheap exit and the double close as the tool for three jobs: no-assignment contracts on bank, REO, HUD and auction inventory; hiding a fat spread from a squirmy seller or salty buyer; and showing up as buyer of record. Transactional funding bankrolls the A-to-B leg for minutes to a day, with no credit check, against a documented end buyer, typically costing 1-3% of the funded amount (quotes run from 0.5% to 4%, or $1,500-$5,000 flat). The switch point is the fight: Jamil Damji moved Key Glee's double-close trigger from $15,000 to $20,000, Brent Daniels and Lex Levinrad set it at $15,000 and $10,000, David Olds assigns up to $100,000, and Biz Matthew says assign no matter what. [Odardo LLC — aHsBrb_hBYw @ 00:02:08]",
       "key_metrics": [
         {
           "label": "Standard Transactional Funding Fee",
@@ -1180,7 +1194,7 @@
           "value": "1% to 3% of the loan amount ($1,000 to $3,000 on a $100,000 loan)",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael's typical lender pricing for same-day double-close funding, rising with term length and perceived deal risk.",
-          "source": "The Virtual Investor ([kCbwtS3VKw4 @ 00:06:31])"
+          "source": "[The Virtual Investor — kCbwtS3VKw4 @ 00:06:31]"
         },
         {
           "label": "Key Glee Double-Close Trigger",
@@ -1188,7 +1202,7 @@
           "value": "Profit above $20,000 (raised from $15,000)",
           "confidence": "attributed_practitioner_claim",
           "context": "Jamil Damji's house rule: assign anything at $20,000 or less, double close above it after finding sellers rarely objected.",
-          "source": "Jamil Damji ([KMD0dZIIYwc @ 00:02:12])"
+          "source": "[Jamil Damji — KMD0dZIIYwc @ 00:02:12]"
         },
         {
           "label": "Double-Close Profit Drag",
@@ -1196,7 +1210,7 @@
           "value": "$14,000 net vs. $20,000 on assignment (about $6,000-$7,000 lost to title)",
           "confidence": "attributed_practitioner_claim",
           "context": "David Olds' $100,000 contract resold at $120,000, run once as an assignment and once as a two-leg double close.",
-          "source": "David Olds REI ([oXZTulq2Qx0 @ 00:02:13])"
+          "source": "[David Olds REI — oXZTulq2Qx0 @ 00:02:13]"
         },
         {
           "label": "Purchase-Side Closing Cost Hit",
@@ -1204,7 +1218,7 @@
           "value": "$2,500 to $4,000 per double close, plus 1%-2% funding origination",
           "confidence": "attributed_practitioner_claim",
           "context": "Brent Daniels' estimate of closing costs the wholesaler eats on the A-to-B leg after promising the seller all fees are covered.",
-          "source": "Brent Daniels - Wholesaling Inc ([1CnG4yCPR4M @ 00:09:48])"
+          "source": "[Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:09:48]"
         }
       ],
       "sections": [
@@ -1809,7 +1823,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "22a7472e36498612"
+      "revision": "79698da0cc633001"
     },
     {
       "id": "Q3",
@@ -1823,7 +1837,7 @@
       "subtitle": "Transaction fees and 1%-range pricing, rate comparisons, upfront and application fees, how long the money can stay in, extended transactional funding, seller-carryback deals, why some closing agents resist it, how lenders differ, what funders require, and real net-profit deal examples",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Funders and wholesalers agree that transactional funding is same-day capital that sits inside escrow. It funds the A-to-B purchase and is repaid from the B-to-C sale. Funders skip the credit check, income verification and underwriting as long as a contracted end buyer exists. The street price clusters around 1% of the A-to-B amount. Velocity Advantage Capital charges 1% or less, and Dave Dinkel calls anything above 1% overpaying. The Full Deal REI shows a 1.5% fee on $150,000 costing $2,250, which grows to $3,750 when two title companies or a rushed close add roughly another point. The traps are junk fees for entry, processing and cancellation, plus minimums as high as $1,795. Practitioners split on whether 30-to-90-day extended funding counts as transactional funding at all, and on whether price or execution should drive lender selection.",
+      "executive_summary": "Funders and wholesalers agree that transactional funding is same-day capital that sits inside escrow. It funds the A-to-B purchase and is repaid from the B-to-C sale. Funders skip the credit check, income verification and underwriting as long as a contracted end buyer exists. The street price clusters around 1% of the A-to-B amount. Velocity Advantage Capital charges 1% or less, and Dave Dinkel calls anything above 1% overpaying. The Full Deal REI shows a 1.5% fee on $150,000 costing $2,250, which grows to $3,750 when two title companies or a rushed close add roughly another point. The traps are junk fees for entry, processing and cancellation, plus minimums as high as $1,795. Practitioners split on whether 30-to-90-day extended funding counts as transactional funding at all, and on whether price or execution should drive lender selection. [LearnREInvesting — 0u7L7Q7CE5o @ 00:01:11]",
       "key_metrics": [
         {
           "label": "Velocity Flat Funding Rate",
@@ -1831,7 +1845,7 @@
           "value": "1% or less on each deal",
           "confidence": "attributed_practitioner_claim",
           "context": "The Velocity Advantage Capital founder says the rate stays the same on every deal, after paying 3% to 4% to other funders while double closing in Charlotte, North Carolina.",
-          "source": "Velocity Advantage Capital ([HGfRd2Z2i24 @ 00:01:44])"
+          "source": "[Velocity Advantage Capital — HGfRd2Z2i24 @ 00:01:44]"
         },
         {
           "label": "Rate Spread On A $200,000 Double Close",
@@ -1839,7 +1853,7 @@
           "value": "$1,500 at 3/4 of 1% versus $4,000 at 2%",
           "confidence": "attributed_practitioner_claim",
           "context": "Dave Dinkel converts advertised percentages into dollars on one $200,000 double closing. A half point costs $1,000 and a full point costs $2,000.",
-          "source": "LearnREInvesting ([0u7L7Q7CE5o @ 00:01:11])"
+          "source": "[LearnREInvesting — 0u7L7Q7CE5o @ 00:01:11]"
         },
         {
           "label": "Veteran Innovative Lending 2025 Volume",
@@ -1847,7 +1861,7 @@
           "value": "424 deals closed and $21.1 million funded in 2025",
           "confidence": "attributed_practitioner_claim",
           "context": "Cortez cites the 2025 closings by the partners of Veteran Innovative Lending as their credibility for funding EMD, double closes and stack-method deals.",
-          "source": "Fund My Real Estate Deal ([a--96aHg5xs @ 00:00:21])"
+          "source": "[Fund My Real Estate Deal — a--96aHg5xs @ 00:00:21]"
         },
         {
           "label": "Tennessee No-Money Wholesale Net",
@@ -1855,7 +1869,7 @@
           "value": "$30,070.71 net profit at 1% plus a $50 wire fee",
           "confidence": "attributed_practitioner_claim",
           "context": "Dinkel shows a $38,000 A-to-B purchase resold for $72,900. Transactional funding of $39,727.93 covered the buy, and the investor put up no earnest money deposit.",
-          "source": "LearnREInvesting ([BbugvWp8qsA @ 00:00:42])"
+          "source": "[LearnREInvesting — BbugvWp8qsA @ 00:00:42]"
         }
       ],
       "sections": [
@@ -2474,7 +2488,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "079c890bd70811ce"
+      "revision": "6912ee6b67de16de"
     },
     {
       "id": "Q4",
@@ -2488,7 +2502,7 @@
       "subtitle": "Title vs. escrow, wholesaler-friendly title companies and closing attorneys, the 10 closing steps, contract-to-close escrow, ALTA settlement statement vs. HUD-1 vs. Closing Disclosure, who pays closing costs, and the final funding and recording step for buyers and sellers",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Wholesalers and closing-side operators converge on one control rule: the investor picks a wholesaler-friendly title company, opens escrow the day the contract is signed, and has title call the seller fast, because outside shops have branded assignments a scam and killed deals. Jerry Norton estimates about 25% of deals die on title issues and shows a $206,000 contract assigned at $231,000 for a $25,000 fee in two weeks, locked by a $5,000 non-refundable buyer deposit. Rick drills fee hygiene: lien searches billed at $75 to $250, padded junk charges, and a 50 to 55% reissue credit on quick resales. Escrow pros insist on phone-verified wires and recording before keys. The split runs over whether to expose the assignment fee on the buyer's statement, hide it from the seller with a blind HUD, or double close with transactional funding.",
+      "executive_summary": "Wholesalers and closing-side operators converge on one control rule: the investor picks a wholesaler-friendly title company, opens escrow the day the contract is signed, and has title call the seller fast, because outside shops have branded assignments a scam and killed deals. Jerry Norton estimates about 25% of deals die on title issues and shows a $206,000 contract assigned at $231,000 for a $25,000 fee in two weeks, locked by a $5,000 non-refundable buyer deposit. Rick drills fee hygiene: lien searches billed at $75 to $250, padded junk charges, and a 50 to 55% reissue credit on quick resales. Escrow pros insist on phone-verified wires and recording before keys. The split runs over whether to expose the assignment fee on the buyer's statement, hide it from the seller with a blind HUD, or double close with transactional funding. [Propy — hn4wyDTnTXc @ 00:01:14]",
       "key_metrics": [
         {
           "label": "Wholesale Assignment Fee on a Live Deal",
@@ -2496,7 +2510,7 @@
           "value": "$25,000 ($206,000 seller contract assigned at $231,000)",
           "confidence": "attributed_practitioner_claim",
           "context": "Jerry Norton's off-market deal closed two weeks from the original contract, with the cash buyer posting a $5,000 non-refundable deposit at title.",
-          "source": "Flipping Mastery TV ([0A2TpKfV1Os @ 00:06:25])"
+          "source": "[Flipping Mastery TV — 0A2TpKfV1Os @ 00:06:25]"
         },
         {
           "label": "Deals Lost to Title Issues",
@@ -2504,7 +2518,7 @@
           "value": "About 25% of deals never make it to closing",
           "confidence": "attributed_practitioner_claim",
           "context": "Norton's estimate of deals killed by title problems such as a seller not on title or unpaid back taxes, the reason Norton opens escrow immediately.",
-          "source": "Flipping Mastery TV ([3aAzZildhKk @ 00:04:22])"
+          "source": "[Flipping Mastery TV — 3aAzZildhKk @ 00:04:22]"
         },
         {
           "label": "Lien Search Charge vs Title Company Cost",
@@ -2512,7 +2526,7 @@
           "value": "$75 to $250 charged; $50 to $100 actual cost",
           "confidence": "attributed_practitioner_claim",
           "context": "Rick calls the lien search fee highly negotiable and keeps the written report in every file as proof when liens surface after closing.",
-          "source": "Flip With Rick ([itXS_PDnxa8 @ 00:11:40])"
+          "source": "[Flip With Rick — itXS_PDnxa8 @ 00:11:40]"
         },
         {
           "label": "Reissue Credit on Second-Side Title Policy",
@@ -2520,7 +2534,7 @@
           "value": "50 to 55% discount (a $2,000 policy cut by at least $1,000)",
           "confidence": "attributed_practitioner_claim",
           "context": "Available on double closings or quick wholetail resales inside a short window; Rick says title will not offer it unless asked.",
-          "source": "Flip With Rick ([itXS_PDnxa8 @ 00:14:39])"
+          "source": "[Flip With Rick — itXS_PDnxa8 @ 00:14:39]"
         }
       ],
       "sections": [
@@ -3107,7 +3121,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "e1ff1416d038aa74"
+      "revision": "12291183f7700355"
     },
     {
       "id": "Q5",
@@ -3121,7 +3135,7 @@
       "subtitle": "What EMD is and where it's held, contingencies and inspection periods, state-specific rules (Florida, Connecticut, Idaho, New Jersey), wholesaler EMD practices, cancellation and refund scenarios, and e-tender EMD escrow",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Realtors, attorneys, a mortgage lender and a wholesaler converge on one rule: the earnest money deposit sits with a neutral holder (title, a brokerage trust account, or attorney escrow) and becomes a closing credit. It is only recoverable through a live, written contingency. Inspection, loan, appraisal and title windows are the exits. Miss a date or waive a clause and the money is exposed. Street numbers run from a $1 consideration floor and a 1% Idaho resale reference to the 3% scripted benchmark, plus 10% deposits in Greenwich and on custom builds, and builder deposits that go hard at signing. The mechanics are three-day funding, wires sent only on title-direct instructions, 60-day fund seasoning, and daily deadline calls. Practitioners split on who holds the money, on whether release needs both sides to sign, and on wholesalers skipping deposits entirely.",
+      "executive_summary": "Realtors, attorneys, a mortgage lender and a wholesaler converge on one rule: the earnest money deposit sits with a neutral holder (title, a brokerage trust account, or attorney escrow) and becomes a closing credit. It is only recoverable through a live, written contingency. Inspection, loan, appraisal and title windows are the exits. Miss a date or waive a clause and the money is exposed. Street numbers run from a $1 consideration floor and a 1% Idaho resale reference to the 3% scripted benchmark, plus 10% deposits in Greenwich and on custom builds, and builder deposits that go hard at signing. The mechanics are three-day funding, wires sent only on title-direct instructions, 60-day fund seasoning, and daily deadline calls. Practitioners split on who holds the money, on whether release needs both sides to sign, and on wholesalers skipping deposits entirely. [Charles Nedder | Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:03:38]",
       "key_metrics": [
         {
           "label": "Scripted Agent Deposit Benchmark",
@@ -3129,7 +3143,7 @@
           "value": "3% of price: $19,500 on a $650,000 offer",
           "confidence": "attributed_practitioner_claim",
           "context": "Good-faith deposit example given for a $650,000 purchase, held in escrow until closing and applied to down payment or closing costs",
-          "source": "Beyond the Address ([1ysRoNF77u8 @ 00:00:29])"
+          "source": "[Beyond the Address — 1ysRoNF77u8 @ 00:00:29]"
         },
         {
           "label": "Greenwich Contract-Signing Deposit",
@@ -3137,7 +3151,7 @@
           "value": "10% of price: $200,000 on a $2,000,000 home",
           "confidence": "attributed_practitioner_claim",
           "context": "Local custom at contract signing, which can come within 5 days of an accepted offer, wired to the buyer's attorney",
-          "source": "Charles Nedder | Greenwich CT Real Estate ([xyiyeiBkCqQ @ 00:01:49])"
+          "source": "Charles Nedder | [Greenwich CT Real Estate — xyiyeiBkCqQ @ 00:01:49]"
         },
         {
           "label": "Lender Fund-Seasoning Window",
@@ -3145,7 +3159,7 @@
           "value": "60 days in the bank account",
           "confidence": "attributed_practitioner_claim",
           "context": "Cash deposited the day before the earnest money is wired is treated as non-sourceable on conventional, FHA, USDA and Fannie- and Freddie-backed loans",
-          "source": "The Treasure Valley Home Show ([5lKK7iczAKk @ 00:19:20])"
+          "source": "[The Treasure Valley Home Show — 5lKK7iczAKk @ 00:19:20]"
         },
         {
           "label": "California Contract Deposit-Recovery Exits",
@@ -3153,7 +3167,7 @@
           "value": "About 17 bullet-point exits",
           "confidence": "attributed_practitioner_claim",
           "context": "Count of contract provisions on the California residential purchase agreement that let a buyer back out and recover the full deposit",
-          "source": "JAG Real Estate Lifestyle ([E9HjXJUTsZc @ 00:09:06])"
+          "source": "[JAG Real Estate Lifestyle — E9HjXJUTsZc @ 00:09:06]"
         }
       ],
       "sections": [
@@ -3788,7 +3802,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "c00341d0ba099c64"
+      "revision": "4d1aa91ff50cda45"
     },
     {
       "id": "Q6",
@@ -3802,7 +3816,7 @@
       "subtitle": "Free and lender-issued proof of funds letters for cash offers, transactional-funding POF, property tax and HOA prorations that change closing math, unpaid property taxes, and how buyers and title companies fend off wire fraud",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Wholesalers and closers converge on one rule: the money has to look real before contract and move clean at settlement. Brent Daniels pulls free proof-of-funds letters from local hard money lenders, doubleclose.com and besttransactionalfunding.com; Jerry Norton says about 90% of agents accept a soft letter and the rest get a five-to-seven-day contingency; Steph Davis used a father's line-of-credit statement and Tailwind letters at $1.99 each or $9.99 a month. Transactional lenders fund 100% of A-to-B legs, often within hours. At closing, Matthew Halliday and Julee Felsman break prorations into daily math, 14-month escrow cushions and 115% hold-and-pay collections. Title and escrow operators warn wires are gone once sent, citing $160,000 and $250,000 losses. The split: Norton fires agents who reject soft letters, while Davis downgrades to a financed offer.",
+      "executive_summary": "Wholesalers and closers converge on one rule: the money has to look real before contract and move clean at settlement. Brent Daniels pulls free proof-of-funds letters from local hard money lenders, doubleclose.com and besttransactionalfunding.com; Jerry Norton says about 90% of agents accept a soft letter and the rest get a five-to-seven-day contingency; Steph Davis used a father's line-of-credit statement and Tailwind letters at $1.99 each or $9.99 a month. Transactional lenders fund 100% of A-to-B legs, often within hours. At closing, Matthew Halliday and Julee Felsman break prorations into daily math, 14-month escrow cushions and 115% hold-and-pay collections. Title and escrow operators warn wires are gone once sent, citing $160,000 and $250,000 losses. The split: Norton fires agents who reject soft letters, while Davis downgrades to a financed offer. [Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:34]",
       "key_metrics": [
         {
           "label": "Soft Proof of Funds Acceptance Rate Among Agents",
@@ -3810,7 +3824,7 @@
           "value": "About 90% of agents accept a soft letter; about 10% demand hard proof",
           "confidence": "attributed_practitioner_claim",
           "context": "Measured across 20 years running the agent model; soft letters check the box for most listing agents",
-          "source": "Flipping Mastery TV ([9NXVYf_SZCA @ 00:03:34])"
+          "source": "[Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:34]"
         },
         {
           "label": "Tailwind Funding Proof of Funds Letter Pricing",
@@ -3818,7 +3832,7 @@
           "value": "$1.99 per letter or $9.99 per month for unlimited letters",
           "confidence": "attributed_practitioner_claim",
           "context": "Letter generated from contract name, property address and purchase price, emailed immediately",
-          "source": "FlipThisWholesaler ([FOfp5iWKVkc @ 00:04:20])"
+          "source": "[FlipThisWholesaler — FOfp5iWKVkc @ 00:04:20]"
         },
         {
           "label": "Oregon Hold-and-Pay Tax Collection",
@@ -3826,7 +3840,7 @@
           "value": "About 115% of the previous year's tax bill collected by title, overage refunded",
           "confidence": "attributed_practitioner_claim",
           "context": "Applies to September and early October closings when the county lien has no amount and payment is refused",
-          "source": "Julee Felsman | Workshop Team | Guaranteed Rate ([faIlHE0Vtco @ 00:11:22])"
+          "source": "Julee Felsman | Workshop Team | [Guaranteed Rate — faIlHE0Vtco @ 00:11:22]"
         },
         {
           "label": "Escrow Wire Fraud Down Payment Losses",
@@ -3834,7 +3848,7 @@
           "value": "$160,000 lost by a Southern California couple; $38,000 lost by an Orlando couple",
           "confidence": "attributed_practitioner_claim",
           "context": "Hijacked email threads swapped wiring instructions; wire transfers could not be reversed",
-          "source": "Sunny Fedorenko ([j0SpK9C7lHs @ 00:02:21])"
+          "source": "[Sunny Fedorenko — j0SpK9C7lHs @ 00:02:21]"
         }
       ],
       "sections": [
@@ -4421,7 +4435,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "d90ee1fb9b5c1d62"
+      "revision": "b3588918998dc648"
     },
     {
       "id": "Q7",
@@ -4435,7 +4449,7 @@
       "subtitle": "Gator lending vs. transactional lending, EMD funding and lender criteria, contracts for earnest money deposits, the seven Gator strategies, live-call deals and 200% returns, practitioner case studies, starting with little money, and critical reviews of the course and upsell concerns",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Gator lending, as Pace Morby teaches it, means funding the small, fast checks big lenders ignore, wholesaler earnest money deposits first, and charging a flat chunk instead of interest. The consensus economics: $1,000 to $3,000 out, $1,500 to $3,000 back, with headline deals such as $1,500 returning $5,000 and $5,000 returning $3,000 in ten days. Safety rests on getting onto the HUD, a contract clause routing the deposit back to the lender, signed seller releases and title confirmation by email and phone. Abdiel Garcia Rodriguez publishes hard terms: 5% or $350 upfront, EMD loans up to 60 days, transactional money at 2% plus 0.2% per day. Crushing REI counters that EMD is overrated and posted about 10% of the time in Michigan, while Tom McKay's guest spent close to $10,000 across the stack and saw EMD offers draw no engagement.",
+      "executive_summary": "Gator lending, as Pace Morby teaches it, means funding the small, fast checks big lenders ignore, wholesaler earnest money deposits first, and charging a flat chunk instead of interest. The consensus economics: $1,000 to $3,000 out, $1,500 to $3,000 back, with headline deals such as $1,500 returning $5,000 and $5,000 returning $3,000 in ten days. Safety rests on getting onto the HUD, a contract clause routing the deposit back to the lender, signed seller releases and title confirmation by email and phone. Abdiel Garcia Rodriguez publishes hard terms: 5% or $350 upfront, EMD loans up to 60 days, transactional money at 2% plus 0.2% per day. Crushing REI counters that EMD is overrated and posted about 10% of the time in Michigan, while Tom McKay's guest spent close to $10,000 across the stack and saw EMD offers draw no engagement. [Pace Morby — A3l3Dg0cJLk @ 00:03:40]",
       "key_metrics": [
         {
           "label": "EMD Chunk Return on a Small Advance",
@@ -4443,7 +4457,7 @@
           "value": "$5,000 earned on a $1,500 EMD advance",
           "confidence": "attributed_practitioner_claim",
           "context": "Pace lends a wholesaler $1,500 of earnest money on a deal paying the wholesaler $25,000, on the condition that he is on the HUD.",
-          "source": "Pace Morby ([-9RSC5hpr9o @ 00:04:29])"
+          "source": "[Pace Morby — -9RSC5hpr9o @ 00:04:29]"
         },
         {
           "label": "Wholesalers Without EMD Cash",
@@ -4451,7 +4465,7 @@
           "value": "85%",
           "confidence": "attributed_practitioner_claim",
           "context": "Pace's estimate of the share of wholesalers who lack earnest money, the core demand behind Gator 1.0.",
-          "source": "Pace Morby ([iVg9EsSij2c @ 00:00:00])"
+          "source": "[Pace Morby — iVg9EsSij2c @ 00:00:00]"
         },
         {
           "label": "Transactional Funding Day-Rate",
@@ -4459,7 +4473,7 @@
           "value": "2% for the first 24 hours ($2,000 minimum) plus 0.2% per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Abdiel Garcia Rodriguez's published pricing for transactional funding, always funded to escrow.",
-          "source": "Abdiel Garcia Rodriguez ([min0RpX32uc @ 00:07:09])"
+          "source": "[Abdiel Garcia Rodriguez — min0RpX32uc @ 00:07:09]"
         },
         {
           "label": "Ten-Day EMD Loan Payout",
@@ -4467,7 +4481,7 @@
           "value": "$3,000 return on a $5,000, 10-day loan ($8,000 wired back)",
           "confidence": "attributed_practitioner_claim",
           "context": "Gator lender funds Pace's EMD on a sub-to deal with a 10-day inspection period; Pace carries no cost in the deal.",
-          "source": "Pace Morby ([qbBAO0ozP-0 @ 00:20:35])"
+          "source": "[Pace Morby — qbBAO0ozP-0 @ 00:20:35]"
         }
       ],
       "sections": [
@@ -4767,12 +4781,12 @@
       "pull_quote": "\"People are paying 25 grand to find your 25 grand.\" — Pace Morby (OBl7C-hFLY4 @ 00:04:58).",
       "diagram_id": "diag-01-double-close-sequence",
       "action_checklist": [
-        "Build a Prime Corporate Services line of credit to fund EMD loans without your own cash; a student with poor credit got a $2,000 line in two weeks (Pace Morby, 7yVZPbb03bc @ 00:18:27).",
-        "Call investor-friendly title and escrow officers off a list; roughly every 10th said they could have used you last week (Pace Morby, z2rCv8gn1cE @ 00:24:54).",
-        "Pitch wholesalers in Facebook groups with three offers: underwriting deals, reviving dead leads, and transactional lending (Pace Morby, -9RSC5hpr9o @ 00:08:42).",
-        "Paper every EMD loan with a JV agreement, EMD loan agreement, assignment of EMD, and signed mutual release (Abdiel Garcia Rodriguez, min0RpX32uc @ 00:02:59).",
-        "Make funding conditional on being on the HUD so your fee is paid at closing (Pace Morby, 7yVZPbb03bc @ 00:12:40).",
-        "Ask every borrower how many deals they have completed; 25 completed deals is a signal (Pace Morby, OBl7C-hFLY4 @ 00:06:41)."
+        "Build a Prime Corporate Services line of credit to fund EMD loans without your own cash; a student with poor credit got a $2,000 line in two weeks (Pace Morby, 7yVZPbb03bc @ 00:18:27). [Pace Morby — T5jtdYhM6tQ @ 00:05:26]",
+        "Call investor-friendly title and escrow officers off a list; roughly every 10th said they could have used you last week (Pace Morby, z2rCv8gn1cE @ 00:24:54). [Pace Morby — z2rCv8gn1cE @ 00:24:54]",
+        "Pitch wholesalers in Facebook groups with three offers: underwriting deals, reviving dead leads, and transactional lending (Pace Morby, -9RSC5hpr9o @ 00:08:42). [Pace Morby — 7yVZPbb03bc @ 00:12:40]",
+        "Paper every EMD loan with a JV agreement, EMD loan agreement, assignment of EMD, and signed mutual release (Abdiel Garcia Rodriguez, min0RpX32uc @ 00:02:59). [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:03:23]",
+        "Make funding conditional on being on the HUD so your fee is paid at closing (Pace Morby, 7yVZPbb03bc @ 00:12:40). [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:03:23]",
+        "Ask every borrower how many deals they have completed; 25 completed deals is a signal (Pace Morby, OBl7C-hFLY4 @ 00:06:41). [Pace Morby — 7yVZPbb03bc @ 00:12:40]"
       ],
       "statutory_citations": [
         {
@@ -5086,7 +5100,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "e602d5a7ffc814a6"
+      "revision": "f92c6b7d8d20f541"
     },
     {
       "id": "Q8",
@@ -5100,7 +5114,7 @@
       "subtitle": "Loan-type fundamentals for new funders, same-day double close programs, interim financing for agent-wholesaler deals, funding students and title-company referrals, lead targeting and fixes, the three reasons funding businesses fail, and the 138-deal blueprint",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners running transactional desks agree the product is simple: front the full A-to-B purchase price, release it only after the B-to-C buyer's money sits in escrow, and collect the wire back the same day. Pricing clusters at 1 to 2 points on double closes, with Oroton laddering from 2 points down to 1.25 on volume and EZ Real Estate Platform's Pete charging 1% or less, while EMD funders charge 20 to 50% of a refundable deposit. Ryan Schrope reports $3.7M funded in 30 days for about $83K profit and $149K in a single December using other people's capital split 50/50. Disagreements: Clicks Geek runs no underwriting while Mandy Cartahenna underwrites acquisition only; time windows range from under 24 hours to three business days; and Greg pushes '$0' funding baked into a buyer premium against a race to the bottom.",
+      "executive_summary": "Practitioners running transactional desks agree the product is simple: front the full A-to-B purchase price, release it only after the B-to-C buyer's money sits in escrow, and collect the wire back the same day. Pricing clusters at 1 to 2 points on double closes, with Oroton laddering from 2 points down to 1.25 on volume and EZ Real Estate Platform's Pete charging 1% or less, while EMD funders charge 20 to 50% of a refundable deposit. Ryan Schrope reports $3.7M funded in 30 days for about $83K profit and $149K in a single December using other people's capital split 50/50. Disagreements: Clicks Geek runs no underwriting while Mandy Cartahenna underwrites acquisition only; time windows range from under 24 hours to three business days; and Greg pushes '$0' funding baked into a buyer premium against a race to the bottom. [Ryan Schrope — N4o948Y1Q-U @ 00:08:38]",
       "key_metrics": [
         {
           "label": "Double-Close Fee on a $500K Purchase",
@@ -5108,7 +5122,7 @@
           "value": "1.5% = $7,500; split about $3,750 each with a capital partner",
           "confidence": "attributed_practitioner_claim",
           "context": "Ryan Schrope's own double-close pricing against a stated 1 to 3% market, with the money typically out one to two hours",
-          "source": "Ryan Schrope ([wpikXXbAYnE @ 00:24:45])"
+          "source": "[Ryan Schrope — wpikXXbAYnE @ 00:24:45]"
         },
         {
           "label": "30-Day Funded Volume and Profit",
@@ -5116,7 +5130,7 @@
           "value": "$3.7M funded, about $83K profit, 15 deals",
           "confidence": "attributed_practitioner_claim",
           "context": "Ryan Schrope's dashboard over 30 days, roughly one deal every other day, with single days hitting $34K and $20K",
-          "source": "Ryan Schrope ([xdTSPoFABEY @ 00:00:30])"
+          "source": "[Ryan Schrope — xdTSPoFABEY @ 00:00:30]"
         },
         {
           "label": "Oroton STF Volume Pricing Ladder",
@@ -5124,7 +5138,7 @@
           "value": "2 points standard; 1.75 at 3+ deals; 1.5 at 6+; 1.25 at 9+",
           "confidence": "attributed_practitioner_claim",
           "context": "OrotonEquities' published volume discounts on its 3-day STF transactional funding program",
-          "source": "OrotonEquities ([vtoojcHUwHU @ 00:02:29])"
+          "source": "[OrotonEquities — vtoojcHUwHU @ 00:02:29]"
         },
         {
           "label": "EMD Funding Fee",
@@ -5132,7 +5146,7 @@
           "value": "40% of the deposit ($2K on $5K); market range 20 to 50%",
           "confidence": "attributed_practitioner_claim",
           "context": "Ryan Schrope's earnest money deposit pricing for high-volume wholesalers and buyers, on deposits of about 1% of price",
-          "source": "Ryan Schrope ([wpikXXbAYnE @ 00:12:02])"
+          "source": "[Ryan Schrope — wpikXXbAYnE @ 00:12:02]"
         }
       ],
       "sections": [
@@ -5735,7 +5749,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "c4b9814058d92f06"
+      "revision": "55913b978c045637"
     },
     {
       "id": "Q9",
@@ -5749,7 +5763,7 @@
       "subtitle": "Becoming a private lender, the three types of lenders and paying them off, 75% ARV fix-and-flip loans, SDIRA co-lending, first-lien positioning, hard money vs. DSCR, private lending vs. transactional funding, JV agreement timing, scaling lending companies and software, and insider tips for getting funded",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators from hard money shops to coaching programs converge on one rule: match lender terms to the exit, lock first position, and never let the borrower run the deal without skin in the game. Pace Morby sorts capital into A, B and C lenders with different payoff clocks, while Ryan Dossey asks for 12 months when a project needs three. Pricing clusters at 12% plus 3 points for experienced flippers at SEP Capital, about 10% and 1 point for Gabrial Carter's High Roller borrowers, and 11.5-16% at Invest Away. Transactional funders charge a flat 14% or a small percentage fee for same-day double closes. The split: Toño Flores says private-lending paperwork protection means a legal battle and pushes 30-day transactional money, while Beth Pinkley Johnson maps four lending vehicles trading return against passivity.",
+      "executive_summary": "Operators from hard money shops to coaching programs converge on one rule: match lender terms to the exit, lock first position, and never let the borrower run the deal without skin in the game. Pace Morby sorts capital into A, B and C lenders with different payoff clocks, while Ryan Dossey asks for 12 months when a project needs three. Pricing clusters at 12% plus 3 points for experienced flippers at SEP Capital, about 10% and 1 point for Gabrial Carter's High Roller borrowers, and 11.5-16% at Invest Away. Transactional funders charge a flat 14% or a small percentage fee for same-day double closes. The split: Toño Flores says private-lending paperwork protection means a legal battle and pushes 30-day transactional money, while Beth Pinkley Johnson maps four lending vehicles trading return against passivity. [Toño Flores — fv1IoI6DQn8 @ 00:03:10]",
       "key_metrics": [
         {
           "label": "SEP Capital Base Loan Pricing",
@@ -5757,7 +5771,7 @@
           "value": "12% interest + 3 points for experienced flippers; 4-6 points for everyone else",
           "confidence": "attributed_practitioner_claim",
           "context": "Daniel Paloscio's base fix-and-flip pricing, covering roughly 50% of SEP Capital's loan volume",
-          "source": "Hard Money Mastermind ([9ISIUnJvomU @ 00:16:20])"
+          "source": "[Hard Money Mastermind — 9ISIUnJvomU @ 00:16:20]"
         },
         {
           "label": "Transactional Funding Loss Record",
@@ -5765,7 +5779,7 @@
           "value": "48 deals, zero losses, typical 30-day term (60 days max)",
           "confidence": "attributed_practitioner_claim",
           "context": "Toño Flores's transactional funding volume for the year, used for EMDs, double closings and the stack method",
-          "source": "Toño Flores ([fv1IoI6DQn8 @ 00:03:10])"
+          "source": "Toñ[o Flores — fv1IoI6DQn8 @ 00:03:10]"
         },
         {
           "label": "High Roller Program Terms",
@@ -5773,7 +5787,7 @@
           "value": "90% of purchase, 100% of rehab, 1 point, about 10%, no appraisal, 24-48 hour close",
           "confidence": "attributed_practitioner_claim",
           "context": "Gabrial Carter's program for borrowers with 3-4+ completed deals and a 680+ credit score",
-          "source": "Beyond The Deals Podcast ([tbL4i7Pr1EM @ 00:17:56])"
+          "source": "[Beyond The Deals Podcast — tbL4i7Pr1EM @ 00:17:56]"
         },
         {
           "label": "C-Bucket Lender Share",
@@ -5781,7 +5795,7 @@
           "value": "80% of lenders",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of Pace Morby's lenders who are investors learning the deals and exiting within 3 months to 2 years",
-          "source": "Pace Morby ([UtlUmrdNU8Y @ 00:05:30])"
+          "source": "[Pace Morby — UtlUmrdNU8Y @ 00:05:30]"
         }
       ],
       "sections": [
@@ -6400,7 +6414,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "394475c4a5f10a8d"
+      "revision": "91998617df70f6fd"
     },
     {
       "id": "Q10",
@@ -6414,7 +6428,7 @@
       "subtitle": "Promissory notes, deeds of trust, mortgages and pledges, land contracts, seller-financing notes, the private lender document set, liens and insurance, business loan agreements, usury laws (including California and litigation finance), predatory lending, and real estate joint venture agreements",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Private lenders and JV operators converge on one rule: the promissory note is the IOU, but the recorded deed of trust or mortgage is what lets you take the house. Hard Money Mastermind runs about 80 pages per loan, puts personal guarantees on 98% of deals, and treats the closing instruction letter as the single most important document. The Real Estate Lender pegs recording at $38, the lender title premium near $1,850, and insurance around $2,400 a year. Usury is the kill switch: Lender Link fixes California at a 10% APR cap with points included, Scott Horne pegs Texas at 18% individual and 24% corporate, and fees can turn a six-month loan into 50%. The split comes on JVs: Clint Coons calls JV agreements lawsuit generators, while Molly Tennant teaches them for quick $20,000 closing money.",
+      "executive_summary": "Private lenders and JV operators converge on one rule: the promissory note is the IOU, but the recorded deed of trust or mortgage is what lets you take the house. Hard Money Mastermind runs about 80 pages per loan, puts personal guarantees on 98% of deals, and treats the closing instruction letter as the single most important document. The Real Estate Lender pegs recording at $38, the lender title premium near $1,850, and insurance around $2,400 a year. Usury is the kill switch: Lender Link fixes California at a 10% APR cap with points included, Scott Horne pegs Texas at 18% individual and 24% corporate, and fees can turn a six-month loan into 50%. The split comes on JVs: Clint Coons calls JV agreements lawsuit generators, while Molly Tennant teaches them for quick $20,000 closing money. [Investor Army — ltZrMvVSfdw @ 00:02:46]",
       "key_metrics": [
         {
           "label": "Share of Loans Carrying Personal Guarantees",
@@ -6422,7 +6436,7 @@
           "value": "98% of loans; self-directed IRA loans are the exception, with LTV dropped from 65% to 50%",
           "confidence": "attributed_practitioner_claim",
           "context": "Jason of Hard Money Bankers, lending since 2007 across 4,000+ loans, on how the shop backs collateral with a named guarantor",
-          "source": "Hard Money Mastermind ([bNJYDcDSFxU @ 00:05:23])"
+          "source": "[Hard Money Mastermind — bNJYDcDSFxU @ 00:05:23]"
         },
         {
           "label": "California Usury Cap on Private Mortgage Loans",
@@ -6430,7 +6444,7 @@
           "value": "10% maximum, measured on an APR basis with points and fees included",
           "confidence": "attributed_practitioner_claim",
           "context": "Nema Daghbandan of Geraci Law Firm: business-purpose status does not exempt the loan, and a 9.99% note rate is not automatically safe",
-          "source": "Lender Link ([W1fiiFnsFhE @ 00:01:20])"
+          "source": "[Lender Link — W1fiiFnsFhE @ 00:01:20]"
         },
         {
           "label": "Texas Usury Caps by Borrower Type",
@@ -6438,7 +6452,7 @@
           "value": "18% for individuals, 24% for corporate entities",
           "confidence": "attributed_practitioner_claim",
           "context": "Scott Horne on Texas owner-finance limits, with points, origination, processing, appraisal and lender-required surveys counted toward APR",
-          "source": "Scott Horne's Owner Finance Network ([XdrwPF-D1FI @ 00:00:32])"
+          "source": "[Scott Horne's Owner Finance Network — XdrwPF-D1FI @ 00:00:32]"
         },
         {
           "label": "Default Interest Rate in Live Trial",
@@ -6446,7 +6460,7 @@
           "value": "21% default rate on a $5M loan; balance grew to about $6.4M",
           "confidence": "attributed_practitioner_claim",
           "context": "Ayala Law PA case where delayed refinancing let default interest accrue daily and a new lender retroactively assessed 21%+ on past late payments",
-          "source": "Ayala Law PA ([0cBnXayz9w4 @ 00:01:58])"
+          "source": "[Ayala Law PA — 0cBnXayz9w4 @ 00:01:58]"
         }
       ],
       "sections": [
@@ -7081,7 +7095,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "d76a2cfbe12af441"
+      "revision": "fe8f879a2e618b9b"
     },
     {
       "id": "Q11",
@@ -7095,7 +7109,7 @@
       "subtitle": "Buy-before-you-sell bridge loans and their alternatives, investor and commercial bridge loans with exit plans, hard money vs. bridge, how bridge loans go wrong, business lines of credit, velocity banking, high-limit business cards, and closing the small-business funding gap",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Bridge lenders, brokers, and loan officers agree that a bridge loan is short-term, equity-sized debt underwritten on the exit, sale or refinance, which lenders ask about before almost anything else. Residential buy-before-you-sell bridges cap at roughly 70% to 80% combined LTV over 6 to 12 months, and one program advances 70% of value at 0% interest for a fee of 2.4% or $9,000, whichever is higher. Investor bridges run 12 to 18 months at 70% to 75% leverage, tiered by deal count and FICO. They are priced at 11% to 12%, or 1 to 3 points plus higher rates. Line-of-credit operators preach building capacity before a crisis and paying interest only on draws. The fault lines are three: whether a HELOC, recast, or sale contingency beats bridge debt nine times out of 10; the 70% versus 80% cap; and whether revolving business credit should ever fund real estate.",
+      "executive_summary": "Bridge lenders, brokers, and loan officers agree that a bridge loan is short-term, equity-sized debt underwritten on the exit, sale or refinance, which lenders ask about before almost anything else. Residential buy-before-you-sell bridges cap at roughly 70% to 80% combined LTV over 6 to 12 months, and one program advances 70% of value at 0% interest for a fee of 2.4% or $9,000, whichever is higher. Investor bridges run 12 to 18 months at 70% to 75% leverage, tiered by deal count and FICO. They are priced at 11% to 12%, or 1 to 3 points plus higher rates. Line-of-credit operators preach building capacity before a crisis and paying interest only on draws. The fault lines are three: whether a HELOC, recast, or sale contingency beats bridge debt nine times out of 10; the 70% versus 80% cap; and whether revolving business credit should ever fund real estate. [Fast Business Lending — -EPbq7NKBZY @ 00:04:00]",
       "key_metrics": [
         {
           "label": "Zero-Interest Bridge Program Fee",
@@ -7103,7 +7117,7 @@
           "value": "2.4% or $9,000, whichever is higher",
           "confidence": "attributed_practitioner_claim",
           "context": "Fee on the non-lien program that advances up to about 70% of departing-home value at 0% interest and takes ownership if the home is unsold after 4 months",
-          "source": "The Mortgage Man - Steve Ferguson ([AGFnuSOGL68 @ 00:03:38])"
+          "source": "[The Mortgage Man - Steve Ferguson — AGFnuSOGL68 @ 00:03:38]"
         },
         {
           "label": "Private Bridge Interest Rate",
@@ -7111,7 +7125,7 @@
           "value": "11% to 12%, not index-tied",
           "confidence": "attributed_practitioner_claim",
           "context": "Rate set by an 8% to 10% investor return target; interest-only payments run about 1% of balance per month",
-          "source": "Rene Nelson ([VIt86OFRY3Y @ 00:43:19])"
+          "source": "[Rene Nelson — VIt86OFRY3Y @ 00:43:19]"
         },
         {
           "label": "Top-Tier Investor Bridge Leverage",
@@ -7119,7 +7133,7 @@
           "value": "75% (2+ deals, FICO 620+); 72.5% (1 deal); 70% (new, FICO 650+)",
           "confidence": "attributed_practitioner_claim",
           "context": "Leverage tiers on investment-property bridge loans to an LLC, loan sizes $115K to $8M, cash-out around 65%",
-          "source": "Easy Lending USA ([GcefOZxHIAg @ 00:03:53])"
+          "source": "[Easy Lending USA — GcefOZxHIAg @ 00:03:53]"
         },
         {
           "label": "Cost of a $20K Draw Over 6 Months",
@@ -7127,7 +7141,7 @@
           "value": "About $583 (bank) vs $1,800 to $3,488 (online lenders)",
           "confidence": "attributed_practitioner_claim",
           "context": "Interest charged only on the $20K drawn from a $50K line; a 1.55% monthly flat fee works out to roughly 31% APR",
-          "source": "Fast Business Lending ([-EPbq7NKBZY @ 00:02:17])"
+          "source": "[Fast Business Lending — -EPbq7NKBZY @ 00:02:17]"
         }
       ],
       "sections": [
@@ -7730,7 +7744,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "cdd9691d4f91cacb"
+      "revision": "80e1a20fc96cf94a"
     },
     {
       "id": "Q12",
@@ -7744,7 +7758,7 @@
       "subtitle": "0% APR card lists for new LLCs, bank approval sequences, avoiding denials, long-runway vs. many-card strategies, same-day stacks for real estate investors, CDFIs and the funding-business model, and case studies funding rentals, Airbnb listings, and Amazon arbitrage",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators agree the stack is won or lost on the personal file: 680 minimum, 720-plus preferred, utilization near 10%, two or fewer recent inquiries, and comparable personal limits that set the business ceiling. Chase goes first because it is the most inquiry-sensitive lender, and Colin Matthew turns an Ink Unlimited plus a transferred Ink Preferred limit into $70-100K at one bank. Seasoned checking deposits, in-branch applications and bureau-split sequencing move approvals from $5K to $50K tiers. Liquidation runs 2.5% to about 6% depending on the route. The splits are sharp: Gap Funding fires every application in one sitting while BetterWealth sequences Chase then US Bank; Colin Matthew disputes business inquiries off personal reports while Christopher Grant warns fraudulent disputes have closed accounts; Marvin Francois stops at three to four banks while Colin Matthew runs eleven.",
+      "executive_summary": "Operators agree the stack is won or lost on the personal file: 680 minimum, 720-plus preferred, utilization near 10%, two or fewer recent inquiries, and comparable personal limits that set the business ceiling. Chase goes first because it is the most inquiry-sensitive lender, and Colin Matthew turns an Ink Unlimited plus a transferred Ink Preferred limit into $70-100K at one bank. Seasoned checking deposits, in-branch applications and bureau-split sequencing move approvals from $5K to $50K tiers. Liquidation runs 2.5% to about 6% depending on the route. The splits are sharp: Gap Funding fires every application in one sitting while BetterWealth sequences Chase then US Bank; Colin Matthew disputes business inquiries off personal reports while Christopher Grant warns fraudulent disputes have closed accounts; Marvin Francois stops at three to four banks while Colin Matthew runs eleven. [Colin Matthew — WAqBw-d5K44 @ 00:01:42]",
       "key_metrics": [
         {
           "label": "Single Funding Round Ceiling",
@@ -7752,7 +7766,7 @@
           "value": "About $225K top end; about $100K average",
           "confidence": "attributed_practitioner_claim",
           "context": "Jack McColl's reported range for one 0% funding round on a fresh entity, with two LLCs called the optimal structure.",
-          "source": "BetterWealth ([ojWjbXNf-HI @ 00:35:16])"
+          "source": "[BetterWealth — ojWjbXNf-HI @ 00:35:16]"
         },
         {
           "label": "Chase Ink Stack After Limit Transfer",
@@ -7760,7 +7774,7 @@
           "value": "$70-100K at Chase alone",
           "confidence": "attributed_practitioner_claim",
           "context": "Ink Unlimited at $30-40K plus Ink Preferred at $40-60K, with the Preferred limit moved onto the 0% card after a seasoned checking deposit.",
-          "source": "Colin Matthew ([WAqBw-d5K44 @ 00:02:27])"
+          "source": "[Colin Matthew — WAqBw-d5K44 @ 00:02:27]"
         },
         {
           "label": "Capital-To-Revenue Jump",
@@ -7768,7 +7782,7 @@
           "value": "$110K across first two cards; $100K/month in sales within 5 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Amazon online arbitrage seller Sadik was stuck at $20-30K/month on cash only before deploying 0% card capital into inventory.",
-          "source": "Christopher Grant ([-M4ZoYEoh3k @ 00:01:16])"
+          "source": "[Christopher Grant — -M4ZoYEoh3k @ 00:01:16]"
         },
         {
           "label": "Bank Relationship Limit Gap",
@@ -7776,7 +7790,7 @@
           "value": "$20K cold versus $150K-plus with a relationship",
           "confidence": "attributed_practitioner_claim",
           "context": "Naam Wynn's measured gap between applying cold and applying to banks that already know you, with Chase at $75K versus $5-10K.",
-          "source": "Naam Wynn ([LktXzMB-Sis @ 00:05:04])"
+          "source": "[Naam Wynn — LktXzMB-Sis @ 00:05:04]"
         }
       ],
       "sections": [
@@ -8347,11 +8361,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "59b05db9edb5444e"
+      "revision": "a88b102d89dd80fb"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73954,
+  "total_word_count": 74069,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol030_lending_and_flash_funding_arbitrage_corpus.json.",
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:51Z"
 }

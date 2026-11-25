@@ -60,7 +60,7 @@
   "title": "FREIGHT BROKERAGE",
   "subtitle": "Niche into steel, lumber and machinery, post the $75,000 bond at a negotiated premium, win five great shippers with relentless touches, price from the truck up, lock accessorials into the rate con, and fence out double brokers before the cargo goes dark",
   "chapter_count": 12,
-  "total_word_count": 72899,
+  "total_word_count": 73001,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:43Z",
+  "provenance_verification": {
+    "volume_id": "vol-025-freight-brokerage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "2acaad447e02617324c7ddaf1e5167265c109ad56b42fcfa78d728b0266ab783",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Freight brokerage operators describe the business as a spread trade financed like a bank. You contract the shipper's rat",
+        "references": [
+          {
+            "channel": "The Finance Pro",
+            "video_id": "29d2gRCN8Ng",
+            "cited_sec": 975,
+            "ceil_bound": 1201,
+            "lexical_overlap": 40
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "All-In Authority Startup Cost $2,500-$3,500 (up to $3,500-$4,500 with weaker credit) Sum of the $300 FMCSA fee, BMC-84 p",
+        "references": [
+          {
+            "channel": "Matt Krause",
+            "video_id": "afV63okbAMs",
+            "cited_sec": 470,
+            "ceil_bound": 2286,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Monthly Tech Stack Burn ~$300/month Load board ~$150, vetting tool $50-$100, TMS ~$25 or free, and phone $30. About two ",
+        "references": [
+          {
+            "channel": "Matt Krause",
+            "video_id": "bP4Dnpd58PE",
+            "cited_sec": 704,
+            "ceil_bound": 2197,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Blended Brokerage Margin 12-18% blended; 8-12% dry van; 20-25% specialized Net revenue, or the spread, by freight type. ",
+        "references": [
+          {
+            "channel": "MillionsExplained",
+            "video_id": "An8HIad4rIg",
+            "cited_sec": 46,
+            "ceil_bound": 1150,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "One-Shipper Owner Income 5 loads/week x $200 = $50,000/year in margin Owner formula of loads times margin times weeks. F",
+        "references": [
+          {
+            "channel": "Matt Krause",
+            "video_id": "VD-td9ERDAU",
+            "cited_sec": 123,
+            "ceil_bound": 722,
+            "lexical_overlap": 19
+          }
+        ]
+      }
+    ]
+  }
 }

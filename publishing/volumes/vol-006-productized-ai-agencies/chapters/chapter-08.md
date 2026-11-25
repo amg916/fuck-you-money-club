@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The builders converge on focused call flows, business-specific knowledge, explicit human handoffs, and testing beyond a smooth demonstration. Alex Leischow connects specialized Vapi assistants into a squad and reports a lead callback within 10 seconds. Bland partitions insurance intake around safety, policy lookup, loss details, and escalation. Anthony Shoosh builds a prompted gym receptionist; Sonny Sangha uses Norm to generate and repair dental booking workflows. Platform verdicts split: Venture Harbour favors Vapi's cost and latency, while Alejo Pijuan favors Retell after deployment failures and support delays. Stephanie Nyarko chooses according to customization needs and agency size; David Alex prefers CloudTalk for businesses wanting an integrated phone system. Brendan Jowett puts the operational emphasis on simpler scope, post-call automation, and preserving human sales work.
+The builders converge on focused call flows, business-specific knowledge, explicit human handoffs, and testing beyond a smooth demonstration. Alex Leischow connects specialized Vapi assistants into a squad and reports a lead callback within 10 seconds. Bland partitions insurance intake around safety, policy lookup, loss details, and escalation. Anthony Shoosh builds a prompted gym receptionist; Sonny Sangha uses Norm to generate and repair dental booking workflows. Platform verdicts split: Venture Harbour favors Vapi's cost and latency, while Alejo Pijuan favors Retell after deployment failures and support delays. Stephanie Nyarko chooses according to customization needs and agency size; David Alex prefers CloudTalk for businesses wanting an integrated phone system. Brendan Jowett puts the operational emphasis on simpler scope, post-call automation, and preserving human sales work. [Brendan Jowett — Ky2Z6kGp1Vk @ 00:07:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Speed-to-lead demonstration | Callback within 10 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex Leischow ([8yIHmsMHMYc @ 00:15:01]) |
-| Retell standardized latency test | 714 milliseconds end-to-end | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Voice AI Decoded ([UiKoEHbio38 @ 00:07:37]) |
-| Vapi monthly comparison scenario | Around $180 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Venture Harbour ([ZVSDm5siKr4 @ 00:13:44]) |
-| CloudTalk AI entry package | $99 per month for 200 AI minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | David Alex ([Ucjk1DJkxuE @ 00:08:42]) |
+| Speed-to-lead demonstration | Callback within 10 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Leischow — 8yIHmsMHMYc @ 00:15:01] |
+| Retell standardized latency test | 714 milliseconds end-to-end | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Voice AI Decoded — UiKoEHbio38 @ 00:07:37] |
+| Vapi monthly comparison scenario | Around $180 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Venture Harbour — ZVSDm5siKr4 @ 00:13:44] |
+| CloudTalk AI entry package | $99 per month for 200 AI minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Alex — Ucjk1DJkxuE @ 00:08:42] |
 
 ## The Practitioner Consensus
 

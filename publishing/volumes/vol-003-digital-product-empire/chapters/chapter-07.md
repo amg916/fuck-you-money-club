@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners converge on a buyer-acquisition engine: sell a small, relevant result, recover acquisition spending through the offer stack, then sell the next useful product or service. Pete McPherson packages tools, systems, and strategy; Jonathan Montoya compares average cart value against customer acquisition cost; Pam Obasa adds a private invitation into coaching. The implementation can use HighLevel, Funnel Freedom, or system.io, with checkout bumps, upsells, delivery, and email follow-up. The disagreements matter. Mike at Sell Your Service reserves SLO for a customer-to-affiliate model paying full front-end commissions. Daniel Fazio demands immediate cash recovery, while Solo Marketer Funnels allows several days. Refund policies, entry prices, advertising budgets, and scaling methods also diverge. Failed trials, stalled ascension, broken checkout connections, and ad-account shutdowns expose the operational limits.
+The practitioners converge on a buyer-acquisition engine: sell a small, relevant result, recover acquisition spending through the offer stack, then sell the next useful product or service. Pete McPherson packages tools, systems, and strategy; Jonathan Montoya compares average cart value against customer acquisition cost; Pam Obasa adds a private invitation into coaching. The implementation can use HighLevel, Funnel Freedom, or system.io, with checkout bumps, upsells, delivery, and email follow-up. The disagreements matter. Mike at Sell Your Service reserves SLO for a customer-to-affiliate model paying full front-end commissions. Daniel Fazio demands immediate cash recovery, while Solo Marketer Funnels allows several days. Refund policies, entry prices, advertising budgets, and scaling methods also diverge. Failed trials, stalled ascension, broken checkout connections, and ad-account shutdowns expose the operational limits. [Daniel Fazio — By4MPc6yyFA @ 00:05:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Montoya's reported average cart value | $45 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jonathan Montoya ([lJzDn-Qma9o @ 00:12:14]) |
-| Fazio's initial order value | About $2,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daniel Fazio ([By4MPc6yyFA @ 00:05:13]) |
-| Obasa's early funnel milestone | $65,000 in 35 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pam Obasa ([Kgj8rFDeRIs @ 00:02:27]) |
-| Bjerk's entry-price conversion change | Conversions tripled after changing $27 to $17 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mariana Henninger ([Ii70ybaGJ68 @ 00:08:19]) |
+| Montoya's reported average cart value | $45 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jonathan Montoya — lJzDn-Qma9o @ 00:12:14] |
+| Fazio's initial order value | About $2,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daniel Fazio — By4MPc6yyFA @ 00:05:13] |
+| Obasa's early funnel milestone | $65,000 in 35 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pam Obasa — Kgj8rFDeRIs @ 00:02:27] |
+| Bjerk's entry-price conversion change | Conversions tripled after changing $27 to $17 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mariana Henninger — Ii70ybaGJ68 @ 00:08:19] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year.
+Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year. [Tyler Dutchover — ExcUj28jzzc @ 00:03:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Level-Funded Share of Lives in 50-500 Employee Groups | About 10% ten years ago to 45% today | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([wshiRRBh4Gs @ 00:05:06]) |
-| Level-Funded Surplus Refund Split | 50% to 80% of the leftover claims fund | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tyler Dutchover ([ExcUj28jzzc @ 00:03:47]) |
-| Carrier Load on Level-Funded Premium | About 25% above expected cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Blue Ocean Benefits & Consulting ([D23XjGg7o_g @ 00:05:15]) |
-| Self-Funded Plan Spend Going to Claims | 60% to 70% of total plan spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Self-Funded ([VPeObJ32l7M @ 00:01:40]) |
+| Level-Funded Share of Lives in 50-500 Employee Groups | About 10% ten years ago to 45% today | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:05:06] |
+| Level-Funded Surplus Refund Split | 50% to 80% of the leftover claims fund | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tyler Dutchover — ExcUj28jzzc @ 00:03:47] |
+| Carrier Load on Level-Funded Premium | About 25% above expected cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Blue Ocean Benefits & Consulting — D23XjGg7o_g @ 00:05:15] |
+| Self-Funded Plan Spend Going to Claims | 60% to 70% of total plan spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Self-Funded — VPeObJ32l7M @ 00:01:40] |
 
 ## Section 1: The Practitioner Consensus
 

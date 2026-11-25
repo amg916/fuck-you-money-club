@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: the importer of record owns the liability, and a broker cannot absorb it. Shapiro's compliance director targets a 95% entry-audit pass rate, audits monthly or quarterly in a spreadsheet, and pulls free ACE reports plus a $250 to $300 ITRA to expose unauthorized filers. Grassi and CargoTrans treat IEEPA refunds as a test of the whole entry: the CAPE checkbox attests to classification, origin and value, and a CSV upload pushes entries into liquidation, killing further PSCs, so file the cleanest entries first and spend the 6% interest on an audit. TRG and GHY push 5106 hygiene, bond queries and an IRS 147C before CBP voids an IOR. The split: IEEPA Tariff Watch sells counsel-led refund routes with privilege and cash advances in weeks, versus 1 to 3 year broker waits, while Grassi's team files directly through ACE.
+Practitioners converge on one rule: the importer of record owns the liability, and a broker cannot absorb it. Shapiro's compliance director targets a 95% entry-audit pass rate, audits monthly or quarterly in a spreadsheet, and pulls free ACE reports plus a $250 to $300 ITRA to expose unauthorized filers. Grassi and CargoTrans treat IEEPA refunds as a test of the whole entry: the CAPE checkbox attests to classification, origin and value, and a CSV upload pushes entries into liquidation, killing further PSCs, so file the cleanest entries first and spend the 6% interest on an audit. TRG and GHY push 5106 hygiene, bond queries and an IRS 147C before CBP voids an IOR. The split: IEEPA Tariff Watch sells counsel-led refund routes with privilege and cash advances in weeks, versus 1 to 3 year broker waits, while Grassi's team files directly through ACE. [IEEPA Tariff Watch — V9_1adwF1c8 @ 00:04:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Entry audit pass-rate target | At least 95% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shapiro ([cjNgBgUI1As @ 00:02:32]) |
-| CAPE Phase 1 declaration pass rate | 47,000 of 75,000 declarations passed (about 63%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Grassi ([xA8LxqtatDo @ 00:18:21]) |
-| ITRA report cost | $250 to $300 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shapiro ([cjNgBgUI1As @ 00:31:13]) |
-| Penalty mitigation outcome | $4M penalty reduced to $4,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Meaningful Mediation ([OFX0_mQm-Qo @ 00:15:49]) |
+| Entry audit pass-rate target | At least 95% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shapiro — cjNgBgUI1As @ 00:02:32] |
+| CAPE Phase 1 declaration pass rate | 47,000 of 75,000 declarations passed (about 63%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Grassi — xA8LxqtatDo @ 00:18:21] |
+| ITRA report cost | $250 to $300 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shapiro — cjNgBgUI1As @ 00:31:13] |
+| Penalty mitigation outcome | $4M penalty reduced to $4,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Meaningful Mediation — OFX0_mQm-Qo @ 00:15:49] |
 
 ## Section 1: The Practitioner Consensus
 

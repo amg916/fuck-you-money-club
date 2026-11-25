@@ -62,7 +62,8 @@
           "detection_metric": "100% private commercial disclosure compliance and licensed IP counsel review on all legal service offers",
           "fallback": "Operate strictly as a transparent legal-marketing directory or software platform connecting applicants with licensed USPTO trademark attorneys"
         }
-      ]
+      ],
+      "practitioner_reference": "[USPTOvideo — binARAl4AK8 @ 00:35:34]"
     },
     {
       "id": "amazon_asin_hijack_brand_protection_trigger",
@@ -92,7 +93,8 @@
           "detection_metric": "Zero false counterfeit filings and 100% unilateral Colgate-policy / material-difference legal review",
           "fallback": "Enforce strictly via lawful unilateral MAP policies, warranty/packaging material-difference rules, and supply-chain lot serialization rather than false IP strikes"
         }
-      ]
+      ],
+      "practitioner_reference": "[Torys LLP — ijF0IyvjXXg @ 00:02:09]"
     },
     {
       "id": "customs_first_sale_rule_valuation_arbitrage",
@@ -123,7 +125,8 @@
           "detection_metric": "Annual pre-audit verification of factory commercial invoices, bank wire proofs, and OECD transfer-pricing benchmark studies",
           "fallback": "Store encrypted factory invoices in a confidential customs-broker escrow vault (so the US buyer never sees the middleman's margin, while CBP auditors have full access) and back every program with a formal customs-counsel opinion letter"
         }
-      ]
+      ],
+      "practitioner_reference": "[USPTOvideo — binARAl4AK8 @ 00:35:34]"
     },
     {
       "id": "copyright_phash_reverse_image_statutory_settlement",
@@ -154,7 +157,8 @@
           "detection_metric": "Counsel rejection and counter-notice success rates",
           "fallback": "Withdraw unsupported demands and retain matching only for authorized monitoring and voluntary licensing"
         }
-      ]
+      ],
+      "practitioner_reference": "[freeCodeCamp Concepts — grui-CD6Uck @ 00:00:18]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -216,7 +220,7 @@
       "subtitle": "Licensing versus assignment, manufacturing and brand building; licensing fees, royalties, pure-play models and IP commercialization strategy",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Patent attorneys, licensing coaches and product founders converge on one fork: make it yourself, sell the rights outright through an assignment, or license them while keeping title. Licensing wins the consensus for inventors who want the licensee's money, staff and shelf space. inventRightTV contrasts an instant 20,000-store footprint with the quarter-million-dollar inventory float that venturing demands. The street numbers are royalties of 2 to 10% of wholesale (Patent Question), 3 to 5% and up to 10% (Patent pc), 5 to 20% (UpCounsel), and roughly 7 to 11% in software (ICIP). Deal mechanics run from exclusive, co-exclusive and sole grants to field-of-use and territory splits, per-unit caps, guaranteed minimums and equity. The sharpest disagreement is over assignment. Some practitioners frame a lump sum as a clean exit. ICIP reports inventors asking a million dollars while buyers offer five thousand.",
+      "executive_summary": "Patent attorneys, licensing coaches and product founders converge on one fork: make it yourself, sell the rights outright through an assignment, or license them while keeping title. Licensing wins the consensus for inventors who want the licensee's money, staff and shelf space. inventRightTV contrasts an instant 20,000-store footprint with the quarter-million-dollar inventory float that venturing demands. The street numbers are royalties of 2 to 10% of wholesale (Patent Question), 3 to 5% and up to 10% (Patent pc), 5 to 20% (UpCounsel), and roughly 7 to 11% in software (ICIP). Deal mechanics run from exclusive, co-exclusive and sole grants to field-of-use and territory splits, per-unit caps, guaranteed minimums and equity. The sharpest disagreement is over assignment. Some practitioners frame a lump sum as a clean exit. ICIP reports inventors asking a million dollars while buyers offer five thousand. [Patent Question — E7nUaZBoVeI @ 00:05:11]",
       "key_metrics": [
         {
           "label": "Inventor Royalty on Wholesale Sales",
@@ -224,7 +228,7 @@
           "value": "2 to 10% of wholesale sales",
           "confidence": "attributed_practitioner_claim",
           "context": "Rich Goldstein's typical royalty range for licensed inventions, varying by industry, while the company handles manufacturing, marketing and distribution",
-          "source": "Patent Question ([dlTT-hWgkB8 @ 00:00:43])"
+          "source": "[Patent Question — dlTT-hWgkB8 @ 00:00:43]"
         },
         {
           "label": "Quoted Royalty Rate Band",
@@ -232,7 +236,7 @@
           "value": "5 to 20%",
           "confidence": "attributed_practitioner_claim",
           "context": "General royalty range for patent licenses, with the warning that substantial profits require significant sales volume",
-          "source": "UpCounsel ([wiI7fBL42Vg @ 00:02:12])"
+          "source": "[UpCounsel — wiI7fBL42Vg @ 00:02:12]"
         },
         {
           "label": "Venturing Inventory Float",
@@ -240,7 +244,7 @@
           "value": "At least $250,000 floated, with retailers paying in 60 to 90 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Cash Stephen Key had to float to fill the retail pipeline for Walmart, Target and 7-Eleven orders when making and selling the product directly",
-          "source": "inventRightTV ([E5dH32uMqOY @ 00:05:05])"
+          "source": "[inventRightTV — E5dH32uMqOY @ 00:05:05]"
         },
         {
           "label": "Pure-Play Licensing EBITDA Margin",
@@ -248,7 +252,7 @@
           "value": "73 to 79%",
           "confidence": "attributed_practitioner_claim",
           "context": "EBITDA range for a pure-play music IP licensing model with near-zero incremental cost per additional stream",
-          "source": "INDIAN MARKETS DECODED ([3P0vRsEmqtY @ 00:04:02])"
+          "source": "[INDIAN MARKETS DECODED — 3P0vRsEmqtY @ 00:04:02]"
         }
       ],
       "sections": [
@@ -867,7 +871,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "2ab852131cfa8be3"
+      "revision": "94a8bc983d7e9366"
     },
     {
       "id": "Q2",
@@ -881,7 +885,7 @@
       "subtitle": "USPTO searches, application numbers, design searches, assignment records, provisional filing, licensing without patents and patent-practice boundaries",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Licensing practitioners converge on a lean protection stack: research first, file a provisional for perceived ownership, and keep title before licensing rights out. inventRightTV reports 99% of its students over 15 years licensed without a patent, uses $65 micro-entity provisionals, and pushes the licensee to fund the non-provisional, with a 7/5/1 tiered royalty. John Ferrell insists on knowing your price, refusing permanent assignment, and enforcing annual minimums. On the research side, Edel Patents and USPTO examiner Edward teach concept-based Boolean searching where parentheses alone cut one example from 316 hits to 46, plus traps around leading zeros, legacy syntax, and application numbers. Adam Diament and Patents Demystified mine assignment records for owners, collateral, and licensing contacts. The split: Edel dismisses Quick Search that Erinnae Baker teaches, while inventRightTV's Andrew hedges on going fully patent-free.",
+      "executive_summary": "Licensing practitioners converge on a lean protection stack: research first, file a provisional for perceived ownership, and keep title before licensing rights out. inventRightTV reports 99% of its students over 15 years licensed without a patent, uses $65 micro-entity provisionals, and pushes the licensee to fund the non-provisional, with a 7/5/1 tiered royalty. John Ferrell insists on knowing your price, refusing permanent assignment, and enforcing annual minimums. On the research side, Edel Patents and USPTO examiner Edward teach concept-based Boolean searching where parentheses alone cut one example from 316 hits to 46, plus traps around leading zeros, legacy syntax, and application numbers. Adam Diament and Patents Demystified mine assignment records for owners, collateral, and licensing contacts. The split: Edel dismisses Quick Search that Erinnae Baker teaches, while inventRightTV's Andrew hedges on going fully patent-free. [inventRightTV — CS31715RNQk @ 00:05:12]",
       "key_metrics": [
         {
           "label": "Students licensing without a patent",
@@ -889,7 +893,7 @@
           "value": "99% of students over 15 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of inventRightTV students who licensed product ideas with no issued patent, per the channel's own teaching track record",
-          "source": "inventRightTV ([CS31715RNQk @ 00:01:31])"
+          "source": "[inventRightTV — CS31715RNQk @ 00:01:31]"
         },
         {
           "label": "Micro entity provisional filing fee",
@@ -897,7 +901,7 @@
           "value": "$65 (income under $150k a year)",
           "confidence": "attributed_practitioner_claim",
           "context": "Cost of buying perceived ownership through a provisional patent application at the micro entity rate",
-          "source": "inventRightTV ([CS31715RNQk @ 00:05:30])"
+          "source": "[inventRightTV — CS31715RNQk @ 00:05:30]"
         },
         {
           "label": "Tiered royalty by patent status",
@@ -905,7 +909,7 @@
           "value": "7% granted / 5% pending / 1% never issues",
           "confidence": "attributed_practitioner_claim",
           "context": "Win-win royalty structure that ties the rate to whether the patent issues, stays pending, or never issues",
-          "source": "inventRightTV ([CS31715RNQk @ 00:11:10])"
+          "source": "[inventRightTV — CS31715RNQk @ 00:11:10]"
         },
         {
           "label": "Attorney fees for a patent application",
@@ -913,7 +917,7 @@
           "value": "About $6,000 to $18,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Attorney fee range quoted alongside provisional fees of $325/$130/$65 and nonprovisional fees of $400 to $2,000",
-          "source": "USPTOvideo ([binARAl4AK8 @ 00:29:33])"
+          "source": "[USPTOvideo — binARAl4AK8 @ 00:29:33]"
         }
       ],
       "sections": [
@@ -1518,7 +1522,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "7fc430b6cd927493"
+      "revision": "3bb9d9c6fe76b551"
     },
     {
       "id": "Q3",
@@ -1532,7 +1536,7 @@
       "subtitle": "Royalty-percentage negotiation, licensing versus manufacturing, Stephen Key's product earnings, Brian Walker's royalty story and practical patent monetization",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree that licensing means renting your rights to a company that already owns manufacturing and distribution, then collecting royalties without running a business. The rate band is tight. UpCounsel cites 3 to 6% of gross sales. Stephen Key and Andrew Krauss see about 5% most often, seven or eight when CAD, testing, or tooling is done, and over 10% only for Disney-level brands. The street mechanics are cheap: a $25 Kinko's prototype produced a contract in three days and $100,000 in first-year royalties, a three-hour toy built from shop parts generated about $10 million, and Key files provisional applications for $65. They split on tactics. Sef Chang lets the company crunch its numbers before naming a percentage. J.D. Houvener walks in with written walk-away terms. Jeff Schell trades royalty points for licensee-funded enforcement.",
+      "executive_summary": "Practitioners agree that licensing means renting your rights to a company that already owns manufacturing and distribution, then collecting royalties without running a business. The rate band is tight. UpCounsel cites 3 to 6% of gross sales. Stephen Key and Andrew Krauss see about 5% most often, seven or eight when CAD, testing, or tooling is done, and over 10% only for Disney-level brands. The street mechanics are cheap: a $25 Kinko's prototype produced a contract in three days and $100,000 in first-year royalties, a three-hour toy built from shop parts generated about $10 million, and Key files provisional applications for $65. They split on tactics. Sef Chang lets the company crunch its numbers before naming a percentage. J.D. Houvener walks in with written walk-away terms. Jeff Schell trades royalty points for licensee-funded enforcement. [inventRightTV — 5pNsi_2H-J4 @ 00:04:38]",
       "key_metrics": [
         {
           "label": "Most Common Consumer-Product Royalty Rate",
@@ -1540,7 +1544,7 @@
           "value": "About 5%",
           "confidence": "attributed_practitioner_claim",
           "context": "Key and Krauss call 5% the most common average they have seen across years of student licensing deals. They say it drops toward three for high-volume consumables and climbs to seven or eight when the inventor has done CAD, testing, or tooling.",
-          "source": "inventRightTV ([5pNsi_2H-J4 @ 00:04:38])"
+          "source": "[inventRightTV — 5pNsi_2H-J4 @ 00:04:38]"
         },
         {
           "label": "Typical Patent Royalty Range",
@@ -1548,7 +1552,7 @@
           "value": "3 to 6% of gross sales",
           "confidence": "attributed_practitioner_claim",
           "context": "UpCounsel's average range for patent royalty rates, which varies with industry, the uniqueness of the invention, and patent strength.",
-          "source": "UpCounsel ([mtxmo_OkhSw @ 00:00:30])"
+          "source": "[UpCounsel — mtxmo_OkhSw @ 00:00:30]"
         },
         {
           "label": "Light Chaser Lifetime Royalties",
@@ -1556,7 +1560,7 @@
           "value": "About $10 million, one third to the agent",
           "confidence": "attributed_practitioner_claim",
           "context": "Brian Walker's three-hour, zero-cost toy prototype, licensed to SRM Entertainment. Walker estimates it sold seven to eight hundred million dollars at retail.",
-          "source": "inventRightTV ([WEVVJ111b8o @ 00:04:33])"
+          "source": "[inventRightTV — WEVVJ111b8o @ 00:04:33]"
         },
         {
           "label": "Spin Label Annual Minimum Guarantees",
@@ -1564,7 +1568,7 @@
           "value": "$250,000 to $750,000 per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Key's rotating label paid royalties off and on for roughly 20 years. Minimum guarantees ranged from a quarter million dollars in some years to $750,000 in others.",
-          "source": "inventRightTV ([Se-TzTVqhfY @ 00:02:18])"
+          "source": "[inventRightTV — Se-TzTVqhfY @ 00:02:18]"
         }
       ],
       "sections": [
@@ -2167,7 +2171,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "8d4d764d69dd999f"
+      "revision": "7537819888b396d5"
     },
     {
       "id": "Q4",
@@ -2181,7 +2185,7 @@
       "subtitle": "Potential-licensee lists, open-innovation companies, company requirements, product pitches, unanswered outreach and AI-assisted commercialization",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Stephen Key, Andrew Krauss, Gateway's outreach team and Mark Reyland converge on one model: build a fit-checked list of 20 to 30 licensees, reach them through permission-based LinkedIn, email and phone outreach rather than portals, and arrive with a filed provisional, a works-like prototype and a one-sentence benefit. The numbers are concrete: ten connections per company, five companies in 30 minutes, follow-ups every five days with success at six to seven touches, provisionals near $60 to $65, and royalties of 5 to 8 percent on wholesale, with Reyland citing an 8 percent average. Disagreements are real: Krauss says many companies still hold at 5 percent, Key skips NDAs once a provisional is filed while Reyland asks companies to sign the inventor's own, and phone has dropped from first to last even as Chad insists on picking up the phone.",
+      "executive_summary": "Stephen Key, Andrew Krauss, Gateway's outreach team and Mark Reyland converge on one model: build a fit-checked list of 20 to 30 licensees, reach them through permission-based LinkedIn, email and phone outreach rather than portals, and arrive with a filed provisional, a works-like prototype and a one-sentence benefit. The numbers are concrete: ten connections per company, five companies in 30 minutes, follow-ups every five days with success at six to seven touches, provisionals near $60 to $65, and royalties of 5 to 8 percent on wholesale, with Reyland citing an 8 percent average. Disagreements are real: Krauss says many companies still hold at 5 percent, Key skips NDAs once a provisional is filed while Reyland asks companies to sign the inventor's own, and phone has dropped from first to last even as Chad insists on picking up the phone. [Patent Attorney Worldwide — B-E0dIbeMfg @ 00:01:29]",
       "key_metrics": [
         {
           "label": "Companies Contacted Per Deal",
@@ -2189,7 +2193,7 @@
           "value": "20 to 30 companies",
           "confidence": "attributed_practitioner_claim",
           "context": "Stephen Key's estimate of how many companies an inventor may need to reach before one signs a deal; most inventors never reach that count.",
-          "source": "inventRightTV ([IMLF0c7wOQI @ 00:00:51])"
+          "source": "[inventRightTV — IMLF0c7wOQI @ 00:00:51]"
         },
         {
           "label": "Follow-Ups Before Success",
@@ -2197,7 +2201,7 @@
           "value": "6 to 7 follow-ups, spaced every 5 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Key's follow-up data: 48 percent of people never follow up, 25 percent follow up twice, and success arrives at six to seven touches.",
-          "source": "inventRightTV ([1w_iTE7ZNso @ 00:27:54])"
+          "source": "[inventRightTV — 1w_iTE7ZNso @ 00:27:54]"
         },
         {
           "label": "Touches To Reach 52 Companies",
@@ -2205,7 +2209,7 @@
           "value": "500 to 1,000 touches",
           "confidence": "attributed_practitioner_claim",
           "context": "Dana, Gateway outreach manager, on the raw volume of calls, emails and messages needed to actually reach 52 companies.",
-          "source": "inventRightTV ([LO-vI8icz70 @ 00:30:34])"
+          "source": "[inventRightTV — LO-vI8icz70 @ 00:30:34]"
         },
         {
           "label": "Average Royalty Rate",
@@ -2213,7 +2217,7 @@
           "value": "8 percent average; most deals near 6 percent; ceiling 10 percent",
           "confidence": "attributed_practitioner_claim",
           "context": "Mark Reyland citing the National Royalty Guide average and the range of deals done, with As Seen On TV deals near 2.5 percent.",
-          "source": "Mark Reyland ([71FE9YR_9no @ 00:32:03])"
+          "source": "[Mark Reyland — 71FE9YR_9no @ 00:32:03]"
         }
       ],
       "sections": [
@@ -2523,12 +2527,12 @@
       "pull_quote": "“80% of the deals you could have closed will die because you don't know what the hell you're doing.” — inventRightTV (zdIFauqdSt8 @ 00:16:46).",
       "diagram_id": "diag-07-pitch-royalty-buckets",
       "action_checklist": [
-        "Build a hit list of at least 20 companies from your Walmart aisle, package 800 numbers and trade-show exhibitor lists, then contact about 10 first and refine (inventRightTV, mljygoL-peE @ 00:01:06).",
-        "Connect with about 10 people per company on LinkedIn with no message, covering 5 companies in 30 minutes (inventRightTV, 1w_iTE7ZNso @ 00:20:54).",
-        "Send a two-sentence pitch stating IP status, the product and the benefit, then offer a sell sheet or one-minute video and ask for a referral (inventRightTV, 1w_iTE7ZNso @ 00:26:10).",
-        "Dictate every feature into an AI tool, ask for 10 one-sentence benefit statements, and tailor the winner to each audience (inventRightTV, KOR6yXD1nTQ @ 00:05:17).",
-        "When a contact goes quiet, use the “I'm concerned, is everything okay” message and switch channels to voicemail, LinkedIn and email (inventRightTV, LO-vI8icz70 @ 00:04:20).",
-        "After every meeting, send a thank-you recap email as a paper trail and let time tick before replying to gain leverage (inventRightTV, zdIFauqdSt8 @ 00:31:37)."
+        "Build a hit list of at least 20 companies from your Walmart aisle, package 800 numbers and trade-show exhibitor lists, then contact about 10 first and refine (inventRightTV, mljygoL-peE @ 00:01:06). [inventRightTV — mljygoL-peE @ 00:02:25]",
+        "Connect with about 10 people per company on LinkedIn with no message, covering 5 companies in 30 minutes (inventRightTV, 1w_iTE7ZNso @ 00:20:54). [inventRightTV — 1w_iTE7ZNso @ 00:26:10]",
+        "Send a two-sentence pitch stating IP status, the product and the benefit, then offer a sell sheet or one-minute video and ask for a referral (inventRightTV, 1w_iTE7ZNso @ 00:26:10). [inventRightTV — 1w_iTE7ZNso @ 00:26:10]",
+        "Dictate every feature into an AI tool, ask for 10 one-sentence benefit statements, and tailor the winner to each audience (inventRightTV, KOR6yXD1nTQ @ 00:05:17). [inventRightTV — KOR6yXD1nTQ @ 00:05:17]",
+        "When a contact goes quiet, use the “I'm concerned, is everything okay” message and switch channels to voicemail, LinkedIn and email (inventRightTV, LO-vI8icz70 @ 00:04:20). [inventRightTV — LO-vI8icz70 @ 00:04:54]",
+        "After every meeting, send a thank-you recap email as a paper trail and let time tick before replying to gain leverage (inventRightTV, zdIFauqdSt8 @ 00:31:37). [inventRightTV — zdIFauqdSt8 @ 00:38:47]"
       ],
       "statutory_citations": [
         {
@@ -2842,7 +2846,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "a7579cbd233dac32"
+      "revision": "70d0bced475d0c66"
     },
     {
       "id": "Q5",
@@ -2856,7 +2860,7 @@
       "subtitle": "Royalties and equity, exclusive versus non-exclusive rights, binding clauses, joint development, board-game rights duration, reversion and sublicensing",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Licensing operators converge on one playbook: lock the commercial skeleton in a short term sheet, then fight over scope, money, and exit triggers in the definitive license. Term sheets are treated as non-binding except for exclusivity/no-shop and confidentiality, with expenses and validity dates sometimes binding too. Grant of rights is negotiated as a matrix of exclusivity, field, territory, and manufacture/use/sell rights, never handing over unvalued rights. Street numbers: royalties typically land at 3 to 7 percent with 5 percent as the anchor, industry bands run 0.1 to 25 percent, university equity runs 2 to 5 percent, and one board game publisher asks for five-year terms. Disagreements surface on exclusive versus non-exclusive economics, distribution reach versus headline rate, and whether rights revert when a licensee company is sold.",
+      "executive_summary": "Licensing operators converge on one playbook: lock the commercial skeleton in a short term sheet, then fight over scope, money, and exit triggers in the definitive license. Term sheets are treated as non-binding except for exclusivity/no-shop and confidentiality, with expenses and validity dates sometimes binding too. Grant of rights is negotiated as a matrix of exclusivity, field, territory, and manufacture/use/sell rights, never handing over unvalued rights. Street numbers: royalties typically land at 3 to 7 percent with 5 percent as the anchor, industry bands run 0.1 to 25 percent, university equity runs 2 to 5 percent, and one board game publisher asks for five-year terms. Disagreements surface on exclusive versus non-exclusive economics, distribution reach versus headline rate, and whether rights revert when a licensee company is sold. [Bao Tran, Esq. | Patent Attorney — SkIAUEkenak @ 00:09:28]",
       "key_metrics": [
         {
           "label": "Typical Royalty Rate",
@@ -2864,7 +2868,7 @@
           "value": "About 5% (3% to 7% average band)",
           "confidence": "attributed_practitioner_claim",
           "context": "Ryan Stewart's answer when pinned down on a typical product licensing royalty; final rate moves with category, leverage, and whether the product is already proven in the market.",
-          "source": "Licensing Basics ([uBnJLlSWMLk @ 00:02:31])"
+          "source": "[Licensing Basics — uBnJLlSWMLk @ 00:02:31]"
         },
         {
           "label": "Overall Royalty Range Across Industries",
@@ -2872,7 +2876,7 @@
           "value": "0.1% to 25%",
           "confidence": "attributed_practitioner_claim",
           "context": "Range of royalty rates as a percentage of sales or profits, varying widely by industry, patent strength, competition, and commercialization stage.",
-          "source": "UpCounsel ([cURFfKlt_Ek @ 00:00:15])"
+          "source": "[UpCounsel — cURFfKlt_Ek @ 00:00:15]"
         },
         {
           "label": "University Equity Stake in Startup Licensees",
@@ -2880,7 +2884,7 @@
           "value": "2% to 5% of equity",
           "confidence": "attributed_practitioner_claim",
           "context": "Bao Tran's range for equity taken in place of upfront cash from cash-poor startups, weighed against the nine-out-of-ten failure rate cited by VCs.",
-          "source": "Bao Tran, Esq. | Patent Attorney ([SkIAUEkenak @ 00:09:28])"
+          "source": "Bao Tran, Esq. | [Patent Attorney — SkIAUEkenak @ 00:09:28]"
         },
         {
           "label": "Average Flat-Fee License Review Cost",
@@ -2888,7 +2892,7 @@
           "value": "$440",
           "confidence": "attributed_practitioner_claim",
           "context": "Average flat-fee cost to have a lawyer review an IP license agreement, based on dozens of recent projects across US states; redlining and negotiation cost more.",
-          "source": "ContractsCounsel ([U51x7R7u71M @ 00:03:45])"
+          "source": "[ContractsCounsel — U51x7R7u71M @ 00:03:45]"
         }
       ],
       "sections": [
@@ -3491,7 +3495,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "f58d357eb563d974"
+      "revision": "e30ff0c129fd2129"
     },
     {
       "id": "Q6",
@@ -3505,7 +3509,7 @@
       "subtitle": "MIT, Columbia, Purdue and other university commercialization offices; research patenting, startup-license financials, medical technologies and shelved patents",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Tech transfer operators from MIT, Columbia, Ohio State, Salk, NYU, UW and FedTech agree the business is a lottery of home runs. Nelsen says only a dozen US offices make money at any time. Columbia's Herschwitz reports that 84% of universities lose money on a gross basis. Salk's director says two or three inventions drive 80-90% of revenue. The mechanics are tight. A provisional goes in before publication at $1,200-$1,500 and non-provisionals cost $15-30K. Income takes a 15% admin fee, then inventors split one-third. Startups get an option, then a license, with equity taken as deferred compensation. Royalties are back-loaded, and missing a diligence milestone triggers termination. Disagreements center on patent-first filing versus getting industry feedback before filing, and on exclusive versus non-exclusive grants: three of Columbia's four biggest earners were non-exclusive. Practitioners also split on whether foundation money is a red flag and whether a royalty ever goes up after signing.",
+      "executive_summary": "Tech transfer operators from MIT, Columbia, Ohio State, Salk, NYU, UW and FedTech agree the business is a lottery of home runs. Nelsen says only a dozen US offices make money at any time. Columbia's Herschwitz reports that 84% of universities lose money on a gross basis. Salk's director says two or three inventions drive 80-90% of revenue. The mechanics are tight. A provisional goes in before publication at $1,200-$1,500 and non-provisionals cost $15-30K. Income takes a 15% admin fee, then inventors split one-third. Startups get an option, then a license, with equity taken as deferred compensation. Royalties are back-loaded, and missing a diligence milestone triggers termination. Disagreements center on patent-first filing versus getting industry feedback before filing, and on exclusive versus non-exclusive grants: three of Columbia's four biggest earners were non-exclusive. Practitioners also split on whether foundation money is a red flag and whether a royalty ever goes up after signing. [American Physiological Society — jxdKIK4n-Dk @ 00:08:52]",
       "key_metrics": [
         {
           "label": "Licensing Revenue per Research Dollar",
@@ -3513,7 +3517,7 @@
           "value": "4 cents earned per $1 of research funding",
           "confidence": "attributed_practitioner_claim",
           "context": "Millar-Nicholson's math on AUTM survey data from 1991 to 2022, with $58B in revenue against university research funding over the 30-year period.",
-          "source": "Technology Licensing Office (TLO) ([BtnDins-U4g @ 00:26:21])"
+          "source": "Technology Licensing Office (TLO) ([Practitioner — BtnDins-U4g @ 00:26:21])"
         },
         {
           "label": "Universities Losing Money on Tech Transfer",
@@ -3521,7 +3525,7 @@
           "value": "84% lose money on a gross basis",
           "confidence": "attributed_practitioner_claim",
           "context": "Herschwitz's figure for US university offices, contrasted with Columbia sitting in the top 2-3 earners for 20 years.",
-          "source": "Columbia TechVentures ([ZzczaFujs3A @ 00:13:48])"
+          "source": "[Columbia TechVentures — ZzczaFujs3A @ 00:13:48]"
         },
         {
           "label": "MIT Inventor Royalty Share",
@@ -3529,7 +3533,7 @@
           "value": "1/3 to inventors after a 15% admin fee and patent-cost recovery",
           "confidence": "attributed_practitioner_claim",
           "context": "MIT TLO waterfall: departments, labs, centers and the General Fund take the remaining 2/3 of the economic benefit.",
-          "source": "Technology Licensing Office (TLO) ([2ADE7tP4bYM @ 00:10:33])"
+          "source": "Technology Licensing Office (TLO) ([Practitioner — 2ADE7tP4bYM @ 00:10:33])"
         },
         {
           "label": "Invention Success Rate",
@@ -3537,7 +3541,7 @@
           "value": "0.1% of disclosed inventions reach $1M cumulative (Stanford 0.8%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Ohio State's definition of a successful invention as at least $1M in cumulative revenue across all inventions ever disclosed.",
-          "source": "OSU Center for Clinical and Translational Science ([HKAvhkDKxNQ @ 00:27:16])"
+          "source": "[OSU Center for Clinical and Translational Science — HKAvhkDKxNQ @ 00:27:16]"
         }
       ],
       "sections": [
@@ -4140,7 +4144,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "e52170bb86c57f3e"
+      "revision": "9ba791a3babb35b2"
     },
     {
       "id": "Q7",
@@ -4154,7 +4158,7 @@
       "subtitle": "Brand versus product licensing, royalty rates, minimum guarantees, legal terms, licensing events, Disney, The Oodie and fashion-brand extensions",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree brand licensing is leasing protected IP: the licensee builds, ships and carries the risk while the licensor collects a royalty on wholesale or gross sales. Street numbers cluster: royalties run 2% to 15%, with 8% to 12% typical, hot entertainment and sports properties at 12% to 16%, food at 3% to 6%, and trading cards near 20%. The minimum guarantee is set at half the licensee's own year-one royalty projection and paid in four quarterly installments, the first on signing. Davie Fogarty's Oodie turned a first Warner Brothers drop into over $500,000 in weeks, but Fogarty warns that big-studio guarantees can sink small brands, pushing them toward niche licensors with low or zero guarantees. Operators split on control: licensors want discretionary approvals and room to exit exclusivity, licensees want fixed review windows and locked categories.",
+      "executive_summary": "Practitioners agree brand licensing is leasing protected IP: the licensee builds, ships and carries the risk while the licensor collects a royalty on wholesale or gross sales. Street numbers cluster: royalties run 2% to 15%, with 8% to 12% typical, hot entertainment and sports properties at 12% to 16%, food at 3% to 6%, and trading cards near 20%. The minimum guarantee is set at half the licensee's own year-one royalty projection and paid in four quarterly installments, the first on signing. Davie Fogarty's Oodie turned a first Warner Brothers drop into over $500,000 in weeks, but Fogarty warns that big-studio guarantees can sink small brands, pushing them toward niche licensors with low or zero guarantees. Operators split on control: licensors want discretionary approvals and room to exit exclusivity, licensees want fixed review windows and locked categories. [SeltzerLicensingGrp — MGH55iIT-A0 @ 00:03:25]",
       "key_metrics": [
         {
           "label": "Royalty Rate Operating Band",
@@ -4162,7 +4166,7 @@
           "value": "2% to 15%, normal number 8%, maybe 10%, maybe 12%",
           "confidence": "attributed_practitioner_claim",
           "context": "Daymond John's working range for issuing or obtaining a license, with 15% as the general high and 2% to 3% as the lowest really seen",
-          "source": "Daymond John ([knoob7eUS6Y @ 00:10:34])"
+          "source": "[Daymond John — knoob7eUS6Y @ 00:10:34]"
         },
         {
           "label": "Minimum Guarantee Rule Of Thumb",
@@ -4170,7 +4174,7 @@
           "value": "Guarantee 50% of projected royalties: $1,000,000 sales x 10% = $100,000 projected, $50,000 guaranteed",
           "confidence": "attributed_practitioner_claim",
           "context": "Stu Seltzer's method from Warner Brothers deal-making with 450 licensing partners, using the licensee's own sales projection",
-          "source": "SeltzerLicensingGrp ([qx___lyJ5yQ @ 00:04:30])"
+          "source": "[SeltzerLicensingGrp — qx___lyJ5yQ @ 00:04:30]"
         },
         {
           "label": "Advance And Payment Schedule",
@@ -4178,7 +4182,7 @@
           "value": "$60,000 guarantee paid as four $15,000 quarterly payments, first on contract signing",
           "confidence": "attributed_practitioner_claim",
           "context": "Industry-standard schedule for a Batman t-shirt deal at 12% on $1 million projected sales; multi-year terms multiply the guarantee",
-          "source": "SeltzerLicensingGrp ([MGH55iIT-A0 @ 00:04:03])"
+          "source": "[SeltzerLicensingGrp — MGH55iIT-A0 @ 00:04:03]"
         },
         {
           "label": "First License Launch Revenue",
@@ -4186,7 +4190,7 @@
           "value": "Over $500,000 in just a few weeks, completely sold out",
           "confidence": "attributed_practitioner_claim",
           "context": "The Oodie's first Warner Brothers license drop (Friends and Harry Potter assets), launched while Davie Fogarty still lived with family",
-          "source": "Davie Fogarty ([7U8vYps8fMk @ 00:01:35])"
+          "source": "[Davie Fogarty — 7U8vYps8fMk @ 00:01:35]"
         }
       ],
       "sections": [
@@ -4805,7 +4809,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "9e5e191aea3be86e"
+      "revision": "7fe8a379750d837c"
     },
     {
       "id": "Q8",
@@ -4819,7 +4823,7 @@
       "subtitle": "IP holding companies, unused assets, valuation, monetization costs, portfolio readiness, patent brokers, seller motivations, NPEs, Fractus, Arm and Qualcomm",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who buy, broker, fund, and assert patents converge on one rule: a patent with no evidence of use and no enforcement threat does not sell and does not license. Funders pass on 19 of every 20 portfolios, brokers accept one or two percent of intake, and money flows to claim-charted, multi-family portfolios backing cases with at least $100M in damages. The street numbers are blunt. US litigation runs $12-20M at full rates. The starting proceeds split is 50/30/20 between owner, funder, and law firm. Broker commissions run 10-30%, and sales take 6-18 months. Qualcomm's 3-5% per-phone royalty and Arm's $2.61B royalty line show the upside. Practitioners split on whether NPEs are essential leverage or a value-draining middleman, and on whether a falling buyer's market still rewards selling over licensing.",
+      "executive_summary": "Operators who buy, broker, fund, and assert patents converge on one rule: a patent with no evidence of use and no enforcement threat does not sell and does not license. Funders pass on 19 of every 20 portfolios, brokers accept one or two percent of intake, and money flows to claim-charted, multi-family portfolios backing cases with at least $100M in damages. The street numbers are blunt. US litigation runs $12-20M at full rates. The starting proceeds split is 50/30/20 between owner, funder, and law firm. Broker commissions run 10-30%, and sales take 6-18 months. Qualcomm's 3-5% per-phone royalty and Arm's $2.61B royalty line show the upside. Practitioners split on whether NPEs are essential leverage or a value-draining middleman, and on whether a falling buyer's market still rewards selling over licensing. [UpCounsel — xRRc9i7j5A8 @ 00:04:11]",
       "key_metrics": [
         {
           "label": "Litigation Funder Portfolio Rejection Rate",
@@ -4827,7 +4831,7 @@
           "value": "19 of every 20 portfolios passed on",
           "confidence": "attributed_practitioner_claim",
           "context": "Funders screen damages, venue, marking, prior licenses, grant interests, and market size, and examine technical merits last.",
-          "source": "IPWatchdog, Inc. ([pyi_x9MFGjs @ 00:23:42])"
+          "source": "[IPWatchdog, Inc. — pyi_x9MFGjs @ 00:23:42]"
         },
         {
           "label": "Starting Funded-Case Proceeds Split",
@@ -4835,7 +4839,7 @@
           "value": "50% patent owner / 30% funder / 20% law firm",
           "confidence": "attributed_practitioner_claim",
           "context": "This is the opening split for a funded patent case. The panel stressed that each case is very different.",
-          "source": "IPWatchdog, Inc. ([pyi_x9MFGjs @ 00:07:24])"
+          "source": "[IPWatchdog, Inc. — pyi_x9MFGjs @ 00:07:24]"
         },
         {
           "label": "Patent Broker Commission Range",
@@ -4843,7 +4847,7 @@
           "value": "10-30% of the sale price",
           "confidence": "attributed_practitioner_claim",
           "context": "Typical broker compensation on a patent sale. Most transactions take 6 to 18 months to complete.",
-          "source": "UpCounsel ([xRRc9i7j5A8 @ 00:04:11])"
+          "source": "[UpCounsel — xRRc9i7j5A8 @ 00:04:11]"
         },
         {
           "label": "Broker Intake Acceptance Rate",
@@ -4851,7 +4855,7 @@
           "value": "4-5 portfolios offered daily; accepted 1-2% of the time",
           "confidence": "attributed_practitioner_claim",
           "context": "Tangible IP's intake volume against the share of portfolios it actually agrees to broker.",
-          "source": "Clause 8 ([t98CwzofUz0 @ 00:32:03])"
+          "source": "[Clause 8 — t98CwzofUz0 @ 00:32:03]"
         }
       ],
       "sections": [
@@ -5151,12 +5155,12 @@
       "pull_quote": "'If there's no evidence of use that anyone is practicing these patents, I can always predict with 100% certainty that they will not sell.' Louis Carbonneau, Clause 8 (t98CwzofUz0 @ 00:34:27).",
       "diagram_id": "diag-04-protection-cost-stack",
       "action_checklist": [
-        "Run an IP audit for pivoted, discontinued or non-core assets, and drop patents that carry maintenance cost with no revenue so the money moves to new filings (Patent pc, Tv_OWgYldPw @ 00:01:22).",
-        "Build a patent taxonomy that maps every patent to product, segment revenue and growth curves before choosing what to monetize (IPWatchdog, Inc., 1UEOTCZ_qYA @ 00:06:23).",
-        "Vet in order: assertion potential with litigation-grade claim charts, validity including priority and 101, likely targets, then damages (Clause 8, t98CwzofUz0 @ 00:35:13).",
-        "Use claim charts as evidence of use and limit outreach to the entities that matter for the case, timed before budgets close (International Trade Council, _bueYwQ3iHE @ 00:34:17).",
-        "Prepare a sales package, run redacted outreach, and close on a purchase agreement with independent legal review (UpCounsel, xRRc9i7j5A8 @ 00:02:11).",
-        "Record the assignment with the USPTO through its forms and fees so both parties receive confirmation of the transfer (Berkeley Law & Technology Group, oRUwDt8nD5k @ 00:03:01)."
+        "Run an IP audit for pivoted, discontinued or non-core assets, and drop patents that carry maintenance cost with no revenue so the money moves to new filings (Patent pc, Tv_OWgYldPw @ 00:01:22). [Patent pc — Tv_OWgYldPw @ 00:00:40]",
+        "Build a patent taxonomy that maps every patent to product, segment revenue and growth curves before choosing what to monetize (IPWatchdog, Inc., 1UEOTCZ_qYA @ 00:06:23). [UpCounsel — xRRc9i7j5A8 @ 00:04:11]",
+        "Vet in order: assertion potential with litigation-grade claim charts, validity including priority and 101, likely targets, then damages (Clause 8, t98CwzofUz0 @ 00:35:13). [Clause 8 — t98CwzofUz0 @ 00:34:27]",
+        "Use claim charts as evidence of use and limit outreach to the entities that matter for the case, timed before budgets close (International Trade Council, _bueYwQ3iHE @ 00:34:17). [Clause 8 — t98CwzofUz0 @ 00:34:27]",
+        "Prepare a sales package, run redacted outreach, and close on a purchase agreement with independent legal review (UpCounsel, xRRc9i7j5A8 @ 00:02:11). [UpCounsel — xRRc9i7j5A8 @ 00:04:11]",
+        "Record the assignment with the USPTO through its forms and fees so both parties receive confirmation of the transfer (Berkeley Law & Technology Group, oRUwDt8nD5k @ 00:03:01). [Berkeley Law & Technology Group — oRUwDt8nD5k @ 00:01:59]"
       ],
       "statutory_citations": [
         {
@@ -5454,7 +5458,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "f329c94ccb4746fe"
+      "revision": "0946f162324de793"
     },
     {
       "id": "Q9",
@@ -5468,7 +5472,7 @@
       "subtitle": "Patent infringement, defenses and design-arounds; unauthorized sellers, compulsory licensing, photography ownership, image licenses, registration and fair use",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Photographers, IP litigators and patent analysts converge on one rule: without written permission or a license there is no right to use, and only the claims define a patent. Matthew Anderson says photographers keep copyright in '90 some percent' of client jobs. freeCodeCamp and DesignLab route users to CC0, Pixabay, Unsplash and CCSearch. Barbara Aboagye's ScienceDirect 'get rights and content' flow cleared a journal figure at a zero-fee quote. The ASMP speaker at B&H registers about 1,500 images for $35 with roughly six-week turnaround, because registering before infringement unlocks statutory damages of $750 to $150,000 per work, a range Visme repeats. Torys LLP warns that platforms remove listings but rarely do more, which turns cross-border enforcement into whack-a-mole. LawShelf puts willful patent infringement at up to 3x damages. Speakers split on how far fair use can be trusted versus simply creating original content.",
+      "executive_summary": "Photographers, IP litigators and patent analysts converge on one rule: without written permission or a license there is no right to use, and only the claims define a patent. Matthew Anderson says photographers keep copyright in '90 some percent' of client jobs. freeCodeCamp and DesignLab route users to CC0, Pixabay, Unsplash and CCSearch. Barbara Aboagye's ScienceDirect 'get rights and content' flow cleared a journal figure at a zero-fee quote. The ASMP speaker at B&H registers about 1,500 images for $35 with roughly six-week turnaround, because registering before infringement unlocks statutory damages of $750 to $150,000 per work, a range Visme repeats. Torys LLP warns that platforms remove listings but rarely do more, which turns cross-border enforcement into whack-a-mole. LawShelf puts willful patent infringement at up to 3x damages. Speakers split on how far fair use can be trusted versus simply creating original content. [Visme — ShCyD9TYhLY @ 00:06:10]",
       "key_metrics": [
         {
           "label": "Statutory damages per registered work",
@@ -5476,7 +5480,7 @@
           "value": "$750 minimum, up to $150,000 per work",
           "confidence": "attributed_practitioner_claim",
           "context": "Penalty range Visme cites for infringing a work registered with the US Copyright Office; the B&H ASMP speaker gives the same $750 to $150,000 per-infringement range.",
-          "source": "Visme ([ShCyD9TYhLY @ 00:00:18])"
+          "source": "[Visme — ShCyD9TYhLY @ 00:00:18]"
         },
         {
           "label": "Batch copyright registration cost and turnaround",
@@ -5484,7 +5488,7 @@
           "value": "About 1,500 images for $35; about 6 weeks, or about $700 to expedite",
           "confidence": "attributed_practitioner_claim",
           "context": "Registration economics from the ASMP speaker: fill out the form, pay, and send a deposit, which can be 600-pixel JPEGs.",
-          "source": "B&H Photo Video Pro Audio ([74bQUodJbWY @ 01:16:43])"
+          "source": "[B&H Photo Video Pro Audio — 74bQUodJbWY @ 01:16:43]"
         },
         {
           "label": "Share of client jobs where photographer keeps copyright",
@@ -5492,7 +5496,7 @@
           "value": "'90 some percent' of cases",
           "confidence": "attributed_practitioner_claim",
           "context": "Anderson's estimate of how often the photographer, not the paying client, retains copyright; clients cannot pass images to third parties, contests or editorials.",
-          "source": "Matthew Anderson ([manKMR61ho0 @ 00:02:57])"
+          "source": "[Matthew Anderson — manKMR61ho0 @ 00:02:57]"
         },
         {
           "label": "Willful patent infringement multiplier",
@@ -5500,7 +5504,7 @@
           "value": "Up to 3x damages",
           "confidence": "attributed_practitioner_claim",
           "context": "LawShelf's remedies breakdown: at least a reasonable royalty (Georgia-Pacific factors) or lost profits, enhanced up to 3x for willfulness, with attorney's fees in exceptional cases.",
-          "source": "LawShelf ([WtxlYb996kI @ 00:14:33])"
+          "source": "[LawShelf — WtxlYb996kI @ 00:14:33]"
         }
       ],
       "sections": [
@@ -6119,7 +6123,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "fcdd5f32dd81ac83"
+      "revision": "067717400df13e07"
     },
     {
       "id": "Q10",
@@ -6133,7 +6137,7 @@
       "subtitle": "Flowhaven agreement and approval workflows, royalty-audit red flags, publisher statements, book advances, author finances, contract pitfalls and ASC 606/PFRS 15",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Across music, publishing, brand, and patent licensing, practitioners agree royalty statements are wrong more often than not: Uncover Fraud cites up to 89% of audited licensees underreporting, and CPA Julie Tate finds errors about 75% of the time, typically 10-20% underreported. The consensus playbook is to lock audit rights, cost-shifting thresholds of 5-10%, and long look-back windows into the contract, then escalate from desktop review to formal audit. Street mechanics include Flowhaven's line-by-line contract-matched statement checks, Keith Bernstein's seasonal-quarter sampling with a 36-month fallback, Tate's per-ISBN unit tracking and BookScan checks at about $50-65 per ISBN, and BISG's proposed 35-field rights statement standard. Recoveries reportedly run 5-20 times audit cost. Disagreements center on gross versus net royalty bases, paying undisputed amounts immediately, and whether audits are worth their cost versus switching distributors.",
+      "executive_summary": "Across music, publishing, brand, and patent licensing, practitioners agree royalty statements are wrong more often than not: Uncover Fraud cites up to 89% of audited licensees underreporting, and CPA Julie Tate finds errors about 75% of the time, typically 10-20% underreported. The consensus playbook is to lock audit rights, cost-shifting thresholds of 5-10%, and long look-back windows into the contract, then escalate from desktop review to formal audit. Street mechanics include Flowhaven's line-by-line contract-matched statement checks, Keith Bernstein's seasonal-quarter sampling with a 36-month fallback, Tate's per-ISBN unit tracking and BookScan checks at about $50-65 per ISBN, and BISG's proposed 35-field rights statement standard. Recoveries reportedly run 5-20 times audit cost. Disagreements center on gross versus net royalty bases, paying undisputed amounts immediately, and whether audits are worth their cost versus switching distributors. [Uncover Fraud — 9Fku-QlhyHc @ 00:05:08]",
       "key_metrics": [
         {
           "label": "Audited licensees that underreport",
@@ -6141,7 +6145,7 @@
           "value": "Up to 89%",
           "confidence": "attributed_practitioner_claim",
           "context": "Royalty compliance report cited for licensees that underreport and underpay, whether intentionally or unintentionally",
-          "source": "Uncover Fraud ([9Fku-QlhyHc @ 00:03:28])"
+          "source": "[Uncover Fraud — 9Fku-QlhyHc @ 00:03:28]"
         },
         {
           "label": "Royalty recovery multiple versus audit cost",
@@ -6149,7 +6153,7 @@
           "value": "5 to 20 times the cost of the audit",
           "confidence": "attributed_practitioner_claim",
           "context": "Findings from royalty audits and royalty compliance investigations on recoveries relative to audit spend",
-          "source": "Uncover Fraud ([9Fku-QlhyHc @ 00:05:08])"
+          "source": "[Uncover Fraud — 9Fku-QlhyHc @ 00:05:08]"
         },
         {
           "label": "Frequency of errors in reviewed royalty statements",
@@ -6157,7 +6161,7 @@
           "value": "About 75% of the time",
           "confidence": "attributed_practitioner_claim",
           "context": "Julie Tate, CPA, on how often her publisher royalty reviews find errors; underreporting typically runs 10-20%",
-          "source": "Authors Guild ([NrMiKZwGTD4 @ 00:45:56])"
+          "source": "[Authors Guild — NrMiKZwGTD4 @ 00:45:56]"
         },
         {
           "label": "Audit cost reimbursement trigger",
@@ -6165,7 +6169,7 @@
           "value": "Underpayment finding of 5% or greater",
           "confidence": "attributed_practitioner_claim",
           "context": "Contract term Tate tells authors to insert so the publisher reimburses the cost of the audit",
-          "source": "Authors Guild ([NrMiKZwGTD4 @ 00:57:10])"
+          "source": "[Authors Guild — NrMiKZwGTD4 @ 00:57:10]"
         }
       ],
       "sections": [
@@ -6786,7 +6790,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "2d6e94acf0673784"
+      "revision": "f5c9cb2ec0113205"
     },
     {
       "id": "Q11",
@@ -6800,7 +6804,7 @@
       "subtitle": "Sync catalogs, music libraries, agents, supervisors, sub-publishers, placement earnings, publishing deals, recoupment, podcast music rights and artist memberships",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across sync, art, publishing and knowledge licensing converge on one rule: rent permission, keep the asset, and stack time-limited licenses into a compounding catalog. Michael Elsner reports 3,000-plus placements and a modeled climb from roughly $2,000 in year one to $75,000-$100,000 by year five as 20 songs a year multiply into stems, instrumentals and edits. Dr. Lauryn B turns a $2,000 course into a $20,000 term license by letting a business deploy it to every client. The street spec is exact: 48 kHz/24-bit WAVs, clean 8- or 16-bar edit points, sting outros, no samples, deep metadata. The money depends on the route: agencies take 25-50% of the fee, most libraries keep the fee and publishing, and major sub-publishers skim about 25% off the top. Operators split on exclusivity and direct-to-supervisor pitching.",
+      "executive_summary": "Practitioners across sync, art, publishing and knowledge licensing converge on one rule: rent permission, keep the asset, and stack time-limited licenses into a compounding catalog. Michael Elsner reports 3,000-plus placements and a modeled climb from roughly $2,000 in year one to $75,000-$100,000 by year five as 20 songs a year multiply into stems, instrumentals and edits. Dr. Lauryn B turns a $2,000 course into a $20,000 term license by letting a business deploy it to every client. The street spec is exact: 48 kHz/24-bit WAVs, clean 8- or 16-bar edit points, sting outros, no samples, deep metadata. The money depends on the route: agencies take 25-50% of the fee, most libraries keep the fee and publishing, and major sub-publishers skim about 25% off the top. Operators split on exclusivity and direct-to-supervisor pitching. [Majeston — 7t871xx-ysc @ 00:03:23]",
       "key_metrics": [
         {
           "label": "Knowledge License vs Course Price",
@@ -6808,7 +6812,7 @@
           "value": "$2,000 one-off course sale vs $20,000 term license of the same material",
           "confidence": "attributed_practitioner_claim",
           "context": "Dr. Lauryn B contrasts selling a course to one chiropractor with licensing it for a period of time so the practice can release it to all of its patients, framed as bulk pricing.",
-          "source": "Dr. Lauryn B ([QRv3A_DETg4 @ 00:05:53])"
+          "source": "[Dr. Lauryn B — QRv3A_DETg4 @ 00:05:53]"
         },
         {
           "label": "Year-Five Sync Catalog Income",
@@ -6816,7 +6820,7 @@
           "value": "$75,000 to $100,000 annually from 400 licensable assets",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Elsner's compounding model: 20 songs a year turned into licensable assets, starting near $2,000 in year one while earlier placements keep earning.",
-          "source": "Elite Music Coaching ([D6XhETdysBM @ 00:09:44])"
+          "source": "[Elite Music Coaching — D6XhETdysBM @ 00:09:44]"
         },
         {
           "label": "Placements From One Library Track",
@@ -6824,7 +6828,7 @@
           "value": "57 placements from a single track",
           "confidence": "attributed_practitioner_claim",
           "context": "Community member Jason placed 10 tracks with one library in 2022; the track Dark Thoughts kept getting used on Top Chef VIP International on Telemundo with no major deal, manager or label.",
-          "source": "ClintMusic ([2DYtoU6JVRA @ 00:05:58])"
+          "source": "[ClintMusic — 2DYtoU6JVRA @ 00:05:58]"
         },
         {
           "label": "Major Sub-Publisher Sync Fee Cut",
@@ -6832,7 +6836,7 @@
           "value": "About 25% off the top; $375 each to library and composer on a $1,000 placement",
           "confidence": "attributed_practitioner_claim",
           "context": "Randy McGravey's estimate of what sub-publishers such as Warner Chappell take before the library and composer split the remaining sync fee.",
-          "source": "Randy McGravey Music ([iF_Z6ikfzMo @ 00:11:11])"
+          "source": "[Randy McGravey Music — iF_Z6ikfzMo @ 00:11:11]"
         }
       ],
       "sections": [
@@ -7451,7 +7455,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "ebd99075d21b3c95"
+      "revision": "01699be472dd9c6e"
     },
     {
       "id": "Q12",
@@ -7465,7 +7469,7 @@
       "subtitle": "Operational-data monetization, AI-training permissions and ownership, dataset licensing, generative-AI copyright, NVIDIA license services, CAD licensing and patent-management agents",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners licensing digital IP, AI data and software converge on one rule: you license copies, never the asset, and every category of data, output, embedding and model must be named in the contract. Jason Varner and the micro1 team describe a manifest-driven AI-data pipeline that prices anonymized operational records like tickets and Slack exports at $100K to $3M-plus, closing in two to three weeks with payout around 60 days out. Gait Gain prices creative assets on an exclusive-premium versus non-exclusive-volume axis and warns stock sites take 50 to 80%. Software operators at NVIDIA, CAM Logic and 3HTi teach lease, token-pool and subscription mechanics. Disagreement centers on exclusivity versus selling to multiple labs, and on whether infringement sits at training or output.",
+      "executive_summary": "Practitioners licensing digital IP, AI data and software converge on one rule: you license copies, never the asset, and every category of data, output, embedding and model must be named in the contract. Jason Varner and the micro1 team describe a manifest-driven AI-data pipeline that prices anonymized operational records like tickets and Slack exports at $100K to $3M-plus, closing in two to three weeks with payout around 60 days out. Gait Gain prices creative assets on an exclusive-premium versus non-exclusive-volume axis and warns stock sites take 50 to 80%. Software operators at NVIDIA, CAM Logic and 3HTi teach lease, token-pool and subscription mechanics. Disagreement centers on exclusivity versus selling to multiple labs, and on whether infringement sits at training or output. [Jason Varner — 0ZCFBJ3aOOA @ 00:08:46]",
       "key_metrics": [
         {
           "label": "AI Data License Payout Range",
@@ -7473,7 +7477,7 @@
           "value": "$100K to $3M+ (with a $10M deal heard of)",
           "confidence": "attributed_practitioner_claim",
           "context": "Payout range Varner quotes for companies licensing operational data to AI labs, driven by exclusivity",
-          "source": "Jason Varner ([nKuxu_x-s6o @ 00:01:44])"
+          "source": "[Jason Varner — nKuxu_x-s6o @ 00:01:44]"
         },
         {
           "label": "Datasets Carrying Commercial Risk",
@@ -7481,7 +7485,7 @@
           "value": "65% of 221 datasets studied",
           "confidence": "attributed_practitioner_claim",
           "context": "OpenDataology study of public AI datasets; 62% explicitly bar commercial use and 107 use custom licenses",
-          "source": "The Linux Foundation ([bii4_gwgoBY @ 00:16:50])"
+          "source": "[The Linux Foundation — bii4_gwgoBY @ 00:16:50]"
         },
         {
           "label": "Stock Marketplace Commission",
@@ -7489,7 +7493,7 @@
           "value": "50-80% of each sale",
           "confidence": "attributed_practitioner_claim",
           "context": "Cut taken by stock sites on licensed digital assets, the reason for a hybrid owned-site plus marketplace model",
-          "source": "Gait Gain ([lvsa9U4qZJA @ 00:10:33])"
+          "source": "[Gait Gain — lvsa9U4qZJA @ 00:10:33]"
         },
         {
           "label": "Interest-to-Completion Timeline",
@@ -7497,7 +7501,7 @@
           "value": "2-3 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Actual time micro1 reports from owner interest to completed data license, against owner expectations of a complex process",
-          "source": "micro1 ([Sya3mBgQK7Q @ 00:11:30])"
+          "source": "[micro1 — Sya3mBgQK7Q @ 00:11:30]"
         }
       ],
       "sections": [
@@ -8122,11 +8126,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "e08c8d522f42d01d"
+      "revision": "59f5d05f2b747b34"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 71976,
+  "total_word_count": 72115,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol013_intellectual_property_licensing_corpus.json.",
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:20Z"
 }

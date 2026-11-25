@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Super Bowl seats come from a tightly carved allocation. Each competing team gets 17.5 percent, the host about 5 percent, and the other 29 clubs 1.2 percent each. The NFL routes the remaining 25.2 percent to hospitality partners such as NFL On Location and Prime Sport, which sell at market value. Face value starts near $950, but buyers can only reach it through season-holder raffles, roster allotments, sponsors, or contests. Brokers fill their boards from players, coaches, agents and team front-door deals, sometimes peeling seats off with $2,500 cash at pre-game parties. Reported resale floors ran from $3,500 to $4,500, with Ticketmaster listings up to $16,000 and other sites up to $30,000. Practitioners agree on two rules: stay on digital rails and distrust below-face offers. They split on whether prices sag toward kickoff, and on whether packages or a home couch deliver better value.
+Super Bowl seats come from a tightly carved allocation. Each competing team gets 17.5 percent, the host about 5 percent, and the other 29 clubs 1.2 percent each. The NFL routes the remaining 25.2 percent to hospitality partners such as NFL On Location and Prime Sport, which sell at market value. Face value starts near $950, but buyers can only reach it through season-holder raffles, roster allotments, sponsors, or contests. Brokers fill their boards from players, coaches, agents and team front-door deals, sometimes peeling seats off with $2,500 cash at pre-game parties. Reported resale floors ran from $3,500 to $4,500, with Ticketmaster listings up to $16,000 and other sites up to $30,000. Practitioners agree on two rules: stay on digital rails and distrust below-face offers. They split on whether prices sag toward kickoff, and on whether packages or a home couch deliver better value. [thumbsuprun — O-Sq4DDGKAY @ 00:04:02]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Per-Team Super Bowl Allocation | 17.5 percent per team, about 11,375 seats on a 65,000-ticket assumption | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | thumbsuprun ([O-Sq4DDGKAY @ 00:00:27]) |
-| Broker Inventory Sourced From Players, Coaches and Agents | About 80 percent, with prices starting at $3,500 apiece | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 24H SPORT ([pAU7eEVgp1A @ 00:00:40]) |
-| Face Value Versus Secondary Price | $950 face (players often hold $1,250 seats) versus about $4,000 on StubHub and TickPick | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 24H SPORT ([pAU7eEVgp1A @ 00:01:17]) |
-| Early-Season Seat-Rights Gamble | Nearly $4,300 for the rights; $11,300 total for two seats trading above $12,000 apiece | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ABC7 News Bay Area ([YZ3TuDNRcvw @ 00:00:54]) |
+| Per-Team Super Bowl Allocation | 17.5 percent per team, about 11,375 seats on a 65,000-ticket assumption | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [thumbsuprun — O-Sq4DDGKAY @ 00:00:27] |
+| Broker Inventory Sourced From Players, Coaches and Agents | About 80 percent, with prices starting at $3,500 apiece | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [24H SPORT — pAU7eEVgp1A @ 00:00:40] |
+| Face Value Versus Secondary Price | $950 face (players often hold $1,250 seats) versus about $4,000 on StubHub and TickPick | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [24H SPORT — pAU7eEVgp1A @ 00:01:17] |
+| Early-Season Seat-Rights Gamble | Nearly $4,300 for the rights; $11,300 total for two seats trading above $12,000 apiece | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ABC7 News Bay Area — YZ3TuDNRcvw @ 00:00:54] |
 
 ## The Practitioner Consensus: Face Value Is Locked Up, Resale Is the Real Market, Digital Is the Fraud Shield
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators buying government and fleet iron agree the profit is locked in at the hammer, not at resale. Casey LaDelle preaches hard bid limits, worst-case leak math, and skipping MaxForce trucks. Quentin of Iron King Inc. shows GovPlanet military trucks bought for $800 to $9,000, with the $9,000 LVSR swelling to $25,000 to $30,000 once missing ECUs and parts land. IronPlanet pitches inspected iron left at the seller's site, roughly 15 bids per item from over 130 countries, no-reserve live bidding, and a Make Offer channel where offers exceed prior bids. Dave Doing Things counters that the offer haggle felt like getting played, yet it closed around $9,100. Auction Reviews With Jeff logs hours and lot numbers on county and state fleet sales, while Welding and Wheeling grabs $3 to $300 small-iron flips.
+Operators buying government and fleet iron agree the profit is locked in at the hammer, not at resale. Casey LaDelle preaches hard bid limits, worst-case leak math, and skipping MaxForce trucks. Quentin of Iron King Inc. shows GovPlanet military trucks bought for $800 to $9,000, with the $9,000 LVSR swelling to $25,000 to $30,000 once missing ECUs and parts land. IronPlanet pitches inspected iron left at the seller's site, roughly 15 bids per item from over 130 countries, no-reserve live bidding, and a Make Offer channel where offers exceed prior bids. Dave Doing Things counters that the offer haggle felt like getting played, yet it closed around $9,100. Auction Reviews With Jeff logs hours and lot numbers on county and state fleet sales, while Welding and Wheeling grabs $3 to $300 small-iron flips. [IronPlanet — KyKSH6vNrZ8 @ 00:01:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| LMTV M1087 Landed Cost | $800 bid, about $1,000 with fees, plus $5,000 shipping | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | iron king productions ([vlBL3apKXg0 @ 00:07:14]) |
-| IronPlanet Bidder Reach | Over 15,000 bidders, about 15 bids per item, more than 130 countries | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | IronPlanet ([KyKSH6vNrZ8 @ 00:01:07]) |
-| Make Offer Final Price | Shown sold at $10,000; buyer pays about $9,100 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dave Doing Things ([8FXm7sOaFwg @ 00:02:52]) |
-| Landoll Trailer Projected vs Actual Profit | $20,000 projected; about $280 actual | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Casey LaDelle ([XAvSq6gx5KQ @ 01:04:09]) |
+| LMTV M1087 Landed Cost | $800 bid, about $1,000 with fees, plus $5,000 shipping | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [iron king productions — vlBL3apKXg0 @ 00:07:14] |
+| IronPlanet Bidder Reach | Over 15,000 bidders, about 15 bids per item, more than 130 countries | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [IronPlanet — KyKSH6vNrZ8 @ 00:01:07] |
+| Make Offer Final Price | Shown sold at $10,000; buyer pays about $9,100 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dave Doing Things — 8FXm7sOaFwg @ 00:02:52] |
+| Landoll Trailer Projected vs Actual Profit | $20,000 projected; about $280 actual | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Casey LaDelle — XAvSq6gx5KQ @ 01:04:09] |
 
 ## Section 1: The Practitioner Consensus
 

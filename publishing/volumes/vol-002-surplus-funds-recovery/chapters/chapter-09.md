@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners agree on the foundation: a signed fee agreement starts the case, but the money holder's requirements determine the filing packet. Eric Richardson, Alfred Taren, and Nick Fullmer reject universal paperwork; Greg at Overage Acquisition shows the deed purchase and tracked mailing that follow a returned contract. David Church walks clients through agreements rather than leaving signatures to chance. Reported costs include roughly $4 for Greg's deed copy, $25 for Fullmer's remote notarization, and Bob Diamond's $1,800–$2,000 judicial-claim budget. Their approaches diverge on attorney involvement, certified deeds, mobile versus remote notarization, and whether to submit early or assemble every required original first. Missing death certificates, incorrect ink, competing interests, and silent follow-up turn signed business into stalled business.
+The practitioners agree on the foundation: a signed fee agreement starts the case, but the money holder's requirements determine the filing packet. Eric Richardson, Alfred Taren, and Nick Fullmer reject universal paperwork; Greg at Overage Acquisition shows the deed purchase and tracked mailing that follow a returned contract. David Church walks clients through agreements rather than leaving signatures to chance. Reported costs include roughly $4 for Greg's deed copy, $25 for Fullmer's remote notarization, and Bob Diamond's $1,800–$2,000 judicial-claim budget. Their approaches diverge on attorney involvement, certified deeds, mobile versus remote notarization, and whether to submit early or assemble every required original first. Missing death certificates, incorrect ink, competing interests, and silent follow-up turn signed business into stalled business. [Surplus Systems — TA1G1Ejrb0M @ 00:03:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Online grant-deed copy | About $4 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Overage Acquisition ([X_Oq8vv4j_c @ 00:01:22]) |
-| Remote notarization experience | $25; less than 20 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nick Fullmer- Overage Syndicate ([GjL_3X5KneE @ 00:02:50]) |
-| Judicial-claim legal budget | $1,800–$2,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bob Diamond - America's Tax Sale Attorney ([6ElvJMKfF9g @ 00:03:19]) |
-| Missing death-certificate stall | Over a year on a $138,000 deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([MVCNlj7HQBQ @ 00:12:31]) |
+| Online grant-deed copy | About $4 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Overage Acquisition — X_Oq8vv4j_c @ 00:01:22] |
+| Remote notarization experience | $25; less than 20 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nick Fullmer- Overage Syndicate — GjL_3X5KneE @ 00:02:50] |
+| Judicial-claim legal budget | $1,800–$2,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bob Diamond - America's Tax Sale Attorney — 6ElvJMKfF9g @ 00:03:19] |
+| Missing death-certificate stall | Over a year on a $138,000 deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — MVCNlj7HQBQ @ 00:12:31] |
 
 ## The Practitioner Consensus
 

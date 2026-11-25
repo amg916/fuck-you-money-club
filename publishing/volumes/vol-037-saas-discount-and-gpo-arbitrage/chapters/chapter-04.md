@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Adobe's VIP Marketplace is the forced successor to classic VIP, and every channel operator who spoke treats it as a migrate-or-exit event: Bechtle UK flagged commercial VIP end-of-life for January 2025, AppXite says partners will soon be unable to transact Adobe any other way, and TD SYNNEX Spain opened reselling without certification. The street mechanics are consistent: four price levels keyed to per-customer seat counts, auto-renewal on the anniversary date, a 14-day return window replacing VIP's 30 days, and licenses landing in the admin console within minutes instead of roughly 5 days. Operators split on the transfer itself, with TD SYNNEX running it partner-side without customer involvement while Bechtle requires the customer admin to enter the agreement number, and on how late renewal changes can be pushed: SoftwareOne says two days out, TD SYNNEX says one.
+Adobe's VIP Marketplace is the forced successor to classic VIP, and every channel operator who spoke treats it as a migrate-or-exit event: Bechtle UK flagged commercial VIP end-of-life for January 2025, AppXite says partners will soon be unable to transact Adobe any other way, and TD SYNNEX Spain opened reselling without certification. The street mechanics are consistent: four price levels keyed to per-customer seat counts, auto-renewal on the anniversary date, a 14-day return window replacing VIP's 30 days, and licenses landing in the admin console within minutes instead of roughly 5 days. Operators split on the transfer itself, with TD SYNNEX running it partner-side without customer involvement while Bechtle requires the customer admin to enter the agreement number, and on how late renewal changes can be pushed: SoftwareOne says two days out, TD SYNNEX says one. [Bechtle UK — v3ZCe1YINus @ 00:03:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| VIPMP Volume Level Ladder | Level 1 up to 9 units; price breaks at 10-49, 50-99 and 100+ units | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TD SYNNEX Spain ([824bcq4wI-Q @ 00:09:09]) |
-| New License Return Window | 14 days (vs. 30 days, or up to 120 days with penalty, under VIP) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TD SYNNEX Spain ([824bcq4wI-Q @ 00:17:35]) |
-| Order-to-Console Provisioning Time | About 5 days under VIP vs. minutes under VIPM | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bechtle UK ([v3ZCe1YINus @ 00:11:55]) |
-| Buying Cycle Steps | Approximately 8 steps under VIP reduced to 4 under VIPM | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bechtle UK ([v3ZCe1YINus @ 00:04:18]) |
+| VIPMP Volume Level Ladder | Level 1 up to 9 units; price breaks at 10-49, 50-99 and 100+ units | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TD SYNNEX Spain — 824bcq4wI-Q @ 00:09:09] |
+| New License Return Window | 14 days (vs. 30 days, or up to 120 days with penalty, under VIP) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TD SYNNEX Spain — 824bcq4wI-Q @ 00:17:35] |
+| Order-to-Console Provisioning Time | About 5 days under VIP vs. minutes under VIPM | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bechtle UK — v3ZCe1YINus @ 00:11:55] |
+| Buying Cycle Steps | Approximately 8 steps under VIP reduced to 4 under VIPM | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bechtle UK — v3ZCe1YINus @ 00:04:18] |
 
 ## Section 1: The Practitioner Consensus
 

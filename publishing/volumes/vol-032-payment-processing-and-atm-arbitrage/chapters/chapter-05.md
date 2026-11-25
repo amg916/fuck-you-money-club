@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Payments operators agree there are three legal ways to pass card fees to buyers: surcharging, cash discounting, and dual pricing. They also agree that the posted price, not the program name, decides which rules apply. Surcharging is boxed in: credit only, never debit, a 3% cap under Visa, thirty days' notice, door and till signage, and a separate receipt line. That ceiling is why Global Legal Law Firm's James Huber and Ryan Anthony both rank dual pricing first. The street math: a 3.99% card price on $100,000 needs roughly a 3.84% statement rate to net the merchant zero, cash discount runs at a 4% going rate, and fines for sloppy programs start at $1,000. Practitioners split on cap levels, on whether customers walk away, and on whether Australia's surcharge ban simply moves the cost into higher shelf prices.
+Payments operators agree there are three legal ways to pass card fees to buyers: surcharging, cash discounting, and dual pricing. They also agree that the posted price, not the program name, decides which rules apply. Surcharging is boxed in: credit only, never debit, a 3% cap under Visa, thirty days' notice, door and till signage, and a separate receipt line. That ceiling is why Global Legal Law Firm's James Huber and Ryan Anthony both rank dual pricing first. The street math: a 3.99% card price on $100,000 needs roughly a 3.84% statement rate to net the merchant zero, cash discount runs at a 4% going rate, and fines for sloppy programs start at $1,000. Practitioners split on cap levels, on whether customers walk away, and on whether Australia's surcharge ban simply moves the cost into higher shelf prices. [POS Nexus — ZAtYPaS2xkA @ 00:01:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Visa Credit Surcharge Ceiling | Capped at cost of acceptance and never more than 3% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | POS Nexus ([m1nRWuyd4rI @ 00:00:36]) |
-| Dual Pricing Statement Offset Rate | 3.99% card price on $100,000 requires about 3.84% charged | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([ZRmKamGyTPc @ 00:03:07]) |
-| Non-Compliant Cash Discount Fine Ladder | $1,000 first fine, plus $5,000 if not fixed in about 30 to 45 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ryan Anthony ([KsqD8Ch93YI @ 00:11:14]) |
-| Surcharge Purchase Cancellation Rate | 32% of surcharging businesses see customers cancel occasionally or frequently | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TODAY ([ahGJLcVvtj0 @ 00:01:42]) |
+| Visa Credit Surcharge Ceiling | Capped at cost of acceptance and never more than 3% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [POS Nexus — m1nRWuyd4rI @ 00:00:36] |
+| Dual Pricing Statement Offset Rate | 3.99% card price on $100,000 requires about 3.84% charged | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — ZRmKamGyTPc @ 00:03:07] |
+| Non-Compliant Cash Discount Fine Ladder | $1,000 first fine, plus $5,000 if not fixed in about 30 to 45 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ryan Anthony — KsqD8Ch93YI @ 00:11:14] |
+| Surcharge Purchase Cancellation Rate | 32% of surcharging businesses see customers cancel occasionally or frequently | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TODAY — ahGJLcVvtj0 @ 00:01:42] |
 
 ## Section 1: The Practitioner Consensus
 

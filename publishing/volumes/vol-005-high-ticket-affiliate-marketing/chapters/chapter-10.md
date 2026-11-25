@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners repeatedly connect paid acquisition to buyer intent, message alignment, conversion tracking, and revenue beyond the first click. Aldo Gomes reports a $57 affiliate payout against acquisition costs below $35, while Eric Beer explains how backend revenue changes what an advertiser can afford. Marcel Sattler builds native campaigns around advertorials and owned email sequences; Powerhouse Affiliate tests Facebook sales campaigns with separate countries, purchase tracking, and multiple landing pages. Google operators split between category-and-benefit keywords, comparison pages, and brand bidding. Ivan Mana reports both years of uninterrupted brand promotion and product bans. Guaranteed PPC favors brand defense, while Paul Rooney makes it conditional. Jyll Saskin Gales treats target bidding as an instruction-setting problem rather than a reason to panic.
+Practitioners repeatedly connect paid acquisition to buyer intent, message alignment, conversion tracking, and revenue beyond the first click. Aldo Gomes reports a $57 affiliate payout against acquisition costs below $35, while Eric Beer explains how backend revenue changes what an advertiser can afford. Marcel Sattler builds native campaigns around advertorials and owned email sequences; Powerhouse Affiliate tests Facebook sales campaigns with separate countries, purchase tracking, and multiple landing pages. Google operators split between category-and-benefit keywords, comparison pages, and brand bidding. Ivan Mana reports both years of uninterrupted brand promotion and product bans. Guaranteed PPC favors brand defense, while Paul Rooney makes it conditional. Jyll Saskin Gales treats target bidding as an instruction-setting problem rather than a reason to panic. [Powerhouse Affiliate — cuIiOD3qJ2o @ 00:15:12]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Affiliate payout versus acquisition cost | $57 payout; less than $35 CPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Aldo Gomes ([rc7rwCDzbg4 @ 00:00:00]) |
-| Facebook opening campaign budget | $25 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Powerhouse Affiliate ([cuIiOD3qJ2o @ 00:15:12]) |
-| Google quiz-funnel activity | 129 clicks; 22 sales/actions; €1,279 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Traffic Systems Affiliate ([A9oSfj8vCXE @ 00:01:06]) |
-| Brand-switch-off marketing efficiency | MER moved from 9.9 to 9.5 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Guaranteed PPC ([ceHQ0dOvobM @ 00:15:26]) |
+| Affiliate payout versus acquisition cost | $57 payout; less than $35 CPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Aldo Gomes — rc7rwCDzbg4 @ 00:00:00] |
+| Facebook opening campaign budget | $25 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Powerhouse Affiliate — cuIiOD3qJ2o @ 00:15:12] |
+| Google quiz-funnel activity | 129 clicks; 22 sales/actions; €1,279 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Traffic Systems Affiliate — A9oSfj8vCXE @ 00:01:06] |
+| Brand-switch-off marketing efficiency | MER moved from 9.9 to 9.5 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Guaranteed PPC — ceHQ0dOvobM @ 00:15:26] |
 
 ## The Practitioner Consensus
 

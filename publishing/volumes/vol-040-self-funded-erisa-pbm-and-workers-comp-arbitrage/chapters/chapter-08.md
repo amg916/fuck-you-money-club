@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Benefits and commercial brokers agree the employer pays its broker through commission built into the premium, around 5% or 3 to 6% of premium, and that percentage pay rises with every renewal while persistency bonuses reward clients staying put. Benefits Blake cites a $178 median per enrolled person per year and about $30 more commission per $1,000 of extra premium, then shows how to force disclosure of direct and indirect pay of $1,000 or more and pull Form 5500 Schedule A filings for free. Evolved Benefits pitches MEC commissions of 12 to 25%. On broker of record letters, practitioners agree a BOR fires the incumbent, takes five to ten business days, and gives the incumbent a rescind window, but split on whether commission or flat-fee models and free due diligence or paid proposals best align broker and client.
+Benefits and commercial brokers agree the employer pays its broker through commission built into the premium, around 5% or 3 to 6% of premium, and that percentage pay rises with every renewal while persistency bonuses reward clients staying put. Benefits Blake cites a $178 median per enrolled person per year and about $30 more commission per $1,000 of extra premium, then shows how to force disclosure of direct and indirect pay of $1,000 or more and pull Form 5500 Schedule A filings for free. Evolved Benefits pitches MEC commissions of 12 to 25%. On broker of record letters, practitioners agree a BOR fires the incumbent, takes five to ten business days, and gives the incumbent a rescind window, but split on whether commission or flat-fee models and free due diligence or paid proposals best align broker and client. [Benefits Blake — m68BBrL5G18 @ 00:06:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Standard Benefits Broker Commission | 5% of total premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Benefits On The Fly ([50kdf1lBaO8 @ 00:00:45]) |
-| Median Fully Insured Broker Commission | $178 per enrolled person per year (about $15 a month) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Benefits Blake ([m68BBrL5G18 @ 00:02:31]) |
-| Commission Rise per Premium Increase | About $30 more commission for every $1,000 more premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Benefits Blake ([m68BBrL5G18 @ 00:03:13]) |
-| MEC Plan Commission Window | 12% to upwards of 22-25% monthly commission | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Evolved Benefits ([H0MJJJNfYdo @ 00:01:05]) |
+| Standard Benefits Broker Commission | 5% of total premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Benefits On The Fly — 50kdf1lBaO8 @ 00:00:45] |
+| Median Fully Insured Broker Commission | $178 per enrolled person per year (about $15 a month) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Benefits Blake — m68BBrL5G18 @ 00:02:31] |
+| Commission Rise per Premium Increase | About $30 more commission for every $1,000 more premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Benefits Blake — m68BBrL5G18 @ 00:03:13] |
+| MEC Plan Commission Window | 12% to upwards of 22-25% monthly commission | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Evolved Benefits — H0MJJJNfYdo @ 00:01:05] |
 
 ## The Practitioner Consensus: Who Pays the Broker and What the BOR Actually Does
 

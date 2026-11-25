@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Aged-domain operators agree on one gate: domain scores mislead, and page-level and history-level evidence decides the bid. SearchGAPMethod found 44 of 49 entries on a top-ranking free backlinks list passed DR, but only 15 passed six live link checks, a 31% pass rate. Frey Chu passed on a DR59 magpress.com after spotting zero-traffic best links and referring domains doubling from 1,900 to 4,000 in under a year. Affiliate Credo, Shawna Newman and SERPSUPPORT treat Wayback history as a hard filter: no archive index, hidden redirects, or casino and pharma anchors kill the deal. Street tooling runs from Ahrefs and Semrush to expireddomains.com ABY/WBY columns and Abbas Ravji's Wayback Machine Downloader. The split: Ravji restores old content verbatim to mask the ownership change, while SERPSUPPORT says rebuilding for links breaks Google's expired domain abuse policy.
+Aged-domain operators agree on one gate: domain scores mislead, and page-level and history-level evidence decides the bid. SearchGAPMethod found 44 of 49 entries on a top-ranking free backlinks list passed DR, but only 15 passed six live link checks, a 31% pass rate. Frey Chu passed on a DR59 magpress.com after spotting zero-traffic best links and referring domains doubling from 1,900 to 4,000 in under a year. Affiliate Credo, Shawna Newman and SERPSUPPORT treat Wayback history as a hard filter: no archive index, hidden redirects, or casino and pharma anchors kill the deal. Street tooling runs from Ahrefs and Semrush to expireddomains.com ABY/WBY columns and Abbas Ravji's Wayback Machine Downloader. The split: Ravji restores old content verbatim to mask the ownership change, while SERPSUPPORT says rebuilding for links breaks Google's expired domain abuse policy. [SERPSUPPORT — _rpmkLdcJvc @ 00:04:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Free Backlink List Live Pass Rate | 31% (15 of 49 entries passed all six checks; 44 of 49 passed DR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SearchGAPMethod ([UXycltw74Bw @ 00:05:05]) |
-| Referring Domain Spike Red Flag | 1,900 to 4,000 referring domains in roughly 9-10 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Frey Chu ([mHkLfhpVYqc @ 00:09:08]) |
-| Cross-Tool Backlink Count Spread | 14.9K (SE Ranking) to 65.62K (SEO Review Tools), roughly a 4x multiplier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Edvido ([XjoQwN4FcDU @ 00:01:32]) |
-| Purchased Backlinks Still Live | 54% of 650 rechecked backlinks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ajit Sahane \| AI SEO, Backlinks & Websites ([4HSXReKgl4o @ 00:00:40]) |
+| Free Backlink List Live Pass Rate | 31% (15 of 49 entries passed all six checks; 44 of 49 passed DR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SearchGAPMethod — UXycltw74Bw @ 00:05:05] |
+| Referring Domain Spike Red Flag | 1,900 to 4,000 referring domains in roughly 9-10 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Frey Chu — mHkLfhpVYqc @ 00:09:08] |
+| Cross-Tool Backlink Count Spread | 14.9K (SE Ranking) to 65.62K (SEO Review Tools), roughly a 4x multiplier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Edvido — XjoQwN4FcDU @ 00:01:32] |
+| Purchased Backlinks Still Live | 54% of 650 rechecked backlinks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ajit Sahane \| [AI SEO, Backlinks & Websites — 4HSXReKgl4o @ 00:00:40] |
 
 ## Section 1: The Practitioner Consensus
 

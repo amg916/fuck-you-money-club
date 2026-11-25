@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one model: the commercial loan broker never lends a dollar of their own money, matches borrowers to the lender whose credit box fits, packages the file, and gets paid when the deal funds. Shane Walton of the Commercial Loan Broker Institute frames the math as funded amount times points, with most products paying 1% to 6% and outliers reaching 15%, so a $2 million loan at 1.5 points pays $30,000. Pay stacks beyond points: upfront packaging deposits, back-end yield spread, correspondent premiums, factoring residuals, and repeat financing events per client. John Neufer prices points on deal size, complexity, borrower hair, and urgency, and targets $5,000 to $10,000 per deal. Sua Truong pushes relationship lending with bank commercial managers, while Bill Rapp sells a 700-lender marketplace as the fix for thin lender benches.
+Practitioners converge on one model: the commercial loan broker never lends a dollar of their own money, matches borrowers to the lender whose credit box fits, packages the file, and gets paid when the deal funds. Shane Walton of the Commercial Loan Broker Institute frames the math as funded amount times points, with most products paying 1% to 6% and outliers reaching 15%, so a $2 million loan at 1.5 points pays $30,000. Pay stacks beyond points: upfront packaging deposits, back-end yield spread, correspondent premiums, factoring residuals, and repeat financing events per client. John Neufer prices points on deal size, complexity, borrower hair, and urgency, and targets $5,000 to $10,000 per deal. Sua Truong pushes relationship lending with bank commercial managers, while Bill Rapp sells a 700-lender marketplace as the fix for thin lender benches. [Commercial Loan Broker Institute — v3GnrXphwvM @ 00:01:57]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Typical broker fee range across most products | 1% to 6% of the total loan amount, up to 15% in certain cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Loan Broker Institute ([3V8HTzwHS90 @ 00:03:38]) |
-| Commission on a $2 million commercial loan at 1.5 points | $30,000 on one deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Loan Broker Institute ([v3GnrXphwvM @ 00:04:10]) |
-| Factoring brokerage residual | 10% to 15% of the monthly factor fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Loan Broker Institute ([3V8HTzwHS90 @ 00:07:38]) |
-| Per-deal and monthly closing target | 2 to 5 closed deals a month at $5,000 to $10,000 per deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Neufer ([uqs40-CCDSc @ 00:10:38]) |
+| Typical broker fee range across most products | 1% to 6% of the total loan amount, up to 15% in certain cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Loan Broker Institute — 3V8HTzwHS90 @ 00:03:38] |
+| Commission on a $2 million commercial loan at 1.5 points | $30,000 on one deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Loan Broker Institute — v3GnrXphwvM @ 00:04:10] |
+| Factoring brokerage residual | 10% to 15% of the monthly factor fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Loan Broker Institute — 3V8HTzwHS90 @ 00:07:38] |
+| Per-deal and monthly closing target | 2 to 5 closed deals a month at $5,000 to $10,000 per deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Neufer — uqs40-CCDSc @ 00:10:38] |
 
 ## 1. The Practitioner Consensus: The Broker Is the Bridge, Paid on Funding
 

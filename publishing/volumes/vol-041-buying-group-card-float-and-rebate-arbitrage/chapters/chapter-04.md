@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators across these channels agree that credit limits are set by stated income and earned through heavy, cleanly repaid usage. Naam Wynn, Colin Matthew and Bella Sloan Enterprises lead with updating household income, then run a target card as the primary spender for about three months and pay it down ahead of a request. The street mechanics are issuer-specific: Amex at day 60 then every 90 days, Discover every 30 days, Navy Federal at 190–195 days, instant Chase reallocations, and a call before activation when a new limit comes in low. Reported results include $10K to $66K at Navy Federal and $1K to $30,800 at Capital One. The splits are on ask size (3x to 5x overshoots versus 25–50% steps), on target utilization, and on how much cycling Capital One and Amex tolerate before closing accounts.
+Operators across these channels agree that credit limits are set by stated income and earned through heavy, cleanly repaid usage. Naam Wynn, Colin Matthew and Bella Sloan Enterprises lead with updating household income, then run a target card as the primary spender for about three months and pay it down ahead of a request. The street mechanics are issuer-specific: Amex at day 60 then every 90 days, Discover every 30 days, Navy Federal at 190–195 days, instant Chase reallocations, and a call before activation when a new limit comes in low. Reported results include $10K to $66K at Navy Federal and $1K to $30,800 at Capital One. The splits are on ask size (3x to 5x overshoots versus 25–50% steps), on target utilization, and on how much cycling Capital One and Amex tolerate before closing accounts. [Stephen Smith — RY2Q9yq3v3E @ 00:04:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Navy Federal Limit Climb | $10K (Jan 2020) to $66K (Feb 2024) in roughly $8K steps | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cal Barton ([D6bPd67bgps @ 00:07:26]) |
-| Capital One Increase Ladder | $1K start to $30,800 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cal Barton ([D6bPd67bgps @ 00:08:54]) |
-| Navy Federal Deposit Seasoning Jump | $2K to $18K (900%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stephen Smith ([RY2Q9yq3v3E @ 00:05:19]) |
-| Chase Total Exposure Cap | About 50% of income | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Colin Matthew ([gTpUtrhQsnM @ 00:14:35]) |
+| Navy Federal Limit Climb | $10K (Jan 2020) to $66K (Feb 2024) in roughly $8K steps | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Barton — D6bPd67bgps @ 00:07:26] |
+| Capital One Increase Ladder | $1K start to $30,800 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Barton — D6bPd67bgps @ 00:08:54] |
+| Navy Federal Deposit Seasoning Jump | $2K to $18K (900%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stephen Smith — RY2Q9yq3v3E @ 00:05:19] |
+| Chase Total Exposure Cap | About 50% of income | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Colin Matthew — gTpUtrhQsnM @ 00:14:35] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -63,7 +63,8 @@
           "detection_metric": "Unresolved title exceptions and notice defects per acquisition",
           "fallback": "Suspend bidding, seek available statutory refunds, and limit acquisitions to counsel-cleared interests"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — TL6AIsoe5m0 @ 00:35:11]"
     },
     {
       "id": "fractional_heir_share_partition_forcing",
@@ -94,7 +95,8 @@
           "detection_metric": "Unresolved heirs and statutory buyout conditions per property",
           "fallback": "Renegotiate voluntary exits or retain the interest without threatening unavailable remedies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Red Lotus Chic — ehSkuiHT060 @ 00:05:21]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -125,7 +127,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Real Estate Ninja — w8WivuvhKRI @ 00:04:39]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -156,7 +159,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[IRS FBAR Tax Attorney | Offshore Reporting Defense — D-ia73OSPG0 @ 00:01:07]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -215,7 +219,7 @@
       "subtitle": "How Unpaid Property Taxes Become Interest-Bearing Certificates, Statutory Returns, Redemption Basics, AI-Assisted Research, and Step-by-Step Starts for Beginners",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Sixteen practitioners agree on the core trade: a county sells unpaid property taxes as a certificate, the occupant stays put, and the county pays the buyer back plus a state-set rate when the owner redeems. Speakers peg redemption at 95 percent of the time, and Lien Ledger's D.C. data shows just 1 percent ending in foreclosure. The lien sits in first position above mortgages and, per Saen Higgins, even the IRS. Street mechanics center on statutory ceilings of 12 to 36 percent, bid-down versus premium auctions, Florida's 5 percent redemption floor, Dustin Hahn's county phone script, and over-the-counter leftovers bought without competition. The split: Ted Thomas, Dustin Hahn and The Economic Ninja sell the pennies-on-the-dollar house, while Lien Ledger, Julia M. Spencer and Real Estate Ninja frame liens as interest income where houses are rare.",
+      "executive_summary": "Sixteen practitioners agree on the core trade: a county sells unpaid property taxes as a certificate, the occupant stays put, and the county pays the buyer back plus a state-set rate when the owner redeems. Speakers peg redemption at 95 percent of the time, and Lien Ledger's D.C. data shows just 1 percent ending in foreclosure. The lien sits in first position above mortgages and, per Saen Higgins, even the IRS. Street mechanics center on statutory ceilings of 12 to 36 percent, bid-down versus premium auctions, Florida's 5 percent redemption floor, Dustin Hahn's county phone script, and over-the-counter leftovers bought without competition. The split: Ted Thomas, Dustin Hahn and The Economic Ninja sell the pennies-on-the-dollar house, while Lien Ledger, Julia M. Spencer and Real Estate Ninja frame liens as interest income where houses are rare. [Lien Ledger — H9fPhqUYPfc @ 00:05:06]",
       "key_metrics": [
         {
           "label": "Florida Minimum Return on Redemption",
@@ -223,7 +227,7 @@
           "value": "5% of face value; a $1,000 lien bid at 0.25% and redeemed in 3 months pays $50 (roughly 20% annualized)",
           "confidence": "attributed_practitioner_claim",
           "context": "Lien Ledger explains why Florida bids pile up just above zero: the 5% floor under section 197.472 applies to any bid above 0%, so quick redemptions beat the bid rate.",
-          "source": "Lien Ledger ([H9fPhqUYPfc @ 00:04:40])"
+          "source": "[Lien Ledger — H9fPhqUYPfc @ 00:04:40]"
         },
         {
           "label": "Ten-Year Redemption Outcomes in Washington, D.C.",
@@ -231,7 +235,7 @@
           "value": "9,395 properties: 70% redeemed, 16% canceled, 13% in progress, 1% foreclosure",
           "confidence": "attributed_practitioner_claim",
           "context": "Lien Ledger uses the D.C. review to show that a tax lien investor is basically a lender, not a cheap-house buyer.",
-          "source": "Lien Ledger ([H9fPhqUYPfc @ 00:03:33])"
+          "source": "[Lien Ledger — H9fPhqUYPfc @ 00:03:33]"
         },
         {
           "label": "Statutory Interest Ceilings by State",
@@ -239,7 +243,7 @@
           "value": "Florida 18%, Arizona 16%, Iowa 24%, Illinois 36%",
           "confidence": "attributed_practitioner_claim",
           "context": "Ted Thomas lists the rates certificates can pay at auction in each state, with Florida offering one million certificates a year.",
-          "source": "Gerald Harris ([nMj50Itu21Q @ 00:03:13])"
+          "source": "[Gerald Harris — nMj50Itu21Q @ 00:03:13]"
         },
         {
           "label": "Auction Competition Ratio Test",
@@ -247,7 +251,7 @@
           "value": "Avoid 30 liens with 50 attendees; target 200 to 500 liens with 20 attendees",
           "confidence": "attributed_practitioner_claim",
           "context": "Dustin Hahn asks the county for last year's lien count and attendance because the prior sale predicts the next one's competition.",
-          "source": "Dustin Hahn ([eNKIUQC6io0 @ 00:05:44])"
+          "source": "[Dustin Hahn — eNKIUQC6io0 @ 00:05:44]"
         }
       ],
       "sections": [
@@ -868,7 +872,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "70e80af4d2b218dd"
+      "revision": "8775476b85f7200f"
     },
     {
       "id": "Q2",
@@ -882,7 +886,7 @@
       "subtitle": "Interest Versus Ownership, Redemption Deeds and Hybrid States, Surplus Overages, State Strategy Comparisons, and Choosing a Model on a Small Budget",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one dividing line: a tax lien buys a claim plus statutory interest, a tax deed buys the property, and a redeemable deed hands over the deed subject to a final owner buy-back paid as a flat penalty. Lien redemption estimates run from 90% to 98%, so lien buyers price for yield while deed buyers price for discount, with Ted Thomas citing 10 to 20 cents on the dollar. Street numbers include $1,000 at 12% returning $120, an 18% lien redeemed in month one netting about 1.5%, Georgia's 20% penalty inside 12 months, and Texas windows as short as six months from the foreclosure date. The sharpest split is budget: Dustin Hahn pushes anyone under $20,000 into over-the-counter deeds, while Casey Deon steers sub-$100 budgets into liens and Sean Higgins calls liens and deeds the same process at different stages.",
+      "executive_summary": "Practitioners converge on one dividing line: a tax lien buys a claim plus statutory interest, a tax deed buys the property, and a redeemable deed hands over the deed subject to a final owner buy-back paid as a flat penalty. Lien redemption estimates run from 90% to 98%, so lien buyers price for yield while deed buyers price for discount, with Ted Thomas citing 10 to 20 cents on the dollar. Street numbers include $1,000 at 12% returning $120, an 18% lien redeemed in month one netting about 1.5%, Georgia's 20% penalty inside 12 months, and Texas windows as short as six months from the foreclosure date. The sharpest split is budget: Dustin Hahn pushes anyone under $20,000 into over-the-counter deeds, while Casey Deon steers sub-$100 budgets into liens and Sean Higgins calls liens and deeds the same process at different stages. [Ted Thomas — x3XX9ysKcUA @ 00:04:16]",
       "key_metrics": [
         {
           "label": "Tax Lien Redemption Rate",
@@ -890,7 +894,7 @@
           "value": "95% of tax lien certificates redeem",
           "confidence": "attributed_practitioner_claim",
           "context": "Dustin Hahn names the mortgage bank as the largest redeemer, because an unredeemed lien foreclosure wipes the bank out.",
-          "source": "Tax Lien School Highlights - Dustin Hahn ([wemMjCnrX34 @ 00:01:09])"
+          "source": "[Tax Lien School Highlights - Dustin Hahn — wemMjCnrX34 @ 00:01:09]"
         },
         {
           "label": "Redemption Deed Redemption Rate",
@@ -898,7 +902,7 @@
           "value": "About 50% or less redeem",
           "confidence": "attributed_practitioner_claim",
           "context": "Tax Sale Secrets hosts contrast roughly 95% lien redemption with half or fewer redemption deeds redeeming, so deeds convert to ownership far more often.",
-          "source": "Tax Sale Secrets ([0adTzNpuLtk @ 00:11:13])"
+          "source": "[Tax Sale Secrets — 0adTzNpuLtk @ 00:11:13]"
         },
         {
           "label": "Georgia Redeemable Deed Penalty",
@@ -906,7 +910,7 @@
           "value": "Flat 20% penalty within a 12-month window",
           "confidence": "attributed_practitioner_claim",
           "context": "Cecil Jones bought a $1,500 Lake Jackson waterfront parcel; a redemption at any point in the 12 months, even the next day, pays the full 20%.",
-          "source": "Cecil Jones ([Yq9tyhYQJGY @ 00:03:41])"
+          "source": "[Cecil Jones — Yq9tyhYQJGY @ 00:03:41]"
         },
         {
           "label": "Tax Deed Auction Discount",
@@ -914,7 +918,7 @@
           "value": "10 to 20 cents on the dollar (60% to 80% discount)",
           "confidence": "attributed_practitioner_claim",
           "context": "Ted Thomas says deed counties auction for back taxes plus fees because the county is in the tax business, not the property business.",
-          "source": "Ted Thomas ([jWaS4Y2Z1Mg @ 00:02:24])"
+          "source": "[Ted Thomas — jWaS4Y2Z1Mg @ 00:02:24]"
         }
       ],
       "sections": [
@@ -1501,7 +1505,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "93c9478ccfd91693"
+      "revision": "c72a489c0b035aad"
     },
     {
       "id": "Q3",
@@ -1515,7 +1519,7 @@
       "subtitle": "Florida 18% Certificates, New Jersey Sales, Arizona Law Changes, Illinois and Cook County 36% Penalties, Maryland 6–20%, Indiana, Georgia, and Kentucky's 11-Year Liens",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators working Florida, New Jersey, Illinois, Arizona, Indiana, Maryland and Georgia converge on one rule: there is no national lien playbook, only state and even municipal rulebooks. Bob Diamond, Dustin Hahn and Ted Thomas agree liens are an interest play where 90 to 97 percent redeem, with Chicago's south and west sides dropping to about 70 percent. Street mechanics vary sharply: Florida and New Jersey bid down from 18 percent, Arizona from 16 with no penalty floor, Illinois offers 12 percent subsequent taxes, Indiana pays flat 10 and 15 percent penalties, Maryland stacks interest-free premiums, and Georgia's redeemable deeds escalate from 20 to 50 percent. Paperwork such as New Jersey recording and the Illinois 22-5 notice decides whether a lien holds. The fights center on zero-percent bidding, Florida's foreclosure path, and whether the Texas 25 percent redemption penalty is ever actually collected.",
+      "executive_summary": "Operators working Florida, New Jersey, Illinois, Arizona, Indiana, Maryland and Georgia converge on one rule: there is no national lien playbook, only state and even municipal rulebooks. Bob Diamond, Dustin Hahn and Ted Thomas agree liens are an interest play where 90 to 97 percent redeem, with Chicago's south and west sides dropping to about 70 percent. Street mechanics vary sharply: Florida and New Jersey bid down from 18 percent, Arizona from 16 with no penalty floor, Illinois offers 12 percent subsequent taxes, Indiana pays flat 10 and 15 percent penalties, Maryland stacks interest-free premiums, and Georgia's redeemable deeds escalate from 20 to 50 percent. Paperwork such as New Jersey recording and the Illinois 22-5 notice decides whether a lien holds. The fights center on zero-percent bidding, Florida's foreclosure path, and whether the Texas 25 percent redemption penalty is ever actually collected. [Bob Diamond - America's Tax Sale Attorney — B0WBR5swuac @ 00:03:17]",
       "key_metrics": [
         {
           "label": "Cook County Lien Redemption Rate",
@@ -1523,7 +1527,7 @@
           "value": "96% redeem overall; about 70% on Chicago's south and west sides",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of sold Cook County tax liens that the owner pays off, and the drop in rougher Chicago neighborhoods where bidders are more likely to end up owning the parcel",
-          "source": "Bob Diamond - America's Tax Sale Attorney ([B0WBR5swuac @ 00:03:17])"
+          "source": "[Bob Diamond - America's Tax Sale Attorney — B0WBR5swuac @ 00:03:17]"
         },
         {
           "label": "Georgia Redeemable Deed Penalty Ladder",
@@ -1531,7 +1535,7 @@
           "value": "20% in year one, 30% in year two, 40% in year three, 50% in year four",
           "confidence": "attributed_practitioner_claim",
           "context": "Penalty the owner pays the redeemable deed buyer, which Ted Thomas tells students to let roll rather than taking the property",
-          "source": "Ted Thomas ([DPKvfqp7T9g @ 00:02:26])"
+          "source": "[Ted Thomas — DPKvfqp7T9g @ 00:02:26]"
         },
         {
           "label": "Illinois Maximum Lien Return",
@@ -1539,7 +1543,7 @@
           "value": "Up to 36%, built on roughly 3% per month in stacked multiples",
           "confidence": "attributed_practitioner_claim",
           "context": "Illinois penalty structure that rises in 1x, 2x and 3x multiples across the first 18 months of redemption",
-          "source": "Dustin Hahn ([rYcTmrny9JQ @ 00:04:03])"
+          "source": "[Dustin Hahn — rYcTmrny9JQ @ 00:04:03]"
         },
         {
           "label": "Arizona Lien-to-REO Conversion",
@@ -1547,7 +1551,7 @@
           "value": "Less than 3% of liens become REO",
           "confidence": "attributed_practitioner_claim",
           "context": "Fraction of Arizona liens that end in property ownership, which Brian cites to warn small budgets off the REO strategy",
-          "source": "Tax Sale Resources ([46pI-T2mHZs @ 00:11:37])"
+          "source": "[Tax Sale Resources — 46pI-T2mHZs @ 00:11:37]"
         }
       ],
       "sections": [
@@ -2166,7 +2170,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "fd57f2a6ca4c5027"
+      "revision": "936fd7e8304d534a"
     },
     {
       "id": "Q4",
@@ -2180,7 +2184,7 @@
       "subtitle": "Interest Bid-Downs to 0.25%, Premium and Overbid States, Ownership-Interest Bidding, Interest Versus Penalty Rates, Premium Formulas, Colorado's 13%, and the Worst States for Returns",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the statutory rate is only a ceiling and the auction format decides the real yield. Florida and Arizona bid interest down from 18% and 16%; New Jersey runs 18% to 0% and then flips into dollar premiums at 0% interest; Colorado and other overbid states fix the rate and auction the premium; Louisiana and Utah bid down ownership percentage instead. Institutional money and online platforms grind popular counties toward zero, yet a 0.25% Florida bid still collects a 5% penalty on fast redemption, Colorado pays about 13%, and Arizona proxy engines can award the full 16% to a lone bidder. Operators split on whether quarter-point fast-five plays and 1% ownership bids are smart bets or traps when liens sit unredeemed for years, and on whether to fight New Jersey institutions or pivot elsewhere.",
+      "executive_summary": "Practitioners agree the statutory rate is only a ceiling and the auction format decides the real yield. Florida and Arizona bid interest down from 18% and 16%; New Jersey runs 18% to 0% and then flips into dollar premiums at 0% interest; Colorado and other overbid states fix the rate and auction the premium; Louisiana and Utah bid down ownership percentage instead. Institutional money and online platforms grind popular counties toward zero, yet a 0.25% Florida bid still collects a 5% penalty on fast redemption, Colorado pays about 13%, and Arizona proxy engines can award the full 16% to a lone bidder. Operators split on whether quarter-point fast-five plays and 1% ownership bids are smart bets or traps when liens sit unredeemed for years, and on whether to fight New Jersey institutions or pivot elsewhere. [Smart Capital — TL6AIsoe5m0 @ 00:35:11]",
       "key_metrics": [
         {
           "label": "Florida quarter-point penalty floor",
@@ -2188,7 +2192,7 @@
           "value": "5% penalty collected even on a 0.25% winning bid",
           "confidence": "attributed_practitioner_claim",
           "context": "Brian Seinsticker explains the 'fast five' model: the 5% penalty applies even if the lien redeems the next day, so quarter-point bidders still earn 5% on quick redemptions.",
-          "source": "Tax Sale Resources ([XbThUArmcIE @ 00:01:24])"
+          "source": "[Tax Sale Resources — XbThUArmcIE @ 00:01:24]"
         },
         {
           "label": "Colorado redemption payoff",
@@ -2196,7 +2200,7 @@
           "value": "About 13% in 2026 (9% above the federal discount rate)",
           "confidence": "attributed_practitioner_claim",
           "context": "Colorado liens carry a 3-year redemption period and are sold under a premium bid system; the payoff on redemption runs 9% over the federal discount rate.",
-          "source": "Tax Sale Secrets ([stFlmSmpP3Q @ 00:01:09])"
+          "source": "[Tax Sale Secrets — stFlmSmpP3Q @ 00:01:09]"
         },
         {
           "label": "Arizona proxy-bid win rate",
@@ -2204,7 +2208,7 @@
           "value": "16% maximum awarded when a lone 5% bid wins under proxy",
           "confidence": "attributed_practitioner_claim",
           "context": "In proxy bid counties the engine wins at the closest increment, so an uncontested 5% bid clears at 16%; in direct bid counties the same bid locks in 5%.",
-          "source": "Realauction ([cleRXY7vybQ @ 00:02:20])"
+          "source": "[Realauction — cleRXY7vybQ @ 00:02:20]"
         },
         {
           "label": "Louisiana redemption rate under ownership bid-down",
@@ -2212,7 +2216,7 @@
           "value": "95% to 97% of liens redeem",
           "confidence": "attributed_practitioner_claim",
           "context": "Brian Seinsticker says the ownership bid method has nothing to do with what you earn on redemption, and 95% to 97% of Louisiana liens still redeem.",
-          "source": "Tax Sale Resources ([3thEKo1DOwU @ 00:03:36])"
+          "source": "[Tax Sale Resources — 3thEKo1DOwU @ 00:03:36]"
         }
       ],
       "sections": [
@@ -2815,7 +2819,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "e046cd83249ddfb8"
+      "revision": "332f4a286aa1e545"
     },
     {
       "id": "Q5",
@@ -2829,7 +2833,7 @@
       "subtitle": "RealAuction, LienHub County-Held Liens, ZeusAuction, Duval County Walkthroughs, Texas Deed Results, $50 Land Buys, and the $500-to-$50,000 Flip",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "The operators converge on one thesis: county tax sales, now mostly run online through RealAuction, Grant Street Group, Bid4Assets, SRI, CivicSource, LienHub and ZeusAuction, sell property and liens at a fraction of value, and the leftovers sold over the counter are cheaper still. Tax Sale Secrets says tax-sale foreclosures open at 10-20% of value versus 90-100% for mortgage foreclosures, and their students buy OTC land at 5-15%. Dustin Hahn documents a $500 Indiana commissioner-sale house resold for $50,000. The street mechanics are free registration, roughly 10% deposits, a parcel-ID click-through to the appraiser, Regrid and Street View checks, a predetermined max bid, and $50 Craigslist photos. The operators disagree on Texas redemption odds (95-97% redeem per Ted Thomas versus 75%+ ending in ownership per Tax Sale Secrets) and on whether to buy sight-unseen.",
+      "executive_summary": "The operators converge on one thesis: county tax sales, now mostly run online through RealAuction, Grant Street Group, Bid4Assets, SRI, CivicSource, LienHub and ZeusAuction, sell property and liens at a fraction of value, and the leftovers sold over the counter are cheaper still. Tax Sale Secrets says tax-sale foreclosures open at 10-20% of value versus 90-100% for mortgage foreclosures, and their students buy OTC land at 5-15%. Dustin Hahn documents a $500 Indiana commissioner-sale house resold for $50,000. The street mechanics are free registration, roughly 10% deposits, a parcel-ID click-through to the appraiser, Regrid and Street View checks, a predetermined max bid, and $50 Craigslist photos. The operators disagree on Texas redemption odds (95-97% redeem per Ted Thomas versus 75%+ ending in ownership per Tax Sale Secrets) and on whether to buy sight-unseen. [Dustin Hahn — SwH4FFj8oZc @ 00:00:46]",
       "key_metrics": [
         {
           "label": "Tax-Sale Foreclosure Opening Bid vs Value",
@@ -2837,7 +2841,7 @@
           "value": "10-20% of value (vs 90-100% for mortgage foreclosures)",
           "confidence": "attributed_practitioner_claim",
           "context": "Where tax-sale foreclosures typically open compared with mortgage foreclosure auctions",
-          "source": "Tax Sale Secrets ([IMGzMnzQiZQ @ 00:23:32])"
+          "source": "[Tax Sale Secrets — IMGzMnzQiZQ @ 00:23:32]"
         },
         {
           "label": "OTC Land Purchase Price vs Value",
@@ -2845,7 +2849,7 @@
           "value": "Students buy at 5-15%; counties run 5-20%; target 10% or less",
           "confidence": "attributed_practitioner_claim",
           "context": "Price band for over-the-counter land bought for back taxes, with no bidding",
-          "source": "Tax Sale Secrets ([RgLErVu5_Kk @ 00:23:45])"
+          "source": "[Tax Sale Secrets — RgLErVu5_Kk @ 00:23:45]"
         },
         {
           "label": "Indiana Commissioner-Sale House Flip",
@@ -2853,7 +2857,7 @@
           "value": "$500 buy, $50,000 resale, $49,500 profit before closing costs (100x)",
           "confidence": "attributed_practitioner_claim",
           "context": "4383 Monroe Street, Gary, Indiana, bought March 16, 2018 and resold as a shell with no work done",
-          "source": "Dustin Hahn ([SwH4FFj8oZc @ 00:00:46])"
+          "source": "[Dustin Hahn — SwH4FFj8oZc @ 00:00:46]"
         },
         {
           "label": "Florida County-Held Lien Return",
@@ -2861,7 +2865,7 @@
           "value": "18% per year, prorated at 1.5% per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Return on year-round county-held Florida certificates bought on LienHub; six-month redemption earns 1.5 x 6",
-          "source": "The Jackie Jackson | Tax Deed & Real Estate Coach ([fbdN21IB-I0 @ 00:15:14])"
+          "source": "The Jackie Jackson | [Tax Deed & Real Estate Coach — fbdN21IB-I0 @ 00:15:14]"
         }
       ],
       "sections": [
@@ -3163,12 +3167,12 @@
       "pull_quote": "\"On the properties that we purchased in Florida we ended up losing seven or eight properties before we won one.\" — Tax Sale Secrets (IMGzMnzQiZQ @ 01:30:17).",
       "diagram_id": "diag-05-online-deed-bid-gates",
       "action_checklist": [
-        "Call the county, ask what happens to properties that do not sell at the tax deed auction, and request the over-the-counter list (Dustin Hahn, ES5ZPyHRFMM @ 00:08:09).",
-        "Screen online auctions by bidder-to-item ratio, skip sales like 48 bidders on 2 items, and register before cutoffs that can close months ahead (Tax Lien School Highlights - Dustin Hahn, M8AxkDXoffk @ 00:03:08).",
-        "Click every parcel ID through to the county site, then run the parcel number through Regrid to catch landlocked or irregular lots (Tax Lien School Highlights - Dustin Hahn, prp5x8F5I60 @ 00:01:32).",
-        "Pull a comparative market analysis, set a predetermined maximum bid, and hire someone off Craigslist for current photos before bidding (Tax Sale Secrets, IMGzMnzQiZQ @ 01:35:08).",
-        "Run the daily RealAuction practice auctions until the bidding process is familiar, then do major due diligence one to two weeks before the sale (Tax Sale Secrets, AO4ZqaMio7s @ 00:15:56).",
-        "Fund the deposit at the counter with certified funds, money order or cash by 4 pm the day prior, and save ACH for the final payment (Loren Brown - The 5am Reinvention Project, gamhQuWz38o @ 00:06:56)."
+        "Call the county, ask what happens to properties that do not sell at the tax deed auction, and request the over-the-counter list (Dustin Hahn, ES5ZPyHRFMM @ 00:08:09). [Ted Thomas — KoANRHO6Uko @ 00:07:44]",
+        "Screen online auctions by bidder-to-item ratio, skip sales like 48 bidders on 2 items, and register before cutoffs that can close months ahead (Tax Lien School Highlights - Dustin Hahn, M8AxkDXoffk @ 00:03:08). [Tax Lien School Highlights - Dustin Hahn — M8AxkDXoffk @ 00:03:08]",
+        "Click every parcel ID through to the county site, then run the parcel number through Regrid to catch landlocked or irregular lots (Tax Lien School Highlights - Dustin Hahn, prp5x8F5I60 @ 00:01:32). [Tax Lien School Highlights - Dustin Hahn — prp5x8F5I60 @ 00:02:46]",
+        "Pull a comparative market analysis, set a predetermined maximum bid, and hire someone off Craigslist for current photos before bidding (Tax Sale Secrets, IMGzMnzQiZQ @ 01:35:08). [Tax Sale Secrets — AO4ZqaMio7s @ 00:27:24]",
+        "Run the daily RealAuction practice auctions until the bidding process is familiar, then do major due diligence one to two weeks before the sale (Tax Sale Secrets, AO4ZqaMio7s @ 00:15:56). [Realauction — _Ge3YGeNsFg @ 00:01:39]",
+        "Fund the deposit at the counter with certified funds, money order or cash by 4 pm the day prior, and save ACH for the final payment (Loren Brown - The 5am Reinvention Project, gamhQuWz38o @ 00:06:56). [Loren Brown - The 5am Reinvention Project — gamhQuWz38o @ 00:06:04]"
       ],
       "statutory_citations": [
         {
@@ -3482,7 +3486,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "8d612fd486a5c12d"
+      "revision": "c524aa835cdda7cb"
     },
     {
       "id": "Q6",
@@ -3496,7 +3500,7 @@
       "subtitle": "Finding County Leftover Lists, Maryland OTC Liens, Top OTC Deed States, No-Redemption Deed States, and Verifying Struck-Off Parcels Before Paying",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Over-the-counter tax liens and deeds are the leftovers: parcels that went to a county tax sale, drew no winning bid, and now sit on a list the treasurer will sell directly, usually for back taxes with no bidding. Ted Thomas, Dustin Hahn, Saen Higgins and the Tax Sale Support hosts agree the edge is asking the county what happens to properties that did not sell, because each state brands the list differently: scavenger, strike off, lands available, forfeited lands, repository. Reported buys run from $36 lots to a $5K Arkansas funeral home, with Florida OTC liens paying the full 18% and Maryland liens paying 20%. The split is over quality: Tax Sale Support calls the garbage label a misperception, while John Lane and Tax Deed Wolf say most leftovers carry major problems or are overpriced.",
+      "executive_summary": "Over-the-counter tax liens and deeds are the leftovers: parcels that went to a county tax sale, drew no winning bid, and now sit on a list the treasurer will sell directly, usually for back taxes with no bidding. Ted Thomas, Dustin Hahn, Saen Higgins and the Tax Sale Support hosts agree the edge is asking the county what happens to properties that did not sell, because each state brands the list differently: scavenger, strike off, lands available, forfeited lands, repository. Reported buys run from $36 lots to a $5K Arkansas funeral home, with Florida OTC liens paying the full 18% and Maryland liens paying 20%. The split is over quality: Tax Sale Support calls the garbage label a misperception, while John Lane and Tax Deed Wolf say most leftovers carry major problems or are overpriced. [Tax Deed Wolf — sY8o7KeLptY @ 00:02:13]",
       "key_metrics": [
         {
           "label": "Unsold Share at a Large County Auction",
@@ -3504,7 +3508,7 @@
           "value": "2,000 properties offered, only 1,500 sold",
           "confidence": "attributed_practitioner_claim",
           "context": "Ted Thomas's Los Angeles example of how many parcels can fall onto the unsold list after a single sale.",
-          "source": "Ted Thomas ([g0bsPf3Jwo4 @ 00:02:24])"
+          "source": "[Ted Thomas — g0bsPf3Jwo4 @ 00:02:24]"
         },
         {
           "label": "Owner Redemption Rate on Liens",
@@ -3512,7 +3516,7 @@
           "value": "95 to 97 percent of owners pay the tax",
           "confidence": "attributed_practitioner_claim",
           "context": "Thomas's figure for how often lien certificates are paid off rather than ending in property acquisition.",
-          "source": "Ted Thomas ([XLUuBoGUOj8 @ 00:08:01])"
+          "source": "[Ted Thomas — XLUuBoGUOj8 @ 00:08:01]"
         },
         {
           "label": "OTC List Hit Rate",
@@ -3520,7 +3524,7 @@
           "value": "1,000 parcels yields about 100 decent and 5 great",
           "confidence": "attributed_practitioner_claim",
           "context": "Tax Sale Support hosts' yield estimate when screening a full leftover list.",
-          "source": "Tax Sale Support ([5t3VbtPlElc @ 00:39:46])"
+          "source": "[Tax Sale Support — 5t3VbtPlElc @ 00:39:46]"
         },
         {
           "label": "Lowest Reported OTC Acquisition Cost",
@@ -3528,7 +3532,7 @@
           "value": "$36 total ($1 offer plus fees) for a half-acre lot",
           "confidence": "attributed_practitioner_claim",
           "context": "Lot that sold in 2009 for $5,000 with a $5-10K market value; later resold to a neighbor for $1,000.",
-          "source": "Tax Sale Support ([5t3VbtPlElc @ 00:06:57])"
+          "source": "[Tax Sale Support — 5t3VbtPlElc @ 00:06:57]"
         }
       ],
       "sections": [
@@ -4131,7 +4135,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "ebe08ea835da65d6"
+      "revision": "b6a0b8861acb9d51"
     },
     {
       "id": "Q7",
@@ -4145,7 +4149,7 @@
       "subtitle": "County GIS and Parcel Viewers, Google Street View Checks, Assessor and Tax Records, Research Platforms, Live County Research, and County-Records-to-CMA Valuation",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators converge on one rule: never bid off the county list alone. Pull the parcel number, run it through the free county GIS or parcel viewer, and verify the structure still exists with dated Street View and historical aerials. Tax Sale Secrets frames research as elimination scaled to cost, a $300 lien is not a $30,000 deed, and warns counties never refund. The hard numbers: avoid parcels under 0.1 acre, pay 10 cents on the dollar or less for over-the-counter land, screen opening bids at 10 to 15 percent of assessed value, and value within plus or minus 10 percent using the cheapest comps. The split is over imagery and tooling: Ted Thomas distrusts five-to-ten-year-old Street View while onlinetaxsales rates Google Maps accurate within one to two years.",
+      "executive_summary": "Operators converge on one rule: never bid off the county list alone. Pull the parcel number, run it through the free county GIS or parcel viewer, and verify the structure still exists with dated Street View and historical aerials. Tax Sale Secrets frames research as elimination scaled to cost, a $300 lien is not a $30,000 deed, and warns counties never refund. The hard numbers: avoid parcels under 0.1 acre, pay 10 cents on the dollar or less for over-the-counter land, screen opening bids at 10 to 15 percent of assessed value, and value within plus or minus 10 percent using the cheapest comps. The split is over imagery and tooling: Ted Thomas distrusts five-to-ten-year-old Street View while onlinetaxsales rates Google Maps accurate within one to two years. [onlinetaxsales — OU-LqZt4nCs @ 00:49:04]",
       "key_metrics": [
         {
           "label": "Minimum Parcel Size and Land Price Ceiling",
@@ -4153,7 +4157,7 @@
           "value": "Avoid parcels under 0.1 acre; pay 10 cents on the dollar or less for over-the-counter land",
           "confidence": "attributed_practitioner_claim",
           "context": "Tax Sale Secrets names useless land as the biggest risk and pairs this land rule with calling the HOA before bidding.",
-          "source": "Tax Sale Secrets ([GxMaS0YFT1Y @ 00:46:21])"
+          "source": "[Tax Sale Secrets — GxMaS0YFT1Y @ 00:46:21]"
         },
         {
           "label": "Valuation Accuracy Tolerance",
@@ -4161,7 +4165,7 @@
           "value": "Within plus or minus 10%; 1,800 sq ft home with $105k-$110k comps = $55-$62 per sq ft",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked CMA example using the cheapest comps, delivered with the warning 'Don't cheat yourself.'",
-          "source": "Tax Sale Secrets ([GxMaS0YFT1Y @ 00:34:52])"
+          "source": "[Tax Sale Secrets — GxMaS0YFT1Y @ 00:34:52]"
         },
         {
           "label": "County GIS Availability",
@@ -4169,7 +4173,7 @@
           "value": "About 50% of counties run a GIS",
           "confidence": "attributed_practitioner_claim",
           "context": "GIS is a county expense, so the channel checks for a GIS before committing research time to a county.",
-          "source": "Tax Sale Academy ([2B3hCb362oA @ 00:04:44])"
+          "source": "[Tax Sale Academy — 2B3hCb362oA @ 00:04:44]"
         },
         {
           "label": "Quick Glance Opening Bid Screen",
@@ -4177,7 +4181,7 @@
           "value": "Opening bid at 10-15% of assessed value, up to 20%",
           "confidence": "attributed_practitioner_claim",
           "context": "Skyler's first-pass filter on Lake County and Citrus County deed lists before pulling Zillow and Google Maps.",
-          "source": "onlinetaxsales ([OU-LqZt4nCs @ 00:47:15])"
+          "source": "[onlinetaxsales — OU-LqZt4nCs @ 00:47:15]"
         }
       ],
       "sections": [
@@ -4782,7 +4786,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "13688b9359188faa"
+      "revision": "03fa864b29dcf47a"
     },
     {
       "id": "Q8",
@@ -4796,7 +4800,7 @@
       "subtitle": "Tax Lien Foreclosure Steps, Judicial vs. Nonjudicial Processes, Suit to Quiet Title, Tax Foreclosure Certification, DIY Quiet Title, Timelines and Costs, and Why 'Pay the Taxes, Get the House' Is False",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Tax lien foreclosure practitioners agree the non-redeeming lien is the payday: the lienholder steps into the county's first-position strength, notices every interest holder, and wipes out mortgages and junior liens once the window closes. They equally agree the resulting county deed is a bare quitclaim whose clouded title no insurer will cover until it is cured, and that experienced counsel should drive both the foreclosure and the cure. Street numbers run from $500 to $4,000 for foreclosure counsel, a $1,400 flat-fee Michigan quiet title in roughly 120 days, $3,000 to $5,000 over three to six months per Ted Thomas, and $1,950 to $3,000 certification audits turning in three to six weeks. Practitioners split on suit versus certification, pro se filing, IRS lien survival, and installment sales that let time quiet the title.",
+      "executive_summary": "Tax lien foreclosure practitioners agree the non-redeeming lien is the payday: the lienholder steps into the county's first-position strength, notices every interest holder, and wipes out mortgages and junior liens once the window closes. They equally agree the resulting county deed is a bare quitclaim whose clouded title no insurer will cover until it is cured, and that experienced counsel should drive both the foreclosure and the cure. Street numbers run from $500 to $4,000 for foreclosure counsel, a $1,400 flat-fee Michigan quiet title in roughly 120 days, $3,000 to $5,000 over three to six months per Ted Thomas, and $1,950 to $3,000 certification audits turning in three to six weeks. Practitioners split on suit versus certification, pro se filing, IRS lien survival, and installment sales that let time quiet the title. [Dustin Hahn — tXVBp8vbkT4 @ 00:05:34]",
       "key_metrics": [
         {
           "label": "Tax Lien Foreclosure Attorney Fee Range",
@@ -4804,7 +4808,7 @@
           "value": "$500 on the low side to $3,000-$4,000 on a complicated property",
           "confidence": "attributed_practitioner_claim",
           "context": "Fee Saen Higgins reports paying counsel to foreclose a lien past redemption; a redeeming owner must also cover these attorney fees.",
-          "source": "Saen Higgins ([EXkUbWWenl0 @ 00:07:50])"
+          "source": "[Saen Higgins — EXkUbWWenl0 @ 00:07:50]"
         },
         {
           "label": "Procedural Quiet Title Flat Fee and Timeline",
@@ -4812,7 +4816,7 @@
           "value": "$1,400 flat fee plus costs; about 120 days quoted",
           "confidence": "attributed_practitioner_claim",
           "context": "Darren Findlay's Michigan firm pricing for tax reversion or very procedural quiet title actions; 90-120 days often achievable, judge schedule permitting.",
-          "source": "Quiet Title Michigan ([kJRxvYeK_eU @ 00:09:55])"
+          "source": "[Quiet Title Michigan — kJRxvYeK_eU @ 00:09:55]"
         },
         {
           "label": "Normal Quiet Title Cost and Duration",
@@ -4820,7 +4824,7 @@
           "value": "$3,000 to $5,000 over 3 to 6 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Ted Thomas's planning figure for a normal quiet title after buying at a tax defaulted auction; more claims to settle push the cost higher.",
-          "source": "Ted Thomas ([MzL0xEaYnUI @ 00:01:31])"
+          "source": "[Ted Thomas — MzL0xEaYnUI @ 00:01:31]"
         },
         {
           "label": "Tax Foreclosure Certification Fee",
@@ -4828,7 +4832,7 @@
           "value": "$1,950 to $3,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Casey Dimmon's reported set-fee range for third-party certification audits that unlock title insurance without a lawsuit, varying by company and state.",
-          "source": "Tax Sale Academy ([7BP12s9Jn2c @ 00:15:10])"
+          "source": "[Tax Sale Academy — 7BP12s9Jn2c @ 00:15:10]"
         }
       ],
       "sections": [
@@ -5415,7 +5419,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "c7fffaa6188072a5"
+      "revision": "bb42ccc5745e454f"
     },
     {
       "id": "Q9",
@@ -5429,7 +5433,7 @@
       "subtitle": "Skeptical Takes and Pros/Cons, Supplemental Taxes, HOA Liens, Code Enforcement Lien Clearing, Removing Parties From a Deed, Burned-Down and Negative-Value Parcels, and Lien Case Studies",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across lien, deed, title, and HOA channels converge on one reality: roughly 90-95% of tax liens redeem, so the lien is mostly an interest play (8-36% maximum rates, bid down by banks and funds), while the property is the rare outcome that drags in title trouble. Dustin Hahn, Ted Thomas, and TaxLienLady all hammer county-by-county rules, physical inspection, and paying subsequent taxes. Alex Goldovsky puts 25% of title issues on unrecorded municipal liens, and Jennifer Felton prices quiet title from a grand or two uncontested to $100K+ disputed, over one to four years. The split is sharp: Dustin Hahn models $50k into 100 liens yielding about 5 properties, while The Ramsey Show host calls two lien buys \"a freaking nightmare\" and puts the odds of success \"really close to zero.\"",
+      "executive_summary": "Practitioners across lien, deed, title, and HOA channels converge on one reality: roughly 90-95% of tax liens redeem, so the lien is mostly an interest play (8-36% maximum rates, bid down by banks and funds), while the property is the rare outcome that drags in title trouble. Dustin Hahn, Ted Thomas, and TaxLienLady all hammer county-by-county rules, physical inspection, and paying subsequent taxes. Alex Goldovsky puts 25% of title issues on unrecorded municipal liens, and Jennifer Felton prices quiet title from a grand or two uncontested to $100K+ disputed, over one to four years. The split is sharp: Dustin Hahn models $50k into 100 liens yielding about 5 properties, while The Ramsey Show host calls two lien buys \"a freaking nightmare\" and puts the odds of success \"really close to zero.\" [Dustin Hahn — iCR-rdsQrUg @ 00:02:31]",
       "key_metrics": [
         {
           "label": "Tax Lien Redemption Rate",
@@ -5437,7 +5441,7 @@
           "value": "About 95% of liens redeem",
           "confidence": "attributed_practitioner_claim",
           "context": "Dustin Hahn reports roughly 95% of liens redeem, with the mortgage bank as the biggest redeemer because a county foreclosure would wipe its loan; Ted Thomas puts the band at 90-95%.",
-          "source": "Dustin Hahn ([iCR-rdsQrUg @ 00:02:31])"
+          "source": "[Dustin Hahn — iCR-rdsQrUg @ 00:02:31]"
         },
         {
           "label": "Share of Title Issues From Unrecorded Municipal Liens",
@@ -5445,7 +5449,7 @@
           "value": "25%",
           "confidence": "attributed_practitioner_claim",
           "context": "ProTitleUSA founder Alex Goldovsky says a quarter of title issues trace to unrecorded municipal liens such as code violations and permits, which can run $100 per day in Arizona.",
-          "source": "Alex Goldovsky ([O6HhpnnQADM @ 00:16:00])"
+          "source": "[Alex Goldovsky — O6HhpnnQADM @ 00:16:00]"
         },
         {
           "label": "Quiet Title Cost Range",
@@ -5453,7 +5457,7 @@
           "value": "A grand or two uncontested; $10-15K in court; $100K+ disputed",
           "confidence": "attributed_practitioner_claim",
           "context": "ReLaw attorney Jennifer Felton prices removing people from title by contest level, with a timeline of one year best case and two to three years realistically.",
-          "source": "Jose Luiz Morales ([B0yvMIdmaaQ @ 00:23:16])"
+          "source": "[Jose Luiz Morales — B0yvMIdmaaQ @ 00:23:16]"
         },
         {
           "label": "Georgia Field Case Equity Spread",
@@ -5461,7 +5465,7 @@
           "value": "$4,500 buy, about $60k all-in, $130k ARV, $70k equity",
           "confidence": "attributed_practitioner_claim",
           "context": "Tax Lien Bootcamp's lead instructor bought a 3-bed, 2-bath against a $2,300 opening bid, put in $55k of repairs, and planned to rent at $1,200 per month.",
-          "source": "Tax Lien Bootcamp ([wyAiYLlWM6A @ 00:03:31])"
+          "source": "[Tax Lien Bootcamp — wyAiYLlWM6A @ 00:03:31]"
         }
       ],
       "sections": [
@@ -6080,7 +6084,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "290277c54f3c9845"
+      "revision": "6c21200b0c82db4d"
     },
     {
       "id": "Q10",
@@ -6094,7 +6098,7 @@
       "subtitle": "Notices of Federal Tax Lien, the 30-Day Hearing, Credit Impact, Form 12277 Withdrawals, CNC Status, the $25,000 Threshold, Filing Statistics, and the IRS Right of Redemption at Foreclosure",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree a junior federal tax lien can follow a foreclosed property past the auction: the IRS holds a 120-day redemption right, or longer if state law allows, to buy the property back from the winning bidder and resell it. The payout is the bid plus 6% annual interest plus necessary preservation expenses, minus rent collected or rental value of occupancy, and Natalia Willette warns bidders have 15 days after the IRS redemption letter to submit proof. Cosmetic rehab inside the window is lost if the IRS redeems. On the debtor side, the NFTL attaches to all present and future property, vanished from credit reports in 2018 but still kills deals at title search, and practitioners split on whether bureaus still pick it up and how freely the IRS grants withdrawals beyond the $25,000 direct debit path.",
+      "executive_summary": "Practitioners agree a junior federal tax lien can follow a foreclosed property past the auction: the IRS holds a 120-day redemption right, or longer if state law allows, to buy the property back from the winning bidder and resell it. The payout is the bid plus 6% annual interest plus necessary preservation expenses, minus rent collected or rental value of occupancy, and Natalia Willette warns bidders have 15 days after the IRS redemption letter to submit proof. Cosmetic rehab inside the window is lost if the IRS redeems. On the debtor side, the NFTL attaches to all present and future property, vanished from credit reports in 2018 but still kills deals at title search, and practitioners split on whether bureaus still pick it up and how freely the IRS grants withdrawals beyond the $25,000 direct debit path. [Global Estate Hub LLC — q4Kqh7Vleyg @ 00:03:17]",
       "key_metrics": [
         {
           "label": "IRS Redemption Window After Foreclosure Sale",
@@ -6102,7 +6106,7 @@
           "value": "120 days, or the state-law period if longer",
           "confidence": "attributed_practitioner_claim",
           "context": "Clock starts on day zero, the sale date, once the IRS received the 25-day pre-sale notice; without that notice the federal lien survives the foreclosure intact.",
-          "source": "Global Estate Hub LLC ([q4Kqh7Vleyg @ 00:03:17])"
+          "source": "[Global Estate Hub LLC — q4Kqh7Vleyg @ 00:03:17]"
         },
         {
           "label": "Statutory Interest Paid to Redeemed Bidder",
@@ -6110,7 +6114,7 @@
           "value": "6% per year on the amount paid at the sale",
           "confidence": "attributed_practitioner_claim",
           "context": "Accrues across the waiting period whether the IRS starts redemption at day three or day 119, on top of the bid refund and qualifying expenses.",
-          "source": "LCO Law LLC | Estate Planning & Real Estate Law ([GoBskUnMJ5k @ 00:01:38])"
+          "source": "LCO Law LLC | [Estate Planning & Real Estate Law — GoBskUnMJ5k @ 00:01:38]"
         },
         {
           "label": "Notice of Federal Tax Lien Filings FY2025",
@@ -6118,7 +6122,7 @@
           "value": "214,099 filings, up 8.7% in one year and 19.6% over two",
           "confidence": "attributed_practitioner_claim",
           "context": "IRS Data Book figures versus 196,996 in FY2024 and 179,019 in FY2023, rising even as the IRS lost roughly 27% of its workforce because filing is automated.",
-          "source": "Clarity Tax Relief ([oPKD4zP1XUQ @ 00:00:24])"
+          "source": "[Clarity Tax Relief — oPKD4zP1XUQ @ 00:00:24]"
         },
         {
           "label": "Lien Withdrawal Balance Ceiling",
@@ -6126,7 +6130,7 @@
           "value": "$25,000 or less assessed, 60-month DDIA, 3 consecutive payments",
           "confidence": "attributed_practitioner_claim",
           "context": "Balance includes tax, penalties, and interest; taxpayer must be current on filings and estimates, then request withdrawal on Form 12277.",
-          "source": "Bob Jablonsky ([EpqtO6uiV_E @ 00:01:27])"
+          "source": "[Bob Jablonsky — EpqtO6uiV_E @ 00:01:27]"
         }
       ],
       "sections": [
@@ -6745,7 +6749,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "d9d4d4662c9cef43"
+      "revision": "f5799746faa68871"
     },
     {
       "id": "Q11",
@@ -6759,7 +6763,7 @@
       "subtitle": "Home Equity Theft and Surplus Rulings, Post-Tyler State Reforms in Nebraska and Illinois, the Automatic Stay, Owner Bankruptcy Myths, and Appellate Challenges to Defective Notice",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree Tyler v. Hennepin (9–0, May 2023) turned surplus retention into a Fifth Amendment taking: a roughly $2,300 bill grew to $15,000, the condo sold for $40,000, and Hennepin kept about $25,000. The rule is federal, reaches heirs, and per Matt Christ likely reaches tax lien buyers too. Street mechanics center on Illinois' 9%-to-0% interest auctions with 12–30 month redemptions, new court forms asking about equity, tolled certificates, and certified-mail surplus demands logged with dates. Pung (June 2026) pegs compensation to the auction price, $76,008 against a $194,000 assessment. Bankruptcy freezes sales instantly but never erases property taxes. Disagreement is sharp: Lynette Lowitz would not buy certificates now, Nebraska investors argue equity claims belong against the county, and John Bursch says shortfalls occur 90–95% of the time.",
+      "executive_summary": "Practitioners agree Tyler v. Hennepin (9–0, May 2023) turned surplus retention into a Fifth Amendment taking: a roughly $2,300 bill grew to $15,000, the condo sold for $40,000, and Hennepin kept about $25,000. The rule is federal, reaches heirs, and per Matt Christ likely reaches tax lien buyers too. Street mechanics center on Illinois' 9%-to-0% interest auctions with 12–30 month redemptions, new court forms asking about equity, tolled certificates, and certified-mail surplus demands logged with dates. Pung (June 2026) pegs compensation to the auction price, $76,008 against a $194,000 assessment. Bankruptcy freezes sales instantly but never erases property taxes. Disagreement is sharp: Lynette Lowitz would not buy certificates now, Nebraska investors argue equity claims belong against the county, and John Bursch says shortfalls occur 90–95% of the time. [Community Living HQ — NZlx21J6n-c @ 00:08:44]",
       "key_metrics": [
         {
           "label": "Tyler Surplus Kept by County",
@@ -6767,7 +6771,7 @@
           "value": "About $25,000 kept from a $40,000 sale on roughly $15,000 owed",
           "confidence": "attributed_practitioner_claim",
           "context": "Tyler stopped paying in 2010; a sub-$2,300 tax debt grew to about $15,000 by 2015 before the county sold the condo and kept the entire sale price.",
-          "source": "The Deed | Real Estate ([sb6T0Xe5siY @ 00:01:27])"
+          "source": "The Deed | [Real Estate — sb6T0Xe5siY @ 00:01:27]"
         },
         {
           "label": "Equity Stripped 2014–2021",
@@ -6775,7 +6779,7 @@
           "value": "At least 8,600 homes and $780M+ in equity",
           "confidence": "attributed_practitioner_claim",
           "context": "Pacific Legal Foundation count across 12 states plus Washington, with those affected disproportionately elderly, sick, or low-income.",
-          "source": "precedent ([9zlCqzr7-EA @ 00:03:33])"
+          "source": "[precedent — 9zlCqzr7-EA @ 00:03:33]"
         },
         {
           "label": "Illinois Tax Sale Bid Range",
@@ -6783,7 +6787,7 @@
           "value": "9% ceiling bid down to 0%",
           "confidence": "attributed_practitioner_claim",
           "context": "Bidders at the annual county treasurer auction compete on interest rate; the winning bid yields a certificate of purchase that becomes a lien.",
-          "source": "The Devine Law Group ([qAoyeFTuxms @ 00:02:57])"
+          "source": "[The Devine Law Group — qAoyeFTuxms @ 00:02:57]"
         },
         {
           "label": "Pung Auction Price vs Assessed Value",
@@ -6791,7 +6795,7 @@
           "value": "$76,008 auction price against about $194,000 assessed",
           "confidence": "attributed_practitioner_claim",
           "context": "On an approximately $2,200 debt, the 9–0 June 23, 2026 ruling measured compensation by the auction sale price, not market value.",
-          "source": "precedent ([9zlCqzr7-EA @ 00:09:08])"
+          "source": "[precedent — 9zlCqzr7-EA @ 00:09:08]"
         }
       ],
       "sections": [
@@ -7428,7 +7432,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "f3102a0d4c72d262"
+      "revision": "7c0f630549a840c1"
     },
     {
       "id": "Q12",
@@ -7442,7 +7446,7 @@
       "subtitle": "Self-Directed IRAs and 401(k)s, LLC Structuring for Taxes, Portfolio Tools, and Long-Form Interviews With Veteran Lien Investors",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners funding tax lien portfolios converge on three engines: self-directed retirement money, entity wrappers, and other people's money. Custodians at Advanta, Next Generation, NuView, and CamaPlan route bids, certified checks, and redemptions entirely through the IRA, with fees such as NuView's $95 per purchase batch and Next Generation's $325 per asset per year. Ted Thomas sets a $20-25K entry floor, while Stephen Morel says matching bank-level 15-18% yields takes six to seven figures because institutions absorb roughly 80% of delinquent liens. Scaling tactics include CamaPlan's mixed IRA-and-cash pools earning 20% APR, Ross Budrakey's 10% unsecured notes funding 20% Georgia redemptions, and Clint Coons's single Wyoming lien LLC paired with one LLC per deed. Practitioners split on checkbook control versus custodian-issued checks, whether to chase big counties, and whether over-the-counter liens are junk or maximum-rate bargains.",
+      "executive_summary": "Practitioners funding tax lien portfolios converge on three engines: self-directed retirement money, entity wrappers, and other people's money. Custodians at Advanta, Next Generation, NuView, and CamaPlan route bids, certified checks, and redemptions entirely through the IRA, with fees such as NuView's $95 per purchase batch and Next Generation's $325 per asset per year. Ted Thomas sets a $20-25K entry floor, while Stephen Morel says matching bank-level 15-18% yields takes six to seven figures because institutions absorb roughly 80% of delinquent liens. Scaling tactics include CamaPlan's mixed IRA-and-cash pools earning 20% APR, Ross Budrakey's 10% unsecured notes funding 20% Georgia redemptions, and Clint Coons's single Wyoming lien LLC paired with one LLC per deed. Practitioners split on checkbook control versus custodian-issued checks, whether to chase big counties, and whether over-the-counter liens are junk or maximum-rate bargains. [Next Generation — l9-Us7KWWPM @ 00:16:30]",
       "key_metrics": [
         {
           "label": "Minimum Starting Bankroll",
@@ -7450,7 +7454,7 @@
           "value": "At least $20,000-$25,000; $500 is not enough",
           "confidence": "attributed_practitioner_claim",
           "context": "Ted Thomas, in their 33rd year, sets the floor for a new investor buying liens and defaulted property, paired with keeping the day job and getting a coach.",
-          "source": "REtipster ([jDYlxXpw-e4 @ 00:36:45])"
+          "source": "[REtipster — jDYlxXpw-e4 @ 00:36:45]"
         },
         {
           "label": "Capital to Match Institutional Yield",
@@ -7458,7 +7462,7 @@
           "value": "Six to seven figures to earn 15-18% year over year",
           "confidence": "attributed_practitioner_claim",
           "context": "Stephen Morel reports about 80% of delinquent liens go to institutional investors and that bank-level returns require six- to seven-figure capital.",
-          "source": "Kevin Bupp - Cash Flow Investor ([UyiZp8ocowM @ 00:14:17])"
+          "source": "[Kevin Bupp - Cash Flow Investor — UyiZp8ocowM @ 00:14:17]"
         },
         {
           "label": "OPM Spread on Georgia Redemptions",
@@ -7466,7 +7470,7 @@
           "value": "Borrow at 10%, earn 20%; 120% annualized on a one-month redemption",
           "confidence": "attributed_practitioner_claim",
           "context": "Friends lend to the LLC on unsecured notes at 10% while the LLC earns the 20% Georgia penalty; lenders are refunded if the bid strikes out.",
-          "source": "Ross Budrakey ([VmzztAnZ71w @ 01:24:13])"
+          "source": "[Ross Budrakey — VmzztAnZ71w @ 01:24:13]"
         },
         {
           "label": "Custodian Fee Drag vs. Taxable Account",
@@ -7474,7 +7478,7 @@
           "value": "$390 first-year fees, $1,193 over 5 years vs. $2,700/year interest on $15K; about 50% more net",
           "confidence": "attributed_practitioner_claim",
           "context": "CamaPlan walks a $15K lien account through five years of fees against interest earned and compares the IRA result to a taxable account.",
-          "source": "CamaPlan Self Directed IRA ([U08uLxrDVE4 @ 00:49:01])"
+          "source": "[CamaPlan Self Directed IRA — U08uLxrDVE4 @ 00:49:01]"
         }
       ],
       "sections": [
@@ -8095,11 +8099,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "8e7ee3a6c74d0e5f"
+      "revision": "86cb6a13608c3938"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75741,
+  "total_word_count": 75868,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol024_tax_lien_investing_corpus.json.",
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:40Z"
 }

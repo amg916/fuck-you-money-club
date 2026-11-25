@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Patriot Group, MediGain, Collect Rx, AR Specialist and The Auctus Group agree out-of-network facility revenue is shrinking under SIU audits yet remains highly profitable for operators who run a dedicated OON workflow instead of in-network billers. The street mechanics start at verification: benefits checked within 24 hours, allowance methodology and pricer identified, UCR plans prioritized, and SPDs pulled from employers. Post-payment, every allowance is recomputed against Medicare and plan language; Force values two UCR claims at 60-70% of charges at roughly 30 in-network claims, while Collect Rx reports 90-100% of charges on pre-payment negotiation and additional payment on over 60% of qualified appeals. Silent PPO layering, 180-day OON appeal windows, and retroactively voided single case agreements are the recurring traps. Practitioners split on whether to promise recovery rates up front and on how hard to threaten network exit.
+Practitioners from Patriot Group, MediGain, Collect Rx, AR Specialist and The Auctus Group agree out-of-network facility revenue is shrinking under SIU audits yet remains highly profitable for operators who run a dedicated OON workflow instead of in-network billers. The street mechanics start at verification: benefits checked within 24 hours, allowance methodology and pricer identified, UCR plans prioritized, and SPDs pulled from employers. Post-payment, every allowance is recomputed against Medicare and plan language; Force values two UCR claims at 60-70% of charges at roughly 30 in-network claims, while Collect Rx reports 90-100% of charges on pre-payment negotiation and additional payment on over 60% of qualified appeals. Silent PPO layering, 180-day OON appeal windows, and retroactively voided single case agreements are the recurring traps. Practitioners split on whether to promise recovery rates up front and on how hard to threaten network exit. [Collect Rx — jW7NdP3R2Lc @ 00:16:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Pre-Payment Negotiation Yield | 90-100% of billed charges | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Collect Rx ([Pqx2hpp_cLU @ 00:11:39]) |
-| Un-Negotiated OON Leakage | 30-40% lost on OON claims that are not negotiated; 5-10% lost to poor A/R follow-up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Collect Rx ([jW7NdP3R2Lc @ 00:05:13]) |
-| UCR Claim Leverage Ratio | 2 UCR claims at 60-70% of charges = roughly 30 in-network claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Patriot Group ([dUdxVBDLf5w @ 00:08:25]) |
-| OON Appeal Filing Window | 180 days from the EOB date versus 365 days in-network | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AR Specialist ([OLFRzRe0L2A @ 00:06:34]) |
+| Pre-Payment Negotiation Yield | 90-100% of billed charges | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Collect Rx — Pqx2hpp_cLU @ 00:11:39] |
+| Un-Negotiated OON Leakage | 30-40% lost on OON claims that are not negotiated; 5-10% lost to poor A/R follow-up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Collect Rx — jW7NdP3R2Lc @ 00:05:13] |
+| UCR Claim Leverage Ratio | 2 UCR claims at 60-70% of charges = roughly 30 in-network claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Patriot Group — dUdxVBDLf5w @ 00:08:25] |
+| OON Appeal Filing Window | 180 days from the EOB date versus 365 days in-network | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AR Specialist — OLFRzRe0L2A @ 00:06:34] |
 
 ## Section 1: The Practitioner Consensus
 

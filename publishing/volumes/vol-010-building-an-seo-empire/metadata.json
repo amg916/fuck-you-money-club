@@ -61,7 +61,7 @@
   "title": "BUILDING AN SEO EMPIRE",
   "subtitle": "Building an SEO Empire Through CTR and Click Signals, Rank & Rent, Parasite SEO, Programmatic Pages, Expired Domains, Backlinks, and AI Search/GEO",
   "chapter_count": 12,
-  "total_word_count": 64165,
+  "total_word_count": 65044,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T00:55:05Z"
+  "updated_at": "2026-11-25T14:40:15Z",
+  "provenance_verification": {
+    "volume_id": "vol-010-building-an-seo-empire",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 224,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 36,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "ebd380e76ed93dcf22f5f83693c7c0a3797b4295018efe615cb5775ba8033ed2",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Real Estate SEO & Web Design prioritizes buyer and seller intent over traffic volume, while Jacob Shireman checks actual",
+        "references": [
+          {
+            "channel": "Manan Gupta",
+            "video_id": "_DewVbSSXe0",
+            "cited_sec": 374,
+            "ceil_bound": 494,
+            "lexical_overlap": 28
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Waterfront transaction $1.3 million Reported sale to a buyer who arrived through the living-in-Lake-St.-Louis article, r",
+        "references": [
+          {
+            "channel": "Real Estate SEO & Web Design",
+            "video_id": "xDMs5FogvQ8",
+            "cited_sec": 68,
+            "ceil_bound": 1167,
+            "lexical_overlap": 8
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Long-running local rental $2,000 per month Ippei's reported continuing payment from the Grand Rapids tree-service websit",
+        "references": [
+          {
+            "channel": "Ippei - Rank and Rent SEO",
+            "video_id": "uJ0bhk9MeDE",
+            "cited_sec": 66,
+            "ceil_bound": 1293,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Reported map coverage 21% to 74% Map Ranking's electrician example measures the portion of the city where the business a",
+        "references": [
+          {
+            "channel": "Map Ranking",
+            "video_id": "uH-42eKssR4",
+            "cited_sec": 274,
+            "ceil_bound": 492,
+            "lexical_overlap": 8
+          }
+        ]
+      },
+      {
+        "category": "action_checklist",
+        "chapter_number": 1,
+        "claim_excerpt": "Select two to four core areas where the agent knows the market and wants additional clients (Real Estate SEO & Web Desig",
+        "references": [
+          {
+            "channel": "Real Estate SEO & Web Design",
+            "video_id": "xDMs5FogvQ8",
+            "cited_sec": 68,
+            "ceil_bound": 1167,
+            "lexical_overlap": 12
+          }
+        ]
+      }
+    ]
+  }
 }

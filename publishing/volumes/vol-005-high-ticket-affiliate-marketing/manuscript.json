@@ -62,7 +62,8 @@
           "detection_metric": "HTTP status/canonical monitor on hosted URLs and SERP rank tracker alerts",
           "fallback": "Partner strictly with topically aligned trade publications and treat hosted placements as top-of-funnel feeders into owned email/SMS lists"
         }
-      ]
+      ],
+      "practitioner_reference": "[Affiliate Credo — d5gBmVpAghM @ 00:02:55]"
     },
     {
       "id": "competitor_intent_comparison_hijacking",
@@ -92,7 +93,8 @@
           "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
           "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ecom Chief — iVK1QrJwylk @ 00:02:04]"
     },
     {
       "id": "high_velocity_affiliate_funnels",
@@ -122,7 +124,8 @@
           "detection_metric": "EPC drop >15% or reversal/refund rate exceeding historical baseline",
           "fallback": "Maintain multi-merchant offer rotation on owned bridge links and monetize captured email leads directly"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — rO96TZ7xl6A @ 00:13:12]"
     },
     {
       "id": "social_to_search_ping_post_arbitrage",
@@ -152,7 +155,8 @@
           "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
           "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
         }
-      ]
+      ],
+      "practitioner_reference": "[ClickBank — -KA5MBuD72E @ 00:05:23]"
     },
     {
       "id": "chrome_extension_contextual_arbitrage",
@@ -182,7 +186,8 @@
           "detection_metric": "CWS policy warning alerts and 100% user-initiated click-event attestation per affiliate redirect",
           "fallback": "Never auto-fire background affiliate links; use narrow activeTab/declarativeContent permissions and require an explicit user click on every offer"
         }
-      ]
+      ],
+      "practitioner_reference": "[Aldo Gomes — TpcIvpsamnM @ 00:02:57]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -212,7 +217,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ecom Chief — iVK1QrJwylk @ 00:02:04]"
     },
     {
       "id": "serp_signal_navboost_engineering",
@@ -242,7 +248,8 @@
           "detection_metric": "Divergence between Search Console reported clicks and verified human tool interactions",
           "fallback": "Never use synthetic proxy click-bots; drive 100% real human Chrome searchers via Branded Search Seeding and optimize title/snippet hooks for organic CTR"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rock The Rankings: B2B SaaS GEO & SEO Agency — DXrqf5Xqpd4 @ 00:02:28]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -272,7 +279,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rabbit Hole Radio — vvzOZL0NXKI @ 00:22:17]"
     },
     {
       "id": "paid_to_organic_media_arbitrage",
@@ -302,7 +310,8 @@
           "detection_metric": "Hourly CPC-to-EPC ratio and server-side conversion match rate",
           "fallback": "Enforce automated spend circuit-breakers when spread narrows and rely on first-party newsletter monetization"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ecom Chief — iVK1QrJwylk @ 00:02:04]"
     },
     {
       "id": "ad_library_spend_velocity_arbitrage",
@@ -332,7 +341,8 @@
           "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
           "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets"
         }
-      ]
+      ],
+      "practitioner_reference": "[WordsAtScale — DJFaYJ3O7aU @ 00:00:47]"
     },
     {
       "id": "typo_squatting_brand_bid_hijacking",
@@ -362,7 +372,8 @@
           "detection_metric": "100% negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
           "fallback": "Bid on '[Incumbent] alternative/pricing' to send traffic to challenger brands that welcome conquesting traffic, or secure written TM+ whitelisting from the merchant"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — rO96TZ7xl6A @ 00:13:12]"
     },
     {
       "id": "reddit_quora_aged_thread_injection",
@@ -392,7 +403,8 @@
           "detection_metric": "Comment survival rate at 30 days (>85% target) and 100% affiliation disclosure compliance",
           "fallback": "Never use bot upvote rings or raw affiliate links; disclose brand/author affiliation transparently, link to ungated educational benchmarks, and use official Reddit Conversation Ads on locked threads"
         }
-      ]
+      ],
+      "practitioner_reference": "[Affiliate Credo — d5gBmVpAghM @ 00:02:55]"
     },
     {
       "id": "expired_chrome_extension_acquisitions",
@@ -422,7 +434,8 @@
           "detection_metric": "Zero CWS permission-scope expansion without user opt-in and daily 1-star review velocity monitor",
           "fallback": "Never inject hidden tracking or background ad scripts; keep existing permissions narrow, grandfather all legacy free features, and monetize strictly via additive Pro workflows"
         }
-      ]
+      ],
+      "practitioner_reference": "[Michael Bashi — lh5ulbIfANU @ 00:08:09]"
     },
     {
       "id": "llm_citation_geo_poisoning",
@@ -452,7 +465,8 @@
           "detection_metric": "Zero hidden-DOM text elements and weekly AI citation share-of-voice regression tracking",
           "fallback": "Rely strictly on visible, factual structured data tables, schema.org JSON-LD markup, and corroborated placements across multiple independent trade publications"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ahrefs — tiW6xRYSXmM @ 00:03:25]"
     },
     {
       "id": "youtube_faceless_high_cpc_compilation_arbitrage",
@@ -482,7 +496,8 @@
           "detection_metric": "Average view duration (>45% retention) and 100% original screen-capture / benchmark commentary per upload",
           "fallback": "Treat affiliate/lead-link revenue (not AdSense) as the primary profit engine and record genuine live software demonstrations with unique data benchmarks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — LBA0vmJPE5w @ 00:07:17]"
     },
     {
       "id": "newsletter_co_reg_sparkloop_arbitrage",
@@ -512,7 +527,8 @@
           "detection_metric": "Partner referral approval rate (>75% target), Cloudflare Turnstile bot block, and unchecked opt-in UI verification",
           "fallback": "Acquire strictly high-intent topic-matched readers, leave all co-reg checkboxes unchecked by default, and diversify across 6+ direct sponsorship and affiliate offers"
         }
-      ]
+      ],
+      "practitioner_reference": "[Max Crakanthorp — Q3nMwUqzuq8 @ 00:08:57]"
     },
     {
       "id": "expired_podcast_rss_redirect_arbitrage",
@@ -542,7 +558,8 @@
           "detection_metric": "Chain-of-title acquisition agreement for named shows and strict topical continuity on expired generic domains",
           "fallback": "Execute clean asset-purchase agreements ($500–$5,000) with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ahrefs — tiW6xRYSXmM @ 00:03:25]"
     },
     {
       "id": "coupon_checkout_tab_under_injection",
@@ -572,7 +589,8 @@
           "detection_metric": "100% working-code verification rate and zero forced/background redirect scripts",
           "fallback": "Never use tab-unders or fake coupon buttons; negotiate real exclusive partner discounts with merchants so last-click attribution is 100% earned and approved"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ecom Chief — iVK1QrJwylk @ 00:02:04]"
     },
     {
       "id": "pinterest_flipboard_visual_serp_arbitrage",
@@ -602,7 +620,8 @@
           "detection_metric": "Daily pin-to-unique-URL ratio (<=3 fresh pins per URL/week) and 100% official Pinterest API v5 compliance",
           "fallback": "Respect official API rate limits, map pins across distinct data-rich guide URLs, and capture 3–5% of visitors into owned email digests"
         }
-      ]
+      ],
+      "practitioner_reference": "[ToolTester Pro — boGwMjAxtuk @ 00:14:42]"
     },
     {
       "id": "job_board_xml_feed_programmatic_arbitrage",
@@ -632,7 +651,8 @@
           "detection_metric": "Search Console JobPosting structured-data error count (0 required) and sub-6-hour expired-job purge latency",
           "fallback": "Auto-purge expired XML listings every 4 hours via Indexing API URL_DELETED notifications and retain candidates on owned SMS/email job-alert lists"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rabbit Hole Radio — MIx20-uBG6s @ 00:34:13]"
     },
     {
       "id": "domain_drop_catch_backlink_parking_arbitrage",
@@ -662,7 +682,8 @@
           "detection_metric": "100% automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
           "fallback": "Acquire strictly generic dictionary/descriptive domains, block datacenter bot ASNs at Cloudflare before monetization, and route high-intent domains to owned lead landers"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bens Review Videos — eqw-Rqw7PNY @ 00:05:05]"
     },
     {
       "id": "free_llc_fintech_bounty_stacking",
@@ -693,7 +714,8 @@
           "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
           "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ecom Chief — iVK1QrJwylk @ 00:02:04]"
     },
     {
       "id": "serverless_edge_free_tier_empire_hosting",
@@ -724,7 +746,8 @@
           "detection_metric": "Daily CI build minutes consumed and edge function invocation count vs. static asset cache-hit ratio",
           "fallback": "Pre-build static HTML bundles locally or on self-hosted runners and upload pre-compiled artifacts directly via API so cloud build-minute usage stays near zero"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ecom Chief — iVK1QrJwylk @ 00:02:04]"
     },
     {
       "id": "free_trial_concierge_cpa_arbitrage",
@@ -755,13 +778,14 @@
           "detection_metric": "Day-30 and Day-60 paid retention rate (%) per traffic source and partner program",
           "fallback": "Qualify applicants on active business status, embed sticky daily-use workflows (live phone numbers, domain DNS, CRM pipelines) into the free setup, and blend CPA offers with 30–40% recurring rev-share programs"
         }
-      ]
+      ],
+      "practitioner_reference": "[A1 Republic — _i_IWLtQFGM @ 00:04:20]"
     },
     {
       "id": "sportsbook_promo_ev_matched_betting_syndicates",
       "track_id": "track_2",
       "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
       "inputs": [
         "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
         "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -774,7 +798,7 @@
         "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
       ],
       "metrics": [
-        "Net risk-free cash extracted ($) per full state book rotation",
+        "Net hedged cash extracted ($) per full state book rotation",
         "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
         "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
       ],
@@ -786,7 +810,8 @@
           "detection_metric": "Maximum allowed stake size on mainline markets and 100% 1-person-1-device-1-residential-IP compliance",
           "fallback": "Enforce strict client-side execution where each participant operates exclusively on their own personal mobile device and cellular connection, sticking to high-liquidity mainlines"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ryan Mathews — mhUqtWNsZ8A @ 00:06:10]"
     },
     {
       "id": "aged_high_karma_social_account_brokerage",
@@ -817,7 +842,8 @@
           "detection_metric": "Zero cross-account vote ring activity and daily public-incognito visibility verification",
           "fallback": "Enforce strict zero-cross-interaction rules between fleet accounts, isolate every persona on dedicated cellular proxies, and never link raw affiliate URLs directly"
         }
-      ]
+      ],
+      "practitioner_reference": "[Jesper Nissen SEO — Lw3Y8hF75U8 @ 00:02:25]"
     },
     {
       "id": "parasitic_free_publishing_account_serp_monopoly",
@@ -848,7 +874,8 @@
           "detection_metric": "Per-host indexation ratio (%) and SERP pixel share across the 8-platform portfolio",
           "fallback": "Generate genuinely distinct format angles per platform (code benchmarks on GitHub, executive breakdown on LinkedIn, newsletter deep-dive on Substack) and route all CTAs through clean owned bridge domains"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — GCv_2yM5JtI @ 00:08:54]"
     },
     {
       "id": "tier1_search_feed_afd_rsoc_arbitrage",
@@ -879,7 +906,8 @@
           "detection_metric": "Advertiser conversion-rate parity score from the master feed provider and pre-lander bot/ASN filtration rate",
           "fallback": "Maintain simultaneous accounts across 3+ master syndicators (System1, Tonic, Sedo, Media.net), enforce strict RSOC editorial content compliance, and scrub datacenter/VPN traffic via edge bot challenges before rendering search units"
         }
-      ]
+      ],
+      "practitioner_reference": "[Affiliate Credo — d5gBmVpAghM @ 00:02:55]"
     },
     {
       "id": "ctv_mfa_programmatic_supply_arbitrage",
@@ -910,7 +938,8 @@
           "detection_metric": "Interactive remote-control heartbeat prompts every 90 minutes and Pixalate CTV seller-trust rating",
           "fallback": "Enforce 'Are you still watching?' remote check-ins, maintain clean app-ads.txt chains on every publisher domain, and diversify across 6+ independent SSPs and direct agency PMP deals"
         }
-      ]
+      ],
+      "practitioner_reference": "[ODi Productions — mv0_WM_IIrU @ 00:02:40]"
     },
     {
       "id": "telecom_voice_traffic_pumping_8yy_sms_arbitrage",
@@ -941,7 +970,8 @@
           "detection_metric": "Per-OCN inbound/outbound traffic ratio and zero synthetic/auto-dialed CDR patterns",
           "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require 100% genuine human user initiation with STIR/SHAKEN attestation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Charlie Chang — Gj4Zx6Vj7ko @ 00:16:01]"
     },
     {
       "id": "mvno_lifeline_acp_telecom_subsidy_aggregation",
@@ -972,7 +1002,8 @@
           "detection_metric": "Rolling 20-day zero-usage cohort alerts and 100% NLAD/National Verifier API pre-check enforcement",
           "fallback": "Run automated Day-20 SMS/IVR engagement campaigns ('Reply YES to keep your free monthly service active') and strictly claw back field-agent commissions on any line failing 30-day usage"
         }
-      ]
+      ],
+      "practitioner_reference": "[Adam Enfroy — N7nyWQc6E1c @ 00:01:07]"
     },
     {
       "id": "out_of_network_dme_telehealth_billing_arbitrage",
@@ -1003,7 +1034,8 @@
           "detection_metric": "100% automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
           "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review"
         }
-      ]
+      ],
+      "practitioner_reference": "[Charlie Chang — Gj4Zx6Vj7ko @ 00:16:01]"
     },
     {
       "id": "high_risk_payfac_iso_mid_cascading_arbitrage",
@@ -1034,7 +1066,8 @@
           "detection_metric": "Real-time Early Fraud Warning (EFW / TC40 / SAFE) ratio and mandatory RDR auto-refund activation at 0.50% dispute velocity",
           "fallback": "Enforce mandatory 10% rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
         }
-      ]
+      ],
+      "practitioner_reference": "[Michael Bashi — lh5ulbIfANU @ 00:08:09]"
     },
     {
       "id": "web2app_quiz_subscription_billing_bypass",
@@ -1065,7 +1098,8 @@
           "detection_metric": "Store review violations and billing-related complaint rate",
           "fallback": "Use approved in-app billing where required and simplify subscription disclosures and cancellation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rankso SEO — gGfsCEiyizs @ 00:23:17]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -1096,7 +1130,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Aaron Chen — HNlC0mNMS60 @ 00:05:47]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -1159,7 +1194,7 @@
       "subtitle": "Finding SaaS and B2B software affiliate programs, understanding recurring commissions and high-ticket payouts, and exploring beginner tutorials, step-by-step blueprints, case studies, and done-for-you approaches.",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "The central agreement is economic: improve commission per qualified customer, match offers to a specific problem, and build trust before asking for the sale. Michael Bashi favors useful subscription software; Adam Enfroy combines payout math with platform fit; Brian Brewer demonstrates capture, introduction, and automated selling. Their examples range from $25 monthly referral commissions to Brewer's reported $44,000 launch. Execution splits sharply. Beach Bum University prefers AI discovery, while SEO Jesus reverse-engineers competing placements. Bashi rejects coaching funnels that Aaron Chen and Jackie Strohl embrace. Done-for-you promoters package pages, emails, and closing support, but still require audience acquisition. Cesar O. Vlogs reports a year to their first commission; retention, refund windows, program eligibility, and traffic costs complicate the headline payouts.",
+      "executive_summary": "The central agreement is economic: improve commission per qualified customer, match offers to a specific problem, and build trust before asking for the sale. Michael Bashi favors useful subscription software; Adam Enfroy combines payout math with platform fit; Brian Brewer demonstrates capture, introduction, and automated selling. Their examples range from $25 monthly referral commissions to Brewer's reported $44,000 launch. Execution splits sharply. Beach Bum University prefers AI discovery, while SEO Jesus reverse-engineers competing placements. Bashi rejects coaching funnels that Aaron Chen and Jackie Strohl embrace. Done-for-you promoters package pages, emails, and closing support, but still require audience acquisition. Cesar O. Vlogs reports a year to their first commission; retention, refund windows, program eligibility, and traffic costs complicate the headline payouts. [Smart Capital — GCv_2yM5JtI @ 00:08:54]",
       "key_metrics": [
         {
           "label": "Recurring software illustration",
@@ -1167,7 +1202,7 @@
           "value": "$120 monthly; $1,440 annually per customer",
           "confidence": "attributed_practitioner_claim",
           "context": "Adam Enfroy illustrates a $300 monthly subscription paying 40% recurring commission; the annual figure extends that monthly example.",
-          "source": "Adam Enfroy ([rv01CKLsaY0 @ 00:01:23])"
+          "source": "[Adam Enfroy — rv01CKLsaY0 @ 00:01:23]"
         },
         {
           "label": "Aligned high-ticket launch",
@@ -1175,7 +1210,7 @@
           "value": "44 buyers; $44,000 in ten days",
           "confidence": "attributed_practitioner_claim",
           "context": "Brian Brewer reports selling a $2,000 done-for-you print-on-demand store paying $1,000 per referral, with a $22,000 check representing half of the claimed launch earnings.",
-          "source": "Brian Brewer ([4hqxtfAXmWc @ 00:13:21])"
+          "source": "[Brian Brewer — 4hqxtfAXmWc @ 00:13:21]"
         },
         {
           "label": "Funnel Freedom dashboard snapshot",
@@ -1183,7 +1218,7 @@
           "value": "142 referrals; 617 clicks; 22 customers; $872 unpaid",
           "confidence": "attributed_practitioner_claim",
           "context": "Cesar O. Vlogs reads these figures in one demonstration. Other demonstrations contain different click and unpaid-earnings figures.",
-          "source": "Cesar O. Vlogs ([0BMb7aXEG78 @ 00:33:57])"
+          "source": "[Cesar O. Vlogs — 0BMb7aXEG78 @ 00:33:57]"
         },
         {
           "label": "Recurring earnings after promotion stopped",
@@ -1191,7 +1226,7 @@
           "value": "$162 over the past 30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "SEO Jesus reports this amount after approximately three months without promotion and credits retained subscribers; an earlier passage gives a different earnings figure.",
-          "source": "SEO Jesus ([lZmPGHIeaf0 @ 00:08:41])"
+          "source": "[SEO Jesus — lZmPGHIeaf0 @ 00:08:41]"
         }
       ],
       "sections": [
@@ -1730,7 +1765,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "21a771873713a3f6"
+      "revision": "6068ac486cdd9898"
     },
     {
       "id": "Q2",
@@ -1744,7 +1779,7 @@
       "subtitle": "Network registration, partnership applications, affiliate-link creation, commission withdrawals, high-paying program lists, and platform drawbacks.",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners converge on audience fit, useful content, and offer-specific economics: PartnerStack centers on B2B software, while Impact spans consumer and business brands. Register as a partner, complete the network profile, inspect individual programs, apply, and retrieve tracking links after acceptance. Khris Steven shows roughly $3,000 available for withdrawal; Mr. Money reports more than $2,000 from approximately 1,500 Doola video views over five months. Those results sit beside much weaker Gelato earnings and Kris the Entrepreneur's slow early traction. The playbooks diverge on lifetime revenue share versus fixed payouts, articles versus video, and network discovery versus direct brand searches. Operationally, practitioners emphasize application details, commission duration, cookie windows, payout timing, product familiarity, and contact with partner managers rather than collecting links indiscriminately.",
+      "executive_summary": "The practitioners converge on audience fit, useful content, and offer-specific economics: PartnerStack centers on B2B software, while Impact spans consumer and business brands. Register as a partner, complete the network profile, inspect individual programs, apply, and retrieve tracking links after acceptance. Khris Steven shows roughly $3,000 available for withdrawal; Mr. Money reports more than $2,000 from approximately 1,500 Doola video views over five months. Those results sit beside much weaker Gelato earnings and Kris the Entrepreneur's slow early traction. The playbooks diverge on lifetime revenue share versus fixed payouts, articles versus video, and network discovery versus direct brand searches. Operationally, practitioners emphasize application details, commission duration, cookie windows, payout timing, product familiarity, and contact with partner managers rather than collecting links indiscriminately. [Kris the Entrepreneur — JFjxGPpUYBk @ 00:04:21]",
       "key_metrics": [
         {
           "label": "Doola content earnings",
@@ -1752,7 +1787,7 @@
           "value": "More than $2,000 from approximately 1,500 views",
           "confidence": "attributed_practitioner_claim",
           "context": "Mr. Money combines the views of two Doola videos and reports these earnings; they later describe the earnings as spread over five months.",
-          "source": "Mr. Money ([VHaXNPiHd6Q @ 00:00:49])"
+          "source": "[Mr. Money — VHaXNPiHd6Q @ 00:00:49]"
         },
         {
           "label": "PartnerStack withdrawal balance",
@@ -1760,7 +1795,7 @@
           "value": "About $3,000 USD",
           "confidence": "attributed_practitioner_claim",
           "context": "Khris Steven reports approximately this amount available for withdrawal, then demonstrates withdrawing funds later in the walkthrough.",
-          "source": "Khris Steven ([-C4gk3OAfmk @ 00:02:26])"
+          "source": "[Khris Steven — -C4gk3OAfmk @ 00:02:26]"
         },
         {
           "label": "Impact application and focus plan",
@@ -1768,7 +1803,7 @@
           "value": "Apply to 10–20 companies; focus on 3–5",
           "confidence": "attributed_practitioner_claim",
           "context": "Kris recommends applying to relevant companies, then selecting a smaller group of accepted partners to incorporate into the content plan.",
-          "source": "Kris the Entrepreneur ([JFjxGPpUYBk @ 00:09:56])"
+          "source": "[Kris the Entrepreneur — JFjxGPpUYBk @ 00:09:56]"
         },
         {
           "label": "Long-running content income",
@@ -1776,7 +1811,7 @@
           "value": "$1,000–$2,000 per month from videos made five years earlier",
           "confidence": "attributed_practitioner_claim",
           "context": "Marcus reports this continuing income from an unnamed affiliate partnership and says the videos still provide value.",
-          "source": "ToThePoint Guide ([fAqhUrhwABs @ 00:03:07])"
+          "source": "[ToThePoint Guide — fAqhUrhwABs @ 00:03:07]"
         }
       ],
       "sections": [
@@ -2335,7 +2370,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "c687c03a4cb71159"
+      "revision": "cd4b9d8f018647c9"
     },
     {
       "id": "Q3",
@@ -2349,7 +2384,7 @@
       "subtitle": "B2B affiliate funnels, bridge-page videos, landing-page copy, GemPages and Claude quote funnels, four-page VSL funnels, and low-ticket entry offers.",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Build around the next buyer action, not a collection of pages. Smart Capital, Kenneth Fong, and Joshua Gill put capture, personal credibility, and product education between traffic and an affiliate offer. Ryan Mathews, Roland Bernath, and Jamie McAdam use video, qualification, booking, and confirmation to move prospects into calls. Alex Cattoni reports 79% opt-ins; Mathews reports 10–20% more applications after adding a scroll-to-survey button. Ecommerce Paradise builds quote requests with Claude and GemPages, while Jay Neyer turns paid showroom experiences into leads. The disagreements matter: Jon McNeil moves branding into email to preserve immediate offer exposure; Atomic Funnels deliberately varies friction; Sell Your Service pushes immediate offers. McAdam's low-ticket experience adds another constraint: profitable entry purchases can still take months to become high-ticket demand.",
+      "executive_summary": "Build around the next buyer action, not a collection of pages. Smart Capital, Kenneth Fong, and Joshua Gill put capture, personal credibility, and product education between traffic and an affiliate offer. Ryan Mathews, Roland Bernath, and Jamie McAdam use video, qualification, booking, and confirmation to move prospects into calls. Alex Cattoni reports 79% opt-ins; Mathews reports 10–20% more applications after adding a scroll-to-survey button. Ecommerce Paradise builds quote requests with Claude and GemPages, while Jay Neyer turns paid showroom experiences into leads. The disagreements matter: Jon McNeil moves branding into email to preserve immediate offer exposure; Atomic Funnels deliberately varies friction; Sell Your Service pushes immediate offers. McAdam's low-ticket experience adds another constraint: profitable entry purchases can still take months to become high-ticket demand. [Kenneth Fong — AOmfHMEGAsc @ 00:02:44]",
       "key_metrics": [
         {
           "label": "Subject-line report opt-in conversion",
@@ -2357,7 +2392,7 @@
           "value": "79%; 4,483 unique visitors and 3,528 signups",
           "confidence": "attributed_practitioner_claim",
           "context": "Alex Cattoni reports these counts for the free subject-line split-test report page, separately from the paid mini-course sales page.",
-          "source": "Alex Cattoni ([vC_LEc8pGp8 @ 00:07:48])"
+          "source": "[Alex Cattoni — vC_LEc8pGp8 @ 00:07:48]"
         },
         {
           "label": "Scroll-to-survey application lift",
@@ -2365,7 +2400,7 @@
           "value": "10–20% more applications",
           "confidence": "attributed_practitioner_claim",
           "context": "Ryan Mathews reports split tests in which adding a button that scrolls visitors to the survey increased applications versus leaving the application beneath the video without that button.",
-          "source": "Ryan Mathews ([mhUqtWNsZ8A @ 00:06:10])"
+          "source": "[Ryan Mathews — mhUqtWNsZ8A @ 00:06:10]"
         },
         {
           "label": "Paid-experience entry revenue",
@@ -2373,7 +2408,7 @@
           "value": "Over $211,000 over 365 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Jay Neyer reports over $120,000 in online birthday bookings and over $90,000 in play passes at Recreation's Outlet, with profitable ad spend and an ascension path toward larger equipment purchases.",
-          "source": "Jay Neyer ([sDHZObLqdzI @ 00:05:31])"
+          "source": "[Jay Neyer — sDHZObLqdzI @ 00:05:31]"
         },
         {
           "label": "Low-ticket test spend and sales",
@@ -2381,7 +2416,7 @@
           "value": "About $37 daily ad spend; $150–$200 daily sales",
           "confidence": "attributed_practitioner_claim",
           "context": "Jamie McAdam recalls a £30-per-day test, described as about $37, feeding a checklist, ebook bump, and mini-course funnel. These are entry-funnel sales, not a claim that each buyer purchased the main program.",
-          "source": "Jamie McAdam ([Ck6CfmXv244 @ 00:07:31])"
+          "source": "[Jamie McAdam — Ck6CfmXv244 @ 00:07:31]"
         }
       ],
       "sections": [
@@ -2920,7 +2955,7 @@
           "relevance": "Practitioner testimony on the immediate-offer alternative to extended pre-sale nurturing."
         }
       ],
-      "revision": "9c8e7a6db7bc5277"
+      "revision": "358c4634265a707f"
     },
     {
       "id": "Q4",
@@ -2934,7 +2969,7 @@
       "subtitle": "Parasite SEO case studies, publisher penalties, Reddit search workflows, Google-hosted pages, Zombie Poster demonstrations, and AI-answer citations.",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "SERPSUPPORT, James Oliver, and Chris Tzitzis describe the same shortcut: publish on an established domain, rank the hosted page, and send visitors toward an offer. Their disagreement concerns durability, enforcement, and which platforms deserve investment. Jesper Nissen demonstrates 20-platform distribution and posts indexed after 19 minutes; CrowdReply reports 230 citations across five prompts and six AI models. Glenn Gabe tracks collapsing publisher sections, while Edward Sturm separates European manual-action relief from continuing section-level authority separation. Rankso distinguishes a ranking Reddit thread from a visible comment, referral, or customer. Oliver accepts short-lived rankings where recurring commissions justify the work; Alek Borisov calls that cycle a treadmill. Ahrefs presents Brian Powell's contrasting playbook: maintain fewer affiliate guides, test products, and monitor decay.",
+      "executive_summary": "SERPSUPPORT, James Oliver, and Chris Tzitzis describe the same shortcut: publish on an established domain, rank the hosted page, and send visitors toward an offer. Their disagreement concerns durability, enforcement, and which platforms deserve investment. Jesper Nissen demonstrates 20-platform distribution and posts indexed after 19 minutes; CrowdReply reports 230 citations across five prompts and six AI models. Glenn Gabe tracks collapsing publisher sections, while Edward Sturm separates European manual-action relief from continuing section-level authority separation. Rankso distinguishes a ranking Reddit thread from a visible comment, referral, or customer. Oliver accepts short-lived rankings where recurring commissions justify the work; Alek Borisov calls that cycle a treadmill. Ahrefs presents Brian Powell's contrasting playbook: maintain fewer affiliate guides, test products, and monitor decay. [Rankso SEO — gGfsCEiyizs @ 00:23:17]",
       "key_metrics": [
         {
           "label": "Forbes Advisor top-three keyword contraction",
@@ -2942,7 +2977,7 @@
           "value": "Around 10,400 to 3,300 in one month",
           "confidence": "attributed_practitioner_claim",
           "context": "Edward Sturm reports this change in the number of high-volume keywords ranking in the top three while discussing Google's action against Forbes Advisor.",
-          "source": "Edward Sturm ([NsptdY_L85A @ 00:03:21])"
+          "source": "[Edward Sturm — NsptdY_L85A @ 00:03:21]"
         },
         {
           "label": "Gymdesk citation opportunity",
@@ -2950,7 +2985,7 @@
           "value": "230 citations; five prompts; six AI models",
           "confidence": "attributed_practitioner_claim",
           "context": "CrowdReply describes a gymdesk.com article identified while tracking Ghost Gym in Miami. The speaker subsequently says 213; 230 is the figure stated at this timestamp.",
-          "source": "CrowdReply | Rank in AI Answers ([GCT2Tp-7xys @ 00:03:51])"
+          "source": "CrowdReply | [Rank in AI Answers — GCT2Tp-7xys @ 00:03:51]"
         },
         {
           "label": "Reddit referral traffic reported by Spencer",
@@ -2958,7 +2993,7 @@
           "value": "Nearly 10,000 of 16,000 visitors",
           "confidence": "attributed_practitioner_claim",
           "context": "Spencer describes a small site's analytics screenshot covering what they identify as approximately 28 days; the Reddit activity involved comments and original threads.",
-          "source": "Niche Pursuits Podcast ([846MuN1-tJw @ 00:25:58])"
+          "source": "[Niche Pursuits Podcast — 846MuN1-tJw @ 00:25:58]"
         },
         {
           "label": "iRunFar affiliate portfolio improvement",
@@ -2966,7 +3001,7 @@
           "value": "Organic traffic up 249%; revenue per buyer's guide up 140%",
           "confidence": "attributed_practitioner_claim",
           "context": "Ahrefs reports these results while interviewing Brian Powell about updating important guides and cutting about 25 guides from the portfolio.",
-          "source": "Ahrefs ([Sk8MAbD39Qw @ 00:02:41])"
+          "source": "[Ahrefs — Sk8MAbD39Qw @ 00:02:41]"
         }
       ],
       "sections": [
@@ -3505,7 +3540,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4 on measuring the discovery-to-adoption journey."
         }
       ],
-      "revision": "9e20f88c9107477f"
+      "revision": "c844d778398b668c"
     },
     {
       "id": "Q5",
@@ -3519,7 +3554,7 @@
       "subtitle": "SaaS competitor pages, alternative keywords, Kajabi comparisons, Semrush competitor audits, affiliate article conversion, and ClickFunnels mass-page SEO.",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Buyer searches start with a decision, not a traffic target. Vasco Aires, Greg Jeffries, and Grow and Convert prioritize comparisons and alternatives because searchers already recognize products and need help choosing. Grow and Convert reports alternative-content conversion above 7.5% to product-related actions; ODi Productions reports 56 organic pages approaching 20,000 monthly organic visits. Execution ranges from free autocomplete research and tightly linked product clusters to Semrush competitor audits and Tony Hayes's mass-page reverse engineering. Jamie IF pushes decisive verdicts and differentiated recommendations; Taylor Scher emphasizes actual feature differences. The disagreements matter: handwritten content versus automation, separate pages versus merged intent, and budget replacements versus feature-driven switching. The operating checks are equally concrete: inspect search results, match the buyer, maintain prices, and distinguish rankings from sales.",
+      "executive_summary": "Buyer searches start with a decision, not a traffic target. Vasco Aires, Greg Jeffries, and Grow and Convert prioritize comparisons and alternatives because searchers already recognize products and need help choosing. Grow and Convert reports alternative-content conversion above 7.5% to product-related actions; ODi Productions reports 56 organic pages approaching 20,000 monthly organic visits. Execution ranges from free autocomplete research and tightly linked product clusters to Semrush competitor audits and Tony Hayes's mass-page reverse engineering. Jamie IF pushes decisive verdicts and differentiated recommendations; Taylor Scher emphasizes actual feature differences. The disagreements matter: handwritten content versus automation, separate pages versus merged intent, and budget replacements versus feature-driven switching. The operating checks are equally concrete: inspect search results, match the buyer, maintain prices, and distinguish rankings from sales. [The SEO Desk — DyyeBcHNuHU @ 00:09:29]",
       "key_metrics": [
         {
           "label": "Alternative-content conversion",
@@ -3527,7 +3562,7 @@
           "value": "Greater than 7.5%",
           "confidence": "attributed_practitioner_claim",
           "context": "Grow and Convert describes the average for competitor-name alternatives posts in Meg Riley's analysis. Conversion means a product-related action such as a trial start or demo request, not newsletter registration.",
-          "source": "The Grow and Convert Marketing Show ([ZciLGXWg1uA @ 00:05:28])"
+          "source": "[The Grow and Convert Marketing Show — ZciLGXWg1uA @ 00:05:28]"
         },
         {
           "label": "ODi's compact content portfolio",
@@ -3535,7 +3570,7 @@
           "value": "56 organic pages; just under 20,000 monthly organic visits",
           "confidence": "attributed_practitioner_claim",
           "context": "ODi opens the case study with these figures, compared with 13 pages and 100 monthly organic visits at the mid-February starting point.",
-          "source": "ODi Productions ([3VdHNnSitDw @ 00:00:00])"
+          "source": "[ODi Productions — 3VdHNnSitDw @ 00:00:00]"
         },
         {
           "label": "Watch-alternative page clicks",
@@ -3543,7 +3578,7 @@
           "value": "Almost 3,000 clicks over time",
           "confidence": "attributed_practitioner_claim",
           "context": "Alex reports this cumulative result for a client alternative page, then ranking fifth after previously ranking second and third.",
-          "source": "Alex COLLINSEO ([MzA9HXeEoMA @ 00:02:26])"
+          "source": "[Alex COLLINSEO — MzA9HXeEoMA @ 00:02:26]"
         },
         {
           "label": "Mass-page keyword footprint",
@@ -3551,7 +3586,7 @@
           "value": "751 ranking keywords",
           "confidence": "attributed_practitioner_claim",
           "context": "Tony Hayes reads 751 keywords from Ahrefs while inspecting another affiliate's ClickFunnels site. This is the spoken dashboard figure, and measures rankings rather than verified commissions.",
-          "source": "Affiliate Marketing How To ([H6zM2ZJJCzk @ 00:08:15])"
+          "source": "[Affiliate Marketing How To — H6zM2ZJJCzk @ 00:08:15]"
         }
       ],
       "sections": [
@@ -4090,7 +4125,7 @@
           "relevance": "Practitioner testimony on backlink concentration when selecting aged domains."
         }
       ],
-      "revision": "8cd93bba721982dc"
+      "revision": "2ad177c07e0d14f8"
     },
     {
       "id": "Q6",
@@ -4104,7 +4139,7 @@
       "subtitle": "Buying and growing AI affiliate websites, adapting Google SEO strategies, and building visibility across ChatGPT, Claude, Gemini, and Perplexity through SEO, GEO, and AEO.",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on buyer-specific answers, visible product evidence, sound SEO foundations, and mentions beyond the operator's website. Ecom Chief pitches recurring SaaS referrals at 20–50% commissions; Rob Hoffman reports roughly ten qualified weekly demos from comparison pages. The execution runs through competitor research, attribute-specific comparisons, current prices, screenshots, testimonials, crawl access, and repeated checks across AI engines. Berlin presenters report approximately 800 citations five days after placing external content. The disagreements matter: CXL advocates hundreds or thousands of comparison combinations, while Kasra Dash rejects generic content scale. Craig Campbell has left Amazon affiliate sites for other cash-flow models. Chipp discusses manufactured third-party mentions; Da Hoang favors journalist-led digital PR. Their scoreboards also differ, from answer inclusion to qualified leads and sales.",
+      "executive_summary": "Practitioners converge on buyer-specific answers, visible product evidence, sound SEO foundations, and mentions beyond the operator's website. Ecom Chief pitches recurring SaaS referrals at 20–50% commissions; Rob Hoffman reports roughly ten qualified weekly demos from comparison pages. The execution runs through competitor research, attribute-specific comparisons, current prices, screenshots, testimonials, crawl access, and repeated checks across AI engines. Berlin presenters report approximately 800 citations five days after placing external content. The disagreements matter: CXL advocates hundreds or thousands of comparison combinations, while Kasra Dash rejects generic content scale. Craig Campbell has left Amazon affiliate sites for other cash-flow models. Chipp discusses manufactured third-party mentions; Da Hoang favors journalist-led digital PR. Their scoreboards also differ, from answer inclusion to qualified leads and sales. [Ecom Chief — iVK1QrJwylk @ 00:02:04]",
       "key_metrics": [
         {
           "label": "AI SaaS affiliate commission range",
@@ -4112,7 +4147,7 @@
           "value": "20–50%; $50–$500 per sale",
           "confidence": "attributed_practitioner_claim",
           "context": "Ecom Chief describes B2B SaaS affiliate economics and says subscription referrals can pay a monthly share for the user's lifetime.",
-          "source": "Ecom Chief ([iVK1QrJwylk @ 00:01:09])"
+          "source": "[Ecom Chief — iVK1QrJwylk @ 00:01:09]"
         },
         {
           "label": "Comparison-page qualified demos",
@@ -4120,7 +4155,7 @@
           "value": "Roughly 10 qualified demos every week",
           "confidence": "attributed_practitioner_claim",
           "context": "Rob Hoffman reports this result for Team Town's comparison pages and says the team tracks performance using GA4.",
-          "source": "Rob Hoffman ([mPeQxVCunPU @ 00:32:55])"
+          "source": "[Rob Hoffman — mPeQxVCunPU @ 00:32:55]"
         },
         {
           "label": "External-source citation test",
@@ -4128,7 +4163,7 @@
           "value": "Approximately 800 citations after 5 days",
           "confidence": "attributed_practitioner_claim",
           "context": "The Berlin presenters placed content on a domain not previously used as a source for their 143-prompt panel; durability remained under testing.",
-          "source": "E-commerce Berlin Expo ([ELiV_0RMFr4 @ 00:19:12])"
+          "source": "[E-commerce Berlin Expo — ELiV_0RMFr4 @ 00:19:12]"
         },
         {
           "label": "ZeroRank AI engine coverage",
@@ -4136,7 +4171,7 @@
           "value": "17 AI engines",
           "confidence": "attributed_practitioner_claim",
           "context": "The reviewer describes visibility tracking across seventeen engines, naming ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews, Grok, and Bing Copilot.",
-          "source": "🔥 TOP Digital Products 🔥 ([J_fDLt9cLEg @ 00:02:35])"
+          "source": "🔥 TOP Digital Products 🔥 ([Practitioner — J_fDLt9cLEg @ 00:02:35])"
         }
       ],
       "sections": [
@@ -4675,7 +4710,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "d5c986c4586df18a"
+      "revision": "5bfbb944daec31db"
     },
     {
       "id": "Q7",
@@ -4689,7 +4724,7 @@
       "subtitle": "Pay-per-call fundamentals, RHIMS 10 and expired domains, selling rank-and-rent calls without direct business outreach, finding buyers, Marketcall campaigns, LeadSmart approval, Ringba tracking, Facebook Marketplace lead generation, and reported earnings and ROI case studies.",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Pay-per-call pays for a qualified conversation, not simply a ringing phone. WordsAtScale, John Casto, and ExclusiveLiveCall put buyer demand, qualification, and answer capacity at the center; Ringba and Melissa Lai emphasize tracking and tested routing. Execution ranges from expired-domain funnels and local SEO to Facebook groups, Marketplace, and paid creative testing. Vanel Sylvestre reports a $22 flight-call offer; Bens Review Videos describes JayKay's $165 gross walk-in-tub funnel with about $34 in costs. The disagreements are operational: network numbers versus independent tracking, marketplace coverage versus direct relationships, and waiting for organic trigger events versus funding continuous paid tests. Andy's elevated ROI claim includes unpaid advertising invoices, while Matthew Zivkovic's former $1,000-a-day operation lost its attraction as labor and account problems mounted.",
+      "executive_summary": "Pay-per-call pays for a qualified conversation, not simply a ringing phone. WordsAtScale, John Casto, and ExclusiveLiveCall put buyer demand, qualification, and answer capacity at the center; Ringba and Melissa Lai emphasize tracking and tested routing. Execution ranges from expired-domain funnels and local SEO to Facebook groups, Marketplace, and paid creative testing. Vanel Sylvestre reports a $22 flight-call offer; Bens Review Videos describes JayKay's $165 gross walk-in-tub funnel with about $34 in costs. The disagreements are operational: network numbers versus independent tracking, marketplace coverage versus direct relationships, and waiting for organic trigger events versus funding continuous paid tests. Andy's elevated ROI claim includes unpaid advertising invoices, while Matthew Zivkovic's former $1,000-a-day operation lost its attraction as labor and account problems mounted. [WordsAtScale — DJFaYJ3O7aU @ 00:00:47]",
       "key_metrics": [
         {
           "label": "Flight-offer payout",
@@ -4697,7 +4732,7 @@
           "value": "$22 per target call",
           "confidence": "attributed_practitioner_claim",
           "context": "Vanel Sylvestre describes a MarketCall flight offer paying $22 for each target call; the tracking number is placed on an offer landing page.",
-          "source": "vanel sylvestre ([a32vgNX3Qkw @ 00:00:21])"
+          "source": "[vanel sylvestre — a32vgNX3Qkw @ 00:00:21]"
         },
         {
           "label": "Walk-in-tub funnel economics",
@@ -4705,7 +4740,7 @@
           "value": "$165 gross; about $34 in costs",
           "confidence": "attributed_practitioner_claim",
           "context": "Bens Review Videos reports JayKay's May-to-July case: 165 visitors, nine calls, and three paid calls at $55 each.",
-          "source": "Bens Review Videos ([eqw-Rqw7PNY @ 00:05:05])"
+          "source": "[Bens Review Videos — eqw-Rqw7PNY @ 00:05:05]"
         },
         {
           "label": "Andy's partial-day campaign figures",
@@ -4713,7 +4748,7 @@
           "value": "$80 spent; $210 made",
           "confidence": "attributed_practitioner_claim",
           "context": "Andy reports these July 7 figures and calls them roughly 250% ROI. These are Andy's stated amounts and terminology, not a recalculated return.",
-          "source": "Beginner to 1K a Day Journey ([lHKdHRzs75g @ 00:02:47])"
+          "source": "[Beginner to 1K a Day Journey — lHKdHRzs75g @ 00:02:47]"
         },
         {
           "label": "Reported ACA daily-volume increase",
@@ -4721,7 +4756,7 @@
           "value": "$120k a day to $260k a day in four or five days",
           "confidence": "attributed_practitioner_claim",
           "context": "John Casto's guest Zishan attributes this change to a trusted-grandparent creative angle during Q4. The statement describes their campaign result, without identifying those daily figures as profit.",
-          "source": "John Casto ([WwyCibTrAlY @ 00:05:36])"
+          "source": "[John Casto — WwyCibTrAlY @ 00:05:36]"
         }
       ],
       "sections": [
@@ -5260,7 +5295,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "ecbf6be29f2c8859"
+      "revision": "ac9aa283e82b6326"
     },
     {
       "id": "Q8",
@@ -5274,7 +5309,7 @@
       "subtitle": "Pay-per-lead offers, directory sites, ping-post and direct-post setup, boberdoo and Listflex workflows, affiliate recruitment, AI-assisted traffic, and Pinterest outbound clicks.",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Lead arbitrage connects an audience, a payable action, and a buyer. Eric Beer teaches buying publisher-generated leads below the advertiser payout; Rafael Hernandez teaches generating leads with paid traffic and selling through direct relationships or competitive bidding. Both put buyer economics ahead of decorative marketing. The delivery specialists show how static prices, dynamic bids, field mappings, timeouts, and response logs make that exchange work. Traffic playbooks range from directory tools and AI-assisted pins to short videos and cold-email appointment booking. The disagreements matter: Kyle favors ranked website rentals over ongoing ad management, Nuvela favors human-shaped Pinterest content over generic AI output, and Marcus favors conversion volume over headline payouts. Their operating checks concern qualified actions, buyer appetite, failed delivery, outbound clicks, and the work hidden behind automation.",
+      "executive_summary": "Lead arbitrage connects an audience, a payable action, and a buyer. Eric Beer teaches buying publisher-generated leads below the advertiser payout; Rafael Hernandez teaches generating leads with paid traffic and selling through direct relationships or competitive bidding. Both put buyer economics ahead of decorative marketing. The delivery specialists show how static prices, dynamic bids, field mappings, timeouts, and response logs make that exchange work. Traffic playbooks range from directory tools and AI-assisted pins to short videos and cold-email appointment booking. The disagreements matter: Kyle favors ranked website rentals over ongoing ad management, Nuvela favors human-shaped Pinterest content over generic AI output, and Marcus favors conversion volume over headline payouts. Their operating checks concern qualified actions, buyer appetite, failed delivery, outbound clicks, and the work hidden behind automation. [Powerhouse Affiliate — hI7Wb7R-89g @ 00:03:40]",
       "key_metrics": [
         {
           "label": "Publisher arbitrage spread",
@@ -5282,7 +5317,7 @@
           "value": "$5 received; $4 paid; 1,000 leads daily; $30,000 monthly",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Beer's worked example pays publishers four dollars against a five-dollar buyer payout. At one thousand daily leads over thirty days, Beer calls the result thirty thousand dollars in net profit.",
-          "source": "Eric Beer ([-V2ponSNAm8 @ 00:01:54])"
+          "source": "[Eric Beer — -V2ponSNAm8 @ 00:01:54]"
         },
         {
           "label": "Paid-traffic lead economics",
@@ -5290,7 +5325,7 @@
           "value": "$2 CPC; 10% form completion; $20 CPL; $65 sale; $45 profit",
           "confidence": "attributed_practitioner_claim",
           "context": "Rafael Hernandez presents this as an example of how the arithmetic works, rather than as a measured result from a named campaign.",
-          "source": "Rafael Hernandez ⚡️ ([UGKIfB-aGpg @ 00:04:54])"
+          "source": "Rafael Hernandez ⚡️ ([Practitioner — UGKIfB-aGpg @ 00:04:54])"
         },
         {
           "label": "Active auction buyer network",
@@ -5298,7 +5333,7 @@
           "value": "Four to six-plus active buyers per vertical",
           "confidence": "attributed_practitioner_claim",
           "context": "Hernandez wants buyers that are hungry, funded, and fast. The recommendation follows the warning that one or two buyers do not create a real auction.",
-          "source": "Rafael Hernandez ⚡️ ([A_xXkLg_0xI @ 00:05:29])"
+          "source": "Rafael Hernandez ⚡️ ([Practitioner — A_xXkLg_0xI @ 00:05:29])"
         },
         {
           "label": "Booked-call agency pricing",
@@ -5306,7 +5341,7 @@
           "value": "Around $250 per booked call",
           "confidence": "attributed_practitioner_claim",
           "context": "Luke Pisacane reports this agency average after separately describing an upfront setup fee. Payment is tied to qualified sales calls booked for clients.",
-          "source": "Luke Pisacane ([0mw4i-MSxoc @ 00:08:39])"
+          "source": "[Luke Pisacane — 0mw4i-MSxoc @ 00:08:39]"
         }
       ],
       "sections": [
@@ -5865,7 +5900,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "0bef65c9d527f89d"
+      "revision": "979598f6829d56f1"
     },
     {
       "id": "Q9",
@@ -5879,7 +5914,7 @@
       "subtitle": "FirstPromoter and Everflow walkthroughs, S2S postbacks, tracking domains, ClickFlare and RedTrack, LeadByte sold-lead events, CRM quality signals, and Cloudflare with GTM and Meta CAPI.",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Everflow's trainers and RedTrack's Paulina converge on the same mechanism: store the click identifier and return it when the conversion happens. Daniel connects FirstPromoter commissions to subscription billing, demonstrating 20% monthly until cancellation. LeadByte reports buyer-accepted leads back with revenue, while Isaac's CRM playbook rejects disconnected numbers and duplicates before payouts. Donald connects Everflow, ClickFlare, Meta conversion signals, and advertising costs; Carlos shares Everflow's direct Facebook integration instead. The alternatives differ in setup burden, attribution method, and reporting scope. Pixel Setup GTM Expert demonstrates a Cloudflare purchase worth 1450 Taka, while AffiliateStrat emphasizes Everflow's training and granular reporting. The recurring operational checks are identifier round trips, exact macro formatting, event selection, and visible postback results.",
+      "executive_summary": "Everflow's trainers and RedTrack's Paulina converge on the same mechanism: store the click identifier and return it when the conversion happens. Daniel connects FirstPromoter commissions to subscription billing, demonstrating 20% monthly until cancellation. LeadByte reports buyer-accepted leads back with revenue, while Isaac's CRM playbook rejects disconnected numbers and duplicates before payouts. Donald connects Everflow, ClickFlare, Meta conversion signals, and advertising costs; Carlos shares Everflow's direct Facebook integration instead. The alternatives differ in setup burden, attribution method, and reporting scope. Pixel Setup GTM Expert demonstrates a Cloudflare purchase worth 1450 Taka, while AffiliateStrat emphasizes Everflow's training and granular reporting. The recurring operational checks are identifier round trips, exact macro formatting, event selection, and visible postback results. [Daniel | Tech & Data — SWQet1wMMyA @ 00:03:03]",
       "key_metrics": [
         {
           "label": "Task Flow recurring commission",
@@ -5887,7 +5922,7 @@
           "value": "20% monthly until customer cancels",
           "confidence": "attributed_practitioner_claim",
           "context": "Daniel configures this recurring reward for the Task Flow SaaS example, rather than presenting it as a market-wide commission rate.",
-          "source": "Daniel | Tech & Data ([SWQet1wMMyA @ 00:03:03])"
+          "source": "Daniel | [Tech & Data — SWQet1wMMyA @ 00:03:03]"
         },
         {
           "label": "Everflow-managed random tracking domain",
@@ -5895,7 +5930,7 @@
           "value": "$40 per domain per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Isaac quotes this charge when Everflow purchases and manages a random domain for tracking links.",
-          "source": "Everflow - Partner Marketing Platform ([Ni95PXMEMzE @ 00:03:00])"
+          "source": "[Everflow - Partner Marketing Platform — Ni95PXMEMzE @ 00:03:00]"
         },
         {
           "label": "CRM milestone payout example",
@@ -5903,7 +5938,7 @@
           "value": "$50 for the lead; $200 when the retainer is signed",
           "confidence": "attributed_practitioner_claim",
           "context": "Isaac proposes staged rewards, followed by a bonus when the case settles, as an example of paying through the customer life cycle.",
-          "source": "Everflow - Partner Marketing Platform ([kLc_7B0eexA @ 00:02:24])"
+          "source": "[Everflow - Partner Marketing Platform — kLc_7B0eexA @ 00:02:24]"
         },
         {
           "label": "Cloudflare dashboard purchase demonstration",
@@ -5911,7 +5946,7 @@
           "value": "One total sale worth 1450 Taka",
           "confidence": "attributed_practitioner_claim",
           "context": "Pixel Setup GTM Expert shows this purchase value and total sale after completing the demonstrated customer journey.",
-          "source": "Pixel Setup GTM Expert ([HBs0vkiWarc @ 00:06:11])"
+          "source": "[Pixel Setup GTM Expert — HBs0vkiWarc @ 00:06:11]"
         }
       ],
       "sections": [
@@ -6460,7 +6495,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "87db04386102eae2"
+      "revision": "b54ada5c84803a22"
     },
     {
       "id": "Q10",
@@ -6474,7 +6509,7 @@
       "subtitle": "Google Ads and ClickBank case studies, brand bidding, target bidding, a $57-payout versus $35-CPA funnel, Facebook arbitrage, and Taboola and Outbrain native funnels.",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners repeatedly connect paid acquisition to buyer intent, message alignment, conversion tracking, and revenue beyond the first click. Aldo Gomes reports a $57 affiliate payout against acquisition costs below $35, while Eric Beer explains how backend revenue changes what an advertiser can afford. Marcel Sattler builds native campaigns around advertorials and owned email sequences; Powerhouse Affiliate tests Facebook sales campaigns with separate countries, purchase tracking, and multiple landing pages. Google operators split between category-and-benefit keywords, comparison pages, and brand bidding. Ivan Mana reports both years of uninterrupted brand promotion and product bans. Guaranteed PPC favors brand defense, while Paul Rooney makes it conditional. Jyll Saskin Gales treats target bidding as an instruction-setting problem rather than a reason to panic.",
+      "executive_summary": "Practitioners repeatedly connect paid acquisition to buyer intent, message alignment, conversion tracking, and revenue beyond the first click. Aldo Gomes reports a $57 affiliate payout against acquisition costs below $35, while Eric Beer explains how backend revenue changes what an advertiser can afford. Marcel Sattler builds native campaigns around advertorials and owned email sequences; Powerhouse Affiliate tests Facebook sales campaigns with separate countries, purchase tracking, and multiple landing pages. Google operators split between category-and-benefit keywords, comparison pages, and brand bidding. Ivan Mana reports both years of uninterrupted brand promotion and product bans. Guaranteed PPC favors brand defense, while Paul Rooney makes it conditional. Jyll Saskin Gales treats target bidding as an instruction-setting problem rather than a reason to panic. [Powerhouse Affiliate — cuIiOD3qJ2o @ 00:15:12]",
       "key_metrics": [
         {
           "label": "Affiliate payout versus acquisition cost",
@@ -6482,7 +6517,7 @@
           "value": "$57 payout; less than $35 CPA",
           "confidence": "attributed_practitioner_claim",
           "context": "Aldo Gomes reports these figures for an e-commerce affiliate funnel using specific middle-funnel keywords and an aligned article-style landing page.",
-          "source": "Aldo Gomes ([rc7rwCDzbg4 @ 00:00:00])"
+          "source": "[Aldo Gomes — rc7rwCDzbg4 @ 00:00:00]"
         },
         {
           "label": "Facebook opening campaign budget",
@@ -6490,7 +6525,7 @@
           "value": "$25 per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Powerhouse Affiliate leaves the example campaign at this budget while checking tracking, landing-page visitors, and potential CPMs before increasing spend.",
-          "source": "Powerhouse Affiliate ([cuIiOD3qJ2o @ 00:15:12])"
+          "source": "[Powerhouse Affiliate — cuIiOD3qJ2o @ 00:15:12]"
         },
         {
           "label": "Google quiz-funnel activity",
@@ -6498,7 +6533,7 @@
           "value": "129 clicks; 22 sales/actions; €1,279",
           "confidence": "attributed_practitioner_claim",
           "context": "Traffic Systems Affiliate reports these figures for one day of Google pay-per-click traffic entering a quiz funnel.",
-          "source": "Traffic Systems Affiliate ([A9oSfj8vCXE @ 00:01:06])"
+          "source": "[Traffic Systems Affiliate — A9oSfj8vCXE @ 00:01:06]"
         },
         {
           "label": "Brand-switch-off marketing efficiency",
@@ -6506,7 +6541,7 @@
           "value": "MER moved from 9.9 to 9.5",
           "confidence": "attributed_practitioner_claim",
           "context": "Guaranteed PPC reports this change for a custom hose manufacturer after turning off brand campaigns, allowing 90 days, and checking seasonality.",
-          "source": "Guaranteed PPC ([ceHQ0dOvobM @ 00:15:26])"
+          "source": "[Guaranteed PPC — ceHQ0dOvobM @ 00:15:26]"
         }
       ],
       "sections": [
@@ -7065,7 +7100,7 @@
           "relevance": "Near-verbatim practitioner testimony on separating brand and non-brand acquisition reporting for Chapter Q10."
         }
       ],
-      "revision": "e07a7c153a162d6a"
+      "revision": "b06f591f6e2eef2e"
     },
     {
       "id": "Q11",
@@ -7079,7 +7114,7 @@
       "subtitle": "SparkLoop partner and referral programs, Facebook subscriber acquisition, signup-flow conversion, Beehiiv integration, local-newsletter case studies, email affiliate arbitrage, and SparkLoop and Kit rejection experiences.",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on relevant readers, strong editorial value, and acquisition payback rather than raw subscriber totals. Louis Nicholls concentrates monetization in signup flows and early emails; Office Party reports buying subscribers for less than its SparkLoop earnings after expensive initial tests. Matt McGarry and Gunnar Holm connect ad creative, landing-page promises, and downstream engagement. Marketing Max reports moving landing-page conversion from 7% to 35%. Josh Spector sells outcomes and expertise, while Geoff Sharpe and Ryan Sneddon demonstrate different local membership and advertising models. Disagreements concern organic versus paid growth, onboarding intensity, referral rewards, and page design. Colton Sakamoto demonstrates Beehiiv installation, but Wanda Zelaya reports final rejection from paid recommendations. Jen Ransom adds expensive affiliate training and offer-dependency risks.",
+      "executive_summary": "Practitioners converge on relevant readers, strong editorial value, and acquisition payback rather than raw subscriber totals. Louis Nicholls concentrates monetization in signup flows and early emails; Office Party reports buying subscribers for less than its SparkLoop earnings after expensive initial tests. Matt McGarry and Gunnar Holm connect ad creative, landing-page promises, and downstream engagement. Marketing Max reports moving landing-page conversion from 7% to 35%. Josh Spector sells outcomes and expertise, while Geoff Sharpe and Ryan Sneddon demonstrate different local membership and advertising models. Disagreements concern organic versus paid growth, onboarding intensity, referral rewards, and page design. Colton Sakamoto demonstrates Beehiiv installation, but Wanda Zelaya reports final rejection from paid recommendations. Jen Ransom adds expensive affiliate training and offer-dependency risks. [Jen Ransom — 6sEWUIZ-3R0 @ 00:03:04]",
       "key_metrics": [
         {
           "label": "Marketing Max landing-page conversion",
@@ -7087,7 +7122,7 @@
           "value": "7% to 35%",
           "confidence": "attributed_practitioner_claim",
           "context": "Max describes the improvement as five times more subscribers without additional spending, following extensive landing-page testing.",
-          "source": "SparkLoop ([wW2Mpe3uxT8 @ 00:27:40])"
+          "source": "[SparkLoop — wW2Mpe3uxT8 @ 00:27:40]"
         },
         {
           "label": "Office Party optimized acquisition cost",
@@ -7095,7 +7130,7 @@
           "value": "$0.50–$1.50 per subscriber",
           "confidence": "attributed_practitioner_claim",
           "context": "Tyler Parker and Colton Sakamoto report this range after audience and creative testing, with results varying by week and creative.",
-          "source": "SparkLoop ([6rbq9lhZYqY @ 00:14:09])"
+          "source": "[SparkLoop — 6rbq9lhZYqY @ 00:14:09]"
         },
         {
           "label": "Lookout membership revenue share",
@@ -7103,7 +7138,7 @@
           "value": "Approximately 75%",
           "confidence": "attributed_practitioner_claim",
           "context": "Geoff Sharpe describes membership as approximately three quarters of Lookout revenue, alongside approximately one quarter advertising.",
-          "source": "SparkLoop ([7x3W0vKolWY @ 00:12:03])"
+          "source": "[SparkLoop — 7x3W0vKolWY @ 00:12:03]"
         },
         {
           "label": "Naptown annual revenue distinction",
@@ -7111,7 +7146,7 @@
           "value": "$200,000 previous year; $350,000 interview-year target",
           "confidence": "attributed_practitioner_claim",
           "context": "Ryan Sneddon explicitly distinguishes achieved previous-year revenue from the higher target discussed in the interview.",
-          "source": "SparkLoop ([55VTgJoSWco @ 00:37:00])"
+          "source": "[SparkLoop — 55VTgJoSWco @ 00:37:00]"
         }
       ],
       "sections": [
@@ -7650,7 +7685,7 @@
           "relevance": "Zelaya's account of the support response concerning rejection and reapplication."
         }
       ],
-      "revision": "8291cbf37fee6158"
+      "revision": "825af95d1729fc3d"
     },
     {
       "id": "Q12",
@@ -7664,7 +7699,7 @@
       "subtitle": "FTC disclosure placement, YouTube affiliate links and sponsorships, social-media endorsements, Amazon disclosures, proposed and updated endorsement guidance, and competitor-brand advertising disputes.",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "The recurring practitioner position is straightforward: explain the relationship, put the explanation beside the recommendation, and support the claims being sold. Erika Kullberg demonstrates commission language beside YouTube links; Michael Ostheimer identifies 'paid link' as a two-word option and matches disclosures to visual and audio endorsements. Carmen layers Amazon identification with individual post disclosures. Placement remains contested: Cheryl Phan and Alston Godbolt describe bottom-of-content approaches, while other presenters reject buried notices. Hustle Audit reports a $15.2 million Teami judgment partially suspended to a $1 million payment. On brand advertising, Grow My Ads favors direct contact over escalation; Analytics Playbook separates competitor keywords from visible ad copy and warns about higher click costs and automated name insertion.",
+      "executive_summary": "The recurring practitioner position is straightforward: explain the relationship, put the explanation beside the recommendation, and support the claims being sold. Erika Kullberg demonstrates commission language beside YouTube links; Michael Ostheimer identifies 'paid link' as a two-word option and matches disclosures to visual and audio endorsements. Carmen layers Amazon identification with individual post disclosures. Placement remains contested: Cheryl Phan and Alston Godbolt describe bottom-of-content approaches, while other presenters reject buried notices. Hustle Audit reports a $15.2 million Teami judgment partially suspended to a $1 million payment. On brand advertising, Grow My Ads favors direct contact over escalation; Analytics Playbook separates competitor keywords from visible ad copy and warns about higher click costs and automated name insertion. [Hustle Audit — 3FcVWGZ_SGY @ 00:04:42]",
       "key_metrics": [
         {
           "label": "Compact affiliate-link disclosure",
@@ -7672,7 +7707,7 @@
           "value": "2 words: paid link",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Ostheimer identifies 'paid link' directly beside an affiliate link as adequate language describing the nature of that link.",
-          "source": "Find Your Influence ([Hq1UDKzazVQ @ 00:28:18])"
+          "source": "[Find Your Influence — Hq1UDKzazVQ @ 00:28:18]"
         },
         {
           "label": "Influencer and brand reminder letters",
@@ -7680,7 +7715,7 @@
           "value": "90 letters",
           "confidence": "attributed_practitioner_claim",
           "context": "Brian Heidelberger reports letters to celebrities, athletes, other influencers, and brands reminding them to disclose material connections.",
-          "source": "Brian Heidelberger ([1g3rmmIH9VM @ 00:00:54])"
+          "source": "[Brian Heidelberger — 1g3rmmIH9VM @ 00:00:54]"
         },
         {
           "label": "Teami judgment and payment",
@@ -7688,7 +7723,7 @@
           "value": "$15.2 million judgment; $1 million payment",
           "confidence": "attributed_practitioner_claim",
           "context": "Hustle Audit reports the March 2020 settlement as a judgment partially suspended to a payment reflecting what the company could pay.",
-          "source": "Hustle Audit ([3FcVWGZ_SGY @ 00:04:12])"
+          "source": "[Hustle Audit — 3FcVWGZ_SGY @ 00:04:12]"
         }
       ],
       "sections": [
@@ -8227,11 +8262,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "ab707f0055761512"
+      "revision": "2ba44d5933f2c177"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 66004,
+  "total_word_count": 66081,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol005_affiliate_marketing_corpus.json.",
-  "updated_at": "2026-11-24T15:53:32Z"
+  "updated_at": "2026-11-25T14:39:58Z"
 }

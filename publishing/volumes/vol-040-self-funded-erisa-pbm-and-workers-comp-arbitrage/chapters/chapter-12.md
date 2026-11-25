@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that workers' comp premium is a math problem of rate times payroll times experience mod, and that the money hides in classification, mod management, and audit documentation. Insurance for Entrepreneurs cut a $2.5M-payroll account roughly 80% by moving a mental-health program from a home health code to a doctor's office code. Joe Stevens of Bridge Safety Consultants shows a $200k base premium swinging from $150k to $300k between a 0.75 and a 1.50 mod. On the recovery side, Synergy's Theresa Kenyon reports 30-78% average ERISA lien reductions built on 1024(b)(4) document requests and itemization audits. Medical Lien Management teaches providers to fight bulk clawbacks instead of paying them. The speakers split on quote-shopping, on pre-settlement lien deals, and on whether to take an early comp offer or litigate past the bait number.
+Practitioners agree that workers' comp premium is a math problem of rate times payroll times experience mod, and that the money hides in classification, mod management, and audit documentation. Insurance for Entrepreneurs cut a $2.5M-payroll account roughly 80% by moving a mental-health program from a home health code to a doctor's office code. Joe Stevens of Bridge Safety Consultants shows a $200k base premium swinging from $150k to $300k between a 0.75 and a 1.50 mod. On the recovery side, Synergy's Theresa Kenyon reports 30-78% average ERISA lien reductions built on 1024(b)(4) document requests and itemization audits. Medical Lien Management teaches providers to fight bulk clawbacks instead of paying them. The speakers split on quote-shopping, on pre-settlement lien deals, and on whether to take an early comp offer or litigate past the bait number. [Insurance for Entrepreneurs — abb1Gjc-5z4 @ 00:05:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Premium Cut From Reclassification | About 80% reduction on $2.5M payroll | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Insurance for Entrepreneurs ([abb1Gjc-5z4 @ 00:03:59]) |
-| X-Mod Premium Swing | $150k at a 0.75 mod vs. $300k at a 1.50 mod on a $200k base premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Employers Group ([XYYaHz216lk @ 00:17:14]) |
-| ERISA Lien Reduction Range | 30-78% average reductions (2019); $1.2M cut to $387k; Medicare $214k cut to $8.5k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | synergy. ([6-UxSZMCtMg @ 00:39:22]) |
-| Audit Non-Compliance Charge | Up to 3x annual premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Insurance Brokers of Arizona ([TZ9e1Sq1WJw @ 00:00:47]) |
+| Premium Cut From Reclassification | About 80% reduction on $2.5M payroll | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Insurance for Entrepreneurs — abb1Gjc-5z4 @ 00:03:59] |
+| X-Mod Premium Swing | $150k at a 0.75 mod vs. $300k at a 1.50 mod on a $200k base premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Employers Group — XYYaHz216lk @ 00:17:14] |
+| ERISA Lien Reduction Range | 30-78% average reductions (2019); $1.2M cut to $387k; Medicare $214k cut to $8.5k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [synergy. — 6-UxSZMCtMg @ 00:39:22] |
+| Audit Non-Compliance Charge | Up to 3x annual premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Insurance Brokers of Arizona — TZ9e1Sq1WJw @ 00:00:47] |
 
 ## Section 1: The Practitioner Consensus
 

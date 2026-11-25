@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Across Kalshi, ForecastEx and the IBKR brokered terminal, practitioners agree the product is a binary contract priced between roughly 1 and 99 cents that reads directly as probability and settles at $1 or $0, with prices set peer-to-peer rather than by a house. The street mechanics are tight: ForecastEx pairs Yes and No at $1.01 for a half-penny-per-side fee, Kalshi routed through IBKR costs $0.02 per contract, early exits double the fee load, and ForecastEx pays a variable coupon quoted at 3.14, 3.38, 4.3 and 4.33 percent. Venue routing splits macro (CPI, Fed) toward ForecastEx or CME and sports, elections and culture toward Kalshi. Disagreements are sharp: Kalshi's COO says there is no house, while The Young Turks cite 79-84% losing accounts and Peterffy calls ForecastEx's US clearinghouse probably safer.
+Across Kalshi, ForecastEx and the IBKR brokered terminal, practitioners agree the product is a binary contract priced between roughly 1 and 99 cents that reads directly as probability and settles at $1 or $0, with prices set peer-to-peer rather than by a house. The street mechanics are tight: ForecastEx pairs Yes and No at $1.01 for a half-penny-per-side fee, Kalshi routed through IBKR costs $0.02 per contract, early exits double the fee load, and ForecastEx pays a variable coupon quoted at 3.14, 3.38, 4.3 and 4.33 percent. Venue routing splits macro (CPI, Fed) toward ForecastEx or CME and sports, elections and culture toward Kalshi. Disagreements are sharp: Kalshi's COO says there is no house, while The Young Turks cite 79-84% losing accounts and Peterffy calls ForecastEx's US clearinghouse probably safer. [Simple Betting Guides — zfqcFKWL2gA @ 00:02:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| ForecastEx Yes + No Pair Price | $1.01 per pair (half a penny per side) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Interactive Brokers ([ceR-weGZSXc @ 00:01:53]) |
-| Kalshi Fee Routed Through IBKR | $0.02 per contract ($0.01 IBKR + $0.01 exchange) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TC Trading ([MREcV1sLqwc @ 00:11:23]) |
-| ForecastEx Incentive Coupon | 4.33% annualized | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Interactive Brokers ([rMm-V95moXc @ 00:03:15]) |
-| Kalshi Weekly Volume | Over $25B per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Schwab Network ([ZW18j-a-TuY @ 00:06:38]) |
+| ForecastEx Yes + No Pair Price | $1.01 per pair (half a penny per side) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Interactive Brokers — ceR-weGZSXc @ 00:01:53] |
+| Kalshi Fee Routed Through IBKR | $0.02 per contract ($0.01 IBKR + $0.01 exchange) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TC Trading — MREcV1sLqwc @ 00:11:23] |
+| ForecastEx Incentive Coupon | 4.33% annualized | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Interactive Brokers — rMm-V95moXc @ 00:03:15] |
+| Kalshi Weekly Volume | Over $25B per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Schwab Network — ZW18j-a-TuY @ 00:06:38] |
 
 ## 1. The Practitioner Consensus
 

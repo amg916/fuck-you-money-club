@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners running broker-light NEMT shops converge on one thesis: direct facility contracts and private-pay riders carry the margin, while brokers act as toll booths. Nemiton pegs broker-only margins at 5-15% versus 25-40% for diversified operators, with in-person facility visits closing 30-50% of the time. United Medical Transportation Providers Group reports an East Coast hospital system spending $6,000 per weekday on discharge transport and wanting one provider to capture it all, while Bambi guest Mike Boron runs stretcher-focused discharges at an average $230 per 7-mile trip. The street playbook is presence: morning visits, snacks, honest pickup windows, after-hours coverage, and prepayment. Disagreement centers on brokers, which MJ Business Academy and Nemiton still treat as a scaling or negotiating slice, and on facility payment risk, from net-30 delays to chargebacks and pulled contracts.
+Practitioners running broker-light NEMT shops converge on one thesis: direct facility contracts and private-pay riders carry the margin, while brokers act as toll booths. Nemiton pegs broker-only margins at 5-15% versus 25-40% for diversified operators, with in-person facility visits closing 30-50% of the time. United Medical Transportation Providers Group reports an East Coast hospital system spending $6,000 per weekday on discharge transport and wanting one provider to capture it all, while Bambi guest Mike Boron runs stretcher-focused discharges at an average $230 per 7-mile trip. The street playbook is presence: morning visits, snacks, honest pickup windows, after-hours coverage, and prepayment. Disagreement centers on brokers, which MJ Business Academy and Nemiton still treat as a scaling or negotiating slice, and on facility payment risk, from net-30 delays to chargebacks and pulled contracts. [Nemiton — 6nWzJ25nMDg @ 00:00:36]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Broker-only vs diversified operating margin | 5-15% broker-only vs 25-40% diversified into direct facility and private pay | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nemiton ([6nWzJ25nMDg @ 00:00:36]) |
-| Hospital discharge transport spend | $6,000 per day Monday-Friday, closer to $2-3K on weekends | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | United Medical Transportation Providers Group ([3KYWcZTUEuM @ 00:01:21]) |
-| Average stretcher discharge fare | $230 average for 7 miles including wait; floor about $180 for 3 miles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bambi ([bGYVSmlvo90 @ 00:10:53]) |
-| Facility acquisition close rate | 30-50% for in-person visits; 40-60% for referrals; brokers close nothing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nemiton ([6nWzJ25nMDg @ 00:00:00]) |
+| Broker-only vs diversified operating margin | 5-15% broker-only vs 25-40% diversified into direct facility and private pay | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nemiton — 6nWzJ25nMDg @ 00:00:36] |
+| Hospital discharge transport spend | $6,000 per day Monday-Friday, closer to $2-3K on weekends | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [United Medical Transportation Providers Group — 3KYWcZTUEuM @ 00:01:21] |
+| Average stretcher discharge fare | $230 average for 7 miles including wait; floor about $180 for 3 miles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bambi — bGYVSmlvo90 @ 00:10:53] |
+| Facility acquisition close rate | 30-50% for in-person visits; 40-60% for referrals; brokers close nothing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nemiton — 6nWzJ25nMDg @ 00:00:00] |
 
 ## Section 1: The Practitioner Consensus
 

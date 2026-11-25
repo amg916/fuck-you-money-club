@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokers, commodity intermediaries, and CRE listing agents converge on one point: an NDA only stops talking, while a non-circumvention clause stops the deal from closing without you. Practitioners demand identified and authorized signatories, a specific defined opportunity, substantive non-public information, execution before disclosure, and a reasonable term, commonly two to five years with two treated as the safe default. The ICC model occasional intermediary contract, publication 769, is the only genuine ICC NCNDA; any paper quoting ICC 400, 500, or 600 regulations is flagged as fake. Street mechanics include auto-populated DocuSign NDAs that unlock data rooms, liquidated damages clauses, and arbitration chosen deliberately by seat. Disagreements center on arbitration (plaintiff-friendly versus defendant-risky), term length, whether to leave governing law blank, and whether buyers should accept commission-liability language in broker NDAs.
+Brokers, commodity intermediaries, and CRE listing agents converge on one point: an NDA only stops talking, while a non-circumvention clause stops the deal from closing without you. Practitioners demand identified and authorized signatories, a specific defined opportunity, substantive non-public information, execution before disclosure, and a reasonable term, commonly two to five years with two treated as the safe default. The ICC model occasional intermediary contract, publication 769, is the only genuine ICC NCNDA; any paper quoting ICC 400, 500, or 600 regulations is flagged as fake. Street mechanics include auto-populated DocuSign NDAs that unlock data rooms, liquidated damages clauses, and arbitration chosen deliberately by seat. Disagreements center on arbitration (plaintiff-friendly versus defendant-risky), term length, whether to leave governing law blank, and whether buyers should accept commission-liability language in broker NDAs. [IXH TRADING Academy — 5VMFuBur4kI @ 00:07:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Genuine ICC NCNDA Publication | ICC publication 769E, a 27-page e-copy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cangem Global Corporation ([HldBP9R47Bg @ 00:04:16]) |
-| Share of Circulating ICC-Branded Documents That Are Fake | 100% of IMFPAs and 99% of NCNDAs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cangem Global Corporation ([HldBP9R47Bg @ 00:00:24]) |
-| Typical NCNDA Term | 2 to 5 years, longer in some sectors | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | IXH TRADING Academy ([5VMFuBur4kI @ 00:02:58]) |
-| CRE Confidentiality Agreements Signed Electronically | Roughly 99% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adventures in CRE ([EL2eIKZ_OV8 @ 00:01:01]) |
+| Genuine ICC NCNDA Publication | ICC publication 769E, a 27-page e-copy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cangem Global Corporation — HldBP9R47Bg @ 00:04:16] |
+| Share of Circulating ICC-Branded Documents That Are Fake | 100% of IMFPAs and 99% of NCNDAs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cangem Global Corporation — HldBP9R47Bg @ 00:00:24] |
+| Typical NCNDA Term | 2 to 5 years, longer in some sectors | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [IXH TRADING Academy — 5VMFuBur4kI @ 00:02:58] |
+| CRE Confidentiality Agreements Signed Electronically | Roughly 99% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adventures in CRE — EL2eIKZ_OV8 @ 00:01:01] |
 
 ## Section 1: The Practitioner Consensus
 

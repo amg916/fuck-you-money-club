@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Eric Richardson, Will Whitman, Darius, and Spring Porter describe a recovery business built around bankruptcy payments that never reached their owners. The operating sequence is concrete: locate a balance, identify the entitled party, research the docket, explain the money, secure the agreement, and submit the court's documents. Richardson promotes centralized leads and a $300 monthly platform; Porter demonstrates district-specific searches, claims-register research, and persistent follow-up. Their economics range from Porter's smaller stacked commissions to Richardson's guest accepting 20% on a recovery slightly above $34,000. The contrasts matter: centralized searches omit districts, actual payouts can exceed Richardson's 30–60-day expectation, and Porter's finder-fee discussion raises state-level contract concerns alongside the speakers' emphasis on negotiation. Documented ownership, court-specific paperwork, and claimant follow-through drive the work.
+Eric Richardson, Will Whitman, Darius, and Spring Porter describe a recovery business built around bankruptcy payments that never reached their owners. The operating sequence is concrete: locate a balance, identify the entitled party, research the docket, explain the money, secure the agreement, and submit the court's documents. Richardson promotes centralized leads and a $300 monthly platform; Porter demonstrates district-specific searches, claims-register research, and persistent follow-up. Their economics range from Porter's smaller stacked commissions to Richardson's guest accepting 20% on a recovery slightly above $34,000. The contrasts matter: centralized searches omit districts, actual payouts can exceed Richardson's 30–60-day expectation, and Porter's finder-fee discussion raises state-level contract concerns alongside the speakers' emphasis on negotiation. Documented ownership, court-specific paperwork, and claimant follow-through drive the work. [Money Making Juggernaut — EyQovsqVOnE @ 00:02:45]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Bankruptcy Surplus monthly subscription | $300 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([NxCoaATrtq4 @ 00:27:36]) |
-| Negotiated fee on the guest's paid recovery | 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([waps0YmW8BI @ 00:07:14]) |
-| Porter's combined commissions across three recoveries | $1,030.14 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Spring Solutions, LLC ([ckzrLZgtcYI @ 00:04:00]) |
-| Western District of Missouri commission | $335.34 at 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Spring Solutions, LLC ([ckzrLZgtcYI @ 00:02:52]) |
+| Bankruptcy Surplus monthly subscription | $300 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — NxCoaATrtq4 @ 00:27:36] |
+| Negotiated fee on the guest's paid recovery | 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — waps0YmW8BI @ 00:07:14] |
+| Porter's combined commissions across three recoveries | $1,030.14 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Spring Solutions, LLC — ckzrLZgtcYI @ 00:04:00] |
+| Western District of Missouri commission | $335.34 at 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Spring Solutions, LLC — ckzrLZgtcYI @ 00:02:52] |
 
 ## 1. The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree interchange, not processor markup, is the margin pool: Sean Jones puts it at 75 to 90 percent of card fees, and VeraSave's Jeremy Layton says interchange drives 80 to 90 percent of delivered savings. Only business, corporate, purchasing and government cards benefit, via a Level 3-capable gateway. The street mechanics are statement-driven: flag standard and EIRF downgrades, fix batch timing, and pass real line items. Quoted Visa spreads run 75 to 120 basis points, and Jones reports one client saving $35,000 per month. Visa CEDP changed the rules: Level 2 programs retired in April 2026, a 0.05 percent fee now applies to enhanced-data transactions, and unverified merchants get no Level 3 rate. Practitioners split on whether Level 3 can be automatic, and the 8th Circuit's October 2026 debit ruling has not yet moved the 21 cent cap.
+Practitioners agree interchange, not processor markup, is the margin pool: Sean Jones puts it at 75 to 90 percent of card fees, and VeraSave's Jeremy Layton says interchange drives 80 to 90 percent of delivered savings. Only business, corporate, purchasing and government cards benefit, via a Level 3-capable gateway. The street mechanics are statement-driven: flag standard and EIRF downgrades, fix batch timing, and pass real line items. Quoted Visa spreads run 75 to 120 basis points, and Jones reports one client saving $35,000 per month. Visa CEDP changed the rules: Level 2 programs retired in April 2026, a 0.05 percent fee now applies to enhanced-data transactions, and unverified merchants get no Level 3 rate. Practitioners split on whether Level 3 can be automatic, and the 8th Circuit's October 2026 debit ruling has not yet moved the 21 cent cap. [TouchSuite — mFDxx7C-_EA @ 00:00:02]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Interchange Share of Card Fees | 75 to 90 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sean Jones Revolution Payments ([vVvGM8Rlor8 @ 00:00:15]) |
-| Visa Commercial Spread With Full Data | 2.5 to 3 percent down to 1.75 percent, saving 75 to 120 bps | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PayTrace ([5z1bCzU6Luw @ 00:20:53]) |
-| Level 3 Client Savings | $35,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sean Jones Revolution Payments ([EQEdEkxVIXU @ 00:01:14]) |
-| CEDP Participation Fee | 0.05 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TouchSuite ([mFDxx7C-_EA @ 00:00:02]) |
+| Interchange Share of Card Fees | 75 to 90 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sean Jones Revolution Payments — vVvGM8Rlor8 @ 00:00:15] |
+| Visa Commercial Spread With Full Data | 2.5 to 3 percent down to 1.75 percent, saving 75 to 120 bps | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PayTrace — 5z1bCzU6Luw @ 00:20:53] |
+| Level 3 Client Savings | $35,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sean Jones Revolution Payments — EQEdEkxVIXU @ 00:01:14] |
+| CEDP Participation Fee | 0.05 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TouchSuite — mFDxx7C-_EA @ 00:00:02] |
 
 ## The Practitioner Consensus: Interchange Is the Real Margin Pool
 

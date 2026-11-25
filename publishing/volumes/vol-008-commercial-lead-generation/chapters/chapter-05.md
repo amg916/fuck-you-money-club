@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one operating model: never cold-email from the main brand domain, buy lookalike secondary domains, put two or three Google Workspace or Outlook mailboxes on each, publish SPF, DKIM, DMARC, and MX, and warm every inbox two to four weeks before launch. The numbers cluster tightly: 15 to 50 cold sends per inbox per day, warmup ramps starting at two to ten emails, 50/50 cold-to-warmup splits, and automatic campaign pauses at 4 to 5 percent bounce. Smartlead operators report 49 percent of Gmail inboxes burning overnight and reply rates crashing below 0.5 percent on static copy until spintax went in. Disagreements are real: Damien of MailReach tolerates up to 100 sends per address, Kyle Dickson rotates half the fleet into rest monthly, and Coldbot insists authentication and warmup are prerequisites that guarantee nothing.
+Practitioners converge on one operating model: never cold-email from the main brand domain, buy lookalike secondary domains, put two or three Google Workspace or Outlook mailboxes on each, publish SPF, DKIM, DMARC, and MX, and warm every inbox two to four weeks before launch. The numbers cluster tightly: 15 to 50 cold sends per inbox per day, warmup ramps starting at two to ten emails, 50/50 cold-to-warmup splits, and automatic campaign pauses at 4 to 5 percent bounce. Smartlead operators report 49 percent of Gmail inboxes burning overnight and reply rates crashing below 0.5 percent on static copy until spintax went in. Disagreements are real: Damien of MailReach tolerates up to 100 sends per address, Kyle Dickson rotates half the fleet into rest monthly, and Coldbot insists authentication and warmup are prerequisites that guarantee nothing. [Coldbot — fM-ywBq8yoU @ 00:05:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Gmail inboxes burned overnight | Over 49% of Gmail inboxes dead in one night | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smartlead ([GZEdhosrYRc @ 00:00:00]) |
-| Reply-rate collapse on static copy | Below 0.5% versus a normal floor of about 2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smartlead ([GZEdhosrYRc @ 00:02:09]) |
-| Inbox rate with always-on background warmup | Between 95% and 97% inbox rate month after month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smartlead ([DIUObYQih3s @ 00:09:29]) |
-| Catch-all bounce share | Around 23% of catch-all addresses bounce | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Damien - MailReach ([8EaKo_iAiPE @ 00:06:42]) |
+| Gmail inboxes burned overnight | Over 49% of Gmail inboxes dead in one night | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smartlead — GZEdhosrYRc @ 00:00:00] |
+| Reply-rate collapse on static copy | Below 0.5% versus a normal floor of about 2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smartlead — GZEdhosrYRc @ 00:02:09] |
+| Inbox rate with always-on background warmup | Between 95% and 97% inbox rate month after month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smartlead — DIUObYQih3s @ 00:09:29] |
+| Catch-all bounce share | Around 23% of catch-all addresses bounce | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Damien - MailReach — 8EaKo_iAiPE @ 00:06:42] |
 
 ## Section 1: The Practitioner Consensus
 

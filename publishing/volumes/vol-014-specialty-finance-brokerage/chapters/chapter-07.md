@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one diagnosis: profitable companies starve because cash leaves before receivables and inventory turn back into cash, and asset-based tools monetize that trapped working capital. ABL lenders size availability off a borrowing base, eligible AR and inventory times advance rates minus reserves, underwriting to liquidation rather than face value. SG Credit Partners walks a sample base: 85-cent AR advances, a 25% concentration threshold, finished goods at the lesser of 65 cents or 85% of NOLV. Supply chain finance flips the credit: the supplier funds at the buyer's 2% instead of its own 12%. On the street, factoring brokers earn 10-15% of a roughly 2.5-3% monthly fee. Speakers split on inventory financing as a last resort, bank versus non-bank pricing, and whether factoring or pledging belongs on the balance sheet.
+Practitioners converge on one diagnosis: profitable companies starve because cash leaves before receivables and inventory turn back into cash, and asset-based tools monetize that trapped working capital. ABL lenders size availability off a borrowing base, eligible AR and inventory times advance rates minus reserves, underwriting to liquidation rather than face value. SG Credit Partners walks a sample base: 85-cent AR advances, a 25% concentration threshold, finished goods at the lesser of 65 cents or 85% of NOLV. Supply chain finance flips the credit: the supplier funds at the buyer's 2% instead of its own 12%. On the street, factoring brokers earn 10-15% of a roughly 2.5-3% monthly fee. Speakers split on inventory financing as a last resort, bank versus non-bank pricing, and whether factoring or pledging belongs on the balance sheet. [Financely Group — xY3rD_awSEg @ 00:00:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| ABL Concentration Threshold | 25% per customer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Naturally New York ([oobK7A-p9-U @ 00:33:42]) |
-| ABL Receivables Advance Rate | 85 cents on the dollar (586 net eligible AR yields 498) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Naturally New York ([oobK7A-p9-U @ 00:39:00]) |
-| Factoring Broker Commission | 10-15% of the factoring fee ($300-$450/month on a $3,000 monthly fee) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Simon White (SEO, AEO & Digital & Marketing) ([G9RrpSanefM @ 00:31:19]) |
-| SCF Credit Arbitrage Spread | Supplier 12% bank rate vs. buyer 2% rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vanijja \| Trade Insights ([RcVypdN4SHs @ 00:04:08]) |
+| ABL Concentration Threshold | 25% per customer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Naturally New York — oobK7A-p9-U @ 00:33:42] |
+| ABL Receivables Advance Rate | 85 cents on the dollar (586 net eligible AR yields 498) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Naturally New York — oobK7A-p9-U @ 00:39:00] |
+| Factoring Broker Commission | 10-15% of the factoring fee ($300-$450/month on a $3,000 monthly fee) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Simon White (SEO, AEO & Digital & Marketing) ([Practitioner — G9RrpSanefM @ 00:31:19]) |
+| SCF Credit Arbitrage Spread | Supplier 12% bank rate vs. buyer 2% rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vanijja \| [Trade Insights — RcVypdN4SHs @ 00:04:08] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that sales tax is now a growth-triggered liability: since the 2018 Wayfair ruling, most states key economic nexus to $100,000 in sales or 200 transactions, and FBA or 3PL inventory creates physical presence on its own. The working cycle is nexus, register, calculate, handle exemptions, then file and remit, and Avalara and LedgerGurus both insist you never collect before registering. Amazon, Walmart, and Etsy collect as marketplace facilitators; Shopify does not. Street numbers run from TaxJar at about $20 a month with AutoFile near $30 to $35 per filing up to Avalara engines at $10k to $30k plus $40 to $50 per return. The fights are over tooling: Avalara's 10-out-of-10 engine versus its price, TaxJar's March 2026 repricing and backfiling gaps, and Numeral, Taxify, and TaxCloud pitched as leaner challengers.
+Practitioners agree that sales tax is now a growth-triggered liability: since the 2018 Wayfair ruling, most states key economic nexus to $100,000 in sales or 200 transactions, and FBA or 3PL inventory creates physical presence on its own. The working cycle is nexus, register, calculate, handle exemptions, then file and remit, and Avalara and LedgerGurus both insist you never collect before registering. Amazon, Walmart, and Etsy collect as marketplace facilitators; Shopify does not. Street numbers run from TaxJar at about $20 a month with AutoFile near $30 to $35 per filing up to Avalara engines at $10k to $30k plus $40 to $50 per return. The fights are over tooling: Avalara's 10-out-of-10 engine versus its price, TaxJar's March 2026 repricing and backfiling gaps, and Numeral, Taxify, and TaxCloud pitched as leaner challengers. [Arthur Glinkin — 1Cr_iHc8p4s @ 00:07:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Common Economic Nexus Threshold | $100,000 in sales or 200 transactions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cherry Bekaert ([rUvJ4UwGqiA @ 00:01:00]) |
-| Rate and Rule Permutations | 13,000 permutations changing monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Avalara ([EtT3YoVfP0c @ 00:38:55]) |
-| TaxJar AutoFile Cost Per Filing | About $30 to $35 per filing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Arthur Glinkin ([1Cr_iHc8p4s @ 00:07:44]) |
-| Avalara Engine and Filing Cost | $10k to $30k engine plus $40 to $50 per return | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LedgerGurus: Ecommerce Accounting Experts ([-DhtTN5_Rh4 @ 00:13:07]) |
+| Common Economic Nexus Threshold | $100,000 in sales or 200 transactions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cherry Bekaert — rUvJ4UwGqiA @ 00:01:00] |
+| Rate and Rule Permutations | 13,000 permutations changing monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Avalara — EtT3YoVfP0c @ 00:38:55] |
+| TaxJar AutoFile Cost Per Filing | About $30 to $35 per filing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Arthur Glinkin — 1Cr_iHc8p4s @ 00:07:44] |
+| Avalara Engine and Filing Cost | $10k to $30k engine plus $40 to $50 per return | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LedgerGurus: Ecommerce Accounting Experts — -DhtTN5_Rh4 @ 00:13:07] |
 
 ## The Practitioner Consensus
 

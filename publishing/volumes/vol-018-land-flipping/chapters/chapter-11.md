@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land operators report that terms, not cash, drive the business. REtipster's Seth Williams and Gokce Capital's Abhi both sell on seller financing for higher prices, interest, and fees. Abhi runs roughly 80% of sales on terms, buying around $10K and selling around $20K, with buyers putting 10% down and paying about $500 a month. Abhi treats buyers as the real asset because acquisition costs climbed from $5 to $800-$1,200 per lead, and pulls cash forward with 5% and 2.5% early-payoff cashbacks instead of selling notes. On Dodd-Frank, Seth, William Bronchick, and Seller Finance Consultants agree that vacant land sold to non-occupants sits outside the dwelling rules. They split on entity stacking, licensed originators, and Joe Crump's 'don't worry' stance. Drone shooters Matt Wood, Rob, and Wyman Gentry sell acreage, surroundings, and lot lines, pricing aerials from $125 for five photos.
+Land operators report that terms, not cash, drive the business. REtipster's Seth Williams and Gokce Capital's Abhi both sell on seller financing for higher prices, interest, and fees. Abhi runs roughly 80% of sales on terms, buying around $10K and selling around $20K, with buyers putting 10% down and paying about $500 a month. Abhi treats buyers as the real asset because acquisition costs climbed from $5 to $800-$1,200 per lead, and pulls cash forward with 5% and 2.5% early-payoff cashbacks instead of selling notes. On Dodd-Frank, Seth, William Bronchick, and Seller Finance Consultants agree that vacant land sold to non-occupants sits outside the dwelling rules. They split on entity stacking, licensed originators, and Joe Crump's 'don't worry' stance. Drone shooters Matt Wood, Rob, and Wyman Gentry sell acreage, surroundings, and lot lines, pricing aerials from $125 for five photos. [REtipster — HpkNhY7WclQ @ 00:49:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Terms-to-Cash Sales Split | 80% terms / 20% cash | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REtipster ([HpkNhY7WclQ @ 00:09:39]) |
-| Customer Acquisition Cost Per Lead | About $5 per Facebook lead then vs. $800-$1,200 now | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REtipster ([HpkNhY7WclQ @ 00:42:14]) |
-| Early-Payoff Cashback Uptake | 5% back within 6 months, 2.5% within 12 months; about 10% of borrowers take it | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REtipster ([HpkNhY7WclQ @ 00:11:17]) |
-| Aerial Photo Add-On Pricing | $125 for 5 photos, $225 for 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Wyman Gentry ([ItWPpkhNHto @ 00:03:51]) |
+| Terms-to-Cash Sales Split | 80% terms / 20% cash | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — HpkNhY7WclQ @ 00:09:39] |
+| Customer Acquisition Cost Per Lead | About $5 per Facebook lead then vs. $800-$1,200 now | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — HpkNhY7WclQ @ 00:42:14] |
+| Early-Payoff Cashback Uptake | 5% back within 6 months, 2.5% within 12 months; about 10% of borrowers take it | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — HpkNhY7WclQ @ 00:11:17] |
+| Aerial Photo Add-On Pricing | $125 for 5 photos, $225 for 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Wyman Gentry — ItWPpkhNHto @ 00:03:51] |
 
 ## The Practitioner Consensus: Terms Sell the Dirt, Buyers Are the Asset
 

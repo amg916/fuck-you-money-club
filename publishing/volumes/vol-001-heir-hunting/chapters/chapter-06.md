@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Christa Cowen, Diana Elder, Rebecca Coford, and Shannon Green treat documentation as active research: identify the source, record the search, analyze the information, and preserve the route back. Elder separates physical records from digital delivery; Ann Tanner attaches an unindexed birth image to the child and both parents. Transkribus demonstrates model selection, correction, and custom training, while Neo4j presenters separate candidate similarity from resolution and debate merging versus retaining relationships. Their demonstration settings are specific: 300 DPI JPEGs in the Transkribus introduction and a 0.20 threshold in Johannes's graph example. Jennifer describes genetic-network reconstruction, distant-match bottlenecks, and endogamy. ScottishArchivesTV demonstrates repeated checksum scans. The alternatives concern working methods, not permission to abandon citations or overlook conflicting evidence.
+Christa Cowen, Diana Elder, Rebecca Coford, and Shannon Green treat documentation as active research: identify the source, record the search, analyze the information, and preserve the route back. Elder separates physical records from digital delivery; Ann Tanner attaches an unindexed birth image to the child and both parents. Transkribus demonstrates model selection, correction, and custom training, while Neo4j presenters separate candidate similarity from resolution and debate merging versus retaining relationships. Their demonstration settings are specific: 300 DPI JPEGs in the Transkribus introduction and a 0.20 threshold in Johannes's graph example. Jennifer describes genetic-network reconstruction, distant-match bottlenecks, and endogamy. ScottishArchivesTV demonstrates repeated checksum scans. The alternatives concern working methods, not permission to abandon citations or overlook conflicting evidence. [Transkribus — TE9fOzkibiE @ 00:02:07]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Transkribus recommended image resolution | 300 DPI JPEGs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Transkribus ([TE9fOzkibiE @ 00:02:07]) |
-| Initial research-plan size | Five or ten ideas | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FamilySearch ([KpQQ3n37XXM @ 00:06:55]) |
-| Neo4j demonstration similarity threshold | 0.20 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neo4j ([GMTY78xqGXQ @ 00:21:58]) |
-| Fixity Pro tutorial pricing | First 30 days free; $4.99 per month or £50 a year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ScottishArchivesTV ([1pRY7lpZ7nA @ 00:00:27]) |
+| Transkribus recommended image resolution | 300 DPI JPEGs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Transkribus — TE9fOzkibiE @ 00:02:07] |
+| Initial research-plan size | Five or ten ideas | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FamilySearch — KpQQ3n37XXM @ 00:06:55] |
+| Neo4j demonstration similarity threshold | 0.20 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Neo4j — GMTY78xqGXQ @ 00:21:58] |
+| Fixity Pro tutorial pricing | First 30 days free; $4.99 per month or £50 a year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ScottishArchivesTV — 1pRY7lpZ7nA @ 00:00:27] |
 
 ## The Practitioner Consensus
 

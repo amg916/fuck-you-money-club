@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree a merchant residual pays roughly 1% of monthly card volume, the average account throws off about $300 a month, and the book only compounds if accounts are activated and supported. Joe Wagner ranks ISO support above commission split and says 12 deals with 11 active beats 25 deals with 11 active. CCSalesPro pegs industry attrition at 23 to 24% and shows that a 200-account book priced at 5 basis points sells for about $5K, versus about $30K at 15 basis points. Buyouts commonly run 20X, often split into 12X upfront plus 4X and 4X earn-outs that nine times out of ten never pay, so practitioners demand a third-party bid and sell in slices. Disagreement centers on rate-led door-knocking versus emotional front-end offers, and on cash discount and surcharging legality across states.
+Practitioners agree a merchant residual pays roughly 1% of monthly card volume, the average account throws off about $300 a month, and the book only compounds if accounts are activated and supported. Joe Wagner ranks ISO support above commission split and says 12 deals with 11 active beats 25 deals with 11 active. CCSalesPro pegs industry attrition at 23 to 24% and shows that a 200-account book priced at 5 basis points sells for about $5K, versus about $30K at 15 basis points. Buyouts commonly run 20X, often split into 12X upfront plus 4X and 4X earn-outs that nine times out of ten never pay, so practitioners demand a third-party bid and sell in slices. Disagreement centers on rate-led door-knocking versus emotional front-end offers, and on cash discount and surcharging legality across states. [CCSalesPro — iouhW_rMFI0 @ 00:02:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Residual Payout Rate | About 1% of monthly card volume ($10K volume = ~$100/mo; $1M portfolio = ~$10K/mo) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Wagner \| Merchant Services & Passive Income ([6fKRmYMx0m8 @ 00:01:36]) |
-| Residual Buyout Multiple | 20X monthly residual ($2K/mo sells for $40K) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([Aqf6gQvEgnw @ 00:00:16]) |
-| Industry Attrition Rate | 23-24% (some portfolios 20-40%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([iouhW_rMFI0 @ 00:02:16]) |
-| Average Account Residual | About $300/month per account; 28 sales = roughly $100K/year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Seve Ortale ([Ag2X5cwBdI0 @ 00:07:41]) |
+| Residual Payout Rate | About 1% of monthly card volume ($10K volume = ~$100/mo; $1M portfolio = ~$10K/mo) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Wagner \| [Merchant Services & Passive Income — 6fKRmYMx0m8 @ 00:01:36] |
+| Residual Buyout Multiple | 20X monthly residual ($2K/mo sells for $40K) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — Aqf6gQvEgnw @ 00:00:16] |
+| Industry Attrition Rate | 23-24% (some portfolios 20-40%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — iouhW_rMFI0 @ 00:02:16] |
+| Average Account Residual | About $300/month per account; 28 sales = roughly $100K/year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Seve Ortale — Ag2X5cwBdI0 @ 00:07:41] |
 
 ## The Practitioner Consensus: Residuals Are Built on Activated, Supported, Fairly Priced Accounts
 

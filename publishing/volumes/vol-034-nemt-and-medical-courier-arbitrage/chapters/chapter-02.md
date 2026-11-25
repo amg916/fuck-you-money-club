@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the real money in medical courier work sits in direct contracts, not middlemen: Tony of Stick With Us Delivery says a brokered $50 run was likely booked at $150. The entry kit is lean (a car, HIPAA and bloodborne pathogen certs, and only the insurance a contract actually demands), while landing work is a volume game of 25-plus daily applications, same-day follow-up calls and keyword alerts on Indeed, CB Driver and Google. Giganomic Era supplies the direct playbook: call lab directors and pharmacy managers by name, charge a $35 minimum per pickup or a $750 to $1,000 weekly retainer, and negotiate weekend, after-hour and wait-time terms. Federal operators mine sam.gov and usaspending.gov for VA courier awards. Disagreements center on certification timing, LLC necessity and whether low-paying courier-company work is worth taking.
+Practitioners agree the real money in medical courier work sits in direct contracts, not middlemen: Tony of Stick With Us Delivery says a brokered $50 run was likely booked at $150. The entry kit is lean (a car, HIPAA and bloodborne pathogen certs, and only the insurance a contract actually demands), while landing work is a volume game of 25-plus daily applications, same-day follow-up calls and keyword alerts on Indeed, CB Driver and Google. Giganomic Era supplies the direct playbook: call lab directors and pharmacy managers by name, charge a $35 minimum per pickup or a $750 to $1,000 weekly retainer, and negotiate weekend, after-hour and wait-time terms. Federal operators mine sam.gov and usaspending.gov for VA courier awards. Disagreements center on certification timing, LLC necessity and whether low-paying courier-company work is worth taking. [Giganomic Era — YV5-h4wgh4Q @ 00:03:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| First Contract Application Cadence | 25 applications per day; first contract around day 7; then 40 to 50 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Leelah The Entrepreneur ([UUrhf6VurIA @ 00:05:24]) |
-| Direct Oxygen Route Contract Value | $2,620 per month, about $131 per day, 5 days a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Giganomic Era ([YV5-h4wgh4Q @ 00:05:08]) |
-| VA Lab Courier IDC Ceiling | $2.1 million ceiling; about $423,000 (20%) used so far | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Geoff Cole ([Gl5nc0qukvE @ 00:02:23]) |
-| Cold-Call Pipeline Math | 10 calls per week -> 1 contract per month at a $3,000 average monthly value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Giganomic Era ([qn8Dw9iCYck @ 00:06:19]) |
+| First Contract Application Cadence | 25 applications per day; first contract around day 7; then 40 to 50 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Leelah The Entrepreneur — UUrhf6VurIA @ 00:05:24] |
+| Direct Oxygen Route Contract Value | $2,620 per month, about $131 per day, 5 days a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Giganomic Era — YV5-h4wgh4Q @ 00:05:08] |
+| VA Lab Courier IDC Ceiling | $2.1 million ceiling; about $423,000 (20%) used so far | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Geoff Cole — Gl5nc0qukvE @ 00:02:23] |
+| Cold-Call Pipeline Math | 10 calls per week -> 1 contract per month at a $3,000 average monthly value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Giganomic Era — qn8Dw9iCYck @ 00:06:19] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Rental and fleet operators agree that no car leaves without a tracker, and that a bare OBD2 plug-in like Bouncie is the easiest to install and the easiest for a thief or renter to yank. King of Rentals hides Bouncie behind a $12 splitter with a false-front port, while Alex Auto and Pitstop to Profits run hardwired Gold Star units with starter-cut kill switches. The hardwire job is three wires (constant 12V, ignition sense, chassis ground) found with a multimeter, plus a relay spliced into the starter wire. Street numbers: $40 to $150 devices, $100 to $200 installs, $8 to $30 monthly, Gold Star at roughly $600 for five. The split is over necessity: King of Rentals says a 2010 Prius on Turo needs no kill switch, while Alex Auto calls it non-negotiable.
+Rental and fleet operators agree that no car leaves without a tracker, and that a bare OBD2 plug-in like Bouncie is the easiest to install and the easiest for a thief or renter to yank. King of Rentals hides Bouncie behind a $12 splitter with a false-front port, while Alex Auto and Pitstop to Profits run hardwired Gold Star units with starter-cut kill switches. The hardwire job is three wires (constant 12V, ignition sense, chassis ground) found with a multimeter, plus a relay spliced into the starter wire. Street numbers: $40 to $150 devices, $100 to $200 installs, $8 to $30 monthly, Gold Star at roughly $600 for five. The split is over necessity: King of Rentals says a 2010 Prius on Turo needs no kill switch, while Alex Auto calls it non-negotiable. [Pitstop to Profits — x4wy8hXqVbk @ 00:10:05]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Hardwired Tracker Install Cost Per Device | $100 to $200 per device | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | King of Rentals ([294HBi50ud8 @ 00:06:17]) |
-| Monthly Tracker Service Range | $8 to $30 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | King of Rentals ([294HBi50ud8 @ 00:06:32]) |
-| Gold Star Bulk Order Price | About $600 for five units | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex Auto ([6_-L6DOOZog @ 00:19:18]) |
-| Bouncie Device Street Price | $89 new; $60 to $70 used | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | King of Rentals ([QpyPtquGmrk @ 00:00:11]) |
+| Hardwired Tracker Install Cost Per Device | $100 to $200 per device | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — 294HBi50ud8 @ 00:06:17] |
+| Monthly Tracker Service Range | $8 to $30 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — 294HBi50ud8 @ 00:06:32] |
+| Gold Star Bulk Order Price | About $600 for five units | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Auto — 6_-L6DOOZog @ 00:19:18] |
+| Bouncie Device Street Price | $89 new; $60 to $70 used | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — QpyPtquGmrk @ 00:00:11] |
 
 ## Section 1: The Practitioner Consensus
 

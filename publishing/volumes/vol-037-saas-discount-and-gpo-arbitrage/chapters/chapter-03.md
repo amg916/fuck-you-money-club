@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Distributor practitioners converge on one engine: the MSP buys Microsoft and third-party cloud through a marketplace like Pax8 or Ingram Micro, then earns its real margin on wrapped services, not on the licence. Pax8's co-founder cites IDC's $4.14 of services attached per $1 of Microsoft cloud, while the Pax8 profitability playbook demands at least 30% margin on security, RMM and non-Microsoft licensing and 60% on managed support. Street mechanics centre on reconciling the M365 tenant, billing engine and PSA, where one US client recovered $130,000 a year, plus per-client delta analysis from MSP CFO. Security bundles sold opt-out with a signed waiver push MDR adoption past 90%. Disagreement runs on whether VARs earn their slice: TC2 calls resale low margin and demands markup transparency, while a Tech Field Day panel splits on whether resellers are useless or time-saving brokers.
+Distributor practitioners converge on one engine: the MSP buys Microsoft and third-party cloud through a marketplace like Pax8 or Ingram Micro, then earns its real margin on wrapped services, not on the licence. Pax8's co-founder cites IDC's $4.14 of services attached per $1 of Microsoft cloud, while the Pax8 profitability playbook demands at least 30% margin on security, RMM and non-Microsoft licensing and 60% on managed support. Street mechanics centre on reconciling the M365 tenant, billing engine and PSA, where one US client recovered $130,000 a year, plus per-client delta analysis from MSP CFO. Security bundles sold opt-out with a signed waiver push MDR adoption past 90%. Disagreement runs on whether VARs earn their slice: TC2 calls resale low margin and demands markup transparency, while a Tech Field Day panel splits on whether resellers are useless or time-saving brokers. [Pax8 — KcmWalqZBzk @ 00:01:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Services Attached Per $1 of Microsoft Cloud | $4.14 of services per $1 of Microsoft cloud sold | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cloud Software Association ([phXe8eJoVeo @ 00:13:15]) |
-| Margin Floor on Security, RMM and Non-Microsoft Licensing | At least 30% margin, not markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pax8 ([KcmWalqZBzk @ 00:01:54]) |
-| Annual Savings From Tenant, Billing and PSA Reconciliation | $130,000 per year for one US client | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tubblog - The Hub for MSPs ([NVSw5ZYgQzw @ 00:14:03]) |
-| Opt-Out MDR and SOC Campaign Adoption Rate | Over 90% opt-in adoption | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Magic Chats ([fM8cQVJ3oh8 @ 00:08:39]) |
+| Services Attached Per $1 of Microsoft Cloud | $4.14 of services per $1 of Microsoft cloud sold | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cloud Software Association — phXe8eJoVeo @ 00:13:15] |
+| Margin Floor on Security, RMM and Non-Microsoft Licensing | At least 30% margin, not markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pax8 — KcmWalqZBzk @ 00:01:54] |
+| Annual Savings From Tenant, Billing and PSA Reconciliation | $130,000 per year for one US client | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tubblog - The Hub for MSPs — NVSw5ZYgQzw @ 00:14:03] |
+| Opt-Out MDR and SOC Campaign Adoption Rate | Over 90% opt-in adoption | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Magic Chats — fM8cQVJ3oh8 @ 00:08:39] |
 
 ## Section 1: The Practitioner Consensus
 

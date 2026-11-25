@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The shared operating priority is student progress, but the practitioners disagree about which delivery model produces it most reliably. Lydia Martin builds timed milestones and live implementation into cohorts; Justin Moore and Sunny Lenarduzzi combine on-demand instruction with live support. Brittany Darrington and Christina Rava favor testing live before automating, while Yulia Tarbath recommends evergreen for new health coaches. Martin reports over $200,000 from six Digital Clutter Cure launches; Moore reports falling enrollment after raising cohort tuition to $3,000. Bryan McAnulty offers rolling launches: accept purchases continuously, but release access on the next group start date. Kajabi walkthroughs show cohort-specific content and embedded calls, alongside notification and upgrade-cost concerns. Jessica Lackey puts the economic constraint plainly: size expenses for post-peak demand, not the largest launch.
+The shared operating priority is student progress, but the practitioners disagree about which delivery model produces it most reliably. Lydia Martin builds timed milestones and live implementation into cohorts; Justin Moore and Sunny Lenarduzzi combine on-demand instruction with live support. Brittany Darrington and Christina Rava favor testing live before automating, while Yulia Tarbath recommends evergreen for new health coaches. Martin reports over $200,000 from six Digital Clutter Cure launches; Moore reports falling enrollment after raising cohort tuition to $3,000. Bryan McAnulty offers rolling launches: accept purchases continuously, but release access on the next group start date. Kajabi walkthroughs show cohort-specific content and embedded calls, alongside notification and upgrade-cost concerns. Jessica Lackey puts the economic constraint plainly: size expenses for post-peak demand, not the largest launch. [Lydia Martin | Your Online Business Mentor — YiBzy9MyAzU @ 00:02:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Digital Clutter Cure launch revenue | Over $200,000 from six launches in the first two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lydia Martin \| Your Online Business Mentor ([YiBzy9MyAzU @ 00:02:34]) |
-| Brand Deal Wizard price reversal | $1,000 to $2,000 to $3,000; enrollment fell at $3,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Creator Debates: Make Smart Decisions ([k6ZAJQVLTGc @ 00:11:33]) |
-| Lackey's cohort capacity | 20 people | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jessica Lackey ([he4Uj-EhNfI @ 00:18:34]) |
-| Maven transaction share | 10% of sales transactions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Wealthy Coaches ([jgHPgSxHm2o @ 00:10:54]) |
+| Digital Clutter Cure launch revenue | Over $200,000 from six launches in the first two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lydia Martin \| [Your Online Business Mentor — YiBzy9MyAzU @ 00:02:34] |
+| Brand Deal Wizard price reversal | $1,000 to $2,000 to $3,000; enrollment fell at $3,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Creator Debates: Make Smart Decisions — k6ZAJQVLTGc @ 00:11:33] |
+| Lackey's cohort capacity | 20 people | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jessica Lackey — he4Uj-EhNfI @ 00:18:34] |
+| Maven transaction share | 10% of sales transactions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Wealthy Coaches — jgHPgSxHm2o @ 00:10:54] |
 
 ## The Practitioner Consensus
 

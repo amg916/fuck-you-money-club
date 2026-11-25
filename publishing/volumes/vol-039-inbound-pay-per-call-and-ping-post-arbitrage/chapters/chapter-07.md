@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Pay-per-call operators running Google and Meta agree the scoreboard is the billable call, not the click or the lead. Search intent drives the cleanest calls: long-tail local keywords, exact and phrase match, aggressive negatives, and plain Search campaigns over Performance Max and Smart. With new call-only ads blocked from February 2026, Google builds now pair responsive search ads with call assets, minus-100-percent desktop and tablet bids, and tap-to-call mobile pages, counting calls over 15 seconds as conversions. On Meta, operators use call-now buttons, Reach campaigns, or lead-to-call flows at $8 to $15 per call and $20 to $25 per billable call. Answer speed decides revenue: 31 percent conversion inside 30 seconds versus 4 percent after five minutes. Brokers live on $3 to $10 spreads. The split is channel choice: Google for intent versus Meta for cheaper, riskier volume.
+Pay-per-call operators running Google and Meta agree the scoreboard is the billable call, not the click or the lead. Search intent drives the cleanest calls: long-tail local keywords, exact and phrase match, aggressive negatives, and plain Search campaigns over Performance Max and Smart. With new call-only ads blocked from February 2026, Google builds now pair responsive search ads with call assets, minus-100-percent desktop and tablet bids, and tap-to-call mobile pages, counting calls over 15 seconds as conversions. On Meta, operators use call-now buttons, Reach campaigns, or lead-to-call flows at $8 to $15 per call and $20 to $25 per billable call. Answer speed decides revenue: 31 percent conversion inside 30 seconds versus 4 percent after five minutes. Brokers live on $3 to $10 spreads. The split is channel choice: Google for intent versus Meta for cheaper, riskier volume. [Downey Marketing — _VG0M_8UuLs @ 00:01:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cost Per Call By Channel | Google $50-150; Facebook/Instagram $15-40; YouTube/TikTok/Outbrain $25-60 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Ventura ([GV0ML_xytX8 @ 00:04:04]) |
-| Answer Speed Conversion Rate | 31% when answered within 30 seconds; 4% after 5 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Ventura ([GV0ML_xytX8 @ 00:07:43]) |
-| Facebook Health Insurance Cost Per Billable Call | $8-15 per call; $20-25 per billable call; 40-70% billable rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Marketcall ([9msaK2zlGMI @ 00:29:13]) |
-| Brokering Margin At Scale | $10 margin x 2,000 calls/day = $20,000/day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nate Ancelet ([q4tpqSo7KCE @ 00:10:09]) |
+| Cost Per Call By Channel | Google $50-150; Facebook/Instagram $15-40; YouTube/TikTok/Outbrain $25-60 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Ventura — GV0ML_xytX8 @ 00:04:04] |
+| Answer Speed Conversion Rate | 31% when answered within 30 seconds; 4% after 5 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Ventura — GV0ML_xytX8 @ 00:07:43] |
+| Facebook Health Insurance Cost Per Billable Call | $8-15 per call; $20-25 per billable call; 40-70% billable rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Marketcall — 9msaK2zlGMI @ 00:29:13] |
+| Brokering Margin At Scale | $10 margin x 2,000 calls/day = $20,000/day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nate Ancelet — q4tpqSo7KCE @ 00:10:09] |
 
 ## The Practitioner Consensus
 

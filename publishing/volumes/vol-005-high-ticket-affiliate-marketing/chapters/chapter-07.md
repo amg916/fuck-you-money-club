@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Pay-per-call pays for a qualified conversation, not simply a ringing phone. WordsAtScale, John Casto, and ExclusiveLiveCall put buyer demand, qualification, and answer capacity at the center; Ringba and Melissa Lai emphasize tracking and tested routing. Execution ranges from expired-domain funnels and local SEO to Facebook groups, Marketplace, and paid creative testing. Vanel Sylvestre reports a $22 flight-call offer; Bens Review Videos describes JayKay's $165 gross walk-in-tub funnel with about $34 in costs. The disagreements are operational: network numbers versus independent tracking, marketplace coverage versus direct relationships, and waiting for organic trigger events versus funding continuous paid tests. Andy's elevated ROI claim includes unpaid advertising invoices, while Matthew Zivkovic's former $1,000-a-day operation lost its attraction as labor and account problems mounted.
+Pay-per-call pays for a qualified conversation, not simply a ringing phone. WordsAtScale, John Casto, and ExclusiveLiveCall put buyer demand, qualification, and answer capacity at the center; Ringba and Melissa Lai emphasize tracking and tested routing. Execution ranges from expired-domain funnels and local SEO to Facebook groups, Marketplace, and paid creative testing. Vanel Sylvestre reports a $22 flight-call offer; Bens Review Videos describes JayKay's $165 gross walk-in-tub funnel with about $34 in costs. The disagreements are operational: network numbers versus independent tracking, marketplace coverage versus direct relationships, and waiting for organic trigger events versus funding continuous paid tests. Andy's elevated ROI claim includes unpaid advertising invoices, while Matthew Zivkovic's former $1,000-a-day operation lost its attraction as labor and account problems mounted. [WordsAtScale — DJFaYJ3O7aU @ 00:00:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Flight-offer payout | $22 per target call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | vanel sylvestre ([a32vgNX3Qkw @ 00:00:21]) |
-| Walk-in-tub funnel economics | $165 gross; about $34 in costs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bens Review Videos ([eqw-Rqw7PNY @ 00:05:05]) |
-| Andy's partial-day campaign figures | $80 spent; $210 made | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Beginner to 1K a Day Journey ([lHKdHRzs75g @ 00:02:47]) |
-| Reported ACA daily-volume increase | $120k a day to $260k a day in four or five days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Casto ([WwyCibTrAlY @ 00:05:36]) |
+| Flight-offer payout | $22 per target call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [vanel sylvestre — a32vgNX3Qkw @ 00:00:21] |
+| Walk-in-tub funnel economics | $165 gross; about $34 in costs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bens Review Videos — eqw-Rqw7PNY @ 00:05:05] |
+| Andy's partial-day campaign figures | $80 spent; $210 made | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Beginner to 1K a Day Journey — lHKdHRzs75g @ 00:02:47] |
+| Reported ACA daily-volume increase | $120k a day to $260k a day in four or five days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Casto — WwyCibTrAlY @ 00:05:36] |
 
 ## The Practitioner Consensus
 

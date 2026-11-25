@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-F1 Paddock Club and its peers are sponsor-funded corporate rooms first and retail tickets second. Practitioners agree the buyer is the corporate host: Pit Stop Lab puts seats at up to $15,000 per weekend with most guests company-paid, and Kayvan Goes estimates about 30% of the room pays nothing. The baseline package is consistent everywhere: escorted garage tour, pit lane walk, all-inclusive catering over the pit lane. Street mechanics turn on race selection and timing, from €10,000-€20,000 Paddock tickets and €25,000 drive-in tiers to Melbourne's $600 Champions Club versus $6,000 Red Bull Pit Lane, plus queuing 35-40 minutes early and booking travel in one transaction. The sharpest disagreement is value: Mercedes-AMG PETRONAS sells hospitality as partner retention, while Kayvan Goes scores networking 1 out of 10 and would pay €200 at most.
+F1 Paddock Club and its peers are sponsor-funded corporate rooms first and retail tickets second. Practitioners agree the buyer is the corporate host: Pit Stop Lab puts seats at up to $15,000 per weekend with most guests company-paid, and Kayvan Goes estimates about 30% of the room pays nothing. The baseline package is consistent everywhere: escorted garage tour, pit lane walk, all-inclusive catering over the pit lane. Street mechanics turn on race selection and timing, from €10,000-€20,000 Paddock tickets and €25,000 drive-in tiers to Melbourne's $600 Champions Club versus $6,000 Red Bull Pit Lane, plus queuing 35-40 minutes early and booking travel in one transaction. The sharpest disagreement is value: Mercedes-AMG PETRONAS sells hospitality as partner retention, while Kayvan Goes scores networking 1 out of 10 and would pay €200 at most. [Pit Stop Lab — qjr3BHunOxo @ 00:01:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Paddock Club seat price ceiling | Up to $15,000 per single race weekend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pit Stop Lab ([qjr3BHunOxo @ 00:00:00]) |
-| Networking score out of 10 | 1 out of 10 (68/100 overall) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kayvan Goes ([2UDtC8EP8GA @ 00:24:42]) |
-| Share of guests who do not pay | About 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kayvan Goes ([2UDtC8EP8GA @ 00:21:38]) |
-| Cross-border ticket arbitrage spread | $5,000 in the US vs about $1,000 in Paris (5x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tickets To Travel Podcast ([pugjl3jzpWU @ 00:11:14]) |
+| Paddock Club seat price ceiling | Up to $15,000 per single race weekend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pit Stop Lab — qjr3BHunOxo @ 00:00:00] |
+| Networking score out of 10 | 1 out of 10 (68/100 overall) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kayvan Goes — 2UDtC8EP8GA @ 00:24:42] |
+| Share of guests who do not pay | About 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kayvan Goes — 2UDtC8EP8GA @ 00:21:38] |
+| Cross-border ticket arbitrage spread | $5,000 in the US vs about $1,000 in Paris (5x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tickets To Travel Podcast — pugjl3jzpWU @ 00:11:14] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -63,7 +63,8 @@
         "2. Obtain project-specific utility feedback on import and export capacity, operating restrictions, study requirements, interconnection facilities, upgrades, and achievable energization dates; label screening feedback separately from completed studies and executable service commitments.",
         "3. Execute a counsel-reviewed, expressly assignable 12–24 month option with environmental and utility diligence contingencies, staged payments, extension economics, and clear exercise mechanics; commission Phase I work and necessary wetlands, title, access, and permitting investigations before additional capital becomes nonrefundable.",
         "4. Market a version-controlled diligence package to qualified developers, price the assignment using utility-validated usable MW and schedule-adjusted developer economics, and close through documented assignment and escrow procedures; verify state real-estate licensing rules and separately obtain any required utility or queue-transfer consent."
-      ]
+      ],
+      "practitioner_reference": "[Critical Systems Explained — uEz7S-WjHG0 @ 00:08:58]"
     },
     {
       "id": "ferc_grid_interconnection_queue_land_speculation",
@@ -94,7 +95,8 @@
           "detection_metric": "Study cost revisions and unresolved interconnection milestones",
           "fallback": "Let contingent options lapse or reposition land for independently viable uses without claiming secured power"
         }
-      ]
+      ],
+      "practitioner_reference": "[Break Even — gMNnJebMwzw @ 00:06:05]"
     },
     {
       "id": "gis_landlocked_parcel_easement_assemblage",
@@ -125,7 +127,8 @@
           "detection_metric": "Survey and title exceptions per shortlisted parcel",
           "fallback": "Exercise diligence contingencies and offer survey-backed voluntary access services instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[Maclarens Lawyers — q09nIjF9s5c @ 00:03:57]"
     },
     {
       "id": "cell_tower_billboard_easement_strip_out",
@@ -156,7 +159,8 @@
           "detection_metric": "Unresolved consent conditions and residual appraisal discount",
           "fallback": "Retain the lease or negotiate a narrower term-limited assignment with all required approvals"
         }
-      ]
+      ],
+      "practitioner_reference": "[Break Even — gMNnJebMwzw @ 00:14:45]"
     },
     {
       "id": "dot_digital_billboard_and_ios_master_lease_flip",
@@ -165,7 +169,7 @@
         "Three- to ten-acre IOS site candidates, zoning and permitted-use evidence, environmental and drainage assessments, truck access and surface requirements, insurance quotes and security or improvement budgets.",
         "Conditional options or master-lease drafts with financing, permitting, assignment and subletting terms, landlord consent requirements, tenant demand evidence and comparable leasehold or infrastructure transactions."
       ],
-      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term; a 16x–22x annual-rent headline is a scenario to test, not a guaranteed valuation or a substitute for net-income analysis.",
+      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term (benchmarking 16x–22x annual-rent multiples against actual NNN net operating income).",
       "metrics": [
         "IOS operating spread: collected sublease rent divided by ground rent, reported alongside net cash flow after vacancy, unreimbursed expenses, capital reserves and escalations.",
         "Entitlement and capital efficiency: option dollars at risk, days to required permits, improvement cost per usable acre and funded cost per operational sign face.",
@@ -187,7 +191,8 @@
         "2. Negotiate conditional options or master leases before major expenditures, expressly allocating permit costs, improvements, restoration duties, assignment rights and any required landlord or agency consent.",
         "3. Obtain required permissions and complete funded improvements, then secure creditworthy advertising or IOS occupancy contracts; test the 2.0x–2.8x IOS rent target after vacancy, operating expenses, reserves and ground-rent escalation.",
         "4. Stabilize collections and prepare a transferable-rights diligence package for qualified buyers, comparing the value of retaining net cash flow against sale proceeds and testing any 16x–22x headline multiple against net income, lease duration and actual bids."
-      ]
+      ],
+      "practitioner_reference": "[US Energy Weekly — JwCWz91cMQc @ 00:02:41]"
     },
     {
       "id": "solar_tax_equity_depreciation_strip_syndication",
@@ -218,7 +223,8 @@
           "detection_metric": "Unresolved tax opinion conditions and securities compliance exceptions",
           "fallback": "Suspend solicitation and closing, use appropriately licensed intermediaries, and restructure only as independently reviewed genuine equity ownership"
         }
-      ]
+      ],
+      "practitioner_reference": "[Keentel Engineering — gGBYCEdn18o @ 00:04:44]"
     },
     {
       "id": "transferable_tax_credit_brokerage_syndication",
@@ -234,7 +240,7 @@
         "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
         "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
         "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
       ],
       "metrics": [
         "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -249,7 +255,8 @@
           "detection_metric": "100% independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
           "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance"
         }
-      ]
+      ],
+      "practitioner_reference": "[Blueprint States — v2cs7ZXTQH0 @ 00:02:33]"
     },
     {
       "id": "forced_pooling_mineral_lease_curve_jumping",
@@ -280,7 +287,8 @@
           "detection_metric": "Unverified order changes and days remaining to election",
           "fallback": "Stop acquisitions pending counsel review and choose only timely, fully understood permitted elections"
         }
-      ]
+      ],
+      "practitioner_reference": "[Keentel Engineering — C9tZQM-x_Ho @ 00:04:05]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -310,7 +318,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Cool Vector — rab11GilV3g @ 00:23:59]"
     },
     {
       "id": "public_filing_trigger_mail_arbitrage",
@@ -340,7 +349,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Keentel Engineering — WN6PtJ3kQDQ @ 00:16:26]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -370,7 +380,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Infrastructure explained — Cym8njcfsfQ @ 00:07:49]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -434,7 +445,7 @@
       "subtitle": "Buildable acreage minimums, powered vs. unpowered land, CBRE and Thor site-selection criteria, land option contracts and site control, Stargate's $1 land option, powered shells, and West Texas powered-land plays",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Thor Equities, datacenterHawk, CBRE, LandBridge, Foley & Lardner and Zego converge on one rule: power is the site, and acreage follows. Site hunts now start from available megawatts and work backward to land, fiber, water and gas. The street numbers are blunt: 1MW per acre with a 100-acre floor, power run-outs at $20M per mile and fiber at $2M, $30-100k non-refundable utility studies, about $500k to rezone, and $22M posted upfront to lock power on one deal. Powered land trades at 4-5x unpowered, and NoVA ground has hit $3-4M per acre. Developers control dirt through option contracts, from 2-3 year solar options to Stargate's $1 option. The split: LandBridge says go behind-the-meter on cheap Permian gas, while Zego treats grid interconnection privilege itself as the asset.",
+      "executive_summary": "Practitioners from Thor Equities, datacenterHawk, CBRE, LandBridge, Foley & Lardner and Zego converge on one rule: power is the site, and acreage follows. Site hunts now start from available megawatts and work backward to land, fiber, water and gas. The street numbers are blunt: 1MW per acre with a 100-acre floor, power run-outs at $20M per mile and fiber at $2M, $30-100k non-refundable utility studies, about $500k to rezone, and $22M posted upfront to lock power on one deal. Powered land trades at 4-5x unpowered, and NoVA ground has hit $3-4M per acre. Developers control dirt through option contracts, from 2-3 year solar options to Stargate's $1 option. The split: LandBridge says go behind-the-meter on cheap Permian gas, while Zego treats grid interconnection privilege itself as the asset. [US Energy Weekly — JwCWz91cMQc @ 00:02:41]",
       "key_metrics": [
         {
           "label": "Powered vs Unpowered Land Price Gap",
@@ -442,7 +453,7 @@
           "value": "About 4x to 5x",
           "confidence": "attributed_practitioner_claim",
           "context": "datacenterHawk's reported price difference between unpowered land and powered land in current data center deals.",
-          "source": "datacenterHawk ([dTHn2ejpXvM @ 00:18:51])"
+          "source": "[datacenterHawk — dTHn2ejpXvM @ 00:18:51]"
         },
         {
           "label": "AI Data Center Acreage Rule",
@@ -450,7 +461,7 @@
           "value": "1MW per acre, 100-acre minimum",
           "confidence": "attributed_practitioner_claim",
           "context": "Franklin Andrew Cruz's qualification floor: below 100 acres, AI data center buyers will not look at the site.",
-          "source": "Franklin Andrew Cruz ([YrpzmGX0-YM @ 00:00:47])"
+          "source": "[Franklin Andrew Cruz — YrpzmGX0-YM @ 00:00:47]"
         },
         {
           "label": "Power and Fiber Run-Out Cost",
@@ -458,7 +469,7 @@
           "value": "$20M per mile (power), $2M per mile (fiber)",
           "confidence": "attributed_practitioner_claim",
           "context": "Mike Embry's cost to extend power once you pull off an existing line, and to extend fiber to a site.",
-          "source": "Advanta IRA ([3rM3iGzRRUA @ 00:08:27])"
+          "source": "[Advanta IRA — 3rM3iGzRRUA @ 00:08:27]"
         },
         {
           "label": "Permian Data Center Ground Lease",
@@ -466,7 +477,7 @@
           "value": "About $4,000 per acre plus 5% of net power margin",
           "confidence": "attributed_practitioner_claim",
           "context": "LandBridge's first data center lease, long term, with a 5% override on net power-generation margin layered on top.",
-          "source": "Cool Vector ([rab11GilV3g @ 00:08:20])"
+          "source": "[Cool Vector — rab11GilV3g @ 00:08:20]"
         }
       ],
       "sections": [
@@ -1085,7 +1096,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "8893b0d1d14febbb"
+      "revision": "b4c7b8740bda09fc"
     },
     {
       "id": "Q2",
@@ -1099,7 +1110,7 @@
       "subtitle": "City-sized campus loads, the rural shift, hyperscale fundamentals and design types, PUE overhead, long-lead gear and ground prep, modular manufacturing, occupancy economics, financing, team building, and project delays and cancellations",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one thesis: power, not chips or buildings, is the scarce input. AI racks have jumped from about 10 kW to 120-140 kW, single campuses draw 1-2 GW, and buildings that go up in 18 months to 3 years wait 4-5 years for grid connection while large transformers sit at 3-4 year lead times. The street mechanics follow: buy grid-connected or behind-the-meter sites, order long-lead electrical gear immediately, price capacity per megawatt at $100-150/kW/month, budget $7-12M/MW for the build before roughly $25M/MW of AI fit-out, and lock take-or-pay leases of 10-15 years. Disagreements are sharp: queue sizes in Texas range from 232 GW to over 400 GW, turbine waits from 2-3 years to more than 5, and Economy Media reports over half of projects canceled or delayed while Hyper sees years, if not decades, of pent-up demand.",
+      "executive_summary": "Practitioners converge on one thesis: power, not chips or buildings, is the scarce input. AI racks have jumped from about 10 kW to 120-140 kW, single campuses draw 1-2 GW, and buildings that go up in 18 months to 3 years wait 4-5 years for grid connection while large transformers sit at 3-4 year lead times. The street mechanics follow: buy grid-connected or behind-the-meter sites, order long-lead electrical gear immediately, price capacity per megawatt at $100-150/kW/month, budget $7-12M/MW for the build before roughly $25M/MW of AI fit-out, and lock take-or-pay leases of 10-15 years. Disagreements are sharp: queue sizes in Texas range from 232 GW to over 400 GW, turbine waits from 2-3 years to more than 5, and Economy Media reports over half of projects canceled or delayed while Hyper sees years, if not decades, of pent-up demand. [Break Even — gMNnJebMwzw @ 00:06:05]",
       "key_metrics": [
         {
           "label": "AI rack power density",
@@ -1107,7 +1118,7 @@
           "value": "120-140 kW per AI rack versus about 10 kW a decade ago (more than 10x)",
           "confidence": "attributed_practitioner_claim",
           "context": "Rack-level draw jump that forces every link from power plant to rack to be resized for day-one AI load.",
-          "source": "The Power Engineer ([BWtk0CSPH6g @ 00:00:18])"
+          "source": "[The Power Engineer — BWtk0CSPH6g @ 00:00:18]"
         },
         {
           "label": "Data center build cost per megawatt",
@@ -1115,7 +1126,7 @@
           "value": "$7-12M per MW; 10 MW over $100M; 100+ MW campus over $1B",
           "confidence": "attributed_practitioner_claim",
           "context": "Baseline construction cost before 15-20% engineering fees and a 15-25% contingency line.",
-          "source": "Your Finance Uncle ([BXuRdYxfF2k @ 00:03:08])"
+          "source": "[Your Finance Uncle — BXuRdYxfF2k @ 00:03:08]"
         },
         {
           "label": "Break-even utilization",
@@ -1123,7 +1134,7 @@
           "value": "60-65% utilization at about $150/kW/month plus 15% ancillary revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "Occupancy floor below which an owner-operator stops covering costs on a roughly $200M build.",
-          "source": "Your Finance Uncle ([BXuRdYxfF2k @ 00:09:33])"
+          "source": "[Your Finance Uncle — BXuRdYxfF2k @ 00:09:33]"
         },
         {
           "label": "Annual cost of a 30 MW PUE gap",
@@ -1131,7 +1142,7 @@
           "value": "About $26M per year at $0.10/kWh (PUE 1.5 versus PUE 1.2 on 100 MW of IT)",
           "confidence": "attributed_practitioner_claim",
           "context": "Same 100 MW IT load drawing 150 MW at one site and 120 MW at another; electricity is about half of opex.",
-          "source": "BESS Engineer ([MnGAkKrZF_I @ 00:01:01])"
+          "source": "[BESS Engineer — MnGAkKrZF_I @ 00:01:01]"
         }
       ],
       "sections": [
@@ -1750,7 +1761,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "d6016767a1cb0e8f"
+      "revision": "6d41fc82f358fc57"
     },
     {
       "id": "Q3",
@@ -1764,7 +1775,7 @@
       "subtitle": "PJM CIFP Stage 4 rules, ERCOT large load working group and Batch Zero workshops, the 3,800 MW ride-through event, NERC compliance for large loads, who pays when data centers can't connect, ratepayer bill impacts, and ERCOT–PJM leadership perspectives",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across PJM and ERCOT agree the large-load queue is mostly paper: ERCOT's queue hit 438,000 MW of load requests through 2032, its forecasters cut 218 GW of letters, contracts and third-party forecasts to 148 GW by about 2032, and Dominion's zone shows 70 GW of requests against a 24 GW peak. The street mechanics run on cash and lock-in. ERCOT Batch Zero demands site control, duplicate-request disclosure and $50,000/MW security, then freezes megawatts at a single 30-day commitment window; PJM's Expedited Interconnection Track wants more than 250 MW of UCAP and a $10,000-$20,000/MW non-refundable deposit. High-voltage breaker lead times stretched from 77 to 125 weeks. The fights center on the 3-month refinement back end, the six-year 2033 allocation 'blank check' and a six-month look-back one stakeholder called draconian.",
+      "executive_summary": "Practitioners across PJM and ERCOT agree the large-load queue is mostly paper: ERCOT's queue hit 438,000 MW of load requests through 2032, its forecasters cut 218 GW of letters, contracts and third-party forecasts to 148 GW by about 2032, and Dominion's zone shows 70 GW of requests against a 24 GW peak. The street mechanics run on cash and lock-in. ERCOT Batch Zero demands site control, duplicate-request disclosure and $50,000/MW security, then freezes megawatts at a single 30-day commitment window; PJM's Expedited Interconnection Track wants more than 250 MW of UCAP and a $10,000-$20,000/MW non-refundable deposit. High-voltage breaker lead times stretched from 77 to 125 weeks. The fights center on the 3-month refinement back end, the six-year 2033 allocation 'blank check' and a six-month look-back one stakeholder called draconian. [Profound Studies — dMPUECoTe2M @ 00:01:40]",
       "key_metrics": [
         {
           "label": "ERCOT Batch Zero Entry Security",
@@ -1772,7 +1783,7 @@
           "value": "$50,000/MW posted with TDSP submission by July 10",
           "confidence": "attributed_practitioner_claim",
           "context": "Entry kit for loads above 75 MW alongside site control, duplicate-request disclosure, and regulatory-approval and engineering documents.",
-          "source": "WhyPKD ([EvpNriZrrME @ 00:02:47])"
+          "source": "[WhyPKD — EvpNriZrrME @ 00:02:47]"
         },
         {
           "label": "PJM Expedited Interconnection Track Deposit",
@@ -1780,7 +1791,7 @@
           "value": "$10,000-$20,000/MW non-refundable; more than 250 MW UCAP; 10 projects per year",
           "confidence": "attributed_practitioner_claim",
           "context": "EIT launches mid-2026 targeting 10 months to an agreement, with no changes to site, fuel or MW after filing.",
-          "source": "Keentel Engineering ([C9tZQM-x_Ho @ 00:02:58])"
+          "source": "[Keentel Engineering — C9tZQM-x_Ho @ 00:02:58]"
         },
         {
           "label": "ERCOT Adjusted Large-Load Forecast",
@@ -1788,7 +1799,7 @@
           "value": "218 GW submitted, adjusted to 148 GW by about 2032",
           "confidence": "attributed_practitioner_claim",
           "context": "TSP letters, contracts and third-party forecasts haircut using historical energization delays, as of July 2025.",
-          "source": "Data Centers Technical Info ([S8vmSHwFrvE @ 00:04:08])"
+          "source": "[Data Centers Technical Info — S8vmSHwFrvE @ 00:04:08]"
         },
         {
           "label": "High-Voltage Breaker Lead Time",
@@ -1796,7 +1807,7 @@
           "value": "77 weeks in 2023 to 125 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Wood Mackenzie figures cited alongside generator step-up transformers exceeding 160 weeks, up from 143 in 2024.",
-          "source": "Profound Studies ([dMPUECoTe2M @ 00:01:40])"
+          "source": "[Profound Studies — dMPUECoTe2M @ 00:01:40]"
         }
       ],
       "sections": [
@@ -2415,7 +2426,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "8d3cba5d975cc87d"
+      "revision": "c41a15f11038a05f"
     },
     {
       "id": "Q4",
@@ -2429,7 +2440,7 @@
       "subtitle": "Queue mechanics and attrition, FERC 2023 cluster studies and network upgrades, TVA, SPP and CAISO IPE 5.0 process changes, deposits and withdrawal costs, post-SGIA studies, empirical queue analysis, and AI and automation in queue reform",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the interconnection queue is a request process, not a construction schedule: Stats in Motion counts 14 GW withdrawn per 1 GW connected in 2025, and Andy Knows It puts historical withdrawal at 78%. FERC Order 2023 swapped serial first-come queuing for first-ready-first-served clusters, firm deadlines, site control and impact-based cost allocation, which Keentel Engineering reduces to 'cost follows impact, not MW.' Street mechanics are cash-heavy: TVA deposits scale to $300K plus readiness money, withdrawal penalties climb to 20% after the LGIA, and ISO-NE allocations ran from $0 to $2,700/kW. Dirt to Data and GridState warn that AI campuses now face generator-style studies on the load side. Disagreement centers on automation: SPP and MISO tout 50% time savings and under-a-day costing, while PJM calls AI roughly '80% right' and not ready for prime time.",
+      "executive_summary": "Practitioners agree the interconnection queue is a request process, not a construction schedule: Stats in Motion counts 14 GW withdrawn per 1 GW connected in 2025, and Andy Knows It puts historical withdrawal at 78%. FERC Order 2023 swapped serial first-come queuing for first-ready-first-served clusters, firm deadlines, site control and impact-based cost allocation, which Keentel Engineering reduces to 'cost follows impact, not MW.' Street mechanics are cash-heavy: TVA deposits scale to $300K plus readiness money, withdrawal penalties climb to 20% after the LGIA, and ISO-NE allocations ran from $0 to $2,700/kW. Dirt to Data and GridState warn that AI campuses now face generator-style studies on the load side. Disagreement centers on automation: SPP and MISO tout 50% time savings and under-a-day costing, while PJM calls AI roughly '80% right' and not ready for prime time. [Keentel Engineering — gGBYCEdn18o @ 00:00:52]",
       "key_metrics": [
         {
           "label": "Withdrawn-to-Connected Ratio (2025)",
@@ -2437,7 +2448,7 @@
           "value": "14 GW withdrawn for every 1 GW connected",
           "confidence": "attributed_practitioner_claim",
           "context": "Stats in Motion reading of LBNL data: the queue shrank about 10% through dropouts, not completions, and the storage queue fell 16%.",
-          "source": "Stats in Motion ([Z2FdaH10ZCY @ 00:00:15])"
+          "source": "[Stats in Motion — Z2FdaH10ZCY @ 00:00:15]"
         },
         {
           "label": "ISO-NE Transitional Cluster Allocation Range",
@@ -2445,7 +2456,7 @@
           "value": "$0 to $541M per project, or $0 to $2,700/kW",
           "confidence": "attributed_practitioner_claim",
           "context": "Keentel Engineering breakdown of a 23-project, 4,826.5 MW cluster carrying $3.21B in total upgrade cost.",
-          "source": "Keentel Engineering ([TM7qt8CCWxk @ 00:05:05])"
+          "source": "[Keentel Engineering — TM7qt8CCWxk @ 00:05:05]"
         },
         {
           "label": "PJM Interconnection Cost Tail",
@@ -2453,7 +2464,7 @@
           "value": "About $50/kW median, about $400/kW at the 90th percentile",
           "confidence": "attributed_practitioner_claim",
           "context": "Sarah Johnson's hand-collected PJM dataset of about 4,000 requests and 7,000 studies, against roughly $1,500/kW to install.",
-          "source": "Environmental Defense Fund ([M62wgLYBKBw @ 00:28:33])"
+          "source": "[Environmental Defense Fund — M62wgLYBKBw @ 00:28:33]"
         },
         {
           "label": "TVA Readiness Deposit, 200 MW-Plus Tier",
@@ -2461,7 +2472,7 @@
           "value": "$925K (stated as 2x the $300K study deposit)",
           "confidence": "attributed_practitioner_claim",
           "context": "TVA LGIP effective November 1, 2024 for projects over 20 MW, alongside a $25K nonrefundable fee and 100% site control.",
-          "source": "Keentel Engineering ([gGBYCEdn18o @ 00:01:09])"
+          "source": "[Keentel Engineering — gGBYCEdn18o @ 00:01:09]"
         }
       ],
       "sections": [
@@ -3080,7 +3091,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "901b881c89c664de"
+      "revision": "1003001970831f84"
     },
     {
       "id": "Q5",
@@ -3094,7 +3105,7 @@
       "subtitle": "The three US grids and nine operators, PJM market basics, ERCOT nodal pricing, LMP, SCED and system lambda, ERCOT's energy-only market, MW vs. MWh, BESS revenue streams in markets, 5-year queue waits, and the $598M upgrade bill",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Grid-side operators converge on one brutal fact: the plug, not the panel or the chip, sets the clock. Berkeley Lab figures cited by THE PHYSICAL LAYER, The Pharos Project and Wattlore put the median 2025 build at 61 months from request to commercial operation, with only 13% of 2000-2020 requested capacity ever switching on. US Energy Weekly walks ERCOT's GIS Report, GINR tracking and a roughly 19-month on-paper study path, while Keentel, Modo Energy and US Energy Weekly break down nodal LMP, System Lambda, ORDC adders and the $5,000/MWh cap that set revenue in an energy-only market. PJM and CME Group frame the capacity-market alternative. Speakers split on queue counts, node counts, cost allocation and whether Order 2023 has sped anything up, and Wattlore's $598 million upgrade bill shows what waiting can cost.",
+      "executive_summary": "Grid-side operators converge on one brutal fact: the plug, not the panel or the chip, sets the clock. Berkeley Lab figures cited by THE PHYSICAL LAYER, The Pharos Project and Wattlore put the median 2025 build at 61 months from request to commercial operation, with only 13% of 2000-2020 requested capacity ever switching on. US Energy Weekly walks ERCOT's GIS Report, GINR tracking and a roughly 19-month on-paper study path, while Keentel, Modo Energy and US Energy Weekly break down nodal LMP, System Lambda, ORDC adders and the $5,000/MWh cap that set revenue in an energy-only market. PJM and CME Group frame the capacity-market alternative. Speakers split on queue counts, node counts, cost allocation and whether Order 2023 has sped anything up, and Wattlore's $598 million upgrade bill shows what waiting can cost. [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:55]",
       "key_metrics": [
         {
           "label": "Median request-to-operation wait for projects built in 2025",
@@ -3102,7 +3113,7 @@
           "value": "61 months (vs 36 months in 2015 and 22 months in 2008)",
           "confidence": "attributed_practitioner_claim",
           "context": "Berkeley Lab data summarized for regions with available data; the median has roughly doubled since the early 2000s.",
-          "source": "THE PHYSICAL LAYER ([v5uOMJOzPbk @ 00:04:02])"
+          "source": "[THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:02]"
         },
         {
           "label": "Share of 2000-2020 requested capacity online by end-2025",
@@ -3110,7 +3121,7 @@
           "value": "About 13% online; 75% withdrawn",
           "confidence": "attributed_practitioner_claim",
           "context": "Berkeley Lab tracking of all capacity requesting interconnection from 2000 to 2020; withdrawal rates exceed 40% even after a signed agreement.",
-          "source": "The Pharos Project ([Br7K7fGD4uk @ 00:01:29])"
+          "source": "[The Pharos Project — Br7K7fGD4uk @ 00:01:29]"
         },
         {
           "label": "ERCOT generation interconnection queue size",
@@ -3118,7 +3129,7 @@
           "value": "Nearly 2,000 projects totaling 432 GW",
           "confidence": "attributed_practitioner_claim",
           "context": "More than five times Texas's all-time peak demand, drawn from the System Planning Update in ERCOT board materials.",
-          "source": "US Energy Weekly ([DzkVggOvJGs @ 00:00:01])"
+          "source": "[US Energy Weekly — DzkVggOvJGs @ 00:00:01]"
         },
         {
           "label": "Network upgrade bill assigned to one 51 MW solar farm",
@@ -3126,7 +3137,7 @@
           "value": "$598 million total, more than $11,000 per kW",
           "confidence": "attributed_practitioner_claim",
           "context": "PJM study for a Cumberland County, New Jersey project in August 2021: $6.4 million for its own connection, about $592 million for grid upgrades.",
-          "source": "Wattlore ([CDd-hsI3tKQ @ 00:04:14])"
+          "source": "[Wattlore — CDd-hsI3tKQ @ 00:04:14]"
         }
       ],
       "sections": [
@@ -3747,7 +3758,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "729d25a437260dc0"
+      "revision": "14ca2aae0ebf64f9"
     },
     {
       "id": "Q6",
@@ -3761,7 +3772,7 @@
       "subtitle": "Utility hosting capacity and availability heat maps (LUMA, National Grid, ESB), PowerFactory hosting capacity analysis, CAISO POI heatmap, optimal BESS location and sizing, GIS transmission siting, site due-diligence monitoring, and FERC Order 2222 DER aggregation",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree that hosting capacity is the load or DER a node, feeder or substation can absorb without reinforcement, and that published values are screening ceilings rather than connection rights. ESB Networks ties the hunt to lead time, since substations and transformers are the slowest connection component to build. The mechanics are concrete. LUMA flags feeders above 15% DG penetration for supplementary studies. National Grid's Foxboro 2 demo showed 6.65 MW available against an 8 MVA rating at 75% loading. ESB requires an LV substation within 300 meters. CAISO's POI heat map refreshes 30 days after each cluster study. PowerFactory runs expose the binding constraint, either line loading or connection-point voltage. The disagreements center on granularity and freshness. IREC says feeder-level results paint whole feeders red, ComEd updates quarterly and LUMA updates monthly. KorrAI prices a one-month delay on a 60 MW facility at up to $14 million.",
+      "executive_summary": "Practitioners agree that hosting capacity is the load or DER a node, feeder or substation can absorb without reinforcement, and that published values are screening ceilings rather than connection rights. ESB Networks ties the hunt to lead time, since substations and transformers are the slowest connection component to build. The mechanics are concrete. LUMA flags feeders above 15% DG penetration for supplementary studies. National Grid's Foxboro 2 demo showed 6.65 MW available against an 8 MVA rating at 75% loading. ESB requires an LV substation within 300 meters. CAISO's POI heat map refreshes 30 days after each cluster study. PowerFactory runs expose the binding constraint, either line loading or connection-point voltage. The disagreements center on granularity and freshness. IREC says feeder-level results paint whole feeders red, ComEd updates quarterly and LUMA updates monthly. KorrAI prices a one-month delay on a 60 MW facility at up to $14 million. [Atlas Public Policy — eIAGiv0LD8Y @ 00:08:25]",
       "key_metrics": [
         {
           "label": "National Grid Foxboro 2 Feeder Available Hosting Capacity",
@@ -3769,7 +3780,7 @@
           "value": "6.65 MW available, 350 kW connected, 8 MVA bank at 75% loaded",
           "confidence": "attributed_practitioner_claim",
           "context": "Dan Rogers clicked a feeder in the live Massachusetts portal demo. No ASO was pending and the feeder already had high side protection, so 3V0 was not needed.",
-          "source": "National Grid Distributed Generation ([KxAPuQUu_II @ 00:10:39])"
+          "source": "[National Grid Distributed Generation — KxAPuQUu_II @ 00:10:39]"
         },
         {
           "label": "Cost of One-Month Delay on a 60 MW Data Center",
@@ -3777,7 +3788,7 @@
           "value": "Up to $14 million",
           "confidence": "attributed_practitioner_claim",
           "context": "KorrAI's figure for schedule slippage when ground problems missed in Phase I and II surface mid-construction.",
-          "source": "KorrAI ([MvUw50RZNRQ @ 00:00:36])"
+          "source": "[KorrAI — MvUw50RZNRQ @ 00:00:36]"
         },
         {
           "label": "ESB Networks LV Connection Distance Rule",
@@ -3785,7 +3796,7 @@
           "value": "Substation within 300 meters or less",
           "confidence": "attributed_practitioner_claim",
           "context": "For a low-voltage connection, the nearest LV substation must typically be within 300 m. Otherwise a new substation must be provided nearer the site.",
-          "source": "ESB Networks ([fqIsW9Rhp48 @ 00:02:47])"
+          "source": "[ESB Networks — fqIsW9Rhp48 @ 00:02:47]"
         },
         {
           "label": "CAISO POI Heat Map Refresh Cadence",
@@ -3793,7 +3804,7 @@
           "value": "Every 30 calendar days after a cluster study, about three times a year",
           "confidence": "attributed_practitioner_claim",
           "context": "The Order 2023 points-of-interconnection heat map shows available capacity on the ISO transmission system by location.",
-          "source": "California ISO ([YAtPW03BCrY @ 00:00:19])"
+          "source": "[California ISO — YAtPW03BCrY @ 00:00:19]"
         }
       ],
       "sections": [
@@ -4412,7 +4423,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "59e2feb924ac2427"
+      "revision": "a9ef35adb2185a92"
     },
     {
       "id": "Q7",
@@ -4426,7 +4437,7 @@
       "subtitle": "How substations work, 138 kV walkthroughs and 60-minute design, radial, tapped and LILO layouts, 30-60-90-IFC design milestones, fast-track substation builds, transformer lead times, solid-state transformers and MVDC, transmission line parameters, and the grid-to-rack power path",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the large power transformer is the gating item for AI data center power. DOE-cited lead times run 3 to 4 years, Ryne Ogren quotes 2 to 3 years, and APG's Dan Girard quotes 122 weeks. The consensus mechanics are owned substations, interconnected or 2N redundant paths instead of radial single-source feeds, and early utility engagement. In the field, Keentel Engineering gates design at 30-60-90-IFC and puts the risk window between 30% and 60%. Keentel also warns that ERCOT SB6 loads above 75 MW must deliver PSCAD models, ride-through curves and harmonic data. APG compresses schedules with prebuilt control houses, reserved queue spots, roughly 40-week breakers and 345 kV designs built on 230 kV products. The practitioners split on three points: Ogren says substation proximity \"has never affected us,\" Critical Systems warns that premature orders create costly problems, and TechTrainerNJ trades dual-utility feeds for diesel backup.",
+      "executive_summary": "Practitioners agree the large power transformer is the gating item for AI data center power. DOE-cited lead times run 3 to 4 years, Ryne Ogren quotes 2 to 3 years, and APG's Dan Girard quotes 122 weeks. The consensus mechanics are owned substations, interconnected or 2N redundant paths instead of radial single-source feeds, and early utility engagement. In the field, Keentel Engineering gates design at 30-60-90-IFC and puts the risk window between 30% and 60%. Keentel also warns that ERCOT SB6 loads above 75 MW must deliver PSCAD models, ride-through curves and harmonic data. APG compresses schedules with prebuilt control houses, reserved queue spots, roughly 40-week breakers and 345 kV designs built on 230 kV products. The practitioners split on three points: Ogren says substation proximity \"has never affected us,\" Critical Systems warns that premature orders create costly problems, and TechTrainerNJ trades dual-utility feeds for diesel backup. [Critical Systems Explained — uEz7S-WjHG0 @ 00:08:58]",
       "key_metrics": [
         {
           "label": "Large Transformer Lead Time (EPC Quote)",
@@ -4434,7 +4445,7 @@
           "value": "122 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "APG CEO Dan Girard's current transformer lead time, given after first misspeaking it as 60 months",
-          "source": "REsource Labs ([lFIWqD0EAkM @ 00:09:23])"
+          "source": "[REsource Labs — lFIWqD0EAkM @ 00:09:23]"
         },
         {
           "label": "Fast-Track Substation Build",
@@ -4442,7 +4453,7 @@
           "value": "Under 6 months vs. 1.5 to 2 years",
           "confidence": "attributed_practitioner_claim",
           "context": "APG's Kansas substation build compared with what a large firm would take",
-          "source": "REsource Labs ([lFIWqD0EAkM @ 00:03:28])"
+          "source": "[REsource Labs — lFIWqD0EAkM @ 00:03:28]"
         },
         {
           "label": "ERCOT SB6 Large-Load Threshold",
@@ -4450,7 +4461,7 @@
           "value": "Above 75 MW",
           "confidence": "attributed_practitioner_claim",
           "context": "Loads above 75 MW must deliver PSCAD and positive-sequence models, ride-through curves, harmonic data and fault contributions",
-          "source": "Keentel Engineering ([u_aIABsRd0A @ 00:02:11])"
+          "source": "[Keentel Engineering — u_aIABsRd0A @ 00:02:11]"
         },
         {
           "label": "Weak-Grid Short-Circuit Ratio After Line Trip",
@@ -4458,7 +4469,7 @@
           "value": "About 3.9; controllers unstable below 3",
           "confidence": "attributed_practitioner_claim",
           "context": "A 1,000 MW campus on a 345 kV bus loses strength after one line trip, close to the controller instability floor",
-          "source": "Keentel Engineering ([u_aIABsRd0A @ 00:03:52])"
+          "source": "[Keentel Engineering — u_aIABsRd0A @ 00:03:52]"
         }
       ],
       "sections": [
@@ -5061,7 +5072,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "efab7919b64a13dd"
+      "revision": "1de2f5d09d9ed87c"
     },
     {
       "id": "Q8",
@@ -5075,7 +5086,7 @@
       "subtitle": "BTM vs. front-of-meter, natural gas generation bridging to nuclear, VoltaGrid off-grid plants, gigawatt-scale BTM design, on-site energy center and BESS yard construction, BTM storage economics, gas marketing for BTM, and islanded vs. grid-connected tradeoffs",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners include turbine OEMs, recip packagers, gas marketers and builders. They agree that the grid clock now sets data-center timelines, not compute. Buildings rise in 12 to 24 months while wires take 3 to 7 years or more, so operators build their own gas plant. The street mechanics are consistent. Never size to the load. Overbuild for reliability with many smaller units plus redundancy, and put batteries between the generators to absorb AI load swings. Collicutt's math shows 115 units of 2.5 megawatts delivering three nines on a 250 megawatt islanded campus, with first power at 13 months. VoltaGrid permitted 200 megawatts in 21 days in a severe nonattainment zone. The disagreement is about whether on-site plants are a bridge that gets dismantled when the grid arrives, as happened in Tennessee, or a permanent strategic asset, as INNIO argues.",
+      "executive_summary": "The practitioners include turbine OEMs, recip packagers, gas marketers and builders. They agree that the grid clock now sets data-center timelines, not compute. Buildings rise in 12 to 24 months while wires take 3 to 7 years or more, so operators build their own gas plant. The street mechanics are consistent. Never size to the load. Overbuild for reliability with many smaller units plus redundancy, and put batteries between the generators to absorb AI load swings. Collicutt's math shows 115 units of 2.5 megawatts delivering three nines on a 250 megawatt islanded campus, with first power at 13 months. VoltaGrid permitted 200 megawatts in 21 days in a severe nonattainment zone. The disagreement is about whether on-site plants are a bridge that gets dismantled when the grid arrives, as happened in Tennessee, or a permanent strategic asset, as INNIO argues. [Behind the Ordinary — s-MjCamBeVI @ 00:07:25]",
       "key_metrics": [
         {
           "label": "Recip fleet for three nines on 250 MW islanded",
@@ -5083,7 +5094,7 @@
           "value": "115 units of 2.5 MW (290 MW installed for 250 MW firm)",
           "confidence": "attributed_practitioner_claim",
           "context": "Binomial system-reliability model: 100 base units give zero statistical reliability, and adding 15 spares reaches 99.9 percent, about 40 MW of overbuild versus nearly 100 MW for turbines",
-          "source": "Collicutt Energy Services ([CVfxSDNW3G4 @ 00:26:50])"
+          "source": "[Collicutt Energy Services — CVfxSDNW3G4 @ 00:26:50]"
         },
         {
           "label": "Air permit speed in severe nonattainment",
@@ -5091,7 +5102,7 @@
           "value": "200 MW approved in 21 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Texas site permitted on the back of selective catalytic reduction cutting NOx 98 percent, SO2 up to 95 percent and CO over 95 percent",
-          "source": "VoltaGrid ([rQu_8zcOaZU @ 00:02:16])"
+          "source": "[VoltaGrid — rQu_8zcOaZU @ 00:02:16]"
         },
         {
           "label": "Modular recip time to first power",
@@ -5099,7 +5110,7 @@
           "value": "13 months from PO to first power; 16 months to full 50 MW block",
           "confidence": "attributed_practitioner_claim",
           "context": "Equipment is ordered while the building is built, and unit installs and commissioning run in parallel",
-          "source": "Collicutt Energy Services ([CVfxSDNW3G4 @ 00:53:19])"
+          "source": "[Collicutt Energy Services — CVfxSDNW3G4 @ 00:53:19]"
         },
         {
           "label": "BESS sizing starting heuristic",
@@ -5107,7 +5118,7 @@
           "value": "About 30 percent of designed gas capacity at two-hour duration",
           "confidence": "attributed_practitioner_claim",
           "context": "Design rule passed along for buffering AI loads that drop 20 to 30 MW off 150 MW in seconds",
-          "source": "Uintah County Economic Development (Official) ([169FuRa1T-0 @ 00:18:34])"
+          "source": "Uintah County Economic Development (Official) ([Practitioner — 169FuRa1T-0 @ 00:18:34])"
         }
       ],
       "sections": [
@@ -5788,7 +5799,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "9bbd728ada7430e0"
+      "revision": "9c249fe5eef5124a"
     },
     {
       "id": "Q9",
@@ -5802,7 +5813,7 @@
       "subtitle": "Cells, BMS, PCS, EMS and MV skids, AC block architecture, container configurations, applied BESS design case study, manufacturer lifecycle view, and operational grid-scale projects worldwide",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners describe a BESS as a layered power plant, not a box of batteries. The stack runs cells, modules, BMS-managed racks, a bidirectional PCS, an EMS, and thermal and fire systems, and every speaker says application fit matters more than hardware brand. LFP dominates utility-scale builds with over 80% share. A Toshiba-LTO integrator pushes 3 MW from a 430 kWh 20-ft box to buffer data-center GPU swings of 40 to 50 MW on a 100 MW site. The street mechanics center on three things: the AC block of four 5 MWh containers per PCS-transformer skid, C-rate rules of 0.5C air-cooled and 1C liquid-cooled, and MV skid budgets where the PCS takes 40 to 50%. Disagreements split power-priced LTO at $600/kW against energy-priced LFP at roughly $270/kWh, and turnkey against split-vendor procurement. Failure data traces 65% of incidents to integration, assembly and construction, not to cells.",
+      "executive_summary": "Practitioners describe a BESS as a layered power plant, not a box of batteries. The stack runs cells, modules, BMS-managed racks, a bidirectional PCS, an EMS, and thermal and fire systems, and every speaker says application fit matters more than hardware brand. LFP dominates utility-scale builds with over 80% share. A Toshiba-LTO integrator pushes 3 MW from a 430 kWh 20-ft box to buffer data-center GPU swings of 40 to 50 MW on a 100 MW site. The street mechanics center on three things: the AC block of four 5 MWh containers per PCS-transformer skid, C-rate rules of 0.5C air-cooled and 1C liquid-cooled, and MV skid budgets where the PCS takes 40 to 50%. Disagreements split power-priced LTO at $600/kW against energy-priced LFP at roughly $270/kWh, and turnkey against split-vendor procurement. Failure data traces 65% of incidents to integration, assembly and construction, not to cells. [Learn Solar & BESS — Wc1MU3K4OEc @ 00:04:13]",
       "key_metrics": [
         {
           "label": "Data-center GPU load swing on a 100 MW site",
@@ -5810,7 +5821,7 @@
           "value": "40 to 50 MW (60 to 70% variable rack-level load)",
           "confidence": "attributed_practitioner_claim",
           "context": "Variable GPU compute share at the rack level drives swings the grid cannot support without a battery buffer; a gigawatt campus could shed 500 to 600 MW in milliseconds to seconds.",
-          "source": "Energy Institute, University of Texas at Austin ([HhLc8bnBSIo @ 00:09:21])"
+          "source": "[Energy Institute, University of Texas at Austin — HhLc8bnBSIo @ 00:09:21]"
         },
         {
           "label": "PCS share of medium-voltage skid cost",
@@ -5818,7 +5829,7 @@
           "value": "40 to 50%",
           "confidence": "attributed_practitioner_claim",
           "context": "Cost split of a factory-built MV skid: PCS 40-50%, transformer 20-30%, switchgear 10-15%, structure 10-20%.",
-          "source": "BESS Engineer ([H7C34V05QQw @ 00:02:27])"
+          "source": "[BESS Engineer — H7C34V05QQw @ 00:02:27]"
         },
         {
           "label": "BESS failures rooted in integration, assembly and construction",
@@ -5826,7 +5837,7 @@
           "value": "Approximately 65% of classified faults; cells only 11%",
           "confidence": "attributed_practitioner_claim",
           "context": "Classification of incidents from the EPRI failure database shows balance of system and controls dominate failed elements.",
-          "source": "Power System Operation Slides ([Xys0DmLCtVk @ 00:02:08])"
+          "source": "[Power System Operation Slides — Xys0DmLCtVk @ 00:02:08]"
         },
         {
           "label": "LFP share of new utility-scale projects",
@@ -5834,7 +5845,7 @@
           "value": "Over 80%",
           "confidence": "attributed_practitioner_claim",
           "context": "Stationary grid sites have space, so engineers trade density for the safer, bulkier LFP chemistry over NMC.",
-          "source": "Learn Solar & BESS ([Wc1MU3K4OEc @ 00:04:13])"
+          "source": "[Learn Solar & BESS — Wc1MU3K4OEc @ 00:04:13]"
         }
       ],
       "sections": [
@@ -6455,7 +6466,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "a6ae36222e7fa7bf"
+      "revision": "a3d84c16642b53cf"
     },
     {
       "id": "Q10",
@@ -6469,7 +6480,7 @@
       "subtitle": "Sizing for payback and microgrids, chemistry and revenue stacking, grid-scale battery economics, the six stages from site to COD, landman and lease considerations, UK land values per acre, 2 GW operating lessons, scaling a BESS business, logistics, and Poland and EU capital flows",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Storage operators across the UK, ERCOT, Australia and Poland agree that grid distance decides the deal. Harmony Energy only chases sites within about 1 km of the connection point, and UK landowner advisers call anything beyond 5 km dead. The revenue stack is arbitrage, ancillary services and capacity. In the UK, frequency response carries 50 to 60 percent of revenue, and location sets the price spread everywhere. The street numbers are concrete: £10,000 to £40,000 per acre per year in UK battery rent, densities up to 100 MWh per acre, and ERCOT interconnection of around 3 years against up to 7 in CAISO. EMS fees can eat 20 to 30 percent of arbitrage revenue. Operators split on merchant versus contracted revenue, crowded metro nodes versus overlooked ones, and outright land purchase versus leasing. They also disagree on how hard to cycle an asset before degradation erases trading gains.",
+      "executive_summary": "Storage operators across the UK, ERCOT, Australia and Poland agree that grid distance decides the deal. Harmony Energy only chases sites within about 1 km of the connection point, and UK landowner advisers call anything beyond 5 km dead. The revenue stack is arbitrage, ancillary services and capacity. In the UK, frequency response carries 50 to 60 percent of revenue, and location sets the price spread everywhere. The street numbers are concrete: £10,000 to £40,000 per acre per year in UK battery rent, densities up to 100 MWh per acre, and ERCOT interconnection of around 3 years against up to 7 in CAISO. EMS fees can eat 20 to 30 percent of arbitrage revenue. Operators split on merchant versus contracted revenue, crowded metro nodes versus overlooked ones, and outright land purchase versus leasing. They also disagree on how hard to cycle an asset before degradation erases trading gains. [Solar Grid Check — 9mZg--94z1I @ 00:03:12]",
       "key_metrics": [
         {
           "label": "UK Battery Land Rent Per Acre",
@@ -6477,7 +6488,7 @@
           "value": "£10,000 to £40,000 per acre per year, versus £850 to £1,200 per acre for solar",
           "confidence": "attributed_practitioner_claim",
           "context": "UK landowner lease rates for battery storage sites, typically set at 2 to 5 percent of gross site revenue",
-          "source": "Solar Grid Check ([9mZg--94z1I @ 00:00:00])"
+          "source": "[Solar Grid Check — 9mZg--94z1I @ 00:00:00]"
         },
         {
           "label": "Harmony Energy Siting Radius",
@@ -6485,7 +6496,7 @@
           "value": "Within about 1 km of the point of connection, with cabling costs of up to £10m per km",
           "confidence": "attributed_practitioner_claim",
           "context": "Harmony's development director says the rule is why every project Harmony consented was built",
-          "source": "Regen ([Zmu3gs7y51A @ 00:34:31])"
+          "source": "[Regen — Zmu3gs7y51A @ 00:34:31]"
         },
         {
           "label": "Maximum Energy Density Per Acre",
@@ -6493,7 +6504,7 @@
           "value": "Up to 100 MWh per acre, with 50 MWh per acre called the lower side",
           "confidence": "attributed_practitioner_claim",
           "context": "Acacia Energy's 850 MW / roughly 1.7 GWh project near Sydney uses about 32 acres",
-          "source": "The Land Department Podcast ([bWbMkkvRPWI @ 00:08:20])"
+          "source": "[The Land Department Podcast — bWbMkkvRPWI @ 00:08:20]"
         },
         {
           "label": "EMS Fee Drag On Arbitrage",
@@ -6501,7 +6512,7 @@
           "value": "20 to 30 percent of arbitrage revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "Hidden contract cost flagged alongside SCADA that can cost as much as the battery container",
-          "source": "Jerzy Kuzminski ([fDBjJyTGWDQ @ 00:22:19])"
+          "source": "[Jerzy Kuzminski — fDBjJyTGWDQ @ 00:22:19]"
         }
       ],
       "sections": [
@@ -7120,7 +7131,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "267133ce59c007da"
+      "revision": "6ef77fdab872cae0"
     },
     {
       "id": "Q11",
@@ -7134,7 +7145,7 @@
       "subtitle": "Co-locating batteries with data centers, grid-forming BESS for AI load swings, harmonics and stability, unlocking grid capacity, microgrid-enabled storage, UL fire testing, design-build fire protection, civil design, SCADA integration lessons, simulation of integration risk, and grid vulnerabilities",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across utility, fire-code, EPC and simulation work converge on one read: AI training loads that jump 30-60% in milliseconds and mass-trip on voltage dips make a grid-forming BESS the price of interconnection, not an add-on. ABB sizes genset-delay systems at 1-2 h and targets breaker-limited islanding under half a second behind a 20 ms battery pickup. Lyten reports its mobile system flattening up to 99.5% of load-step volatility in controlled tests. Keentel insists compliance lives in TDD at the PCC, with validated models before the purchase order and EMT studies on weak grids. On safety, UL's 9540A 6th edition forces fully populated installation-level burns, while Orange County fire officials refuse approval to unlisted systems. The splits: software smoothing versus hardware, supplementing versus replacing diesel, and 'let it burn' fire marshals versus active suppression.",
+      "executive_summary": "Practitioners across utility, fire-code, EPC and simulation work converge on one read: AI training loads that jump 30-60% in milliseconds and mass-trip on voltage dips make a grid-forming BESS the price of interconnection, not an add-on. ABB sizes genset-delay systems at 1-2 h and targets breaker-limited islanding under half a second behind a 20 ms battery pickup. Lyten reports its mobile system flattening up to 99.5% of load-step volatility in controlled tests. Keentel insists compliance lives in TDD at the PCC, with validated models before the purchase order and EMT studies on weak grids. On safety, UL's 9540A 6th edition forces fully populated installation-level burns, while Orange County fire officials refuse approval to unlisted systems. The splits: software smoothing versus hardware, supplementing versus replacing diesel, and 'let it burn' fire marshals versus active suppression. [Keentel Engineering — BTkszCEW7nY @ 00:02:17]",
       "key_metrics": [
         {
           "label": "BESS Islanding Pickup Time",
@@ -7142,7 +7153,7 @@
           "value": "20 ms at full load; system target under 0.5 s including upstream breaker opening",
           "confidence": "attributed_practitioner_claim",
           "context": "ABB's BESS has no bypass and picks up full load in 20 ms, so the upstream breaker opening time sets the real islanding limit.",
-          "source": "Digital Infrastructure Network ([U2apRbTTZuE @ 00:08:45])"
+          "source": "[Digital Infrastructure Network — U2apRbTTZuE @ 00:08:45]"
         },
         {
           "label": "Load-Step Volatility Flattened",
@@ -7150,7 +7161,7 @@
           "value": "Up to 99.5% of load-step volatility; grid-side variation cut up to 94.5%",
           "confidence": "attributed_practitioner_claim",
           "context": "Lyten's VMS controlled test results. It was actively charging or discharging 98% of the time and held voltage within +/-0.4%.",
-          "source": "Volta Foundation ([7h6DABJ_xgs @ 00:18:08])"
+          "source": "[Volta Foundation — 7h6DABJ_xgs @ 00:18:08]"
         },
         {
           "label": "Large-Scale Fire Test Trigger",
@@ -7158,7 +7169,7 @@
           "value": "Baseline 50 kWh at 3 ft; 100 kWh at 2 ft triggers the NFPA 855 Chapter 9 test",
           "confidence": "attributed_practitioner_claim",
           "context": "UL's threshold for when installation-level fire testing kicks in. About one day of testing takes about two weeks of preparation.",
-          "source": "UL Solutions ([TtbHyJ6xzNg @ 00:15:29])"
+          "source": "[UL Solutions — TtbHyJ6xzNg @ 00:15:29]"
         },
         {
           "label": "Exhaust Reingestion Runaway Loop",
@@ -7166,7 +7177,7 @@
           "value": "45C intake to 55C exhaust; at 50% reingestion, 50C intake and 60C exhaust",
           "confidence": "attributed_practitioner_claim",
           "context": "Rand Simulation's CFD loop for dense container yards, running from derate to thermal runaway and fire. The intake threshold is 54C.",
-          "source": "Rand Simulation ([LBt7MoTnFFQ @ 00:21:35])"
+          "source": "[Rand Simulation — LBt7MoTnFFQ @ 00:21:35]"
         }
       ],
       "sections": [
@@ -7791,7 +7802,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "b0fbfb952853ffcc"
+      "revision": "4857da036106b107"
     },
     {
       "id": "Q12",
@@ -7805,7 +7816,7 @@
       "subtitle": "Water use, Indigenous land and 'data colonialism', utility land-taking for power lines, Florida's Project Tango, secrecy and local resistance, county preparedness, and decentralized, edge and tiny data centers as alternatives to hyperscale",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Opposition to hyperscale AI campuses is now organized and winning votes. Polls show 65% to 70% of residents against local sites. Palm Beach County killed Project Tango’s expansion 5-1, Tulsa and the Seminole Nation passed moratoria, and 40 of 41 Ohio county ballot initiatives ban sites above 25 MW. Organizers attack water use, 97 dB noise, 16-degree heat islands, doubled power bills, construction jobs that shrink from 1,500 to three permanent roles, and land deals locked behind NDAs. The decentralized camp answers with smaller footprints: Span’s 16-GPU node at a claimed $3M per MW in six months, 20 MW sites paired with district heating to jump power queues, and 10 kW air-cooled racks that fit brownfield halls. Speakers split on whether closed-loop cooling exists at all, and on whether distributed loads strengthen or strain distribution grids.",
+      "executive_summary": "Opposition to hyperscale AI campuses is now organized and winning votes. Polls show 65% to 70% of residents against local sites. Palm Beach County killed Project Tango’s expansion 5-1, Tulsa and the Seminole Nation passed moratoria, and 40 of 41 Ohio county ballot initiatives ban sites above 25 MW. Organizers attack water use, 97 dB noise, 16-degree heat islands, doubled power bills, construction jobs that shrink from 1,500 to three permanent roles, and land deals locked behind NDAs. The decentralized camp answers with smaller footprints: Span’s 16-GPU node at a claimed $3M per MW in six months, 20 MW sites paired with district heating to jump power queues, and 10 kW air-cooled racks that fit brownfield halls. Speakers split on whether closed-loop cooling exists at all, and on whether distributed loads strengthen or strain distribution grids. [Democracy Now! — Ac0-fBK0LVQ @ 00:04:14]",
       "key_metrics": [
         {
           "label": "Proposed hyperscale sites on native lands",
@@ -7813,7 +7824,7 @@
           "value": "103 to 160 proposed hyperscale data centers",
           "confidence": "attributed_practitioner_claim",
           "context": "Crystal Two Bulls counts these sites using a crowdsourced map built from organizer networks; Tulsa passed a 9-month moratorium and the Seminole Nation passed one unanimously.",
-          "source": "Democracy Now! ([Ac0-fBK0LVQ @ 00:04:14])"
+          "source": "Democracy Now! ([Practitioner — Ac0-fBK0LVQ @ 00:04:14])"
         },
         {
           "label": "Distributed node build cost versus 100 MW campus",
@@ -7821,7 +7832,7 @@
           "value": "$3M/MW and 6 months vs. $15M/MW and 3-5 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Span’s Xfra 16-GPU home node, compared on cost per MW and build time against a 100 MW site.",
-          "source": "Latitude Media ([D7D1CPOoub4 @ 00:20:50])"
+          "source": "[Latitude Media — D7D1CPOoub4 @ 00:20:50]"
         },
         {
           "label": "Local opposition and top grievances",
@@ -7829,7 +7840,7 @@
           "value": "65% opposed; electricity 72%, water 64%, noise 41%",
           "confidence": "attributed_practitioner_claim",
           "context": "A Quinnipiac poll cited on PBS NewsHour, alongside a separate finding that seven in 10 people oppose a local data center.",
-          "source": "PBS NewsHour ([fkB8mt1DEVw @ 00:04:45])"
+          "source": "[PBS NewsHour — fkB8mt1DEVw @ 00:04:45]"
         },
         {
           "label": "Ohio county ballot initiatives banning large sites",
@@ -7837,7 +7848,7 @@
           "value": "40 of 41 ban data centers above 25 MW",
           "confidence": "attributed_practitioner_claim",
           "context": "County-level ballot measures reviewed during an election-season discussion of distributed data centers.",
-          "source": "Latitude Media ([D7D1CPOoub4 @ 00:50:40])"
+          "source": "[Latitude Media — D7D1CPOoub4 @ 00:50:40]"
         }
       ],
       "sections": [
@@ -8456,11 +8467,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "e789d995b6858b54"
+      "revision": "e8689a59935994e8"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73693,
+  "total_word_count": 73775,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol047_ai_data_center_powered_land_and_bess_optioning_corpus.json.",
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:24Z"
 }

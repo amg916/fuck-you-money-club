@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from AWS, Vantage, ProsperOps, Kion and the FinOps Foundation converge on one sequence: hourly resource-level visibility, engineer ownership, policy-driven automation, then commitment and model-routing discipline. ProsperOps benchmarks average Effective Savings Rate at 10.5% against a 98th percentile near 40.5%, and its automation engine posts a 47% blended discount at over 98% coverage. Intellipaat pegs on-demand at two or three times committed rates. AI tokens now dominate the agenda: GenAI tops budget-overrun causes, FinOps X attendees spend 80% of their time on AI, and Vantage streams invocation logs because AWS billing lags seven to eight hours. The split comes on autonomy versus oversight and on repatriation: Nick Gioftsos champions a $200 box over a $4,000 cloud bill, while Caleb Writes Code finds a $200 subscription beats owning an H100.
+Practitioners from AWS, Vantage, ProsperOps, Kion and the FinOps Foundation converge on one sequence: hourly resource-level visibility, engineer ownership, policy-driven automation, then commitment and model-routing discipline. ProsperOps benchmarks average Effective Savings Rate at 10.5% against a 98th percentile near 40.5%, and its automation engine posts a 47% blended discount at over 98% coverage. Intellipaat pegs on-demand at two or three times committed rates. AI tokens now dominate the agenda: GenAI tops budget-overrun causes, FinOps X attendees spend 80% of their time on AI, and Vantage streams invocation logs because AWS billing lags seven to eight hours. The split comes on autonomy versus oversight and on repatriation: Nick Gioftsos champions a $200 box over a $4,000 cloud bill, while Caleb Writes Code finds a $200 subscription beats owning an H100. [ProsperOps, a Flexera company — _ScBbR2FfCA @ 00:00:23]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average Effective Savings Rate on AWS Compute | 10.5% average; 75th percentile in the low 20s; 98th percentile about 40.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ProsperOps, a Flexera company ([KW_LS_stgvc @ 00:03:35]) |
-| On-Demand Premium Over Long-Term Commitment | Two or three times more expensive | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Intellipaat ([7_L1_3-4kg8 @ 00:22:10]) |
-| Share of FinOps Time Spent on AI Spend | 80% of time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vantage ([N1u_6ENlZV4 @ 00:16:54]) |
-| Self-Hosted DGX H100 Break-Even | About $400K total cost of ownership; 28 users to break even | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Caleb Writes Code ([SmYNK0kqaDI @ 00:05:08]) |
+| Average Effective Savings Rate on AWS Compute | 10.5% average; 75th percentile in the low 20s; 98th percentile about 40.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ProsperOps, a Flexera company — KW_LS_stgvc @ 00:03:35] |
+| On-Demand Premium Over Long-Term Commitment | Two or three times more expensive | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Intellipaat — 7_L1_3-4kg8 @ 00:22:10] |
+| Share of FinOps Time Spent on AI Spend | 80% of time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vantage — N1u_6ENlZV4 @ 00:16:54] |
+| Self-Hosted DGX H100 Break-Even | About $400K total cost of ownership; 28 users to break even | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Caleb Writes Code — SmYNK0kqaDI @ 00:05:08] |
 
 ## Section 1: The Practitioner Consensus
 

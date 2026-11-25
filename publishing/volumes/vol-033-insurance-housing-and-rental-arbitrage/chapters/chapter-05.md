@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Landlord-pitching operators converge on one rule: never lead with “Airbnb.” Aurelio Licata, Jorge Contreras, 360 BNB Solutions and Rafa Loza all pitch a “corporate housing company,” answer the two landlord fears (on-time rent and property condition) with autopay two days early, written damage responsibility and frequent professional cleaning, and push for two-to-three-year leases signed under an LLC. Street math runs on a doubling target: Sean Rakidzich's rule is to charge $3,000 against $2,000 rent, Linda Kim sets nightly rates near 10% of monthly rent, and setup runs $5-15K per unit per Rafa Loza. Free-rent gaps, staggered start dates and total-cash negotiation stretch capital. Disagreements are sharp: clear regulation versus low-regulation markets, apartments versus single-family homes, self-managing versus full automation, and Quentin West abandoning arbitrage while Colin Wright insists it still works.
+Landlord-pitching operators converge on one rule: never lead with “Airbnb.” Aurelio Licata, Jorge Contreras, 360 BNB Solutions and Rafa Loza all pitch a “corporate housing company,” answer the two landlord fears (on-time rent and property condition) with autopay two days early, written damage responsibility and frequent professional cleaning, and push for two-to-three-year leases signed under an LLC. Street math runs on a doubling target: Sean Rakidzich's rule is to charge $3,000 against $2,000 rent, Linda Kim sets nightly rates near 10% of monthly rent, and setup runs $5-15K per unit per Rafa Loza. Free-rent gaps, staggered start dates and total-cash negotiation stretch capital. Disagreements are sharp: clear regulation versus low-regulation markets, apartments versus single-family homes, self-managing versus full automation, and Quentin West abandoning arbitrage while Colin Wright insists it still works. [Aurelio Licata — Q3hSpjquUTE @ 00:06:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Landlords Pitched to Doors Signed | 500+ landlords pitched, 50+ properties, $150,000+ per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Aurelio Licata ([Q3hSpjquUTE @ 00:00:00]) |
-| Rent-to-Revenue Target | Pay $2,000 rent, charge $3,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sean Rakidzich ([lGwvDjwR4uU @ 00:00:05]) |
-| Per-Unit Startup Capital | $5,000-$15,000 depending on market | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafa Loza ([894g1JF-IuM @ 00:06:40]) |
-| Rejections Before First Yes | 30+ no's before the first yes, 20+ more before the second | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joshua Baldovino ([1JRlBob3GhE @ 00:20:58]) |
+| Landlords Pitched to Doors Signed | 500+ landlords pitched, 50+ properties, $150,000+ per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Aurelio Licata — Q3hSpjquUTE @ 00:00:00] |
+| Rent-to-Revenue Target | Pay $2,000 rent, charge $3,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sean Rakidzich — lGwvDjwR4uU @ 00:00:05] |
+| Per-Unit Startup Capital | $5,000-$15,000 depending on market | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rafa Loza — 894g1JF-IuM @ 00:06:40] |
+| Rejections Before First Yes | 30+ no's before the first yes, 20+ more before the second | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joshua Baldovino — 1JRlBob3GhE @ 00:20:58] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -63,7 +63,8 @@
         "2. Have the licensed broker and trade counsel validate direct-identification or substitution requirements, export/destruction timing, claimant rights, and required privileges or notices; generally track export/destruction within five years of importation and complete drawback filing within five years of export/destruction, subject to the applicable provision.",
         "3. Build an entry-to-export or destruction evidence ledger, price unresolved documentation gaps, and submit supported claims or timely protests through the authorized professional without using a protest to bypass an expired statutory claim route.",
         "4. Reconcile Treasury receipts, offsets, claim reductions, accelerated-payment exposure, and final liquidation; invoice the agreed percentage only against realized refunds and maintain records and reserves for audit adjustments or repayment."
-      ]
+      ],
+      "practitioner_reference": "[USA Customs Clearance — khfmXSwD3DE @ 00:04:20]"
     },
     {
       "id": "hts_cross_ruling_reclassification_and_psc_recovery",
@@ -94,7 +95,8 @@
         "2. Have the broker and counsel test the proposed classification against HTSUS text, legal notes, and factually relevant CROSS rulings; verify agreement-specific origin rules rather than relying on a supplier certificate alone.",
         "3. Submit an eligible PSC generally within 300 days of entry and at least 15 days before scheduled liquidation, whichever deadline comes first, a timely § 1514 protest where appropriate, or a complete qualifying § 1520(d) claim within its one-year importation deadline; verify current ACE restrictions and do not substitute one route for another's expired deadline.",
         "4. Reconcile liquidation changes and actual Treasury payments to each entry, deduct agreed recovery costs, and separately implement supported classifications or seek a prospective binding ruling for future entries without counting projected savings as refund cash."
-      ]
+      ],
+      "practitioner_reference": "[Tariffs Lawsuit — DOHCXtY_zI0 @ 00:02:08]"
     },
     {
       "id": "b2b_class_action_contingency_recovery",
@@ -124,7 +126,8 @@
           "detection_metric": "Deficiency-notice rate (<2% target) and 100% court-approved disclosure compliance",
           "fallback": "File strictly for verified operating businesses with primary processor/vendor statements and use court-approved third-party claim-filing riders"
         }
-      ]
+      ],
+      "practitioner_reference": "[Emran Hossin — 8Em9en9nPzQ @ 00:01:15]"
     },
     {
       "id": "customs_first_sale_rule_valuation_arbitrage",
@@ -155,7 +158,8 @@
           "detection_metric": "Annual pre-audit verification of factory commercial invoices, bank wire proofs, and OECD transfer-pricing benchmark studies",
           "fallback": "Store encrypted factory invoices in a confidential customs-broker escrow vault (so the US buyer never sees the middleman's margin, while CBP auditors have full access) and back every program with a formal customs-counsel opinion letter"
         }
-      ]
+      ],
+      "practitioner_reference": "[Harry F. Long, Inc. - U.S. Customs Brokers — oOC1WI_WDJs @ 00:01:28]"
     },
     {
       "id": "section_321_de_minimis_bonded_tariff_arbitrage",
@@ -186,7 +190,8 @@
           "detection_metric": "Real-time HTS + Country-of-Origin eligibility screen in the WMS before container booking",
           "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties (16%–32% on apparel/footwear/textiles) remain 100% Section 321 exempt, and pair with CBP First-Sale Valuation for remaining SKUs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Radial — p-c3zl1yoVk @ 00:01:40]"
     },
     {
       "id": "parcel_carrier_refund_tariff_audit_contingency",
@@ -217,7 +222,8 @@
         "2. Recalculate eligible charges and delivery commitments using the applicable contract version; remove guarantee suspensions, customer-caused exceptions, duplicates already credited and claims outside their filing window.",
         "3. Submit evidence-backed claims through permitted carrier channels, track acknowledgments and appeals, and present minimum-net-charge negotiation scenarios separately from historical billing errors.",
         "4. Reconcile posted credits to invoices and customer receipts, invoice the agreed contingency only on realized recovery, and monitor negotiated pricing against the agreed baseline."
-      ]
+      ],
+      "practitioner_reference": "[Shipping Solutions — _FcXk0dsq98 @ 00:02:33]"
     },
     {
       "id": "freight_detention_audit_contingency",
@@ -247,7 +253,8 @@
           "detection_metric": "Claim approval ratio per carrier and % of audit recovery derived from billing/dim-weight errors vs. GSR",
           "fallback": "Pivot audit rules toward non-waivable dimensional-weight, duplicate-charge, LTL freight class, and contract-rate benchmarking recoveries"
         }
-      ]
+      ],
+      "practitioner_reference": "[Who Pays For It — q4JXW2PbDBk @ 00:06:47]"
     },
     {
       "id": "private_b2b_gpo_umbrella_rebate_arbitrage",
@@ -278,7 +285,8 @@
           "detection_metric": "Unsupported eligible spend and disputed savings or rebates as a percentage of billed compensation",
           "fallback": "Suspend disputed fees, reconcile documented baselines with members and suppliers, refund unearned amounts and move affected members to eligible purchasing agreements"
         }
-      ]
+      ],
+      "practitioner_reference": "[Montana World Trade Center — xWFmdLRN9Ro @ 00:38:53]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -308,7 +316,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Flexport — 1_L7fnmAAU0 @ 00:36:06]"
     },
     {
       "id": "sec_edgar_8k_vendor_trigger_arbitrage",
@@ -338,7 +347,8 @@
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Vmani International — WyZnXlLGG-o @ 00:02:43]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -369,7 +379,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[💎Kiona 職場 x 行銷筆記💎 — LggBClCtXNY @ 00:04:54]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -399,7 +410,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ask The Customs Manager — 5fk-EKpR8Zw @ 00:02:49]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -463,7 +475,7 @@
       "subtitle": "Program basics under CBP, eligibility for import-to-export businesses, refunds on duties, taxes and fees, Section 301 relief through exports, the business case for filing, and whether claims draw CBP scrutiny",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Licensed brokers, drawback specialists, and KPMG's trade group converge on one pitch: Customs refunds 99% of duties, taxes, and fees on imports later exported or destroyed, keeps 1%, and lets first-time claimants reach back five years from import. Estimates of the unclaimed pool range from a $2 billion opportunity with only $300 million claimed to 70-80% of eligible refunds left on the table. The street mechanics hinge on HTS-level substitution under TFTEA, which lets domestic or duty-free exports offset Section 301 China duties, plus waiver of prior notice and accelerated payment privileges that pay in roughly 30 days or 4-6 weeks. Specialists bill a percentage of recovery, around 10% as a starting point. Practitioners split on Section 232 and trade remedy eligibility, the filing clock, and the minimum recovery worth chasing.",
+      "executive_summary": "Licensed brokers, drawback specialists, and KPMG's trade group converge on one pitch: Customs refunds 99% of duties, taxes, and fees on imports later exported or destroyed, keeps 1%, and lets first-time claimants reach back five years from import. Estimates of the unclaimed pool range from a $2 billion opportunity with only $300 million claimed to 70-80% of eligible refunds left on the table. The street mechanics hinge on HTS-level substitution under TFTEA, which lets domestic or duty-free exports offset Section 301 China duties, plus waiver of prior notice and accelerated payment privileges that pay in roughly 30 days or 4-6 weeks. Specialists bill a percentage of recovery, around 10% as a starting point. Practitioners split on Section 232 and trade remedy eligibility, the filing clock, and the minimum recovery worth chasing. [Evana — 6bp1bi4-zH4 @ 00:03:06]",
       "key_metrics": [
         {
           "label": "Refund Ceiling on Eligible Duties, Taxes and Fees",
@@ -471,7 +483,7 @@
           "value": "99% refunded; Customs keeps 1%",
           "confidence": "attributed_practitioner_claim",
           "context": "Jay Charco of International Tariff Management reports that duties plus fees such as harbor maintenance and merchandise processing are refunded at 99%, with the government retaining 1%, a split TFTEA left unchanged.",
-          "source": "Connecticut District Export Council ([bOFLeOBOaF0 @ 00:06:41])"
+          "source": "[Connecticut District Export Council — bOFLeOBOaF0 @ 00:06:41]"
         },
         {
           "label": "Share of Eligible Drawback Left Unclaimed",
@@ -479,7 +491,7 @@
           "value": "70-80% annually; $10-12 billion unclaimed against about $33 billion processed in 2022",
           "confidence": "attributed_practitioner_claim",
           "context": "USA Customs Clearance estimates CBP processed about $33 billion in drawback in 2022 while 70 to 80% of eligible drawback went unclaimed, leaving $10 to 12 billion on the table.",
-          "source": "USA Customs Clearance ([QX8vx-rrO4A @ 00:00:52])"
+          "source": "[USA Customs Clearance — QX8vx-rrO4A @ 00:00:52]"
         },
         {
           "label": "Accelerated Payment Turnaround",
@@ -487,7 +499,7 @@
           "value": "About 30 days from filing; approval can take Customs 120 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Tony Nogueiras of Alliance Drawback Services says the accelerated payment application can take 120 days to approve, after which every client claim pays by treasury check or electronic payment within about 30 days.",
-          "source": "International Trade Council ([O5a8FOALaXk @ 00:45:22])"
+          "source": "[International Trade Council — O5a8FOALaXk @ 00:45:22]"
         },
         {
           "label": "Drawback Specialist Fee Benchmark",
@@ -495,7 +507,7 @@
           "value": "About 10% of recovery as a starting point",
           "confidence": "attributed_practitioner_claim",
           "context": "Nogueiras says the vast majority of drawback providers charge a percentage of recovery, with 10% a good starting point and lower rates as recovery climbs into the millions per year.",
-          "source": "International Trade Council ([O5a8FOALaXk @ 00:59:22])"
+          "source": "[International Trade Council — O5a8FOALaXk @ 00:59:22]"
         }
       ],
       "sections": [
@@ -1114,7 +1126,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "b2d85c2a4073de84"
+      "revision": "936ef6d2fb1e0660"
     },
     {
       "id": "Q2",
@@ -1128,7 +1140,7 @@
       "subtitle": "Direct-identification and substitution unused merchandise drawback, destroyed-merchandise documentation, DDP and packaging drawback, FTZ zone-status interplay, ISF linkage, and advanced claim-maximization practices from broker and Flexport webinars",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Brokers, attorneys and software teams agree on the core math. Drawback returns 99% of eligible duties, taxes and fees, including Section 301 and 201. Section 232, AD/CVD and over-quota duties are not recoverable. Substitution now depends on an 8-digit HTS match. 'Other' lines get pushed to 10 digits, 'other other' lines are barred, and the lesser-of rule caps every substituted claim. Execution runs through the 7553 notice, the 7551 claim, exact ACE data matching, and a privilege application filed on a chosen day to lock the 5-year look-back. Flexport reports optimal matching beating greedy logic 70 to 11 and averaging roughly 35% more on substitution. Practitioners split on notice periods, record retention, accelerated payment speed, liquidation delays and the minimum claim worth filing, which ranges from a $10-20k lookback to CEDA's $250K floor.",
+      "executive_summary": "Brokers, attorneys and software teams agree on the core math. Drawback returns 99% of eligible duties, taxes and fees, including Section 301 and 201. Section 232, AD/CVD and over-quota duties are not recoverable. Substitution now depends on an 8-digit HTS match. 'Other' lines get pushed to 10 digits, 'other other' lines are barred, and the lesser-of rule caps every substituted claim. Execution runs through the 7553 notice, the 7551 claim, exact ACE data matching, and a privilege application filed on a chosen day to lock the 5-year look-back. Flexport reports optimal matching beating greedy logic 70 to 11 and averaging roughly 35% more on substitution. Practitioners split on notice periods, record retention, accelerated payment speed, liquidation delays and the minimum claim worth filing, which ranges from a $10-20k lookback to CEDA's $250K floor. [Flexport — 1_L7fnmAAU0 @ 00:36:06]",
       "key_metrics": [
         {
           "label": "Refund Rate on Eligible Duties, Taxes and Fees",
@@ -1136,7 +1148,7 @@
           "value": "99% refunded; 1% kept by customs for administrative fees",
           "confidence": "attributed_practitioner_claim",
           "context": "Thompson Hine's Aaron Mandelbaum states the 99% refund on duties, fees and taxes. Flexport's Monica Pascarella explains that the missing 1% is retained by customs for administrative fees.",
-          "source": "Thompson Hine LLP ([WqGvMD-AOqg @ 00:05:44])"
+          "source": "[Thompson Hine LLP — WqGvMD-AOqg @ 00:05:44]"
         },
         {
           "label": "Share of Eligible Drawback Left Unclaimed",
@@ -1144,7 +1156,7 @@
           "value": "About 70% unclaimed; $3.9B filed in 2023",
           "confidence": "attributed_practitioner_claim",
           "context": "Flexport's drawback team sizes the untapped pool. TalkingLogistics' Matt Robison separately estimates $500-600M recovered annually, roughly 15-20% of the total.",
-          "source": "Flexport ([1_L7fnmAAU0 @ 00:02:37])"
+          "source": "[Flexport — 1_L7fnmAAU0 @ 00:02:37]"
         },
         {
           "label": "Optimized Substitution Matching Uplift",
@@ -1152,7 +1164,7 @@
           "value": "10-400% more recovery, about 35% average on substitution claims",
           "confidence": "attributed_practitioner_claim",
           "context": "Flexport compares its matching engine against legacy software by running the same claim data through both systems.",
-          "source": "Flexport ([A7RUPXhyx4M @ 00:20:38])"
+          "source": "[Flexport — A7RUPXhyx4M @ 00:20:38]"
         },
         {
           "label": "Contingency Provider Minimum Engagement",
@@ -1160,7 +1172,7 @@
           "value": "$250K in recoverable duties",
           "confidence": "attributed_practitioner_claim",
           "context": "CEDA Brokerage's intake floor for its contingency drawback work. Smaller cases are referred to other providers.",
-          "source": "World Trade Center Denver ([SO9sA-x5K0k @ 00:28:03])"
+          "source": "[World Trade Center Denver — SO9sA-x5K0k @ 00:28:03]"
         }
       ],
       "sections": [
@@ -1773,7 +1785,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "50d8f2725a7d8507"
+      "revision": "a87e0dc282b0da4c"
     },
     {
       "id": "Q3",
@@ -1787,7 +1799,7 @@
       "subtitle": "The February 20, 2026 ruling, the CAPE refund process and interest, why filing now matters, IEEPA refunds versus drawback, refund buyout financing, and why refunds flow to importers of record like Target rather than shoppers",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the roughly $166 billion in IEEPA duties flows only to the importer of record, through CBP's CAPE module inside ACE, with refunds paid by ACH plus interest. Downstream buyers and shoppers hold no government claim. Their only roads back are carrier-collected duties and contract leverage over the importer. The street mechanics come down to data discipline: pull the ES003 report, map every entry's liquidation status against the 80-day cutoff, and file clean declarations. Only about 70% passed initial validation, and an accepted filing cannot be amended. As of October 2, about $126 billion was certified to Treasury. Practitioners disagree on three points. The first is speed, which ranges from one week to 90 days against a quoted 2 to 5 years. The second is whether to file protective Court of International Trade suits. The third is claim-buyout pricing, which moved from about 20 cents to 55-75 cents on the dollar.",
+      "executive_summary": "Practitioners agree the roughly $166 billion in IEEPA duties flows only to the importer of record, through CBP's CAPE module inside ACE, with refunds paid by ACH plus interest. Downstream buyers and shoppers hold no government claim. Their only roads back are carrier-collected duties and contract leverage over the importer. The street mechanics come down to data discipline: pull the ES003 report, map every entry's liquidation status against the 80-day cutoff, and file clean declarations. Only about 70% passed initial validation, and an accepted filing cannot be amended. As of October 2, about $126 billion was certified to Treasury. Practitioners disagree on three points. The first is speed, which ranges from one week to 90 days against a quoted 2 to 5 years. The second is whether to file protective Court of International Trade suits. The third is claim-buyout pricing, which moved from about 20 cents to 55-75 cents on the dollar. [Tariffs Lawsuit — DOHCXtY_zI0 @ 00:02:08]",
       "key_metrics": [
         {
           "label": "IEEPA refund pool, importers and entries",
@@ -1795,7 +1807,7 @@
           "value": "About $166 billion paid by more than 330,000 importers across 53 million entries",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Watson citing CBP's own court filings on the total collected under the struck-down IEEPA tariffs",
-          "source": "Tariffs Lawsuit ([DOHCXtY_zI0 @ 00:01:16])"
+          "source": "[Tariffs Lawsuit — DOHCXtY_zI0 @ 00:01:16]"
         },
         {
           "label": "CAPE initial validation pass rate",
@@ -1803,7 +1815,7 @@
           "value": "Only about 70% of declarations passed initial validation",
           "confidence": "attributed_practitioner_claim",
           "context": "Roughly one in three declarations failed on technicalities before any merits review: mismatched data, formatting errors, missing banking setup, or reused entry numbers",
-          "source": "Tariffs Lawsuit ([DOHCXtY_zI0 @ 00:01:53])"
+          "source": "[Tariffs Lawsuit — DOHCXtY_zI0 @ 00:01:53]"
         },
         {
           "label": "Refunds certified to Treasury as of October 2",
@@ -1811,7 +1823,7 @@
           "value": "About $136.6 billion accepted, about $126 billion certified including interest, roughly $29 billion not yet in the pipeline",
           "confidence": "attributed_practitioner_claim",
           "context": "PolitiClash scoreboard drawn from CBP's own court filings as of October 2",
-          "source": "PolitiClash ([uhEb06Zt2cw @ 00:03:20])"
+          "source": "[PolitiClash — uhEb06Zt2cw @ 00:03:20]"
         },
         {
           "label": "Refund claim buyout pricing",
@@ -1819,7 +1831,7 @@
           "value": "About 22 cents on the dollar before key court decisions, now 55% to 75% of claim value",
           "confidence": "attributed_practitioner_claim",
           "context": "Rates institutional buyers pay for the economic rights to an importer's IEEPA refund under a participation agreement",
-          "source": "Commercial Funding Marketplace ([LaWXf8aLv1o @ 00:03:29])"
+          "source": "[Commercial Funding Marketplace — LaWXf8aLv1o @ 00:03:29]"
         }
       ],
       "sections": [
@@ -2440,7 +2452,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "7daf85097960e179"
+      "revision": "c6a76bd41511e9fc"
     },
     {
       "id": "Q4",
@@ -2454,7 +2466,7 @@
       "subtitle": "Section 301 refunds via protest or post summary correction, refund litigation and new 301 actions, forced-labor tariffs, antidumping and countervailing duty basics and best practices, EAPA evasion allegations, customs bonds and open bond liability, and the liquidated versus unliquidated refund trap",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Customs refund operators agree that liquidation status decides everything. Unliquidated entries move through PSC or CAPE, and liquidated entries get a protest inside 180 days. Older liquidated IEEPA entries need entry-specific court orders, while CBP processes $80B on the unliquidated side. Section 301 drawback recovers up to 99% through ACE-only filing, but AD/CVD goods sit outside drawback entirely. AD/CVD scope language also overrides the HTS code, which exposes importers to retroactive 250% bills after clean 0% clearances. Bond specialists treat the bond as a revenue guarantee, not insurance. They size it at 10% of trailing annual duties, taxes and fees, with a $50K floor, and warn that one-size bumps fail nine times out of 10. Practitioners split on refund odds: Great Lakes Customs Law reports very successful protests, while CSIS panelists say small importers lose and DOJ is banking on fatigue.",
+      "executive_summary": "Customs refund operators agree that liquidation status decides everything. Unliquidated entries move through PSC or CAPE, and liquidated entries get a protest inside 180 days. Older liquidated IEEPA entries need entry-specific court orders, while CBP processes $80B on the unliquidated side. Section 301 drawback recovers up to 99% through ACE-only filing, but AD/CVD goods sit outside drawback entirely. AD/CVD scope language also overrides the HTS code, which exposes importers to retroactive 250% bills after clean 0% clearances. Bond specialists treat the bond as a revenue guarantee, not insurance. They size it at 10% of trailing annual duties, taxes and fees, with a $50K floor, and warn that one-size bumps fail nine times out of 10. Practitioners split on refund odds: Great Lakes Customs Law reports very successful protests, while CSIS panelists say small importers lose and DOJ is banking on fatigue. [Freightos — cIMBwZ9J60I @ 00:00:58]",
       "key_metrics": [
         {
           "label": "Section 301 Drawback Recovery Ceiling",
@@ -2462,7 +2474,7 @@
           "value": "Up to 99% of duties paid",
           "confidence": "attributed_practitioner_claim",
           "context": "Refund of Section 301 duties on China-origin goods that were exported, destroyed under customs supervision, or used as components in exports, with each import linked to its export in the records",
-          "source": "USA Customs Clearance ([khfmXSwD3DE @ 00:01:40])"
+          "source": "[USA Customs Clearance — khfmXSwD3DE @ 00:01:40]"
         },
         {
           "label": "Continuous Bond Sufficiency Formula",
@@ -2470,7 +2482,7 @@
           "value": "Annual duties, taxes and fees x 10%, $50K minimum",
           "confidence": "attributed_practitioner_claim",
           "context": "Measured on a rolling 365-day window, regardless of liquidation status; a $50K bond covers $500K of DTF",
-          "source": "Trade Risk Guaranty ([M68ZVWdgp9I @ 00:02:15])"
+          "source": "[Trade Risk Guaranty — M68ZVWdgp9I @ 00:02:15]"
         },
         {
           "label": "CAPE Refunds Paid vs. Estimated Pool",
@@ -2478,7 +2490,7 @@
           "value": "$100B paid of about $166B by July 31",
           "confidence": "attributed_practitioner_claim",
           "context": "IEEPA refund flow through the CAPE portal, with Cato estimating about $130B total; refunds go to the importer of record with no legal duty to pass them on",
-          "source": "Trade Winds Report ([xJrKO4dLXJ4 @ 00:02:34])"
+          "source": "[Trade Winds Report — xJrKO4dLXJ4 @ 00:02:34]"
         },
         {
           "label": "AD/CVD Penalty Duty Range",
@@ -2486,7 +2498,7 @@
           "value": "50% to over 300% of value",
           "confidence": "attributed_practitioner_claim",
           "context": "Example given: a $50K aluminum container draws a $150K duty bill",
-          "source": "Ask The Customs Manager ([Ze1pOvT4KsI @ 00:01:18])"
+          "source": "[Ask The Customs Manager — Ze1pOvT4KsI @ 00:01:18]"
         }
       ],
       "sections": [
@@ -3089,7 +3101,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "d3e67303d1b93bf2"
+      "revision": "68821e205f60a6f0"
     },
     {
       "id": "Q5",
@@ -3103,7 +3115,7 @@
       "subtitle": "ACE Secure Data Portal account setup and approval timelines, ES-001/ES-003 and IEEPA duty reports, splitting duty bills by product from entry summaries, post summary corrections in ACE, eManifest, the February 6, 2026 ACH-only refund deadline, and the CAPE refund portal launch",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners working the ACE portal converge on one hard rule: since February 6, 2026, CBP refunds only move by ACH to bank details registered in the portal, and paying duty by ACH or periodic monthly statement does not register you. Scarbrough Global, TEU Global and Ask The Customs Manager walk the setup: apply with company and IOR data, unlock the account with the shared secret, then add routing and account numbers or route funds through a 4811 or notify party. The street mechanics center on Web Intelligence queries plus ES-001 and ES-003 line-tariff pulls covering 2025 forward, which flag IEEPA lines and liquidation dates against the 180-day protest clock. Speakers split on refund speed (about 3 business days versus 60-90 days under CAPE) and on tariff scale ($200B+ versus $166B).",
+      "executive_summary": "Practitioners working the ACE portal converge on one hard rule: since February 6, 2026, CBP refunds only move by ACH to bank details registered in the portal, and paying duty by ACH or periodic monthly statement does not register you. Scarbrough Global, TEU Global and Ask The Customs Manager walk the setup: apply with company and IOR data, unlock the account with the shared secret, then add routing and account numbers or route funds through a 4811 or notify party. The street mechanics center on Web Intelligence queries plus ES-001 and ES-003 line-tariff pulls covering 2025 forward, which flag IEEPA lines and liquidation dates against the 180-day protest clock. Speakers split on refund speed (about 3 business days versus 60-90 days under CAPE) and on tariff scale ($200B+ versus $166B). [Ask The Customs Manager — NRCd8c6t8rY @ 00:02:13]",
       "key_metrics": [
         {
           "label": "Electronic-only refund start date",
@@ -3111,7 +3123,7 @@
           "value": "February 6, 2026",
           "confidence": "attributed_practitioner_claim",
           "context": "Date CBP stopped paper refund checks for all refund types; waivers described as rare.",
-          "source": "Ask The Customs Manager ([NRCd8c6t8rY @ 00:00:00])"
+          "source": "[Ask The Customs Manager — NRCd8c6t8rY @ 00:00:00]"
         },
         {
           "label": "CF28 response window",
@@ -3119,7 +3131,7 @@
           "value": "30 days, as little as 5 left after a 3-week mail delay",
           "confidence": "attributed_practitioner_claim",
           "context": "Misrouted CF28 letters burn the window; non-response leads to a CF29 rate advance.",
-          "source": "Scarbrough Global ([P1YIRCE3BPQ @ 00:05:32])"
+          "source": "[Scarbrough Global — P1YIRCE3BPQ @ 00:05:32]"
         },
         {
           "label": "Forgotten credit authorization penalty",
@@ -3127,7 +3139,7 @@
           "value": "$1,000 per entry",
           "confidence": "attributed_practitioner_claim",
           "context": "Importers paying CBP direct by credit forget to authorize; about a dozen are penalized yearly.",
-          "source": "Scarbrough Global ([P1YIRCE3BPQ @ 00:28:53])"
+          "source": "[Scarbrough Global — P1YIRCE3BPQ @ 00:28:53]"
         },
         {
           "label": "Protest deadline tracked from liquidation date",
@@ -3135,7 +3147,7 @@
           "value": "180 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Liquidation date column in the IEEPA report is used to track the protest deadline.",
-          "source": "BGI Worldwide Logistics, Inc. ([zVrENO4RtLw @ 00:02:26])"
+          "source": "[BGI Worldwide Logistics, Inc. — zVrENO4RtLw @ 00:02:26]"
         }
       ],
       "sections": [
@@ -3740,7 +3752,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "2260cc4c7806a027"
+      "revision": "721b492b421d999b"
     },
     {
       "id": "Q6",
@@ -3754,7 +3766,7 @@
       "subtitle": "The import process and entry types, CBP Form 7501 block by block and 2026 changes, ISF 10+2, in-bond entry automation, post summary corrections, the CBP protest process, suing at the Court of International Trade, and 19 USC foundations",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Brokers, exam coaches, a customs law office, and CBP's own protest team converge on one rule: the 7501 is the shipment's tax return, every supporting document must tell the same story, and the importer of record owns the numbers even when a broker files. CBP reports protests jumping from about 28,000 a year to 93,000 in 2020, a 221 percent increase, so packaging matters: lead entry first in ACE, grouped exclusions, 10-digit HTS plus Chapter 99 numbers, and a specific because statement for further review. The challenge ladder runs 180 days to protest after liquidation, 30 days to deemed denial under accelerated disposition, pay duties and interest, then a CIT summons within 180 days. Practitioners split on whether a revised 7501 is required with a protest and on when a continuous bond beats single-transaction bonds.",
+      "executive_summary": "Brokers, exam coaches, a customs law office, and CBP's own protest team converge on one rule: the 7501 is the shipment's tax return, every supporting document must tell the same story, and the importer of record owns the numbers even when a broker files. CBP reports protests jumping from about 28,000 a year to 93,000 in 2020, a 221 percent increase, so packaging matters: lead entry first in ACE, grouped exclusions, 10-digit HTS plus Chapter 99 numbers, and a specific because statement for further review. The challenge ladder runs 180 days to protest after liquidation, 30 days to deemed denial under accelerated disposition, pay duties and interest, then a CIT summons within 180 days. Practitioners split on whether a revised 7501 is required with a protest and on when a continuous bond beats single-transaction bonds. [FDAImports.com, LLC — vv45EYjpwXM @ 00:07:22]",
       "key_metrics": [
         {
           "label": "Protest Volume Surge",
@@ -3762,7 +3774,7 @@
           "value": "221 percent increase: about 28,000 per year before 2019 to nearly 60,000 in 2019 and 93,000 in 2020",
           "confidence": "attributed_practitioner_claim",
           "context": "CBP's protest team reported annual protest filings and 106,505 open or suspended protests as of Dec 1, 2020, driving its push for grouped, well-documented protests.",
-          "source": "U.S. Customs and Border Protection ([lGkujBtNI0A @ 00:01:41])"
+          "source": "[U.S. Customs and Border Protection — lGkujBtNI0A @ 00:01:41]"
         },
         {
           "label": "Protest Filing Window",
@@ -3770,7 +3782,7 @@
           "value": "180 days after the date of liquidation",
           "confidence": "attributed_practitioner_claim",
           "context": "Under Section 1514, CBP decisions become final unless protested within 180 days via ACE or CBP Form 19; the liquidation date is the date notice is posted.",
-          "source": "FDAImports.com, LLC ([vv45EYjpwXM @ 00:02:22])"
+          "source": "[FDAImports.com, LLC — vv45EYjpwXM @ 00:02:22]"
         },
         {
           "label": "Accelerated Disposition Deemed Denial",
@@ -3778,7 +3790,7 @@
           "value": "Deemed denied after 30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Request sent separately by registered or certified mail; all duties and interest must be paid before filing a CIT summons, and court review is de novo.",
-          "source": "U.S. Customs and Border Protection ([lGkujBtNI0A @ 01:04:12])"
+          "source": "[U.S. Customs and Border Protection — lGkujBtNI0A @ 01:04:12]"
         },
         {
           "label": "2026 Form 7501 Block Renumbering",
@@ -3786,7 +3798,7 @@
           "value": "23 of 43 block numbers moved; page one now 47 blocks in five zones",
           "confidence": "attributed_practitioner_claim",
           "context": "February 2026 revision added blocks 21-24 for steel and aluminum melt, smelt, and cast countries on 232 articles, and moved duty and IR tax from block 34 to 38.",
-          "source": "CustomsPrep — Customs Broker License Exam ([qORXZ_TDyKg @ 00:00:20])"
+          "source": "CustomsPrep — [Customs Broker License Exam — qORXZ_TDyKg @ 00:00:20]"
         }
       ],
       "sections": [
@@ -4405,7 +4417,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "44525a1e5033a2ca"
+      "revision": "c48814503d0e00dc"
     },
     {
       "id": "Q7",
@@ -4419,7 +4431,7 @@
       "subtitle": "HS/HTSUS structure, GRI-based step-by-step classification, calculating duties from HTS codes, recent CBP rulings, catching classification mistakes, why supplier codes can't be trusted, and CBP Ruling HQ 350722 on AI classification tools",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one rule: customs classifies by material, function, construction, and use, never by product name, and the importer of record owns the code and the penalty exposure no matter who supplied it. The mechanics are concrete: duty is set at the 8th digit, the last two are statistical, GRIs are applied in order with legal notes read first, and at least three candidate headings are logged with reasons for elimination. Supplyia's worked umbrella math lands $697.14 duty on 5,000 units at $2, while Shipping Solutions shows a 0% base line carrying eight possible Chapter 99 overlays. The friction points: Supplyia treats Google and supplier codes as starting leads, while Star USA calls CROSS-first research a fool's errand and vendor codes no excuse, and KYG Trade flags CBP treating 10-digit AI output as licensed customs business.",
+      "executive_summary": "Practitioners converge on one rule: customs classifies by material, function, construction, and use, never by product name, and the importer of record owns the code and the penalty exposure no matter who supplied it. The mechanics are concrete: duty is set at the 8th digit, the last two are statistical, GRIs are applied in order with legal notes read first, and at least three candidate headings are logged with reasons for elimination. Supplyia's worked umbrella math lands $697.14 duty on 5,000 units at $2, while Shipping Solutions shows a 0% base line carrying eight possible Chapter 99 overlays. The friction points: Supplyia treats Google and supplier codes as starting leads, while Star USA calls CROSS-first research a fool's errand and vendor codes no excuse, and KYG Trade flags CBP treating 10-digit AI output as licensed customs business. [Shipping Solutions — zDnjfsml-j4 @ 00:00:55]",
       "key_metrics": [
         {
           "label": "Duty-Setting Digit Position",
@@ -4427,7 +4439,7 @@
           "value": "8th digit of a 10-digit HTSUS code",
           "confidence": "attributed_practitioner_claim",
           "context": "Form 7501 carries all 10 digits, but the duty rate is set at the 8th digit; the last two are statistical.",
-          "source": "Star USA, Inc. ([-v_-OQnVlxE @ 01:01:37])"
+          "source": "[Star USA, Inc. — -v_-OQnVlxE @ 01:01:37]"
         },
         {
           "label": "Worked Umbrella Duty Total",
@@ -4435,7 +4447,7 @@
           "value": "$697.14 on 5,000 umbrellas at $2 each",
           "confidence": "attributed_practitioner_claim",
           "context": "Total duty calculated in a live lookup walkthrough, including MPF and HMF.",
-          "source": "Supplyia Sourcing ([ff_P7M6LKEo @ 00:14:41])"
+          "source": "[Supplyia Sourcing — ff_P7M6LKEo @ 00:14:41]"
         },
         {
           "label": "Merchandise Processing Fee Range",
@@ -4443,7 +4455,7 @@
           "value": ".3464%, minimum about $26, maximum $508",
           "confidence": "attributed_practitioner_claim",
           "context": "MPF stated as applying to both air and ocean shipments on top of base duty.",
-          "source": "Supplyia Sourcing ([ff_P7M6LKEo @ 00:04:24])"
+          "source": "[Supplyia Sourcing — ff_P7M6LKEo @ 00:04:24]"
         },
         {
           "label": "One-Detail Duty Swing",
@@ -4451,7 +4463,7 @@
           "value": "About 2.9% vs 7.2%",
           "confidence": "attributed_practitioner_claim",
           "context": "A single-wall stainless steel bottle versus a vacuum-insulated flask, showing how one construction detail moves the rate.",
-          "source": "USA Customs Clearance ([MfmhZLeMz2w @ 00:02:33])"
+          "source": "[USA Customs Clearance — MfmhZLeMz2w @ 00:02:33]"
         }
       ],
       "sections": [
@@ -5072,7 +5084,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "23a1d9a661dc6462"
+      "revision": "db7a24379f542603"
     },
     {
       "id": "Q8",
@@ -5086,7 +5098,7 @@
       "subtitle": "Valuation methods for import duty, U.S. customs value, the first sale rule for middleman purchases, and using ImportGenius, Panjiva and I-Power shipment data for competitor, supplier and buyer research",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Customs brokers, valuation trainers and trade-data sellers converge on one point: transaction value, the price actually paid or payable, drives 90 to 95 percent of import valuations, and every dollar of markup baked into that price gets taxed. Harry F. Long, Scarbrough, Flexport and Ask The Customs Manager all teach the US first sale rule as the lever: declare the factory-to-middleman price instead of the middleman's resale price, provided the first sale is arm's length, bona fide, and the goods are locked to the US at manufacture. Street numbers run from a $10-to-$7 jacket cut worth 30 percent to $6 per unit at a stacked 30 percent duty rate. ImportGenius operators show bill-of-lading data exposing hidden suppliers and freight-forwarder masks. The fault lines: whether the two sales may be simultaneous, and how far Europe's latest-sale logic diverges.",
+      "executive_summary": "Customs brokers, valuation trainers and trade-data sellers converge on one point: transaction value, the price actually paid or payable, drives 90 to 95 percent of import valuations, and every dollar of markup baked into that price gets taxed. Harry F. Long, Scarbrough, Flexport and Ask The Customs Manager all teach the US first sale rule as the lever: declare the factory-to-middleman price instead of the middleman's resale price, provided the first sale is arm's length, bona fide, and the goods are locked to the US at manufacture. Street numbers run from a $10-to-$7 jacket cut worth 30 percent to $6 per unit at a stacked 30 percent duty rate. ImportGenius operators show bill-of-lading data exposing hidden suppliers and freight-forwarder masks. The fault lines: whether the two sales may be simultaneous, and how far Europe's latest-sale logic diverges. [Ask The Customs Manager — 5fk-EKpR8Zw @ 00:02:49]",
       "key_metrics": [
         {
           "label": "Share of imports valued on transaction value",
@@ -5094,7 +5106,7 @@
           "value": "90 to 95 percent of import transactions globally",
           "confidence": "attributed_practitioner_claim",
           "context": "Flexport's Anna, a licensed broker and CPA, on how dominant invoice-price valuation is worldwide",
-          "source": "Flexport ([yR_RXKhapxo @ 00:09:13])"
+          "source": "[Flexport — yR_RXKhapxo @ 00:09:13]"
         },
         {
           "label": "First sale duty liability cut on the jacket example",
@@ -5102,7 +5114,7 @@
           "value": "30 percent ($7 factory price declared instead of $10 middleman price)",
           "confidence": "attributed_practitioner_claim",
           "context": "Hong Kong trading company resells Vietnam factory jackets; declaring the factory price strips the markup from the duty base",
-          "source": "Ask The Customs Manager ([5fk-EKpR8Zw @ 00:01:26])"
+          "source": "[Ask The Customs Manager — 5fk-EKpR8Zw @ 00:01:26]"
         },
         {
           "label": "Per-unit duty savings at a stacked 30 percent rate",
@@ -5110,7 +5122,7 @@
           "value": "$6 per unit ($24 duty on $80 first sale versus $30 on $100 second sale)",
           "confidence": "attributed_practitioner_claim",
           "context": "5 percent NTR rate plus 25 percent Section 301 tariff on a Chinese product, used as a back-of-envelope savings case",
-          "source": "Flexport ([yR_RXKhapxo @ 00:10:37])"
+          "source": "[Flexport — yR_RXKhapxo @ 00:10:37]"
         },
         {
           "label": "Share of US imports valued under first sale",
@@ -5118,7 +5130,7 @@
           "value": "Approximately 2.4 percent of all US imports",
           "confidence": "attributed_practitioner_claim",
           "context": "Figure from a 2009 International Trade Commission report to Congress cited by Flexport, which believes usage is higher today",
-          "source": "Flexport ([yR_RXKhapxo @ 00:10:59])"
+          "source": "[Flexport — yR_RXKhapxo @ 00:10:59]"
         }
       ],
       "sections": [
@@ -5731,7 +5743,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "286a25d87b8a938a"
+      "revision": "f17f5a6bc50b06ea"
     },
     {
       "id": "Q9",
@@ -5745,7 +5757,7 @@
       "subtitle": "Foreign trade zones and FTWZ warehouses for duty deferral, returned goods relief and 9801 treatment, repaired goods re-import, tariff engineering, recovering tariff costs embedded in supplier pricing, procurement under tariffs, and Amazon FBA tariff mitigation",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners treat FTZs, returned-goods relief and tariff engineering as structural levers that only pay when built before goods hit the border. Zone operators agree duty is deferred until goods leave the zone, entries collapse to weekly filings, and exports exit duty-free; Montana World Trade Center models $2M in baseline duty on $50M of imports, while CNBC reports the inverted-tariff option has ended under privileged foreign status. Returned-goods specialists converge on a 3-year window, no added value abroad, no drawback on export, and serial-matched paperwork, with JSJ International listing four proof documents and Shipping Solutions coding returns under 9801.00.1055. Flexport and JSJ agree engineering must happen before importation, citing 7.2% snow globes dropping to 0% and vendor codes wrong 99% of the time. Deer Stags parked a container in bonded storage to pay an expected 30% instead of 125%.",
+      "executive_summary": "Practitioners treat FTZs, returned-goods relief and tariff engineering as structural levers that only pay when built before goods hit the border. Zone operators agree duty is deferred until goods leave the zone, entries collapse to weekly filings, and exports exit duty-free; Montana World Trade Center models $2M in baseline duty on $50M of imports, while CNBC reports the inverted-tariff option has ended under privileged foreign status. Returned-goods specialists converge on a 3-year window, no added value abroad, no drawback on export, and serial-matched paperwork, with JSJ International listing four proof documents and Shipping Solutions coding returns under 9801.00.1055. Flexport and JSJ agree engineering must happen before importation, citing 7.2% snow globes dropping to 0% and vendor codes wrong 99% of the time. Deer Stags parked a container in bonded storage to pay an expected 30% instead of 125%. [OSV FTWZ — gKGLwtinJk8 @ 00:06:57]",
       "key_metrics": [
         {
           "label": "FTZ foreign-status receipts, 2023",
@@ -5753,7 +5765,7 @@
           "value": "$304B, 9.7% of $3.1T in US imports",
           "confidence": "attributed_practitioner_claim",
           "context": "CNBC reported 2023 FTZ volumes, adding that 68% of FTZ shipments were domestic status.",
-          "source": "CNBC ([KFKpVuWoQLU @ 00:05:02])"
+          "source": "[CNBC — KFKpVuWoQLU @ 00:05:02]"
         },
         {
           "label": "Inverted tariff savings in $50M FTZ hypothetical",
@@ -5761,7 +5773,7 @@
           "value": "$800K against $2M baseline duty",
           "confidence": "attributed_practitioner_claim",
           "context": "Rebecca Williams modeled a $50M importer: scrap $60K, exports $100K, one-time deferral $460K, inverted tariff $800K, weekly entry $187K.",
-          "source": "Montana World Trade Center ([xWFmdLRN9Ro @ 00:38:53])"
+          "source": "[Montana World Trade Center — xWFmdLRN9Ro @ 00:38:53]"
         },
         {
           "label": "Regent Tek FTZ savings",
@@ -5769,7 +5781,7 @@
           "value": "$4M+ after 18-month FTZ approval",
           "confidence": "attributed_practitioner_claim",
           "context": "Regent Tek got FTZ status around 2020 after 18 months; only 65% of inputs are US-made and the company now overpays 6-7%.",
-          "source": "CNBC ([KFKpVuWoQLU @ 00:13:18])"
+          "source": "[CNBC — KFKpVuWoQLU @ 00:13:18]"
         },
         {
           "label": "Vendor-provided HTS code error rate",
@@ -5777,7 +5789,7 @@
           "value": "Incorrect '99% of the time'",
           "confidence": "attributed_practitioner_claim",
           "context": "Flexport's trade advisory team said supplier codes are usually wrong and often reflect the origin country's variation of the code.",
-          "source": "Flexport ([2Z2HUuGsrFI @ 00:12:20])"
+          "source": "[Flexport — 2Z2HUuGsrFI @ 00:12:20]"
         }
       ],
       "sections": [
@@ -6398,7 +6410,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "d563a1d0aa6382b5"
+      "revision": "54386d7e7c1f9046"
     },
     {
       "id": "Q10",
@@ -6412,7 +6424,7 @@
       "subtitle": "Entry auditing essentials, audit risk before filing refund claims, compliance manuals, recordkeeping and prior disclosures, customs-ready versus audit-ready, binding rulings, IOR database cleanup and Form 5106, the CTPAT rule for foreign IORs, seizure notices, penalty mitigation negotiation, and evolving CBP enforcement",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one rule: the importer of record owns the liability, and a broker cannot absorb it. Shapiro's compliance director targets a 95% entry-audit pass rate, audits monthly or quarterly in a spreadsheet, and pulls free ACE reports plus a $250 to $300 ITRA to expose unauthorized filers. Grassi and CargoTrans treat IEEPA refunds as a test of the whole entry: the CAPE checkbox attests to classification, origin and value, and a CSV upload pushes entries into liquidation, killing further PSCs, so file the cleanest entries first and spend the 6% interest on an audit. TRG and GHY push 5106 hygiene, bond queries and an IRS 147C before CBP voids an IOR. The split: IEEPA Tariff Watch sells counsel-led refund routes with privilege and cash advances in weeks, versus 1 to 3 year broker waits, while Grassi's team files directly through ACE.",
+      "executive_summary": "Practitioners converge on one rule: the importer of record owns the liability, and a broker cannot absorb it. Shapiro's compliance director targets a 95% entry-audit pass rate, audits monthly or quarterly in a spreadsheet, and pulls free ACE reports plus a $250 to $300 ITRA to expose unauthorized filers. Grassi and CargoTrans treat IEEPA refunds as a test of the whole entry: the CAPE checkbox attests to classification, origin and value, and a CSV upload pushes entries into liquidation, killing further PSCs, so file the cleanest entries first and spend the 6% interest on an audit. TRG and GHY push 5106 hygiene, bond queries and an IRS 147C before CBP voids an IOR. The split: IEEPA Tariff Watch sells counsel-led refund routes with privilege and cash advances in weeks, versus 1 to 3 year broker waits, while Grassi's team files directly through ACE. [IEEPA Tariff Watch — V9_1adwF1c8 @ 00:04:52]",
       "key_metrics": [
         {
           "label": "Entry audit pass-rate target",
@@ -6420,7 +6432,7 @@
           "value": "At least 95%",
           "confidence": "attributed_practitioner_claim",
           "context": "Minimum pass rate Shapiro's Director of Compliance sets for an internal customs entry audit program.",
-          "source": "Shapiro ([cjNgBgUI1As @ 00:02:32])"
+          "source": "[Shapiro — cjNgBgUI1As @ 00:02:32]"
         },
         {
           "label": "CAPE Phase 1 declaration pass rate",
@@ -6428,7 +6440,7 @@
           "value": "47,000 of 75,000 declarations passed (about 63%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Phase 1 IEEPA refund data: ACE logins up 70%, 11.2M entries accepted, 2.1M rejected, 1.74M liquidated for refund.",
-          "source": "Grassi ([xA8LxqtatDo @ 00:18:21])"
+          "source": "[Grassi — xA8LxqtatDo @ 00:18:21]"
         },
         {
           "label": "ITRA report cost",
@@ -6436,7 +6448,7 @@
           "value": "$250 to $300",
           "confidence": "attributed_practitioner_claim",
           "context": "Paid report that reveals unauthorized filers using the importer number; standard ACE reports are free.",
-          "source": "Shapiro ([cjNgBgUI1As @ 00:31:13])"
+          "source": "[Shapiro — cjNgBgUI1As @ 00:31:13]"
         },
         {
           "label": "Penalty mitigation outcome",
@@ -6444,7 +6456,7 @@
           "value": "$4M penalty reduced to $4,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Mitigation result Jennifer Diaz reports, using arguments such as inability to pay, first offense and CBP's own errors.",
-          "source": "Meaningful Mediation ([OFX0_mQm-Qo @ 00:15:49])"
+          "source": "[Meaningful Mediation — OFX0_mQm-Qo @ 00:15:49]"
         }
       ],
       "sections": [
@@ -7031,7 +7043,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "9bccee726ceae0b2"
+      "revision": "1195e112b2827433"
     },
     {
       "id": "Q11",
@@ -7045,7 +7057,7 @@
       "subtitle": "Part 111 broker modernization regulations, broker supervision, customs power of attorney and its ISF link, broker fee line items, broker economics and career pay, and CBLE study materials and prep techniques",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Licensed brokers, compliance attorneys, exam coaches and forwarder executives converge on one operating truth: the broker is a federally licensed agent whose authority flows entirely from a direct, properly executed power of attorney, and whose license survives only through demonstrable responsible supervision and control. The December 19 Part 111 overhaul killed district permits for a national permit, raised the individual license fee from $200 to $300, imposed 72-hour breach reporting, and forced direct POAs by February 17, 2023. Street economics run $150-250 per standard US entry and $250-400 for complex work, but the margin lives in add-on services. The CBLE demands 60 of 80 correct in 4.5 hours, open book, with pass rates reported from under 4% to 22%. Practitioners split on temp reporting, whether corrective advice is documented or reported, and minimum age.",
+      "executive_summary": "Licensed brokers, compliance attorneys, exam coaches and forwarder executives converge on one operating truth: the broker is a federally licensed agent whose authority flows entirely from a direct, properly executed power of attorney, and whose license survives only through demonstrable responsible supervision and control. The December 19 Part 111 overhaul killed district permits for a national permit, raised the individual license fee from $200 to $300, imposed 72-hour breach reporting, and forced direct POAs by February 17, 2023. Street economics run $150-250 per standard US entry and $250-400 for complex work, but the margin lives in add-on services. The CBLE demands 60 of 80 correct in 4.5 hours, open book, with pass rates reported from under 4% to 22%. Practitioners split on temp reporting, whether corrective advice is documented or reported, and minimum age. [Factory Floor Economics — YhiuYAa1Byw @ 00:08:01]",
       "key_metrics": [
         {
           "label": "CBLE Passing Threshold",
@@ -7053,7 +7065,7 @@
           "value": "60 of 80 questions correct (75%) in 4.5 hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Nadeem Virk, who passed the October 2019 exam on the first attempt self-taught, states the score needed on the open-book, paper-only exam.",
-          "source": "Nadeem Virk ([HpYKRw5D1YQ @ 00:05:15])"
+          "source": "[Nadeem Virk — HpYKRw5D1YQ @ 00:05:15]"
         },
         {
           "label": "US Entry Brokerage Fee Band",
@@ -7061,7 +7073,7 @@
           "value": "$150–250 standard; $250–400 complex; $149.95 flat ocean entry",
           "confidence": "attributed_practitioner_claim",
           "context": "Market pricing for US customs entries quoted alongside the MPF pass-through of 0.3464%, minimum $34.58 and maximum $670.86 for FY2027.",
-          "source": "Factory Floor Economics ([YhiuYAa1Byw @ 00:06:06])"
+          "source": "[Factory Floor Economics — YhiuYAa1Byw @ 00:06:06]"
         },
         {
           "label": "Broker Cyber Breach Reporting Window",
@@ -7069,7 +7081,7 @@
           "value": "72 hours to CBP",
           "confidence": "attributed_practitioner_claim",
           "context": "Modernized Part 111 rule; the panel advises clients to run the same 72-hour practice even though importers carry no such duty.",
-          "source": "CONECT Recorded Webinars ([jMlTHY21lng @ 00:07:14])"
+          "source": "[CONECT Recorded Webinars — jMlTHY21lng @ 00:07:14]"
         },
         {
           "label": "Broker License Application Fee",
@@ -7077,7 +7089,7 @@
           "value": "$200 rising to $300; permit stays $100; corporate stays $500",
           "confidence": "attributed_practitioner_claim",
           "context": "Fee changes under the Part 111 modernization published October 18 and effective December 19.",
-          "source": "Braumiller Law Group, PLLC ([9rfRsbrSbPw @ 00:03:07])"
+          "source": "[Braumiller Law Group, PLLC — 9rfRsbrSbPw @ 00:03:07]"
         }
       ],
       "sections": [
@@ -7680,7 +7692,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "cda90b4779e9705a"
+      "revision": "30602be5fe11e71e"
     },
     {
       "id": "Q12",
@@ -7694,7 +7706,7 @@
       "subtitle": "Visa/Mastercard interchange and ATM fee settlements, Blue Cross antitrust payouts, beef, chicken and AT&T settlements, deciding whether to file, verifying legitimate notices and PaymentCardSettlement.com, and consumer tariff pass-through lawsuits",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree that antitrust and class action money moves only to people who file. Chris Roberts calls an unfiled claim forfeited money, Horty Springer calls the Blue Cross pot found money, and News4JAX cites a Federal Trade Commission figure that just 4% of eligible consumers file. The street mechanics are simple: use the official settlement site, enter the unique ID and PIN, give honest estimates signed under penalty of perjury, and upload proof to climb from base payouts toward caps like the $7,500 AT&T ceiling. Fees come off the top first. In the $2.8 billion Blue Cross deal, roughly 24% goes to plaintiffs' lawyers and about $200 million goes to costs. The split is over middlemen. CardsSettlement.org pitches a 25% contingency fee for merchant interchange claims. NBC4 reports that the D.C. Attorney General forced Claim claim to disclose that free filing methods exist.",
+      "executive_summary": "Practitioners agree that antitrust and class action money moves only to people who file. Chris Roberts calls an unfiled claim forfeited money, Horty Springer calls the Blue Cross pot found money, and News4JAX cites a Federal Trade Commission figure that just 4% of eligible consumers file. The street mechanics are simple: use the official settlement site, enter the unique ID and PIN, give honest estimates signed under penalty of perjury, and upload proof to climb from base payouts toward caps like the $7,500 AT&T ceiling. Fees come off the top first. In the $2.8 billion Blue Cross deal, roughly 24% goes to plaintiffs' lawyers and about $200 million goes to costs. The split is over middlemen. CardsSettlement.org pitches a 25% contingency fee for merchant interchange claims. NBC4 reports that the D.C. Attorney General forced Claim claim to disclose that free filing methods exist. [Receipts — UvphNI0Wxog @ 00:06:33]",
       "key_metrics": [
         {
           "label": "Eligible Consumers Who Actually File",
@@ -7702,7 +7714,7 @@
           "value": "4%",
           "confidence": "attributed_practitioner_claim",
           "context": "News4JAX cites the Federal Trade Commission saying only 4% of eligible consumers file claims and get their money, with fear of scams as one reason.",
-          "source": "News4JAX The Local Station ([kOG09tYsDhM @ 00:00:13])"
+          "source": "[News4JAX The Local Station — kOG09tYsDhM @ 00:00:13]"
         },
         {
           "label": "Plaintiffs' Attorney Share of Blue Cross Pot",
@@ -7710,7 +7722,7 @@
           "value": "About 24% of $2.8 billion",
           "confidence": "attributed_practitioner_claim",
           "context": "Horty Springer uses 24% as a rounding figure for attorney fees. About $200 million more covers administration, which leaves roughly $1.9 billion for providers.",
-          "source": "Horty Springer & Mattern, P.C. ([jgkO88qEcMs @ 00:03:38])"
+          "source": "[Horty Springer & Mattern, P.C. — jgkO88qEcMs @ 00:03:38]"
         },
         {
           "label": "Gas-Station ATM Fee Settlement Fund",
@@ -7718,7 +7730,7 @@
           "value": "$167.5 million (Visa about $88.8M, Mastercard about $78.7M)",
           "confidence": "attributed_practitioner_claim",
           "context": "The independent ATM fee case settled after 15 years and two Supreme Court trips. Receipts estimates the fund equals about 52 million ATM fees at today's average.",
-          "source": "Receipts ([UvphNI0Wxog @ 00:04:53])"
+          "source": "[Receipts — UvphNI0Wxog @ 00:04:53]"
         },
         {
           "label": "AT&T Data Breach Maximum Claim",
@@ -7726,7 +7738,7 @@
           "value": "Up to $7,500 ($5,000 for 2019 breach plus $2,500 for 2024 breach)",
           "confidence": "attributed_practitioner_claim",
           "context": "The AT&T settlement is $177 million across two merged data breaches. The top tiers require uploaded proof of losses or expenses.",
-          "source": "Crazy Deals and Steals ([IP9zniHMMKM @ 00:00:55])"
+          "source": "[Crazy Deals and Steals — IP9zniHMMKM @ 00:00:55]"
         }
       ],
       "sections": [
@@ -8347,11 +8359,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "17543dd7ec1d1c1e"
+      "revision": "f14828622b8262ef"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72534,
+  "total_word_count": 72609,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol044_customs_duty_drawback_and_tariff_refund_recovery_corpus.json.",
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:18Z"
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Attorneys, lenders, agents, and active sub-to operators agree on the structure: title moves while the seller's loan and credit exposure stay put. Due-on-sale enforcement is reported as rare but real. Eddie Speed pins 90% of trips on the hazard insurance, and Evan Ragsdale survived a PennyMac call by deeding back and restructuring as a contract for deed. A seller bankruptcy inside 90 days lets a trustee unwind the deal. To guard against that, operators wrap the loan with a secured note, add a reaffirmation clause and a notarized affidavit of solvency, and screen for judgments, tax liens, and evictions. Wrap spreads run from 3.5% underlying to 4.5%-6%. Practitioners split sharply on legality. Some call the play a legal breach of contract, while one broker calls it a scam bordering on mortgage fraud.
+Attorneys, lenders, agents, and active sub-to operators agree on the structure: title moves while the seller's loan and credit exposure stay put. Due-on-sale enforcement is reported as rare but real. Eddie Speed pins 90% of trips on the hazard insurance, and Evan Ragsdale survived a PennyMac call by deeding back and restructuring as a contract for deed. A seller bankruptcy inside 90 days lets a trustee unwind the deal. To guard against that, operators wrap the loan with a secured note, add a reaffirmation clause and a notarized affidavit of solvency, and screen for judgments, tax liens, and evictions. Wrap spreads run from 3.5% underlying to 4.5%-6%. Practitioners split sharply on legality. Some call the play a legal breach of contract, while one broker calls it a scam bordering on mortgage fraud. [Real Estate Law Guys I Asset Protection — nAfkFrw2mTU @ 00:04:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Seller Bankruptcy Clawback Window | 90 days after the transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Real Estate Law Guys I Asset Protection ([nAfkFrw2mTU @ 00:01:00]) |
-| Trustee Clawback Equity Threshold | $50,000-plus in real equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | William Tingle ([D8NZHrMYpSE @ 00:11:10]) |
-| Insurance as the Due-on-Sale Trip Switch | 90% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | On The Market ([coT9sTaZqQg @ 00:13:07]) |
-| Wrap Mortgage Rate Spread | 3.5% underlying wrapped at 5.5% to 6% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | KELLY ZITLOW ([pYujIjfIOkE @ 00:05:59]) |
+| Seller Bankruptcy Clawback Window | 90 days after the transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Real Estate Law Guys I Asset Protection — nAfkFrw2mTU @ 00:01:00] |
+| Trustee Clawback Equity Threshold | $50,000-plus in real equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Tingle — D8NZHrMYpSE @ 00:11:10] |
+| Insurance as the Due-on-Sale Trip Switch | 90% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [On The Market — coT9sTaZqQg @ 00:13:07] |
+| Wrap Mortgage Rate Spread | 3.5% underlying wrapped at 5.5% to 6% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [KELLY ZITLOW — pYujIjfIOkE @ 00:05:59] |
 
 ## The Practitioner Consensus: Title Moves, Debt Stays, and the Deal Breaks in Predictable Places
 

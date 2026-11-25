@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: customs classifies by material, function, construction, and use, never by product name, and the importer of record owns the code and the penalty exposure no matter who supplied it. The mechanics are concrete: duty is set at the 8th digit, the last two are statistical, GRIs are applied in order with legal notes read first, and at least three candidate headings are logged with reasons for elimination. Supplyia's worked umbrella math lands $697.14 duty on 5,000 units at $2, while Shipping Solutions shows a 0% base line carrying eight possible Chapter 99 overlays. The friction points: Supplyia treats Google and supplier codes as starting leads, while Star USA calls CROSS-first research a fool's errand and vendor codes no excuse, and KYG Trade flags CBP treating 10-digit AI output as licensed customs business.
+Practitioners converge on one rule: customs classifies by material, function, construction, and use, never by product name, and the importer of record owns the code and the penalty exposure no matter who supplied it. The mechanics are concrete: duty is set at the 8th digit, the last two are statistical, GRIs are applied in order with legal notes read first, and at least three candidate headings are logged with reasons for elimination. Supplyia's worked umbrella math lands $697.14 duty on 5,000 units at $2, while Shipping Solutions shows a 0% base line carrying eight possible Chapter 99 overlays. The friction points: Supplyia treats Google and supplier codes as starting leads, while Star USA calls CROSS-first research a fool's errand and vendor codes no excuse, and KYG Trade flags CBP treating 10-digit AI output as licensed customs business. [Shipping Solutions — zDnjfsml-j4 @ 00:00:55]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Duty-Setting Digit Position | 8th digit of a 10-digit HTSUS code | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Star USA, Inc. ([-v_-OQnVlxE @ 01:01:37]) |
-| Worked Umbrella Duty Total | $697.14 on 5,000 umbrellas at $2 each | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Supplyia Sourcing ([ff_P7M6LKEo @ 00:14:41]) |
-| Merchandise Processing Fee Range | .3464%, minimum about $26, maximum $508 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Supplyia Sourcing ([ff_P7M6LKEo @ 00:04:24]) |
-| One-Detail Duty Swing | About 2.9% vs 7.2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | USA Customs Clearance ([MfmhZLeMz2w @ 00:02:33]) |
+| Duty-Setting Digit Position | 8th digit of a 10-digit HTSUS code | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Star USA, Inc. — -v_-OQnVlxE @ 01:01:37] |
+| Worked Umbrella Duty Total | $697.14 on 5,000 umbrellas at $2 each | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Supplyia Sourcing — ff_P7M6LKEo @ 00:14:41] |
+| Merchandise Processing Fee Range | .3464%, minimum about $26, maximum $508 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Supplyia Sourcing — ff_P7M6LKEo @ 00:04:24] |
+| One-Detail Duty Swing | About 2.9% vs 7.2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [USA Customs Clearance — MfmhZLeMz2w @ 00:02:33] |
 
 ## The Practitioner Consensus
 

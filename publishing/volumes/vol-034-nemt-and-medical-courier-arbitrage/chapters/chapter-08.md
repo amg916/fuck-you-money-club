@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators agree the vehicle dictates the book: RouteGenie says a wheelchair-accessible minivan can complete up to 90% of contracts, while NEMT Growth Machine, MJ Business Academy, and Wheelchair & Stretcher Transportation Services push full-cut or full-size vans that multi-load wheelchairs, stretchers, and ambulatory riders. The hard numbers are brutal and specific: an $87,900 Ford Transit 350 XL with $6,000 down runs about $1,600 a month, plus $17,315 a year in commercial insurance, roughly $43,000 to $45,000 annually all in. Used 2019 minivans start around $13,000. Day-to-day execution rests on 4 a.m. pre-trip checks, four-point securement, billable wait time, broker notes on wasted runs, and 24-hour cancellation windows. The split: Nemt University says start in your personal car and scale, while the Wheelchair & Stretcher operator says stop buying rear entry Caravans entirely.
+Operators agree the vehicle dictates the book: RouteGenie says a wheelchair-accessible minivan can complete up to 90% of contracts, while NEMT Growth Machine, MJ Business Academy, and Wheelchair & Stretcher Transportation Services push full-cut or full-size vans that multi-load wheelchairs, stretchers, and ambulatory riders. The hard numbers are brutal and specific: an $87,900 Ford Transit 350 XL with $6,000 down runs about $1,600 a month, plus $17,315 a year in commercial insurance, roughly $43,000 to $45,000 annually all in. Used 2019 minivans start around $13,000. Day-to-day execution rests on 4 a.m. pre-trip checks, four-point securement, billable wait time, broker notes on wasted runs, and 24-hour cancellation windows. The split: Nemt University says start in your personal car and scale, while the Wheelchair & Stretcher operator says stop buying rear entry Caravans entirely. [RouteGenie — Lh999r_-mi0 @ 00:05:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Ford Transit 350 XL Rear-Lift Purchase Price | $87,900 after taxes; $6,000 down; about $1,600 per month financed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | NEMT Growth Machine ([nSB43YYfRs0 @ 00:00:00]) |
-| Commercial Insurance on One Wheelchair Van | About $17,315 per year (roughly $1,440 per month) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | NEMT Growth Machine ([nSB43YYfRs0 @ 00:00:20]) |
-| Share of Contracts a Wheelchair Minivan Can Complete | Up to 90% (63.5% ambulatory plus 30.3% wheelchair requests) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RouteGenie ([Lh999r_-mi0 @ 00:05:17]) |
-| Example Late Cancellation Fee | $25 on a $100 trip canceled inside 24 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RouteGenie ([d8ocN3ERJag @ 00:04:22]) |
+| Ford Transit 350 XL Rear-Lift Purchase Price | $87,900 after taxes; $6,000 down; about $1,600 per month financed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [NEMT Growth Machine — nSB43YYfRs0 @ 00:00:00] |
+| Commercial Insurance on One Wheelchair Van | About $17,315 per year (roughly $1,440 per month) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [NEMT Growth Machine — nSB43YYfRs0 @ 00:00:20] |
+| Share of Contracts a Wheelchair Minivan Can Complete | Up to 90% (63.5% ambulatory plus 30.3% wheelchair requests) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RouteGenie — Lh999r_-mi0 @ 00:05:17] |
+| Example Late Cancellation Fee | $25 on a $100 trip canceled inside 24 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RouteGenie — d8ocN3ERJag @ 00:04:22] |
 
 ## Section 1: The Practitioner Consensus
 

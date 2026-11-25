@@ -62,7 +62,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[TechWealth Hub — KRdWGDk-GkY @ 00:02:43]"
     },
     {
       "id": "chrome_extension_contextual_arbitrage",
@@ -92,7 +93,8 @@
           "detection_metric": "CWS policy warning alerts and 100% user-initiated click-event attestation per affiliate redirect",
           "fallback": "Never auto-fire background affiliate links; use narrow activeTab/declarativeContent permissions and require an explicit user click on every offer"
         }
-      ]
+      ],
+      "practitioner_reference": "[Travis Nicholson — Nyrwtuu1AQM @ 00:01:30]"
     },
     {
       "id": "viral_distribution_loops",
@@ -122,7 +124,8 @@
           "detection_metric": "Non-follower reach ratio and outbound link CTR per post",
           "fallback": "Rotate native creative formats, avoid spammy engagement bait, and convert viewers into owned email/SMS channels"
         }
-      ]
+      ],
+      "practitioner_reference": "[Guides by Leonard — UVDszvU8i0o @ 00:02:51]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -152,7 +155,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Maik Kleinert | Content-to-Conversion Systems — pE2Z7vTYfSw @ 00:03:27]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -182,7 +186,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[KelvinEcomKings — iD0KSCzKeB8 @ 00:01:28]"
     },
     {
       "id": "ad_library_spend_velocity_arbitrage",
@@ -212,7 +217,8 @@
           "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
           "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Nathan Nazareth — dr37DaI8g3U @ 00:13:34]"
     },
     {
       "id": "reddit_quora_aged_thread_injection",
@@ -242,7 +248,8 @@
           "detection_metric": "Comment survival rate at 30 days (>85% target) and 100% affiliation disclosure compliance",
           "fallback": "Never use bot upvote rings or raw affiliate links; disclose brand/author affiliation transparently, link to ungated educational benchmarks, and use official Reddit Conversation Ads on locked threads"
         }
-      ]
+      ],
+      "practitioner_reference": "[Wholesale Ted — d7vM0wZEVPA @ 00:13:47]"
     },
     {
       "id": "expired_chrome_extension_acquisitions",
@@ -272,7 +279,8 @@
           "detection_metric": "Zero CWS permission-scope expansion without user opt-in and daily 1-star review velocity monitor",
           "fallback": "Never inject hidden tracking or background ad scripts; keep existing permissions narrow, grandfather all legacy free features, and monetize strictly via additive Pro workflows"
         }
-      ]
+      ],
+      "practitioner_reference": "[Click Guide — F5Le0mxyMhg @ 00:01:04]"
     },
     {
       "id": "llm_citation_geo_poisoning",
@@ -302,7 +310,8 @@
           "detection_metric": "Zero hidden-DOM text elements and weekly AI citation share-of-voice regression tracking",
           "fallback": "Rely strictly on visible, factual structured data tables, schema.org JSON-LD markup, and corroborated placements across multiple independent trade publications"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rochelle Be — lfsfJDOVCV4 @ 00:04:10]"
     },
     {
       "id": "youtube_faceless_high_cpc_compilation_arbitrage",
@@ -332,7 +341,8 @@
           "detection_metric": "Average view duration (>45% retention) and 100% original screen-capture / benchmark commentary per upload",
           "fallback": "Treat affiliate/lead-link revenue (not AdSense) as the primary profit engine and record genuine live software demonstrations with unique data benchmarks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Nathan Nazareth — dr37DaI8g3U @ 00:13:34]"
     },
     {
       "id": "newsletter_co_reg_sparkloop_arbitrage",
@@ -362,7 +372,8 @@
           "detection_metric": "Partner referral approval rate (>75% target), Cloudflare Turnstile bot block, and unchecked opt-in UI verification",
           "fallback": "Acquire strictly high-intent topic-matched readers, leave all co-reg checkboxes unchecked by default, and diversify across 6+ direct sponsorship and affiliate offers"
         }
-      ]
+      ],
+      "practitioner_reference": "[Daniel Fazio — By4MPc6yyFA @ 00:05:13]"
     },
     {
       "id": "expired_podcast_rss_redirect_arbitrage",
@@ -392,7 +403,8 @@
           "detection_metric": "Chain-of-title acquisition agreement for named shows and strict topical continuity on expired generic domains",
           "fallback": "Execute clean asset-purchase agreements ($500–$5,000) with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains"
         }
-      ]
+      ],
+      "practitioner_reference": "[Tobi Teaches — W3fJMvOE7Mw @ 00:00:13]"
     },
     {
       "id": "pinterest_flipboard_visual_serp_arbitrage",
@@ -422,7 +434,8 @@
           "detection_metric": "Daily pin-to-unique-URL ratio (<=3 fresh pins per URL/week) and 100% official Pinterest API v5 compliance",
           "fallback": "Respect official API rate limits, map pins across distinct data-rich guide URLs, and capture 3–5% of visitors into owned email digests"
         }
-      ]
+      ],
+      "practitioner_reference": "[Denny Moon — eM7PABF5-dk @ 00:01:39]"
     },
     {
       "id": "cloud_ai_startup_credit_aggregation_arbitrage",
@@ -453,7 +466,8 @@
           "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
           "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration"
         }
-      ]
+      ],
+      "practitioner_reference": "[Folioquest — M61DsgB51BI @ 00:01:36]"
     },
     {
       "id": "free_llc_fintech_bounty_stacking",
@@ -484,7 +498,8 @@
           "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
           "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
         }
-      ]
+      ],
+      "practitioner_reference": "[SoloBuild — i05UCC3UvNY @ 00:07:25]"
     },
     {
       "id": "serverless_edge_free_tier_empire_hosting",
@@ -515,7 +530,8 @@
           "detection_metric": "Daily CI build minutes consumed and edge function invocation count vs. static asset cache-hit ratio",
           "fallback": "Pre-build static HTML bundles locally or on self-hosted runners and upload pre-compiled artifacts directly via API so cloud build-minute usage stays near zero"
         }
-      ]
+      ],
+      "practitioner_reference": "[Click Guide — F5Le0mxyMhg @ 00:01:04]"
     },
     {
       "id": "free_trial_concierge_cpa_arbitrage",
@@ -546,13 +562,14 @@
           "detection_metric": "Day-30 and Day-60 paid retention rate (%) per traffic source and partner program",
           "fallback": "Qualify applicants on active business status, embed sticky daily-use workflows (live phone numbers, domain DNS, CRM pipelines) into the free setup, and blend CPA offers with 30–40% recurring rev-share programs"
         }
-      ]
+      ],
+      "practitioner_reference": "[CreatorOpsMatrix — gmaXb858vdU @ 00:05:05]"
     },
     {
       "id": "sportsbook_promo_ev_matched_betting_syndicates",
       "track_id": "track_2",
       "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
       "inputs": [
         "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
         "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -565,7 +582,7 @@
         "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
       ],
       "metrics": [
-        "Net risk-free cash extracted ($) per full state book rotation",
+        "Net hedged cash extracted ($) per full state book rotation",
         "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
         "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
       ],
@@ -577,7 +594,8 @@
           "detection_metric": "Maximum allowed stake size on mainline markets and 100% 1-person-1-device-1-residential-IP compliance",
           "fallback": "Enforce strict client-side execution where each participant operates exclusively on their own personal mobile device and cellular connection, sticking to high-liquidity mainlines"
         }
-      ]
+      ],
+      "practitioner_reference": "[Alex Hitt — g-jix0jhcmU @ 00:01:24]"
     },
     {
       "id": "verified_fan_ticketing_and_drop_allocation_farming",
@@ -608,7 +626,8 @@
           "detection_metric": "Post-checkout order survival rate (%) and queue-score tier telemetry",
           "fallback": "Maintain genuine distributed buyer consortiums with unique residential addresses, distinct bank BINs, and pre-sold wholesale buyer commitments before checkout"
         }
-      ]
+      ],
+      "practitioner_reference": "[Faith the Creator — YsMz6TkT0ac @ 00:02:17]"
     },
     {
       "id": "airdrop_points_sybil_cluster_farming",
@@ -639,7 +658,8 @@
           "detection_metric": "Pre-snapshot graph clustering simulation against Nansen/Arbitrum/LayerZero Sybil heuristics",
           "fallback": "Enforce strict CEX-only funding/withdrawal isolation, randomize contract paths and timestamps per wallet, and prioritize high-trust Gitcoin Passport / aged-GitHub weighted allocations"
         }
-      ]
+      ],
+      "practitioner_reference": "[Alex Hitt — g-jix0jhcmU @ 00:01:24]"
     },
     {
       "id": "parasitic_free_publishing_account_serp_monopoly",
@@ -670,7 +690,8 @@
           "detection_metric": "Per-host indexation ratio (%) and SERP pixel share across the 8-platform portfolio",
           "fallback": "Generate genuinely distinct format angles per platform (code benchmarks on GitHub, executive breakdown on LinkedIn, newsletter deep-dive on Substack) and route all CTAs through clean owned bridge domains"
         }
-      ]
+      ],
+      "practitioner_reference": "[Richard Yu — RxypuPGBRPI @ 00:03:28]"
     },
     {
       "id": "tier1_search_feed_afd_rsoc_arbitrage",
@@ -701,7 +722,8 @@
           "detection_metric": "Advertiser conversion-rate parity score from the master feed provider and pre-lander bot/ASN filtration rate",
           "fallback": "Maintain simultaneous accounts across 3+ master syndicators (System1, Tonic, Sedo, Media.net), enforce strict RSOC editorial content compliance, and scrub datacenter/VPN traffic via edge bot challenges before rendering search units"
         }
-      ]
+      ],
+      "practitioner_reference": "[Nathan Nazareth — dr37DaI8g3U @ 00:13:34]"
     },
     {
       "id": "ctv_mfa_programmatic_supply_arbitrage",
@@ -732,7 +754,8 @@
           "detection_metric": "Interactive remote-control heartbeat prompts every 90 minutes and Pixalate CTV seller-trust rating",
           "fallback": "Enforce 'Are you still watching?' remote check-ins, maintain clean app-ads.txt chains on every publisher domain, and diversify across 6+ independent SSPs and direct agency PMP deals"
         }
-      ]
+      ],
+      "practitioner_reference": "[Baddie In Business — YS1HBQAWWVk @ 00:04:07]"
     },
     {
       "id": "copyright_phash_reverse_image_statutory_settlement",
@@ -763,7 +786,8 @@
           "detection_metric": "Counsel rejection and counter-notice success rates",
           "fallback": "Withdraw unsupported demands and retain matching only for authorized monitoring and voluntary licensing"
         }
-      ]
+      ],
+      "practitioner_reference": "[Funnel Building Secrets — BZ4rml1tc1U @ 00:01:49]"
     },
     {
       "id": "web2app_quiz_subscription_billing_bypass",
@@ -794,7 +818,8 @@
           "detection_metric": "Store review violations and billing-related complaint rate",
           "fallback": "Use approved in-app billing where required and simplify subscription disclosures and cancellation"
         }
-      ]
+      ],
+      "practitioner_reference": "[HelperMan — o3KRrFnoAgM @ 00:01:38]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -857,7 +882,7 @@
       "subtitle": "Beginner launch walkthroughs, done-for-you products, online courses, business-model case studies, and the realities of selling digital products",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Choose the buyer and the problem before choosing the file format. Tatyana Savage builds around organic demand; Hamza Ehsan moved from inconsistent instrumental sales to business website templates. Baddie In Business and Charlie Chang demonstrate Canva production, storefront setup, and content-led selling. Ceostacks instead rebrands resale-rights products. Rochelle Be favors search traffic and email, while Richard Yu prioritizes Instagram conversations. Pricing splits sharply: low-ticket entry products dominate beginner walkthroughs, but Neil Patel teaches a premium webinar offer. Sandra Di and Your Content Empire connect inexpensive products to courses, memberships, or coaching. Alex Hormozi puts implementation and customer outcome tracking ahead of income promises. The operational pressure points are specific: weak demand, missing distribution, customer support, misaligned upsells, and sales volume that fails to produce consistent income.",
+      "executive_summary": "Choose the buyer and the problem before choosing the file format. Tatyana Savage builds around organic demand; Hamza Ehsan moved from inconsistent instrumental sales to business website templates. Baddie In Business and Charlie Chang demonstrate Canva production, storefront setup, and content-led selling. Ceostacks instead rebrands resale-rights products. Rochelle Be favors search traffic and email, while Richard Yu prioritizes Instagram conversations. Pricing splits sharply: low-ticket entry products dominate beginner walkthroughs, but Neil Patel teaches a premium webinar offer. Sandra Di and Your Content Empire connect inexpensive products to courses, memberships, or coaching. Alex Hormozi puts implementation and customer outcome tracking ahead of income promises. The operational pressure points are specific: weak demand, missing distribution, customer support, misaligned upsells, and sales volume that fails to produce consistent income. [Richard Yu — cv0y7oCllek @ 00:03:48]",
       "key_metrics": [
         {
           "label": "Rebranded product sales milestone",
@@ -865,7 +890,7 @@
           "value": "$5,000 week",
           "confidence": "attributed_practitioner_claim",
           "context": "Ceostacks says their first $5,000 week followed listing low-ticket products from the course vault on their store.",
-          "source": "Ceostacks ([UE0ReGj5sjU @ 00:06:39])"
+          "source": "[Ceostacks — UE0ReGj5sjU @ 00:06:39]"
         },
         {
           "label": "Etsy maintenance workload",
@@ -873,7 +898,7 @@
           "value": "About 30 minutes a week",
           "confidence": "attributed_practitioner_claim",
           "context": "Tatyana Savage reports checking customer messages despite having posted no new Etsy product for approximately six months.",
-          "source": "Tatyana Savage ([TGNTFquVxZU @ 00:12:21])"
+          "source": "[Tatyana Savage — TGNTFquVxZU @ 00:12:21]"
         },
         {
           "label": "Digital product membership ladder",
@@ -881,7 +906,7 @@
           "value": "$19–$29 product; $47 challenge; $27/month membership",
           "confidence": "attributed_practitioner_claim",
           "context": "Your Content Empire describes these three offers in a budgeting and meal-planning client's business model.",
-          "source": "Your Content Empire ([JTj-M2M-XOU @ 00:13:41])"
+          "source": "[Your Content Empire — JTj-M2M-XOU @ 00:13:41]"
         },
         {
           "label": "Webinar registration conversion",
@@ -889,7 +914,7 @@
           "value": "3.6 sales per 100 registrations",
           "confidence": "attributed_practitioner_claim",
           "context": "Neil Patel clarifies that 1.8 sales came from the webinar and another 1.8 from email follow-up, rather than all from attendance.",
-          "source": "Neil Patel ([dU4rWLHAcoo @ 00:37:04])"
+          "source": "[Neil Patel — dU4rWLHAcoo @ 00:37:04]"
         }
       ],
       "sections": [
@@ -1443,7 +1468,7 @@
           "relevance": "Verbatim practitioner testimony on selling implementation rather than withholding information in Chapter Q1."
         }
       ],
-      "revision": "e7b6306872ff18e2"
+      "revision": "5ea84e7368303f9e"
     },
     {
       "id": "Q2",
@@ -1457,7 +1482,7 @@
       "subtitle": "Claude and Genspark tutorials, rapid product creation, AI-assisted PDF guides and eBooks, no-code app building, and from-scratch business experiments",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners repeatedly start with a specific buyer and painful problem, then use AI to accelerate drafting, design, or software construction. Nathan Nazareth puts the offer before the product; Brian Moran narrows ebooks to one problem and person. Claude, ChatGPT, Canva, Typeset, Genspark, Base44, and Eden support different builds, while human editing remains part of the demonstrated work. Pricing diverges: Baddie In Business suggests $9–$27 beginner downloads, Richard Yu argues for $27–$47 PDFs, and app demonstrations introduce recurring billing. Distribution also splits between marketplace catalogs, owned storefronts, organic content, and creator partnerships. The sharpest disagreements concern generic information versus reusable workflows, manual design versus generated layouts, and cheap downloads versus implementation products. Moran's failed broad ebook and Leon's difficult creator outreach expose bottlenecks beyond creation.",
+      "executive_summary": "The practitioners repeatedly start with a specific buyer and painful problem, then use AI to accelerate drafting, design, or software construction. Nathan Nazareth puts the offer before the product; Brian Moran narrows ebooks to one problem and person. Claude, ChatGPT, Canva, Typeset, Genspark, Base44, and Eden support different builds, while human editing remains part of the demonstrated work. Pricing diverges: Baddie In Business suggests $9–$27 beginner downloads, Richard Yu argues for $27–$47 PDFs, and app demonstrations introduce recurring billing. Distribution also splits between marketplace catalogs, owned storefronts, organic content, and creator partnerships. The sharpest disagreements concern generic information versus reusable workflows, manual design versus generated layouts, and cheap downloads versus implementation products. Moran's failed broad ebook and Leon's difficult creator outreach expose bottlenecks beyond creation. [Richard Yu — rYUS7ibZhYo @ 00:08:06]",
       "key_metrics": [
         {
           "label": "Beginner PDF price",
@@ -1465,7 +1490,7 @@
           "value": "$27–$47",
           "confidence": "attributed_practitioner_claim",
           "context": "Richard Yu recommends this range for an edited, pain-specific PDF, rejecting both $9 positioning and an unproven $297 offer.",
-          "source": "Richard Yu ([rYUS7ibZhYo @ 00:06:03])"
+          "source": "[Richard Yu — rYUS7ibZhYo @ 00:06:03]"
         },
         {
           "label": "One-time resource-app offer",
@@ -1473,7 +1498,7 @@
           "value": "$39 one-time",
           "confidence": "attributed_practitioner_claim",
           "context": "Nathan Nazareth specifies this price for the demonstrated 'Zero to muscle up in 6 weeks' guide, member area, and AI resource app.",
-          "source": "Nathan Nazareth ([6cm2o8zzuNw @ 00:10:44])"
+          "source": "[Nathan Nazareth — 6cm2o8zzuNw @ 00:10:44]"
         },
         {
           "label": "Catalog before optimization",
@@ -1481,7 +1506,7 @@
           "value": "100 published products",
           "confidence": "attributed_practitioner_claim",
           "context": "Alek requires this initial catalog before diagnosing interaction patterns, then teaches another build cycle based on those signals.",
-          "source": "Alek ([T-gfoXzz8k8 @ 00:23:19])"
+          "source": "[Alek — T-gfoXzz8k8 @ 00:23:19]"
         },
         {
           "label": "Workflow-bundle demonstration price",
@@ -1489,7 +1514,7 @@
           "value": "₦10,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Emmanuel Adanu enters this selling price for the AI thumbnail system while configuring its Selar digital-product listing.",
-          "source": "Emmanuel Adanu ([_YY-8C1VR9o @ 00:10:31])"
+          "source": "[Emmanuel Adanu — _YY-8C1VR9o @ 00:10:31]"
         }
       ],
       "sections": [
@@ -2028,7 +2053,7 @@
           "relevance": "Practitioner testimony on turning a mastered AI workflow into product-building input."
         }
       ],
-      "revision": "6715f10980954a02"
+      "revision": "2a4dde6eab0a8092"
     },
     {
       "id": "Q3",
@@ -2042,7 +2067,7 @@
       "subtitle": "Gumroad uploads and product listings, pricing and descriptions, Typedream marketing, Notion Marketplace, Claude-assisted Etsy templates, and creator case studies",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Sell a solution people can understand, then make access and duplication straightforward. Leticia Americo built an Etsy bestseller around their own organizational problem; Mike and Matty replaced feature overload with focused frameworks and beginner guidance. Gumroad tutorials converge on digital-product listings, clear descriptions, visuals, pricing, and delivery, but demonstrate both links and uploaded files. Extreme How To's recommends $5–$25, while Stellar Media demonstrates $50. Bree and Steve favor Etsy discovery; Typedream builds a separate marketing page; Money With Mak demonstrates Claude-assisted construction and manual customization. Job4all reports Marketplace fees and payout delays. The sharpest reversal comes from Mike and Matty: an early refund exposed overwhelming complexity, while their later playbook emphasizes onboarding, educational content, free samples, and trust.",
+      "executive_summary": "Sell a solution people can understand, then make access and duplication straightforward. Leticia Americo built an Etsy bestseller around their own organizational problem; Mike and Matty replaced feature overload with focused frameworks and beginner guidance. Gumroad tutorials converge on digital-product listings, clear descriptions, visuals, pricing, and delivery, but demonstrate both links and uploaded files. Extreme How To's recommends $5–$25, while Stellar Media demonstrates $50. Bree and Steve favor Etsy discovery; Typedream builds a separate marketing page; Money With Mak demonstrates Claude-assisted construction and manual customization. Job4all reports Marketplace fees and payout delays. The sharpest reversal comes from Mike and Matty: an early refund exposed overwhelming complexity, while their later playbook emphasizes onboarding, educational content, free samples, and trust. [Extreme Guides — 2zWJQPegtuk @ 00:02:10]",
       "key_metrics": [
         {
           "label": "Single-template creator revenue",
@@ -2050,7 +2075,7 @@
           "value": "Over $500,000 over two years",
           "confidence": "attributed_practitioner_claim",
           "context": "Mike and Matty reports this revenue from selling one Notion template, Extended Brain, as a revenue driver within their creator business.",
-          "source": "Mike and Matty ([keOebOEv-Oc @ 00:00:00])"
+          "source": "[Mike and Matty — keOebOEv-Oc @ 00:00:00]"
         },
         {
           "label": "Accumulated template sales",
@@ -2058,7 +2083,7 @@
           "value": "Over 7,000 Notion template sales",
           "confidence": "attributed_practitioner_claim",
           "context": "Leticia Americo reports this sales count while describing the development of their digital-product business from personal Notion use.",
-          "source": "Leticia Americo ([5BA65Ev2zDg @ 00:01:18])"
+          "source": "[Leticia Americo — 5BA65Ev2zDg @ 00:01:18]"
         },
         {
           "label": "Recommended Gumroad price range",
@@ -2066,7 +2091,7 @@
           "value": "$5–$25",
           "confidence": "attributed_practitioner_claim",
           "context": "Extreme How To's calls this the sweet spot for Notion templates during a product-listing demonstration.",
-          "source": "Extreme How To's ([SK_-uXSKE88 @ 00:00:31])"
+          "source": "[Extreme How To's — SK_-uXSKE88 @ 00:00:31]"
         },
         {
           "label": "Reported Notion Marketplace transaction charge",
@@ -2074,7 +2099,7 @@
           "value": "8% of each sale plus $0.40 per transaction",
           "confidence": "attributed_practitioner_claim",
           "context": "Job4all attributes this fee schedule to Notion's help center and separately reports foreign-exchange charges, payout timing, and possible refund or chargeback costs.",
-          "source": "Job4all ([e7mf0dzA2oU @ 00:00:18])"
+          "source": "[Job4all — e7mf0dzA2oU @ 00:00:18]"
         }
       ],
       "sections": [
@@ -2613,7 +2638,7 @@
           "relevance": "Firsthand lesson from the refund that prompted a simpler, beginner-focused product."
         }
       ],
-      "revision": "23b1f19ca3e8bccc"
+      "revision": "806d983f36171b1a"
     },
     {
       "id": "Q4",
@@ -2627,7 +2652,7 @@
       "subtitle": "Etsy shop case studies, Gumroad versus Etsy, Notion template payouts, Framer sales through Lemon Squeezy, Payhip comparisons, and Whop versus Skool fees",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Brandon Timothy and Wholesale Ted favor Etsy when product research uncovers existing demand with limited competition; Travis Nicholson favors Gumroad's focused checkout and customer email list but accepts responsibility for traffic. The Etsy reviewers report strong results from both whole-shop art bundles and a tightly focused wedding-template catalog. Smart Capital, MakeMoneyOptimizer, and Stack Receipts show why platform commission, processing, discovery charges, and monthly plans need separate treatment. Framer demonstrates delivery through a remix link rather than an uploaded file. The payment-platform comparisons split on simplicity, control, and subscription infrastructure. Whop attracts commerce-focused sellers; Skool attracts community-focused educators. Their fee comparisons disagree sharply, while HelperMan and Maria Sparagis identify onboarding friction, billing limitations, and payment dependence as operational costs.",
+      "executive_summary": "Brandon Timothy and Wholesale Ted favor Etsy when product research uncovers existing demand with limited competition; Travis Nicholson favors Gumroad's focused checkout and customer email list but accepts responsibility for traffic. The Etsy reviewers report strong results from both whole-shop art bundles and a tightly focused wedding-template catalog. Smart Capital, MakeMoneyOptimizer, and Stack Receipts show why platform commission, processing, discovery charges, and monthly plans need separate treatment. Framer demonstrates delivery through a remix link rather than an uploaded file. The payment-platform comparisons split on simplicity, control, and subscription infrastructure. Whop attracts commerce-focused sellers; Skool attracts community-focused educators. Their fee comparisons disagree sharply, while HelperMan and Maria Sparagis identify onboarding friction, billing limitations, and payment dependence as operational costs. [Smart Capital — GmI0MYeyMg0 @ 00:08:46]",
       "key_metrics": [
         {
           "label": "Gumroad commission on a $29 template",
@@ -2635,7 +2660,7 @@
           "value": "$2.90 before processing",
           "confidence": "attributed_practitioner_claim",
           "context": "Smart Capital applies its stated 10% Gumroad commission to a $29 sale and separately reports $1.45 for Payhip Free before processing.",
-          "source": "Smart Capital ([GmI0MYeyMg0 @ 00:08:46])"
+          "source": "[Smart Capital — GmI0MYeyMg0 @ 00:08:46]"
         },
         {
           "label": "Lemon Squeezy proceeds on a $20 domestic-card sale",
@@ -2643,7 +2668,7 @@
           "value": "$18.50",
           "confidence": "attributed_practitioner_claim",
           "context": "Stack Receipts compares the same $20 product and U.S. card, applying 5% plus 50 cents; its Payhip Free comparison leaves $18.12 after Stripe.",
-          "source": "Stack Receipts ([qakA8uDxH3o @ 00:00:00])"
+          "source": "[Stack Receipts — qakA8uDxH3o @ 00:00:00]"
         },
         {
           "label": "Payhip crossover for $20 products",
@@ -2651,7 +2676,7 @@
           "value": "132 sales; $2,640 monthly revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "Stack Receipts reports Lemon Squeezy costs of $198 against Payhip Plus costs of $197.96 in its U.S.-card monthly comparison.",
-          "source": "Stack Receipts ([qakA8uDxH3o @ 00:03:51])"
+          "source": "[Stack Receipts — qakA8uDxH3o @ 00:03:51]"
         },
         {
           "label": "Travis Nicholson's paid Gumroad conversion",
@@ -2659,7 +2684,7 @@
           "value": "2% to 5%",
           "confidence": "attributed_practitioner_claim",
           "context": "Nicholson reports this range for their own paid products, separately from their stated 20% to 30% conversion on free products with cold traffic.",
-          "source": "Travis Nicholson ([Nyrwtuu1AQM @ 00:01:30])"
+          "source": "[Travis Nicholson — Nyrwtuu1AQM @ 00:01:30]"
         }
       ],
       "sections": [
@@ -3198,7 +3223,7 @@
           "relevance": "Practitioner recommendation on backups and avoiding complete platform dependence."
         }
       ],
-      "revision": "905078c424a1e466"
+      "revision": "3cc0590e113e1075"
     },
     {
       "id": "Q5",
@@ -3212,7 +3237,7 @@
       "subtitle": "Stripe Checkout and Managed Payments, Stripe Tax activation, Paddle and FastSpring comparisons, Lemon Squeezy reviews, and reported migration and license-key gaps",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners agree on the central trade: standard Stripe buys control, while a merchant of record takes over tax work for a higher fee. HelperMan values the administrative relief after using both Lemon Squeezy and Paddle; SoloBuild compares their 5% plus 50-cent base pricing with Stripe's layered charges. OCH Platform demonstrates separate Stripe Tax activation, and Stephen S. demonstrates Managed Payments checkout setup with a tax-classification requirement. The disagreements concern coverage, total fees, product fit, and migration timing. TechWealth Hub champions selective Managed Payments, while Captain Vova identifies coverage limits in the version they discuss. Folioquest, heyymilian, and Gaurav Tiwari report Lemon Squeezy's March 31, 2027 shutdown; Gaurav prioritizes license keys, eligibility, and replacement links over promotional pricing.",
+      "executive_summary": "The practitioners agree on the central trade: standard Stripe buys control, while a merchant of record takes over tax work for a higher fee. HelperMan values the administrative relief after using both Lemon Squeezy and Paddle; SoloBuild compares their 5% plus 50-cent base pricing with Stripe's layered charges. OCH Platform demonstrates separate Stripe Tax activation, and Stephen S. demonstrates Managed Payments checkout setup with a tax-classification requirement. The disagreements concern coverage, total fees, product fit, and migration timing. TechWealth Hub champions selective Managed Payments, while Captain Vova identifies coverage limits in the version they discuss. Folioquest, heyymilian, and Gaurav Tiwari report Lemon Squeezy's March 31, 2027 shutdown; Gaurav prioritizes license keys, eligibility, and replacement links over promotional pricing. [heyymilian — 0R3CB1EcgKA @ 00:02:37]",
       "key_metrics": [
         {
           "label": "Paddle pay-as-you-go base fee",
@@ -3220,7 +3245,7 @@
           "value": "5% plus $0.50 per checkout transaction",
           "confidence": "attributed_practitioner_claim",
           "context": "SoloBuild says this plan has no monthly fee and includes tax handling, fraud protection, subscriptions, and customer billing support.",
-          "source": "SoloBuild ([i05UCC3UvNY @ 00:05:19])"
+          "source": "[SoloBuild — i05UCC3UvNY @ 00:05:19]"
         },
         {
           "label": "Managed Payments domestic-card estimate",
@@ -3228,7 +3253,7 @@
           "value": "6.4% plus $0.30",
           "confidence": "attributed_practitioner_claim",
           "context": "heyymilian adds the stated standard domestic-card processing fee and Managed Payments surcharge, explicitly describing the result as their arithmetic.",
-          "source": "heyymilian ([0R3CB1EcgKA @ 00:05:11])"
+          "source": "[heyymilian — 0R3CB1EcgKA @ 00:05:11]"
         },
         {
           "label": "Paddle payout minimum",
@@ -3236,7 +3261,7 @@
           "value": "$100 minimum; monthly payout sent by the fifteenth",
           "confidence": "attributed_practitioner_claim",
           "context": "SoloBuild says the balance converts on the first and Paddle sends payment by the fifteenth when the minimum has been reached.",
-          "source": "SoloBuild ([i05UCC3UvNY @ 00:05:36])"
+          "source": "[SoloBuild — i05UCC3UvNY @ 00:05:36]"
         },
         {
           "label": "Reported Lemon Squeezy processing cutoff",
@@ -3244,7 +3269,7 @@
           "value": "March 31, 2027, including subscription renewals",
           "confidence": "attributed_practitioner_claim",
           "context": "heyymilian reports that Lemon Squeezy's migration page gives this final processing date and says extensions will not be offered.",
-          "source": "heyymilian ([0R3CB1EcgKA @ 00:00:00])"
+          "source": "[heyymilian — 0R3CB1EcgKA @ 00:00:00]"
         }
       ],
       "sections": [
@@ -3783,7 +3808,7 @@
           "relevance": "Practitioner migration sequence covering exports, payment-method handling, testing, replacement links, and customer communication."
         }
       ],
-      "revision": "0a11e848f67b4447"
+      "revision": "5db229a23d06393b"
     },
     {
       "id": "Q6",
@@ -3797,7 +3822,7 @@
       "subtitle": "GoHighLevel, Systeme.io, ClickFunnels, Shopify, SamCart, WPFunnels, and WooCommerce implementations, plus DM automation and post-purchase delivery",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "The common play is a related checkout add-on, a post-payment offer, and delivery tied to what the buyer actually purchased. Marketing Mark demonstrates a $27 checkout becoming $44 with a $17 bump; Maik Kleinert reports a $7 product producing a $57 order. The builders connect products, prices, page elements, acceptance buttons, and access workflows rather than stopping at persuasive copy. Their alternatives matter: Zero to Launch starts with a bump, Knola builds the upsell first, and SamCart distinguishes additive offers from prorated upgrades. Default selection, downsell structure, and funnel length also differ. Social Nest Marketing encounters oversized files, broken routing, and mismatched prices; Prompt On Fire warns that a purchase tag does not book a call.",
+      "executive_summary": "The common play is a related checkout add-on, a post-payment offer, and delivery tied to what the buyer actually purchased. Marketing Mark demonstrates a $27 checkout becoming $44 with a $17 bump; Maik Kleinert reports a $7 product producing a $57 order. The builders connect products, prices, page elements, acceptance buttons, and access workflows rather than stopping at persuasive copy. Their alternatives matter: Zero to Launch starts with a bump, Knola builds the upsell first, and SamCart distinguishes additive offers from prorated upgrades. Default selection, downsell structure, and funnel length also differ. Social Nest Marketing encounters oversized files, broken routing, and mismatched prices; Prompt On Fire warns that a purchase tag does not book a call. [Marketing Mark — qUqLPLYblBI @ 00:03:11]",
       "key_metrics": [
         {
           "label": "GoHighLevel checkout with bump",
@@ -3805,7 +3830,7 @@
           "value": "$27 + $17 = $44",
           "confidence": "attributed_practitioner_claim",
           "context": "Marketing Mark toggles the $17 bump on a $27 main offer and shows the checkout charging $44 for both products.",
-          "source": "Marketing Mark ([qUqLPLYblBI @ 00:03:11])"
+          "source": "[Marketing Mark — qUqLPLYblBI @ 00:03:11]"
         },
         {
           "label": "DM-connected product bundle",
@@ -3813,7 +3838,7 @@
           "value": "$7 entry product; $57 three-product order",
           "confidence": "attributed_practitioner_claim",
           "context": "Maik Kleinert describes the $7 product with a mini course reduced from $27 to $20 and another product reduced from $47 to $30.",
-          "source": "Maik Kleinert | Content-to-Conversion Systems ([pE2Z7vTYfSw @ 00:03:27])"
+          "source": "Maik Kleinert | [Content-to-Conversion Systems — pE2Z7vTYfSw @ 00:03:27]"
         },
         {
           "label": "SamCart bump acceptance benchmark",
@@ -3821,7 +3846,7 @@
           "value": "30 to 40%",
           "confidence": "attributed_practitioner_claim",
           "context": "Scott Moran describes this as a good order-bump acceptance rate, while saying upsell acceptance varies with the offer's price.",
-          "source": "SamCart ([UxhtBuVj4gY @ 00:25:13])"
+          "source": "[SamCart — UxhtBuVj4gY @ 00:25:13]"
         },
         {
           "label": "Watercolor downsell payment schedule",
@@ -3829,7 +3854,7 @@
           "value": "$10 each month; three payments; zero trial period",
           "confidence": "attributed_practitioner_claim",
           "context": "Zero to Launch configures the same landscapes course as a payment-plan downsell after presenting it as a $29 one-time upsell.",
-          "source": "Zero to Launch ([PX4xnrhsmpM @ 00:11:46])"
+          "source": "[Zero to Launch — PX4xnrhsmpM @ 00:11:46]"
         }
       ],
       "sections": [
@@ -4368,7 +4393,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "7c530e61b29bbf17"
+      "revision": "331cc00dbf9e3817"
     },
     {
       "id": "Q7",
@@ -4382,7 +4407,7 @@
       "subtitle": "Low-ticket entry offers, ad-cost recovery, paid email-list growth, HighLevel builds, affiliate monetization, and coaching or agency funnel examples",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners converge on a buyer-acquisition engine: sell a small, relevant result, recover acquisition spending through the offer stack, then sell the next useful product or service. Pete McPherson packages tools, systems, and strategy; Jonathan Montoya compares average cart value against customer acquisition cost; Pam Obasa adds a private invitation into coaching. The implementation can use HighLevel, Funnel Freedom, or system.io, with checkout bumps, upsells, delivery, and email follow-up. The disagreements matter. Mike at Sell Your Service reserves SLO for a customer-to-affiliate model paying full front-end commissions. Daniel Fazio demands immediate cash recovery, while Solo Marketer Funnels allows several days. Refund policies, entry prices, advertising budgets, and scaling methods also diverge. Failed trials, stalled ascension, broken checkout connections, and ad-account shutdowns expose the operational limits.",
+      "executive_summary": "The practitioners converge on a buyer-acquisition engine: sell a small, relevant result, recover acquisition spending through the offer stack, then sell the next useful product or service. Pete McPherson packages tools, systems, and strategy; Jonathan Montoya compares average cart value against customer acquisition cost; Pam Obasa adds a private invitation into coaching. The implementation can use HighLevel, Funnel Freedom, or system.io, with checkout bumps, upsells, delivery, and email follow-up. The disagreements matter. Mike at Sell Your Service reserves SLO for a customer-to-affiliate model paying full front-end commissions. Daniel Fazio demands immediate cash recovery, while Solo Marketer Funnels allows several days. Refund policies, entry prices, advertising budgets, and scaling methods also diverge. Failed trials, stalled ascension, broken checkout connections, and ad-account shutdowns expose the operational limits. [Daniel Fazio — By4MPc6yyFA @ 00:05:13]",
       "key_metrics": [
         {
           "label": "Montoya's reported average cart value",
@@ -4390,7 +4415,7 @@
           "value": "$45",
           "confidence": "attributed_practitioner_claim",
           "context": "Jonathan Montoya reports a rounded $45 average cart value after combining front-end sales, order bumps, upsells, and downsells; this is not the $5 entry price.",
-          "source": "Jonathan Montoya ([lJzDn-Qma9o @ 00:12:14])"
+          "source": "[Jonathan Montoya — lJzDn-Qma9o @ 00:12:14]"
         },
         {
           "label": "Fazio's initial order value",
@@ -4398,7 +4423,7 @@
           "value": "About $2,500",
           "confidence": "attributed_practitioner_claim",
           "context": "Daniel Fazio reports approximately $2,000 to $2,500 in customer acquisition cost against an average initial order value of about $2,500.",
-          "source": "Daniel Fazio ([By4MPc6yyFA @ 00:05:13])"
+          "source": "[Daniel Fazio — By4MPc6yyFA @ 00:05:13]"
         },
         {
           "label": "Obasa's early funnel milestone",
@@ -4406,7 +4431,7 @@
           "value": "$65,000 in 35 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Pam Obasa attributes this early business milestone to the funnel that moves low-ticket buyers toward higher-ticket coaching.",
-          "source": "Pam Obasa ([Kgj8rFDeRIs @ 00:02:27])"
+          "source": "[Pam Obasa — Kgj8rFDeRIs @ 00:02:27]"
         },
         {
           "label": "Bjerk's entry-price conversion change",
@@ -4414,7 +4439,7 @@
           "value": "Conversions tripled after changing $27 to $17",
           "confidence": "attributed_practitioner_claim",
           "context": "Allie Bjerk describes their own price test during Mariana Henninger's interview; they separately warn that conversion volume must be considered alongside cart value.",
-          "source": "Mariana Henninger ([Ii70ybaGJ68 @ 00:08:19])"
+          "source": "[Mariana Henninger — Ii70ybaGJ68 @ 00:08:19]"
         }
       ],
       "sections": [
@@ -4953,7 +4978,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "bcdc9c49a0379cbb"
+      "revision": "06c4947300dcf7bb"
     },
     {
       "id": "Q8",
@@ -4967,7 +4992,7 @@
       "subtitle": "Facebook ad strategies, low-ticket advertising math, $24 and $27 offer case studies, reported 11:1 ROAS funnels, PDF sales, and low-ticket-to-high-ticket conversion",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Maria Wendt, Jan Pole, and Sam O'Halloran put acquisition cost against customer spending, not merely the advertised entry price. Their mechanics include order bumps, upsells, angle testing, and separate scaling campaigns. Wendt reports a $160 average first order; Pole describes roughly $30 acquisition costs and customers worth $60–$70. Sarah Tynan uses paid entry products to feed larger offers, while Richard Yu connects content, conversations, products, and calls. Money Talk With Leon instead reports creator partnerships without ad spending. The disagreements matter: KelvinEcomKings builds freebie-led email funnels, Tynan rejects that approach, Inayah McMillan favors a premium core offer, and Rochelle Be deliberately keeps offers low-ticket. Jamie McAdam and O'Halloran expose the operational friction: delayed upgrades, weak call conversion, misleading tracking, and ads that attract clicks without buyers.",
+      "executive_summary": "Maria Wendt, Jan Pole, and Sam O'Halloran put acquisition cost against customer spending, not merely the advertised entry price. Their mechanics include order bumps, upsells, angle testing, and separate scaling campaigns. Wendt reports a $160 average first order; Pole describes roughly $30 acquisition costs and customers worth $60–$70. Sarah Tynan uses paid entry products to feed larger offers, while Richard Yu connects content, conversations, products, and calls. Money Talk With Leon instead reports creator partnerships without ad spending. The disagreements matter: KelvinEcomKings builds freebie-led email funnels, Tynan rejects that approach, Inayah McMillan favors a premium core offer, and Rochelle Be deliberately keeps offers low-ticket. Jamie McAdam and O'Halloran expose the operational friction: delayed upgrades, weak call conversion, misleading tracking, and ads that attract clicks without buyers. [Jan Pole — J5lslxUECxE @ 00:02:29]",
       "key_metrics": [
         {
           "label": "Wendt's average first order",
@@ -4975,7 +5000,7 @@
           "value": "$160",
           "confidence": "attributed_practitioner_claim",
           "context": "Maria Wendt reports this average across orders, including customers buying only the $24 product and customers buying larger upsell combinations.",
-          "source": "Maria Wendt ([zQQZEPMxT6U @ 00:10:53])"
+          "source": "[Maria Wendt — zQQZEPMxT6U @ 00:10:53]"
         },
         {
           "label": "Pole's acquisition cost",
@@ -4983,7 +5008,7 @@
           "value": "Around $30",
           "confidence": "attributed_practitioner_claim",
           "context": "Jan Pole describes acquiring buyers for a $27 program, with a $17 order bump and additional cross-sells or upsells supporting the economics.",
-          "source": "Jan Pole ([J5lslxUECxE @ 00:02:29])"
+          "source": "[Jan Pole — J5lslxUECxE @ 00:02:29]"
         },
         {
           "label": "Tynan's six-week funnel revenue",
@@ -4991,7 +5016,7 @@
           "value": "$46K revenue; about $6K on ads",
           "confidence": "attributed_practitioner_claim",
           "context": "Sarah Tynan reports these figures for a $47 entry funnel leading through a video sales letter and calls into a $15K mastermind. Tynan separately describes getting $11 back per advertising dollar.",
-          "source": "Sarah Tynan ([fLmxcn5iXmY @ 00:06:41])"
+          "source": "[Sarah Tynan — fLmxcn5iXmY @ 00:06:41]"
         },
         {
           "label": "Leon's creator-partnership sales",
@@ -4999,7 +5024,7 @@
           "value": "Over $700,000 in two days",
           "confidence": "attributed_practitioner_claim",
           "context": "Money Talk With Leon attributes the PDF-guide sales to a marketing approach without ad spending, describing a 50/50 partnership with a creator with whom Leon already had a commercial relationship.",
-          "source": "Money Talk With Leon ([Qqjup9J9CdI @ 00:04:33])"
+          "source": "[Money Talk With Leon — Qqjup9J9CdI @ 00:04:33]"
         }
       ],
       "sections": [
@@ -5538,7 +5563,7 @@
           "relevance": "Practitioner testimony on purchase intent, click cost, and the limits of click-led creative judgments."
         }
       ],
-      "revision": "2ed34904077a4b22"
+      "revision": "f97e793dc504fcef"
     },
     {
       "id": "Q9",
@@ -5552,7 +5577,7 @@
       "subtitle": "Skool membership tiers and pricing, free-to-paid failures, Whop course subscriptions, mastermind platforms, and comparisons with Circle, Mighty Networks, and Kajabi",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Community operators converge on simplicity, clear member direction, and recurring interaction, not merely accumulating lessons. Adnan Pilditch reports $45,000 in recurring revenue in 11 days, then describes onboarding repairs that reduced churn from 17% to 11%. Skool News demonstrates tier-specific courses, events, upgrades, and grandfathered pricing; Guides by Leonard connects Whop subscriptions to classroom access and timed lessons. The platform reviewers distinguish Skool's concentrated learning experience from Circle's customization, Whop's storefront, Mighty Networks' branded apps, and WordPress-based masterminds. The acquisition argument remains divided: Calvin Hollywood starts with a deliberately limited free community, while Brian O'Neill recommends one paid group for time-constrained operators. Doug Boughton removes nonpaying members and consolidates around implementation. Pricing, live-streaming, and customization claims also conflict across reviewers.",
+      "executive_summary": "Community operators converge on simplicity, clear member direction, and recurring interaction, not merely accumulating lessons. Adnan Pilditch reports $45,000 in recurring revenue in 11 days, then describes onboarding repairs that reduced churn from 17% to 11%. Skool News demonstrates tier-specific courses, events, upgrades, and grandfathered pricing; Guides by Leonard connects Whop subscriptions to classroom access and timed lessons. The platform reviewers distinguish Skool's concentrated learning experience from Circle's customization, Whop's storefront, Mighty Networks' branded apps, and WordPress-based masterminds. The acquisition argument remains divided: Calvin Hollywood starts with a deliberately limited free community, while Brian O'Neill recommends one paid group for time-constrained operators. Doug Boughton removes nonpaying members and consolidates around implementation. Pricing, live-streaming, and customization claims also conflict across reviewers. [Tool Clash — kM_eK170wvg @ 00:01:33]",
       "key_metrics": [
         {
           "label": "Pilditch launch revenue",
@@ -5560,7 +5585,7 @@
           "value": "$45,000 in recurring revenue in 11 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Adnan Pilditch reports this result after replacing a silent Discord community with a paid Skool community.",
-          "source": "Adnan Pilditch ([mf1WAw0FyaI @ 00:00:15])"
+          "source": "[Adnan Pilditch — mf1WAw0FyaI @ 00:00:15]"
         },
         {
           "label": "Pilditch churn repair",
@@ -5568,7 +5593,7 @@
           "value": "17% churn reduced to 11%",
           "confidence": "attributed_practitioner_claim",
           "context": "Pilditch describes unclear onboarding and their absence during the Skool Games, followed by a clear onboarding video, roadmap, inactive-member messages, and a three-day activation path.",
-          "source": "Adnan Pilditch ([mf1WAw0FyaI @ 00:02:27])"
+          "source": "[Adnan Pilditch — mf1WAw0FyaI @ 00:02:27]"
         },
         {
           "label": "Skool Hobby pricing reported by Crawford",
@@ -5576,7 +5601,7 @@
           "value": "$9 per month plus a 10% transaction fee",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Crawford describes unlimited members, courses, videos, and live calls, but no custom URL or affiliates on Hobby.",
-          "source": "Matt Crawford ([1Ch6SNdLTJY @ 00:00:47])"
+          "source": "[Matt Crawford — 1Ch6SNdLTJY @ 00:00:47]"
         },
         {
           "label": "Boughton founding-member invitation",
@@ -5584,7 +5609,7 @@
           "value": "$47 per month or $284 for the year",
           "confidence": "attributed_practitioner_claim",
           "context": "Boughton presents these invitation prices before a planned public price of $97 per month or $1,000 per year.",
-          "source": "Doug Boughton ([8lz_gy-Osw8 @ 00:21:48])"
+          "source": "[Doug Boughton — 8lz_gy-Osw8 @ 00:21:48]"
         }
       ],
       "sections": [
@@ -6123,7 +6148,7 @@
           "relevance": "Firsthand platform-testing expense and abandoned Kajabi launch described in Chapter Q9."
         }
       ],
-      "revision": "572145c92c951f05"
+      "revision": "47af12942ccba81d"
     },
     {
       "id": "Q10",
@@ -6137,7 +6162,7 @@
       "subtitle": "Course-launch comparisons, cohort economics and design, Kajabi cohort walkthroughs, cohort-platform selection, evergreen selling challenges, and transitions away from cohorts",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "The shared operating priority is student progress, but the practitioners disagree about which delivery model produces it most reliably. Lydia Martin builds timed milestones and live implementation into cohorts; Justin Moore and Sunny Lenarduzzi combine on-demand instruction with live support. Brittany Darrington and Christina Rava favor testing live before automating, while Yulia Tarbath recommends evergreen for new health coaches. Martin reports over $200,000 from six Digital Clutter Cure launches; Moore reports falling enrollment after raising cohort tuition to $3,000. Bryan McAnulty offers rolling launches: accept purchases continuously, but release access on the next group start date. Kajabi walkthroughs show cohort-specific content and embedded calls, alongside notification and upgrade-cost concerns. Jessica Lackey puts the economic constraint plainly: size expenses for post-peak demand, not the largest launch.",
+      "executive_summary": "The shared operating priority is student progress, but the practitioners disagree about which delivery model produces it most reliably. Lydia Martin builds timed milestones and live implementation into cohorts; Justin Moore and Sunny Lenarduzzi combine on-demand instruction with live support. Brittany Darrington and Christina Rava favor testing live before automating, while Yulia Tarbath recommends evergreen for new health coaches. Martin reports over $200,000 from six Digital Clutter Cure launches; Moore reports falling enrollment after raising cohort tuition to $3,000. Bryan McAnulty offers rolling launches: accept purchases continuously, but release access on the next group start date. Kajabi walkthroughs show cohort-specific content and embedded calls, alongside notification and upgrade-cost concerns. Jessica Lackey puts the economic constraint plainly: size expenses for post-peak demand, not the largest launch. [Lydia Martin | Your Online Business Mentor — YiBzy9MyAzU @ 00:02:34]",
       "key_metrics": [
         {
           "label": "Digital Clutter Cure launch revenue",
@@ -6145,7 +6170,7 @@
           "value": "Over $200,000 from six launches in the first two years",
           "confidence": "attributed_practitioner_claim",
           "context": "Lydia Martin reports this revenue for Digital Clutter Cure after selling the program first and delivering it live, week by week.",
-          "source": "Lydia Martin | Your Online Business Mentor ([YiBzy9MyAzU @ 00:02:34])"
+          "source": "Lydia Martin | [Your Online Business Mentor — YiBzy9MyAzU @ 00:02:34]"
         },
         {
           "label": "Brand Deal Wizard price reversal",
@@ -6153,7 +6178,7 @@
           "value": "$1,000 to $2,000 to $3,000; enrollment fell at $3,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Justin Moore reports cohorts of 42 and then 48 after the increase to $2,000, followed by lower enrollment after the next increase to $3,000.",
-          "source": "Creator Debates: Make Smart Decisions ([k6ZAJQVLTGc @ 00:11:33])"
+          "source": "[Creator Debates: Make Smart Decisions — k6ZAJQVLTGc @ 00:11:33]"
         },
         {
           "label": "Lackey's cohort capacity",
@@ -6161,7 +6186,7 @@
           "value": "20 people",
           "confidence": "attributed_practitioner_claim",
           "context": "Jessica Lackey says they size their cohorts at 20 because their audience growth is relatively linear and they prefer sizing for post-peak demand.",
-          "source": "Jessica Lackey ([he4Uj-EhNfI @ 00:18:34])"
+          "source": "[Jessica Lackey — he4Uj-EhNfI @ 00:18:34]"
         },
         {
           "label": "Maven transaction share",
@@ -6169,7 +6194,7 @@
           "value": "10% of sales transactions",
           "confidence": "attributed_practitioner_claim",
           "context": "Wealthy Coaches describes Maven as taking a transaction share instead of charging a monthly fee, with instructor applications and course listings.",
-          "source": "Wealthy Coaches ([jgHPgSxHm2o @ 00:10:54])"
+          "source": "[Wealthy Coaches — jgHPgSxHm2o @ 00:10:54]"
         }
       ],
       "sections": [
@@ -6708,7 +6733,7 @@
           "relevance": "Firsthand testimony on launch exhaustion and the move toward evergreen enrollment."
         }
       ],
-      "revision": "ed4ef26a018f303b"
+      "revision": "0198220fac715698"
     },
     {
       "id": "Q11",
@@ -6722,7 +6747,7 @@
       "subtitle": "beehiiv setup and audience growth, Ad Network tutorials, Substack monetization beyond subscriptions, comparisons with Kit and Buttondown, and platform costs",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Build around a specific reader problem, publish a repeatable format, and use email to sell more than access to another issue. Nicolas Cole prioritizes positioning and Substack discovery; beehiiv's growth demonstration combines social distribution, recommendations, and a seven-day lead magnet. Its advertising tutorials show offer selection, placement, expiry, and reporting. AshuRex reports $1,419.65 over four months, while Stack Receipts shows why advertising averages can fall below software costs. Write • Build • Scale favors narrow mini courses and transformation-led coaching; Matt McGarry favors short live cohorts sold before production. Platform economics remain contested: revenue-share critics emphasize Substack's 10%, whereas Cole values the readers it brings. Free-plan advertising access, cohort duration, and the merits of recorded products also divide the playbooks.",
+      "executive_summary": "Build around a specific reader problem, publish a repeatable format, and use email to sell more than access to another issue. Nicolas Cole prioritizes positioning and Substack discovery; beehiiv's growth demonstration combines social distribution, recommendations, and a seven-day lead magnet. Its advertising tutorials show offer selection, placement, expiry, and reporting. AshuRex reports $1,419.65 over four months, while Stack Receipts shows why advertising averages can fall below software costs. Write • Build • Scale favors narrow mini courses and transformation-led coaching; Matt McGarry favors short live cohorts sold before production. Platform economics remain contested: revenue-share critics emphasize Substack's 10%, whereas Cole values the readers it brings. Free-plan advertising access, cohort duration, and the merits of recorded products also divide the playbooks. [Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:02:09]",
       "key_metrics": [
         {
           "label": "AshuRex newsletter earnings",
@@ -6730,7 +6755,7 @@
           "value": "$1,419.65 over four months",
           "confidence": "attributed_practitioner_claim",
           "context": "AshuRex reports this amount from running their beehiiv newsletter. The figure is reported earnings, not a stated after-cost profit.",
-          "source": "AshuRex ([Pv4BDrAVY-o @ 00:00:00])"
+          "source": "[AshuRex — Pv4BDrAVY-o @ 00:00:00]"
         },
         {
           "label": "McGarry live-cohort revenue",
@@ -6738,7 +6763,7 @@
           "value": "$2.1 million across six live cohorts over two years",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt McGarry reports serving more than 1,200 paying students and launching their first cohort to an email list of 4,000 people.",
-          "source": "Matt McGarry - GrowLetter ([1JVlUJAc6to @ 00:02:09])"
+          "source": "[Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:02:09]"
         },
         {
           "label": "Cole's Substack acquisition share",
@@ -6746,7 +6771,7 @@
           "value": "Over 50% from inside Substack's ecosystem",
           "confidence": "attributed_practitioner_claim",
           "context": "Nicolas Cole describes Write With AI's acquisition history while showing a free list of 114,000 readers and discussing why the publication accepts Substack's revenue share.",
-          "source": "Nicolas Cole ([RaVsgiJeovE @ 00:12:49])"
+          "source": "[Nicolas Cole — RaVsgiJeovE @ 00:12:49]"
         },
         {
           "label": "Claimed advertising offer window",
@@ -6754,7 +6779,7 @@
           "value": "Up to five offers at once; five days to publish",
           "confidence": "attributed_practitioner_claim",
           "context": "beehiiv's offers-based advertising tutorial describes simultaneous claim limits and the publication deadline after an offer is claimed.",
-          "source": "beehiiv ([ELxfeUy81Vk @ 00:00:57])"
+          "source": "[beehiiv — ELxfeUy81Vk @ 00:00:57]"
         }
       ],
       "sections": [
@@ -7318,7 +7343,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "62db5f465c09e7b5"
+      "revision": "e56d4a74467a577a"
     },
     {
       "id": "Q12",
@@ -7332,7 +7357,7 @@
       "subtitle": "Faceless YouTube sales workflows, Instagram case studies, NotebookLM and InVideo AI, Claude-built products, PDF offers, and selling without a large audience",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Richard Yu, Nick Nyxson, and Nataleh Nicole put the buyer's problem ahead of follower count: useful content attracts attention, demonstrates value, and points toward a relevant offer. Success With Sam demonstrates screen recordings, narrated images, NotebookLM planning, and AI-built ebooks; Brem connects branded PDFs to Gumroad checkout. Yu's Instagram route adds keyword comments, automated freebies, and real DM conversations. DIGITAL INCOME PROJECT reports 10,000 followers and over 500,000 views in 30 days, while explicitly separating that audience result from monetization still being tested. The approaches diverge on audience-first versus product-first sequencing, original products versus affiliate arbitrage, and low-ticket entry offers versus larger commissions. The operational friction is concrete: weak early posts, inconsistent AI characters, awkward generated text, unconnected checkout buttons, expensive offers without trust, and affiliate commissions that can disappear after refunds.",
+      "executive_summary": "Richard Yu, Nick Nyxson, and Nataleh Nicole put the buyer's problem ahead of follower count: useful content attracts attention, demonstrates value, and points toward a relevant offer. Success With Sam demonstrates screen recordings, narrated images, NotebookLM planning, and AI-built ebooks; Brem connects branded PDFs to Gumroad checkout. Yu's Instagram route adds keyword comments, automated freebies, and real DM conversations. DIGITAL INCOME PROJECT reports 10,000 followers and over 500,000 views in 30 days, while explicitly separating that audience result from monetization still being tested. The approaches diverge on audience-first versus product-first sequencing, original products versus affiliate arbitrage, and low-ticket entry offers versus larger commissions. The operational friction is concrete: weak early posts, inconsistent AI characters, awkward generated text, unconnected checkout buttons, expensive offers without trust, and affiliate commissions that can disappear after refunds. [Richard Yu — uIJUmvmJnCo @ 00:08:13]",
       "key_metrics": [
         {
           "label": "Faceless Instagram audience experiment",
@@ -7340,7 +7365,7 @@
           "value": "10,000 followers and over 500,000 views in 30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Clay reports the audience result for the AI-driven Instagram account, then says the monetization side is what they are testing next; these are audience figures, not app sales.",
-          "source": "DIGITAL INCOME PROJECT ([h_KMRUYNThE @ 00:12:01])"
+          "source": "[DIGITAL INCOME PROJECT — h_KMRUYNThE @ 00:12:01]"
         },
         {
           "label": "Lila's faceless product sales",
@@ -7348,7 +7373,7 @@
           "value": "Over $13,000 in 3 and 1/2 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Richard Yu attributes this sales result to Lila selling done-for-you digital products without showing their face, alongside an account of a $900 sale burst in less than seven minutes.",
-          "source": "Richard Yu ([oOlis65AmAs @ 00:02:56])"
+          "source": "[Richard Yu — oOlis65AmAs @ 00:02:56]"
         },
         {
           "label": "Small-channel PDF illustration",
@@ -7356,7 +7381,7 @@
           "value": "1,000 views; 1% buying; $49 guide; $490 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "One Person Business presents an imagined conversion example: ten buyers purchase a $49 guide. The speaker introduces this as illustrative arithmetic rather than an observed channel result.",
-          "source": "One Person Business ([2IiIYnZmTg0 @ 00:00:37])"
+          "source": "[One Person Business — 2IiIYnZmTg0 @ 00:00:37]"
         },
         {
           "label": "Early Instagram traction bottleneck",
@@ -7364,7 +7389,7 @@
           "value": "17 uploads before a post exceeded 2,000 views",
           "confidence": "attributed_practitioner_claim",
           "context": "Clay reports that the initial AI influencer post received about 400 views and that simply uploading a few more times did not immediately produce a breakout.",
-          "source": "DIGITAL INCOME PROJECT ([h_KMRUYNThE @ 00:06:12])"
+          "source": "[DIGITAL INCOME PROJECT — h_KMRUYNThE @ 00:06:12]"
         }
       ],
       "sections": [
@@ -7903,11 +7928,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "21830a27088fb343"
+      "revision": "38ead4e492628b36"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 67048,
+  "total_word_count": 67124,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol003_digital_product_corpus.json.",
-  "updated_at": "2026-11-24T15:53:32Z"
+  "updated_at": "2026-11-25T14:39:52Z"
 }

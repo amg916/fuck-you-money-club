@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree public janitorial work is won on registration discipline, mandatory site visits, airtight compliance, and cash reserves deep enough to float payroll through net 30 to 60 terms plus about 30 extra days for new vendors. The street math is specific: divide cost by 0.8 for a true 20% margin, stack 15% payroll tax, 30% overhead, and 20% profit on a production-rate labor build, and bill federal work off 1,920 hours, not 2,080, or risk Department of Labor back pay. Winning technical volumes lean on quality-control plans, staffing plans, and green chemistry. The live split is over price: Sheenapreneur calls janitorial a bottom-feeder market where agencies usually pick the lowest bid, while Commercial Cleaning CEO and GovKidMethod report weighted, best-value scoring where past performance and technical approach can beat the cheapest number.
+Practitioners agree public janitorial work is won on registration discipline, mandatory site visits, airtight compliance, and cash reserves deep enough to float payroll through net 30 to 60 terms plus about 30 extra days for new vendors. The street math is specific: divide cost by 0.8 for a true 20% margin, stack 15% payroll tax, 30% overhead, and 20% profit on a production-rate labor build, and bill federal work off 1,920 hours, not 2,080, or risk Department of Labor back pay. Winning technical volumes lean on quality-control plans, staffing plans, and green chemistry. The live split is over price: Sheenapreneur calls janitorial a bottom-feeder market where agencies usually pick the lowest bid, while Commercial Cleaning CEO and GovKidMethod report weighted, best-value scoring where past performance and technical approach can beat the cheapest number. [GovKidMethod — dr59GJ2T5v4 @ 00:45:10]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| True 20% Margin Monthly Price | About $3,729/month on about $2,983/month in total cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Small Business Bid School ([uARedcLLS5c @ 00:02:12]) |
-| Federal Billable Hours Per Year | 1,920 billable hours out of 2,080 paid hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovKidMethod ([dr59GJ2T5v4 @ 00:43:54]) |
-| Five-Year Federal Janitorial Spend | About $10B over five fiscal years (DoD $5.3B, GSA about $1.6B) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovKidMethod ([ua_m84N0cwA @ 00:02:54]) |
-| Production-Rate Monthly Bid | $4,972/month for 25,000 sq ft cleaned 4 days a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | victoria menifee ([5htVyehKCRo @ 01:14:23]) |
+| True 20% Margin Monthly Price | About $3,729/month on about $2,983/month in total cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Small Business Bid School — uARedcLLS5c @ 00:02:12] |
+| Federal Billable Hours Per Year | 1,920 billable hours out of 2,080 paid hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GovKidMethod — dr59GJ2T5v4 @ 00:43:54] |
+| Five-Year Federal Janitorial Spend | About $10B over five fiscal years (DoD $5.3B, GSA about $1.6B) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GovKidMethod — ua_m84N0cwA @ 00:02:54] |
+| Production-Rate Monthly Bid | $4,972/month for 25,000 sq ft cleaned 4 days a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [victoria menifee — 5htVyehKCRo @ 01:14:23] |
 
 ## The Practitioner Consensus
 

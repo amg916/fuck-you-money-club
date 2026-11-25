@@ -62,7 +62,8 @@
           "detection_metric": "Customer confusion inquiries, chargeback ratio >1%, and RDAP HTTP 429 response rate",
           "fallback": "Use ICANN CZDS bulk zone files + SOS LLC cross-matching instead of high-frequency WHOIS scraping, and present mailers strictly as a private technical diagnostic audit with real DNS/sitemap fixes"
         }
-      ]
+      ],
+      "practitioner_reference": "[The AI Blueprint — 1mZ0bWq9y-M @ 00:02:20]"
     },
     {
       "id": "telegram_channel_signal_scraping",
@@ -92,7 +93,8 @@
           "detection_metric": "Telegram FloodWaitError seconds per hour and session disconnect rate",
           "fallback": "Restrict ingestion to passive read-only public broadcast listeners and capture prospects inbound via official Bot API utility bots"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ventra Technologies — b5pi4BcdrKk @ 00:03:12]"
     },
     {
       "id": "competitor_intent_comparison_hijacking",
@@ -122,7 +124,8 @@
           "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
           "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Alex Berman — Kjfkoa15cNU @ 00:03:42]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -152,7 +155,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Daniel Davidson — GYTt2lhl7Ms @ 00:09:11]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -182,7 +186,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Unstructured — ruilmyfVgrI @ 00:17:28]"
     },
     {
       "id": "saas_technographic_churn_pixel_scraping",
@@ -212,7 +217,8 @@
           "detection_metric": "Crawler HTTP 200 success rate and multi-signal verification (DNS SPF/CNAME + careers-page job-posting confirmation)",
           "fallback": "Combine passive DNS TXT/CNAME monitoring with job-posting technographic mentions to confirm true vendor switches before routing"
         }
-      ]
+      ],
+      "practitioner_reference": "[The AI Blueprint — 1mZ0bWq9y-M @ 00:02:20]"
     },
     {
       "id": "sec_edgar_8k_vendor_trigger_arbitrage",
@@ -242,7 +248,8 @@
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Mikey No Code — i4z0kCcByY8 @ 00:29:31]"
     },
     {
       "id": "patent_trademark_office_action_arbitrage",
@@ -272,7 +279,8 @@
           "detection_metric": "100% private commercial disclosure compliance and licensed IP counsel review on all legal service offers",
           "fallback": "Operate strictly as a transparent legal-marketing directory or software platform connecting applicants with licensed USPTO trademark attorneys"
         }
-      ]
+      ],
+      "practitioner_reference": "[Matt Williams — KeqxPxb_sak @ 00:03:57]"
     },
     {
       "id": "review_gating_reputation_extortion_funnels",
@@ -302,7 +310,8 @@
           "detection_metric": "Zero fake-review generation and equal review-link routing regardless of sentiment score",
           "fallback": "Provide 100% FTC-compliant post-service review invitations to all customers equally and flag only genuine platform-TOS-violating spam reviews"
         }
-      ]
+      ],
+      "practitioner_reference": "[Mikey No Code — i4z0kCcByY8 @ 00:29:31]"
     },
     {
       "id": "amazon_asin_hijack_brand_protection_trigger",
@@ -332,7 +341,8 @@
           "detection_metric": "Zero false counterfeit filings and 100% unilateral Colgate-policy / material-difference legal review",
           "fallback": "Enforce strictly via lawful unilateral MAP policies, warranty/packaging material-difference rules, and supply-chain lot serialization rather than false IP strikes"
         }
-      ]
+      ],
+      "practitioner_reference": "[ArriSse Corp — XKoGenFWVHs @ 00:04:40]"
     },
     {
       "id": "ssl_ada_wcag_compliance_scanner_outbound",
@@ -362,7 +372,8 @@
           "detection_metric": "Zero 'lawsuit immunity' claims and 100% native HTML/ARIA source-code remediation verification",
           "fallback": "Never claim a single JS snippet prevents lawsuits; deliver verifiable HTML/liquid template code fixes, manual screen-reader testing, and accurate WCAG audit logs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ventra Technologies — b5pi4BcdrKk @ 00:03:12]"
     },
     {
       "id": "llm_citation_geo_poisoning",
@@ -392,7 +403,8 @@
           "detection_metric": "Zero hidden-DOM text elements and weekly AI citation share-of-voice regression tracking",
           "fallback": "Rely strictly on visible, factual structured data tables, schema.org JSON-LD markup, and corroborated placements across multiple independent trade publications"
         }
-      ]
+      ],
+      "practitioner_reference": "[Cognitive Capital — j2Bqq0VTv0o @ 00:05:27]"
     },
     {
       "id": "cloud_ai_startup_credit_aggregation_arbitrage",
@@ -423,7 +435,8 @@
           "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
           "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration"
         }
-      ]
+      ],
+      "practitioner_reference": "[Sabrina Ramonov 🍄 — I1NSFLOBQvc @ 00:02:39]"
     },
     {
       "id": "free_tier_api_waterfall_multiplexing",
@@ -454,7 +467,8 @@
           "detection_metric": "Real-time HTTP 429/402 error rate per upstream provider and remaining monthly free-pool runway",
           "fallback": "Maintain 40+ interchangeable upstream adapters, prioritize local graph cache hits, and fall back to direct public-web/DNS/MX extraction when free quotas tighten"
         }
-      ]
+      ],
+      "practitioner_reference": "[LearnAI Today — Pd96DxQ36U8 @ 00:04:39]"
     },
     {
       "id": "free_trial_concierge_cpa_arbitrage",
@@ -485,7 +499,8 @@
           "detection_metric": "Day-30 and Day-60 paid retention rate (%) per traffic source and partner program",
           "fallback": "Qualify applicants on active business status, embed sticky daily-use workflows (live phone numbers, domain DNS, CRM pipelines) into the free setup, and blend CPA offers with 30–40% recurring rev-share programs"
         }
-      ]
+      ],
+      "practitioner_reference": "[The AI Blueprint — 1mZ0bWq9y-M @ 00:02:20]"
     },
     {
       "id": "aged_high_karma_social_account_brokerage",
@@ -516,7 +531,8 @@
           "detection_metric": "Zero cross-account vote ring activity and daily public-incognito visibility verification",
           "fallback": "Enforce strict zero-cross-interaction rules between fleet accounts, isolate every persona on dedicated cellular proxies, and never link raw affiliate URLs directly"
         }
-      ]
+      ],
+      "practitioner_reference": "[The AI Blueprint — 1mZ0bWq9y-M @ 00:02:20]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -547,7 +563,8 @@
           "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
-      ]
+      ],
+      "practitioner_reference": "[Sean Standberry — 5558JLgLk50 @ 00:11:13]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -578,7 +595,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[Sohaib — lvzJJWDX0ec @ 00:06:50]"
     },
     {
       "id": "telecom_voice_traffic_pumping_8yy_sms_arbitrage",
@@ -609,7 +627,8 @@
           "detection_metric": "Per-OCN inbound/outbound traffic ratio and zero synthetic/auto-dialed CDR patterns",
           "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require 100% genuine human user initiation with STIR/SHAKEN attestation"
         }
-      ]
+      ],
+      "practitioner_reference": "[David Alex — Ucjk1DJkxuE @ 00:08:42]"
     },
     {
       "id": "high_risk_payfac_iso_mid_cascading_arbitrage",
@@ -640,7 +659,8 @@
           "detection_metric": "Real-time Early Fraud Warning (EFW / TC40 / SAFE) ratio and mandatory RDR auto-refund activation at 0.50% dispute velocity",
           "fallback": "Enforce mandatory 10% rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ventra Technologies — b5pi4BcdrKk @ 00:03:12]"
     },
     {
       "id": "cipa_vppa_wiretap_pixel_settlement_arbitrage",
@@ -671,7 +691,8 @@
           "detection_metric": "Counsel rejection rate by coverage and evidence defect",
           "fallback": "Close unsupported matters and offer authorized privacy-remediation audits instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[Brendan Jowett — Ky2Z6kGp1Vk @ 00:02:28]"
     },
     {
       "id": "web2app_quiz_subscription_billing_bypass",
@@ -702,7 +723,8 @@
           "detection_metric": "Store review violations and billing-related complaint rate",
           "fallback": "Use approved in-app billing where required and simplify subscription disclosures and cancellation"
         }
-      ]
+      ],
+      "practitioner_reference": "[AI Business Tools & Automation — PKHb0KLNOIg @ 00:06:57]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -733,7 +755,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Brendan Jowett — Ky2Z6kGp1Vk @ 00:07:54]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -803,7 +826,7 @@
       "subtitle": "AI-first service models, small-business agents, marketing solutions, agency-building case studies, and the practical difficulties of selling automations.",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Sell the business result, not the workflow. Nate Herk and Tom Crawshaw center offers on time, money, and focus; Nick Saraev starts with leads and expands into downstream bottlenecks. Mikey No Code packages lead response, qualification, and reporting at $2,500 setup plus $750 monthly. Bo Sar sells finished outcomes and reusable AI-first systems, while Jordan Platten, Alex Andreessen, and Kenzi Touadi put customer acquisition at the center. The execution choices differ sharply: Jacob Kaz minimizes demonstrations, Noah Epstein collects payment before building, and Hyperautomation Labs starts with a free case-study project. Sabrina Ramonov and Zubair Trabzada challenge easy-money narratives. Their objections concern messy integrations, support labor, staffing, and confusing education revenue with agency revenue—not whether useful automation creates value.",
+      "executive_summary": "Sell the business result, not the workflow. Nate Herk and Tom Crawshaw center offers on time, money, and focus; Nick Saraev starts with leads and expands into downstream bottlenecks. Mikey No Code packages lead response, qualification, and reporting at $2,500 setup plus $750 monthly. Bo Sar sells finished outcomes and reusable AI-first systems, while Jordan Platten, Alex Andreessen, and Kenzi Touadi put customer acquisition at the center. The execution choices differ sharply: Jacob Kaz minimizes demonstrations, Noah Epstein collects payment before building, and Hyperautomation Labs starts with a free case-study project. Sabrina Ramonov and Zubair Trabzada challenge easy-money narratives. Their objections concern messy integrations, support labor, staffing, and confusing education revenue with agency revenue—not whether useful automation creates value. [The AI Architects | Tom Crawshaw — HMo8ixMd4ts @ 00:08:15]",
       "key_metrics": [
         {
           "label": "Nate Herk's first LinkedIn agent sale",
@@ -811,7 +834,7 @@
           "value": "$1,200",
           "confidence": "attributed_practitioner_claim",
           "context": "Nate describes selling freedom from researching and writing LinkedIn posts, rather than selling workflow nodes or the underlying model.",
-          "source": "Nate Herk | AI Automation ([SAerRtQLD0I @ 00:00:21])"
+          "source": "Nate Herk | [AI Automation — SAerRtQLD0I @ 00:00:21]"
         },
         {
           "label": "Real estate growth suite commercial terms",
@@ -819,7 +842,7 @@
           "value": "$2,500 setup; $750 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Mikey's example offer covers three agents, account connections, customization, testing, and ongoing operations. These are package terms, not reported client receipts.",
-          "source": "Mikey No Code ([i4z0kCcByY8 @ 00:29:31]; [i4z0kCcByY8 @ 00:29:51])"
+          "source": "Mikey No Code ([Practitioner — i4z0kCcByY8 @ 00:29:31]; [Practitioner — i4z0kCcByY8 @ 00:29:51])"
         },
         {
           "label": "Zubair's consultancy revenue",
@@ -827,7 +850,7 @@
           "value": "$10,000–$15,000 average monthly; $30,000 highest month",
           "confidence": "attributed_practitioner_claim",
           "context": "Zubair separates consultancy revenue from the larger cumulative revenue figure whose majority came from the teaching community.",
-          "source": "Zubair Trabzada | AI Workshop ([XUYvDbAv1IA @ 00:01:14])"
+          "source": "Zubair Trabzada | [AI Workshop — XUYvDbAv1IA @ 00:01:14]"
         },
         {
           "label": "Kenzi's firsthand cold-calling workload",
@@ -835,7 +858,7 @@
           "value": "150 businesses called per day; two or three calls booked",
           "confidence": "attributed_practitioner_claim",
           "context": "Kenzi recalls the volume of rejection involved in building the marketing agency, describing most calls as learning rather than bookings.",
-          "source": "Kenzi Touadi ([y9NQp6gTMNk @ 00:11:14])"
+          "source": "[Kenzi Touadi — y9NQp6gTMNk @ 00:11:14]"
         }
       ],
       "sections": [
@@ -1374,7 +1397,7 @@
           "relevance": "Firsthand practitioner testimony on outreach workload and booked-call outcomes."
         }
       ],
-      "revision": "5fa22c85e14cbafb"
+      "revision": "fe71a2be84630e1c"
     },
     {
       "id": "Q2",
@@ -1388,7 +1411,7 @@
       "subtitle": "Brett Williams’s one-person design business, the productized-service model behind it, and practitioners’ perspectives on pricing, client acquisition, delivery, profitability, replication, and sustainability—including skepticism about its million-dollar revenue claims.",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Brett Williams sells immediate access to a defined design service, not an unlimited production team: clients queue requests, prioritize one active item, and receive finished work asynchronously. Harry Roper and Demandflow also favor recurring payment and repeatable delivery, while using different onboarding and communication systems. Williams reports a $5,000 monthly package and teaches five clients at that price rather than copying their largest solo workload. Figma, Trello, Stripe, and Webflow support the operation; quality, speed, and strict boundaries support delivery. Acquisition remains separate from packaging: Roper reactivated previous clients, while Williams used launch exposure, communities, referrals, and public business updates. Bal Sieber disputes subscription-first selling to strangers and favors proving results before offering recurring service. Demandflow instead schedules agreed workdays with a delivery team.",
+      "executive_summary": "Brett Williams sells immediate access to a defined design service, not an unlimited production team: clients queue requests, prioritize one active item, and receive finished work asynchronously. Harry Roper and Demandflow also favor recurring payment and repeatable delivery, while using different onboarding and communication systems. Williams reports a $5,000 monthly package and teaches five clients at that price rather than copying their largest solo workload. Figma, Trello, Stripe, and Webflow support the operation; quality, speed, and strict boundaries support delivery. Acquisition remains separate from packaging: Roper reactivated previous clients, while Williams used launch exposure, communities, referrals, and public business updates. Bal Sieber disputes subscription-first selling to strangers and favors proving results before offering recurring service. Demandflow instead schedules agreed workdays with a delivery team. [Starter Story — dXKzST0FE-A @ 00:04:54]",
       "key_metrics": [
         {
           "label": "Designjoy monthly subscription",
@@ -1396,7 +1419,7 @@
           "value": "$5,000/month",
           "confidence": "attributed_practitioner_claim",
           "context": "Williams identifies this as the most-popular package; quarterly and annual commitments receive discounts, but 99% choose month-to-month.",
-          "source": "Creative Crew with Brad Hussey ([o-UR3rkPgJ4 @ 00:01:36])"
+          "source": "[Creative Crew with Brad Hussey — o-UR3rkPgJ4 @ 00:01:36]"
         },
         {
           "label": "Williams's teaching target",
@@ -1404,7 +1427,7 @@
           "value": "Five clients × $5,000 = $25,000/month",
           "confidence": "attributed_practitioner_claim",
           "context": "Williams teaches this smaller client target instead of reproducing their million-dollar solo workload and associated overwork.",
-          "source": "The Futur ([8vwgUwgH2Js @ 00:43:19])"
+          "source": "[The Futur — 8vwgUwgH2Js @ 00:43:19]"
         },
         {
           "label": "Reported monthly operating tools cost",
@@ -1412,7 +1435,7 @@
           "value": "$176/month",
           "confidence": "attributed_practitioner_claim",
           "context": "Williams reports this operating cost while naming Figma, Webflow hosting, Adobe, and Shutterstock, with free Trello and Airtable. In the Malinowski interview, Williams separately identifies 2.9% Stripe fees and substantial taxes.",
-          "source": "Starter Story ([dXKzST0FE-A @ 00:04:54]); Brett Malinowski ([IvZxfvECZnA @ 00:29:56])"
+          "source": "[Starter Story — dXKzST0FE-A @ 00:04:54]; [Brett Malinowski — IvZxfvECZnA @ 00:29:56]"
         },
         {
           "label": "Roper's launch subscription price",
@@ -1420,7 +1443,7 @@
           "value": "$1,000/month",
           "confidence": "attributed_practitioner_claim",
           "context": "Roper launched at this price, prioritizing monthly recurring revenue over one-time project payments, and reports more signups and greater financial predictability.",
-          "source": "Harry Roper ([rO0i7sGwhCU @ 00:00:00])"
+          "source": "[Harry Roper — rO0i7sGwhCU @ 00:00:00]"
         }
       ],
       "sections": [
@@ -1955,7 +1978,7 @@
           "relevance": "Verbatim practitioner testimony on the workload surrounding the initial launch."
         }
       ],
-      "revision": "84180a1b387afe35"
+      "revision": "4f1c382b52ae0204"
     },
     {
       "id": "Q3",
@@ -1969,7 +1992,7 @@
       "subtitle": "Opportunity-assessment frameworks, workflow mapping, audit sales processes and case studies, AI visibility audits, and Excel agents for audit and compliance.",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Across these sixteen practitioner accounts, the recurring offer is paid diagnosis before development: interview the people doing the work, map expensive friction, rank feasible improvements, and present a priced roadmap. Antonio sells a $1,500–$3,000 bronze audit; Andrew Dunn describes $5,000–$15,000 engagements and a fourteen-day delivery process. Liam Ottley reports progressing from a free audit that cost $30,000 to a $60,000 engagement. Agreement ends at packaging: Carly Meyers permits audit-only delivery and referrals, while Dunn emphasizes implementation and recurring support. Human interviews compete with Orcus self-service intake; custom infrastructure competes with ready-made tools and non-AI integrations. Clifford Almeida sells visibility assessments around buyer prompts, whereas DataSnipper demonstrates evidence-based Excel procedures. Scheduling, adoption, weak discovery, inconsistent economics, and unreliable inputs remain recurring operational checks.",
+      "executive_summary": "Across these sixteen practitioner accounts, the recurring offer is paid diagnosis before development: interview the people doing the work, map expensive friction, rank feasible improvements, and present a priced roadmap. Antonio sells a $1,500–$3,000 bronze audit; Andrew Dunn describes $5,000–$15,000 engagements and a fourteen-day delivery process. Liam Ottley reports progressing from a free audit that cost $30,000 to a $60,000 engagement. Agreement ends at packaging: Carly Meyers permits audit-only delivery and referrals, while Dunn emphasizes implementation and recurring support. Human interviews compete with Orcus self-service intake; custom infrastructure competes with ready-made tools and non-AI integrations. Clifford Almeida sells visibility assessments around buyer prompts, whereas DataSnipper demonstrates evidence-based Excel procedures. Scheduling, adoption, weak discovery, inconsistent economics, and unreliable inputs remain recurring operational checks. [Andrew Dunn | AI Consulting — HPGSE4LXaQA @ 00:02:00]",
       "key_metrics": [
         {
           "label": "Bronze entry-audit price",
@@ -1977,7 +2000,7 @@
           "value": "$1,500–$3,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Antonio describes an intentionally small, fast-to-deliver bronze AI business audit.",
-          "source": "Belt Course ([YaFtlj9qXQc @ 00:04:30])"
+          "source": "[Belt Course — YaFtlj9qXQc @ 00:04:30]"
         },
         {
           "label": "Standard audit delivery cycle",
@@ -1985,7 +2008,7 @@
           "value": "14 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Andrew Dunn describes fourteen steps across seven phases, normally running from signing through audit delivery in fourteen days.",
-          "source": "Andrew Dunn | AI Consulting ([LSmxwtNHu4k @ 00:00:19])"
+          "source": "Andrew Dunn | [AI Consulting — LSmxwtNHu4k @ 00:00:19]"
         },
         {
           "label": "First free audit delivery cost",
@@ -1993,7 +2016,7 @@
           "value": "$30,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Liam Ottley reports Morningside's cost of delivering its initial free steel-company audit; this is delivery expenditure, not an audit fee.",
-          "source": "Liam Ottley ([noivN2hIXLY @ 00:03:53])"
+          "source": "[Liam Ottley — noivN2hIXLY @ 00:03:53]"
         },
         {
           "label": "Existing-client visibility-audit test",
@@ -2001,7 +2024,7 @@
           "value": "5 personalized emails → 2 paid audits",
           "confidence": "attributed_practitioner_claim",
           "context": "Clifford Almeida reports selling two audits to website-care clients with less than thirty minutes of total effort and subsequent ongoing work.",
-          "source": "My Web Audit ([tT1dV4_aC0M @ 00:00:00])"
+          "source": "[My Web Audit — tT1dV4_aC0M @ 00:00:00]"
         }
       ],
       "sections": [
@@ -2545,7 +2568,7 @@
           "relevance": "Verbatim practitioner testimony on charging for discovery before development for Chapter Q3."
         }
       ],
-      "revision": "4c6c018282fc326a"
+      "revision": "968d188f39f2e4d6"
     },
     {
       "id": "Q4",
@@ -2559,7 +2582,7 @@
       "subtitle": "Project-versus-retainer pricing, 90-day client relationships, productized service formats, B2B automations, AI avatars, newsletter services, scope boundaries, and voice-platform costs.",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Nick Saraev, Automate AI Consulting, and Liam Ottley connect recurring revenue to successful delivery, existing trust, and work that continues after installation. Their packages range from maintenance and prepaid build time to ongoing automation partnerships. Jeff Sauer sells accountability through a 90-day relationship; Sean Malone sells the client's problem disappearing rather than the underlying AI. Execution varies sharply: Sean Standberry proposes $500 setup plus $1,000 monthly for avatar content and lead conversion, while Agency Stack Guide illustrates a $297 managed newsletter. Wayfront and Brett Malinowski distinguish fixed deliverables from request queues. Practitioners disagree about beginner retainers, pitch timing, communication access, and account ownership. Their economics checks expose developer hours, client revisions, underused capacity, and voice-platform access fees as decisive parts of the monthly offer.",
+      "executive_summary": "Nick Saraev, Automate AI Consulting, and Liam Ottley connect recurring revenue to successful delivery, existing trust, and work that continues after installation. Their packages range from maintenance and prepaid build time to ongoing automation partnerships. Jeff Sauer sells accountability through a 90-day relationship; Sean Malone sells the client's problem disappearing rather than the underlying AI. Execution varies sharply: Sean Standberry proposes $500 setup plus $1,000 monthly for avatar content and lead conversion, while Agency Stack Guide illustrates a $297 managed newsletter. Wayfront and Brett Malinowski distinguish fixed deliverables from request queues. Practitioners disagree about beginner retainers, pitch timing, communication access, and account ownership. Their economics checks expose developer hours, client revisions, underused capacity, and voice-platform access fees as decisive parts of the monthly offer. [Liam Ottley — kgE01J875dY @ 00:18:22]",
       "key_metrics": [
         {
           "label": "Prepaid build-time example",
@@ -2567,7 +2590,7 @@
           "value": "$100 per hour for 20 hours monthly",
           "confidence": "attributed_practitioner_claim",
           "context": "Nick Saraev illustrates replacing variable work at $120 per hour with 20 locked-in monthly hours at $100, giving the client $400 in savings and the agency scheduling stability.",
-          "source": "Nick Saraev ([RmYTguzXrVM @ 00:23:46])"
+          "source": "[Nick Saraev — RmYTguzXrVM @ 00:23:46]"
         },
         {
           "label": "Maintenance labor pricing buffer",
@@ -2575,7 +2598,7 @@
           "value": "At least 2 to 3 times estimated developer cost",
           "confidence": "attributed_practitioner_claim",
           "context": "Liam Ottley recommends estimating or limiting developer maintenance hours and marking the resulting cost up because client demands can double or triple.",
-          "source": "Liam Ottley ([kgE01J875dY @ 00:18:22])"
+          "source": "[Liam Ottley — kgE01J875dY @ 00:18:22]"
         },
         {
           "label": "Avatar and conversion-system package",
@@ -2583,7 +2606,7 @@
           "value": "$500 setup plus $1,000 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Sean Standberry proposes a High Level setup covering landing pages, calendar integration, automation sequences, and CRM, followed by ongoing avatar content, posting, and system maintenance.",
-          "source": "Sean Standberry ([5558JLgLk50 @ 00:11:13])"
+          "source": "[Sean Standberry — 5558JLgLk50 @ 00:11:13]"
         },
         {
           "label": "AI enablement relationship runway",
@@ -2591,7 +2614,7 @@
           "value": "90 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Jeff Sauer describes 90 days to get the first real project working, learn the client's operation, and establish enough trust for the client to follow recommendations.",
-          "source": "Jeff Sauer - Service Stacking ([afaXZkksQs0 @ 00:05:09])"
+          "source": "[Jeff Sauer - Service Stacking — afaXZkksQs0 @ 00:05:09]"
         }
       ],
       "sections": [
@@ -3130,7 +3153,7 @@
           "relevance": "Practitioner comparison of platform access fees and voice usage costs."
         }
       ],
-      "revision": "d846afe9c6fc0244"
+      "revision": "cf075162e9e38a24"
     },
     {
       "id": "Q5",
@@ -3144,7 +3167,7 @@
       "subtitle": "AI agency sales approaches spanning AI-powered prospecting, cold email and calling, lead-to-meeting outreach systems, discovery-call scripts, Claude-assisted audits, strategic implementation, B2B SaaS automation tasks, and alternatives to selling standalone automations.",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Sell the business problem before the AI. Michael Reimer diagnoses missed calls, response delays, and customer value; Lily Latzo packages one workflow, a one-page offer, and a five-minute demo. Ian Cushing turns local cold-email replies into phone conversations, while Tom Gaddis opens relationships through directory listings and audits. Johnny automates research and personalization but keeps appointment setting human. Aaron Shepherd's volume experiment generated about 20 booked meetings while missing its sending target after infrastructure problems. Practitioners split over direct pitches versus conversation-first outreach, automated versus human replies, and free versus paid entry offers. Beyond individual builds, Bennett Black sells catalog systems and micro-SaaS, Rico Parnaste teaches team training, and Aletto extends implementation into proposals, onboarding, reporting, and customer success.",
+      "executive_summary": "Sell the business problem before the AI. Michael Reimer diagnoses missed calls, response delays, and customer value; Lily Latzo packages one workflow, a one-page offer, and a five-minute demo. Ian Cushing turns local cold-email replies into phone conversations, while Tom Gaddis opens relationships through directory listings and audits. Johnny automates research and personalization but keeps appointment setting human. Aaron Shepherd's volume experiment generated about 20 booked meetings while missing its sending target after infrastructure problems. Practitioners split over direct pitches versus conversation-first outreach, automated versus human replies, and free versus paid entry offers. Beyond individual builds, Bennett Black sells catalog systems and micro-SaaS, Rico Parnaste teaches team training, and Aletto extends implementation into proposals, onboarding, reporting, and customer success. [Aletto — IfS3QohXxG8 @ 00:12:27]",
       "key_metrics": [
         {
           "label": "Lily's reported outreach sprint",
@@ -3152,7 +3175,7 @@
           "value": "3 AI automation clients in 7 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Lily attributes this result to one Google document, a five-minute demo, and one outreach sprint; the later response-rate and monthly-revenue calculation is presented separately as illustrative sales math.",
-          "source": "Lily Latzo | AI Automation ([NjvNF17_97w @ 00:00:01])"
+          "source": "Lily Latzo | [AI Automation — NjvNF17_97w @ 00:00:01]"
         },
         {
           "label": "HousePro's typical local outbound volume",
@@ -3160,7 +3183,7 @@
           "value": "2,000–4,000 emails monthly; 8–12 warm qualified billable leads",
           "confidence": "attributed_practitioner_claim",
           "context": "Ian Cushing describes average monthly sending per client and the corresponding lead range, then explains that outcomes differ by market.",
-          "source": "The Workbench ([NT0JXm1lCyE @ 00:17:04])"
+          "source": "[The Workbench — NT0JXm1lCyE @ 00:17:04]"
         },
         {
           "label": "GrowthFlare's counted meeting outcome",
@@ -3168,7 +3191,7 @@
           "value": "About 20 booked meetings",
           "confidence": "attributed_practitioner_claim",
           "context": "Aaron counts bookings in Slack after the campaign launch. The roughly three deals discussed afterward follow an assumed close-rate calculation, not a separate count of completed sales.",
-          "source": "Aaron Shepherd | GrowthFlare ([RQg5jgraVg8 @ 00:19:17])"
+          "source": "Aaron Shepherd | [GrowthFlare — RQg5jgraVg8 @ 00:19:17]"
         },
         {
           "label": "Aletto's unconfirmed-call show-rate change",
@@ -3176,7 +3199,7 @@
           "value": "20% to 80%",
           "confidence": "attributed_practitioner_claim",
           "context": "Jake attributes this change to a human phone call the day before the meeting and explicitly describes a small sample of unconfirmed calls.",
-          "source": "Aletto ([IfS3QohXxG8 @ 00:09:07])"
+          "source": "[Aletto — IfS3QohXxG8 @ 00:09:07]"
         }
       ],
       "sections": [
@@ -3715,7 +3738,7 @@
           "relevance": "Practitioner testimony on follow-up and adoption in the training business model."
         }
       ],
-      "revision": "dcc8aab44efd0604"
+      "revision": "f2f3a973ce38ee50"
     },
     {
       "id": "Q6",
@@ -3729,7 +3752,7 @@
       "subtitle": "LinkedIn content, ads, direct outreach, intent-based targeting, HubSpot and Clay prospecting, job-change updates, and Claude Code contact enrichment.",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "LinkedIn acquisition starts with a recognizable offer, relevant prospects, and a profile that makes the next step obvious. Content-led practitioners build familiarity before messaging; outbound operators segment lists and start conversations around observed business activity. Adam Holmgren separates cold advertising from retargeting rather than expecting an immediate signup. Tommy Clark recommends five weekly posts in a 1:3:1 content mix, while Lead Gen Jay favors three weekly case studies. Automation divides the field: Patrick Dang prefers manual conversations, Alex Berman uses Expandi, and Ben Greening-James automates preparation before human replies. CRM specialists address missing fields, stale employment records, duplicate contacts, and expensive repeated research. Their implementations range from Claude Code enrichment with MoltSets to scheduled Clay job-change checks, HubSpot prospecting cards, and custom enrichment rules.",
+      "executive_summary": "LinkedIn acquisition starts with a recognizable offer, relevant prospects, and a profile that makes the next step obvious. Content-led practitioners build familiarity before messaging; outbound operators segment lists and start conversations around observed business activity. Adam Holmgren separates cold advertising from retargeting rather than expecting an immediate signup. Tommy Clark recommends five weekly posts in a 1:3:1 content mix, while Lead Gen Jay favors three weekly case studies. Automation divides the field: Patrick Dang prefers manual conversations, Alex Berman uses Expandi, and Ben Greening-James automates preparation before human replies. CRM specialists address missing fields, stale employment records, duplicate contacts, and expensive repeated research. Their implementations range from Claude Code enrichment with MoltSets to scheduled Clay job-change checks, HubSpot prospecting cards, and custom enrichment rules. [Expandi — IqCv6BL9r6o @ 00:04:42]",
       "key_metrics": [
         {
           "label": "Cold thought-leader engagement target",
@@ -3737,7 +3760,7 @@
           "value": "Above 15%",
           "confidence": "attributed_practitioner_claim",
           "context": "Adam Holmgren calls above 15% good for cold thought-leader ad CTR. For this format, the reported CTR includes engagement such as likes and see-more clicks, rather than only website visits.",
-          "source": "Adam Holmgren ([qy4FW_qglNo @ 00:06:20])"
+          "source": "[Adam Holmgren — qy4FW_qglNo @ 00:06:20]"
         },
         {
           "label": "Weekly content starting mix",
@@ -3745,7 +3768,7 @@
           "value": "1 top-of-funnel, 3 middle-of-funnel, 1 bottom-of-funnel",
           "confidence": "attributed_practitioner_claim",
           "context": "Tommy Clark recommends this starting distribution when publishing five LinkedIn posts per week, with industry-specific thought leadership occupying the middle of the funnel.",
-          "source": "Tommy Clark ([MXBaHCO4WI8 @ 00:10:06])"
+          "source": "[Tommy Clark — MXBaHCO4WI8 @ 00:10:06]"
         },
         {
           "label": "Workspace connection and message results",
@@ -3753,7 +3776,7 @@
           "value": "About 31,000 connections sent; 34% accepted; close to 10,000 messages; about 26% responses",
           "confidence": "attributed_practitioner_claim",
           "context": "Jack describes these as the previous year's results in the displayed workspace, before explaining the universal inbox and intent-focused Sales Navigator prospecting process.",
-          "source": "Jack ([4RYnbUHayhM @ 00:01:24])"
+          "source": "[Jack — 4RYnbUHayhM @ 00:01:24]"
         },
         {
           "label": "Scheduled employment-data recheck",
@@ -3761,7 +3784,7 @@
           "value": "Every month",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Saruggia schedules Salesforce report enrichment and company comparison monthly, checking whether the employer stored in Salesforce still matches the person's LinkedIn employment information.",
-          "source": "Michael Saruggia - GTM Engineering ([DHX8uoA53OI @ 00:10:19])"
+          "source": "[Michael Saruggia - GTM Engineering — DHX8uoA53OI @ 00:10:19]"
         }
       ],
       "sections": [
@@ -4300,7 +4323,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "b8017453e4592228"
+      "revision": "d651d3a9ed6d7461"
     },
     {
       "id": "Q7",
@@ -4314,7 +4337,7 @@
       "subtitle": "2025–2026 comparisons of pricing, ease of use, team fit and developer workflows, plus UiPath, AI lead responders, automation agencies and self-hosted n8n with Claude MCP, AI assistants and Groq/Gemini.",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners broadly agree: Zapier gets simple automations running fastest, Make exposes branching visually, and n8n gives technical operators deeper control and self-hosting. The economics turn on tasks, credits, and complete workflow executions—not just the advertised subscription. ProfitPilot prices a four-action lead workflow at $49 on Zapier, $9 on Make, and €20 on n8n Cloud for 500 monthly leads under stated billing assumptions. Owner's Bot Lab nevertheless ranks n8n first in its responder test, while Paired Recruiting favors Make for remote teams. Jonas runs client workflows on free n8n software but pays for hosting. SaaS Master and Cuebic AI demonstrate AI-assisted workflow creation; the operational catches are credentials, silent failures, duplicate messages, maintenance, and model charges.",
+      "executive_summary": "Practitioners broadly agree: Zapier gets simple automations running fastest, Make exposes branching visually, and n8n gives technical operators deeper control and self-hosting. The economics turn on tasks, credits, and complete workflow executions—not just the advertised subscription. ProfitPilot prices a four-action lead workflow at $49 on Zapier, $9 on Make, and €20 on n8n Cloud for 500 monthly leads under stated billing assumptions. Owner's Bot Lab nevertheless ranks n8n first in its responder test, while Paired Recruiting favors Make for remote teams. Jonas runs client workflows on free n8n software but pays for hosting. SaaS Master and Cuebic AI demonstrate AI-assisted workflow creation; the operational catches are credentials, silent failures, duplicate messages, maintenance, and model charges. [LearnAI Today — Pd96DxQ36U8 @ 00:04:39]",
       "key_metrics": [
         {
           "label": "Four-action workflow at 500 monthly leads",
@@ -4322,7 +4345,7 @@
           "value": "Zapier $49; Make $9; n8n Cloud €20 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "ProfitPilot's annual-billing calculation uses 2,000 Zapier tasks, about 2,500 Make credits, and 500 n8n executions. It assumes Standard-tier Zapier AI and excludes separate model costs.",
-          "source": "ProfitPilot ([d8w8FHZJpdY @ 00:03:09])"
+          "source": "[ProfitPilot — d8w8FHZJpdY @ 00:03:09]"
         },
         {
           "label": "Lead-responder stress test",
@@ -4330,7 +4353,7 @@
           "value": "20 leads; 4 emergencies; zero false alarms; zero prices quoted",
           "confidence": "attributed_practitioner_claim",
           "context": "Owner's Bot Lab reports these results across all three tools. Make repeated the customer's 50% discount wording, producing a stricter final score of 19 out of 20 for Make.",
-          "source": "Owner's Bot Lab ([EtiRX0GduSI @ 00:04:03])"
+          "source": "[Owner's Bot Lab — EtiRX0GduSI @ 00:04:03]"
         },
         {
           "label": "Client payment workflow complexity",
@@ -4338,7 +4361,7 @@
           "value": "67 steps counted as one n8n execution",
           "confidence": "attributed_practitioner_claim",
           "context": "Jonas describes a Stripe payment workflow that updates a CRM, creates a project, and handles failed payments within a dashboard containing over 100 workflows.",
-          "source": "Jonas | AI Tools & Automation ([4imOFZeP7nk @ 00:05:15])"
+          "source": "Jonas | [AI Tools & Automation — 4imOFZeP7nk @ 00:05:15]"
         },
         {
           "label": "Starter automation pack",
@@ -4346,7 +4369,7 @@
           "value": "$1,500 setup plus $500 monthly",
           "confidence": "attributed_practitioner_claim",
           "context": "The AI Blueprint teaches this price for two custom core workflows with ongoing maintenance and uptime monitoring; it is the proposed starter offer, not a reported client receipt.",
-          "source": "The AI Blueprint ([1mZ0bWq9y-M @ 00:02:20])"
+          "source": "[The AI Blueprint — 1mZ0bWq9y-M @ 00:02:20]"
         }
       ],
       "sections": [
@@ -4886,7 +4909,7 @@
           "relevance": "Practitioner testimony summarizing platform selection after the three-platform build demonstration."
         }
       ],
-      "revision": "08d59978aee81e4a"
+      "revision": "22700b8c1db250d5"
     },
     {
       "id": "Q8",
@@ -4900,7 +4923,7 @@
       "subtitle": "Beginner guides, reviews, and comparisons covering Bland AI, Retell, Vapi, ElevenLabs, Synthflow, Play AI, Air AI, and CloudTalk—with AI receptionists, rapid lead calling, insurance FNOL automation, agency platform selection, and voice-agent pitfalls.",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "The builders converge on focused call flows, business-specific knowledge, explicit human handoffs, and testing beyond a smooth demonstration. Alex Leischow connects specialized Vapi assistants into a squad and reports a lead callback within 10 seconds. Bland partitions insurance intake around safety, policy lookup, loss details, and escalation. Anthony Shoosh builds a prompted gym receptionist; Sonny Sangha uses Norm to generate and repair dental booking workflows. Platform verdicts split: Venture Harbour favors Vapi's cost and latency, while Alejo Pijuan favors Retell after deployment failures and support delays. Stephanie Nyarko chooses according to customization needs and agency size; David Alex prefers CloudTalk for businesses wanting an integrated phone system. Brendan Jowett puts the operational emphasis on simpler scope, post-call automation, and preserving human sales work.",
+      "executive_summary": "The builders converge on focused call flows, business-specific knowledge, explicit human handoffs, and testing beyond a smooth demonstration. Alex Leischow connects specialized Vapi assistants into a squad and reports a lead callback within 10 seconds. Bland partitions insurance intake around safety, policy lookup, loss details, and escalation. Anthony Shoosh builds a prompted gym receptionist; Sonny Sangha uses Norm to generate and repair dental booking workflows. Platform verdicts split: Venture Harbour favors Vapi's cost and latency, while Alejo Pijuan favors Retell after deployment failures and support delays. Stephanie Nyarko chooses according to customization needs and agency size; David Alex prefers CloudTalk for businesses wanting an integrated phone system. Brendan Jowett puts the operational emphasis on simpler scope, post-call automation, and preserving human sales work. [Brendan Jowett — Ky2Z6kGp1Vk @ 00:07:54]",
       "key_metrics": [
         {
           "label": "Speed-to-lead demonstration",
@@ -4908,7 +4931,7 @@
           "value": "Callback within 10 seconds",
           "confidence": "attributed_practitioner_claim",
           "context": "Alex reports this callback time after submitting the plumbing quote form; the tutorial's stated target is within 60 seconds.",
-          "source": "Alex Leischow ([8yIHmsMHMYc @ 00:15:01])"
+          "source": "[Alex Leischow — 8yIHmsMHMYc @ 00:15:01]"
         },
         {
           "label": "Retell standardized latency test",
@@ -4916,7 +4939,7 @@
           "value": "714 milliseconds end-to-end",
           "confidence": "attributed_practitioner_claim",
           "context": "Voice AI Decoded recalls this standardized test result while showing a separate call-log reading of 756 milliseconds.",
-          "source": "Voice AI Decoded ([UiKoEHbio38 @ 00:07:37])"
+          "source": "[Voice AI Decoded — UiKoEHbio38 @ 00:07:37]"
         },
         {
           "label": "Vapi monthly comparison scenario",
@@ -4924,7 +4947,7 @@
           "value": "Around $180 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Venture Harbour estimates 2,000 monthly minutes using a standard GPT-4.1 setup without the additional HIPAA option; Retell is about $80 more in that comparison.",
-          "source": "Venture Harbour ([ZVSDm5siKr4 @ 00:13:44])"
+          "source": "[Venture Harbour — ZVSDm5siKr4 @ 00:13:44]"
         },
         {
           "label": "CloudTalk AI entry package",
@@ -4932,7 +4955,7 @@
           "value": "$99 per month for 200 AI minutes",
           "confidence": "attributed_practitioner_claim",
           "context": "David Alex describes AI voice agents as an add-on to the phone-system plans, covering receptionist and specialist agent types.",
-          "source": "David Alex ([Ucjk1DJkxuE @ 00:08:42])"
+          "source": "[David Alex — Ucjk1DJkxuE @ 00:08:42]"
         }
       ],
       "sections": [
@@ -5471,7 +5494,7 @@
           "relevance": "Verbatim practitioner testimony on the agency's experience with upfront AI disclosure."
         }
       ],
-      "revision": "79ea40a17b3e3c0f"
+      "revision": "f146c319eed4a067"
     },
     {
       "id": "Q9",
@@ -5485,7 +5508,7 @@
       "subtitle": "An introduction to retrieval-augmented generation, embeddings, vector databases, knowledge graphs, and agentic workflows—covering hallucinations, retrieval strategies, Open WebUI knowledge bases, and enterprise-ready RAG systems.",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Jeff Su, IBM Technology, and Mirketa put the same problem first: a capable model still needs the company's actual knowledge. Retrieval supplies that context; agents choose tools and next steps. Professor Patterns demonstrates knowledge-base uploads in Open WebUI, while Adam Lucek builds GraphRAG with 1,200-token chunks and 100-token overlaps. Cole Medin favors reranking, agentic retrieval, and context-aware chunking. The architecture debate stays practical: IBM favors long context for bounded whole-document reasoning; Neo4j emphasizes connected knowledge; Writer preserves graph relationships through a different storage approach. Mirketa rejects vector search for every problem. Across these approaches, the recurring bottlenecks are weak retrieval, broken context, stale information, and added processing costs. Unstructured ties the build to business outcomes, permission-aware retrieval, and continuing evaluation.",
+      "executive_summary": "Jeff Su, IBM Technology, and Mirketa put the same problem first: a capable model still needs the company's actual knowledge. Retrieval supplies that context; agents choose tools and next steps. Professor Patterns demonstrates knowledge-base uploads in Open WebUI, while Adam Lucek builds GraphRAG with 1,200-token chunks and 100-token overlaps. Cole Medin favors reranking, agentic retrieval, and context-aware chunking. The architecture debate stays practical: IBM favors long context for bounded whole-document reasoning; Neo4j emphasizes connected knowledge; Writer preserves graph relationships through a different storage approach. Mirketa rejects vector search for every problem. Across these approaches, the recurring bottlenecks are weak retrieval, broken context, stale information, and added processing costs. Unstructured ties the build to business outcomes, permission-aware retrieval, and continuing evaluation. [Adam Lucek — 6vG_amAshTk @ 00:12:17]",
       "key_metrics": [
         {
           "label": "GraphRAG demonstration chunking",
@@ -5493,7 +5516,7 @@
           "value": "1,200 tokens per chunk; 100-token overlap",
           "confidence": "attributed_practitioner_claim",
           "context": "Adam Lucek describes these defaults while indexing the fine-tuning guide; the demonstration produces about 53 chunks.",
-          "source": "Adam Lucek ([6vG_amAshTk @ 00:12:17])"
+          "source": "[Adam Lucek — 6vG_amAshTk @ 00:12:17]"
         },
         {
           "label": "Enterprise evaluation starting set",
@@ -5501,7 +5524,7 @@
           "value": "100 to a few hundred Q&A pairs",
           "confidence": "attributed_practitioner_claim",
           "context": "Daniel Scoffield recommends a golden set of important questions for offline testing before prompt or chunking changes are deployed.",
-          "source": "Unstructured ([ruilmyfVgrI @ 00:17:28])"
+          "source": "[Unstructured — ruilmyfVgrI @ 00:17:28]"
         },
         {
           "label": "Claimed hallucination reduction",
@@ -5509,7 +5532,7 @@
           "value": "70–90%",
           "confidence": "attributed_practitioner_claim",
           "context": "Hey sidG claims this reduction when RAG is set up correctly; Mirketa separately emphasizes that grounding can still fail.",
-          "source": "Hey sidG ([r4hp_y9_V3w @ 00:02:18])"
+          "source": "[Hey sidG — r4hp_y9_V3w @ 00:02:18]"
         },
         {
           "label": "Reported support resolution improvement",
@@ -5517,7 +5540,7 @@
           "value": "28.6% lower median per-issue resolution time",
           "confidence": "attributed_practitioner_claim",
           "context": "The Neo4j presenters report this result from LinkedIn's customer-support research while discussing knowledge graphs, rather than their own demo.",
-          "source": "AI Engineer ([XNneh6-eyPg @ 00:06:32])"
+          "source": "[AI Engineer — XNneh6-eyPg @ 00:06:32]"
         }
       ],
       "sections": [
@@ -6056,7 +6079,7 @@
           "relevance": "Additional practitioner testimony on measuring existing business outcomes."
         }
       ],
-      "revision": "611d6025b2a4e01a"
+      "revision": "bca3216dd3bcc271"
     },
     {
       "id": "Q10",
@@ -6070,7 +6093,7 @@
       "subtitle": "Beginner guides to AI customer service agents, platform rankings, Intercom vs Zendesk vs Tidio, small-business budgeting, and building and selling AI support services.",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "The operators converge on a practical product: answer repetitive questions from business-specific knowledge, connect the workflows that finish the job, and hand difficult conversations to people with context intact. Travis Wardrop sells missed-call recovery at $300 monthly; Sohaib demonstrates branded messaging agents, appointment booking, recurring plans, and credit markups. AIWealthPath starts with ten recurring questions and a weekly twenty-minute review. Platform preferences split by workload: Zendesk for structured operations, Intercom for conversational support, and Tidio for small stores. AI Tool Lab favors Tidio on small-store economics, while Daniel Davidson favors SparrowDesk and Gorgias for different operating needs. The sharpest disagreements concern billing: seats, outcomes, conversations, tickets, and credits do not describe the same thing, and several speakers identify charges that survive an unsuccessful answer.",
+      "executive_summary": "The operators converge on a practical product: answer repetitive questions from business-specific knowledge, connect the workflows that finish the job, and hand difficult conversations to people with context intact. Travis Wardrop sells missed-call recovery at $300 monthly; Sohaib demonstrates branded messaging agents, appointment booking, recurring plans, and credit markups. AIWealthPath starts with ten recurring questions and a weekly twenty-minute review. Platform preferences split by workload: Zendesk for structured operations, Intercom for conversational support, and Tidio for small stores. AI Tool Lab favors Tidio on small-store economics, while Daniel Davidson favors SparrowDesk and Gorgias for different operating needs. The sharpest disagreements concern billing: seats, outcomes, conversations, tickets, and credits do not describe the same thing, and several speakers identify charges that survive an unsuccessful answer. [Daniel Davidson — GYTt2lhl7Ms @ 00:09:11]",
       "key_metrics": [
         {
           "label": "Local automation monthly offer",
@@ -6078,7 +6101,7 @@
           "value": "$300–$500 per client per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Travis Wardrop presents this recurring price range for local-business AI solutions fulfilled through resold software.",
-          "source": "Travis Wardrop ([CDVbVmBQVyc @ 00:02:04])"
+          "source": "[Travis Wardrop — CDVbVmBQVyc @ 00:02:04]"
         },
         {
           "label": "DM Champ agency entry plan",
@@ -6086,7 +6109,7 @@
           "value": "$297 monthly; 1,000 credits; 10 client accounts",
           "confidence": "attributed_practitioner_claim",
           "context": "Sohaib states the agency plan's monthly price and included credits and accounts while explaining branded client delivery.",
-          "source": "Sohaib ([lvzJJWDX0ec @ 00:06:50])"
+          "source": "[Sohaib — lvzJJWDX0ec @ 00:06:50]"
         },
         {
           "label": "Weekly support review",
@@ -6094,7 +6117,7 @@
           "value": "20 minutes once a week",
           "confidence": "attributed_practitioner_claim",
           "context": "AIWealthPath recommends reviewing first-response speed, questions answered without people, and incorrect answers.",
-          "source": "AIWealthPath ([JKmSoDIpfdI @ 00:03:33])"
+          "source": "[AIWealthPath — JKmSoDIpfdI @ 00:03:33]"
         },
         {
           "label": "Zendesk interaction resolution claim",
@@ -6102,7 +6125,7 @@
           "value": "60% or more",
           "confidence": "attributed_practitioner_claim",
           "context": "Zendesk says its AI agents are helping companies resolve this share of customer interactions.",
-          "source": "Zendesk ([mnFYeyoS2r8 @ 00:02:45])"
+          "source": "[Zendesk — mnFYeyoS2r8 @ 00:02:45]"
         }
       ],
       "sections": [
@@ -6641,7 +6664,7 @@
           "relevance": "Practitioner testimony on trial-credit consumption as an agency operating expense."
         }
       ],
-      "revision": "970ef06b0f4be5e5"
+      "revision": "861386d12b554822"
     },
     {
       "id": "Q11",
@@ -6655,7 +6678,7 @@
       "subtitle": "Getting started with n8n, free self-hosting, cloud-to-self-hosted workflow migration, AI lead intake, professional client delivery and handoffs, scope management, AI-assisted change orders, and white-labeling VAPI voice agents.",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Austin Reed and Automate AI Consulting treat delivery as installed workflows, production credentials, documentation, and defined support—not a loose JSON file. Scott Bartnick carries scope through onboarding, named owners, and client-confirmed strategy, while WPTuts welcomes changes through separate estimates. Nate Herk moves workflows with two instance API keys and a Google Sheet tracking what remains to process; credentials still need manual resetting. Quiet Client uses Notion, Claude, and Wave to turn requests into reviewed, priced add-ons. Nomad Life Success proposes 1.5x expansion pricing, while The Contractor AI collects change orders upfront. Hosting preferences diverge: Reed favors self-hosting for 99% of clients, whereas Automate AI Consulting usually chooses cloud for small businesses. Chat Dash demonstrates branded VAPI dashboards and recurring Stripe billing.",
+      "executive_summary": "Austin Reed and Automate AI Consulting treat delivery as installed workflows, production credentials, documentation, and defined support—not a loose JSON file. Scott Bartnick carries scope through onboarding, named owners, and client-confirmed strategy, while WPTuts welcomes changes through separate estimates. Nate Herk moves workflows with two instance API keys and a Google Sheet tracking what remains to process; credentials still need manual resetting. Quiet Client uses Notion, Claude, and Wave to turn requests into reviewed, priced add-ons. Nomad Life Success proposes 1.5x expansion pricing, while The Contractor AI collects change orders upfront. Hosting preferences diverge: Reed favors self-hosting for 99% of clients, whereas Automate AI Consulting usually chooses cloud for small businesses. Chat Dash demonstrates branded VAPI dashboards and recurring Stripe billing. [Automate AI Consulting — 91lw5ubtLMc @ 00:01:28]",
       "key_metrics": [
         {
           "label": "Default workflow support window",
@@ -6663,7 +6686,7 @@
           "value": "30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Automate AI Consulting offers 30 days of support on delivered work whether or not the client has a retainer; ongoing maintenance is separate.",
-          "source": "Automate AI Consulting ([91lw5ubtLMc @ 00:04:45])"
+          "source": "[Automate AI Consulting — 91lw5ubtLMc @ 00:04:45]"
         },
         {
           "label": "Migration inventory and demonstration batch",
@@ -6671,7 +6694,7 @@
           "value": "512 workflows inventoried; demonstration limited to 25",
           "confidence": "attributed_practitioner_claim",
           "context": "Nate Herk retrieves 512 workflow items from the cloud instance, then limits the demonstration to 25 rather than migrating the entire inventory.",
-          "source": "Nate Herk | AI Automation ([t1PTmpas0bg @ 00:02:39])"
+          "source": "Nate Herk | [AI Automation — t1PTmpas0bg @ 00:02:39]"
         },
         {
           "label": "Expansion request pricing multiplier",
@@ -6679,7 +6702,7 @@
           "value": "1.5x base rate",
           "confidence": "attributed_practitioner_claim",
           "context": "Marcus Chen prices small additions extending an existing project at 1.5x the base rate, citing interruption and context switching.",
-          "source": "Nomad Life Success ([KdD-2pmdFZI @ 00:03:28])"
+          "source": "[Nomad Life Success — KdD-2pmdFZI @ 00:03:28]"
         },
         {
           "label": "White-label voice package pricing uplift",
@@ -6687,7 +6710,7 @@
           "value": "Up to 30% more",
           "confidence": "attributed_practitioner_claim",
           "context": "Chat Dash says agencies should be able to charge up to 30% more for branded voice AI packages because of higher perceived value.",
-          "source": "Chat Dash ([1Ewf_Nq5mow @ 00:06:06])"
+          "source": "[Chat Dash — 1Ewf_Nq5mow @ 00:06:06]"
         }
       ],
       "sections": [
@@ -7268,7 +7291,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "7764b6f54ecdea02"
+      "revision": "6108b1637575c6f3"
     },
     {
       "id": "Q12",
@@ -7282,7 +7305,7 @@
       "subtitle": "Data-retention policies, OpenAI privacy and training settings, local PII redaction, AWS guardrails, frozen requirements, scope creep, indemnity clauses, and uncapped API costs.",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "The operators converge on explicit boundaries: define the shipped outcome, make requirements observable, separate extra work from the original fee, and control sensitive data before sending it onward. Augusto Digital reports shipping a human-reviewed quoting workflow in six weeks; neomanex reports 36 requirements passing after five testing rounds. Bryan Taylor's customer incurred $30,000 in first-month costs after giving away video storage and usage. Privacy approaches diverge: Micah Johnson favors the API for sensitive business work, Matt Williams demonstrates local Ollama models, and Protecto separates training, retention, and residency rather than treating any one promise as complete protection. ProtaSystem presses for priced change orders and an aggregate liability cap. SecureCyberGates makes retention and deletion verification explicit, while Cognitive Capital emphasizes testing redaction against actual business data.",
+      "executive_summary": "The operators converge on explicit boundaries: define the shipped outcome, make requirements observable, separate extra work from the original fee, and control sensitive data before sending it onward. Augusto Digital reports shipping a human-reviewed quoting workflow in six weeks; neomanex reports 36 requirements passing after five testing rounds. Bryan Taylor's customer incurred $30,000 in first-month costs after giving away video storage and usage. Privacy approaches diverge: Micah Johnson favors the API for sensitive business work, Matt Williams demonstrates local Ollama models, and Protecto separates training, retention, and residency rather than treating any one promise as complete protection. ProtaSystem presses for priced change orders and an aggregate liability cap. SecureCyberGates makes retention and deletion verification explicit, while Cognitive Capital emphasizes testing redaction against actual business data. [Augusto Digital — VzBpfD_Dcq8 @ 00:07:01]",
       "key_metrics": [
         {
           "label": "First-month video-service cost",
@@ -7290,7 +7313,7 @@
           "value": "$30,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Bryan Taylor reports that a customer giving away video space incurred this cost in the first month; uploads, viewing, storage, and bandwidth drove usage beyond expectations.",
-          "source": "Bryan Taylor ([yLxvwa45vR8 @ 00:03:17])"
+          "source": "[Bryan Taylor — yLxvwa45vR8 @ 00:03:17]"
         },
         {
           "label": "Frozen requirements passing",
@@ -7298,7 +7321,7 @@
           "value": "36 out of 36 in round five",
           "confidence": "attributed_practitioner_claim",
           "context": "neomanex reports this result after repeated fixes and testing. A subsequent done-when review still found four gaps, including two requiring the owner's decision.",
-          "source": "neomanex ([wOkT9r5iVME @ 00:07:01])"
+          "source": "[neomanex — wOkT9r5iVME @ 00:07:01]"
         },
         {
           "label": "Human-reviewed quoting launch",
@@ -7306,7 +7329,7 @@
           "value": "6 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Augusto Digital says its quoting team hit the six-week date by moving live pricing lookups and other additions to version two.",
-          "source": "Augusto Digital ([VzBpfD_Dcq8 @ 00:08:05])"
+          "source": "[Augusto Digital — VzBpfD_Dcq8 @ 00:08:05]"
         },
         {
           "label": "Example deletion review interval",
@@ -7314,7 +7337,7 @@
           "value": "35 days",
           "confidence": "attributed_practitioner_claim",
           "context": "SecureCyberGates describes an example backup and snapshot deletion process followed by ticket review and support verification; the speaker says the number can be defined in the project contract.",
-          "source": "SecureCyberGates ([TcAbiyEqBFM @ 00:04:39])"
+          "source": "[SecureCyberGates — TcAbiyEqBFM @ 00:04:39]"
         }
       ],
       "sections": [
@@ -7853,11 +7876,11 @@
           "relevance": "WNT's skeptical interpretation of training exclusions and their verifiability, rather than evidence of a specific training event."
         }
       ],
-      "revision": "9213542328b6fb02"
+      "revision": "b1cdc790407e37f9"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 68259,
+  "total_word_count": 68337,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol006_productized_ai_agencies_corpus.json.",
-  "updated_at": "2026-11-24T15:53:32Z"
+  "updated_at": "2026-11-25T14:40:01Z"
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners in four specialist lanes converge on one rule: price the paper, not the pitch. Digital operators favor specialist brokers like Quiet Light, which claims to reject 90% of applicants and charges 10% of the first $1 million, over open marketplaces like Flippa, where unserious buyers and scammers roam. FE International closes 94% of listings but publishes no upfront pricing and bills buyers up to $1,000. Tower Genius pegs cell tower buyouts at 16 to 18 times annual rent depending on a right of first refusal, while SiteBid favors perpetual easements for bigger checks and 1031 treatment. Data center teams start with a utility load ramp, and Andrew Dubinsky warns 6418 credit buyers carry the IRS risk. Disagreements center on Quiet Light: Francis Walsh is a huge fan, while Colin Matcha found its team distant and cold.
+Practitioners in four specialist lanes converge on one rule: price the paper, not the pitch. Digital operators favor specialist brokers like Quiet Light, which claims to reject 90% of applicants and charges 10% of the first $1 million, over open marketplaces like Flippa, where unserious buyers and scammers roam. FE International closes 94% of listings but publishes no upfront pricing and bills buyers up to $1,000. Tower Genius pegs cell tower buyouts at 16 to 18 times annual rent depending on a right of first refusal, while SiteBid favors perpetual easements for bigger checks and 1031 treatment. Data center teams start with a utility load ramp, and Andrew Dubinsky warns 6418 credit buyers carry the IRS risk. Disagreements center on Quiet Light: Francis Walsh is a huge fan, while Colin Matcha found its team distant and cold. [Business Solution — zcYOmZ8cAGE @ 00:01:36]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Quiet Light Seller Commission on a $1.5M Sale | $145,000 (10% of the first $1 million plus 9% on the next $500,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Colin Matcha ([l-9E6P1CSEc @ 00:08:09]) |
-| Cell Tower Lease Buyout Offer Multiple | 16-17x annual rent with a right of first refusal; 17-18x without one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tower Genius ([V2LGinURueI @ 00:01:03]) |
-| Empire Flippers Blended Seller Commission | $7,000 minimum; 15% up to ~$700,000; 8% from $700,000 to $5M; 2.5% above $5M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Business Solution ([zcYOmZ8cAGE @ 00:01:36]) |
-| Transferred Tax Credit Invalidation Odds | About 1 in 20,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Andrew Dubinsky ([h0qEAIoQ4Jo @ 00:05:44]) |
+| Quiet Light Seller Commission on a $1.5M Sale | $145,000 (10% of the first $1 million plus 9% on the next $500,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Colin Matcha — l-9E6P1CSEc @ 00:08:09] |
+| Cell Tower Lease Buyout Offer Multiple | 16-17x annual rent with a right of first refusal; 17-18x without one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — V2LGinURueI @ 00:01:03] |
+| Empire Flippers Blended Seller Commission | $7,000 minimum; 15% up to ~$700,000; 8% from $700,000 to $5M; 2.5% above $5M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Business Solution — zcYOmZ8cAGE @ 00:01:36] |
+| Transferred Tax Credit Invalidation Odds | About 1 in 20,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Andrew Dubinsky — h0qEAIoQ4Jo @ 00:05:44] |
 
 ## The Practitioner Consensus
 

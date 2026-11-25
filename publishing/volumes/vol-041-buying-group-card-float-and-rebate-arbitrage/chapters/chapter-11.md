@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Capital One Shopping practitioners converge on one point: the default 0.5 to 2 percent portal rate is noise, and the money sits in targeted offers and the $80 referral bonus. Michael Martinez banked over $500 in three months by browsing a merchant, logging out, and returning a day later to offers like $45 back on $75 and $160 back on $200; Nate Bind collected $80 on a $1 Finish Line donation after a 90-day wait. Payouts land only as gift cards, take one to three months, and tracking breaks if orders are edited or competing extensions run. On the points side, Mark Reese and AskSebby treat transfer partners as the high-value exit but only above a cents-per-point hurdle, while Ben Hedges shows promotional transfer bonuses, such as 80 percent to IHG, can flip weak partners into worthwhile ones.
+Capital One Shopping practitioners converge on one point: the default 0.5 to 2 percent portal rate is noise, and the money sits in targeted offers and the $80 referral bonus. Michael Martinez banked over $500 in three months by browsing a merchant, logging out, and returning a day later to offers like $45 back on $75 and $160 back on $200; Nate Bind collected $80 on a $1 Finish Line donation after a 90-day wait. Payouts land only as gift cards, take one to three months, and tracking breaks if orders are edited or competing extensions run. On the points side, Mark Reese and AskSebby treat transfer partners as the high-value exit but only above a cents-per-point hurdle, while Ben Hedges shows promotional transfer bonuses, such as 80 percent to IHG, can flip weak partners into worthwhile ones. [Eli — L5V4-qjpKSw @ 00:02:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Targeted GNC Offer Return | $45 back on $75 spend (roughly 37 percent) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Michael Martinez ([CDTjD80PdZk @ 00:09:30]) |
-| Referral Bonus On Minimum Purchase | $80 bonus on a $1 purchase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nate Bind ([1FoepUfDsnE @ 00:01:19]) |
-| Transfer Partner Hurdle Rate | 2 cents per point | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AskSebby ([Uvyem-_QFhI @ 00:09:00]) |
-| IHG Transfer Bonus Value Lift | 0.6 cents to 1.08 cents per Chase point | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ben Hedges ([3sY2v2Stv7c @ 00:01:36]) |
+| Targeted GNC Offer Return | $45 back on $75 spend (roughly 37 percent) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Michael Martinez — CDTjD80PdZk @ 00:09:30] |
+| Referral Bonus On Minimum Purchase | $80 bonus on a $1 purchase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nate Bind — 1FoepUfDsnE @ 00:01:19] |
+| Transfer Partner Hurdle Rate | 2 cents per point | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AskSebby — Uvyem-_QFhI @ 00:09:00] |
+| IHG Transfer Bonus Value Lift | 0.6 cents to 1.08 cents per Chase point | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ben Hedges — 3sY2v2Stv7c @ 00:01:36] |
 
 ## Section 1: The Practitioner Consensus
 

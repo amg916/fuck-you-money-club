@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree a junior federal tax lien can follow a foreclosed property past the auction: the IRS holds a 120-day redemption right, or longer if state law allows, to buy the property back from the winning bidder and resell it. The payout is the bid plus 6% annual interest plus necessary preservation expenses, minus rent collected or rental value of occupancy, and Natalia Willette warns bidders have 15 days after the IRS redemption letter to submit proof. Cosmetic rehab inside the window is lost if the IRS redeems. On the debtor side, the NFTL attaches to all present and future property, vanished from credit reports in 2018 but still kills deals at title search, and practitioners split on whether bureaus still pick it up and how freely the IRS grants withdrawals beyond the $25,000 direct debit path.
+Practitioners agree a junior federal tax lien can follow a foreclosed property past the auction: the IRS holds a 120-day redemption right, or longer if state law allows, to buy the property back from the winning bidder and resell it. The payout is the bid plus 6% annual interest plus necessary preservation expenses, minus rent collected or rental value of occupancy, and Natalia Willette warns bidders have 15 days after the IRS redemption letter to submit proof. Cosmetic rehab inside the window is lost if the IRS redeems. On the debtor side, the NFTL attaches to all present and future property, vanished from credit reports in 2018 but still kills deals at title search, and practitioners split on whether bureaus still pick it up and how freely the IRS grants withdrawals beyond the $25,000 direct debit path. [Global Estate Hub LLC — q4Kqh7Vleyg @ 00:03:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| IRS Redemption Window After Foreclosure Sale | 120 days, or the state-law period if longer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Global Estate Hub LLC ([q4Kqh7Vleyg @ 00:03:17]) |
-| Statutory Interest Paid to Redeemed Bidder | 6% per year on the amount paid at the sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LCO Law LLC \| Estate Planning & Real Estate Law ([GoBskUnMJ5k @ 00:01:38]) |
-| Notice of Federal Tax Lien Filings FY2025 | 214,099 filings, up 8.7% in one year and 19.6% over two | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Clarity Tax Relief ([oPKD4zP1XUQ @ 00:00:24]) |
-| Lien Withdrawal Balance Ceiling | $25,000 or less assessed, 60-month DDIA, 3 consecutive payments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bob Jablonsky ([EpqtO6uiV_E @ 00:01:27]) |
+| IRS Redemption Window After Foreclosure Sale | 120 days, or the state-law period if longer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Global Estate Hub LLC — q4Kqh7Vleyg @ 00:03:17] |
+| Statutory Interest Paid to Redeemed Bidder | 6% per year on the amount paid at the sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LCO Law LLC \| [Estate Planning & Real Estate Law — GoBskUnMJ5k @ 00:01:38] |
+| Notice of Federal Tax Lien Filings FY2025 | 214,099 filings, up 8.7% in one year and 19.6% over two | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Clarity Tax Relief — oPKD4zP1XUQ @ 00:00:24] |
+| Lien Withdrawal Balance Ceiling | $25,000 or less assessed, 60-month DDIA, 3 consecutive payments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bob Jablonsky — EpqtO6uiV_E @ 00:01:27] |
 
 ## 1. The Practitioner Consensus
 

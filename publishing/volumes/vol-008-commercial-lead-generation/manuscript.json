@@ -62,7 +62,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[reachmarketingllc — klDqIDgOt58 @ 00:02:46]"
     },
     {
       "id": "public_filing_trigger_mail_arbitrage",
@@ -92,7 +93,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Kelly Joseph — muQkzU3fXJY @ 00:40:30]"
     },
     {
       "id": "newly_registered_domain_trigger_arbitrage",
@@ -122,7 +124,8 @@
           "detection_metric": "Customer confusion inquiries, chargeback ratio >1%, and RDAP HTTP 429 response rate",
           "fallback": "Use ICANN CZDS bulk zone files + SOS LLC cross-matching instead of high-frequency WHOIS scraping, and present mailers strictly as a private technical diagnostic audit with real DNS/sitemap fixes"
         }
-      ]
+      ],
+      "practitioner_reference": "[Cold Pipeline — tfCx05hBH78 @ 00:03:41]"
     },
     {
       "id": "telegram_channel_signal_scraping",
@@ -152,7 +155,8 @@
           "detection_metric": "Telegram FloodWaitError seconds per hour and session disconnect rate",
           "fallback": "Restrict ingestion to passive read-only public broadcast listeners and capture prospects inbound via official Bot API utility bots"
         }
-      ]
+      ],
+      "practitioner_reference": "[Matt Harriman — hm5isqC1d74 @ 00:02:33]"
     },
     {
       "id": "programmatic_seo",
@@ -182,7 +186,8 @@
           "detection_metric": "'Crawled - currently not indexed' count and average time-on-page",
           "fallback": "Enforce minimum data-density gates per URL, prune zero-impression pages, and funnel traffic into owned tools/newsletters"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — ozWkxUTBug4 @ 00:13:26]"
     },
     {
       "id": "ego_bait_directory_badge_arbitrage",
@@ -212,7 +217,8 @@
           "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
           "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surfside PPC — Eg42cdAsCqw @ 00:14:38]"
     },
     {
       "id": "arizona_abs_mass_tort_cocounsel",
@@ -242,7 +248,8 @@
           "detection_metric": "100% primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
           "fallback": "Ensure licensed ABS attorneys perform substantive legal intake/case-work or pair with an MSO (Management Services Organization) structure in restrictive states, enforce strict primary-document verification before filing, and blend fast-settling single-event injury cases with multi-year institutional dockets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Billy Robinson — NStq42nosUk @ 00:00:55]"
     },
     {
       "id": "rank_and_rent_pay_per_call_routing",
@@ -272,7 +279,8 @@
           "detection_metric": "Organic-vs-Maps call split and prepaid Stripe wallet balance per partner",
           "fallback": "Anchor traffic in organic city/calculator pages (immune to GBP suspension), co-verify Maps only with real partner physical addresses, and enforce prepaid auto-refill call wallets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ippei - Rank and Rent SEO — JuyXW9x-QMs @ 00:08:51]"
     },
     {
       "id": "social_to_search_ping_post_arbitrage",
@@ -302,7 +310,8 @@
           "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
           "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
         }
-      ]
+      ],
+      "practitioner_reference": "[Alex Vacca — Ouq5ayjDmmI @ 00:09:03]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -332,7 +341,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Coldbot — fM-ywBq8yoU @ 00:05:42]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -362,7 +372,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smartlead — vQSB7GXedMM @ 00:15:49]"
     },
     {
       "id": "paid_to_organic_media_arbitrage",
@@ -392,7 +403,8 @@
           "detection_metric": "Hourly CPC-to-EPC ratio and server-side conversion match rate",
           "fallback": "Enforce automated spend circuit-breakers when spread narrows and rely on first-party newsletter monetization"
         }
-      ]
+      ],
+      "practitioner_reference": "[reachmarketingllc — M0v6X1EjkRM @ 00:02:48]"
     },
     {
       "id": "municipal_code_violation_trigger_arbitrage",
@@ -422,7 +434,8 @@
           "detection_metric": "Portal HTTP 403/429 rate and zero municipal impersonation complaints",
           "fallback": "Use low-frequency scheduled API/bulk exports and clearly identify all outreach as private commercial contractor/remediation assistance"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surge Digital Marketing — pZ9P9Hmof3g @ 00:04:29]"
     },
     {
       "id": "freight_detention_audit_contingency",
@@ -452,7 +465,8 @@
           "detection_metric": "Claim approval ratio per carrier and % of audit recovery derived from billing/dim-weight errors vs. GSR",
           "fallback": "Pivot audit rules toward non-waivable dimensional-weight, duplicate-charge, LTL freight class, and contract-rate benchmarking recoveries"
         }
-      ]
+      ],
+      "practitioner_reference": "[reachmarketingllc — M0v6X1EjkRM @ 00:02:48]"
     },
     {
       "id": "ucc1_expiration_refi_trigger_arbitrage",
@@ -482,7 +496,8 @@
           "detection_metric": "100% DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
           "fallback": "Use direct mail, B2B work-email sequences, and manual human-dialed outreach paired with compliant state commercial financing disclosures"
         }
-      ]
+      ],
+      "practitioner_reference": "[MAKE IT MAKE SENSE — ByQ7mexXn3k @ 00:00:34]"
     },
     {
       "id": "fmcsa_dot_inspection_trigger_arbitrage",
@@ -512,7 +527,8 @@
           "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
           "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54]"
     },
     {
       "id": "ad_library_spend_velocity_arbitrage",
@@ -542,7 +558,8 @@
           "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
           "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Billy Robinson — fsKaAe_lO6M @ 00:02:24]"
     },
     {
       "id": "saas_technographic_churn_pixel_scraping",
@@ -572,7 +589,8 @@
           "detection_metric": "Crawler HTTP 200 success rate and multi-signal verification (DNS SPF/CNAME + careers-page job-posting confirmation)",
           "fallback": "Combine passive DNS TXT/CNAME monitoring with job-posting technographic mentions to confirm true vendor switches before routing"
         }
-      ]
+      ],
+      "practitioner_reference": "[CRMOZ — T9cn3UyRkR8 @ 00:02:40]"
     },
     {
       "id": "sec_edgar_8k_vendor_trigger_arbitrage",
@@ -602,7 +620,8 @@
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54]"
     },
     {
       "id": "patent_trademark_office_action_arbitrage",
@@ -632,7 +651,8 @@
           "detection_metric": "100% private commercial disclosure compliance and licensed IP counsel review on all legal service offers",
           "fallback": "Operate strictly as a transparent legal-marketing directory or software platform connecting applicants with licensed USPTO trademark attorneys"
         }
-      ]
+      ],
+      "practitioner_reference": "[Namit Jindal | Aerosend — OhSoUY7K_dU @ 00:01:43]"
     },
     {
       "id": "review_gating_reputation_extortion_funnels",
@@ -662,7 +682,8 @@
           "detection_metric": "Zero fake-review generation and equal review-link routing regardless of sentiment score",
           "fallback": "Provide 100% FTC-compliant post-service review invitations to all customers equally and flag only genuine platform-TOS-violating spam reviews"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surfside PPC — Eg42cdAsCqw @ 00:14:38]"
     },
     {
       "id": "government_rfp_subcontractor_brokerage",
@@ -692,7 +713,8 @@
           "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
           "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6"
         }
-      ]
+      ],
+      "practitioner_reference": "[Matt Harriman — hm5isqC1d74 @ 00:02:33]"
     },
     {
       "id": "amazon_asin_hijack_brand_protection_trigger",
@@ -722,7 +744,8 @@
           "detection_metric": "Zero false counterfeit filings and 100% unilateral Colgate-policy / material-difference legal review",
           "fallback": "Enforce strictly via lawful unilateral MAP policies, warranty/packaging material-difference rules, and supply-chain lot serialization rather than false IP strikes"
         }
-      ]
+      ],
+      "practitioner_reference": "[Matt Harriman — hm5isqC1d74 @ 00:02:33]"
     },
     {
       "id": "property_tax_assessment_appeal_contingency",
@@ -752,7 +775,8 @@
           "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
           "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surge Digital Marketing — pZ9P9Hmof3g @ 00:04:29]"
     },
     {
       "id": "ssl_ada_wcag_compliance_scanner_outbound",
@@ -782,7 +806,8 @@
           "detection_metric": "Zero 'lawsuit immunity' claims and 100% native HTML/ARIA source-code remediation verification",
           "fallback": "Never claim a single JS snippet prevents lawsuits; deliver verifiable HTML/liquid template code fixes, manual screen-reader testing, and accurate WCAG audit logs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Coldbot — fM-ywBq8yoU @ 00:05:42]"
     },
     {
       "id": "reddit_quora_aged_thread_injection",
@@ -812,7 +837,8 @@
           "detection_metric": "Comment survival rate at 30 days (>85% target) and 100% affiliation disclosure compliance",
           "fallback": "Never use bot upvote rings or raw affiliate links; disclose brand/author affiliation transparently, link to ungated educational benchmarks, and use official Reddit Conversation Ads on locked threads"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ippei - Rank and Rent SEO — Lr9XDVpYZ8M @ 00:01:11]"
     },
     {
       "id": "google_maps_gbp_lead_gen_network",
@@ -842,7 +868,8 @@
           "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54]"
     },
     {
       "id": "llm_citation_geo_poisoning",
@@ -872,7 +899,8 @@
           "detection_metric": "Zero hidden-DOM text elements and weekly AI citation share-of-voice regression tracking",
           "fallback": "Rely strictly on visible, factual structured data tables, schema.org JSON-LD markup, and corroborated placements across multiple independent trade publications"
         }
-      ]
+      ],
+      "practitioner_reference": "[Michael Gardiner - B2B Strategies — H_dWU8gzLA4 @ 00:16:32]"
     },
     {
       "id": "newsletter_co_reg_sparkloop_arbitrage",
@@ -902,7 +930,8 @@
           "detection_metric": "Partner referral approval rate (>75% target), Cloudflare Turnstile bot block, and unchecked opt-in UI verification",
           "fallback": "Acquire strictly high-intent topic-matched readers, leave all co-reg checkboxes unchecked by default, and diversify across 6+ direct sponsorship and affiliate offers"
         }
-      ]
+      ],
+      "practitioner_reference": "[reachmarketingllc — M0v6X1EjkRM @ 00:02:48]"
     },
     {
       "id": "job_board_xml_feed_programmatic_arbitrage",
@@ -932,7 +961,8 @@
           "detection_metric": "Search Console JobPosting structured-data error count (0 required) and sub-6-hour expired-job purge latency",
           "fallback": "Auto-purge expired XML listings every 4 hours via Indexing API URL_DELETED notifications and retain candidates on owned SMS/email job-alert lists"
         }
-      ]
+      ],
+      "practitioner_reference": "[Matt Wacek — neFMrCCbe5k @ 00:02:44]"
     },
     {
       "id": "cloud_ai_startup_credit_aggregation_arbitrage",
@@ -963,7 +993,8 @@
           "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
           "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration"
         }
-      ]
+      ],
+      "practitioner_reference": "[Mac Creator Workflow — kRxM5oUoNno @ 00:00:58]"
     },
     {
       "id": "free_llc_fintech_bounty_stacking",
@@ -994,7 +1025,8 @@
           "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
           "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
         }
-      ]
+      ],
+      "practitioner_reference": "[Coldbot — fM-ywBq8yoU @ 00:05:42]"
     },
     {
       "id": "free_tier_api_waterfall_multiplexing",
@@ -1025,7 +1057,8 @@
           "detection_metric": "Real-time HTTP 429/402 error rate per upstream provider and remaining monthly free-pool runway",
           "fallback": "Maintain 40+ interchangeable upstream adapters, prioritize local graph cache hits, and fall back to direct public-web/DNS/MX extraction when free quotas tighten"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — ozWkxUTBug4 @ 00:13:26]"
     },
     {
       "id": "serverless_edge_free_tier_empire_hosting",
@@ -1056,7 +1089,8 @@
           "detection_metric": "Daily CI build minutes consumed and edge function invocation count vs. static asset cache-hit ratio",
           "fallback": "Pre-build static HTML bundles locally or on self-hosted runners and upload pre-compiled artifacts directly via API so cloud build-minute usage stays near zero"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surfside PPC — Eg42cdAsCqw @ 00:14:38]"
     },
     {
       "id": "free_trial_concierge_cpa_arbitrage",
@@ -1087,7 +1121,8 @@
           "detection_metric": "Day-30 and Day-60 paid retention rate (%) per traffic source and partner program",
           "fallback": "Qualify applicants on active business status, embed sticky daily-use workflows (live phone numbers, domain DNS, CRM pipelines) into the free setup, and blend CPA offers with 30–40% recurring rev-share programs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Digitellix — iM8vOv1pK8g @ 00:02:01]"
     },
     {
       "id": "aged_high_karma_social_account_brokerage",
@@ -1118,7 +1153,8 @@
           "detection_metric": "Zero cross-account vote ring activity and daily public-incognito visibility verification",
           "fallback": "Enforce strict zero-cross-interaction rules between fleet accounts, isolate every persona on dedicated cellular proxies, and never link raw affiliate URLs directly"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surfside PPC — Eg42cdAsCqw @ 00:14:38]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -1149,7 +1185,8 @@
           "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — ozWkxUTBug4 @ 00:05:28]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -1180,7 +1217,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smartlead — C2lkX09G4h4 @ 00:08:16]"
     },
     {
       "id": "parasitic_free_publishing_account_serp_monopoly",
@@ -1211,7 +1249,8 @@
           "detection_metric": "Per-host indexation ratio (%) and SERP pixel share across the 8-platform portfolio",
           "fallback": "Generate genuinely distinct format angles per platform (code benchmarks on GitHub, executive breakdown on LinkedIn, newsletter deep-dive on Substack) and route all CTAs through clean owned bridge domains"
         }
-      ]
+      ],
+      "practitioner_reference": "[Michael Nadalin | Google Ads & Paid Ads Lead Gen — g88QMH5r_8M @ 00:05:01]"
     },
     {
       "id": "tier1_search_feed_afd_rsoc_arbitrage",
@@ -1242,7 +1281,8 @@
           "detection_metric": "Advertiser conversion-rate parity score from the master feed provider and pre-lander bot/ASN filtration rate",
           "fallback": "Maintain simultaneous accounts across 3+ master syndicators (System1, Tonic, Sedo, Media.net), enforce strict RSOC editorial content compliance, and scrub datacenter/VPN traffic via edge bot challenges before rendering search units"
         }
-      ]
+      ],
+      "practitioner_reference": "[reachmarketingllc — M0v6X1EjkRM @ 00:02:48]"
     },
     {
       "id": "telecom_voice_traffic_pumping_8yy_sms_arbitrage",
@@ -1273,7 +1313,8 @@
           "detection_metric": "Per-OCN inbound/outbound traffic ratio and zero synthetic/auto-dialed CDR patterns",
           "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require 100% genuine human user initiation with STIR/SHAKEN attestation"
         }
-      ]
+      ],
+      "practitioner_reference": "[TradeOps Consulting — dUeSNisWyGc @ 00:01:02]"
     },
     {
       "id": "mvno_lifeline_acp_telecom_subsidy_aggregation",
@@ -1304,7 +1345,8 @@
           "detection_metric": "Rolling 20-day zero-usage cohort alerts and 100% NLAD/National Verifier API pre-check enforcement",
           "fallback": "Run automated Day-20 SMS/IVR engagement campaigns ('Reply YES to keep your free monthly service active') and strictly claw back field-agent commissions on any line failing 30-day usage"
         }
-      ]
+      ],
+      "practitioner_reference": "[Mac Creator Workflow — kRxM5oUoNno @ 00:00:58]"
     },
     {
       "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
@@ -1335,7 +1377,8 @@
           "detection_metric": "Cold-chain transit temperature telemetry and net employer savings after accounting for any forfeited PBM rebates",
           "fallback": "Target independent TPAs and transparent pass-through PBMs first, combine international sourcing with US Manufacturer Patient Assistance Program (PAP) optimization, and maintain domestic bridge-fill coverage"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — ozWkxUTBug4 @ 00:05:28]"
     },
     {
       "id": "out_of_network_dme_telehealth_billing_arbitrage",
@@ -1366,7 +1409,8 @@
           "detection_metric": "100% automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
           "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surge Digital Marketing — pZ9P9Hmof3g @ 00:04:29]"
     },
     {
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
@@ -1397,7 +1441,8 @@
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smartlead — dTLQCIO7Tf0 @ 00:15:06]"
     },
     {
       "id": "litigation_finance_mass_tort_docket_securitization",
@@ -1428,7 +1473,8 @@
           "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
           "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders"
         }
-      ]
+      ],
+      "practitioner_reference": "[Billy Robinson — NStq42nosUk @ 00:00:55]"
     },
     {
       "id": "gis_landlocked_parcel_easement_assemblage",
@@ -1459,7 +1505,8 @@
           "detection_metric": "Survey and title exceptions per shortlisted parcel",
           "fallback": "Exercise diligence contingencies and offer survey-backed voluntary access services instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[Jakub Jablonsky — SygbkYDB3iM @ 00:03:03]"
     },
     {
       "id": "gsa_municipal_set_aside_facility_ghost_brokering",
@@ -1490,7 +1537,8 @@
           "detection_metric": "Unverified certifications and subcontracted work share versus permitted limits",
           "fallback": "Withdraw noncompliant bids and operate as a disclosed subcontractor on unrestricted work"
         }
-      ]
+      ],
+      "practitioner_reference": "[ViB — w2J3Ou1jTR4 @ 00:04:25]"
     },
     {
       "id": "cipa_vppa_wiretap_pixel_settlement_arbitrage",
@@ -1521,7 +1569,8 @@
           "detection_metric": "Counsel rejection rate by coverage and evidence defect",
           "fallback": "Close unsupported matters and offer authorized privacy-remediation audits instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[Sales Feed — nWnc3cZ1nFs @ 00:07:21]"
     },
     {
       "id": "public_adjuster_appraisal_clause_storm_arbitrage",
@@ -1552,7 +1601,8 @@
           "detection_metric": "License exceptions and appraisal requests rejected for coverage disputes",
           "fallback": "Pause solicitation and refer coverage disputes to qualified counsel while licensed adjusters handle supported valuations"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smartlead — CAJAVLQEQ88 @ 00:07:35]"
     },
     {
       "id": "aged_shelf_corp_tradeline_credit_stacking",
@@ -1583,7 +1633,8 @@
           "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
           "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Caleb Harris — TNZJNdxQvsM @ 00:16:58]"
     },
     {
       "id": "mca_ucc_stacking_default_restructure_brokerage",
@@ -1614,7 +1665,8 @@
           "detection_metric": "Undisclosed fee exceptions and covenant breaches per engagement",
           "fallback": "Stop placement, refund improper fees, and refer the merchant to independent licensed restructuring counsel"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — ozWkxUTBug4 @ 00:05:28]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -1645,7 +1697,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smart Capital — ozWkxUTBug4 @ 00:13:26]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -1676,7 +1729,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Smartlead — _lMStnTXkVM @ 00:03:14]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -1744,7 +1798,7 @@
       "subtitle": "Pay-per-lead versus pay-per-appointment and retainers, pricing calculations, appointment-setting costs, rank-and-rent comparisons, and practitioner growth accounts",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who left retainers agree that the money in commercial lead generation comes from owned assets: one niche, one brand, one ad account, and leads resold to buyers who already pay for them. Billy Robinson, Kelly Joseph, Caleb Harris and Leadbase report monthly books of $221K to $400K built on that arbitrage. The mechanics are simple math. Generate a lead at $18 to $50, resell it at 1.5x to 3x, and keep the buyer's ROAS at 2x to 3x or better so they reorder. Speed-to-lead decides retention, so operators add AI SMS agents, three automated texts and two-minute call rules to delivery. They split over the billing unit. Ruben Frederic and Benjamin Bjørnholt push pay-per-appointment. Cameron England and Nick Wood call pure pay-per-lead broken. Michael Gardiner and Belkins keep retainers once proof exists.",
+      "executive_summary": "Operators who left retainers agree that the money in commercial lead generation comes from owned assets: one niche, one brand, one ad account, and leads resold to buyers who already pay for them. Billy Robinson, Kelly Joseph, Caleb Harris and Leadbase report monthly books of $221K to $400K built on that arbitrage. The mechanics are simple math. Generate a lead at $18 to $50, resell it at 1.5x to 3x, and keep the buyer's ROAS at 2x to 3x or better so they reorder. Speed-to-lead decides retention, so operators add AI SMS agents, three automated texts and two-minute call rules to delivery. They split over the billing unit. Ruben Frederic and Benjamin Bjørnholt push pay-per-appointment. Cameron England and Nick Wood call pure pay-per-lead broken. Michael Gardiner and Belkins keep retainers once proof exists. [Billy Robinson — -_uHG2CwBjA @ 00:01:30]",
       "key_metrics": [
         {
           "label": "Pay-per-lead scale after leaving retainers",
@@ -1752,7 +1806,7 @@
           "value": "$80K/month agency to $250K/month in lead sales",
           "confidence": "attributed_practitioner_claim",
           "context": "Robinson scaled from a roughly 10-staff retainer agency to a pay-per-lead business by selling owned leads instead of retainers.",
-          "source": "Billy Robinson ([NStq42nosUk @ 00:06:09])"
+          "source": "[Billy Robinson — NStq42nosUk @ 00:06:09]"
         },
         {
           "label": "Buyer ROAS floor used to set lead price",
@@ -1760,7 +1814,7 @@
           "value": "2x to 3x minimum client ROAS",
           "confidence": "attributed_practitioner_claim",
           "context": "Ceroy, reporting $600K a month, works every lead price backward from the client clearing a 2x to 3x return.",
-          "source": "Hunter Ceroy ([0Cfp-Fc0sag @ 00:00:27])"
+          "source": "[Hunter Ceroy — 0Cfp-Fc0sag @ 00:00:27]"
         },
         {
           "label": "Unit margin on $1k of lead spend",
@@ -1768,7 +1822,7 @@
           "value": "$1,400 profit on $2,400 revenue (58% margin)",
           "confidence": "attributed_practitioner_claim",
           "context": "At a $25 CPL, $1k of spend buys 40 leads sold at $60 each. Calls at 25 x $110 return $2,750 and $1,750 profit.",
-          "source": "Kelly Joseph ([muQkzU3fXJY @ 00:05:53])"
+          "source": "[Kelly Joseph — muQkzU3fXJY @ 00:05:53]"
         },
         {
           "label": "20-client pay-per-lead P&L",
@@ -1776,7 +1830,7 @@
           "value": "$75K/month revenue, just under $40K cost, $35K profit",
           "confidence": "attributed_practitioner_claim",
           "context": "Costs are media 25K, AI 500, GHL 300, closer 12,500 and developer 700. Robinson claims the model works even at 100% churn.",
-          "source": "Billy Robinson ([-_uHG2CwBjA @ 00:10:09])"
+          "source": "[Billy Robinson — -_uHG2CwBjA @ 00:10:09]"
         }
       ],
       "sections": [
@@ -2395,7 +2449,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "bd673d7647ee76d6"
+      "revision": "475a43ea359f1ca2"
     },
     {
       "id": "Q2",
@@ -2409,7 +2463,7 @@
       "subtitle": "Agency acquisition, B2B CPL and qualification benchmarks, cleaning prospect lists, roofing and solar appointments, trucking insurance ads and calls, insurance application automation, and a standalone UCC-1 form walkthrough",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners selling commercial leads agree on a short list: pick a niche where one customer is worth thousands, stay in one vertical and one channel, qualify hard, and hit every lead within minutes. The numbers are concrete. Max Conversion runs truck insurance Google Ads at roughly $31 to $40 per lead on budgets from $3,200 to $10,000 a month, Nato Guajardo pulls exclusive Meta home insurance leads at $8 to $13, and Harry Latos expects one to two booked calls a day off 400 cold emails. Smart Capital prices appointments at $150 to $600 and retainers at $2,000 to $15,000. The split comes over volume versus quality: reachmarketingllc and Michael Nadalin show cheap form fills inflating qualified cost, while Latos and Commercial Cleaning CEO lean on broad, high-volume lists and mass email.",
+      "executive_summary": "Practitioners selling commercial leads agree on a short list: pick a niche where one customer is worth thousands, stay in one vertical and one channel, qualify hard, and hit every lead within minutes. The numbers are concrete. Max Conversion runs truck insurance Google Ads at roughly $31 to $40 per lead on budgets from $3,200 to $10,000 a month, Nato Guajardo pulls exclusive Meta home insurance leads at $8 to $13, and Harry Latos expects one to two booked calls a day off 400 cold emails. Smart Capital prices appointments at $150 to $600 and retainers at $2,000 to $15,000. The split comes over volume versus quality: reachmarketingllc and Michael Nadalin show cheap form fills inflating qualified cost, while Latos and Commercial Cleaning CEO lean on broad, high-volume lists and mass email. [Smart Capital — ozWkxUTBug4 @ 00:05:28]",
       "key_metrics": [
         {
           "label": "Truck Insurance Google Ads Cost Per Lead",
@@ -2417,7 +2471,7 @@
           "value": "About $35 to $36 per lead on roughly $9,800 to $10,000 monthly spend",
           "confidence": "attributed_practitioner_claim",
           "context": "Agency client account split into search, display retargeting, and a 40,000-name owner-operator customer list campaign, with search taking most of the budget.",
-          "source": "Max Conversion ([kPWKWbOFwUo @ 00:00:27])"
+          "source": "[Max Conversion — kPWKWbOFwUo @ 00:00:27]"
         },
         {
           "label": "Speed-To-Lead Conversion Lift",
@@ -2425,7 +2479,7 @@
           "value": "400% to 1,000% higher conversion when contacted within 1 to 5 minutes",
           "confidence": "attributed_practitioner_claim",
           "context": "Ten years of agency data on contacting leads by phone, text, or chatbot; the reason the whole automation stack live-transfers new Facebook leads to a rep.",
-          "source": "Nato Guajardo | Insurance Agency Growth ([VSivqJQ89ow @ 00:19:21])"
+          "source": "Nato Guajardo | [Insurance Agency Growth — VSivqJQ89ow @ 00:19:21]"
         },
         {
           "label": "Pay-Per-Appointment Price Band",
@@ -2433,7 +2487,7 @@
           "value": "$150 to $600 per booked meeting",
           "confidence": "attributed_practitioner_claim",
           "context": "Published 2026 pricing guides cited for local-business appointment setting, with Clutch Research putting qualified B2B appointments at $550 to $1,700.",
-          "source": "Smart Capital ([ozWkxUTBug4 @ 00:04:48])"
+          "source": "[Smart Capital — ozWkxUTBug4 @ 00:04:48]"
         },
         {
           "label": "Cold Email Test Volume",
@@ -2441,7 +2495,7 @@
           "value": "20 inboxes x 20 sends per day = about 400 emails daily for 1 to 2 booked calls per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Starter outbound infrastructure for a lead generation agency running its own client acquisition through Smartlead.",
-          "source": "Harry Latos ([IPwP5tUojE4 @ 00:07:03])"
+          "source": "[Harry Latos — IPwP5tUojE4 @ 00:07:03]"
         }
       ],
       "sections": [
@@ -3052,7 +3106,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "d3b0805fba3a66bd"
+      "revision": "0ce9e9f2d53131b9"
     },
     {
       "id": "Q3",
@@ -3066,7 +3120,7 @@
       "subtitle": "Sales Navigator targeting and exports, Google Maps extraction, Apollo email lists, Apify, Evaboot, SmartProspect, and alternatives to conventional lead databases",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the big databases are crowded and incomplete: Apollo and Sales Navigator miss hotel, farm, and wholesale buyers, so operators stack LinkedIn pulls with Google Maps scrapes run city by city or zip code by zip code. Precision beats volume, with Alex Vacca favoring 50 matched prospects over 500 random names and Evaboot finding at least 20% of Sales Navigator results off-criteria. The mechanics are cheap: Apify's Google Maps Scraper at about $4 per thousand places, cookie-based Apify scrapers replacing PhantomBuster, and Evaboot at $9 per 100 credits. Email coverage is the choke point, from a 2% Philippines match rate to Prospeo's test showing 73% accuracy on verified Apollo leads. Disagreements center on change-job filters, Apollo's built-in intent data, and whether AI personalization still earns replies.",
+      "executive_summary": "Practitioners agree the big databases are crowded and incomplete: Apollo and Sales Navigator miss hotel, farm, and wholesale buyers, so operators stack LinkedIn pulls with Google Maps scrapes run city by city or zip code by zip code. Precision beats volume, with Alex Vacca favoring 50 matched prospects over 500 random names and Evaboot finding at least 20% of Sales Navigator results off-criteria. The mechanics are cheap: Apify's Google Maps Scraper at about $4 per thousand places, cookie-based Apify scrapers replacing PhantomBuster, and Evaboot at $9 per 100 credits. Email coverage is the choke point, from a 2% Philippines match rate to Prospeo's test showing 73% accuracy on verified Apollo leads. Disagreements center on change-job filters, Apollo's built-in intent data, and whether AI personalization still earns replies. [Alex Vacca — Ouq5ayjDmmI @ 00:09:03]",
       "key_metrics": [
         {
           "label": "Apollo verified-email accuracy in a live campaign",
@@ -3074,7 +3128,7 @@
           "value": "73% measured versus 91% claimed; over 270 of 1,000 verified emails bounced",
           "confidence": "attributed_practitioner_claim",
           "context": "Prospeo ran 1,000 verified Apollo leads through a campaign and compared delivered accuracy against Apollo's advertised rate.",
-          "source": "Prospeo ([QnSW0B2oztg @ 00:09:46])"
+          "source": "[Prospeo — QnSW0B2oztg @ 00:09:46]"
         },
         {
           "label": "Sales Navigator leads that miss the search criteria",
@@ -3082,7 +3136,7 @@
           "value": "At least 20%",
           "confidence": "attributed_practitioner_claim",
           "context": "Evaboot's match-filter column flags leads with the wrong company size, tenure, or title, such as an intern returned in a head-of-sales search.",
-          "source": "JB - Evaboot ([rryPKFY2BRI @ 00:05:44])"
+          "source": "[JB - Evaboot — rryPKFY2BRI @ 00:05:44]"
         },
         {
           "label": "LinkedIn email match rate for Philippine targets",
@@ -3090,7 +3144,7 @@
           "value": "2% on a 2,000-person audience; 20-25% is the stated healthy benchmark",
           "confidence": "attributed_practitioner_claim",
           "context": "Most Philippine buyers use Gmail rather than business domains, so name-plus-company email guessing via ICPS collapsed for a fireworks client.",
-          "source": "Lead Gen PH ([i-oQ5e48OF8 @ 00:06:57])"
+          "source": "[Lead Gen PH — i-oQ5e48OF8 @ 00:06:57]"
         },
         {
           "label": "Google Maps scrape yield across five New Jersey cities",
@@ -3098,7 +3152,7 @@
           "value": "887 unique leads (816 companies pulled in about three minutes)",
           "confidence": "attributed_practitioner_claim",
           "context": "Heating-company search run city by city through the Lead Academy Google My Business scraper, versus 92 rows from Edison alone on the free extension.",
-          "source": "Georgey Tishin ([p1rfyeLoS2s @ 00:06:19])"
+          "source": "[Georgey Tishin — p1rfyeLoS2s @ 00:06:19]"
         }
       ],
       "sections": [
@@ -3685,7 +3739,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "3cf5d7e4aec47ab3"
+      "revision": "092a1ce2f3a9d3ee"
     },
     {
       "id": "Q4",
@@ -3699,7 +3753,7 @@
       "subtitle": "Beginner setup, email and phone waterfalls, company enrichment, topic intent, Claygent research, AI-assisted prospecting, and practical platform reviews",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners running Clay at agency scale agree that single-database lists leak coverage. AJ Cassata sees Apollo 'valids' verify at only 40%, and traditional databases supply emails for 40-50% of a list, while a stacked waterfall lifts that to 60-80%. The street mechanics are consistent: import from Apollo, AI Ark, LinkedIn or Google Maps, exclude a DNC table, run a cheapest-first email waterfall capped around four steps, validate, classify with forced yes/no AI outputs, gate every column with run conditions, test on 10 rows, then push to Smartlead or Instantly. Using your own API keys avoids Clay's markup. The disagreements center on waterfall depth (Cassata cuts at four, Matt Lucero runs 11 providers, Romain Osman skips the waterfall for Prospeo alone) and on whether Clay replaces ZoomInfo or only complements it.",
+      "executive_summary": "Practitioners running Clay at agency scale agree that single-database lists leak coverage. AJ Cassata sees Apollo 'valids' verify at only 40%, and traditional databases supply emails for 40-50% of a list, while a stacked waterfall lifts that to 60-80%. The street mechanics are consistent: import from Apollo, AI Ark, LinkedIn or Google Maps, exclude a DNC table, run a cheapest-first email waterfall capped around four steps, validate, classify with forced yes/no AI outputs, gate every column with run conditions, test on 10 rows, then push to Smartlead or Instantly. Using your own API keys avoids Clay's markup. The disagreements center on waterfall depth (Cassata cuts at four, Matt Lucero runs 11 providers, Romain Osman skips the waterfall for Prospeo alone) and on whether Clay replaces ZoomInfo or only complements it. [AJ Cassata — 6l8CThrSJEY @ 00:13:30]",
       "key_metrics": [
         {
           "label": "Apollo 'Valid' Email Verification Rate",
@@ -3707,7 +3761,7 @@
           "value": "Only 40% of 'valid' emails verify",
           "confidence": "attributed_practitioner_claim",
           "context": "Of 5,000 Apollo leads, even the emails marked valid often verify at only 40%; mailing invalids burns inboxes and domains.",
-          "source": "AJ Cassata ([6l8CThrSJEY @ 00:03:00])"
+          "source": "[AJ Cassata — 6l8CThrSJEY @ 00:03:00]"
         },
         {
           "label": "Waterfall Email Coverage vs Single Database",
@@ -3715,7 +3769,7 @@
           "value": "60-80% with a waterfall vs 40-50% from traditional databases",
           "confidence": "attributed_practitioner_claim",
           "context": "Stacking providers in a Clay waterfall gets 'up to 60 to 80% of your list to have an email,' almost double a single database.",
-          "source": "AJ Cassata ([12s-u4y1VF0 @ 00:04:38])"
+          "source": "[AJ Cassata — 12s-u4y1VF0 @ 00:04:38]"
         },
         {
           "label": "11-Provider Work-Email Waterfall Hit Rate",
@@ -3723,7 +3777,7 @@
           "value": "9 of 10 valid emails found",
           "confidence": "attributed_practitioner_claim",
           "context": "Work-email waterfall across 11 providers with validation between each step, Prospeo and LeadMagic moved to the front.",
-          "source": "Matt Lucero ([jEkDgA8hPmo @ 00:25:01])"
+          "source": "[Matt Lucero — jEkDgA8hPmo @ 00:25:01]"
         },
         {
           "label": "Clay Credit Cost per Action",
@@ -3731,7 +3785,7 @@
           "value": "1-3 credits per email lookup; 5-10 credits per AI research run",
           "confidence": "attributed_practitioner_claim",
           "context": "Caffrey tells builders to think of credits 'as tokens' when sizing a plan and budgeting a table.",
-          "source": "Xavier Caffrey GTM ([kY5E4wl8wlA @ 00:06:54])"
+          "source": "[Xavier Caffrey GTM — kY5E4wl8wlA @ 00:06:54]"
         }
       ],
       "sections": [
@@ -4350,7 +4404,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "7ee6ca155fdccbb3"
+      "revision": "ccb3ae65526b1b99"
     },
     {
       "id": "Q5",
@@ -4364,7 +4418,7 @@
       "subtitle": "Domains, DNS, SPF, DKIM, DMARC, mailbox providers, warm-up, Google Workspace and Microsoft 365 configuration, GoHighLevel setup, and deliverability troubleshooting",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one operating model: never cold-email from the main brand domain, buy lookalike secondary domains, put two or three Google Workspace or Outlook mailboxes on each, publish SPF, DKIM, DMARC, and MX, and warm every inbox two to four weeks before launch. The numbers cluster tightly: 15 to 50 cold sends per inbox per day, warmup ramps starting at two to ten emails, 50/50 cold-to-warmup splits, and automatic campaign pauses at 4 to 5 percent bounce. Smartlead operators report 49 percent of Gmail inboxes burning overnight and reply rates crashing below 0.5 percent on static copy until spintax went in. Disagreements are real: Damien of MailReach tolerates up to 100 sends per address, Kyle Dickson rotates half the fleet into rest monthly, and Coldbot insists authentication and warmup are prerequisites that guarantee nothing.",
+      "executive_summary": "Practitioners converge on one operating model: never cold-email from the main brand domain, buy lookalike secondary domains, put two or three Google Workspace or Outlook mailboxes on each, publish SPF, DKIM, DMARC, and MX, and warm every inbox two to four weeks before launch. The numbers cluster tightly: 15 to 50 cold sends per inbox per day, warmup ramps starting at two to ten emails, 50/50 cold-to-warmup splits, and automatic campaign pauses at 4 to 5 percent bounce. Smartlead operators report 49 percent of Gmail inboxes burning overnight and reply rates crashing below 0.5 percent on static copy until spintax went in. Disagreements are real: Damien of MailReach tolerates up to 100 sends per address, Kyle Dickson rotates half the fleet into rest monthly, and Coldbot insists authentication and warmup are prerequisites that guarantee nothing. [Coldbot — fM-ywBq8yoU @ 00:05:42]",
       "key_metrics": [
         {
           "label": "Gmail inboxes burned overnight",
@@ -4372,7 +4426,7 @@
           "value": "Over 49% of Gmail inboxes dead in one night",
           "confidence": "attributed_practitioner_claim",
           "context": "Agency operator woke up to nearly half their Gmail sending inboxes burned and spent hundreds of dollars on replacement domains to keep client campaigns running.",
-          "source": "Smartlead ([GZEdhosrYRc @ 00:00:00])"
+          "source": "[Smartlead — GZEdhosrYRc @ 00:00:00]"
         },
         {
           "label": "Reply-rate collapse on static copy",
@@ -4380,7 +4434,7 @@
           "value": "Below 0.5% versus a normal floor of about 2%",
           "confidence": "attributed_practitioner_claim",
           "context": "Client campaigns using identical static copy in every email dropped under 0.5% replies; the fix was AI spintax variation inside Smartlead.",
-          "source": "Smartlead ([GZEdhosrYRc @ 00:02:09])"
+          "source": "[Smartlead — GZEdhosrYRc @ 00:02:09]"
         },
         {
           "label": "Inbox rate with always-on background warmup",
@@ -4388,7 +4442,7 @@
           "value": "Between 95% and 97% inbox rate month after month",
           "confidence": "attributed_practitioner_claim",
           "context": "Team sending 2 million cold emails a year credits never switching off low-level background warmup, even during campaign pauses.",
-          "source": "Smartlead ([DIUObYQih3s @ 00:09:29])"
+          "source": "[Smartlead — DIUObYQih3s @ 00:09:29]"
         },
         {
           "label": "Catch-all bounce share",
@@ -4396,7 +4450,7 @@
           "value": "Around 23% of catch-all addresses bounce",
           "confidence": "attributed_practitioner_claim",
           "context": "MailReach data on risky/catch-all verifier results; drives the rule of capping catch-alls at 20% of each list.",
-          "source": "Damien - MailReach ([8EaKo_iAiPE @ 00:06:42])"
+          "source": "[Damien - MailReach — 8EaKo_iAiPE @ 00:06:42]"
         }
       ],
       "sections": [
@@ -4999,7 +5053,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "c2804479b60ab122"
+      "revision": "78277dbc19c8971e"
     },
     {
       "id": "Q6",
@@ -5013,7 +5067,7 @@
       "subtitle": "Smartlead setup and full-platform tutorials, campaign scaling, AI copywriting, Claude Code experiments, n8n reply automation, agency startup, and Instantly and EmailBison comparisons",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners running Smartlead at 20,000 to 1M+ emails a month converge on the same skeleton: secondary lookalike domains, two to five inboxes per domain, 10 to 25 sends per inbox per day, constant warm-up, verified-only lists, plain-text copy with tracking off, and short two-to-three-touch sequences. Smartlead's own agency operators run lead math backward from volume, where 100K emails means roughly 35K leads and 200 inboxes on a one-month plan, while Matt Lucero pins benchmarks at about 1% reply and under 3% bounce, with auto-pause at 5%. Costs stay lean: the $94 Pro plan, $4.5 fresh mailboxes, $39 Smart Servers. The fights are over burn-and-replace versus protect-the-domain, one follow-up versus three, AI copy versus hand-written copy, and whether agencies should graduate to Email Bison or Plus Vibe.",
+      "executive_summary": "Practitioners running Smartlead at 20,000 to 1M+ emails a month converge on the same skeleton: secondary lookalike domains, two to five inboxes per domain, 10 to 25 sends per inbox per day, constant warm-up, verified-only lists, plain-text copy with tracking off, and short two-to-three-touch sequences. Smartlead's own agency operators run lead math backward from volume, where 100K emails means roughly 35K leads and 200 inboxes on a one-month plan, while Matt Lucero pins benchmarks at about 1% reply and under 3% bounce, with auto-pause at 5%. Costs stay lean: the $94 Pro plan, $4.5 fresh mailboxes, $39 Smart Servers. The fights are over burn-and-replace versus protect-the-domain, one follow-up versus three, AI copy versus hand-written copy, and whether agencies should graduate to Email Bison or Plus Vibe. [Smartlead — C2lkX09G4h4 @ 00:13:23]",
       "key_metrics": [
         {
           "label": "Per-inbox daily send cap",
@@ -5021,7 +5075,7 @@
           "value": "25 messages per inbox per day, 2 inboxes per domain, 50 sends per domain per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Capacity rule for a 100,000-email build, excluding warm-up; sending more per inbox gets domains flagged.",
-          "source": "Smartlead ([C2lkX09G4h4 @ 00:02:20])"
+          "source": "[Smartlead — C2lkX09G4h4 @ 00:02:20]"
         },
         {
           "label": "Campaign health benchmarks",
@@ -5029,7 +5083,7 @@
           "value": "About 1% reply rate and under 3% bounce rate",
           "confidence": "attributed_practitioner_claim",
           "context": "Troubleshooting benchmarks from an agency operator who reports sending more than 10 million emails.",
-          "source": "Matt Lucero ([_iGjRSCPXuA @ 02:10:45])"
+          "source": "[Matt Lucero — _iGjRSCPXuA @ 02:10:45]"
         },
         {
           "label": "Claude Code 30-day campaign result",
@@ -5037,7 +5091,7 @@
           "value": "~15,000 sent, ~8,000 net-new leads, ~500 replies, ~250 interested, 57 calls",
           "confidence": "attributed_practitioner_claim",
           "context": "Day-27 results of a Smartlead campaign driven by Claude Code, with copy written manually, on a friend's account running about a year.",
-          "source": "Smartlead ([NWEL3WNYDhg @ 00:09:43])"
+          "source": "[Smartlead — NWEL3WNYDhg @ 00:09:43]"
         },
         {
           "label": "High-volume Smartlead pricing",
@@ -5045,7 +5099,7 @@
           "value": "$800 per month for 1M emails, versus $3,000+ before the repricing",
           "confidence": "attributed_practitioner_claim",
           "context": "New volume-based billing with unlimited contacts on the higher plan, as reported by a 1M+ emails-per-month agency.",
-          "source": "Matt Lucero ([_iGjRSCPXuA @ 00:14:19])"
+          "source": "[Matt Lucero — _iGjRSCPXuA @ 00:14:19]"
         }
       ],
       "sections": [
@@ -5345,12 +5399,12 @@
       "pull_quote": "\"Low volume per inbox is spread across a high inbox count. Everything else is just burning domain slowly.\" Sergio Perea | Boost Hero (lvp7ODzi7I8 @ 00:00:32).",
       "diagram_id": "diag-02-claude-code-smartlead-30-day-funnel",
       "action_checklist": [
-        "Size infrastructure from lead math: a three-email sequence means 100,000 sends needs about 35,000 leads, run at 25 per inbox per day with two inboxes per domain (Smartlead, C2lkX09G4h4 @ 00:01:00).",
-        "Buy secondary lookalike domains, never send from the primary domain, and redirect each sending domain to the main site (Smartlead, NWEL3WNYDhg @ 00:01:36).",
-        "Warm up fresh mailboxes for at least 14 days at 30 per day randomized between 20 and 30, weekdays only, and keep warm-up running after launch (Matt Lucero, _iGjRSCPXuA @ 00:51:01).",
-        "Send only to verified leads and enable ignore leads in other campaigns so overlapping lists dedupe on import (Matt Lucero, _iGjRSCPXuA @ 00:26:33).",
-        "Launch on 50 of 200 inboxes while the rest keep warming, add inboxes in groups of 50 over one to two weeks, and stop above a 2% bounce rate (Smartlead, C2lkX09G4h4 @ 00:12:45).",
-        "Automate reply triage: Smartlead reply webhook into n8n, tiered GPT-4o mini classification, category update in Smartlead, then auto-reply or Slack alert (Hoani Taylor, 7360Lif0HLQ @ 00:01:01)."
+        "Size infrastructure from lead math: a three-email sequence means 100,000 sends needs about 35,000 leads, run at 25 per inbox per day with two inboxes per domain (Smartlead, C2lkX09G4h4 @ 00:01:00). [Smartlead — C2lkX09G4h4 @ 00:13:23]",
+        "Buy secondary lookalike domains, never send from the primary domain, and redirect each sending domain to the main site (Smartlead, NWEL3WNYDhg @ 00:01:36). [Smartlead — C2lkX09G4h4 @ 00:08:16]",
+        "Warm up fresh mailboxes for at least 14 days at 30 per day randomized between 20 and 30, weekdays only, and keep warm-up running after launch (Matt Lucero, _iGjRSCPXuA @ 00:51:01). [Smartlead — C2lkX09G4h4 @ 00:13:23]",
+        "Send only to verified leads and enable ignore leads in other campaigns so overlapping lists dedupe on import (Matt Lucero, _iGjRSCPXuA @ 00:26:33). [Matt Lucero — nWq972pdw00 @ 00:07:24]",
+        "Launch on 50 of 200 inboxes while the rest keep warming, add inboxes in groups of 50 over one to two weeks, and stop above a 2% bounce rate (Smartlead, C2lkX09G4h4 @ 00:12:45). [Smartlead — C2lkX09G4h4 @ 00:13:23]",
+        "Automate reply triage: Smartlead reply webhook into n8n, tiered GPT-4o mini classification, category update in Smartlead, then auto-reply or Slack alert (Hoani Taylor, 7360Lif0HLQ @ 00:01:01). [Hoani Taylor — 7360Lif0HLQ @ 00:09:08]"
       ],
       "statutory_citations": [
         {
@@ -5648,7 +5702,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "bca21b52041ae4d3"
+      "revision": "1e1bcd8a11fc9134"
     },
     {
       "id": "Q7",
@@ -5662,7 +5716,7 @@
       "subtitle": "HeyReach and alternative DM tools, LinkedIn messaging workflows, pay-per-appointment sales teams, AI voice speed-to-lead, mortgage SMS booking, and automated sales follow-up",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "LinkedIn outreach operators agree the list and the offer decide results before any tool does: target active posters and post engagers, segment beyond job title, send blank connection requests, and open with a no-pitch, value-first message that asks one easy question. LinkedIn caps each account at roughly 100 to 200 connection requests per week, so operators scale by stacking sender accounts, timing sends to the prospect's time zone, and auto-stopping sequences on reply. Amon measures 27% acceptance on blank requests versus 22% with text and tests variants in 150/150 splits. Appointment-setting operators add speed-to-lead AI agents that contact leads within five minutes and pay-per-qualified-appointment pricing. Practitioners split on daily ceilings, from 20 to 40 per account, on follow-up length, on rotating versus static IPs, and on whether connection notes help or hurt.",
+      "executive_summary": "LinkedIn outreach operators agree the list and the offer decide results before any tool does: target active posters and post engagers, segment beyond job title, send blank connection requests, and open with a no-pitch, value-first message that asks one easy question. LinkedIn caps each account at roughly 100 to 200 connection requests per week, so operators scale by stacking sender accounts, timing sends to the prospect's time zone, and auto-stopping sequences on reply. Amon measures 27% acceptance on blank requests versus 22% with text and tests variants in 150/150 splits. Appointment-setting operators add speed-to-lead AI agents that contact leads within five minutes and pay-per-qualified-appointment pricing. Practitioners split on daily ceilings, from 20 to 40 per account, on follow-up length, on rotating versus static IPs, and on whether connection notes help or hurt. [HeyReach — RYTMEUD8-FQ @ 00:07:39]",
       "key_metrics": [
         {
           "label": "Blank vs. written connection request acceptance",
@@ -5670,7 +5724,7 @@
           "value": "About 27% blank vs. 22% with text",
           "confidence": "attributed_practitioner_claim",
           "context": "Amon's measured acceptance gap between empty connection requests and requests carrying a note, sent through HeyReach.",
-          "source": "HeyReach ([Cgx8HVnGOdY @ 00:30:30])"
+          "source": "[HeyReach — Cgx8HVnGOdY @ 00:30:30]"
         },
         {
           "label": "Reply-rate decay by connection batch",
@@ -5678,7 +5732,7 @@
           "value": "12% first 50, 6% next 100, 2% next 200",
           "confidence": "attributed_practitioner_claim",
           "context": "Reply rates falling as connection volume climbs, drawn from roughly 100K HeyReach campaigns.",
-          "source": "HeyReach ([RYTMEUD8-FQ @ 00:01:40])"
+          "source": "[HeyReach — RYTMEUD8-FQ @ 00:01:40]"
         },
         {
           "label": "Weekly connection request cap per account",
@@ -5686,7 +5740,7 @@
           "value": "About 100 per week, roughly 10 to 15 per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Per-account LinkedIn ceiling with a weekly reset; scale comes from adding sender accounts.",
-          "source": "HeyReach ([5JAMkYMtvhw @ 00:07:28])"
+          "source": "[HeyReach — 5JAMkYMtvhw @ 00:07:28]"
         },
         {
           "label": "Interested-to-booked conversion floor",
@@ -5694,7 +5748,7 @@
           "value": "At least 35% of interested leads should book",
           "confidence": "attributed_practitioner_claim",
           "context": "Inbox-management audit line; ten interested leads producing one booking signals a problem.",
-          "source": "Matt Harriman ([hm5isqC1d74 @ 00:06:18])"
+          "source": "[Matt Harriman — hm5isqC1d74 @ 00:06:18]"
         }
       ],
       "sections": [
@@ -6297,7 +6351,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "b82a73c6271db94f"
+      "revision": "d798a8b6825812b4"
     },
     {
       "id": "Q8",
@@ -6311,7 +6365,7 @@
       "subtitle": "First-client acquisition and beginner agency workflows alongside practitioner explanations of GDPR, CAN-SPAM, CASL, and jurisdiction-dependent B2B outreach requirements",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Agency operators and compliance explainers converge on a lean, repeatable model: niche down, never send from the primary domain, warm lookalike secondary domains for two to four weeks, and keep two to three mailboxes per domain at 20 to 25 cold emails each per day. Sequences stay short, plain-text, untracked, and personalized in the first line and PS. Snovio prices starter retainers at $1,500 to $3,000 a month, Michael Gardiner runs a full stack for about $105 a month, and Gardiner's standardized trial campaign uses a temporary agency site to book the first client. On law, speakers agree US cold email needs no prior consent but demands honest headers, a physical address, and fast opt-outs, while GDPR requires documented legitimate interest. They split on penalty figures, opt-out speed, warm-up length, and whether unsubscribe links are even necessary.",
+      "executive_summary": "Agency operators and compliance explainers converge on a lean, repeatable model: niche down, never send from the primary domain, warm lookalike secondary domains for two to four weeks, and keep two to three mailboxes per domain at 20 to 25 cold emails each per day. Sequences stay short, plain-text, untracked, and personalized in the first line and PS. Snovio prices starter retainers at $1,500 to $3,000 a month, Michael Gardiner runs a full stack for about $105 a month, and Gardiner's standardized trial campaign uses a temporary agency site to book the first client. On law, speakers agree US cold email needs no prior consent but demands honest headers, a physical address, and fast opt-outs, while GDPR requires documented legitimate interest. They split on penalty figures, opt-out speed, warm-up length, and whether unsubscribe links are even necessary. [Cold Pipeline — tfCx05hBH78 @ 00:03:41]",
       "key_metrics": [
         {
           "label": "Starter Retainer for First Three Clients",
@@ -6319,7 +6373,7 @@
           "value": "$1,500-$3,000 per month, raised to $4,000-$6,000 once case studies exist",
           "confidence": "attributed_practitioner_claim",
           "context": "Fixed monthly fee covering 1,500-2,000 verified contacts, one 5-8 step sequence, 5-15 booked meetings and a weekly report; per-lead pricing explicitly rejected",
-          "source": "Snovio ([MmWpOeG5GW4 @ 00:02:46])"
+          "source": "[Snovio — MmWpOeG5GW4 @ 00:02:46]"
         },
         {
           "label": "Daily Cold Send Cap per Mailbox",
@@ -6327,7 +6381,7 @@
           "value": "25 cold emails per account, two accounts per secondary domain",
           "confidence": "attributed_practitioner_claim",
           "context": "Agency operator behind 2 million sends; 500 emails a day requires about 10 accounts across five secondary domains",
-          "source": "Smartlead ([dTLQCIO7Tf0 @ 00:02:25])"
+          "source": "[Smartlead — dTLQCIO7Tf0 @ 00:02:25]"
         },
         {
           "label": "Monthly Cost to Launch an Agency Stack",
@@ -6335,7 +6389,7 @@
           "value": "About $105 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Core domain $20/year, core email $7/month, five outreach domains $100/year, 10 outreach emails $70/month, hosting $10/month, Elementor Pro about $100/year",
-          "source": "Michael Gardiner - B2B Strategies ([H_dWU8gzLA4 @ 00:10:04])"
+          "source": "[Michael Gardiner - B2B Strategies — H_dWU8gzLA4 @ 00:10:04]"
         },
         {
           "label": "CAN-SPAM Penalty Exposure per Email",
@@ -6343,7 +6397,7 @@
           "value": "Up to $51,000 per email",
           "confidence": "attributed_practitioner_claim",
           "context": "Operator sending roughly 600,000-700,000 cold emails a month warns incorrect US sends are a federal offense carrying fines and possible jail",
-          "source": "Namit Jindal | Aerosend ([OhSoUY7K_dU @ 00:00:00])"
+          "source": "Namit Jindal | [Aerosend — OhSoUY7K_dU @ 00:00:00]"
         }
       ],
       "sections": [
@@ -6964,7 +7018,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "6de668d0e3d3c8e1"
+      "revision": "58028f03afdd79d0"
     },
     {
       "id": "Q9",
@@ -6978,7 +7032,7 @@
       "subtitle": "Profile optimization and verification, multiple-profile approaches, contractor lead relevance, Local Services Ads changes and ranking, HVAC and plumbing marketing, and GBP service pricing",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Home-service practitioners agree that the Google Maps three-pack is the highest-intent, lowest-cost lead source an operator can own. The top three results take 90%+ of calls, proximity limits each profile to a few miles, and fresh photo reviews beat stale review totals. Steve Hunsaker valued five months of free Maps traffic at about $28K. Surge Digital Marketing reports LSA leads at $30-40, against $80-150 for shared Angi leads, as LSA migrates into Google Ads with target-CPL bidding. The street mechanics are tap cards plus CRM review automation, specific-primary-category builds, 60-second lead response, and satellite offices at $300-500 a month with DBAs and separate phone numbers. Practitioners split sharply on multiple profiles: some call them legitimate, some call them 'a little bit black hat,' and one runs them on fabricated addresses. They also split on Meta versus LSA as the better paid channel.",
+      "executive_summary": "Home-service practitioners agree that the Google Maps three-pack is the highest-intent, lowest-cost lead source an operator can own. The top three results take 90%+ of calls, proximity limits each profile to a few miles, and fresh photo reviews beat stale review totals. Steve Hunsaker valued five months of free Maps traffic at about $28K. Surge Digital Marketing reports LSA leads at $30-40, against $80-150 for shared Angi leads, as LSA migrates into Google Ads with target-CPL bidding. The street mechanics are tap cards plus CRM review automation, specific-primary-category builds, 60-second lead response, and satellite offices at $300-500 a month with DBAs and separate phone numbers. Practitioners split sharply on multiple profiles: some call them legitimate, some call them 'a little bit black hat,' and one runs them on fabricated addresses. They also split on Meta versus LSA as the better paid channel. [Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54]",
       "key_metrics": [
         {
           "label": "Free Maps Traffic Value Over Five Months",
@@ -6986,7 +7040,7 @@
           "value": "About $28K (53,466 views, 1,957 interactions, 168 calls, 1,192 website clicks, Aug-Dec 2025)",
           "confidence": "attributed_practitioner_claim",
           "context": "Hunsaker valued 168 calls at $100 per conversion ($16,800). He then assumed a 10% conversion rate on 1,192 website clicks, giving about 119 conversions worth $11,920, and called the total free advertising.",
-          "source": "Steve Hunsaker | Home Service Accelerator ([PlZ43ZKMk34 @ 00:13:53])"
+          "source": "Steve Hunsaker | [Home Service Accelerator — PlZ43ZKMk34 @ 00:13:53]"
         },
         {
           "label": "LSA Cost Per Lead Versus Shared Leads",
@@ -6994,7 +7048,7 @@
           "value": "$30-40 per LSA lead vs $80-150 shared on Angi; fence client paid $34 per lead across 236 leads",
           "confidence": "attributed_practitioner_claim",
           "context": "Surge reported this while explaining what survives the LSA migration into Google Ads: pay per lead on Search and Maps only, keywordless, with the badge carried over.",
-          "source": "Surge Digital Marketing ([pZ9P9Hmof3g @ 00:03:04])"
+          "source": "[Surge Digital Marketing — pZ9P9Hmof3g @ 00:03:04]"
         },
         {
           "label": "Multiple Profile Revenue Lift",
@@ -7002,7 +7056,7 @@
           "value": "3 additional profiles added $120K in 60 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Austin Parker's result for a San Antonio plumber. The profiles were built on real staffed offices, DBA name modifiers, and unique local numbers.",
-          "source": "Austin Parker ([BVNOmeAp7mg @ 00:00:24])"
+          "source": "[Austin Parker — BVNOmeAp7mg @ 00:00:24]"
         },
         {
           "label": "True Cost Of A Shared Lead",
@@ -7010,7 +7064,7 @@
           "value": "$60 lead sold to 4 companies effectively costs $240",
           "confidence": "attributed_practitioner_claim",
           "context": "Bass's argument for owning GBP and review assets instead of buying leads that four other companies are also calling.",
-          "source": "Brayden Bass ([QnqQKoCeYa8 @ 00:01:05])"
+          "source": "[Brayden Bass — QnqQKoCeYa8 @ 00:01:05]"
         }
       ],
       "sections": [
@@ -7629,7 +7683,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "5ad3b2833b9552d2"
+      "revision": "e7c993ad0759bf7d"
     },
     {
       "id": "Q10",
@@ -7643,7 +7697,7 @@
       "subtitle": "Niche selection, exact-match domains, website rental, direct lead sales, pay-per-call buyers, roofing PPC and SEO examples, commercial roofing outreach, and branding",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Commercial roofers and rank-and-rent builders agree that leads are expensive, perishable, and worthless without disciplined follow-up and source tracking. Chris Bohn still works 15-year-old leads and demands same-day response, while ProLine and Adam Bensman insist on matching the sales process to the lead source. Rank-and-rent operators converge on owning ranked exact-match-domain sites, routing calls through $10 tracking numbers with whisper messages, and sending free leads before pitching. Ippei's math values a lead at about $42 under a 7% commission, puts running costs at roughly $30 per site per month, and reports a $20,000 commission from one $600,000 commercial roofing job. The splits are real: Matt Wacek prefers network routing to escape cold outreach and rent ceilings, Saravanan Ganesh skips GBPs entirely, and John Jenkins argues branding beats lead generation for roofers.",
+      "executive_summary": "Commercial roofers and rank-and-rent builders agree that leads are expensive, perishable, and worthless without disciplined follow-up and source tracking. Chris Bohn still works 15-year-old leads and demands same-day response, while ProLine and Adam Bensman insist on matching the sales process to the lead source. Rank-and-rent operators converge on owning ranked exact-match-domain sites, routing calls through $10 tracking numbers with whisper messages, and sending free leads before pitching. Ippei's math values a lead at about $42 under a 7% commission, puts running costs at roughly $30 per site per month, and reports a $20,000 commission from one $600,000 commercial roofing job. The splits are real: Matt Wacek prefers network routing to escape cold outreach and rent ceilings, Saravanan Ganesh skips GBPs entirely, and John Jenkins argues branding beats lead generation for roofers. [Matt Wacek — neFMrCCbe5k @ 00:02:44]",
       "key_metrics": [
         {
           "label": "Value Per Lead Under 7% Commission",
@@ -7651,7 +7705,7 @@
           "value": "About $42 per lead",
           "confidence": "attributed_practitioner_claim",
           "context": "Ippei's pay-per-call formula: 10 leads x 30% close rate x $2,000 ticket = $6,000 revenue; 7% of that is $420, divided by 10 leads is about $42 per lead.",
-          "source": "Ippei - Rank and Rent SEO ([JuyXW9x-QMs @ 00:08:51])"
+          "source": "[Ippei - Rank and Rent SEO — JuyXW9x-QMs @ 00:08:51]"
         },
         {
           "label": "Running Cost Per Rank-and-Rent Site",
@@ -7659,7 +7713,7 @@
           "value": "Around $30 per site per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Ten sites cost $300 a month, so one $200-300 commission covers the portfolio; 30 sites cost $900 a month.",
-          "source": "Ippei - Rank and Rent SEO ([wU1OKeR3fvI @ 00:12:14])"
+          "source": "[Ippei - Rank and Rent SEO — wU1OKeR3fvI @ 00:12:14]"
         },
         {
           "label": "Commercial Roofing Site Commission",
@@ -7667,7 +7721,7 @@
           "value": "$20,000 commission on a $600,000 job",
           "confidence": "attributed_practitioner_claim",
           "context": "Ippei reports a commercial roofing site he owns generated a $600,000 commercial roofing customer and paid him $20,000 in commission.",
-          "source": "Ippei - Rank and Rent SEO ([0G_j4pX14MI @ 00:00:14])"
+          "source": "[Ippei - Rank and Rent SEO — 0G_j4pX14MI @ 00:00:14]"
         },
         {
           "label": "Paid Channel Test Budget For Roofers",
@@ -7675,7 +7729,7 @@
           "value": "$3,000 to $10,000 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Bensman's recommended LSA and PPC test budget, adding one channel at a time instead of spreading $1K, $2K, and $3K across many channels.",
-          "source": "The STRONG Roofer w/ Adam Bensman ([eQNS1yN6pQM @ 00:10:37])"
+          "source": "[The STRONG Roofer w/ Adam Bensman — eQNS1yN6pQM @ 00:10:37]"
         }
       ],
       "sections": [
@@ -8278,7 +8332,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "57b5c259ec1fa9d4"
+      "revision": "9c7ac4383f052f2a"
     },
     {
       "id": "Q11",
@@ -8292,7 +8346,7 @@
       "subtitle": "Recorded FCC one-to-one rule discussions, TrustedForm certificates, LeadCapture.io forms and tagging, opt-in data and Do Not Call explanations, revocation webinars, and B2B texting analysis",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Troutman Amin, LeadCaptureIO, Seasalt AI, Lead Generation World and the agent floor agree that one-to-one consent rewired lead capture: each seller must be named and individually selected, regulated technology such as autodialers, AI voice, voice drops and automated SMS needs that consent, and the caller must hold the TrustedForm or Jornaya record before dialing. Street mechanics are concrete: one checkbox per brand, CTA text matched word for word, 20-30px checkboxes, a hidden 'XX trusted form cert URL' field, confirmed/unconfirmed tagging, and four-to-five-year retention. Reported numbers: $500-$2,000 fines per text or call, a projected 10-20% conversion loss, and a 1-3% conversion drop traded for a 10-20% contact-rate lift. Disagreement is sharp: Troutman treated the rule as live January 27, 2025, LeadCaptureIO and Kyle Banks reported it shot down, and DatatoLeads argues even manual dialing is technically exposed.",
+      "executive_summary": "Practitioners from Troutman Amin, LeadCaptureIO, Seasalt AI, Lead Generation World and the agent floor agree that one-to-one consent rewired lead capture: each seller must be named and individually selected, regulated technology such as autodialers, AI voice, voice drops and automated SMS needs that consent, and the caller must hold the TrustedForm or Jornaya record before dialing. Street mechanics are concrete: one checkbox per brand, CTA text matched word for word, 20-30px checkboxes, a hidden 'XX trusted form cert URL' field, confirmed/unconfirmed tagging, and four-to-five-year retention. Reported numbers: $500-$2,000 fines per text or call, a projected 10-20% conversion loss, and a 1-3% conversion drop traded for a 10-20% contact-rate lift. Disagreement is sharp: Troutman treated the rule as live January 27, 2025, LeadCaptureIO and Kyle Banks reported it shot down, and DatatoLeads argues even manual dialing is technically exposed. [LeadCaptureIO — Zrihem0vYcU @ 00:19:42]",
       "key_metrics": [
         {
           "label": "Fine Per Text or Call Violation",
@@ -8300,7 +8354,7 @@
           "value": "$500 to $2,000 per text or call",
           "confidence": "attributed_practitioner_claim",
           "context": "Amy Chan's stated exposure for each regulated text or call placed without valid one-to-one consent.",
-          "source": "Seasalt AI ([KBFaRW7QmVQ @ 00:14:15])"
+          "source": "[Seasalt AI — KBFaRW7QmVQ @ 00:14:15]"
         },
         {
           "label": "Projected Conversion Loss From One-to-One Forms",
@@ -8308,7 +8362,7 @@
           "value": "10%, 15%, 20% or more",
           "confidence": "attributed_practitioner_claim",
           "context": "Expected drop in form conversion depending on implementation, pushing up CPLs and hurting ROI.",
-          "source": "LeadCaptureIO ([Zrihem0vYcU @ 00:02:10])"
+          "source": "[LeadCaptureIO — Zrihem0vYcU @ 00:02:10]"
         },
         {
           "label": "Checkbox Intent-Filter Trade-Off",
@@ -8316,7 +8370,7 @@
           "value": "1-3% conversion drop for a 10-20% contact-rate lift",
           "confidence": "attributed_practitioner_claim",
           "context": "John's guidance from the top 10% of LeadCapture users on treating consent checkboxes as an intent filter.",
-          "source": "LeadCaptureIO ([Hd19AToxex4 @ 00:07:03])"
+          "source": "[LeadCaptureIO — Hd19AToxex4 @ 00:07:03]"
         },
         {
           "label": "Revocation Honoring Deadline",
@@ -8324,7 +8378,7 @@
           "value": "10 business days, or sooner if practicable",
           "confidence": "attributed_practitioner_claim",
           "context": "Replaces the old window of up to 30 days; if a revocation can be honored in 24 hours it must be.",
-          "source": "Lead Generation World ([OgyCXKzIJM4 @ 00:23:57])"
+          "source": "[Lead Generation World — OgyCXKzIJM4 @ 00:23:57]"
         }
       ],
       "sections": [
@@ -8945,7 +8999,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "91085ce736fe47f2"
+      "revision": "6c4ef4e121c149ac"
     },
     {
       "id": "Q12",
@@ -8959,7 +9013,7 @@
       "subtitle": "boberdoo ping-post operations, Lead Prosper buyer integrations, API specifications, source management and notifications, Callvane tracking, B2B lead quality, and GoHighLevel AI workflows",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators running lead and call distribution converge on one machine: capture the lead, route it in seconds to the buyer or tenant who pays most, and follow up before a competitor does. boberdoo.com walks through ping post, where a partial-data ping collects bids from every eligible buyer, a margin is carved out, and the full lead posts to the winner, with 15-second ping and 30-second post timeouts. Local SEO Made Easy prices pay-per-call at $100 per call and qualifies calls by duration thresholds such as 90 seconds, while Jason Grossman fires a voice AI callback within 60 seconds and runs a three-step SMS sequence. Lead Prosper shows the field-mapping grind behind every buyer integration. Disagreement centers on rev-share inside ping post, all-at-once ring modes, and whether to add ad platforms before fixing LTV.",
+      "executive_summary": "Operators running lead and call distribution converge on one machine: capture the lead, route it in seconds to the buyer or tenant who pays most, and follow up before a competitor does. boberdoo.com walks through ping post, where a partial-data ping collects bids from every eligible buyer, a margin is carved out, and the full lead posts to the winner, with 15-second ping and 30-second post timeouts. Local SEO Made Easy prices pay-per-call at $100 per call and qualifies calls by duration thresholds such as 90 seconds, while Jason Grossman fires a voice AI callback within 60 seconds and runs a three-step SMS sequence. Lead Prosper shows the field-mapping grind behind every buyer integration. Disagreement centers on rev-share inside ping post, all-at-once ring modes, and whether to add ad platforms before fixing LTV. [boberdoo.com — DSbDVWpyXUI @ 00:33:30]",
       "key_metrics": [
         {
           "label": "Pay-Per-Call Price",
@@ -8967,7 +9021,7 @@
           "value": "$100 per call",
           "confidence": "attributed_practitioner_claim",
           "context": "Pay-per-call model the host runs alongside rank-and-rent tenants paying $500 or $1,000 per month.",
-          "source": "Local SEO Made Easy ([Bu_9XhXpDSs @ 00:02:33])"
+          "source": "[Local SEO Made Easy — Bu_9XhXpDSs @ 00:02:33]"
         },
         {
           "label": "Ping/Post Timeout Windows",
@@ -8975,7 +9029,7 @@
           "value": "15 seconds ping / 30 seconds post",
           "confidence": "attributed_practitioner_claim",
           "context": "Example source timeouts; any buyer whose server lags past the window is excluded from the auction.",
-          "source": "boberdoo.com ([DSbDVWpyXUI @ 00:15:43])"
+          "source": "[boberdoo.com — DSbDVWpyXUI @ 00:15:43]"
         },
         {
           "label": "Voice AI Speed-To-Lead",
@@ -8983,7 +9037,7 @@
           "value": "Within 60 seconds",
           "confidence": "attributed_practitioner_claim",
           "context": "Voice AI agent 'Alex' calls every new sign-up inside the GoHighLevel follow-up sequence.",
-          "source": "Jason Grossman ([Ot93upK_YX4 @ 00:52:38])"
+          "source": "[Jason Grossman — Ot93upK_YX4 @ 00:52:38]"
         },
         {
           "label": "Buyer Refund Cap",
@@ -8991,7 +9045,7 @@
           "value": "15% over the past 30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Example cap on a buyer's lead returns so refund requests cannot exceed a set share of purchases.",
-          "source": "boberdoo.com ([DSbDVWpyXUI @ 00:22:43])"
+          "source": "[boberdoo.com — DSbDVWpyXUI @ 00:22:43]"
         }
       ],
       "sections": [
@@ -9610,11 +9664,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "87e5636e2e05c51d"
+      "revision": "e3263aa5b5580b8e"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 71995,
+  "total_word_count": 72096,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol008_commercial_lead_generation_corpus.json.",
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:07Z"
 }

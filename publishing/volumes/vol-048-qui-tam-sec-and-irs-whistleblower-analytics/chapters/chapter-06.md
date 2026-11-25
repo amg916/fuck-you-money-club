@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from K&L Gates, OIG, Holland & Hart, Hall Render, and specialist healthcare firms agree that Stark (civil, strict liability) and the Anti-Kickback Statute (criminal, one-purpose intent) both feed False Claims Act liability, and that remuneration means anything of value flowing in either direction. The street mechanics come from settled files. Wheeling Hospital paid physicians a percentage of net revenue tracked by 'physician impact reports' and settled for $50 million, with $10 million going to a former-executive relator. Catholic Medical Center gave a referring cardiologist free call coverage that other cardiologists were paid $10,000 per weekend to provide, and settled at $3.8 million. Penalty math runs $25,820 per Stark claim and treble damages plus $11,000 per FCA claim. Disagreements center on statutory penalty figures, how much Stark compliance covers kickback risk, and whether AKS-based FCA claims require but-for causation.
+Practitioners from K&L Gates, OIG, Holland & Hart, Hall Render, and specialist healthcare firms agree that Stark (civil, strict liability) and the Anti-Kickback Statute (criminal, one-purpose intent) both feed False Claims Act liability, and that remuneration means anything of value flowing in either direction. The street mechanics come from settled files. Wheeling Hospital paid physicians a percentage of net revenue tracked by 'physician impact reports' and settled for $50 million, with $10 million going to a former-executive relator. Catholic Medical Center gave a referring cardiologist free call coverage that other cardiologists were paid $10,000 per weekend to provide, and settled at $3.8 million. Penalty math runs $25,820 per Stark claim and treble damages plus $11,000 per FCA claim. Disagreements center on statutory penalty figures, how much Stark compliance covers kickback risk, and whether AKS-based FCA claims require but-for causation. [KLGatesLaw — MMcEwUD0PNo @ 00:19:36]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Wheeling Hospital Settlement and Relator Share | $50M settlement; $10M to the whistleblower | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | KLGatesLaw ([MMcEwUD0PNo @ 00:06:05]) |
-| Catholic Medical Center Free Call Coverage Settlement | $3.8M settlement; market rate $10,000/weekend and $3,000/night | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | KLGatesLaw ([MMcEwUD0PNo @ 00:12:18]) |
-| Stark Penalty Per Claim | $25,820 per claim, adjusted for inflation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Holland & Hart LLP ([wODno0XW8l4 @ 00:07:02]) |
-| False Claims Act Exposure Per Claim | Three times the program's loss plus $11,000 per claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OIGatHHS ([a4KhqqeAaUg @ 00:02:30]) |
+| Wheeling Hospital Settlement and Relator Share | $50M settlement; $10M to the whistleblower | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [KLGatesLaw — MMcEwUD0PNo @ 00:06:05] |
+| Catholic Medical Center Free Call Coverage Settlement | $3.8M settlement; market rate $10,000/weekend and $3,000/night | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [KLGatesLaw — MMcEwUD0PNo @ 00:12:18] |
+| Stark Penalty Per Claim | $25,820 per claim, adjusted for inflation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Holland & Hart LLP — wODno0XW8l4 @ 00:07:02] |
+| False Claims Act Exposure Per Claim | Three times the program's loss plus $11,000 per claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OIGatHHS — a4KhqqeAaUg @ 00:02:30] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across public adjusting, roofing, and restoration agree that the carrier's first Xactimate number is a weak baseline to be attacked, not accepted: Frontline paid about $40,000 against an almost $75,000 bid, and Chad Michael never settles. Contractors may discuss scope and pricing but not negotiate coverage, with Texas UPPA rules voiding power-of-attorney workarounds. Street mechanics include reading squares and tear-off quantities, catching unit errors like 24.48 SF entered for 2,448 SF, switching DMO removal codes to trade codes for roughly 40 percent approval, running a recorded adjuster recap, and Shane O'Dazier's 3-to-4-minute question-list close with a 10 percent discount ceiling. Disagreements run deep: Vince Perri says PAs win more money 10 times out of 10, FirehouseEducation tells restorers never to deal with PAs, and an insurer-side lawyer argues a 10 percent fee leaves owners unable to fully repair.
+Practitioners across public adjusting, roofing, and restoration agree that the carrier's first Xactimate number is a weak baseline to be attacked, not accepted: Frontline paid about $40,000 against an almost $75,000 bid, and Chad Michael never settles. Contractors may discuss scope and pricing but not negotiate coverage, with Texas UPPA rules voiding power-of-attorney workarounds. Street mechanics include reading squares and tear-off quantities, catching unit errors like 24.48 SF entered for 2,448 SF, switching DMO removal codes to trade codes for roughly 40 percent approval, running a recorded adjuster recap, and Shane O'Dazier's 3-to-4-minute question-list close with a 10 percent discount ceiling. Disagreements run deep: Vince Perri says PAs win more money 10 times out of 10, FirehouseEducation tells restorers never to deal with PAs, and an insurer-side lawyer argues a 10 percent fee leaves owners unable to fully repair. [American Roof Supplements — zDKvQs0viSI @ 00:04:09]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Carrier Payment vs Contractor Bid | About $40,000 paid vs almost $75,000 bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Builder's Perspective Public Adjusting ([kWxJ6PIkM-M @ 00:00:33]) |
-| Trade-Code Switch Approval Rate | About 40% (4 of 10), after first 20 attempts all denied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chad Michael - The Practitioner ([vkrXTVQcVQQ @ 00:13:50]) |
-| Adjuster Negotiation Discount Ceiling | Up to 10% accepted; 3 to 4 minute call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| RestorationProfits ([3xfQ7PdL-AA @ 00:06:23]) |
-| Public Adjuster Fee Tiers | 10%, 15%, or 20%; no issue in 9 of 10 cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Public Adjuster Show with Vince Perri ([RRn3mzn9xCw @ 00:15:09]) |
+| Carrier Payment vs Contractor Bid | About $40,000 paid vs almost $75,000 bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Builder's Perspective Public Adjusting — kWxJ6PIkM-M @ 00:00:33] |
+| Trade-Code Switch Approval Rate | About 40% (4 of 10), after first 20 attempts all denied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chad Michael - The Practitioner — vkrXTVQcVQQ @ 00:13:50] |
+| Adjuster Negotiation Discount Ceiling | Up to 10% accepted; 3 to 4 minute call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — 3xfQ7PdL-AA @ 00:06:23] |
+| Public Adjuster Fee Tiers | 10%, 15%, or 20%; no issue in 9 of 10 cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Public Adjuster Show with Vince Perri — RRn3mzn9xCw @ 00:15:09] |
 
 ## 1. The Practitioner Consensus
 

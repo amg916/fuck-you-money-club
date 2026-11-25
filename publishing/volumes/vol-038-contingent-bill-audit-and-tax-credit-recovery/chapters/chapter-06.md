@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners working Chicago, California, Georgia, New Jersey and Texas agree that a property tax appeal is a fight over assessed value, never the bill, and that commercial assets are won or lost on the income approach and the cap rate. Relief is temporary or cyclical, so owners who skip a year stay overassessed; a Georgia county appraiser admitted values get jacked because buyers 'don't appeal.' On the street numbers, Wes Nichols pegs every 1% cap-rate move at roughly 20% of value and strips 15% to 20% off hotel purchase prices by removing intangible value, while contingency fees run from 25% to 50% of savings. Operators split on DIY filing versus hired representation, on how aggressively to fight the board, and on whether big wins invite county counter-appeals to Superior Court.
+Practitioners working Chicago, California, Georgia, New Jersey and Texas agree that a property tax appeal is a fight over assessed value, never the bill, and that commercial assets are won or lost on the income approach and the cap rate. Relief is temporary or cyclical, so owners who skip a year stay overassessed; a Georgia county appraiser admitted values get jacked because buyers 'don't appeal.' On the street numbers, Wes Nichols pegs every 1% cap-rate move at roughly 20% of value and strips 15% to 20% off hotel purchase prices by removing intangible value, while contingency fees run from 25% to 50% of savings. Operators split on DIY filing versus hired representation, on how aggressively to fight the board, and on whether big wins invite county counter-appeals to Superior Court. [Shannon & Snyder CPAs — xZLoFvHJUec @ 00:04:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cap-Rate Sensitivity of Value | About a 20% value change for every 1% cap-rate move | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Paramount Property Tax Appeal ([fOMz56wkRgs @ 00:00:30]) |
-| Hotel Intangible Value Removal | 15% to 20% off the purchase price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Paramount Property Tax Appeal ([R_juWiwAZ-k @ 00:00:54]) |
-| Commercial Contingency Fee Range | 25% to 50% average, with 35% used in the worked examples | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cross the River, Find the Treasure ([7CfK4x3Fijc @ 00:02:40]) |
-| Appeal Win or Partial Reduction Rate | 30% to 60% of homeowner appeals in most counties | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | USA Senior Laws Guide ([LopTSxbolHY @ 00:02:11]) |
+| Cap-Rate Sensitivity of Value | About a 20% value change for every 1% cap-rate move | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Paramount Property Tax Appeal — fOMz56wkRgs @ 00:00:30] |
+| Hotel Intangible Value Removal | 15% to 20% off the purchase price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Paramount Property Tax Appeal — R_juWiwAZ-k @ 00:00:54] |
+| Commercial Contingency Fee Range | 25% to 50% average, with 35% used in the worked examples | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cross the River, Find the Treasure — 7CfK4x3Fijc @ 00:02:40] |
+| Appeal Win or Partial Reduction Rate | 30% to 60% of homeowner appeals in most counties | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [USA Senior Laws Guide — LopTSxbolHY @ 00:02:11] |
 
 ## Section 1: The Practitioner Consensus
 

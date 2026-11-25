@@ -61,7 +61,7 @@
   "title": "SELF-FUNDED HEALTH, PBM & WORKERS' COMP ARBITRAGE",
   "subtitle": "Surplus Splits, Laser Counters, Captive Pools, PBM Spread Audits, Medicare-Plus Pricing, Broker Pay Disclosure, Gag-Clause Attestations, and Workers' Comp Mod and Lien Recovery",
   "chapter_count": 12,
-  "total_word_count": 74862,
+  "total_word_count": 75041,
   "expert_youtube_link_count": 214,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T23:55:16Z"
+  "updated_at": "2026-11-25T14:41:11Z",
+  "provenance_verification": {
+    "volume_id": "vol-040-self-funded-erisa-pbm-and-workers-comp-arbitrage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "89a54de3835003906c2c08abfc8fb2c5bc5663418f6e3cb4a0b603b49fb560d6",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architectur",
+        "references": [
+          {
+            "channel": "Tyler Dutchover",
+            "video_id": "ExcUj28jzzc",
+            "cited_sec": 227,
+            "ceil_bound": 351,
+            "lexical_overlap": 52
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Level-Funded Share of Lives in 50-500 Employee Groups About 10% ten years ago to 45% today Dr. Eric Bricker describes le",
+        "references": [
+          {
+            "channel": "AHealthcareZ - Healthcare Finance Explained",
+            "video_id": "wshiRRBh4Gs",
+            "cited_sec": 306,
+            "ceil_bound": 580,
+            "lexical_overlap": 24
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Level-Funded Surplus Refund Split 50% to 80% of the leftover claims fund Share of an unused claims fund returned as cash",
+        "references": [
+          {
+            "channel": "Tyler Dutchover",
+            "video_id": "ExcUj28jzzc",
+            "cited_sec": 227,
+            "ceil_bound": 351,
+            "lexical_overlap": 26
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Carrier Load on Level-Funded Premium About 25% above expected cost Matt Roy says carriers price admin, ISL, ASL and clai",
+        "references": [
+          {
+            "channel": "Blue Ocean Benefits & Consulting",
+            "video_id": "D23XjGg7o_g",
+            "cited_sec": 315,
+            "ceil_bound": 461,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Self-Funded Plan Spend Going to Claims 60% to 70% of total plan spend Spencer Smith's estimate for small to midsize self",
+        "references": [
+          {
+            "channel": "Self-Funded",
+            "video_id": "VPeObJ32l7M",
+            "cited_sec": 100,
+            "ceil_bound": 284,
+            "lexical_overlap": 17
+          }
+        ]
+      }
+    ]
+  }
 }

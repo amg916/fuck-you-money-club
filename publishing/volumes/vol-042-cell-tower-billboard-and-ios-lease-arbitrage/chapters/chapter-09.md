@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators across static, digital, mobile, indoor and programmatic formats agree the face is sold on location, rate and occupancy, not on steel. Behind The Billions ranks panels by revenue per panel, from $3-8K rural to $300K-plus digital corridors; The Bell Board Podcast's Jonathan Graviss targets 75-80% occupancy before pushing rate and puts a double-commission bounty on boards empty 90 days. Tasty Ad wins contracts by showing spec ads before signing. Street numbers: a digital face earns $144K versus $36K static in the Billboard Insider model, Blip clears around 2-6 cents per blip, LED trucks book $1,200-3,600 a day, and indoor screens carry 5-10 advertisers at $100-300 a month. Practitioners split on digital rotation counts, on whether billboards still undercut Meta and Google on CPM, and on whether beginners should start static.
+Operators across static, digital, mobile, indoor and programmatic formats agree the face is sold on location, rate and occupancy, not on steel. Behind The Billions ranks panels by revenue per panel, from $3-8K rural to $300K-plus digital corridors; The Bell Board Podcast's Jonathan Graviss targets 75-80% occupancy before pushing rate and puts a double-commission bounty on boards empty 90 days. Tasty Ad wins contracts by showing spec ads before signing. Street numbers: a digital face earns $144K versus $36K static in the Billboard Insider model, Blip clears around 2-6 cents per blip, LED trucks book $1,200-3,600 a day, and indoor screens carry 5-10 advertisers at $100-300 a month. Practitioners split on digital rotation counts, on whether billboards still undercut Meta and Google on CPM, and on whether beginners should start static. [The Money Mindset HQ — JCnJw5eFyEE @ 00:09:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Digital vs static revenue on the same board | $144K digital vs $36K static (4x lift) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ekoniq ([eI1lH8lhvd8 @ 00:06:40]) |
-| Occupancy band before switching to rate push | 75-80% occupancy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Bell Board Podcast ([N6EyLPQ9NhA @ 00:25:03]) |
-| Programmatic cost per blip | ~2-6 cents per 6-8 second blip; $0.35 default bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Local Marketing Institute ([uoJvU0CyoBY @ 00:49:54]) |
-| Mobile LED truck day rates | $1,200-1,800/day routes; $2,500-3,600/day events | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cant Miss US ([o3KgQJFdGXQ @ 00:01:10]) |
+| Digital vs static revenue on the same board | $144K digital vs $36K static (4x lift) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ekoniq — eI1lH8lhvd8 @ 00:06:40] |
+| Occupancy band before switching to rate push | 75-80% occupancy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Bell Board Podcast — N6EyLPQ9NhA @ 00:25:03] |
+| Programmatic cost per blip | ~2-6 cents per 6-8 second blip; $0.35 default bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Local Marketing Institute — uoJvU0CyoBY @ 00:49:54] |
+| Mobile LED truck day rates | $1,200-1,800/day routes; $2,500-3,600/day events | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cant Miss US — o3KgQJFdGXQ @ 00:01:10] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-LinkedIn acquisition starts with a recognizable offer, relevant prospects, and a profile that makes the next step obvious. Content-led practitioners build familiarity before messaging; outbound operators segment lists and start conversations around observed business activity. Adam Holmgren separates cold advertising from retargeting rather than expecting an immediate signup. Tommy Clark recommends five weekly posts in a 1:3:1 content mix, while Lead Gen Jay favors three weekly case studies. Automation divides the field: Patrick Dang prefers manual conversations, Alex Berman uses Expandi, and Ben Greening-James automates preparation before human replies. CRM specialists address missing fields, stale employment records, duplicate contacts, and expensive repeated research. Their implementations range from Claude Code enrichment with MoltSets to scheduled Clay job-change checks, HubSpot prospecting cards, and custom enrichment rules.
+LinkedIn acquisition starts with a recognizable offer, relevant prospects, and a profile that makes the next step obvious. Content-led practitioners build familiarity before messaging; outbound operators segment lists and start conversations around observed business activity. Adam Holmgren separates cold advertising from retargeting rather than expecting an immediate signup. Tommy Clark recommends five weekly posts in a 1:3:1 content mix, while Lead Gen Jay favors three weekly case studies. Automation divides the field: Patrick Dang prefers manual conversations, Alex Berman uses Expandi, and Ben Greening-James automates preparation before human replies. CRM specialists address missing fields, stale employment records, duplicate contacts, and expensive repeated research. Their implementations range from Claude Code enrichment with MoltSets to scheduled Clay job-change checks, HubSpot prospecting cards, and custom enrichment rules. [Expandi — IqCv6BL9r6o @ 00:04:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cold thought-leader engagement target | Above 15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adam Holmgren ([qy4FW_qglNo @ 00:06:20]) |
-| Weekly content starting mix | 1 top-of-funnel, 3 middle-of-funnel, 1 bottom-of-funnel | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tommy Clark ([MXBaHCO4WI8 @ 00:10:06]) |
-| Workspace connection and message results | About 31,000 connections sent; 34% accepted; close to 10,000 messages; about 26% responses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jack ([4RYnbUHayhM @ 00:01:24]) |
-| Scheduled employment-data recheck | Every month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Michael Saruggia - GTM Engineering ([DHX8uoA53OI @ 00:10:19]) |
+| Cold thought-leader engagement target | Above 15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adam Holmgren — qy4FW_qglNo @ 00:06:20] |
+| Weekly content starting mix | 1 top-of-funnel, 3 middle-of-funnel, 1 bottom-of-funnel | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tommy Clark — MXBaHCO4WI8 @ 00:10:06] |
+| Workspace connection and message results | About 31,000 connections sent; 34% accepted; close to 10,000 messages; about 26% responses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jack — 4RYnbUHayhM @ 00:01:24] |
+| Scheduled employment-data recheck | Every month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Michael Saruggia - GTM Engineering — DHX8uoA53OI @ 00:10:19] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners describe one machine: a new, larger wrap note laid over a live underlying loan, the buyer paying the wrap holder and the holder paying the original lender. The consensus edge is that the spread is earned on the full balance, not just equity: Bill Brunchick, with roughly 1,200 wrap closings, shows 6% on the equity plus a 2% rate gap on an $80,000 first at 4%, and Chris Goff models $126,000 total profit on a $350,000 wrap over a $300,000 loan at 3.5%. Street mechanics include buying on mirror wraps, selling on equity wraps, unrecorded notes with recorded AITD riders, Texas bilingual disclosures, and third-party servicers who pay the underlying lender first. Disagreement centers on acquisition: Pace Morby never buys on a wrap and prefers split-note hybrids, while Brian Gibbons says never sell on a seller-held wrap.
+Practitioners describe one machine: a new, larger wrap note laid over a live underlying loan, the buyer paying the wrap holder and the holder paying the original lender. The consensus edge is that the spread is earned on the full balance, not just equity: Bill Brunchick, with roughly 1,200 wrap closings, shows 6% on the equity plus a 2% rate gap on an $80,000 first at 4%, and Chris Goff models $126,000 total profit on a $350,000 wrap over a $300,000 loan at 3.5%. Street mechanics include buying on mirror wraps, selling on equity wraps, unrecorded notes with recorded AITD riders, Texas bilingual disclosures, and third-party servicers who pay the underlying lender first. Disagreement centers on acquisition: Pace Morby never buys on a wrap and prefers split-note hybrids, while Brian Gibbons says never sell on a seller-held wrap. [kris haskins — kM__5b36grI @ 00:10:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Wrap Closings by Bill Brunchick's Escrow Company | Roughly 1,200 wraps closed over about 25 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | kris haskins ([kM__5b36grI @ 00:08:35]) |
-| Equity Wrap Monthly Spread on High-End Homes | $400 to $600 per month with no landlording | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | kris haskins ([kM__5b36grI @ 00:14:43]) |
-| Full-Cycle Wrap Profit Model | About $126,000 ($10,000 down + $63,810 cash flow + $52,415.31 balance gap) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chris Goff ([X_UODDIMvFs @ 00:05:32]) |
-| Share of Wrap Business That Is Disclosure | 90% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scott Horne's Owner Finance Network ([VDXOvtqzbZk @ 00:07:01]) |
+| Wrap Closings by Bill Brunchick's Escrow Company | Roughly 1,200 wraps closed over about 25 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [kris haskins — kM__5b36grI @ 00:08:35] |
+| Equity Wrap Monthly Spread on High-End Homes | $400 to $600 per month with no landlording | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [kris haskins — kM__5b36grI @ 00:14:43] |
+| Full-Cycle Wrap Profit Model | About $126,000 ($10,000 down + $63,810 cash flow + $52,415.31 balance gap) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chris Goff — X_UODDIMvFs @ 00:05:32] |
+| Share of Wrap Business That Is Disclosure | 90% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scott Horne's Owner Finance Network — VDXOvtqzbZk @ 00:07:01] |
 
 ## The Practitioner Consensus: The Wrap Rides on Top of a Live Loan
 

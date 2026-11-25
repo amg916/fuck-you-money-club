@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Jack Smith's Product Hunt launch finished with 17 upvotes after late social promotion and a bespoke video that received two views. Their next attempt would emphasize a clearer tagline, earlier outreach, and more engaging content. Across the database demonstrations, practitioners move row authorization into PostgreSQL rather than trusting every application query to remember its filter. The mechanics are enabling RLS, defining policies, supplying caller context, and testing through the actual application role. Milan Jovanović uses an EF Core connection interceptor; Alex Rusin builds transaction-scoped Prisma access with Claude Code. Supabase demonstrates dashboard templates, AI-generated policies, and relational authorization. Alternatives differ on policy granularity, session handling, and encryption architecture. Repeated traps include owner bypass, privileged views, unrestricted policies, missing write permissions, and misleadingly successful interfaces.
+Jack Smith's Product Hunt launch finished with 17 upvotes after late social promotion and a bespoke video that received two views. Their next attempt would emphasize a clearer tagline, earlier outreach, and more engaging content. Across the database demonstrations, practitioners move row authorization into PostgreSQL rather than trusting every application query to remember its filter. The mechanics are enabling RLS, defining policies, supplying caller context, and testing through the actual application role. Milan Jovanović uses an EF Core connection interceptor; Alex Rusin builds transaction-scoped Prisma access with Claude Code. Supabase demonstrates dashboard templates, AI-generated policies, and relational authorization. Alternatives differ on policy granularity, session handling, and encryption architecture. Repeated traps include owner bypass, privileged views, unrestricted policies, missing write permissions, and misleadingly successful interfaces. [Past The Diagram — h1KAW_izGl8 @ 00:03:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| First Product Hunt launch result | 17 upvotes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jack Smith ([hJtOsLAfxxE @ 00:12:20]) |
-| Bespoke launch video audience | 2 views | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jack Smith ([hJtOsLAfxxE @ 00:09:04]) |
-| Prisma concurrency exercise | 800 concurrent requests; no contamination | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex Rusin ([ctJy5AxgVXM @ 00:07:51]) |
-| Product Hunt hidden-vote opening | First 4 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jack Smith ([hJtOsLAfxxE @ 00:01:13]) |
+| First Product Hunt launch result | 17 upvotes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jack Smith — hJtOsLAfxxE @ 00:12:20] |
+| Bespoke launch video audience | 2 views | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jack Smith — hJtOsLAfxxE @ 00:09:04] |
+| Prisma concurrency exercise | 800 concurrent requests; no contamination | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Rusin — ctJy5AxgVXM @ 00:07:51] |
+| Product Hunt hidden-vote opening | First 4 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jack Smith — hJtOsLAfxxE @ 00:01:13] |
 
 ## The Practitioner Consensus
 

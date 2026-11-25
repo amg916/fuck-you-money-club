@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Storage operators across the UK, ERCOT, Australia and Poland agree that grid distance decides the deal. Harmony Energy only chases sites within about 1 km of the connection point, and UK landowner advisers call anything beyond 5 km dead. The revenue stack is arbitrage, ancillary services and capacity. In the UK, frequency response carries 50 to 60 percent of revenue, and location sets the price spread everywhere. The street numbers are concrete: £10,000 to £40,000 per acre per year in UK battery rent, densities up to 100 MWh per acre, and ERCOT interconnection of around 3 years against up to 7 in CAISO. EMS fees can eat 20 to 30 percent of arbitrage revenue. Operators split on merchant versus contracted revenue, crowded metro nodes versus overlooked ones, and outright land purchase versus leasing. They also disagree on how hard to cycle an asset before degradation erases trading gains.
+Storage operators across the UK, ERCOT, Australia and Poland agree that grid distance decides the deal. Harmony Energy only chases sites within about 1 km of the connection point, and UK landowner advisers call anything beyond 5 km dead. The revenue stack is arbitrage, ancillary services and capacity. In the UK, frequency response carries 50 to 60 percent of revenue, and location sets the price spread everywhere. The street numbers are concrete: £10,000 to £40,000 per acre per year in UK battery rent, densities up to 100 MWh per acre, and ERCOT interconnection of around 3 years against up to 7 in CAISO. EMS fees can eat 20 to 30 percent of arbitrage revenue. Operators split on merchant versus contracted revenue, crowded metro nodes versus overlooked ones, and outright land purchase versus leasing. They also disagree on how hard to cycle an asset before degradation erases trading gains. [Solar Grid Check — 9mZg--94z1I @ 00:03:12]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| UK Battery Land Rent Per Acre | £10,000 to £40,000 per acre per year, versus £850 to £1,200 per acre for solar | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Solar Grid Check ([9mZg--94z1I @ 00:00:00]) |
-| Harmony Energy Siting Radius | Within about 1 km of the point of connection, with cabling costs of up to £10m per km | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Regen ([Zmu3gs7y51A @ 00:34:31]) |
-| Maximum Energy Density Per Acre | Up to 100 MWh per acre, with 50 MWh per acre called the lower side | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Land Department Podcast ([bWbMkkvRPWI @ 00:08:20]) |
-| EMS Fee Drag On Arbitrage | 20 to 30 percent of arbitrage revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jerzy Kuzminski ([fDBjJyTGWDQ @ 00:22:19]) |
+| UK Battery Land Rent Per Acre | £10,000 to £40,000 per acre per year, versus £850 to £1,200 per acre for solar | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Solar Grid Check — 9mZg--94z1I @ 00:00:00] |
+| Harmony Energy Siting Radius | Within about 1 km of the point of connection, with cabling costs of up to £10m per km | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Regen — Zmu3gs7y51A @ 00:34:31] |
+| Maximum Energy Density Per Acre | Up to 100 MWh per acre, with 50 MWh per acre called the lower side | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Land Department Podcast — bWbMkkvRPWI @ 00:08:20] |
+| EMS Fee Drag On Arbitrage | 20 to 30 percent of arbitrage revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jerzy Kuzminski — fDBjJyTGWDQ @ 00:22:19] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the CFTC stack runs on registration and segregation: exchanges list, FCMs hold margin, IBs own the client, and a broker missing CFTC or NFA registration is one to walk away from. Brokerchampion's retail forex rails are hard numbers: 50:1 on seven majors, 20:1 elsewhere and a $20 million RFED capital floor, checked through NFA BASIC and enforcement records. Roundtable speakers quantified the collateral plumbing: about 10 firms holding 80% of customer funds, 60-minute DCO payment windows, and guarantee funds jumping from about $3 billion to $25-50 billion under LSOC. Optiver's Liam Smith showed perpetual funding every 8 hours, capped near 2%. The fights are over LSOC versus individual custody, source-code access, and who answers when an AI agent misbehaves, with Frontier Forum panelists leaning toward the firm or operator that deployed it.
+Practitioners agree the CFTC stack runs on registration and segregation: exchanges list, FCMs hold margin, IBs own the client, and a broker missing CFTC or NFA registration is one to walk away from. Brokerchampion's retail forex rails are hard numbers: 50:1 on seven majors, 20:1 elsewhere and a $20 million RFED capital floor, checked through NFA BASIC and enforcement records. Roundtable speakers quantified the collateral plumbing: about 10 firms holding 80% of customer funds, 60-minute DCO payment windows, and guarantee funds jumping from about $3 billion to $25-50 billion under LSOC. Optiver's Liam Smith showed perpetual funding every 8 hours, capped near 2%. The fights are over LSOC versus individual custody, source-code access, and who answers when an AI agent misbehaves, with Frontier Forum panelists leaning toward the firm or operator that deployed it. [Brokerchampion — CIinXD9tbVo @ 00:06:10]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| RFED Minimum Capital | $20 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brokerchampion ([CIinXD9tbVo @ 00:02:46]) |
-| Automated Share of Futures Trading | More than 70% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CFTC ([ec9Mk3slriY @ 00:00:38]) |
-| Customer Funds Concentration | About 10 firms hold 80% of customer funds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CFTC ([yUqRhv7w9Vs @ 00:52:22]) |
-| Perpetual Funding Rate Cap | About 2% per 8 hours, up to 6% per 24 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CFTC ([ZEPjpgVSavY @ 00:08:07]) |
+| RFED Minimum Capital | $20 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brokerchampion — CIinXD9tbVo @ 00:02:46] |
+| Automated Share of Futures Trading | More than 70% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CFTC — ec9Mk3slriY @ 00:00:38] |
+| Customer Funds Concentration | About 10 firms hold 80% of customer funds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CFTC — yUqRhv7w9Vs @ 00:52:22] |
+| Perpetual Funding Rate Cap | About 2% per 8 hours, up to 6% per 24 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CFTC — ZEPjpgVSavY @ 00:08:07] |
 
 ## The Practitioner Consensus
 

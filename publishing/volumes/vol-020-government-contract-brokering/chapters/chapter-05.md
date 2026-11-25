@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that state, local, school and cooperative buying is softer ground than the federal portal. It brings less competition, easier registration, local preference, and co-op awards that replace a year-long RFP with a priced quote. On federal set-asides, they agree the certification narrows the field but never delivers the work. Outreach does: sources-sought responses, contracting-officer calls, and team campaigns. The numbers they use are concrete. Texas SmartBuy drops from 20,000 pages to 27 once filtered. New Jersey quote thresholds run $17,500 to $53,000. An SDVOSB search narrows from 61 to 14 results with a Sources Sought filter. Twenty to 30 sources-sought responses yield 5 to 10 RFP responses. Janitorial work is priced per service point. They split on timing: one camp files certifications early, while others wait for prime wins, and one veteran operator says veteran status alone moves nothing.
+Practitioners agree that state, local, school and cooperative buying is softer ground than the federal portal. It brings less competition, easier registration, local preference, and co-op awards that replace a year-long RFP with a priced quote. On federal set-asides, they agree the certification narrows the field but never delivers the work. Outreach does: sources-sought responses, contracting-officer calls, and team campaigns. The numbers they use are concrete. Texas SmartBuy drops from 20,000 pages to 27 once filtered. New Jersey quote thresholds run $17,500 to $53,000. An SDVOSB search narrows from 61 to 14 results with a Sources Sought filter. Twenty to 30 sources-sought responses yield 5 to 10 RFP responses. Janitorial work is priced per service point. They split on timing: one camp files certifications early, while others wait for prime wins, and one veteran operator says veteran status alone moves nothing. [GovKidMethod — xXM1cyLQ_jY @ 00:07:09]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| FY2023 SDVOSB Set-Aside Awards vs All New Contracts | 11,152 SDVOSB vs 5,413,622 total (WOSB 2,845; HUBZone 1,534; 8(a) 872) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neil McDonnell ([4poj2n7iLrs @ 00:00:58]) |
-| Sources-Sought Response Conversion | 20-30 sources-sought responses yield 5-10 RFP responses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neil McDonnell ([4poj2n7iLrs @ 00:26:19]) |
-| Cooperative Purchasing Share of US Purchases | About 20-30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Foley Equipment ([Hlnggncm3KQ @ 00:00:00]) |
-| Texas SmartBuy Filtered Listing Volume | 20,000 pages unfiltered, 27 pages with status set to posted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SamSearch - AI for Government Contracting ([OmEqzgzoKlc @ 00:03:13]) |
+| FY2023 SDVOSB Set-Aside Awards vs All New Contracts | 11,152 SDVOSB vs 5,413,622 total (WOSB 2,845; HUBZone 1,534; 8(a) 872) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Neil McDonnell — 4poj2n7iLrs @ 00:00:58] |
+| Sources-Sought Response Conversion | 20-30 sources-sought responses yield 5-10 RFP responses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Neil McDonnell — 4poj2n7iLrs @ 00:26:19] |
+| Cooperative Purchasing Share of US Purchases | About 20-30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Foley Equipment — Hlnggncm3KQ @ 00:00:00] |
+| Texas SmartBuy Filtered Listing Volume | 20,000 pages unfiltered, 27 pages with status set to posted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SamSearch - AI for Government Contracting — OmEqzgzoKlc @ 00:03:13] |
 
 ## Section 1: The Practitioner Consensus
 

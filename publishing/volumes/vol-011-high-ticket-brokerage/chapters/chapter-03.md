@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Business brokers who touch equity deals are working inside broker-dealer law whether they register or not. IBBA's panel reports the federal M&A exemption does not preempt the states: 23 states plus Washington's private-placement route cover 24, while 26 states plus DC still lack relief. Unregistered fees, even recouped expenses, become uncollectible, and one Nevada broker spent about $500K in legal fees. Laura Anthony maps the playbook: privately held targets only, buyer control presumed at 25% federally and 20% in Florida, no custody, no shells, no buyer groups, and a Florida size cap of $25M EBITDA or $250M revenue. CertFuel and Basic Wisdom drill the no-office exclusions, while Mayer Brown's Marlon Paz warns solicitation is read 'however broadly you can imagine it, go broader.'
+Business brokers who touch equity deals are working inside broker-dealer law whether they register or not. IBBA's panel reports the federal M&A exemption does not preempt the states: 23 states plus Washington's private-placement route cover 24, while 26 states plus DC still lack relief. Unregistered fees, even recouped expenses, become uncollectible, and one Nevada broker spent about $500K in legal fees. Laura Anthony maps the playbook: privately held targets only, buyer control presumed at 25% federally and 20% in Florida, no custody, no shells, no buyer groups, and a Florida size cap of $25M EBITDA or $250M revenue. CertFuel and Basic Wisdom drill the no-office exclusions, while Mayer Brown's Marlon Paz warns solicitation is read 'however broadly you can imagine it, go broader.' [ALC Lawcast: Finance in Focus — o-XOblDUBuI @ 00:00:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| States With M&A Broker Relief | 24 states covered (23 M&A-specific plus Washington's private-placement exemption); 26 states plus DC remain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | International Business Brokers Association ([7mV4t9a4PvE @ 00:07:13]) |
-| Cost Of Operating Unregistered | About $500K in legal fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | International Business Brokers Association ([7mV4t9a4PvE @ 00:11:48]) |
-| Buyer Control Presumption | 25% under the federal exemption; 20% under the Florida rule | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ALC Lawcast: Finance in Focus ([o-XOblDUBuI @ 00:02:38]) |
-| Florida Eligibility Size Cap | Prior fiscal year EBITDA under $25M or gross revenue of $250M, adjusted for inflation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ALC Lawcast: Finance in Focus ([rl3PWicoIaE @ 00:02:43]) |
+| States With M&A Broker Relief | 24 states covered (23 M&A-specific plus Washington's private-placement exemption); 26 states plus DC remain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [International Business Brokers Association — 7mV4t9a4PvE @ 00:07:13] |
+| Cost Of Operating Unregistered | About $500K in legal fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [International Business Brokers Association — 7mV4t9a4PvE @ 00:11:48] |
+| Buyer Control Presumption | 25% under the federal exemption; 20% under the Florida rule | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ALC Lawcast: Finance in Focus — o-XOblDUBuI @ 00:02:38] |
+| Florida Eligibility Size Cap | Prior fiscal year EBITDA under $25M or gross revenue of $250M, adjusted for inflation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ALC Lawcast: Finance in Focus — rl3PWicoIaE @ 00:02:43] |
 
 ## The Practitioner Consensus
 

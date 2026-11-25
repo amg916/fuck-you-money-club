@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Equipment finance practitioners agree the money is behind the seller, not in front of the borrower: Jermane Cheathem, Buzz Glover, and Equipment Finance Academy all source deals through equipment vendors, CPAs, and bankers who already hold a trusting buyer, then match the file to a lender who can resell the collateral. Street numbers run wide: 4% to 6% spreads paying $12,500 to $20,000 on heavy iron, medical, and vocational fleets; Cheathem's claim of up to 20 points; and the Academy's more grounded $2,000 to $5,000 per funded deal, illustrated by a $4,200 first-deal commission on a $180,000 excavator. Glover's workflow adds hard rules: credit-app-only up to $75,000, one monthly payment as a performance deposit, and phone-first lender pitches. Disagreements center on commission size, application-only ceilings from $75,000 to $350,000, and credit floors from 580 to 650.
+Equipment finance practitioners agree the money is behind the seller, not in front of the borrower: Jermane Cheathem, Buzz Glover, and Equipment Finance Academy all source deals through equipment vendors, CPAs, and bankers who already hold a trusting buyer, then match the file to a lender who can resell the collateral. Street numbers run wide: 4% to 6% spreads paying $12,500 to $20,000 on heavy iron, medical, and vocational fleets; Cheathem's claim of up to 20 points; and the Academy's more grounded $2,000 to $5,000 per funded deal, illustrated by a $4,200 first-deal commission on a $180,000 excavator. Glover's workflow adds hard rules: credit-app-only up to $75,000, one monthly payment as a performance deposit, and phone-first lender pitches. Disagreements center on commission size, application-only ceilings from $75,000 to $350,000, and credit floors from 580 to 650. [Equipment Finance Academy — YIQEV-r00oA @ 00:04:02]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Heavy Construction Broker Spread | $14,000 to $17,500 on a $350,000 excavator package at 4% to 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Equipment Finance Academy ([uzLIopNJDJY @ 00:01:24]) |
-| Credit-App-Only Deal Ceiling | Up to $75,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BizLoanConsultants.com ([kOdpTliR_HM @ 00:06:19]) |
-| Performance Deposit Size | One monthly payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BizLoanConsultants.com ([kOdpTliR_HM @ 00:09:59]) |
-| First-Deal Commission And Timeline | $4,200 on a $180,000 excavator, closed in 60 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Equipment Finance Academy ([p-1FbIYoOCs @ 00:00:00]) |
+| Heavy Construction Broker Spread | $14,000 to $17,500 on a $350,000 excavator package at 4% to 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Finance Academy — uzLIopNJDJY @ 00:01:24] |
+| Credit-App-Only Deal Ceiling | Up to $75,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BizLoanConsultants.com — kOdpTliR_HM @ 00:06:19] |
+| Performance Deposit Size | One monthly payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BizLoanConsultants.com — kOdpTliR_HM @ 00:09:59] |
+| First-Deal Commission And Timeline | $4,200 on a $180,000 excavator, closed in 60 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Finance Academy — p-1FbIYoOCs @ 00:00:00] |
 
 ## The Practitioner Consensus: Sit Behind the Seller, Lend Against Resellable Iron
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Ticket flippers converge on one rule: buy where demand outruns seats. Ticket Flipping and Emmanuel Ak both steer operators away from headline stadium acts toward small venues, weekend dates and hometown shows. They screen those events with Spotify listeners and live inventory counts, and both work off a 25% margin benchmark or better. The street mechanics are concrete: buy just behind Ticketmaster price breaks, set Flare drop and price alerts, divide remaining tickets by capacity, and check StubHub while seats sit in the cart. Amex and Citi card presales open early access; 850 Club Credit turned $150 floor seats into roughly $390 resales. Season-ticket holder thumbsuprun says the playoffs are where the real money is made. The split is on timing: Ticket Flipping buys late on confirmed scarcity, while Emmanuel Ak buys at release in volume across roughly 70 proxied accounts.
+Ticket flippers converge on one rule: buy where demand outruns seats. Ticket Flipping and Emmanuel Ak both steer operators away from headline stadium acts toward small venues, weekend dates and hometown shows. They screen those events with Spotify listeners and live inventory counts, and both work off a 25% margin benchmark or better. The street mechanics are concrete: buy just behind Ticketmaster price breaks, set Flare drop and price alerts, divide remaining tickets by capacity, and check StubHub while seats sit in the cart. Amex and Citi card presales open early access; 850 Club Credit turned $150 floor seats into roughly $390 resales. Season-ticket holder thumbsuprun says the playoffs are where the real money is made. The split is on timing: Ticket Flipping buys late on confirmed scarcity, while Emmanuel Ak buys at release in volume across roughly 70 proxied accounts. [Ticket Flipping — hw92haJDs9Y @ 00:02:23]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Per-Ticket Margin Benchmark | 25% on every ticket, aiming for 9 of 10 tickets selling well | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ticket Flipping ([JwHo6if-9Wo @ 00:09:05]) |
-| Rush Cart-to-StubHub Spread | About $300 cost vs about $570 listed = $270 profit per ticket | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Emmanuel Ak ([RsyNgibgVJY @ 00:24:33]) |
-| Amex Presale Floor Flip | 4 floor seats at about $150 each; 2 resold at about $390 each | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 850 Club Credit ([p8CMjg4a_CI @ 00:04:17]) |
-| Playoff Upper-Bowl Resale | About $180 cost resold for over $1,500 by Game 6 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | thumbsuprun ([sQtHQZ6UoRM @ 00:08:00]) |
+| Per-Ticket Margin Benchmark | 25% on every ticket, aiming for 9 of 10 tickets selling well | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ticket Flipping — JwHo6if-9Wo @ 00:09:05] |
+| Rush Cart-to-StubHub Spread | About $300 cost vs about $570 listed = $270 profit per ticket | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Emmanuel Ak — RsyNgibgVJY @ 00:24:33] |
+| Amex Presale Floor Flip | 4 floor seats at about $150 each; 2 resold at about $390 each | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [850 Club Credit — p8CMjg4a_CI @ 00:04:17] |
+| Playoff Upper-Bowl Resale | About $180 cost resold for over $1,500 by Game 6 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [thumbsuprun — sQtHQZ6UoRM @ 00:08:00] |
 
 ## 1. The Practitioner Consensus
 
@@ -145,12 +145,12 @@ Margin on paper means nothing if cash, transfers or the seller of record fail.
 
 ## Action Checklist
 
-- [ ] Turn on the seat heat map and buy just behind the price break, such as $89 seats listed at $110 to $115 (Ticket Flipping, GORTWFnPPt0 @ 00:03:18).
-- [ ] Filter for 30 to 500 tickets left, Spotify popularity above 49 and an onsale at least a month old before buying (Ticket Flipping, hw92haJDs9Y @ 00:04:48).
-- [ ] Check Spotify monthly listeners and top cities against venue capacity before committing capital (Emmanuel Ak, RsyNgibgVJY @ 00:06:57).
-- [ ] Set drop alerts on sold-out sections and secondary price alerts below the current market price (Ticket Flipping, NGFBVOXqxpA @ 00:04:28).
-- [ ] Cross-list through Listed, and sell in WhatsApp or Facebook groups only when they are vouched (Emmanuel Ak, ETQnblEeP94 @ 00:16:42).
-- [ ] Build a repeat client list, send it renewal pricing and games, and work those warm leads at playoff time (thumbsuprun, sQtHQZ6UoRM @ 00:02:34).
+- [ ] Turn on the seat heat map and buy just behind the price break, such as $89 seats listed at $110 to $115 (Ticket Flipping, GORTWFnPPt0 @ 00:03:18). [Ticket Flipping — GORTWFnPPt0 @ 00:04:44]
+- [ ] Filter for 30 to 500 tickets left, Spotify popularity above 49 and an onsale at least a month old before buying (Ticket Flipping, hw92haJDs9Y @ 00:04:48). [Ticket Flipping — hw92haJDs9Y @ 00:02:23]
+- [ ] Check Spotify monthly listeners and top cities against venue capacity before committing capital (Emmanuel Ak, RsyNgibgVJY @ 00:06:57). [Ticket Flipping — ajoRfqew338 @ 00:05:12]
+- [ ] Set drop alerts on sold-out sections and secondary price alerts below the current market price (Ticket Flipping, NGFBVOXqxpA @ 00:04:28). [Ticket Flipping — NGFBVOXqxpA @ 00:04:09]
+- [ ] Cross-list through Listed, and sell in WhatsApp or Facebook groups only when they are vouched (Emmanuel Ak, ETQnblEeP94 @ 00:16:42). [Emmanuel Ak — ETQnblEeP94 @ 00:32:36]
+- [ ] Build a repeat client list, send it renewal pricing and games, and work those warm leads at playoff time (thumbsuprun, sQtHQZ6UoRM @ 00:02:34). [Ticket Flipping — ajoRfqew338 @ 00:05:12]
 
 ## Statutory & Primary Authorities
 

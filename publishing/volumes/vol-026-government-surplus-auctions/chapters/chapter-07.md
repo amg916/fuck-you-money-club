@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-DLA Disposition Services feeds public sales only after DoD reutilization, federal transfer and donation screening. Practitioners agree that the condition codes stamped on what reaches the block describe paperwork, not wear. Vantor Surplus documents condemned Tactical Quiet Generators showing 0.8 to 2.4 hours after COSIS inspection clocks expired, plus zero-hour trucks dumped as scrap under pure-fleet purges. Engine Auction tracks MEP-803A, Onan, WhisperWatt and Kohler diesels hammering between $890 and $1,350, each revived with a $15 to $22 fix, and prices a home install at $1,560 all-in. Vantor Insider counters that landed cost averages 42% above hammer price. The same channel flags demil codes D and F, missing SF97 titles, cannibalized fence queens and hazmat removal riders as traps. Gear Rack shows the soft-goods side: sort, wash, photograph and list pallet lots piece by piece.
+DLA Disposition Services feeds public sales only after DoD reutilization, federal transfer and donation screening. Practitioners agree that the condition codes stamped on what reaches the block describe paperwork, not wear. Vantor Surplus documents condemned Tactical Quiet Generators showing 0.8 to 2.4 hours after COSIS inspection clocks expired, plus zero-hour trucks dumped as scrap under pure-fleet purges. Engine Auction tracks MEP-803A, Onan, WhisperWatt and Kohler diesels hammering between $890 and $1,350, each revived with a $15 to $22 fix, and prices a home install at $1,560 all-in. Vantor Insider counters that landed cost averages 42% above hammer price. The same channel flags demil codes D and F, missing SF97 titles, cannibalized fence queens and hazmat removal riders as traps. Gear Rack shows the soft-goods side: sort, wash, photograph and list pallet lots piece by piece. [Vantor Surplus — VA8oRw7jQuQ @ 00:14:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Hammer-to-Landed Cost Gap | 42% average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vantor Insider ([WGe7vjs5ktc @ 00:00:00]) |
-| Hour Meter on Condemned Tactical Quiet Generators | 0.8 to 2.4 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vantor Surplus ([VA8oRw7jQuQ @ 00:04:09]) |
-| MEP-803A Hammer Price | $1,080 with 410 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Engine Auction ([t9kRwYmHNpE @ 00:07:51]) |
-| All-In Surplus Home Backup Install | $1,560 vs $21,000 dealer quote | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Engine Auction ([t9kRwYmHNpE @ 00:27:03]) |
+| Hammer-to-Landed Cost Gap | 42% average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vantor Insider — WGe7vjs5ktc @ 00:00:00] |
+| Hour Meter on Condemned Tactical Quiet Generators | 0.8 to 2.4 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vantor Surplus — VA8oRw7jQuQ @ 00:04:09] |
+| MEP-803A Hammer Price | $1,080 with 410 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Engine Auction — t9kRwYmHNpE @ 00:07:51] |
+| All-In Surplus Home Backup Install | $1,560 vs $21,000 dealer quote | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Engine Auction — t9kRwYmHNpE @ 00:27:03] |
 
 ## The Practitioner Consensus
 

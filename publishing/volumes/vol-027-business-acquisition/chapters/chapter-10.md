@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from David C Barnett to John Colley converge on one hard truth: the headline price is not the check at closing. Deals are priced cash-free/debt-free with a normal working capital peg, and every dollar delivered short of that peg comes off the seller's proceeds dollar for dollar, trued up 60 to 90 days post-close against escrow or seller notes. Street numbers: Anchor Partners' Westbrook owner lost a net $100K by pushing collections and stretching suppliers against a $900K peg; Colley's Summit case swung $900K on seasonal timing. On the LOI side, exclusivity is the seller's last real leverage, typically 30 to 120 days. The fights: whether the peg belongs in the LOI or after diligence, whether historical averages or zero is the right opening anchor, and closing-accounts true-ups versus locked box.
+Practitioners from David C Barnett to John Colley converge on one hard truth: the headline price is not the check at closing. Deals are priced cash-free/debt-free with a normal working capital peg, and every dollar delivered short of that peg comes off the seller's proceeds dollar for dollar, trued up 60 to 90 days post-close against escrow or seller notes. Street numbers: Anchor Partners' Westbrook owner lost a net $100K by pushing collections and stretching suppliers against a $900K peg; Colley's Summit case swung $900K on seasonal timing. On the LOI side, exclusivity is the seller's last real leverage, typically 30 to 120 days. The fights: whether the peg belongs in the LOI or after diligence, whether historical averages or zero is the right opening anchor, and closing-accounts true-ups versus locked box. [Anchor Partners — ob7Q-yxAsNs @ 00:01:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Westbrook Peg Shortfall Net Loss | $900K peg, $550K delivered, net $100K loss to seller | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Anchor Partners ([ob7Q-yxAsNs @ 00:01:25]) |
-| Summit Industrial Peg Swing | $8.3M buyer peg vs $9.2M seller peg, a $900K difference | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Colley \| The Investment Banking Practitioner ([x_72u8PgHpc @ 00:06:34]) |
-| NWC as Percentage of TTM Revenue | Typically 5-6%, up to 15-20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FinanceKid ([8AOvKeCdAH0 @ 00:28:44]) |
-| Typical LOI Exclusivity Window | 30 to 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | McGuireWoods LLP ([OzPzqbUSgPw @ 00:30:31]) |
+| Westbrook Peg Shortfall Net Loss | $900K peg, $550K delivered, net $100K loss to seller | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Anchor Partners — ob7Q-yxAsNs @ 00:01:25] |
+| Summit Industrial Peg Swing | $8.3M buyer peg vs $9.2M seller peg, a $900K difference | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Colley \| [The Investment Banking Practitioner — x_72u8PgHpc @ 00:06:34] |
+| NWC as Percentage of TTM Revenue | Typically 5-6%, up to 15-20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FinanceKid — 8AOvKeCdAH0 @ 00:28:44] |
+| Typical LOI Exclusivity Window | 30 to 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [McGuireWoods LLP — OzPzqbUSgPw @ 00:30:31] |
 
 ## The Practitioner Consensus
 

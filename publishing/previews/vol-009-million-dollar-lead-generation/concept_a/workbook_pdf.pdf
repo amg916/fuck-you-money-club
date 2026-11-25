@@ -52,7 +52,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3447 >>
+<< /Length 3818 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -61,35 +61,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Define the buyer by the pain you fix, cut the market down to accounts with active, budgeted, urgent pain, and decide) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (whether a joint sales-and-marketing ABM operating system fits your deal size before spending on campaigns, lists, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (advertising.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Start from the problem and the outcome, never from the product or a job title, and write every answer in the buyer's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (own words.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Apply company-level filters before persona work, then score open deals so the scorecard actually disqualifies pipeline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (instead of validating it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Keep lists small and segmented: hold segments to manageable sizes, contact more than one person per account, and cap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (daily sends per box.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Test ABM fit against contract value, CFO sign-off, and list length, and walk away when any walk-away condition) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (applies.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Review progress weekly at the account level with sales and marketing together, and diagnose every stall as either a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (distribution or a content problem.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: problem_statement) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Write the core problem your offer fixes in the buyer's own language, not as a product feature or job title. Name) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (the measurable burden, such as tools juggled or hours lost each month, and state who carries it daily.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: A social-reporting SaaS stopped targeting a job title and redefined its buyer as someone 'juggling 10 tools...) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (20 hours a month.' The product did not change; the definition of who needed it did. That shift produced a reported 32%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (conversion lift and a 20% shorter sales cycle [OGONJO Workbooks - ZSqgCrydlAo @ 00:04:50].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: five_whys_chain) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Define the buyer by the pain you fix, cut the market down to accounts with active, budgeted, urgent pain, and decide) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (whether a joint sales-and-marketing ABM operating system fits your deal size before spending on campaigns, lists, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (advertising.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start from the problem and the outcome, never from the product or a job title, and write every answer in the buyer's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (own words.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Apply company-level filters before persona work, then score open deals so the scorecard actually disqualifies pipeline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (instead of validating it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Keep lists small and segmented: hold segments to manageable sizes, contact more than one person per account, and cap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (daily sends per box.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Test ABM fit against contract value, CFO sign-off, and list length, and walk away when any walk-away condition) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (applies.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Review progress weekly at the account level with sales and marketing together, and diagnose every stall as either a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (distribution or a content problem.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: problem_statement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Write the core problem your offer fixes in the buyer's own language, not as a product feature or job title. Name) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (the measurable burden, such as tools juggled or hours lost each month, and state who carries it daily.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: A social-reporting SaaS stopped targeting a job title and redefined its buyer as someone 'juggling 10 tools...) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (20 hours a month.' The product did not change; the definition of who needed it did. That shift produced a reported 32%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (conversion lift and a 20% shorter sales cycle [OGONJO Workbooks - ZSqgCrydlAo @ 00:04:50].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: five_whys_chain) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Run the Five Whys on your problem statement. Ask 'why does that matter?' five times in sequence, record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (each answer on its own line, and stop only when you reach the emotional reason the buyer will finally act.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Example: Why 1: the team juggles 10 tools. Why 2: reports take 20 hours a month. Why 3: those hours come out of) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 83) Tj ET
 endstream
 endobj
@@ -97,53 +98,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5620 >>
+<< /Length 5527 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Run the Five Whys on your problem statement. Ask 'why does that matter?' five times in sequence, record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (each answer on its own line, and stop only when you reach the emotional reason the buyer will finally act.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Why 1: the team juggles 10 tools. Why 2: reports take 20 hours a month. Why 3: those hours come out of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (client work. Why 4: deadlines slip. Why 5: the manager looks unprepared in front of leadership. That last answer is the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (emotional trigger to build messaging on [OGONJO Workbooks - ZSqgCrydlAo @ 00:08:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: company_level_icp_filter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: List the company-level filters that must be true before any persona work begins. Include the pain signal,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (budget evidence, and urgency marker for each filter, and explain why you are not jumping straight into personas or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (titles.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Myk Pono warns that 'very often companies just jump in to create personas and an ideal customer profile,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (and I think it's wrong' [Myk Pono - Y1u-ngsyH60 @ 00:00:47]. Filter first: active pain, budget, urgency. Only accounts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (passing all three move to persona mapping. Note that revenue data is unreliable for companies that do not publish it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ([Hunter - 35H3HVb8ymw @ 00:28:02].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: icp_scorecard_criteria) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Define 5 to 7 scorecard criteria for your ICP, assign each a point value, and set the cutoff score. Then run the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (scorecard against every open deal and record what percentage falls below the cutoff and gets disqualified.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Score 5 to 7 criteria and expect to disqualify 20 to 30% of open deals. If the scorecard cuts nothing, it is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (validating pipeline rather than filtering it. A strong ICP shows roughly a three-times win-rate gap between high and low) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (scorers, so check both bands against closed outcomes [OGONJO Workbooks - 4S63IHiDhTk @ 00:07:53].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: list_size_and_segmentation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: State your total target list size and how you will split it. Name the one or two levers used to segment, the size) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (of each segment, and the daily sending cap per box you will enforce from day one.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Never push one message to a 10,000-lead list. Split it into 10 segments of 1,000 using one or two levers and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (keep each sending box at 50 or fewer per day [Hunter - 35H3HVb8ymw @ 00:48:20]. Lists of 100 leads or fewer more) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (than double replies across 31M outreach emails [Hunter - 35H3HVb8ymw @ 00:09:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: multi_contact_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: For each target company, list every person you will email, their role, and the personalized element in each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (message body. Explain how editing templates and body-level personalization will differ between contacts at the same) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (target account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Email more than one person per target company: outreach data shows almost +50% replies, and editing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (templates plus body personalization adds about another +50% [Hunter - 35H3HVb8ymw @ 00:10:21]. Timing also) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (matters, since only 2-8% of a market is actively looking at any time, so hiring and funding signals guide who gets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (contacted first [Hunter - 35H3HVb8ymw @ 00:29:38].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: route_to_market) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Choose your route to market: sales-led, marketing-led, or a federal notice-and-teaming path. Justify the choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (with your customer lifetime value and deal size, and note any partner rates or gap-analysis scores that must be settled) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Prairie Founders Club draws the sales-led versus marketing-led line at $10K LTV. On the federal path, prime) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (client work. Why 4: deadlines slip. Why 5: the manager looks unprepared in front of leadership. That last answer is the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (emotional trigger to build messaging on [OGONJO Workbooks - ZSqgCrydlAo @ 00:08:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: company_level_icp_filter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: List the company-level filters that must be true before any persona work begins. Include the pain signal,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (budget evidence, and urgency marker for each filter, and explain why you are not jumping straight into personas or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (titles.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Myk Pono warns that 'very often companies just jump in to create personas and an ideal customer profile,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (and I think it's wrong' [Myk Pono - Y1u-ngsyH60 @ 00:00:47]. Filter first: active pain, budget, urgency. Only accounts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (passing all three move to persona mapping. Note that revenue data is unreliable for companies that do not publish it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ([Hunter - 35H3HVb8ymw @ 00:28:02].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: icp_scorecard_criteria) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Define 5 to 7 scorecard criteria for your ICP, assign each a point value, and set the cutoff score. Then run the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (scorecard against every open deal and record what percentage falls below the cutoff and gets disqualified.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Score 5 to 7 criteria and expect to disqualify 20 to 30% of open deals. If the scorecard cuts nothing, it is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (validating pipeline rather than filtering it. A strong ICP shows roughly a three-times win-rate gap between high and low) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (scorers, so check both bands against closed outcomes [OGONJO Workbooks - 4S63IHiDhTk @ 00:07:53].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: list_size_and_segmentation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: State your total target list size and how you will split it. Name the one or two levers used to segment, the size) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (of each segment, and the daily sending cap per box you will enforce from day one.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Never push one message to a 10,000-lead list. Split it into 10 segments of 1,000 using one or two levers and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (keep each sending box at 50 or fewer per day [Hunter - 35H3HVb8ymw @ 00:48:20]. Lists of 100 leads or fewer more) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (than double replies across 31M outreach emails [Hunter - 35H3HVb8ymw @ 00:09:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: multi_contact_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: For each target company, list every person you will email, their role, and the personalized element in each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (message body. Explain how editing templates and body-level personalization will differ between contacts at the same) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (target account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Email more than one person per target company: outreach data shows almost +50% replies, and editing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (templates plus body personalization adds about another +50% [Hunter - 35H3HVb8ymw @ 00:10:21]. Timing also) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (matters, since only 2-8% of a market is actively looking at any time, so hiring and funding signals guide who gets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (contacted first [Hunter - 35H3HVb8ymw @ 00:29:38].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: route_to_market) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Choose your route to market: sales-led, marketing-led, or a federal notice-and-teaming path. Justify the choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (with your customer lifetime value and deal size, and note any partner rates or gap-analysis scores that must be settled) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Prairie Founders Club draws the sales-led versus marketing-led line at $10K LTV. On the federal path, prime) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (a bid only when the requirements gap analysis averages 4, and talk rates before signing the teaming agreement, because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (a partner charging $200 against your $100 breaks the bid [Neil McDonnell - d_oQ5UhlC0k @ 00:24:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: abm_fit_gate) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 83) Tj ET
 endstream
 endobj
@@ -151,46 +152,42 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4434 >>
+<< /Length 3997 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (a bid only when the requirements gap analysis averages 4, and talk rates before signing the teaming agreement, because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (a partner charging $200 against your $100 breaks the bid [Neil McDonnell - d_oQ5UhlC0k @ 00:24:39].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: abm_fit_gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Record your average contract value, whether CFO sign-off is required, and your planned account count. State) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (plainly whether the program clears the ABM entry floor or whether self-service, low-ticket economics make ABM) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (overkill for your business.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: An account requiring CFO sign-off clears the roughly $20,000 ACV floor [AdConversion - FPPnVM3_KPk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (@ 00:18:13]. Walk away if ACV sits below 30K, the team chases MQLs, the list is 1,000 accounts, or leadership) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (expects $1M in 30 days [Fullfunnel io - glV72-awJAU @ 01:17:37]. Self-service credit-card SaaS where users just sign) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (up and swipe a card may find ABM overkill.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: abm_sequence_and_air_cover) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Map your ABM operating sequence from ICP through messaging, a Dream 100, personalization, and sales) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (outbound. Name the paid and organic air cover running underneath, and describe how pre-SDR campaigns are timed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (before the first rep touch lands.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Fire pre-SDR campaigns 2 days to 2 weeks before outreach; at one CPG client this lifted connect rates,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (meetings and target account pipeline [LinkedIn for Marketing - Co22pd-mVlk @ 01:00:37]. Do not run demo ads at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (accounts that do not know who you are [AdConversion - FPPnVM3_KPk @ 00:01:12]. Answer the top 10 sales) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (objections with targeted ads [AdConversion - FPPnVM3_KPk @ 00:06:48].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: weekly_account_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Describe the weekly account-level meeting where sales and marketing review progress together. List who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (attends, which metrics you review, and the red flags that trigger a diagnosis of distribution problems versus content) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (problems before the pilot stalls.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Treat sales saying 'not sure' at two months as a red flag. Diagnose no impressions as a distribution problem) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (and no engagement as a content problem [AdConversion - LbEgZ7SpArs @ 00:08:08]. Never ask for a budget increase) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (to rescue a weak pilot, because that 'puts the gun in front of your head' [Fullfunnel io - glV72-awJAU @ 01:23:19].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Complete only when the problem statement survives the Five Whys, the scorecard disqualifies 20 to 30% of open deals) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (with roughly a three-times win-rate gap, no segment exceeds 1,000 leads, each sending box stays at 50 or fewer per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (day, and ACV clears the ABM floor.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.50 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.27 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Record your average contract value, whether CFO sign-off is required, and your planned account count. State) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (plainly whether the program clears the ABM entry floor or whether self-service, low-ticket economics make ABM) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (overkill for your business.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: An account requiring CFO sign-off clears the roughly $20,000 ACV floor [AdConversion - FPPnVM3_KPk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (@ 00:18:13]. Walk away if ACV sits below 30K, the team chases MQLs, the list is 1,000 accounts, or leadership) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (expects $1M in 30 days [Fullfunnel io - glV72-awJAU @ 01:17:37]. Self-service credit-card SaaS where users just sign) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (up and swipe a card may find ABM overkill.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: abm_sequence_and_air_cover) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Map your ABM operating sequence from ICP through messaging, a Dream 100, personalization, and sales) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (outbound. Name the paid and organic air cover running underneath, and describe how pre-SDR campaigns are timed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (before the first rep touch lands.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Fire pre-SDR campaigns 2 days to 2 weeks before outreach; at one CPG client this lifted connect rates,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (meetings and target account pipeline [LinkedIn for Marketing - Co22pd-mVlk @ 01:00:37]. Do not run demo ads at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (accounts that do not know who you are [AdConversion - FPPnVM3_KPk @ 00:01:12]. Answer the top 10 sales) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (objections with targeted ads [AdConversion - FPPnVM3_KPk @ 00:06:48].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: weekly_account_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Describe the weekly account-level meeting where sales and marketing review progress together. List who) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (attends, which metrics you review, and the red flags that trigger a diagnosis of distribution problems versus content) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (problems before the pilot stalls.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Treat sales saying 'not sure' at two months as a red flag. Diagnose no impressions as a distribution problem) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (and no engagement as a content problem [AdConversion - LbEgZ7SpArs @ 00:08:08]. Never ask for a budget increase) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (to rescue a weak pilot, because that 'puts the gun in front of your head' [Fullfunnel io - glV72-awJAU @ 01:23:19].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (Complete only when the problem statement survives the Five Whys, the scorecard disqualifies 20 to 30% of open deals) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (with roughly a three-times win-rate gap, no segment exceeds 1,000 leads, each sending box stays at 50 or fewer per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (day, and ACV clears the ABM floor.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 190.17 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 83) Tj ET
 endstream
 endobj
@@ -218,7 +215,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3584 >>
+<< /Length 3968 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -227,35 +224,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Size enterprise plays to deal value and rep capacity, run warm gifting and one-to-one experiences with tracked) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (follow-up, and build a signal-led outbound engine in Clay where timing beats targeting and targeting beats copy.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Confirm the deal-size floor and rep capacity before choosing any account, gift, or executive experience.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Warm every account or confirm intent before a gift ships, and tie each send to automated follow-up and a BDR) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (cadence.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Pick narrow timing signals with a specific role, event, and window rather than static wide-net lists.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Build the enrichment waterfall with run conditions, an LLM relevance filter, and clear routing destinations for every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (qualified lead.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Protect credits and keys: test small, confirm every spend, and never scale an untested update.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: deal_size_floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Write the minimum annual deal value that justifies an enterprise account play in your business. Explain how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (that floor carries the cost of gifting, direct mail, and one-to-one experiences, and which accounts fall below it today.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Example: Practitioners set the floor anywhere from roughly $10K a year to deals of 50,000-100,000 or more. You do) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (not need a robust ABM platform to start, nor 60, 80 or 100,000 a year in software [Growth Business Templates -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (aDOxVzIz_Hk @ 00:08:42]. Spread your risk and run ABM on three accounts first [Growth Manifesto Podcast -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Vdq5ROPgQzw @ 00:19:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: rep_capacity_list_sizing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: Calculate how many target accounts your sales team can genuinely work. Record accounts per rep, the share) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (selected for enterprise plays, and the total list size, treating rep capacity rather than marketing ambition as the deciding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (factor.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Size enterprise plays to deal value and rep capacity, run warm gifting and one-to-one experiences with tracked) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (follow-up, and build a signal-led outbound engine in Clay where timing beats targeting and targeting beats copy.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Confirm the deal-size floor and rep capacity before choosing any account, gift, or executive experience.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Warm every account or confirm intent before a gift ships, and tie each send to automated follow-up and a BDR) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (cadence.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Pick narrow timing signals with a specific role, event, and window rather than static wide-net lists.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Build the enrichment waterfall with run conditions, an LLM relevance filter, and clear routing destinations for every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (qualified lead.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Protect credits and keys: test small, confirm every spend, and never scale an untested update.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: deal_size_floor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Write the minimum annual deal value that justifies an enterprise account play in your business. Explain how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (that floor carries the cost of gifting, direct mail, and one-to-one experiences, and which accounts fall below it today.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: Practitioners set the floor anywhere from roughly $10K a year to deals of 50,000-100,000 or more. You do) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (not need a robust ABM platform to start, nor 60, 80 or 100,000 a year in software [Growth Business Templates -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (aDOxVzIz_Hk @ 00:08:42]. Spread your risk and run ABM on three accounts first [Growth Manifesto Podcast -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Vdq5ROPgQzw @ 00:19:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: rep_capacity_list_sizing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Calculate how many target accounts your sales team can genuinely work. Record accounts per rep, the share) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (selected for enterprise plays, and the total list size, treating rep capacity rather than marketing ambition as the deciding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (factor.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Snowflake's Casey Patterson targets 10 of a rep's 100 accounts. The sales team is the bottleneck and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (deciding factor on account count [Exit Five - uWRminjpXsE @ 00:40:10]. For one-to-one executive experiences, build) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (the list at 2-3x the desired contact count, since 11 of 30 contacts became meetings [Steve Armenti - Mv1ZTzPcy5A @) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 83) Tj ET
 endstream
 endobj
@@ -263,53 +261,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5504 >>
+<< /Length 5403 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Snowflake's Casey Patterson targets 10 of a rep's 100 accounts. The sales team is the bottleneck and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (deciding factor on account count [Exit Five - uWRminjpXsE @ 00:40:10]. For one-to-one executive experiences, build) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (the list at 2-3x the desired contact count, since 11 of 30 contacts became meetings [Steve Armenti - Mv1ZTzPcy5A @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (00:07:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: warm_signal_before_gift) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: For every account slated to receive a gift or direct mail, record the warming touch or confirmed intent signal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (that came first. Accounts with no prior engagement or intent evidence must be pulled from the send list before anything) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (ships.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: No gift goes to a cold account as the first touch; warm the account or confirm intent first [B2B Fusion -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (4kdiiYL17XU @ 00:23:20]. Rocket SaaS is blunt: 'I wouldn't do a cold direct mail campaign' [Rocket SaaS -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (5XU6PUsdwEM @ 00:40:07]. Armenti adds that experience recipients 'aren't like hand-raisers,' so the research has to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (earn attention.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: five_to_nine_research) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Research each priority buyer's 'five to nine,' meaning what they care about outside work. Record the source of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (that insight, the gift or experience matched to it, and any seasonal or practical risk that could spoil the send.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Gift to the buyer's passions outside work, not to the job title [B2B Fusion - 4kdiiYL17XU @ 00:20:55].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Armenti's agent-researched, human-validated offers included a private chef, a yoga retreat and golf [Steve Armenti -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Mv1ZTzPcy5A @ 00:07:56]. Check practical risks too: 'you shouldn't send chocolate in the summer' [AI Marketers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Guild - v0lXcZYhFXc @ 00:42:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: send_and_follow_up_trigger) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Document exactly how the offer is sent and what follows it. Name the sending inbox, the automated marketing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (follow-up, and the BDR cadence steps tied to ship, deliver, and landing-page visit events for every recipient on the list.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Send manually from the rep's or an executive's own inbox, not a sequencer; Armenti's opens and engagement) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (ran above 50% [Steve Armenti - Mv1ZTzPcy5A @ 00:08:16]. Wrike's locked acrylic candy box triggered BDR) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (outreach on ship, deliver and visit events, and at least 41% clicked to learn more [AI Marketers Guild - v0lXcZYhFXc) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (@ 00:28:14].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: phone_list_scoring) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Describe how you will score and prioritize your phone list before dialing. Record the starting list size, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (scoring method, the conversation rate before and after scoring, and how anyone who answered once gets moved into a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (priority callback bucket.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Ronen Pessar re-scored a 2,245-number list with Phone Ready Leads, now TitanX, and conversations rose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (from 1.6% \(1 per 60 dials\) to 39.6% \(21 from 53 dials\) [Ronen Pessar - dpDcjwreO8o @ 00:08:10]. Anyone who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (answered once goes into a priority callback bucket, where 20-40% convert [Ronen Pessar - dpDcjwreO8o @ 00:09:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: signal_trigger_definition) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Define the narrow timing signal that will trigger outreach, including the exact role, event, and time window.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Explain why it beats a static wide-net list and whether the signal is overused by competitors already targeting the same) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (accounts.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: One client targeting US companies with 50-500 employees switched from a static list to 'hired head of data in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (00:07:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: warm_signal_before_gift) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: For every account slated to receive a gift or direct mail, record the warming touch or confirmed intent signal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (that came first. Accounts with no prior engagement or intent evidence must be pulled from the send list before anything) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (ships.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: No gift goes to a cold account as the first touch; warm the account or confirm intent first [B2B Fusion -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (4kdiiYL17XU @ 00:23:20]. Rocket SaaS is blunt: 'I wouldn't do a cold direct mail campaign' [Rocket SaaS -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (5XU6PUsdwEM @ 00:40:07]. Armenti adds that experience recipients 'aren't like hand-raisers,' so the research has to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (earn attention.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: five_to_nine_research) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Research each priority buyer's 'five to nine,' meaning what they care about outside work. Record the source of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (that insight, the gift or experience matched to it, and any seasonal or practical risk that could spoil the send.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Gift to the buyer's passions outside work, not to the job title [B2B Fusion - 4kdiiYL17XU @ 00:20:55].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Armenti's agent-researched, human-validated offers included a private chef, a yoga retreat and golf [Steve Armenti -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Mv1ZTzPcy5A @ 00:07:56]. Check practical risks too: 'you shouldn't send chocolate in the summer' [AI Marketers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Guild - v0lXcZYhFXc @ 00:42:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: send_and_follow_up_trigger) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Document exactly how the offer is sent and what follows it. Name the sending inbox, the automated marketing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (follow-up, and the BDR cadence steps tied to ship, deliver, and landing-page visit events for every recipient on the list.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Send manually from the rep's or an executive's own inbox, not a sequencer; Armenti's opens and engagement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (ran above 50% [Steve Armenti - Mv1ZTzPcy5A @ 00:08:16]. Wrike's locked acrylic candy box triggered BDR) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (outreach on ship, deliver and visit events, and at least 41% clicked to learn more [AI Marketers Guild - v0lXcZYhFXc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (@ 00:28:14].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: phone_list_scoring) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Describe how you will score and prioritize your phone list before dialing. Record the starting list size, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (scoring method, the conversation rate before and after scoring, and how anyone who answered once gets moved into a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (priority callback bucket.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Ronen Pessar re-scored a 2,245-number list with Phone Ready Leads, now TitanX, and conversations rose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (from 1.6% \(1 per 60 dials\) to 39.6% \(21 from 53 dials\) [Ronen Pessar - dpDcjwreO8o @ 00:08:10]. Anyone who) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (answered once goes into a priority callback bucket, where 20-40% convert [Ronen Pessar - dpDcjwreO8o @ 00:09:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: signal_trigger_definition) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Define the narrow timing signal that will trigger outreach, including the exact role, event, and time window.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Explain why it beats a static wide-net list and whether the signal is overused by competitors already targeting the same) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (accounts.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: One client targeting US companies with 50-500 employees switched from a static list to 'hired head of data in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (last 90 days' and replies moved from about 1% to 11% with the same offer [Hlib Storchak - Iy92NakD7e4 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (00:08:25]. Wide-net lists of 10,000+ contacts stall at 2-4% while spearhead campaigns hit 15-25% [Hlib Storchak -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Iy92NakD7e4 @ 00:02:00].) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 83) Tj ET
 endstream
 endobj
@@ -317,47 +315,44 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4481 >>
+<< /Length 4103 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (last 90 days' and replies moved from about 1% to 11% with the same offer [Hlib Storchak - Iy92NakD7e4 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (00:08:25]. Wide-net lists of 10,000+ contacts stall at 2-4% while spearhead campaigns hit 15-25% [Hlib Storchak -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Iy92NakD7e4 @ 00:02:00].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: clay_enrichment_waterfall) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Map your Clay enrichment build step by step: tiered dream accounts, signal tables, the LLM relevance filter,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (the email and mobile waterfall providers in order, and the destination each qualified lead routes to after enrichment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (completes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: One email provider found 5 of 10 CEO emails; the full waterfall found 9 or 10 of 10 [GTM Partner -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (NCH5pSCJcCU @ 00:06:28]. Set run conditions so 'if it finds the emails with this provider then it's not going to run) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (the rest' [James Praise #realjaymes - S9IhjTPQRTA @ 00:05:42]. Route results to Slack, Smartlead, Instantly or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (HeyReach.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: archetype_reason_timestamp) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: For each lead entering outreach, record its archetype, the reason it qualifies, and the timestamp of the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (triggering signal. Set the archetype threshold that must be reached before outreach fires, and describe how irrelevant) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (signal articles are filtered out.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: 'If a lead doesn't have an archetype, plus a reason, plus a time stamp, it doesn't get touched' [Blue Pencil -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (5CV9o_tOrgg @ 00:05:41]. Run an LLM relevant-or-not checkbox and a why-relevant briefing on every Clay Signals) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (article before it reaches an AE Slack channel, because these plays carry heavy noise [GTM Partner - NCH5pSCJcCU) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (@ 00:03:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: credit_and_safety_controls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: List the controls protecting your enrichment budget and data security. Note how every credit spend gets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (confirmed, how many records you test before scaling an update, where tone and banned words are configured, and how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (API keys stay hidden.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Confirm every credit spend through the Apollo MCP and never run an untested update at scale [ColdIQ -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (lSM-6GschOc @ 00:25:44]. Fill the Apollo AI Context Center with tone and banned words, the setting operators most) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (often forget [ColdIQ - lSM-6GschOc @ 00:13:32]. Keep API keys off screen when recording or sharing workflows) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm ([Cold Outbound Clips - _l5HU1yQjdM @ 00:01:26].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Complete only when every target account has a warming touch logged, the list is sized to rep capacity, every send has a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (ship, deliver, and visit-triggered BDR cadence, every lead carries an archetype, reason, and timestamp, and every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (credit-spending update has passed a small test.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: clay_enrichment_waterfall) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Map your Clay enrichment build step by step: tiered dream accounts, signal tables, the LLM relevance filter,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (the email and mobile waterfall providers in order, and the destination each qualified lead routes to after enrichment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (completes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: One email provider found 5 of 10 CEO emails; the full waterfall found 9 or 10 of 10 [GTM Partner -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (NCH5pSCJcCU @ 00:06:28]. Set run conditions so 'if it finds the emails with this provider then it's not going to run) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (the rest' [James Praise #realjaymes - S9IhjTPQRTA @ 00:05:42]. Route results to Slack, Smartlead, Instantly or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (HeyReach.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: archetype_reason_timestamp) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: For each lead entering outreach, record its archetype, the reason it qualifies, and the timestamp of the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (triggering signal. Set the archetype threshold that must be reached before outreach fires, and describe how irrelevant) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (signal articles are filtered out.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: 'If a lead doesn't have an archetype, plus a reason, plus a time stamp, it doesn't get touched' [Blue Pencil -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (5CV9o_tOrgg @ 00:05:41]. Run an LLM relevant-or-not checkbox and a why-relevant briefing on every Clay Signals) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (article before it reaches an AE Slack channel, because these plays carry heavy noise [GTM Partner - NCH5pSCJcCU) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (@ 00:03:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: credit_and_safety_controls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: List the controls protecting your enrichment budget and data security. Note how every credit spend gets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (confirmed, how many records you test before scaling an update, where tone and banned words are configured, and how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (API keys stay hidden.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Confirm every credit spend through the Apollo MCP and never run an untested update at scale [ColdIQ -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (lSM-6GschOc @ 00:25:44]. Fill the Apollo AI Context Center with tone and banned words, the setting operators most) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (often forget [ColdIQ - lSM-6GschOc @ 00:13:32]. Keep API keys off screen when recording or sharing workflows) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm ([Cold Outbound Clips - _l5HU1yQjdM @ 00:01:26].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Complete only when every target account has a warming touch logged, the list is sized to rep capacity, every send has a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (ship, deliver, and visit-triggered BDR cadence, every lead carries an archetype, reason, and timestamp, and every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (credit-spending update has passed a small test.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 159.72 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 83) Tj ET
 endstream
 endobj
@@ -365,20 +360,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 671 >>
+<< /Length 607 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 9 of 83) Tj ET
 endstream
 endobj
@@ -386,7 +380,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3535 >>
+<< /Length 3976 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -396,33 +390,35 @@ q 0 0 0 RG 54.00 655.70 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 659.70 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 637.48 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 529.73 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 498.08 Tm (Extract the principal's point of view live, publish it consistently so content pre-sells deals, open executive doors through) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 482.85 Tm (podcast invitations, and build a verified, scored outbound machine for proprietary M&A deal flow that replaces) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Rolodex and referral dependence.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 391.52 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 359.88 Tm (Extract the executive's point of view on a live call before any post goes out under their name.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 344.65 Tm (Hold a steady publishing cadence for six months and report qualified leads and revenue, not likes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 329.42 Tm (Apply hard kill rules to thought leader ads and vet every paid podcast slot before money moves.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 314.20 Tm (Define acquisition criteria, verify every lead, re-verify catch-alls, and cut low-scoring targets before a single email is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 298.97 Tm (sent.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 283.75 Tm (Route every reply through an intent screen and a CRM before it ever reaches the closer.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 261.52 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 229.87 Tm (Name: executive_pov_extraction) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 214.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 199.42 Tm (Prompt: Schedule and document the live extraction session with your principal. Record the date, length, and cadence of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 184.20 Tm (each session, the strongest point of view captured, and the proprietary data or customer conversation that backs it up.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 168.97 Tm (Example: Run a 45-minute extraction every six weeks, and never publish under the executive's name until insights are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 153.75 Tm (pulled on a live call; anything else is guessing [Social-Hire.com - VesCkYBJkFA @ 00:01:04]. Concurate gets on a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 138.52 Tm (call 'every week to hear what's coming up in a customer conversation' [Concurate - 3_gHjeAdeNE @ 00:01:03].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 123.30 Tm (Name: idea_mining_sources) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 108.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 92.85 Tm (Prompt: List where your post ideas come from each week. Record the comment threads you mine, the strategic) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 77.62 Tm (comments you leave before posting, your daily connection-request target, and which proprietary data supports each) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Extract the principal's point of view live, publish it consistently so content pre-sells deals, open executive doors through) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (podcast invitations, and build a verified, scored outbound machine for proprietary M&A deal flow that replaces) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (Rolodex and referral dependence.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Extract the executive's point of view on a live call before any post goes out under their name.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (Hold a steady publishing cadence for six months and report qualified leads and revenue, not likes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Apply hard kill rules to thought leader ads and vet every paid podcast slot before money moves.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (Define acquisition criteria, verify every lead, re-verify catch-alls, and cut low-scoring targets before a single email is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (sent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (Route every reply through an intent screen and a CRM before it ever reaches the closer.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 315.40 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 283.75 Tm (Name: executive_pov_extraction) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 268.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 253.30 Tm (Prompt: Schedule and document the live extraction session with your principal. Record the date, length, and cadence of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (each session, the strongest point of view captured, and the proprietary data or customer conversation that backs it up.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Example: Run a 45-minute extraction every six weeks, and never publish under the executive's name until insights are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (pulled on a live call; anything else is guessing [Social-Hire.com - VesCkYBJkFA @ 00:01:04]. Concurate gets on a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (call 'every week to hear what's coming up in a customer conversation' [Concurate - 3_gHjeAdeNE @ 00:01:03].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (Name: idea_mining_sources) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (Prompt: List where your post ideas come from each week. Record the comment threads you mine, the strategic) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (comments you leave before posting, your daily connection-request target, and which proprietary data supports each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (point of view you publish.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Example: Comments produce 3x more ideas than brainstorming, and proprietary data should back each POV [ZenPilot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (- -zNdXXrY9lU @ 00:33:17]. Strategic comments likely earn more exposure than your own posts, paired with 10) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (connection requests a day [Impactable - B2B LinkedIn Ads Agency - s0wOPmHvpWM @ 00:14:20]. Less than 2% of) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 10 of 83) Tj ET
 endstream
 endobj
@@ -430,53 +426,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5535 >>
+<< /Length 5463 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (point of view you publish.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Comments produce 3x more ideas than brainstorming, and proprietary data should back each POV [ZenPilot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (- -zNdXXrY9lU @ 00:33:17]. Strategic comments likely earn more exposure than your own posts, paired with 10) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (connection requests a day [Impactable - B2B LinkedIn Ads Agency - s0wOPmHvpWM @ 00:14:20]. Less than 2% of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (LinkedIn members post at all [Executive Resume Writers - Vi-DPWAY1C0 @ 00:01:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: publishing_cadence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Set your publishing cadence for the next six months. State posts per week, lead magnets per week, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (minimum consistency you will hold, explaining how you will avoid short bursts of activity followed by long silences.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Operators run four posts weekly and two lead magnets per client per week. Justin Row says it is 'way better) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (for you to post once or twice a week consistently for 6 months' than to go crazy for three or four weeks and drop off the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (map [Impactable - B2B LinkedIn Ads Agency - s0wOPmHvpWM @ 00:13:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: dm_ladder) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Write the direct-message ladder that follows engagement with your content. Draft each of the three to five) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (messages, state the trigger that starts the sequence, and describe how you move a warm prospect toward a booked call.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Run three-to-five-message DM ladders off content engagement, and remember 'you nurture enough) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (relationships and conversions happen' [ZenPilot - -zNdXXrY9lU @ 00:22:52]. Prospects exposed to thought leadership) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (before booking arrive 60 or 70% sold at the first sales call [Impactable - B2B LinkedIn Ads Agency -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (s0wOPmHvpWM @ 00:07:22], so the ladder should invite conversation, not pitch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: thought_leader_ad_kill_rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Define the click-through and landing-page thresholds that keep a thought leader ad running. Record current) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (CTR, the share of social actions that become landing-page clicks, and the exact rule you apply to kill underperforming) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (ads each week.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Adam Holmgren reports thought leader ads at 13% or more CTR versus about 1% for image ads, credited) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (with 300+ customers in 15 months [Adam Holmgren - eFSMGI_UK38 @ 00:00:14]. Kill any ad under 10% CTR or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (where landing-page clicks fall below 10% of social actions [Adam Holmgren - eFSMGI_UK38 @ 00:11:39].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: results_reporting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Choose the business metrics you will report before raising cadence or budget. List net-new ICP engagement,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (qualified leads, clients, and recurring revenue tied to content, and explain why likes and impressions alone will not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (justify more spend.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Report net-new ICP engagement, qualified leads and MRR, not likes [ZenPilot - -zNdXXrY9lU @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (00:15:15]. Garret Caudle's best founder POV post earned 64,000 impressions and 623 likes, but the number that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (mattered was 10+ qualified leads, 3 clients and over $20k MRR [ZenPilot - -zNdXXrY9lU @ 00:17:16]. ZenPilot adds) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (that the CEO should not manage their own LinkedIn account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: podcast_trojan_horse) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Design your podcast-led business development play. List the ICP executives you will invite, how you will find) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (them through conference credentials or attendee lists, who receives the pitch, and how each paid slot gets vetted before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (money moves.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Podcast invites to ICP executives draw 25 to 45% responses versus 1 to 3% for cold email [Dylan Conroy -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (LinkedIn members post at all [Executive Resume Writers - Vi-DPWAY1C0 @ 00:01:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: publishing_cadence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Set your publishing cadence for the next six months. State posts per week, lead magnets per week, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (minimum consistency you will hold, explaining how you will avoid short bursts of activity followed by long silences.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Operators run four posts weekly and two lead magnets per client per week. Justin Row says it is 'way better) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (for you to post once or twice a week consistently for 6 months' than to go crazy for three or four weeks and drop off the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (map [Impactable - B2B LinkedIn Ads Agency - s0wOPmHvpWM @ 00:13:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: dm_ladder) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Write the direct-message ladder that follows engagement with your content. Draft each of the three to five) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (messages, state the trigger that starts the sequence, and describe how you move a warm prospect toward a booked call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Run three-to-five-message DM ladders off content engagement, and remember 'you nurture enough) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (relationships and conversions happen' [ZenPilot - -zNdXXrY9lU @ 00:22:52]. Prospects exposed to thought leadership) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (before booking arrive 60 or 70% sold at the first sales call [Impactable - B2B LinkedIn Ads Agency -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (s0wOPmHvpWM @ 00:07:22], so the ladder should invite conversation, not pitch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: thought_leader_ad_kill_rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Define the click-through and landing-page thresholds that keep a thought leader ad running. Record current) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (CTR, the share of social actions that become landing-page clicks, and the exact rule you apply to kill underperforming) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (ads each week.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Adam Holmgren reports thought leader ads at 13% or more CTR versus about 1% for image ads, credited) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (with 300+ customers in 15 months [Adam Holmgren - eFSMGI_UK38 @ 00:00:14]. Kill any ad under 10% CTR or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (where landing-page clicks fall below 10% of social actions [Adam Holmgren - eFSMGI_UK38 @ 00:11:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: results_reporting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Choose the business metrics you will report before raising cadence or budget. List net-new ICP engagement,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (qualified leads, clients, and recurring revenue tied to content, and explain why likes and impressions alone will not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (justify more spend.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Report net-new ICP engagement, qualified leads and MRR, not likes [ZenPilot - -zNdXXrY9lU @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (00:15:15]. Garret Caudle's best founder POV post earned 64,000 impressions and 623 likes, but the number that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (mattered was 10+ qualified leads, 3 clients and over $20k MRR [ZenPilot - -zNdXXrY9lU @ 00:17:16]. ZenPilot adds) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (that the CEO should not manage their own LinkedIn account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: podcast_trojan_horse) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Design your podcast-led business development play. List the ICP executives you will invite, how you will find) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (them through conference credentials or attendee lists, who receives the pitch, and how each paid slot gets vetted before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (money moves.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Podcast invites to ICP executives draw 25 to 45% responses versus 1 to 3% for cold email [Dylan Conroy -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (yja0j6pWgP0 @ 00:20:04]. Use conference press credentials and Vendelux attendee lists, and pitch comms or PR) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (people instead of the executive [Dylan Conroy - ttPyddAq19E @ 00:20:41]. Vet paid slots with the STAGE score and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (30-day posting check.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: acquisition_criteria_and_list) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 11 of 83) Tj ET
 endstream
 endobj
@@ -484,47 +480,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4457 >>
+<< /Length 3993 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (yja0j6pWgP0 @ 00:20:04]. Use conference press credentials and Vendelux attendee lists, and pitch comms or PR) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (people instead of the executive [Dylan Conroy - ttPyddAq19E @ 00:20:41]. Vet paid slots with the STAGE score and a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (30-day posting check.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: acquisition_criteria_and_list) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Write your acquisition criteria or total addressable market definition for proprietary deal sourcing. Record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (sector, size, and geography filters, the raw lead count pulled, the verified sendable count after catch-all re-verification,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (and the AI score cutoff applied.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Do not launch on raw counts: Nico Holloman's 6,000-lead pull shrank to 1,324 sendable leads after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (verification and re-verifying catch-alls [Nico Holloman | Hologram Agency - PauebGoMxEw @ 00:09:52]. 'Anyone) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (who's under a five out of 10 gets automatically cut from the list' [Nico Holloman | Hologram Agency - PauebGoMxEw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (@ 00:08:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: outreach_angle_and_inbox) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Draft your outbound angle for owners and the inbox you will target. Name the hook, such as a past closed deal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (or market interest, the first-line personalization, the compliance footer, and whether generic company inboxes beat) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (named executive addresses.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Peakstone's Schmidt Electric to MC Corp deal anchored a campaign the agency never held, booking $15M,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ($25M and $30M companies within seven days at around 1% replies [Ephraim Austin - esA2m5IlLT8 @ 00:01:39]. For) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (blue-collar targets, email the generic inquiry inbox [Willem - Gi8lgR2IK40 @ 00:03:39]. Add an opt-out and signature) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (under CAN-SPAM.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: reply_screen_and_crm) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Describe how replies are screened and tracked before reaching the closer. Name the CRM holding every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (opportunity, the behavioral triggers that create sales tasks, and the email or short screener call used to confirm real) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (intent to sell.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Screen every reply for real intent to sell, by email or a hired 10-minute screener call, before it reaches the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (closer [Willem - Gi8lgR2IK40 @ 00:10:10]. No CRM, no campaign: one CRM-less client turned 400+ opportunities) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (into zero closings [Exxcelerate - TE99yv49oy4 @ 00:25:56]. Repeat visits to a sell-a-business page should fire sales) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (tasks automatically.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Complete only when every published insight comes from a live extraction call, thought leader ads clear 10% CTR with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (landing-page clicks at 10% of social actions, every M&A target scores 5 or above after verification, and a CRM is live) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (before the first send.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Write your acquisition criteria or total addressable market definition for proprietary deal sourcing. Record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (sector, size, and geography filters, the raw lead count pulled, the verified sendable count after catch-all re-verification,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (and the AI score cutoff applied.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Do not launch on raw counts: Nico Holloman's 6,000-lead pull shrank to 1,324 sendable leads after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (verification and re-verifying catch-alls [Nico Holloman | Hologram Agency - PauebGoMxEw @ 00:09:52]. 'Anyone) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (who's under a five out of 10 gets automatically cut from the list' [Nico Holloman | Hologram Agency - PauebGoMxEw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (@ 00:08:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: outreach_angle_and_inbox) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Draft your outbound angle for owners and the inbox you will target. Name the hook, such as a past closed deal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (or market interest, the first-line personalization, the compliance footer, and whether generic company inboxes beat) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (named executive addresses.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Peakstone's Schmidt Electric to MC Corp deal anchored a campaign the agency never held, booking $15M,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ($25M and $30M companies within seven days at around 1% replies [Ephraim Austin - esA2m5IlLT8 @ 00:01:39]. For) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (blue-collar targets, email the generic inquiry inbox [Willem - Gi8lgR2IK40 @ 00:03:39]. Add an opt-out and signature) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (under CAN-SPAM.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: reply_screen_and_crm) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Describe how replies are screened and tracked before reaching the closer. Name the CRM holding every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (opportunity, the behavioral triggers that create sales tasks, and the email or short screener call used to confirm real) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (intent to sell.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Screen every reply for real intent to sell, by email or a hired 10-minute screener call, before it reaches the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (closer [Willem - Gi8lgR2IK40 @ 00:10:10]. No CRM, no campaign: one CRM-less client turned 400+ opportunities) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (into zero closings [Exxcelerate - TE99yv49oy4 @ 00:25:56]. Repeat visits to a sell-a-business page should fire sales) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (tasks automatically.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Complete only when every published insight comes from a live extraction call, thought leader ads clear 10% CTR with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (landing-page clicks at 10% of social actions, every M&A target scores 5 or above after verification, and a CRM is live) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (before the first send.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 12 of 83) Tj ET
 endstream
 endobj
@@ -532,20 +524,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 31 0 R >>
 endobj
 31 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 13 of 83) Tj ET
 endstream
 endobj
@@ -553,7 +544,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3548 >>
+<< /Length 3749 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -562,35 +553,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn an M&A opportunity into a controlled competitive process with protected LOI terms, verified fees and tested) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (earnout math, then apply the same discipline to solar lead flow so every appointment is exclusive, qualified and likely) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (to show.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Start with the buyer funnel and hold every stage to written bid instructions and buyer-only deadlines, even when only) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (one serious buyer remains at the table.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Lock escrow, R&W insurance, caps and baskets into the LOI before accepting exclusivity, a no-shop clause or a notice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (duty that ends your competitive leverage.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Run a worked fee calculation and answer the four earnout questions in writing before any adviser engagement letter or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (earnout clause is signed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Rebuild your solar acquisition math from cost per lead to cost per customer, and reject any vendor that cannot state) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (fall-off percentages and lead exclusivity.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Complete the site-visit checklist on every commercial lead and the show-rate plan on every residential booking before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (you scale spend or add lead sources.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: buyer_funnel_targets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Write the sell-side funnel targets for your next mandate: how many buyers you will contact, how many signed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (NDAs you expect, how many IOIs, approved bidders and final bids, and the four-to-eight-month calendar you will hold) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (every stage against.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Distribute to 35 PE firms plus 8 strategics, aiming for 30-50 signed NDAs. Treat 10 IOIs from 50 NDAs as a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (really good day [POTOMAC M&A - 8jBQ3jZnNvY @ 00:39:45]. Cut to 5 approved bidders, then 3 final bids, with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (one winner by month seven. Every stage gets written bid instructions and a buyer-only deadline, never a seller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (deadline.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn an M&A opportunity into a controlled competitive process with protected LOI terms, verified fees and tested) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (earnout math, then apply the same discipline to solar lead flow so every appointment is exclusive, qualified and likely) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (to show.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start with the buyer funnel and hold every stage to written bid instructions and buyer-only deadlines, even when only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (one serious buyer remains at the table.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Lock escrow, R&W insurance, caps and baskets into the LOI before accepting exclusivity, a no-shop clause or a notice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (duty that ends your competitive leverage.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Run a worked fee calculation and answer the four earnout questions in writing before any adviser engagement letter or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (earnout clause is signed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Rebuild your solar acquisition math from cost per lead to cost per customer, and reject any vendor that cannot state) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (fall-off percentages and lead exclusivity.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Complete the site-visit checklist on every commercial lead and the show-rate plan on every residential booking before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (you scale spend or add lead sources.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: buyer_funnel_targets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Write the sell-side funnel targets for your next mandate: how many buyers you will contact, how many signed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (NDAs you expect, how many IOIs, approved bidders and final bids, and the four-to-eight-month calendar you will hold) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (every stage against.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Distribute to 35 PE firms plus 8 strategics, aiming for 30-50 signed NDAs. Treat 10 IOIs from 50 NDAs as a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (really good day [POTOMAC M&A - 8jBQ3jZnNvY @ 00:39:45]. Cut to 5 approved bidders, then 3 final bids, with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (one winner by month seven. Every stage gets written bid instructions and a buyer-only deadline, never a seller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (deadline.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: single_buyer_process) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Describe how you will run the process if only one serious buyer shows up. List the bid instructions, iterative) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 14 of 83) Tj ET
 endstream
 endobj
@@ -598,53 +590,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5410 >>
+<< /Length 5522 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: single_buyer_process) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Describe how you will run the process if only one serious buyer shows up. List the bid instructions, iterative) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (stages and deadlines you will keep identical to a multi-buyer auction so the buyer cannot read a thin field from your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (behavior.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: One strategic acquirer remains after round one. Keep the same bid template, the same first-round and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (final-round stages and a Friday deadline, because sophisticated buyers read the field from how you act, not from what) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (you say [POTOMAC M&A - f7d2hP31YB8 @ 00:06:09]. Leverage factors such as their time pressure get gathered) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (over dinner first [POTOMAC M&A - f7d2hP31YB8 @ 00:12:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: loi_protection_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: List the LOI terms you will require before signing or countersigning: escrow amount, R&W insurance,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (indemnity caps and baskets. Note which exclusivity, no-shop and notice clauses you will accept only after those terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (are locked in writing for this deal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: LOI draft holds a 10% escrow for 18 months, R&W insurance paid by the buyer, a cap at 10% of price and a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (0.5% basket. Exclusivity runs 60 days only after those lines are written in, because exclusivity, a no-shop clause and a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (notice duty end the competition that was the leverage [POTOMAC M&A - 8jBQ3jZnNvY @ 01:01:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: earnout_four_questions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: If an earnout is on the table, answer the four questions in writing: what is measured, who influences) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (performance, how it is verified and when it is paid. Then value the conditional amount separately from cash at closing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Measured: gross profit of the acquired division, not EBITDA after buyer overhead. Influence: the seller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (keeps pricing authority for 24 months. Verified: audited accounts with a seller review right. Paid: within 90 days of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (each year end. The EUR 2M conditional amount is valued apart from cash today [Saverio Canepa - ZlseQf6dS1g @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:02:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: adviser_fee_calculation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Build a worked fee calculation for every adviser you are considering. Cover the triggering event, the fee base) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (\(enterprise value or equity\), any retainer and whether it is credited, fees due on a failed deal and the tail period.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Adviser A and Adviser B both quote 2%. On a EUR 10M EV, EUR 8M equity deal, the gap reaches EUR) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (60K, EUR 160K versus EUR 220K: EUR 40K from the EV fee base and EUR 20K from an uncredited retainer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm ([Saverio Canepa - kIcxjlHfa74 @ 00:01:46]. Both tails run 12 months.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: sourcing_lane_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: State whether this acquisition will be sourced through a banker-run auction or through proprietary,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (relationship-driven origination, and name the lawyers, accountants or other referral sources you will cultivate to hear) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (about owners before a banker's book exists.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Proprietary lane. Cultivate four estate lawyers and two regional accounting partners who know when clients) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (are about to sell and tip off before the deal reaches a banker [Mink Learning with Steve Balaban, CFA - iTj-KQOCZhY) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (@ 00:00:42]. Avoid banker-shopped flow, since overpaying means you have just paid the seller for the value creation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm ([POTOMAC M&A - RLr8PdCZ6U0 @ 00:41:11].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: solar_lead_economics) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (stages and deadlines you will keep identical to a multi-buyer auction so the buyer cannot read a thin field from your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (behavior.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: One strategic acquirer remains after round one. Keep the same bid template, the same first-round and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (final-round stages and a Friday deadline, because sophisticated buyers read the field from how you act, not from what) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (you say [POTOMAC M&A - f7d2hP31YB8 @ 00:06:09]. Leverage factors such as their time pressure get gathered) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (over dinner first [POTOMAC M&A - f7d2hP31YB8 @ 00:12:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: loi_protection_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: List the LOI terms you will require before signing or countersigning: escrow amount, R&W insurance,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (indemnity caps and baskets. Note which exclusivity, no-shop and notice clauses you will accept only after those terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (are locked in writing for this deal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: LOI draft holds a 10% escrow for 18 months, R&W insurance paid by the buyer, a cap at 10% of price and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (0.5% basket. Exclusivity runs 60 days only after those lines are written in, because exclusivity, a no-shop clause and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (notice duty end the competition that was the leverage [POTOMAC M&A - 8jBQ3jZnNvY @ 01:01:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: earnout_four_questions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: If an earnout is on the table, answer the four questions in writing: what is measured, who influences) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (performance, how it is verified and when it is paid. Then value the conditional amount separately from cash at closing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Measured: gross profit of the acquired division, not EBITDA after buyer overhead. Influence: the seller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (keeps pricing authority for 24 months. Verified: audited accounts with a seller review right. Paid: within 90 days of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (each year end. The EUR 2M conditional amount is valued apart from cash today [Saverio Canepa - ZlseQf6dS1g @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:02:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: adviser_fee_calculation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Build a worked fee calculation for every adviser you are considering. Cover the triggering event, the fee base) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (\(enterprise value or equity\), any retainer and whether it is credited, fees due on a failed deal and the tail period.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Adviser A and Adviser B both quote 2%. On a EUR 10M EV, EUR 8M equity deal, the gap reaches EUR) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (60K, EUR 160K versus EUR 220K: EUR 40K from the EV fee base and EUR 20K from an uncredited retainer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([Saverio Canepa - kIcxjlHfa74 @ 00:01:46]. Both tails run 12 months.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: sourcing_lane_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: State whether this acquisition will be sourced through a banker-run auction or through proprietary,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (relationship-driven origination, and name the lawyers, accountants or other referral sources you will cultivate to hear) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (about owners before a banker's book exists.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Proprietary lane. Cultivate four estate lawyers and two regional accounting partners who know when clients) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (are about to sell and tip off before the deal reaches a banker [Mink Learning with Steve Balaban, CFA - iTj-KQOCZhY) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (@ 00:00:42]. Avoid banker-shopped flow, since overpaying means you have just paid the seller for the value creation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm ([POTOMAC M&A - RLr8PdCZ6U0 @ 00:41:11].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: solar_lead_economics) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Write your current solar customer acquisition math: cost to generate one lead, leads needed per sale, resulting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (cost per customer, and whether your leads are exclusive or shared with direct competitors. Compare it with the cost of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (an exclusive, pre-qualified flow.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 15 of 83) Tj ET
 endstream
 endobj
@@ -652,49 +644,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 4927 >>
+<< /Length 4590 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Write your current solar customer acquisition math: cost to generate one lead, leads needed per sale, resulting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (cost per customer, and whether your leads are exclusive or shared with direct competitors. Compare it with the cost of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (an exclusive, pre-qualified flow.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Bought leads cost about $200 each and take five to ten to produce one sale, landing at $1,000 to $2,000 per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (customer, often resold to direct competitors [David Sugrue - vmJD-cz6rdc @ 00:00:54]. Cold calling converts 1% to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (appointments, and ten appointments make one commercial sale [Phaibion Royal - rhgUISy29oc @ 00:01:20]. Target:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (exclusive Meta flow under $20 per lead.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: residential_meta_launch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Plan the residential Meta launch sequence: how many days of warm-up content go on the page first, what share) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (is video, the cost-per-lead ceiling you will hold, your instant callback method and the ad-copy claims you will keep out.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Publish seven days of page content, about 70% video, before spend [Nazir Yakubu - FGU8xAz-R1U @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (00:04:37]. Hold cost per lead under $20, with an AI agent calling back instantly. Ad copy leads with the state's rising) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (energy costs and lower bills, never '$0 down', which triggers a special ad category [Leadbase - mb1j52sTZX0 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (00:04:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: show_rate_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Describe how you will protect appointment show rates after booking: the retargeting creative shown only to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (booked prospects, the daily retargeting budget, how confirmations and reschedules are handled, and the priority) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (callback rule for anyone who answered once.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Film three short homeowner interviews on install day and run them only to people who just booked, with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (spend around $20, pushing show rates toward 60% [Nazir Yakubu - FGU8xAz-R1U @ 00:07:09]. AI agents confirm) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (and reschedule. Anyone who picked up once enters a priority callback bucket, where 20-40% convert [Ronen Pessar -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (dpDcjwreO8o @ 00:09:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: commercial_site_visit_gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Write the qualification checklist a commercial solar lead must pass before you book a site visit or buy it from a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (vendor, including competing installer status, supply details, system size and the vendor answers you require before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (signing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Prospect confirms no other installer has a DNO submission in flight, states phase supply and a rough system) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (size before any trip is booked [Roman Love - oZ_jg6mmZEE @ 00:05:39]. Any lead vendor must state fall-off) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (percentages, lead exclusivity and how its strategy differs from everyone else [Solar Boss - E_z3wa2X4Pw @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (00:04:32]. Fresh leads get a phone call first.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Worksheet 4 is complete when the funnel targets, LOI protections, earnout answers and adviser fee math are written for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (the live deal, and the solar plan shows a cost-per-lead ceiling, a show-rate tactic and a commercial site-visit checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (with every item answered.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Bought leads cost about $200 each and take five to ten to produce one sale, landing at $1,000 to $2,000 per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (customer, often resold to direct competitors [David Sugrue - vmJD-cz6rdc @ 00:00:54]. Cold calling converts 1% to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (appointments, and ten appointments make one commercial sale [Phaibion Royal - rhgUISy29oc @ 00:01:20]. Target:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (exclusive Meta flow under $20 per lead.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: residential_meta_launch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Plan the residential Meta launch sequence: how many days of warm-up content go on the page first, what share) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (is video, the cost-per-lead ceiling you will hold, your instant callback method and the ad-copy claims you will keep out.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Publish seven days of page content, about 70% video, before spend [Nazir Yakubu - FGU8xAz-R1U @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:04:37]. Hold cost per lead under $20, with an AI agent calling back instantly. Ad copy leads with the state's rising) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (energy costs and lower bills, never '$0 down', which triggers a special ad category [Leadbase - mb1j52sTZX0 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (00:04:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: show_rate_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Describe how you will protect appointment show rates after booking: the retargeting creative shown only to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (booked prospects, the daily retargeting budget, how confirmations and reschedules are handled, and the priority) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (callback rule for anyone who answered once.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Film three short homeowner interviews on install day and run them only to people who just booked, with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (spend around $20, pushing show rates toward 60% [Nazir Yakubu - FGU8xAz-R1U @ 00:07:09]. AI agents confirm) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (and reschedule. Anyone who picked up once enters a priority callback bucket, where 20-40% convert [Ronen Pessar -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (dpDcjwreO8o @ 00:09:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: commercial_site_visit_gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Write the qualification checklist a commercial solar lead must pass before you book a site visit or buy it from a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (vendor, including competing installer status, supply details, system size and the vendor answers you require before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Prospect confirms no other installer has a DNO submission in flight, states phase supply and a rough system) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (size before any trip is booked [Roman Love - oZ_jg6mmZEE @ 00:05:39]. Any lead vendor must state fall-off) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (percentages, lead exclusivity and how its strategy differs from everyone else [Solar Boss - E_z3wa2X4Pw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (00:04:32]. Fresh leads get a phone call first.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Worksheet 4 is complete when the funnel targets, LOI protections, earnout answers and adviser fee math are written for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (the live deal, and the solar plan shows a cost-per-lead ceiling, a show-rate tactic and a commercial site-visit checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (with every item answered.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 16 of 83) Tj ET
 endstream
 endobj
@@ -702,21 +692,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
-<< /Length 742 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 17 of 83) Tj ET
 endstream
 endobj
@@ -724,7 +712,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3547 >>
+<< /Length 3827 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -733,35 +721,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Screen land, roofs and liens for the value that sits below the surface, then build legal lead acquisition around speed to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (lead, verified case inventory, honest cost benchmarks and retainers that only close with qualified clients.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Price power before acreage: record voltage, megawatt letters, zoning and re-use demand before pitching any parcel as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (data-center land to an end user.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (On every flat-roof hail claim, clean the surface, mark test squares, rule out look-alikes and bring the manufacturer rep) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (out before any core is taken.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Run a UCC search on yourself and on the seller, and read every security agreement for all-assets language, before an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (acquisition or financing moves forward.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Set intake speed rules and secondary QC so no mass tort case counts as inventory until it clears background, database) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (and facility treatment checks.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Judge every legal campaign against stated cost benchmarks, and sign retainers only with clients who meet at least 5 of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (the 6 qualification criteria.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: powered_land_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: For each parcel you plan to pitch as data-center land, record the nearest transmission line voltage, any utility) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (megawatt letter, zoning status and expected rezoning time, and whether you can show a realistic and deliverable path to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (energization.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: Parcel 7 sits beside a 230 kV line, the stated minimum, with 500 kV better [Saunders Real Estate -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (j0rQ27ZfIcU @ 00:11:32]. The utility megawatt letter is requested. Zoning is agricultural, so rezoning could take 3 to 6) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (months [LandApp by LandGate - UqoyFfPDAmA @ 00:02:04]. Adjacent solar alone is not counted as power.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: reuse_demand_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: text) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Screen land, roofs and liens for the value that sits below the surface, then build legal lead acquisition around speed to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (lead, verified case inventory, honest cost benchmarks and retainers that only close with qualified clients.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Price power before acreage: record voltage, megawatt letters, zoning and re-use demand before pitching any parcel as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (data-center land to an end user.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (On every flat-roof hail claim, clean the surface, mark test squares, rule out look-alikes and bring the manufacturer rep) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (out before any core is taken.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Run a UCC search on yourself and on the seller, and read every security agreement for all-assets language, before an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (acquisition or financing moves forward.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Set intake speed rules and secondary QC so no mass tort case counts as inventory until it clears background, database) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (and facility treatment checks.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Judge every legal campaign against stated cost benchmarks, and sign retainers only with clients who meet at least 5 of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (the 6 qualification criteria.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: powered_land_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: For each parcel you plan to pitch as data-center land, record the nearest transmission line voltage, any utility) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (megawatt letter, zoning status and expected rezoning time, and whether you can show a realistic and deliverable path to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (energization.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Parcel 7 sits beside a 230 kV line, the stated minimum, with 500 kV better [Saunders Real Estate -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (j0rQ27ZfIcU @ 00:11:32]. The utility megawatt letter is requested. Zoning is agricultural, so rezoning could take 3 to 6) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (months [LandApp by LandGate - UqoyFfPDAmA @ 00:02:04]. Adjacent solar alone is not counted as power.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: reuse_demand_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Name the market where the site or building sits and state the evidence of data-center re-use demand there.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Note the obsolescence risk if the facility cannot be repurposed and the qualification odds you are assuming for this) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (parcel.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 83) Tj ET
 endstream
 endobj
@@ -773,49 +762,49 @@ endobj
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Name the market where the site or building sits and state the evidence of data-center re-use demand there.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Note the obsolescence risk if the facility cannot be repurposed and the qualification odds you are assuming for this) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (parcel.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Richmond, Virginia shows re-use demand; the remote alternate site does not, so it is dropped [Industrial Real) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Estate Show - jak1MCZd_UQ @ 00:11:46]. Assume only about 1% of candidate land is conducive [Industrial Real) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Estate Show - jak1MCZd_UQ @ 00:24:12], and remember a data center costs four times as much to build and is not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (meant to be repurposed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: land_price_negotiation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Write your landowner negotiation position: the farmland value per acre, the data-center value per acre you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (anchor to, why you will refuse the first offer, and how land's share of total development cost supports a higher ask.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Farmland trades at a couple thousand dollars per acre, while qualifying data-center land can command about) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ($1M per acre [Industrial Real Estate Show - jak1MCZd_UQ @ 00:23:06]. Land is 6% of the overall development deal,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (so moving from $100k to $150k per acre barely registers; the first offer is declined [Saunders Real Estate -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (j0rQ27ZfIcU @ 00:36:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: hail_inspection_kit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: List the inspection kit and sequence for a flat-roof hail claim: surface cleaning, magnification, test squares,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (coring or cutting the membrane, and who must be on the roof before any core is taken or patched for the carrier.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Clean aging PVC with Windex or solvent so the carrier cannot call it deterioration [Jansen/Adjusters) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (International - oAK4wMoYcMA @ 00:18:52]. Carry a $9.99 magnifying glass to read divot color. Mark 10x10 test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (squares. Bring the manufacturer rep before coring, and use a licensed roofer for a warrantied patch [Jansen/Adjusters) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (International - oAK4wMoYcMA @ 00:08:16].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: hail_evidence_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Record the evidence for each test square: hit count, divot color under magnification, facing color on the ISO,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (cracked ISO or split backing found when cored, and any marks ruled out as bird droppings or other look-alikes before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (being logged as hail.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Square B: about 20 circled hits, the count that got one flat roof bought [Jansen/Adjusters International -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (oAK4wMoYcMA @ 00:27:18]. Divots read black like tar, so newer; ISO facing is not yellow or orange) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm ([Jansen/Adjusters International - oAK4wMoYcMA @ 00:13:18]. Core shows cracked ISO. Two TPO marks were bird) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (droppings and excluded [Digital Roofing Innovations - GciwM0T3IPE @ 00:04:58].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: ucc_lien_search) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Before any acquisition or financing, document the UCC search you ran on yourself and on the seller, every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (security agreement reviewed for all-assets language, and how existing liens could block the financing you are planning) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (to close.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: UCC search run on our entity and the seller before the LOI [BizNick - 22cx7DJjhTY @ 00:22:54]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (seller's equipment lender holds a filing backed by a signed security agreement with all-assets language, so the lien is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (public notice that blocks new financing until released. Remember a UCC-1 financing statement does not create a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (security interest [BizNick - 22cx7DJjhTY @ 00:16:09].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: speed_to_lead_intake) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Richmond, Virginia shows re-use demand; the remote alternate site does not, so it is dropped [Industrial Real) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Estate Show - jak1MCZd_UQ @ 00:11:46]. Assume only about 1% of candidate land is conducive [Industrial Real) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Estate Show - jak1MCZd_UQ @ 00:24:12], and remember a data center costs four times as much to build and is not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (meant to be repurposed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: land_price_negotiation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Write your landowner negotiation position: the farmland value per acre, the data-center value per acre you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (anchor to, why you will refuse the first offer, and how land's share of total development cost supports a higher ask.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Farmland trades at a couple thousand dollars per acre, while qualifying data-center land can command about) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ($1M per acre [Industrial Real Estate Show - jak1MCZd_UQ @ 00:23:06]. Land is 6% of the overall development deal,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (so moving from $100k to $150k per acre barely registers; the first offer is declined [Saunders Real Estate -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (j0rQ27ZfIcU @ 00:36:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: hail_inspection_kit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: List the inspection kit and sequence for a flat-roof hail claim: surface cleaning, magnification, test squares,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (coring or cutting the membrane, and who must be on the roof before any core is taken or patched for the carrier.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Clean aging PVC with Windex or solvent so the carrier cannot call it deterioration [Jansen/Adjusters) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (International - oAK4wMoYcMA @ 00:18:52]. Carry a $9.99 magnifying glass to read divot color. Mark 10x10 test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (squares. Bring the manufacturer rep before coring, and use a licensed roofer for a warrantied patch [Jansen/Adjusters) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (International - oAK4wMoYcMA @ 00:08:16].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: hail_evidence_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Record the evidence for each test square: hit count, divot color under magnification, facing color on the ISO,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (cracked ISO or split backing found when cored, and any marks ruled out as bird droppings or other look-alikes before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (being logged as hail.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Square B: about 20 circled hits, the count that got one flat roof bought [Jansen/Adjusters International -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (oAK4wMoYcMA @ 00:27:18]. Divots read black like tar, so newer; ISO facing is not yellow or orange) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm ([Jansen/Adjusters International - oAK4wMoYcMA @ 00:13:18]. Core shows cracked ISO. Two TPO marks were bird) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (droppings and excluded [Digital Roofing Innovations - GciwM0T3IPE @ 00:04:58].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: ucc_lien_search) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Before any acquisition or financing, document the UCC search you ran on yourself and on the seller, every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (security agreement reviewed for all-assets language, and how existing liens could block the financing you are planning) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (to close.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: UCC search run on our entity and the seller before the LOI [BizNick - 22cx7DJjhTY @ 00:22:54]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (seller's equipment lender holds a filing backed by a signed security agreement with all-assets language, so the lien is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (public notice that blocks new financing until released. Remember a UCC-1 financing statement does not create a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (security interest [BizNick - 22cx7DJjhTY @ 00:16:09].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: speed_to_lead_intake) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Set your legal intake speed and coverage rules: the maximum seconds or minutes to call a new lead, who) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (answers overflow, how missed and abandoned calls are tagged daily, and how intake staff are coached to sell rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (than receive.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 83) Tj ET
 endstream
 endobj
@@ -823,49 +812,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4914 >>
+<< /Length 4540 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Set your legal intake speed and coverage rules: the maximum seconds or minutes to call a new lead, who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (answers overflow, how missed and abandoned calls are tagged daily, and how intake staff are coached to sell rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (than receive.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Web leads get a call within 60 seconds, five minutes maximum [Loudr Media - TJJfmZiIGW4 @ 00:01:34].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (LSA calls ring through AI pickup inside 30 seconds, with overflow to a backup call service and every missed call) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (tagged on a daily disposition sheet [Local Service Ads - abdd1rgCZ90 @ 00:03:00]. Intake staff are treated like) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (salesmen, not receptionists.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: mass_tort_qc) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Define the secondary QC every signed mass tort case must clear before it counts as inventory: background) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (check, internal database search for dual representation and known frauds, facility call confirming treatment, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (viability score with reason required on each file.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: No case is inventory until background check, dual-representation and known-fraud search, and a facility) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (treatment call clear [IMG - dxqvZPB25eo @ 00:00:37]. Every file carries a viability score and reason so nonviable) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (cases release on ingestion and the source is shut down [IMG - dxqvZPB25eo @ 00:03:43]. Frauds always answer, so a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (quick pickup proves nothing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: legal_cpl_benchmarks) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Write the cost benchmarks you will judge each legal campaign against: blended Meta cost per lead,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (practice-area cost per lead, signed-case conversion, realistic weekly case volume and the per-case floor for hard torts,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (plus lead exclusivity terms.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Blended Meta benchmark is $42 CPL across 4,600+ leads, with personal injury at $64 [SMB Team -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (WZ82yYgND3M @ 00:27:56]. Depo cases are hard to land under $10,000 or above 1 to 3 a week, so a 30-case order at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ($5,000 is refused [IMG - dxqvZPB25eo @ 00:06:32]. Only exclusive live transfers are bought, never shared leads.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: retainer_qualification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Score the prospective retainer client against the six criteria: recurring problem, measurable value, inside your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (moat, outcome owner, capacity to pay and trust earned. Then set the fee as a share of 12-month value, the minimum) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (term and the single recommended option.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Client meets 5 of 6 criteria; trust is still being earned, which is the floor [Ana Leiman - ngCxldTE3UI @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (00:06:36]. Value over 12 months is $400K, so the fee lands at 10 to 20%, shown without hours, with one recommended) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (option [Ana Leiman - ngCxldTE3UI @ 00:05:08]. The term opens at one year; paying upfront earns two months free.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Worksheet 5 is complete when every pitched parcel shows voltage, zoning and re-use evidence, every hail claim has a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (test-square evidence log, UCC searches are on file, and the legal intake plan states speed rules, secondary QC, cost) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (benchmarks and a scored retainer client.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.60 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Web leads get a call within 60 seconds, five minutes maximum [Loudr Media - TJJfmZiIGW4 @ 00:01:34].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (LSA calls ring through AI pickup inside 30 seconds, with overflow to a backup call service and every missed call) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (tagged on a daily disposition sheet [Local Service Ads - abdd1rgCZ90 @ 00:03:00]. Intake staff are treated like) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (salesmen, not receptionists.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: mass_tort_qc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Define the secondary QC every signed mass tort case must clear before it counts as inventory: background) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (check, internal database search for dual representation and known frauds, facility call confirming treatment, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (viability score with reason required on each file.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: No case is inventory until background check, dual-representation and known-fraud search, and a facility) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (treatment call clear [IMG - dxqvZPB25eo @ 00:00:37]. Every file carries a viability score and reason so nonviable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (cases release on ingestion and the source is shut down [IMG - dxqvZPB25eo @ 00:03:43]. Frauds always answer, so a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (quick pickup proves nothing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: legal_cpl_benchmarks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Write the cost benchmarks you will judge each legal campaign against: blended Meta cost per lead,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (practice-area cost per lead, signed-case conversion, realistic weekly case volume and the per-case floor for hard torts,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (plus lead exclusivity terms.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Blended Meta benchmark is $42 CPL across 4,600+ leads, with personal injury at $64 [SMB Team -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (WZ82yYgND3M @ 00:27:56]. Depo cases are hard to land under $10,000 or above 1 to 3 a week, so a 30-case order at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ($5,000 is refused [IMG - dxqvZPB25eo @ 00:06:32]. Only exclusive live transfers are bought, never shared leads.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: retainer_qualification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Score the prospective retainer client against the six criteria: recurring problem, measurable value, inside your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (moat, outcome owner, capacity to pay and trust earned. Then set the fee as a share of 12-month value, the minimum) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (term and the single recommended option.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Client meets 5 of 6 criteria; trust is still being earned, which is the floor [Ana Leiman - ngCxldTE3UI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (00:06:36]. Value over 12 months is $400K, so the fee lands at 10 to 20%, shown without hours, with one recommended) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (option [Ana Leiman - ngCxldTE3UI @ 00:05:08]. The term opens at one year; paying upfront earns two months free.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Worksheet 5 is complete when every pitched parcel shows voltage, zoning and re-use evidence, every hail claim has a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (test-square evidence log, UCC searches are on file, and the legal intake plan states speed rules, secondary QC, cost) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (benchmarks and a scored retainer client.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 129.27 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 83) Tj ET
 endstream
 endobj
@@ -873,6 +859,174 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
+<< /Length 608 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 21 of 83) Tj ET
+endstream
+endobj
+48 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
+endobj
+49 0 obj
+<< /Length 3839 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (06 / Attribution Discipline and Commercial Guardrails) Tj ET
+q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
+BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Commit to one attribution model matched to the real sales cycle, automate the CRM data that feeds it, and package lead) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (generation into risk-shared, recurring deals that stay inside non-circumvention, filing and FINRA trip-wires.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Pick one attribution model, match its influence window to your real sales cycle, and stay consistent rather than hiding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (inside blended CAC numbers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Automate campaign membership and audit lifecycle workflows so no rep touches attribution data and no non-deal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (signup fires as a customer conversion.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Run the weekly pipeline hygiene report and test every AI agent on a small batch before full automation or any proposal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (leaves the building.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Write the hybrid pricing terms, resale split and credit rules into the contract before pitching, and protect every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (introduction with non-circumvention language.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Map each finance-sector campaign against retail communication thresholds, Form D timing, pre-ODD limits and Reg) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (BI rules before a single message goes out.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: attribution_model_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Name the attribution model you will commit to and justify it against your real sales cycle length. State the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (influence window you will set, how it matches that cycle, and what share of revenue a short ad-platform click window) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (would miss.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: With an 84-day average cycle, a 30-day click window captures only 5-15% of revenue [GrowthSpree - AI) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Native B2B Marketing Agency - fdPFLXFJlwo @ 00:00:18]. So the model is even distribution in Salesforce with a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (180-day influence window matched to the cycle. Last touch only fits hyper-fast cycles near nine days [Chris Walker -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (wkcuqfylydw @ 00:01:29].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: utm_campaign_automation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Describe how campaign membership will be captured without any rep touching it: where the campaign ID) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (lives in each UTM, which hidden form field stores it, which automated flow creates the campaign member record, and) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 22 of 83) Tj ET
+endstream
+endobj
+50 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
+endobj
+51 0 obj
+<< /Length 5399 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (who audits it monthly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Every UTM carries the Salesforce campaign ID, captured in a hidden 'SF campaign' form field, and a Flow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (creates the campaign member automatically [SalesLabX - JkmlKUCHcmA @ 00:56:16]. Marketing owns this, because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (campaign membership should be automated, not dependent on anyone adding members manually [SalesLabX -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (JkmlKUCHcmA @ 00:18:25]. Marketing ops audits mismatches monthly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: lifecycle_workflow_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: List every HubSpot workflow that can set lifecycle stage to Customer and confirm each requires a real closed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (deal. Note which non-deal signups were firing false customer conversions into branded or retargeting campaigns and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (how you stopped them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Workflow 'Product signup to Customer' auto-moved an IT signup to Customer, firing false conversions in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (branded and retargeting campaigns [Cole Furrh | B2B SaaS PPC Pro - WOpqbZNyqNE @ 00:03:29]. It now requires a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (closed deal; Opportunity remains the first stage with a value attached to the lead [Cole Furrh | B2B SaaS PPC Pro -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (WOpqbZNyqNE @ 00:02:40]. Two workflows passed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: multi_touch_scope) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Scope your multi-touch model: the number of baseline channels, the workflows and fields required, how data) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (accrues forward and gets backfilled, and how you will prove that revenue rolls up to exactly 100 percent for the board.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: HubSpot Pro build with 12 baseline channels, 7 workflows and 80-some fields, accruing forward with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (manual backfill of the last two quarters [Value-First - NZUqq5BtQuU @ 00:14:17]. The board gets non-squishy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (numbers that total 100 percent [Value-First - NZUqq5BtQuU @ 00:10:58]. If 90 percent shows organic during event) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (spend, the missing channel is found first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: pipeline_hygiene_report) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Design the weekly pipeline hygiene report: which opportunities it flags, how they are grouped, which deal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (sizes trigger a challenge, and the closed-won share of pipeline you will treat as healthy versus a sign opportunities open) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (too late.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Monday exception report lists opportunities with no contact roles, grouped by rep, and any $60k-$100k deal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (carrying a single contact gets challenged [SalesLabX - JkmlKUCHcmA @ 00:28:18]. Healthy closed-won share of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (pipeline sits near 30%; at 51% or 70-80%, opportunities are being opened too late [SalesLabX - JkmlKUCHcmA @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (00:21:55]. Reps fix flags by Wednesday.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: ai_outreach_guardrails) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Set the guardrails for AI-drafted outreach and proposals: email length, the test batch size before full) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (automation, the facts every proposal must check against a quoted source line, and the promises the agent is never) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (allowed to make.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: n8n agent emails stay at 4-7 sentences and run on 8 test leads before full automation [AI Automation Official) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (- bQPaiBg-cWs @ 00:01:20]. No agent-drafted proposal ships until site counts, entities and dates match a quoted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (source line, and the agent never promises discounts or dates [Ambilio - oWWC4Sj-SjA @ 00:06:57]. A human) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (reviewer signs off each proposal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: hybrid_pricing_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Write the hybrid lead-gen deal you will offer: base retainer versus full retainer, who funds ad spend, who owns) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 23 of 83) Tj ET
+endstream
+endobj
+52 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
+endobj
+53 0 obj
+<< /Length 4899 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (the ad account and pixel, the paid-result definition, the resale split on unqualified leads, and credit pricing and expiry.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Retainer drops from $5K to $2K a month; the client funds ad spend and pays more only per delivered) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (appointment [Rafael Hernandez ?? - XPcFTfp7i8E @ 00:05:05]. The contract names ad and pixel ownership, defines a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (paid appointment, sets the fifty-fifty resale split and prices credits with a 90-day expiry [Rafael Hernandez ?? -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (XPcFTfp7i8E @ 00:05:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: performance_vs_flat) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Decide whether this client gets performance pay, a flat fee or a hybrid. Explain how the retainer level changes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (with performance pay and which retention rate you need across your book before the business earns a real exit multiple.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Hybrid. Performance deals usually come coupled with an abnormally lower retainer, so clients that barely) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (produce get dropped rather than carried [Daniel Fazio Highlights - bQCztTB4VbQ @ 00:04:19]. Recurring) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ($200-a-month maintenance plans replace one-off builds, and the target is 80 percent plus yearly retention for a six-plus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (multiple [Alex Hormozi - O1As2zxy0es @ 00:10:50].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: introduction_protection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Describe how you will protect capital introductions and allocations: the non-circumvention clause covering) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (each introduction, the in-person meeting rule before a large allocation is accepted, and how trust and risk understanding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (are built before money moves.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Every introduction is locked with a signed non-circumvention clause before names are shared. No large) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (allocation is accepted until the investor meets the manager in person; a 10 million dollar check that skipped the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (handshake redeemed after one bad month inside seven months [Centimillionaire Strategies - N8Z0FPf2yLw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:08:33]. Capital moves because trust is built [Centimillionaire Strategies - N8Z0FPf2yLw @ 00:02:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: regulatory_tripwires) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: List the regulatory trip-wires on your finance-sector campaigns: the retail communication threshold that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (triggers principal pre-approval, the Form D and blue sky filing deadline and date of first sale, pre-ODD content limits,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (and Reg BI rules on contests and quotas.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Any piece reaching more than 25 retail investors in 30 calendar days goes to principal pre-approval) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([Financial Regulation Courses - CmOezPFI5ew @ 00:00:28]. Form D plus blue skies file within 15 days of close, with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (first sale dated to countersigned subscriptions [All Things SPVs - F1OsgcF_bhg @ 00:09:49]. Pre-ODD emails carry) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (no performance figures or security names. Sales contests are banned.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Worksheet 6 is complete when one attribution model and influence window are committed in writing, campaign) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (membership and lifecycle workflows are automated and audited, AI guardrails are tested on a small batch, and every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (commercial deal and finance-sector campaign clears its pricing, protection and regulatory trip-wires.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 24 of 83) Tj ET
+endstream
+endobj
+54 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
+endobj
+55 0 obj
 << /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
@@ -887,178 +1041,6 @@ q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
 0.6 w 62.00 564.35 m 550.00 564.35 l S
 BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
 BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 21 of 83) Tj ET
-endstream
-endobj
-48 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
-endobj
-49 0 obj
-<< /Length 3560 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (06 / Attribution Discipline and Commercial Guardrails) Tj ET
-q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
-BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Commit to one attribution model matched to the real sales cycle, automate the CRM data that feeds it, and package lead) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (generation into risk-shared, recurring deals that stay inside non-circumvention, filing and FINRA trip-wires.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Pick one attribution model, match its influence window to your real sales cycle, and stay consistent rather than hiding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (inside blended CAC numbers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Automate campaign membership and audit lifecycle workflows so no rep touches attribution data and no non-deal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (signup fires as a customer conversion.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Run the weekly pipeline hygiene report and test every AI agent on a small batch before full automation or any proposal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (leaves the building.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Write the hybrid pricing terms, resale split and credit rules into the contract before pitching, and protect every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (introduction with non-circumvention language.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Map each finance-sector campaign against retail communication thresholds, Form D timing, pre-ODD limits and Reg) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (BI rules before a single message goes out.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: attribution_model_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Name the attribution model you will commit to and justify it against your real sales cycle length. State the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (influence window you will set, how it matches that cycle, and what share of revenue a short ad-platform click window) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (would miss.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: With an 84-day average cycle, a 30-day click window captures only 5-15% of revenue [GrowthSpree - AI) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Native B2B Marketing Agency - fdPFLXFJlwo @ 00:00:18]. So the model is even distribution in Salesforce with a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (180-day influence window matched to the cycle. Last touch only fits hyper-fast cycles near nine days [Chris Walker -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (wkcuqfylydw @ 00:01:29].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: utm_campaign_automation) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 22 of 83) Tj ET
-endstream
-endobj
-50 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
-endobj
-51 0 obj
-<< /Length 5476 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Describe how campaign membership will be captured without any rep touching it: where the campaign ID) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (lives in each UTM, which hidden form field stores it, which automated flow creates the campaign member record, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (who audits it monthly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Every UTM carries the Salesforce campaign ID, captured in a hidden 'SF campaign' form field, and a Flow) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (creates the campaign member automatically [SalesLabX - JkmlKUCHcmA @ 00:56:16]. Marketing owns this, because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (campaign membership should be automated, not dependent on anyone adding members manually [SalesLabX -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (JkmlKUCHcmA @ 00:18:25]. Marketing ops audits mismatches monthly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: lifecycle_workflow_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: List every HubSpot workflow that can set lifecycle stage to Customer and confirm each requires a real closed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (deal. Note which non-deal signups were firing false customer conversions into branded or retargeting campaigns and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (how you stopped them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Workflow 'Product signup to Customer' auto-moved an IT signup to Customer, firing false conversions in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (branded and retargeting campaigns [Cole Furrh | B2B SaaS PPC Pro - WOpqbZNyqNE @ 00:03:29]. It now requires a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (closed deal; Opportunity remains the first stage with a value attached to the lead [Cole Furrh | B2B SaaS PPC Pro -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (WOpqbZNyqNE @ 00:02:40]. Two workflows passed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: multi_touch_scope) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Scope your multi-touch model: the number of baseline channels, the workflows and fields required, how data) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (accrues forward and gets backfilled, and how you will prove that revenue rolls up to exactly 100 percent for the board.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: HubSpot Pro build with 12 baseline channels, 7 workflows and 80-some fields, accruing forward with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (manual backfill of the last two quarters [Value-First - NZUqq5BtQuU @ 00:14:17]. The board gets non-squishy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (numbers that total 100 percent [Value-First - NZUqq5BtQuU @ 00:10:58]. If 90 percent shows organic during event) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (spend, the missing channel is found first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: pipeline_hygiene_report) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Design the weekly pipeline hygiene report: which opportunities it flags, how they are grouped, which deal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (sizes trigger a challenge, and the closed-won share of pipeline you will treat as healthy versus a sign opportunities open) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (too late.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Monday exception report lists opportunities with no contact roles, grouped by rep, and any $60k-$100k deal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (carrying a single contact gets challenged [SalesLabX - JkmlKUCHcmA @ 00:28:18]. Healthy closed-won share of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (pipeline sits near 30%; at 51% or 70-80%, opportunities are being opened too late [SalesLabX - JkmlKUCHcmA @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (00:21:55]. Reps fix flags by Wednesday.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: ai_outreach_guardrails) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Set the guardrails for AI-drafted outreach and proposals: email length, the test batch size before full) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (automation, the facts every proposal must check against a quoted source line, and the promises the agent is never) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (allowed to make.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: n8n agent emails stay at 4-7 sentences and run on 8 test leads before full automation [AI Automation Official) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (- bQPaiBg-cWs @ 00:01:20]. No agent-drafted proposal ships until site counts, entities and dates match a quoted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (source line, and the agent never promises discounts or dates [Ambilio - oWWC4Sj-SjA @ 00:06:57]. A human) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (reviewer signs off each proposal.) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 23 of 83) Tj ET
-endstream
-endobj
-52 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
-endobj
-53 0 obj
-<< /Length 5189 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: hybrid_pricing_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Write the hybrid lead-gen deal you will offer: base retainer versus full retainer, who funds ad spend, who owns) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (the ad account and pixel, the paid-result definition, the resale split on unqualified leads, and credit pricing and expiry.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Retainer drops from $5K to $2K a month; the client funds ad spend and pays more only per delivered) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (appointment [Rafael Hernandez ?? - XPcFTfp7i8E @ 00:05:05]. The contract names ad and pixel ownership, defines a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (paid appointment, sets the fifty-fifty resale split and prices credits with a 90-day expiry [Rafael Hernandez ?? -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (XPcFTfp7i8E @ 00:05:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: performance_vs_flat) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Decide whether this client gets performance pay, a flat fee or a hybrid. Explain how the retainer level changes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (with performance pay and which retention rate you need across your book before the business earns a real exit multiple.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Hybrid. Performance deals usually come coupled with an abnormally lower retainer, so clients that barely) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (produce get dropped rather than carried [Daniel Fazio Highlights - bQCztTB4VbQ @ 00:04:19]. Recurring) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ($200-a-month maintenance plans replace one-off builds, and the target is 80 percent plus yearly retention for a six-plus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (multiple [Alex Hormozi - O1As2zxy0es @ 00:10:50].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: introduction_protection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Describe how you will protect capital introductions and allocations: the non-circumvention clause covering) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (each introduction, the in-person meeting rule before a large allocation is accepted, and how trust and risk understanding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (are built before money moves.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Every introduction is locked with a signed non-circumvention clause before names are shared. No large) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (allocation is accepted until the investor meets the manager in person; a 10 million dollar check that skipped the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (handshake redeemed after one bad month inside seven months [Centimillionaire Strategies - N8Z0FPf2yLw @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:08:33]. Capital moves because trust is built [Centimillionaire Strategies - N8Z0FPf2yLw @ 00:02:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: regulatory_tripwires) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: List the regulatory trip-wires on your finance-sector campaigns: the retail communication threshold that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (triggers principal pre-approval, the Form D and blue sky filing deadline and date of first sale, pre-ODD content limits,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (and Reg BI rules on contests and quotas.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Any piece reaching more than 25 retail investors in 30 calendar days goes to principal pre-approval) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm ([Financial Regulation Courses - CmOezPFI5ew @ 00:00:28]. Form D plus blue skies file within 15 days of close, with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (first sale dated to countersigned subscriptions [All Things SPVs - F1OsgcF_bhg @ 00:09:49]. Pre-ODD emails carry) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (no performance figures or security names. Sales contests are banned.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (Worksheet 6 is complete when one attribution model and influence window are committed in writing, campaign) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (membership and lifecycle workflows are automated and audited, AI guardrails are tested on a small batch, and every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (commercial deal and finance-sector campaign clears its pricing, protection and regulatory trip-wires.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.02 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 75.37 Tm ([ ] Review assumptions) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 24 of 83) Tj ET
-endstream
-endobj
-54 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
-endobj
-55 0 obj
-<< /Length 742 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 83) Tj ET
 endstream
 endobj
@@ -6020,594 +6002,594 @@ xref
 0000001187 00000 n 
 0000001981 00000 n 
 0000002127 00000 n 
-0000005626 00000 n 
-0000005774 00000 n 
-0000011447 00000 n 
-0000011595 00000 n 
-0000016082 00000 n 
-0000016230 00000 n 
-0000016889 00000 n 
-0000017037 00000 n 
-0000020674 00000 n 
-0000020822 00000 n 
-0000026379 00000 n 
-0000026527 00000 n 
-0000031061 00000 n 
-0000031209 00000 n 
-0000031932 00000 n 
-0000032080 00000 n 
-0000035668 00000 n 
-0000035816 00000 n 
-0000041404 00000 n 
-0000041552 00000 n 
-0000046062 00000 n 
-0000046210 00000 n 
-0000046934 00000 n 
-0000047082 00000 n 
-0000050683 00000 n 
-0000050831 00000 n 
-0000056294 00000 n 
-0000056442 00000 n 
-0000061422 00000 n 
-0000061570 00000 n 
-0000062364 00000 n 
-0000062512 00000 n 
-0000066112 00000 n 
-0000066260 00000 n 
-0000071796 00000 n 
-0000071944 00000 n 
-0000076911 00000 n 
-0000077059 00000 n 
-0000077783 00000 n 
-0000077931 00000 n 
-0000081544 00000 n 
-0000081692 00000 n 
-0000087221 00000 n 
-0000087369 00000 n 
-0000092611 00000 n 
-0000092759 00000 n 
-0000093553 00000 n 
-0000093729 00000 n 
-0000093906 00000 n 
-0000094082 00000 n 
-0000094259 00000 n 
-0000094436 00000 n 
-0000094614 00000 n 
-0000094814 00000 n 
-0000099527 00000 n 
-0000099704 00000 n 
-0000099882 00000 n 
-0000100058 00000 n 
-0000100235 00000 n 
-0000100410 00000 n 
-0000100586 00000 n 
-0000100762 00000 n 
-0000100939 00000 n 
-0000101153 00000 n 
-0000106265 00000 n 
-0000106442 00000 n 
-0000106620 00000 n 
-0000106796 00000 n 
-0000106973 00000 n 
-0000107149 00000 n 
-0000107326 00000 n 
-0000107502 00000 n 
-0000107679 00000 n 
-0000107893 00000 n 
-0000113166 00000 n 
-0000113342 00000 n 
-0000113519 00000 n 
-0000113695 00000 n 
-0000113872 00000 n 
-0000114047 00000 n 
-0000114223 00000 n 
-0000114397 00000 n 
-0000114572 00000 n 
-0000114786 00000 n 
-0000119921 00000 n 
-0000120096 00000 n 
-0000120272 00000 n 
-0000120449 00000 n 
-0000120627 00000 n 
-0000120803 00000 n 
-0000120980 00000 n 
-0000121182 00000 n 
-0000126364 00000 n 
-0000126541 00000 n 
-0000126719 00000 n 
-0000126895 00000 n 
-0000127072 00000 n 
-0000127249 00000 n 
-0000127427 00000 n 
-0000127604 00000 n 
-0000127782 00000 n 
-0000128006 00000 n 
-0000133258 00000 n 
-0000133436 00000 n 
-0000133615 00000 n 
-0000133793 00000 n 
-0000133972 00000 n 
-0000134149 00000 n 
-0000134327 00000 n 
-0000134501 00000 n 
-0000134717 00000 n 
-0000140012 00000 n 
-0000140189 00000 n 
-0000140365 00000 n 
-0000140542 00000 n 
-0000140719 00000 n 
-0000140897 00000 n 
-0000141075 00000 n 
-0000141254 00000 n 
-0000141470 00000 n 
-0000146534 00000 n 
-0000146711 00000 n 
-0000146889 00000 n 
-0000147066 00000 n 
-0000147244 00000 n 
-0000147421 00000 n 
-0000147599 00000 n 
-0000147775 00000 n 
-0000147952 00000 n 
-0000148176 00000 n 
-0000153226 00000 n 
-0000153403 00000 n 
-0000153581 00000 n 
-0000153756 00000 n 
-0000153932 00000 n 
-0000154109 00000 n 
-0000154287 00000 n 
-0000154465 00000 n 
-0000154643 00000 n 
-0000154867 00000 n 
-0000160083 00000 n 
-0000160261 00000 n 
-0000160440 00000 n 
-0000160618 00000 n 
-0000160797 00000 n 
-0000160974 00000 n 
-0000161152 00000 n 
-0000161327 00000 n 
-0000161543 00000 n 
-0000166435 00000 n 
-0000166613 00000 n 
-0000166791 00000 n 
-0000166970 00000 n 
-0000167147 00000 n 
-0000167325 00000 n 
-0000167503 00000 n 
-0000167682 00000 n 
-0000167898 00000 n 
-0000173129 00000 n 
-0000173307 00000 n 
-0000173486 00000 n 
-0000173664 00000 n 
-0000173843 00000 n 
-0000174021 00000 n 
-0000174200 00000 n 
-0000174377 00000 n 
-0000174555 00000 n 
-0000174779 00000 n 
-0000179660 00000 n 
-0000179838 00000 n 
-0000180017 00000 n 
-0000180194 00000 n 
-0000180372 00000 n 
-0000180548 00000 n 
-0000180725 00000 n 
-0000180902 00000 n 
-0000181079 00000 n 
-0000181303 00000 n 
-0000186617 00000 n 
-0000186795 00000 n 
-0000186974 00000 n 
-0000187151 00000 n 
-0000187329 00000 n 
-0000187506 00000 n 
-0000187684 00000 n 
-0000187892 00000 n 
-0000192839 00000 n 
-0000193017 00000 n 
-0000193196 00000 n 
-0000193374 00000 n 
-0000193553 00000 n 
-0000193730 00000 n 
-0000193908 00000 n 
-0000194085 00000 n 
-0000194263 00000 n 
-0000194487 00000 n 
-0000199801 00000 n 
-0000199979 00000 n 
-0000200158 00000 n 
-0000200335 00000 n 
-0000200513 00000 n 
-0000200690 00000 n 
-0000200868 00000 n 
-0000201046 00000 n 
-0000201225 00000 n 
-0000201449 00000 n 
-0000206363 00000 n 
-0000206541 00000 n 
-0000206720 00000 n 
-0000206896 00000 n 
-0000207073 00000 n 
-0000207250 00000 n 
-0000207428 00000 n 
-0000207604 00000 n 
-0000207780 00000 n 
-0000208004 00000 n 
-0000213144 00000 n 
-0000213320 00000 n 
-0000213497 00000 n 
-0000213674 00000 n 
-0000213852 00000 n 
-0000214029 00000 n 
-0000214207 00000 n 
-0000214382 00000 n 
-0000214598 00000 n 
-0000219558 00000 n 
-0000219736 00000 n 
-0000219912 00000 n 
-0000220089 00000 n 
-0000220265 00000 n 
-0000220442 00000 n 
-0000220619 00000 n 
-0000220797 00000 n 
-0000221013 00000 n 
-0000226202 00000 n 
-0000226379 00000 n 
-0000226557 00000 n 
-0000226735 00000 n 
-0000226914 00000 n 
-0000227091 00000 n 
-0000227269 00000 n 
-0000227446 00000 n 
-0000227623 00000 n 
-0000227847 00000 n 
-0000232975 00000 n 
-0000233152 00000 n 
-0000233330 00000 n 
-0000233507 00000 n 
-0000233685 00000 n 
-0000233863 00000 n 
-0000234042 00000 n 
-0000234250 00000 n 
-0000239185 00000 n 
-0000239361 00000 n 
-0000239538 00000 n 
-0000239716 00000 n 
-0000239895 00000 n 
-0000240073 00000 n 
-0000240252 00000 n 
-0000240430 00000 n 
-0000240609 00000 n 
-0000240833 00000 n 
-0000246099 00000 n 
-0000246276 00000 n 
-0000246454 00000 n 
-0000246631 00000 n 
-0000246809 00000 n 
-0000246986 00000 n 
-0000247164 00000 n 
-0000247340 00000 n 
-0000247517 00000 n 
-0000247741 00000 n 
-0000252604 00000 n 
-0000252780 00000 n 
-0000252957 00000 n 
-0000253134 00000 n 
-0000253312 00000 n 
-0000253489 00000 n 
-0000253667 00000 n 
-0000253842 00000 n 
-0000254058 00000 n 
-0000259348 00000 n 
-0000259526 00000 n 
-0000259702 00000 n 
-0000259879 00000 n 
-0000260056 00000 n 
-0000260234 00000 n 
-0000260411 00000 n 
-0000260589 00000 n 
-0000260805 00000 n 
-0000265969 00000 n 
-0000266146 00000 n 
-0000266324 00000 n 
-0000266501 00000 n 
-0000266679 00000 n 
-0000266857 00000 n 
-0000267036 00000 n 
-0000267213 00000 n 
-0000267391 00000 n 
-0000267615 00000 n 
-0000272828 00000 n 
-0000273005 00000 n 
-0000273183 00000 n 
-0000273358 00000 n 
-0000273534 00000 n 
-0000273711 00000 n 
-0000273889 00000 n 
-0000274067 00000 n 
-0000274245 00000 n 
-0000274469 00000 n 
-0000279739 00000 n 
-0000279916 00000 n 
-0000280094 00000 n 
-0000280270 00000 n 
-0000280447 00000 n 
-0000280625 00000 n 
-0000280804 00000 n 
-0000281012 00000 n 
-0000285899 00000 n 
-0000286077 00000 n 
-0000286256 00000 n 
-0000286432 00000 n 
-0000286609 00000 n 
-0000286786 00000 n 
-0000286964 00000 n 
-0000287141 00000 n 
-0000287319 00000 n 
-0000287543 00000 n 
-0000292739 00000 n 
-0000292917 00000 n 
-0000293096 00000 n 
-0000293273 00000 n 
-0000293451 00000 n 
-0000293628 00000 n 
-0000293806 00000 n 
-0000293983 00000 n 
-0000294161 00000 n 
-0000294385 00000 n 
-0000299490 00000 n 
-0000299667 00000 n 
-0000299845 00000 n 
-0000300022 00000 n 
-0000300200 00000 n 
-0000300377 00000 n 
-0000300555 00000 n 
-0000300763 00000 n 
-0000306087 00000 n 
-0000306265 00000 n 
-0000306444 00000 n 
-0000306622 00000 n 
-0000306801 00000 n 
-0000306978 00000 n 
-0000307156 00000 n 
-0000307333 00000 n 
-0000307511 00000 n 
-0000307735 00000 n 
-0000312878 00000 n 
-0000313055 00000 n 
-0000313233 00000 n 
-0000313410 00000 n 
-0000313588 00000 n 
-0000313764 00000 n 
-0000313941 00000 n 
-0000314116 00000 n 
-0000314292 00000 n 
-0000314516 00000 n 
-0000319813 00000 n 
-0000319990 00000 n 
-0000320168 00000 n 
-0000320343 00000 n 
-0000320519 00000 n 
-0000320696 00000 n 
-0000320874 00000 n 
-0000321082 00000 n 
-0000326408 00000 n 
-0000326585 00000 n 
-0000326763 00000 n 
-0000326940 00000 n 
-0000327118 00000 n 
-0000327294 00000 n 
-0000327471 00000 n 
-0000327648 00000 n 
-0000327825 00000 n 
-0000328049 00000 n 
-0000333357 00000 n 
-0000333533 00000 n 
-0000333710 00000 n 
-0000333887 00000 n 
-0000334065 00000 n 
-0000334242 00000 n 
-0000334420 00000 n 
-0000334628 00000 n 
-0000340085 00000 n 
-0000340262 00000 n 
-0000340440 00000 n 
-0000340618 00000 n 
-0000340797 00000 n 
-0000340974 00000 n 
-0000341152 00000 n 
-0000341328 00000 n 
-0000341505 00000 n 
-0000341729 00000 n 
-0000347136 00000 n 
-0000347313 00000 n 
-0000347491 00000 n 
-0000347668 00000 n 
-0000347846 00000 n 
-0000348023 00000 n 
-0000348201 00000 n 
-0000348378 00000 n 
-0000348555 00000 n 
-0000348779 00000 n 
-0000354009 00000 n 
-0000354186 00000 n 
-0000354364 00000 n 
-0000354541 00000 n 
-0000354719 00000 n 
-0000354897 00000 n 
-0000355076 00000 n 
-0000355284 00000 n 
-0000360292 00000 n 
-0000360469 00000 n 
-0000360647 00000 n 
-0000360824 00000 n 
-0000361002 00000 n 
-0000361179 00000 n 
-0000361357 00000 n 
-0000361534 00000 n 
-0000361712 00000 n 
-0000361936 00000 n 
-0000367081 00000 n 
-0000367258 00000 n 
-0000367436 00000 n 
-0000367612 00000 n 
-0000367789 00000 n 
-0000367966 00000 n 
-0000368144 00000 n 
-0000368320 00000 n 
-0000368497 00000 n 
-0000368721 00000 n 
-0000373774 00000 n 
-0000373950 00000 n 
-0000374127 00000 n 
-0000374305 00000 n 
-0000374484 00000 n 
-0000374661 00000 n 
-0000374839 00000 n 
-0000375015 00000 n 
-0000375191 00000 n 
-0000375415 00000 n 
-0000380797 00000 n 
-0000380974 00000 n 
-0000381152 00000 n 
-0000381328 00000 n 
-0000381505 00000 n 
-0000381681 00000 n 
-0000381858 00000 n 
-0000382066 00000 n 
-0000387158 00000 n 
-0000387335 00000 n 
-0000387513 00000 n 
-0000387690 00000 n 
-0000387868 00000 n 
-0000388044 00000 n 
-0000388221 00000 n 
-0000388398 00000 n 
-0000388576 00000 n 
-0000388800 00000 n 
-0000393749 00000 n 
-0000393926 00000 n 
-0000394104 00000 n 
-0000394281 00000 n 
-0000394459 00000 n 
-0000394635 00000 n 
-0000394812 00000 n 
-0000394989 00000 n 
-0000395167 00000 n 
-0000395391 00000 n 
-0000400467 00000 n 
-0000400644 00000 n 
-0000400822 00000 n 
-0000400999 00000 n 
-0000401177 00000 n 
-0000401354 00000 n 
-0000401532 00000 n 
-0000401710 00000 n 
-0000401888 00000 n 
-0000402112 00000 n 
-0000407127 00000 n 
-0000407304 00000 n 
-0000407482 00000 n 
-0000407660 00000 n 
-0000407839 00000 n 
-0000408016 00000 n 
-0000408194 00000 n 
-0000408402 00000 n 
-0000413367 00000 n 
-0000413543 00000 n 
-0000413720 00000 n 
-0000413898 00000 n 
-0000414077 00000 n 
-0000414254 00000 n 
-0000414432 00000 n 
-0000414608 00000 n 
-0000414785 00000 n 
-0000415009 00000 n 
-0000420121 00000 n 
-0000420297 00000 n 
-0000420474 00000 n 
-0000420651 00000 n 
-0000420829 00000 n 
-0000421006 00000 n 
-0000421184 00000 n 
-0000421359 00000 n 
-0000421575 00000 n 
-0000426631 00000 n 
-0000426809 00000 n 
-0000426987 00000 n 
-0000427166 00000 n 
-0000427343 00000 n 
-0000427521 00000 n 
-0000427698 00000 n 
-0000427876 00000 n 
-0000428092 00000 n 
-0000433211 00000 n 
-0000433388 00000 n 
-0000433566 00000 n 
-0000433744 00000 n 
-0000433923 00000 n 
-0000434100 00000 n 
-0000434278 00000 n 
-0000434455 00000 n 
-0000434633 00000 n 
-0000434857 00000 n 
-0000439889 00000 n 
-0000440065 00000 n 
-0000440242 00000 n 
-0000440419 00000 n 
-0000440597 00000 n 
-0000440774 00000 n 
-0000440952 00000 n 
-0000441126 00000 n 
-0000441301 00000 n 
-0000441525 00000 n 
-0000446538 00000 n 
-0000446715 00000 n 
-0000446893 00000 n 
-0000447070 00000 n 
-0000447248 00000 n 
-0000447425 00000 n 
-0000447603 00000 n 
-0000447811 00000 n 
-0000453302 00000 n 
-0000453478 00000 n 
-0000453655 00000 n 
-0000453832 00000 n 
-0000454010 00000 n 
-0000454187 00000 n 
-0000454365 00000 n 
-0000454541 00000 n 
-0000454717 00000 n 
-0000454941 00000 n 
-0000460403 00000 n 
-0000460580 00000 n 
-0000460758 00000 n 
-0000460934 00000 n 
-0000461111 00000 n 
-0000461288 00000 n 
-0000461466 00000 n 
-0000461674 00000 n 
-0000467195 00000 n 
-0000467372 00000 n 
-0000467550 00000 n 
-0000467727 00000 n 
-0000467905 00000 n 
-0000468082 00000 n 
-0000468260 00000 n 
-0000468436 00000 n 
-0000468613 00000 n 
-0000468837 00000 n 
-0000473903 00000 n 
-0000474080 00000 n 
-0000474258 00000 n 
-0000474435 00000 n 
-0000474613 00000 n 
-0000474805 00000 n 
+0000005997 00000 n 
+0000006145 00000 n 
+0000011725 00000 n 
+0000011873 00000 n 
+0000015923 00000 n 
+0000016071 00000 n 
+0000016730 00000 n 
+0000016878 00000 n 
+0000020899 00000 n 
+0000021047 00000 n 
+0000026503 00000 n 
+0000026651 00000 n 
+0000030807 00000 n 
+0000030955 00000 n 
+0000031614 00000 n 
+0000031762 00000 n 
+0000035791 00000 n 
+0000035939 00000 n 
+0000041455 00000 n 
+0000041603 00000 n 
+0000045649 00000 n 
+0000045797 00000 n 
+0000046457 00000 n 
+0000046605 00000 n 
+0000050407 00000 n 
+0000050555 00000 n 
+0000056130 00000 n 
+0000056278 00000 n 
+0000060921 00000 n 
+0000061069 00000 n 
+0000061729 00000 n 
+0000061877 00000 n 
+0000065757 00000 n 
+0000065905 00000 n 
+0000071441 00000 n 
+0000071589 00000 n 
+0000076182 00000 n 
+0000076330 00000 n 
+0000076990 00000 n 
+0000077138 00000 n 
+0000081030 00000 n 
+0000081178 00000 n 
+0000086630 00000 n 
+0000086778 00000 n 
+0000091730 00000 n 
+0000091878 00000 n 
+0000092602 00000 n 
+0000092778 00000 n 
+0000092955 00000 n 
+0000093131 00000 n 
+0000093308 00000 n 
+0000093485 00000 n 
+0000093663 00000 n 
+0000093863 00000 n 
+0000098576 00000 n 
+0000098753 00000 n 
+0000098931 00000 n 
+0000099107 00000 n 
+0000099284 00000 n 
+0000099459 00000 n 
+0000099635 00000 n 
+0000099811 00000 n 
+0000099988 00000 n 
+0000100202 00000 n 
+0000105314 00000 n 
+0000105491 00000 n 
+0000105669 00000 n 
+0000105845 00000 n 
+0000106022 00000 n 
+0000106198 00000 n 
+0000106375 00000 n 
+0000106551 00000 n 
+0000106728 00000 n 
+0000106942 00000 n 
+0000112215 00000 n 
+0000112391 00000 n 
+0000112568 00000 n 
+0000112744 00000 n 
+0000112921 00000 n 
+0000113096 00000 n 
+0000113272 00000 n 
+0000113446 00000 n 
+0000113621 00000 n 
+0000113835 00000 n 
+0000118970 00000 n 
+0000119145 00000 n 
+0000119321 00000 n 
+0000119498 00000 n 
+0000119676 00000 n 
+0000119852 00000 n 
+0000120029 00000 n 
+0000120231 00000 n 
+0000125413 00000 n 
+0000125590 00000 n 
+0000125768 00000 n 
+0000125944 00000 n 
+0000126121 00000 n 
+0000126298 00000 n 
+0000126476 00000 n 
+0000126653 00000 n 
+0000126831 00000 n 
+0000127055 00000 n 
+0000132307 00000 n 
+0000132485 00000 n 
+0000132664 00000 n 
+0000132842 00000 n 
+0000133021 00000 n 
+0000133198 00000 n 
+0000133376 00000 n 
+0000133550 00000 n 
+0000133766 00000 n 
+0000139061 00000 n 
+0000139238 00000 n 
+0000139414 00000 n 
+0000139591 00000 n 
+0000139768 00000 n 
+0000139946 00000 n 
+0000140124 00000 n 
+0000140303 00000 n 
+0000140519 00000 n 
+0000145583 00000 n 
+0000145760 00000 n 
+0000145938 00000 n 
+0000146115 00000 n 
+0000146293 00000 n 
+0000146470 00000 n 
+0000146648 00000 n 
+0000146824 00000 n 
+0000147001 00000 n 
+0000147225 00000 n 
+0000152275 00000 n 
+0000152452 00000 n 
+0000152630 00000 n 
+0000152805 00000 n 
+0000152981 00000 n 
+0000153158 00000 n 
+0000153336 00000 n 
+0000153514 00000 n 
+0000153692 00000 n 
+0000153916 00000 n 
+0000159132 00000 n 
+0000159310 00000 n 
+0000159489 00000 n 
+0000159667 00000 n 
+0000159846 00000 n 
+0000160023 00000 n 
+0000160201 00000 n 
+0000160376 00000 n 
+0000160592 00000 n 
+0000165484 00000 n 
+0000165662 00000 n 
+0000165840 00000 n 
+0000166019 00000 n 
+0000166196 00000 n 
+0000166374 00000 n 
+0000166552 00000 n 
+0000166731 00000 n 
+0000166947 00000 n 
+0000172178 00000 n 
+0000172356 00000 n 
+0000172535 00000 n 
+0000172713 00000 n 
+0000172892 00000 n 
+0000173070 00000 n 
+0000173249 00000 n 
+0000173426 00000 n 
+0000173604 00000 n 
+0000173828 00000 n 
+0000178709 00000 n 
+0000178887 00000 n 
+0000179066 00000 n 
+0000179243 00000 n 
+0000179421 00000 n 
+0000179597 00000 n 
+0000179774 00000 n 
+0000179951 00000 n 
+0000180128 00000 n 
+0000180352 00000 n 
+0000185666 00000 n 
+0000185844 00000 n 
+0000186023 00000 n 
+0000186200 00000 n 
+0000186378 00000 n 
+0000186555 00000 n 
+0000186733 00000 n 
+0000186941 00000 n 
+0000191888 00000 n 
+0000192066 00000 n 
+0000192245 00000 n 
+0000192423 00000 n 
+0000192602 00000 n 
+0000192779 00000 n 
+0000192957 00000 n 
+0000193134 00000 n 
+0000193312 00000 n 
+0000193536 00000 n 
+0000198850 00000 n 
+0000199028 00000 n 
+0000199207 00000 n 
+0000199384 00000 n 
+0000199562 00000 n 
+0000199739 00000 n 
+0000199917 00000 n 
+0000200095 00000 n 
+0000200274 00000 n 
+0000200498 00000 n 
+0000205412 00000 n 
+0000205590 00000 n 
+0000205769 00000 n 
+0000205945 00000 n 
+0000206122 00000 n 
+0000206299 00000 n 
+0000206477 00000 n 
+0000206653 00000 n 
+0000206829 00000 n 
+0000207053 00000 n 
+0000212193 00000 n 
+0000212369 00000 n 
+0000212546 00000 n 
+0000212723 00000 n 
+0000212901 00000 n 
+0000213078 00000 n 
+0000213256 00000 n 
+0000213431 00000 n 
+0000213647 00000 n 
+0000218607 00000 n 
+0000218785 00000 n 
+0000218961 00000 n 
+0000219138 00000 n 
+0000219314 00000 n 
+0000219491 00000 n 
+0000219668 00000 n 
+0000219846 00000 n 
+0000220062 00000 n 
+0000225251 00000 n 
+0000225428 00000 n 
+0000225606 00000 n 
+0000225784 00000 n 
+0000225963 00000 n 
+0000226140 00000 n 
+0000226318 00000 n 
+0000226495 00000 n 
+0000226672 00000 n 
+0000226896 00000 n 
+0000232024 00000 n 
+0000232201 00000 n 
+0000232379 00000 n 
+0000232556 00000 n 
+0000232734 00000 n 
+0000232912 00000 n 
+0000233091 00000 n 
+0000233299 00000 n 
+0000238234 00000 n 
+0000238410 00000 n 
+0000238587 00000 n 
+0000238765 00000 n 
+0000238944 00000 n 
+0000239122 00000 n 
+0000239301 00000 n 
+0000239479 00000 n 
+0000239658 00000 n 
+0000239882 00000 n 
+0000245148 00000 n 
+0000245325 00000 n 
+0000245503 00000 n 
+0000245680 00000 n 
+0000245858 00000 n 
+0000246035 00000 n 
+0000246213 00000 n 
+0000246389 00000 n 
+0000246566 00000 n 
+0000246790 00000 n 
+0000251653 00000 n 
+0000251829 00000 n 
+0000252006 00000 n 
+0000252183 00000 n 
+0000252361 00000 n 
+0000252538 00000 n 
+0000252716 00000 n 
+0000252891 00000 n 
+0000253107 00000 n 
+0000258397 00000 n 
+0000258575 00000 n 
+0000258751 00000 n 
+0000258928 00000 n 
+0000259105 00000 n 
+0000259283 00000 n 
+0000259460 00000 n 
+0000259638 00000 n 
+0000259854 00000 n 
+0000265018 00000 n 
+0000265195 00000 n 
+0000265373 00000 n 
+0000265550 00000 n 
+0000265728 00000 n 
+0000265906 00000 n 
+0000266085 00000 n 
+0000266262 00000 n 
+0000266440 00000 n 
+0000266664 00000 n 
+0000271877 00000 n 
+0000272054 00000 n 
+0000272232 00000 n 
+0000272407 00000 n 
+0000272583 00000 n 
+0000272760 00000 n 
+0000272938 00000 n 
+0000273116 00000 n 
+0000273294 00000 n 
+0000273518 00000 n 
+0000278788 00000 n 
+0000278965 00000 n 
+0000279143 00000 n 
+0000279319 00000 n 
+0000279496 00000 n 
+0000279674 00000 n 
+0000279853 00000 n 
+0000280061 00000 n 
+0000284948 00000 n 
+0000285126 00000 n 
+0000285305 00000 n 
+0000285481 00000 n 
+0000285658 00000 n 
+0000285835 00000 n 
+0000286013 00000 n 
+0000286190 00000 n 
+0000286368 00000 n 
+0000286592 00000 n 
+0000291788 00000 n 
+0000291966 00000 n 
+0000292145 00000 n 
+0000292322 00000 n 
+0000292500 00000 n 
+0000292677 00000 n 
+0000292855 00000 n 
+0000293032 00000 n 
+0000293210 00000 n 
+0000293434 00000 n 
+0000298539 00000 n 
+0000298716 00000 n 
+0000298894 00000 n 
+0000299071 00000 n 
+0000299249 00000 n 
+0000299426 00000 n 
+0000299604 00000 n 
+0000299812 00000 n 
+0000305136 00000 n 
+0000305314 00000 n 
+0000305493 00000 n 
+0000305671 00000 n 
+0000305850 00000 n 
+0000306027 00000 n 
+0000306205 00000 n 
+0000306382 00000 n 
+0000306560 00000 n 
+0000306784 00000 n 
+0000311927 00000 n 
+0000312104 00000 n 
+0000312282 00000 n 
+0000312459 00000 n 
+0000312637 00000 n 
+0000312813 00000 n 
+0000312990 00000 n 
+0000313165 00000 n 
+0000313341 00000 n 
+0000313565 00000 n 
+0000318862 00000 n 
+0000319039 00000 n 
+0000319217 00000 n 
+0000319392 00000 n 
+0000319568 00000 n 
+0000319745 00000 n 
+0000319923 00000 n 
+0000320131 00000 n 
+0000325457 00000 n 
+0000325634 00000 n 
+0000325812 00000 n 
+0000325989 00000 n 
+0000326167 00000 n 
+0000326343 00000 n 
+0000326520 00000 n 
+0000326697 00000 n 
+0000326874 00000 n 
+0000327098 00000 n 
+0000332406 00000 n 
+0000332582 00000 n 
+0000332759 00000 n 
+0000332936 00000 n 
+0000333114 00000 n 
+0000333291 00000 n 
+0000333469 00000 n 
+0000333677 00000 n 
+0000339134 00000 n 
+0000339311 00000 n 
+0000339489 00000 n 
+0000339667 00000 n 
+0000339846 00000 n 
+0000340023 00000 n 
+0000340201 00000 n 
+0000340377 00000 n 
+0000340554 00000 n 
+0000340778 00000 n 
+0000346185 00000 n 
+0000346362 00000 n 
+0000346540 00000 n 
+0000346717 00000 n 
+0000346895 00000 n 
+0000347072 00000 n 
+0000347250 00000 n 
+0000347427 00000 n 
+0000347604 00000 n 
+0000347828 00000 n 
+0000353058 00000 n 
+0000353235 00000 n 
+0000353413 00000 n 
+0000353590 00000 n 
+0000353768 00000 n 
+0000353946 00000 n 
+0000354125 00000 n 
+0000354333 00000 n 
+0000359341 00000 n 
+0000359518 00000 n 
+0000359696 00000 n 
+0000359873 00000 n 
+0000360051 00000 n 
+0000360228 00000 n 
+0000360406 00000 n 
+0000360583 00000 n 
+0000360761 00000 n 
+0000360985 00000 n 
+0000366130 00000 n 
+0000366307 00000 n 
+0000366485 00000 n 
+0000366661 00000 n 
+0000366838 00000 n 
+0000367015 00000 n 
+0000367193 00000 n 
+0000367369 00000 n 
+0000367546 00000 n 
+0000367770 00000 n 
+0000372823 00000 n 
+0000372999 00000 n 
+0000373176 00000 n 
+0000373354 00000 n 
+0000373533 00000 n 
+0000373710 00000 n 
+0000373888 00000 n 
+0000374064 00000 n 
+0000374240 00000 n 
+0000374464 00000 n 
+0000379846 00000 n 
+0000380023 00000 n 
+0000380201 00000 n 
+0000380377 00000 n 
+0000380554 00000 n 
+0000380730 00000 n 
+0000380907 00000 n 
+0000381115 00000 n 
+0000386207 00000 n 
+0000386384 00000 n 
+0000386562 00000 n 
+0000386739 00000 n 
+0000386917 00000 n 
+0000387093 00000 n 
+0000387270 00000 n 
+0000387447 00000 n 
+0000387625 00000 n 
+0000387849 00000 n 
+0000392798 00000 n 
+0000392975 00000 n 
+0000393153 00000 n 
+0000393330 00000 n 
+0000393508 00000 n 
+0000393684 00000 n 
+0000393861 00000 n 
+0000394038 00000 n 
+0000394216 00000 n 
+0000394440 00000 n 
+0000399516 00000 n 
+0000399693 00000 n 
+0000399871 00000 n 
+0000400048 00000 n 
+0000400226 00000 n 
+0000400403 00000 n 
+0000400581 00000 n 
+0000400759 00000 n 
+0000400937 00000 n 
+0000401161 00000 n 
+0000406176 00000 n 
+0000406353 00000 n 
+0000406531 00000 n 
+0000406709 00000 n 
+0000406888 00000 n 
+0000407065 00000 n 
+0000407243 00000 n 
+0000407451 00000 n 
+0000412416 00000 n 
+0000412592 00000 n 
+0000412769 00000 n 
+0000412947 00000 n 
+0000413126 00000 n 
+0000413303 00000 n 
+0000413481 00000 n 
+0000413657 00000 n 
+0000413834 00000 n 
+0000414058 00000 n 
+0000419170 00000 n 
+0000419346 00000 n 
+0000419523 00000 n 
+0000419700 00000 n 
+0000419878 00000 n 
+0000420055 00000 n 
+0000420233 00000 n 
+0000420408 00000 n 
+0000420624 00000 n 
+0000425680 00000 n 
+0000425858 00000 n 
+0000426036 00000 n 
+0000426215 00000 n 
+0000426392 00000 n 
+0000426570 00000 n 
+0000426747 00000 n 
+0000426925 00000 n 
+0000427141 00000 n 
+0000432260 00000 n 
+0000432437 00000 n 
+0000432615 00000 n 
+0000432793 00000 n 
+0000432972 00000 n 
+0000433149 00000 n 
+0000433327 00000 n 
+0000433504 00000 n 
+0000433682 00000 n 
+0000433906 00000 n 
+0000438938 00000 n 
+0000439114 00000 n 
+0000439291 00000 n 
+0000439468 00000 n 
+0000439646 00000 n 
+0000439823 00000 n 
+0000440001 00000 n 
+0000440175 00000 n 
+0000440350 00000 n 
+0000440574 00000 n 
+0000445587 00000 n 
+0000445764 00000 n 
+0000445942 00000 n 
+0000446119 00000 n 
+0000446297 00000 n 
+0000446474 00000 n 
+0000446652 00000 n 
+0000446860 00000 n 
+0000452351 00000 n 
+0000452527 00000 n 
+0000452704 00000 n 
+0000452881 00000 n 
+0000453059 00000 n 
+0000453236 00000 n 
+0000453414 00000 n 
+0000453590 00000 n 
+0000453766 00000 n 
+0000453990 00000 n 
+0000459452 00000 n 
+0000459629 00000 n 
+0000459807 00000 n 
+0000459983 00000 n 
+0000460160 00000 n 
+0000460337 00000 n 
+0000460515 00000 n 
+0000460723 00000 n 
+0000466244 00000 n 
+0000466421 00000 n 
+0000466599 00000 n 
+0000466776 00000 n 
+0000466954 00000 n 
+0000467131 00000 n 
+0000467309 00000 n 
+0000467485 00000 n 
+0000467662 00000 n 
+0000467886 00000 n 
+0000472952 00000 n 
+0000473129 00000 n 
+0000473307 00000 n 
+0000473484 00000 n 
+0000473662 00000 n 
+0000473854 00000 n 
 trailer
 << /Size 596 /Root 1 0 R >>
 startxref
-477799
+476848
 %%EOF

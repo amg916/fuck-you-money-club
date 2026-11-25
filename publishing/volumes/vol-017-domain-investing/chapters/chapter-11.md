@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Domain investors and dispute lawyers agree the UDRP is the trademark owner's default weapon: cheap, electronic, and fast. Doug Isenberg clocks a typical UDRP at about 60 days versus 259 days for the Debevoise ACPA judgment, Steven Rinehart quotes 34 to 44 days, and an NDDCamp panel prices a complainant's run at roughly $5,000 in lawyer fees plus a $1,500 filing fee. A Serbian investor lost kerosoft.co after filing no response to a $1,330 Forum complaint, and binance.ae, bought for $300,000, went to Binance via WIPO. On the extension side, ICANN cites $185,000 to apply while Dotup cites $227,000, and Miller abstains because most TLDs fail. Practitioners split on .si: James Booth tells companies to grab .si defensively under $5K, Amar Kuba calls the odds stacked against it, and NDDCamp warns of investor-to-investor predators.
+Domain investors and dispute lawyers agree the UDRP is the trademark owner's default weapon: cheap, electronic, and fast. Doug Isenberg clocks a typical UDRP at about 60 days versus 259 days for the Debevoise ACPA judgment, Steven Rinehart quotes 34 to 44 days, and an NDDCamp panel prices a complainant's run at roughly $5,000 in lawyer fees plus a $1,500 filing fee. A Serbian investor lost kerosoft.co after filing no response to a $1,330 Forum complaint, and binance.ae, bought for $300,000, went to Binance via WIPO. On the extension side, ICANN cites $185,000 to apply while Dotup cites $227,000, and Miller abstains because most TLDs fail. Practitioners split on .si: James Booth tells companies to grab .si defensively under $5K, Amar Kuba calls the odds stacked against it, and NDDCamp warns of investor-to-investor predators. [live NDDCamp — PdwE4T9wmMo @ 00:04:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| UDRP vs ACPA Time to Final Outcome | About 60 days (UDRP) vs 259 days (ACPA final judgment) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GigaLaw - Doug Isenberg ([GI9Us2WWsAo @ 00:06:31]) |
-| Complainant All-In UDRP Budget | About $5,000 lawyer fees plus $1,500 filing fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | live NDDCamp ([PdwE4T9wmMo @ 00:41:15]) |
-| New gTLD Application Fee | $227,000 per string | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dotup ICANN Accreditation Consulting ([UVaTuGEfJF8 @ 00:03:13]) |
-| .ai Resale Spread on Two-Word Names | Bought at $200-300, sold at $50-100K; .ai sells about 5x the .com | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | domainsherpa ([35YUAM-dUn0 @ 00:21:41]) |
+| UDRP vs ACPA Time to Final Outcome | About 60 days (UDRP) vs 259 days (ACPA final judgment) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GigaLaw - Doug Isenberg — GI9Us2WWsAo @ 00:06:31] |
+| Complainant All-In UDRP Budget | About $5,000 lawyer fees plus $1,500 filing fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [live NDDCamp — PdwE4T9wmMo @ 00:41:15] |
+| New gTLD Application Fee | $227,000 per string | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dotup ICANN Accreditation Consulting — UVaTuGEfJF8 @ 00:03:13] |
+| .ai Resale Spread on Two-Word Names | Bought at $200-300, sold at $50-100K; .ai sells about 5x the .com | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [domainsherpa — 35YUAM-dUn0 @ 00:21:41] |
 
 ## The Practitioner Consensus
 

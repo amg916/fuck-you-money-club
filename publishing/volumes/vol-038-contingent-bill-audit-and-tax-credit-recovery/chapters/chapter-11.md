@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across healthcare, law, real estate, manufacturing audits and corporate expense recovery converge on one model: get paid from measured results against a defensible baseline. Expense Consulting audits telecom, waste and utilities at no cost to start and shares the savings; McDivitt fronts case costs with no monthly bills. In MSSP, ACOs bill fee-for-service and earn bonuses only after clearing a roughly 3% minimum savings corridor, with quality setting bonus size. Fredrikson caps physician gainsharing near 50% and uses 85/90/95% tiers rather than all-or-nothing triggers. Markovitz shows dispersed convener ACOs earning about $171 per beneficiary versus $95 for local ones, with strategic clinician selection the leading suspect. The friction: Aaron Hall warns contingency lawyers look out for themselves first, and IATF auditors hand out major nonconformances for undocumented, untested contingency plans.
+Practitioners across healthcare, law, real estate, manufacturing audits and corporate expense recovery converge on one model: get paid from measured results against a defensible baseline. Expense Consulting audits telecom, waste and utilities at no cost to start and shares the savings; McDivitt fronts case costs with no monthly bills. In MSSP, ACOs bill fee-for-service and earn bonuses only after clearing a roughly 3% minimum savings corridor, with quality setting bonus size. Fredrikson caps physician gainsharing near 50% and uses 85/90/95% tiers rather than all-or-nothing triggers. Markovitz shows dispersed convener ACOs earning about $171 per beneficiary versus $95 for local ones, with strategic clinician selection the leading suspect. The friction: Aaron Hall warns contingency lawyers look out for themselves first, and IATF auditors hand out major nonconformances for undocumented, untested contingency plans. [Expense Consulting — o2wyRpIYL0w @ 00:01:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Physician gainsharing split ceiling | 50% (no advisory opinion above it; 75% is a deal the speakers would not do) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fredrikson ([VMuMGmjYplc @ 00:28:18]) |
-| Convener ACO bonus per beneficiary | About $171 per beneficiary per year (dispersed) vs about $95 (local) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Health Affairs ([Zzb5OKFwcbg @ 00:11:28]) |
-| MSSP minimum savings corridor | About 3%; at 2.5% savings the ACO gets 20% and CMS keeps 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Reyann Davis ([EotsrYaUjUs @ 00:07:45]) |
-| Earnest money protected by contingencies | 3% of price ($15,000 on a $500,000 home) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jeb Smith ([HDpLh9uRXMo @ 00:04:05]) |
+| Physician gainsharing split ceiling | 50% (no advisory opinion above it; 75% is a deal the speakers would not do) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fredrikson — VMuMGmjYplc @ 00:28:18] |
+| Convener ACO bonus per beneficiary | About $171 per beneficiary per year (dispersed) vs about $95 (local) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Health Affairs — Zzb5OKFwcbg @ 00:11:28] |
+| MSSP minimum savings corridor | About 3%; at 2.5% savings the ACO gets 20% and CMS keeps 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Reyann Davis — EotsrYaUjUs @ 00:07:45] |
+| Earnest money protected by contingencies | 3% of price ($15,000 on a $500,000 home) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jeb Smith — HDpLh9uRXMo @ 00:04:05] |
 
 ## Section 1: The Practitioner Consensus
 

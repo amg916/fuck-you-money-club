@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Wholesalers and closing-side operators converge on one control rule: the investor picks a wholesaler-friendly title company, opens escrow the day the contract is signed, and has title call the seller fast, because outside shops have branded assignments a scam and killed deals. Jerry Norton estimates about 25% of deals die on title issues and shows a $206,000 contract assigned at $231,000 for a $25,000 fee in two weeks, locked by a $5,000 non-refundable buyer deposit. Rick drills fee hygiene: lien searches billed at $75 to $250, padded junk charges, and a 50 to 55% reissue credit on quick resales. Escrow pros insist on phone-verified wires and recording before keys. The split runs over whether to expose the assignment fee on the buyer's statement, hide it from the seller with a blind HUD, or double close with transactional funding.
+Wholesalers and closing-side operators converge on one control rule: the investor picks a wholesaler-friendly title company, opens escrow the day the contract is signed, and has title call the seller fast, because outside shops have branded assignments a scam and killed deals. Jerry Norton estimates about 25% of deals die on title issues and shows a $206,000 contract assigned at $231,000 for a $25,000 fee in two weeks, locked by a $5,000 non-refundable buyer deposit. Rick drills fee hygiene: lien searches billed at $75 to $250, padded junk charges, and a 50 to 55% reissue credit on quick resales. Escrow pros insist on phone-verified wires and recording before keys. The split runs over whether to expose the assignment fee on the buyer's statement, hide it from the seller with a blind HUD, or double close with transactional funding. [Propy — hn4wyDTnTXc @ 00:01:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Wholesale Assignment Fee on a Live Deal | $25,000 ($206,000 seller contract assigned at $231,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([0A2TpKfV1Os @ 00:06:25]) |
-| Deals Lost to Title Issues | About 25% of deals never make it to closing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([3aAzZildhKk @ 00:04:22]) |
-| Lien Search Charge vs Title Company Cost | $75 to $250 charged; $50 to $100 actual cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flip With Rick ([itXS_PDnxa8 @ 00:11:40]) |
-| Reissue Credit on Second-Side Title Policy | 50 to 55% discount (a $2,000 policy cut by at least $1,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flip With Rick ([itXS_PDnxa8 @ 00:14:39]) |
+| Wholesale Assignment Fee on a Live Deal | $25,000 ($206,000 seller contract assigned at $231,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — 0A2TpKfV1Os @ 00:06:25] |
+| Deals Lost to Title Issues | About 25% of deals never make it to closing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — 3aAzZildhKk @ 00:04:22] |
+| Lien Search Charge vs Title Company Cost | $75 to $250 charged; $50 to $100 actual cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flip With Rick — itXS_PDnxa8 @ 00:11:40] |
+| Reissue Credit on Second-Side Title Policy | 50 to 55% discount (a $2,000 policy cut by at least $1,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flip With Rick — itXS_PDnxa8 @ 00:14:39] |
 
 ## Section 1: The Practitioner Consensus
 

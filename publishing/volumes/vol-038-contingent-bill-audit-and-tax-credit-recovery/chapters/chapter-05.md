@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Telecom, shipping, waste and workers' comp recovery operators sell the same deal: no savings, no fee, with the auditor carrying the dry-hole risk. Schooley Mitchell practitioners claim average savings of 28 to 30 percent, mostly inside existing vendor relationships, with 80 percent of recommendations requiring no supplier change. Street numbers include a 37 percent UPS cut on a $400K account by stripping the fuel surcharge, three years of credits clawed back on a $25-a-week waste overfill fee, roughly $370K in Auditel telecom credits, and workers' comp lookbacks of five to seven years across 40-plus error areas. The split is over who does the work: Rob Sullivan calls DIY a mistake without proprietary software, Macronet says analysts beat software, and Rich Bellow hands plant managers a three-step baseline, shop-the-haulers, implement playbook.
+Telecom, shipping, waste and workers' comp recovery operators sell the same deal: no savings, no fee, with the auditor carrying the dry-hole risk. Schooley Mitchell practitioners claim average savings of 28 to 30 percent, mostly inside existing vendor relationships, with 80 percent of recommendations requiring no supplier change. Street numbers include a 37 percent UPS cut on a $400K account by stripping the fuel surcharge, three years of credits clawed back on a $25-a-week waste overfill fee, roughly $370K in Auditel telecom credits, and workers' comp lookbacks of five to seven years across 40-plus error areas. The split is over who does the work: Rob Sullivan calls DIY a mistake without proprietary software, Macronet says analysts beat software, and Rich Bellow hands plant managers a three-step baseline, shop-the-haulers, implement playbook. [Watchdog Advisory — Joo1fuo4HkY @ 00:01:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average Savings Since 1998 | 28% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RiverForest Connections ([VvAP-sQig0I @ 00:00:00]) |
-| UPS Savings on a $400K Account | 37% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zog Inc ([u-o74Ze2VNs @ 00:03:23]) |
-| Telecom Credits Recovered | About $370K total | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Auditel, Inc. Telecom Expense Management ([gIcFGhjFIKI @ 00:02:05]) |
-| Workers' Comp Premium Recovered | $25M recovered plus $5M in future savings | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Watchdog Advisory ([Joo1fuo4HkY @ 00:00:40]) |
+| Average Savings Since 1998 | 28% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RiverForest Connections — VvAP-sQig0I @ 00:00:00] |
+| UPS Savings on a $400K Account | 37% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Zog Inc — u-o74Ze2VNs @ 00:03:23] |
+| Telecom Credits Recovered | About $370K total | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Auditel, Inc. Telecom Expense Management — gIcFGhjFIKI @ 00:02:05] |
+| Workers' Comp Premium Recovered | $25M recovered plus $5M in future savings | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Watchdog Advisory — Joo1fuo4HkY @ 00:00:40] |
 
 ## Section 1: The Practitioner Consensus
 

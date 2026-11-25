@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate wholesalers converge on one play: reach the personal representative within 30 days of the court filing, before inheritance-list buyers arrive, and contract to buy the house before probate completes. Flip With Rick reports 300-plus pre-completion sales and an average probate profit near $47,000, while Rick Ginn pegs probate spreads at 3 to 3.5 times a normal assignment. The street mechanics are cheap: courthouse or XLeads pulls, a hand-addressed letter at about a dollar each, warm calls run at 80/20 or 90/10 listening, no price on the first call, and a price-deposit-terms anchor locked with the PR before any lawyer sees a state-approved contract. The fault lines are sharp: Flip With Rick bypasses probate attorneys as billable-hour blockers, attorney Al Nicoletti treats them as closing partners, and Virtual Wholesaling Made Simple calls probate one of the worst first lists.
+Probate wholesalers converge on one play: reach the personal representative within 30 days of the court filing, before inheritance-list buyers arrive, and contract to buy the house before probate completes. Flip With Rick reports 300-plus pre-completion sales and an average probate profit near $47,000, while Rick Ginn pegs probate spreads at 3 to 3.5 times a normal assignment. The street mechanics are cheap: courthouse or XLeads pulls, a hand-addressed letter at about a dollar each, warm calls run at 80/20 or 90/10 listening, no price on the first call, and a price-deposit-terms anchor locked with the PR before any lawyer sees a state-approved contract. The fault lines are sharp: Flip With Rick bypasses probate attorneys as billable-hour blockers, attorney Al Nicoletti treats them as closing partners, and Virtual Wholesaling Made Simple calls probate one of the worst first lists. [Real Estate Skills — M9iyZc2j_uQ @ 01:19:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average Probate Wholesale Profit | About $47,000 per probate deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flip With Rick ([4-UlN2iP-_c @ 00:19:48]) |
-| Probate Spread vs. Normal Assignment | 3 to 3.5 times a normal assignment; about $36k average on small homes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rick Ginn ([WU_DwL7k5ZE @ 00:57:30]) |
-| Direct-Mail Response Rate | 1 to 2 calls per 100 pieces mailed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rick Ginn ([WU_DwL7k5ZE @ 00:38:32]) |
-| Pre-Completion Probate Sales Executed | 300-plus sales before probate completed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flip With Rick ([e3YN7RJaj6U @ 02:05:09]) |
+| Average Probate Wholesale Profit | About $47,000 per probate deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flip With Rick — 4-UlN2iP-_c @ 00:19:48] |
+| Probate Spread vs. Normal Assignment | 3 to 3.5 times a normal assignment; about $36k average on small homes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rick Ginn — WU_DwL7k5ZE @ 00:57:30] |
+| Direct-Mail Response Rate | 1 to 2 calls per 100 pieces mailed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rick Ginn — WU_DwL7k5ZE @ 00:38:32] |
+| Pre-Completion Probate Sales Executed | 300-plus sales before probate completed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flip With Rick — e3YN7RJaj6U @ 02:05:09] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ Economics checks separate a real probate spread from a slow loss. Rick Ginn's ca
 
 ## Action Checklist
 
-- [ ] Pull the last 30 days of probate filings at the courthouse, capture the deceased's name and the PR, and cross-check the property appraiser site because about half the list owns no property (Rick Ginn, C9alsmfSoC4 @ 00:13:04).
-- [ ] Skip trace the PR and warm call, backed by an 8.5x11 letter rather than a postcard (Rick Ginn, LqNx0dBk2f8 @ 00:34:43).
-- [ ] Lead with the hook that the property can be sold prior to the probate being completed, which Rick reports gets a yes from 9 of 10 (Rick Ginn, C9alsmfSoC4 @ 00:17:12).
-- [ ] Never discuss price on the first call and plan on 5-6 calls to reach a contract (Rick Ginn, OMiXHCnv8tU @ 00:03:05).
-- [ ] Build the probate attorney fee into the offer, for example $110,000 with the investor paying the probate attorney, to anchor the seller to the deal (Brent Daniels - Wholesaling Inc, wmbh_a5UnqI @ 00:34:53).
-- [ ] Have a locksmith rekey the house for $50-75, install a lockbox, and run cash buyers through it to close in about 30 days (Flip With Rick, e3YN7RJaj6U @ 02:40:26).
+- [ ] Pull the last 30 days of probate filings at the courthouse, capture the deceased's name and the PR, and cross-check the property appraiser site because about half the list owns no property (Rick Ginn, C9alsmfSoC4 @ 00:13:04). [Rick Ginn — C9alsmfSoC4 @ 00:14:00]
+- [ ] Skip trace the PR and warm call, backed by an 8.5x11 letter rather than a postcard (Rick Ginn, LqNx0dBk2f8 @ 00:34:43). [Rick Ginn — C9alsmfSoC4 @ 00:14:00]
+- [ ] Lead with the hook that the property can be sold prior to the probate being completed, which Rick reports gets a yes from 9 of 10 (Rick Ginn, C9alsmfSoC4 @ 00:17:12). [Rick Ginn — WU_DwL7k5ZE @ 00:36:55]
+- [ ] Never discuss price on the first call and plan on 5-6 calls to reach a contract (Rick Ginn, OMiXHCnv8tU @ 00:03:05). [Rick Ginn — OMiXHCnv8tU @ 00:02:41]
+- [ ] Build the probate attorney fee into the offer, for example $110,000 with the investor paying the probate attorney, to anchor the seller to the deal (Brent Daniels - Wholesaling Inc, wmbh_a5UnqI @ 00:34:53). [Flipping Mastery TV — K_L_G6jbyAE @ 00:11:25]
+- [ ] Have a locksmith rekey the house for $50-75, install a lockbox, and run cash buyers through it to close in about 30 days (Flip With Rick, e3YN7RJaj6U @ 02:40:26). [Real Estate Skills — M9iyZc2j_uQ @ 01:19:00]
 
 ## Statutory & Primary Authorities
 

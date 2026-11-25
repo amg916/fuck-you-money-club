@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators and vendors selling into commercial cleaning agree bids are won on proof, not promises: geofenced clock-ins, translated photo instructions, QR feedback codes, inspection reports and client portals that expose the night shift. Swept's Michael Brown claims an 80% close rate at premium prices and cleaner turnover near 30% against an industry 100-400%. Matt of Commercial Cleaning CEO credits Clean Smarts QR codes and a pre-built client login for a $200,000-a-year contract, after losing a six-figure account without them. Street mechanics include a $15-$20/hour assistant for instant follow-up, a demo account loaded with the prospect's name, a bid calculator showing roughly 40% gross margin, and 10-20% price increases. Reviewers split on platforms: Janitorial Manager for inspections, Connecteam for cheap rostering, Swept as the safe standard.
+Operators and vendors selling into commercial cleaning agree bids are won on proof, not promises: geofenced clock-ins, translated photo instructions, QR feedback codes, inspection reports and client portals that expose the night shift. Swept's Michael Brown claims an 80% close rate at premium prices and cleaner turnover near 30% against an industry 100-400%. Matt of Commercial Cleaning CEO credits Clean Smarts QR codes and a pre-built client login for a $200,000-a-year contract, after losing a six-figure account without them. Street mechanics include a $15-$20/hour assistant for instant follow-up, a demo account loaded with the prospect's name, a bid calculator showing roughly 40% gross margin, and 10-20% price increases. Reviewers split on platforms: Janitorial Manager for inspections, Connecteam for cheap rostering, Swept as the safe standard. [Contractor Plus — 9IJ1pi5IQ_E @ 00:01:36]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Contract win rate using a system-led sales pitch | 80% of contracts won while selling at a premium price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Swept ([O45aBb4kNlA @ 00:06:14]) |
-| Annual cleaner turnover on Swept versus industry | About 30% annual turnover vs. 100% to 400% industry-wide | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Swept ([lPuBkaocWL8 @ 00:14:04]) |
-| Single contract won with QR feedback and client portal | $200,000 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Cleaning CEO ([-DEX3b-m000 @ 00:09:44]) |
-| Buyers influenced by a cleaner's use of technology | 96% of 500+ surveyed business owners said yes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Swept ([O45aBb4kNlA @ 00:22:09]) |
+| Contract win rate using a system-led sales pitch | 80% of contracts won while selling at a premium price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Swept — O45aBb4kNlA @ 00:06:14] |
+| Annual cleaner turnover on Swept versus industry | About 30% annual turnover vs. 100% to 400% industry-wide | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Swept — lPuBkaocWL8 @ 00:14:04] |
+| Single contract won with QR feedback and client portal | $200,000 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Cleaning CEO — -DEX3b-m000 @ 00:09:44] |
+| Buyers influenced by a cleaner's use of technology | 96% of 500+ surveyed business owners said yes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Swept — O45aBb4kNlA @ 00:22:09] |
 
 ## Section 1: The Practitioner Consensus - Proof Sells, Promises Don't
 

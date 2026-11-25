@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Opposition to hyperscale AI campuses is now organized and winning votes. Polls show 65% to 70% of residents against local sites. Palm Beach County killed Project Tango’s expansion 5-1, Tulsa and the Seminole Nation passed moratoria, and 40 of 41 Ohio county ballot initiatives ban sites above 25 MW. Organizers attack water use, 97 dB noise, 16-degree heat islands, doubled power bills, construction jobs that shrink from 1,500 to three permanent roles, and land deals locked behind NDAs. The decentralized camp answers with smaller footprints: Span’s 16-GPU node at a claimed $3M per MW in six months, 20 MW sites paired with district heating to jump power queues, and 10 kW air-cooled racks that fit brownfield halls. Speakers split on whether closed-loop cooling exists at all, and on whether distributed loads strengthen or strain distribution grids.
+Opposition to hyperscale AI campuses is now organized and winning votes. Polls show 65% to 70% of residents against local sites. Palm Beach County killed Project Tango’s expansion 5-1, Tulsa and the Seminole Nation passed moratoria, and 40 of 41 Ohio county ballot initiatives ban sites above 25 MW. Organizers attack water use, 97 dB noise, 16-degree heat islands, doubled power bills, construction jobs that shrink from 1,500 to three permanent roles, and land deals locked behind NDAs. The decentralized camp answers with smaller footprints: Span’s 16-GPU node at a claimed $3M per MW in six months, 20 MW sites paired with district heating to jump power queues, and 10 kW air-cooled racks that fit brownfield halls. Speakers split on whether closed-loop cooling exists at all, and on whether distributed loads strengthen or strain distribution grids. [Democracy Now! — Ac0-fBK0LVQ @ 00:04:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Proposed hyperscale sites on native lands | 103 to 160 proposed hyperscale data centers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Democracy Now! ([Ac0-fBK0LVQ @ 00:04:14]) |
-| Distributed node build cost versus 100 MW campus | $3M/MW and 6 months vs. $15M/MW and 3-5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Latitude Media ([D7D1CPOoub4 @ 00:20:50]) |
-| Local opposition and top grievances | 65% opposed; electricity 72%, water 64%, noise 41% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PBS NewsHour ([fkB8mt1DEVw @ 00:04:45]) |
-| Ohio county ballot initiatives banning large sites | 40 of 41 ban data centers above 25 MW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Latitude Media ([D7D1CPOoub4 @ 00:50:40]) |
+| Proposed hyperscale sites on native lands | 103 to 160 proposed hyperscale data centers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Democracy Now! ([Practitioner — Ac0-fBK0LVQ @ 00:04:14]) |
+| Distributed node build cost versus 100 MW campus | $3M/MW and 6 months vs. $15M/MW and 3-5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Latitude Media — D7D1CPOoub4 @ 00:20:50] |
+| Local opposition and top grievances | 65% opposed; electricity 72%, water 64%, noise 41% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PBS NewsHour — fkB8mt1DEVw @ 00:04:45] |
+| Ohio county ballot initiatives banning large sites | 40 of 41 ban data centers above 25 MW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Latitude Media — D7D1CPOoub4 @ 00:50:40] |
 
 ## Section 1: The Practitioner Consensus
 

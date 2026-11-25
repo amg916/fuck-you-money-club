@@ -52,7 +52,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3698 >>
+<< /Length 3890 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -61,35 +61,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Build a working map of every city, county, state, and federal sale channel within reach, convert each platform's fees) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (into a hard multiplier, and run every fleet car, truck, or police unit through inspection, paperwork, pickup, and ceiling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (checks before a single bid is placed.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Start with the platform map and fee stack, because a lot that looks cheap on one site can cost far more than an identical) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (unit on another once premiums and wire fees land.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Pull archived sold prices before you look at the current bid, and separate keyed from keyless comps so the averages are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (not distorted by vehicles that cannot be driven away.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Read the full terms of sale and confirm the removal window and legal exit method for every lot, since a missed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (deadline can cost both the vehicle and the account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Complete the inspection checklist in person or through an allowed outside inspector, and record every seller question) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (and answer posted on the listing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Write the maximum bid in ink before the closing window opens, and treat any lot that passes that number as already) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (gone, because another sale follows next week.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: platform_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: List every government sale channel within your pickup radius, including city, county, state, and federal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (sources, and note which platform each agency actually uses, because neighboring jurisdictions often sell through) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (completely different sites and missing one platform means missing whole inventories.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Delaware, New Castle County, and Wilmington each sold through a different platform, and one county lot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (became a potential honey hole once a maintenance supervisor shared which cars were slated for upcoming auctions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm ([East Coast Classics - q09PUtJPIxs @ 00:11:03]. My map lists GSA Auctions, GovDeals, Public Surplus, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Municibid, each checked twice weekly.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build a working map of every city, county, state, and federal sale channel within reach, convert each platform's fees) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (into a hard multiplier, and run every fleet car, truck, or police unit through inspection, paperwork, pickup, and ceiling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (checks before a single bid is placed.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start with the platform map and fee stack, because a lot that looks cheap on one site can cost far more than an identical) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (unit on another once premiums and wire fees land.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Pull archived sold prices before you look at the current bid, and separate keyed from keyless comps so the averages are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (not distorted by vehicles that cannot be driven away.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Read the full terms of sale and confirm the removal window and legal exit method for every lot, since a missed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (deadline can cost both the vehicle and the account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Complete the inspection checklist in person or through an allowed outside inspector, and record every seller question) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (and answer posted on the listing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Write the maximum bid in ink before the closing window opens, and treat any lot that passes that number as already) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (gone, because another sale follows next week.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: platform_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: List every government sale channel within your pickup radius, including city, county, state, and federal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (sources, and note which platform each agency actually uses, because neighboring jurisdictions often sell through) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (completely different sites and missing one platform means missing whole inventories.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Delaware, New Castle County, and Wilmington each sold through a different platform, and one county lot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (became a potential honey hole once a maintenance supervisor shared which cars were slated for upcoming auctions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm ([East Coast Classics - q09PUtJPIxs @ 00:11:03]. My map lists GSA Auctions, GovDeals, Public Surplus, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Municibid, each checked twice weekly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: fee_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: For each platform on your map, record the buyer's premium, registration fee, wire or card fees, and card limits,) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 2 of 84) Tj ET
 endstream
 endobj
@@ -97,53 +98,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5415 >>
+<< /Length 5511 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: fee_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: For each platform on your map, record the buyer's premium, registration fee, wire or card fees, and card limits,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (then calculate the true multiplier you will apply to any hammer price before you decide how high to bid on a lot.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: GovDeals premiums run 5% to 12.5% depending on the municipality [East Coast Classics - q09PUtJPIxs @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (00:04:12]. US Gov Bid charges a one-time $100 registration plus a $60 wire fee, while Public Surplus holds part of any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (bid above $500 and caps card purchases at $4,000. My worst-case GovDeals multiplier is 1.125 on every hammer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: historical_price_research) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Pull past sold prices for the exact make, model, and year you are targeting from archived auctions, and write) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (down at least five comparable results with dates, so your maximum bid rests on actual hammer history rather than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (hopeful guesses.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Search US Gov Bid past auctions going back years to pull selling prices on everything sold before setting a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (max [East Coast Classics - q09PUtJPIxs @ 00:03:24]. In Norfolk, keyed vehicles carried a $1,300 middle price versus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ($550 without keys [UX Auctions - Z87d62pWVEk @ 00:08:33]. My note: filter comps by key status before averaging) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (anything.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: closing_window_watch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Record the scheduled end day and time for every lot you are watching, note whether soft-close extensions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (apply, and flag clusters of closings, since agencies stagger end times and you need to be present when your target lots) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (actually close.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: GovDeals tells agencies to run 7 to 10 days, end Monday through Thursday in the afternoon or evening,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (avoid weekends and holidays, and stagger end times at least 10 minutes apart [GovDeals Media - Q4B13yVVzZQ @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (00:01:11]. GSA color codes alerts: yellow at 1 to 2 hours remaining, red under one hour [GSA \(General Services) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Administration\) - csOCrIHnuSo @ 00:01:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: terms_of_sale_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Read the full terms of sale for each target lot and record the payment method and deadline, the buyer's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (premium, the pickup window, and whether you receive a title or only a bill of sale, before placing any bid at all.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Terms of sale are where people get burned, so payment method, deadline, premium, pickup window, and title) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (versus bill of sale all get checked first [UX Auctions - Z87d62pWVEk @ 00:06:20]. Miss the payment deadline and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (you can lose the vehicle, and some sites block you from bidding again [UX Auctions - Z87d62pWVEk @ 00:17:24].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Lot status: title confirmed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: removal_logistics) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Document the removal window in days, the legal way the vehicle leaves the lot by temporary tag or tow, who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (is driving or hauling it, and the storage or account penalties that apply if you miss the scheduled weekday pickup.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Removal windows ran from seven days down to two, so confirm temporary tag or tow before bidding [East) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Coast Classics - q09PUtJPIxs @ 00:06:23]. Print the buyer certificate and confirm the weekday pickup window,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (because no-shows lock the account while storage accrues [Junk Solutions Experts LLC - El3cLMGi_9s @ 00:05:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (My plan: borrowed trailer reserved for Tuesday morning.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: preview_inspection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (then calculate the true multiplier you will apply to any hammer price before you decide how high to bid on a lot.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: GovDeals premiums run 5% to 12.5% depending on the municipality [East Coast Classics - q09PUtJPIxs @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:04:12]. US Gov Bid charges a one-time $100 registration plus a $60 wire fee, while Public Surplus holds part of any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (bid above $500 and caps card purchases at $4,000. My worst-case GovDeals multiplier is 1.125 on every hammer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: historical_price_research) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Pull past sold prices for the exact make, model, and year you are targeting from archived auctions, and write) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (down at least five comparable results with dates, so your maximum bid rests on actual hammer history rather than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (hopeful guesses.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Search US Gov Bid past auctions going back years to pull selling prices on everything sold before setting a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (max [East Coast Classics - q09PUtJPIxs @ 00:03:24]. In Norfolk, keyed vehicles carried a $1,300 middle price versus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ($550 without keys [UX Auctions - Z87d62pWVEk @ 00:08:33]. My note: filter comps by key status before averaging) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (anything.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: closing_window_watch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Record the scheduled end day and time for every lot you are watching, note whether soft-close extensions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (apply, and flag clusters of closings, since agencies stagger end times and you need to be present when your target lots) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (actually close.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: GovDeals tells agencies to run 7 to 10 days, end Monday through Thursday in the afternoon or evening,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (avoid weekends and holidays, and stagger end times at least 10 minutes apart [GovDeals Media - Q4B13yVVzZQ @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (00:01:11]. GSA color codes alerts: yellow at 1 to 2 hours remaining, red under one hour [GSA \(General Services) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Administration\) - csOCrIHnuSo @ 00:01:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: terms_of_sale_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Read the full terms of sale for each target lot and record the payment method and deadline, the buyer's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (premium, the pickup window, and whether you receive a title or only a bill of sale, before placing any bid at all.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Terms of sale are where people get burned, so payment method, deadline, premium, pickup window, and title) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (versus bill of sale all get checked first [UX Auctions - Z87d62pWVEk @ 00:06:20]. Miss the payment deadline and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (you can lose the vehicle, and some sites block you from bidding again [UX Auctions - Z87d62pWVEk @ 00:17:24].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Lot status: title confirmed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: removal_logistics) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Document the removal window in days, the legal way the vehicle leaves the lot by temporary tag or tow, who) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (is driving or hauling it, and the storage or account penalties that apply if you miss the scheduled weekday pickup.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Removal windows ran from seven days down to two, so confirm temporary tag or tow before bidding [East) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Coast Classics - q09PUtJPIxs @ 00:06:23]. Print the buyer certificate and confirm the weekday pickup window,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (because no-shows lock the account while storage accrues [Junk Solutions Experts LLC - El3cLMGi_9s @ 00:05:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (My plan: borrowed trailer reserved for Tuesday morning.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: preview_inspection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Write your inspection checklist for preview day, covering tires, OBD codes, door stickers, frame rust, flood) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (signs, and VIN match, and note whether the yard allows outside inspectors if you cannot attend the fixed preview) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (window in person.) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 3 of 84) Tj ET
 endstream
 endobj
@@ -151,49 +152,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4858 >>
+<< /Length 4546 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Write your inspection checklist for preview day, covering tires, OBD codes, door stickers, frame rust, flood) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (signs, and VIN match, and note whether the yard allows outside inspectors if you cannot attend the fixed preview) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (window in person.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Walk away from frame rust you can poke through, a musty smell, damp carpet, a water line, or a VIN that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (does not match the listing [UX Auctions - Z87d62pWVEk @ 00:11:50]. Never check just one tire [UX Auctions -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (IUAs4NGQfyo @ 00:00:19]. Pull codes yourself and walk from any unit whose OBD port is dead [Auto Dealer Startup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (- dzr9aYx98oY @ 00:11:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: vin_history_and_questions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Record the VIN for each target unit, the result of a paid vehicle history report, and every question you posted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (to the seller on the listing, along with the answers, so condition guesses from photos are replaced with documented) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (facts.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Pay the $12 to $15 fee for the VIN history [Top 5 Autos - WFVGJDWST7I @ 00:04:44]. Ask the seller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (directly on the listing instead of guessing from photos [UX Auctions - IUAs4NGQfyo @ 00:05:15]. A 2006 F-250) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (from the Southport fire department showed 157,119 miles at onsite inspection. State employees list every tiny leak, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (take it with a grain of salt.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: max_bid_ceiling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Set a written maximum bid for each lot using KBB value minus repair costs, sales tax, buyer's premium, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (shipping, then state exactly what you will do when bidding passes that number, including during soft-close extensions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (and last-minute bidding wars.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Price in sales tax, buyer's premiums, and shipping, then set a firm maximum and stick to it [The Salmon) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Runs - jaeWKn_Nu68 @ 00:00:52]. Take your number, write it down, and if bidding passes it, let it go, because there's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (another sale next week [UX Auctions - Z87d62pWVEk @ 00:13:51]. Bidding wars are how prices get out of control.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: value_angle) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Identify the specific angle that makes this lot underpriced, such as scary photos, an unpopular color, a missing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (key, or a cosmetic fault, and estimate the realistic spread between your all-in cost and a conservative resale or KBB) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (figure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: A black Explorer brought $6,600 while identical white units sold around $5,000 [Street Rat Garage -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (6chXsHCTJA4 @ 00:11:02]. A former fire-rescue Expedition bought for $900 over an engine noise landed near $2,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (cash in against a KBB of $5,000 to $5,500 [Tool Demos - EFXJtp6q_B8 @ 00:08:56]. My angle: terrible wheel-off) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (photos that scare off other bidders.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Do not bid until every channel on the map has a recorded fee multiplier, the terms of sale confirm payment deadline,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (pickup window, and title type, the inspection checklist is filled in, and a written maximum bid sits beside the lot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (number with a plan for walking away.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Walk away from frame rust you can poke through, a musty smell, damp carpet, a water line, or a VIN that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (does not match the listing [UX Auctions - Z87d62pWVEk @ 00:11:50]. Never check just one tire [UX Auctions -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (IUAs4NGQfyo @ 00:00:19]. Pull codes yourself and walk from any unit whose OBD port is dead [Auto Dealer Startup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (- dzr9aYx98oY @ 00:11:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: vin_history_and_questions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Record the VIN for each target unit, the result of a paid vehicle history report, and every question you posted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (to the seller on the listing, along with the answers, so condition guesses from photos are replaced with documented) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (facts.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Pay the $12 to $15 fee for the VIN history [Top 5 Autos - WFVGJDWST7I @ 00:04:44]. Ask the seller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (directly on the listing instead of guessing from photos [UX Auctions - IUAs4NGQfyo @ 00:05:15]. A 2006 F-250) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (from the Southport fire department showed 157,119 miles at onsite inspection. State employees list every tiny leak, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (take it with a grain of salt.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: max_bid_ceiling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Set a written maximum bid for each lot using KBB value minus repair costs, sales tax, buyer's premium, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (shipping, then state exactly what you will do when bidding passes that number, including during soft-close extensions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (and last-minute bidding wars.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Price in sales tax, buyer's premiums, and shipping, then set a firm maximum and stick to it [The Salmon) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Runs - jaeWKn_Nu68 @ 00:00:52]. Take your number, write it down, and if bidding passes it, let it go, because there's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (another sale next week [UX Auctions - Z87d62pWVEk @ 00:13:51]. Bidding wars are how prices get out of control.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: value_angle) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Identify the specific angle that makes this lot underpriced, such as scary photos, an unpopular color, a missing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (key, or a cosmetic fault, and estimate the realistic spread between your all-in cost and a conservative resale or KBB) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (figure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: A black Explorer brought $6,600 while identical white units sold around $5,000 [Street Rat Garage -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (6chXsHCTJA4 @ 00:11:02]. A former fire-rescue Expedition bought for $900 over an engine noise landed near $2,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (cash in against a KBB of $5,000 to $5,500 [Tool Demos - EFXJtp6q_B8 @ 00:08:56]. My angle: terrible wheel-off) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (photos that scare off other bidders.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Do not bid until every channel on the map has a recorded fee multiplier, the terms of sale confirm payment deadline,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (pickup window, and title type, the inspection checklist is filled in, and a written maximum bid sits beside the lot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (number with a plan for walking away.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 4 of 84) Tj ET
 endstream
 endobj
@@ -201,21 +200,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 15 0 R >>
 endobj
 15 0 obj
-<< /Length 741 >>
+<< /Length 607 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 5 of 84) Tj ET
 endstream
 endobj
@@ -223,7 +220,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3643 >>
+<< /Length 3844 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -232,35 +229,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Anchor every bid to what government pickups, SUVs, ex-police units, and heavy equipment actually hammered for,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (separate fleet iron from consignment, and price hidden defects, robbed parts, and freight at their worst case, because the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (profit on iron is locked in at the hammer, not at resale.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Log at least ten real hammer prices for the class you are targeting, recording sale type and seller agency, and never mix) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (asking prices into the comp set.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Separate government-titled fleet units from private consignment using concrete evidence such as tires, retirement) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (reason, and listing source before trusting any condition claim.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Record whether each sale is absolute, reserved, or no-reserve, along with fees and same-day pickup rules, because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (those terms change how hard you can afford to push.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (On heavy equipment and military trucks, crawl under, check the hour meter and valve cover, and run a missing-parts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (census priced with shipping included.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Convert every unknown leak or defect into its worst-case repair cost, subtract the total from your ceiling, and log the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (actual hammer afterward to measure discipline.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: comp_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Log at least ten real hammer prices from government sales for the vehicle class you are targeting, recording) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (year, model, mileage where known, sale type, and seller agency, so your bid ceiling reflects what iron actually brought) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (rather than asking prices.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: At a Florida government sale, a 2018 Chevrolet Silverado hammered at $6,750, a 2014 Silverado at $3,200,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (and a 2012 Chevrolet at $3,200 [Auction Reviews With Jeff - P82Ir2OeO50 @ 00:01:43]. Ex-cop Chargers and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Impalas landed between $3,000 and $4,000. My log groups every comp by year, mileage, and whether the seller was an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (agency.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Anchor every bid to what government pickups, SUVs, ex-police units, and heavy equipment actually hammered for,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (separate fleet iron from consignment, and price hidden defects, robbed parts, and freight at their worst case, because the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (profit on iron is locked in at the hammer, not at resale.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Log at least ten real hammer prices for the class you are targeting, recording sale type and seller agency, and never mix) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (asking prices into the comp set.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Separate government-titled fleet units from private consignment using concrete evidence such as tires, retirement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (reason, and listing source before trusting any condition claim.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Record whether each sale is absolute, reserved, or no-reserve, along with fees and same-day pickup rules, because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (those terms change how hard you can afford to push.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (On heavy equipment and military trucks, crawl under, check the hour meter and valve cover, and run a missing-parts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (census priced with shipping included.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Convert every unknown leak or defect into its worst-case repair cost, subtract the total from your ceiling, and log the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (actual hammer afterward to measure discipline.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: comp_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Log at least ten real hammer prices from government sales for the vehicle class you are targeting, recording) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (year, model, mileage where known, sale type, and seller agency, so your bid ceiling reflects what iron actually brought) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (rather than asking prices.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: At a Florida government sale, a 2018 Chevrolet Silverado hammered at $6,750, a 2014 Silverado at $3,200,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (and a 2012 Chevrolet at $3,200 [Auction Reviews With Jeff - P82Ir2OeO50 @ 00:01:43]. Ex-cop Chargers and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Impalas landed between $3,000 and $4,000. My log groups every comp by year, mileage, and whether the seller was an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (agency.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: government_vs_consignment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: For each lot, note whether it is government-titled fleet iron or private consignment, and record the evidence) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 6 of 84) Tj ET
 endstream
 endobj
@@ -268,53 +266,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5382 >>
+<< /Length 5280 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: government_vs_consignment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: For each lot, note whether it is government-titled fleet iron or private consignment, and record the evidence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (you used, such as tire condition, listing source, or retirement reason, because fleet units usually retire on mileage or age) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (with mandated maintenance.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Agencies do not get rid of these because there's a problem; they retire them at a certain mileage or number of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (years [Auction Reviews With Jeff - cZOfyxWtGp8 @ 00:16:49]. Tires in really good shape usually mark a government) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (vehicle, because agencies keep them replaced [Auction Reviews With Jeff - 3ej4xfd_ers @ 00:04:48]. Lot verdict:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (government unit, new tires.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: sale_type_and_fees) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Record whether the sale is absolute, reserved, or no-reserve, the buyer fee percentage, and any same-day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (pickup rule, then note how each condition changes your willingness to bid, since absolute sales award the lot to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (high bidder regardless.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: One sale carried no buyer fees, but cars had to be picked up the day of the sale [Auction Reviews With Jeff -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (E3mh6G6h8zM @ 00:13:44]. Another was an absolute auction where the higher bidder gets it no matter what [Auction) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Reviews With Jeff - 6-YX9_QfY1A @ 00:08:57]. Fees ran from zero at the GSA Orlando sale to 2% on some agency) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (lots.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: live_day_discipline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Before a live auction day, write each target lot number with its ceiling beside it, then afterward record the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (actual hammer, whether you bid, and whether the room ran past your number, so you can measure discipline across) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (multiple sales.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: At the New Hampshire state surplus live auction day, a two-wheel-drive Ranger hammered at $2,750 against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (a personal ceiling just under $2,000 [Sean Drake - ovCY1VA7klw @ 00:02:13]. Bid only on what you need or can) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (make money on, and do not go a little crazy [Sean Drake - ovCY1VA7klw @ 00:10:15]. Result: passed, ceiling held.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: timing_and_damage_angle) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Note the calendar month of each target sale and any cosmetic damage on otherwise identical units in the same) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (row, then explain whether timing or visible dings give you a realistic chance of buying below the cluster's typical) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (hammer price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Prices tend to run a little lower at the end of the year, November and December and sometimes October,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (which flags a December sale as a buying window [Auction Reviews With Jeff - iauTGRI39kE @ 00:11:24]. A Tahoe) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (with a little body damage should hammer lower than its clean siblings in the same row [Retired and Winging it -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (pl4wTzpNWRQ @ 00:19:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: cab_check_and_codes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: List what you checked from the driver's seat and under the hood for each vehicle, including start behavior,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (scanner codes, ports, and the posted as-is buyer's guide, and mark any listed issue you are not equipped to repair) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (yourself.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Crank it, sit in it, and pull the codes, which a scanner under $100 handles [Auction Reviews With Jeff -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (E3mh6G6h8zM @ 00:21:53]. Read the as-is buyer's guide Florida law requires on each unit [Auction Reviews With) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Jeff - YaIalHq0RVU @ 00:40:41]. On ex-police Tahoes, USB ports were disconnected and reconnecting them still did) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (you used, such as tire condition, listing source, or retirement reason, because fleet units usually retire on mileage or age) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (with mandated maintenance.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Agencies do not get rid of these because there's a problem; they retire them at a certain mileage or number of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (years [Auction Reviews With Jeff - cZOfyxWtGp8 @ 00:16:49]. Tires in really good shape usually mark a government) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (vehicle, because agencies keep them replaced [Auction Reviews With Jeff - 3ej4xfd_ers @ 00:04:48]. Lot verdict:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (government unit, new tires.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: sale_type_and_fees) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Record whether the sale is absolute, reserved, or no-reserve, the buyer fee percentage, and any same-day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (pickup rule, then note how each condition changes your willingness to bid, since absolute sales award the lot to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (high bidder regardless.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: One sale carried no buyer fees, but cars had to be picked up the day of the sale [Auction Reviews With Jeff -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (E3mh6G6h8zM @ 00:13:44]. Another was an absolute auction where the higher bidder gets it no matter what [Auction) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Reviews With Jeff - 6-YX9_QfY1A @ 00:08:57]. Fees ran from zero at the GSA Orlando sale to 2% on some agency) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (lots.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: live_day_discipline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Before a live auction day, write each target lot number with its ceiling beside it, then afterward record the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (actual hammer, whether you bid, and whether the room ran past your number, so you can measure discipline across) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (multiple sales.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: At the New Hampshire state surplus live auction day, a two-wheel-drive Ranger hammered at $2,750 against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (a personal ceiling just under $2,000 [Sean Drake - ovCY1VA7klw @ 00:02:13]. Bid only on what you need or can) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (make money on, and do not go a little crazy [Sean Drake - ovCY1VA7klw @ 00:10:15]. Result: passed, ceiling held.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: timing_and_damage_angle) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Note the calendar month of each target sale and any cosmetic damage on otherwise identical units in the same) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (row, then explain whether timing or visible dings give you a realistic chance of buying below the cluster's typical) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (hammer price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Prices tend to run a little lower at the end of the year, November and December and sometimes October,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (which flags a December sale as a buying window [Auction Reviews With Jeff - iauTGRI39kE @ 00:11:24]. A Tahoe) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (with a little body damage should hammer lower than its clean siblings in the same row [Retired and Winging it -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (pl4wTzpNWRQ @ 00:19:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: cab_check_and_codes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: List what you checked from the driver's seat and under the hood for each vehicle, including start behavior,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (scanner codes, ports, and the posted as-is buyer's guide, and mark any listed issue you are not equipped to repair) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (yourself.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Crank it, sit in it, and pull the codes, which a scanner under $100 handles [Auction Reviews With Jeff -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (E3mh6G6h8zM @ 00:21:53]. Read the as-is buyer's guide Florida law requires on each unit [Auction Reviews With) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Jeff - YaIalHq0RVU @ 00:40:41]. On ex-police Tahoes, USB ports were disconnected and reconnecting them still did) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (not restore charging.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: iron_inspection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 7 of 84) Tj ET
 endstream
 endobj
@@ -322,49 +320,48 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4872 >>
+<< /Length 4818 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (not restore charging.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: iron_inspection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: For heavy equipment, record the hour meter against the sale bill, the condition of the unpainted underside,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (signs of fresh respray such as shiny DOT tape, spray-in bed liner, and what you found under the valve cover, since) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (fresh paint up top proves nothing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Crawl under and check the unpainted underside for the 'Richie Brothers overhaul,' because fresh paint up top) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (proves nothing [Casey LaDelle - XAvSq6gx5KQ @ 00:19:39]. Cross-check the hour meter against the sale bill and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (look under the valve cover; sludge means cheap or not at all [Welding and Wheeling - UpuweWTtiG4 @ 00:41:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Spray-in liner can hide festering rust.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: worst_case_repair_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: For every unknown leak, missing part, or warning sign on the lot, write the worst-case repair cost rather than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (the cheapest fix, total those figures, and lower your bid cap by that full amount before the auction opens.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Price every unknown leak as a roughly $10,000 valve body rather than an O-ring, and lower the cap to match) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ([Casey LaDelle - XAvSq6gx5KQ @ 00:13:36]. A projected $20,000 profit on a Landoll trailer shrank to about $280) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (once hidden defects surfaced [Casey LaDelle - XAvSq6gx5KQ @ 01:04:09]. My reserve: $10,000 per unexplained) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (drip.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: military_parts_census) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: For military trucks and equipment, list every robbed or missing component, including ECUs, doors, glass, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (turret caps, with a sourcing note and price for each, then add shipping so the true landed cost appears before you bid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: ECUs, doors, glass, and turret caps get robbed, and the doors alone cost $6,000 [iron king productions -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (vlBL3apKXg0 @ 00:20:30]. An LMTV M1087 won at $800 cost about $1,000 with fees plus $5,000 shipping from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Hawaii [iron king productions - vlBL3apKXg0 @ 00:07:14]. Marketplace turned up a $4,000 CAT ECM for $600, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (hunt discontinued parts there.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: ironplanet_channel_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Compare the IronPlanet channels open to you, including no-reserve live bidding, inspected online listings, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Make Offer, and record how payment, release, and fees work for each, plus how you will respond if an offer haggle) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (drags on.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: In no-reserve live bidding the highest bidder wins no matter the price, with no time extensions [IronPlanet -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (-1B3hGKjbz0 @ 00:01:05]. The buyer pays into a secure account and the seller releases to the buyer's transporter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm ([IronPlanet - KyKSH6vNrZ8 @ 00:01:46]. A 2015 Silverado listed at 14,500 closed near $9,100 after a multi-round) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Make Offer haggle.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 176.12 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (Do not bid until the comp log holds at least ten real hammer prices, the lot is classified as fleet or consignment with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (evidence, sale type and fees are recorded, every unknown defect carries a worst-case cost, and the adjusted ceiling is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (written next to the lot number.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: For heavy equipment, record the hour meter against the sale bill, the condition of the unpainted underside,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (signs of fresh respray such as shiny DOT tape, spray-in bed liner, and what you found under the valve cover, since) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (fresh paint up top proves nothing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Crawl under and check the unpainted underside for the 'Richie Brothers overhaul,' because fresh paint up top) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (proves nothing [Casey LaDelle - XAvSq6gx5KQ @ 00:19:39]. Cross-check the hour meter against the sale bill and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (look under the valve cover; sludge means cheap or not at all [Welding and Wheeling - UpuweWTtiG4 @ 00:41:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Spray-in liner can hide festering rust.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: worst_case_repair_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: For every unknown leak, missing part, or warning sign on the lot, write the worst-case repair cost rather than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (the cheapest fix, total those figures, and lower your bid cap by that full amount before the auction opens.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Price every unknown leak as a roughly $10,000 valve body rather than an O-ring, and lower the cap to match) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ([Casey LaDelle - XAvSq6gx5KQ @ 00:13:36]. A projected $20,000 profit on a Landoll trailer shrank to about $280) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (once hidden defects surfaced [Casey LaDelle - XAvSq6gx5KQ @ 01:04:09]. My reserve: $10,000 per unexplained) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (drip.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: military_parts_census) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: For military trucks and equipment, list every robbed or missing component, including ECUs, doors, glass, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (turret caps, with a sourcing note and price for each, then add shipping so the true landed cost appears before you bid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: ECUs, doors, glass, and turret caps get robbed, and the doors alone cost $6,000 [iron king productions -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (vlBL3apKXg0 @ 00:20:30]. An LMTV M1087 won at $800 cost about $1,000 with fees plus $5,000 shipping from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Hawaii [iron king productions - vlBL3apKXg0 @ 00:07:14]. Marketplace turned up a $4,000 CAT ECM for $600, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (hunt discontinued parts there.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: ironplanet_channel_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Compare the IronPlanet channels open to you, including no-reserve live bidding, inspected online listings, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Make Offer, and record how payment, release, and fees work for each, plus how you will respond if an offer haggle) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (drags on.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: In no-reserve live bidding the highest bidder wins no matter the price, with no time extensions [IronPlanet -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (-1B3hGKjbz0 @ 00:01:05]. The buyer pays into a secure account and the seller releases to the buyer's transporter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm ([IronPlanet - KyKSH6vNrZ8 @ 00:01:46]. A 2015 Silverado listed at 14,500 closed near $9,100 after a multi-round) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Make Offer haggle.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Do not bid until the comp log holds at least ten real hammer prices, the lot is classified as fleet or consignment with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (evidence, sale type and fees are recorded, every unknown defect carries a worst-case cost, and the adjusted ceiling is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (written next to the lot number.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 8 of 84) Tj ET
 endstream
 endobj
@@ -372,23 +369,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 875 >>
+<< /Length 671 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 9 of 84) Tj ET
 endstream
 endobj
@@ -396,7 +390,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3597 >>
+<< /Length 3792 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -405,35 +399,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Carry a GovPlanet Humvee from bidding approval through listing screening, overtime discipline, invoice and transport,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (first start, and title paperwork, then total every line from winning bid to fully built truck, so the real cost of a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (street-legal unit is known before the auction ends.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Confirm bidding approval and plan the calendar around end-use certificate clearance, pickup windows, and SF-97) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (timing before you watch a single closing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Screen every listing on engine type, start clip, blow-by, and wear, and filter sold results for configurations that draw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (fewer bidders and lower hammers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Write the walk-away number before the close and hold it through every 30-second overtime extension, because the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (auction is not won when the clock first hits zero.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Project the full invoice and transport quote, then plan the first start from slave cable to glow plugs before tearing into a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (listed non-runner.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Verify the ownership document, DMV acceptance, and insurer coverage, then total the bare-bones and fully built cost) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (with a dedicated repair reserve included.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: bidding_approval_status) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Record your GovPlanet bidding approval status, the date you were approved, any documents requested, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (the end-use certificate requirements, so you know how long you must wait between winning a truck and actually being) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (cleared to remove it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: A Marine Corps Humvee bought in October did not clear its end-use certificate until January, using all 12) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (weeks [Split Builds - CkfJvTDwa2w @ 00:01:49]. Another buyer reported 3-5 months of EUC approval with no) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (storage fees, then about 2 weeks to pick up [Kevin24Seven - k5WD_GKlQhs @ 00:25:16]. My calendar assumes the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (longest wait.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Carry a GovPlanet Humvee from bidding approval through listing screening, overtime discipline, invoice and transport,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (first start, and title paperwork, then total every line from winning bid to fully built truck, so the real cost of a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (street-legal unit is known before the auction ends.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Confirm bidding approval and plan the calendar around end-use certificate clearance, pickup windows, and SF-97) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (timing before you watch a single closing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Screen every listing on engine type, start clip, blow-by, and wear, and filter sold results for configurations that draw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (fewer bidders and lower hammers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Write the walk-away number before the close and hold it through every 30-second overtime extension, because the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (auction is not won when the clock first hits zero.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Project the full invoice and transport quote, then plan the first start from slave cable to glow plugs before tearing into a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (listed non-runner.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Verify the ownership document, DMV acceptance, and insurer coverage, then total the bare-bones and fully built cost) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (with a dedicated repair reserve included.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: bidding_approval_status) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Record your GovPlanet bidding approval status, the date you were approved, any documents requested, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (the end-use certificate requirements, so you know how long you must wait between winning a truck and actually being) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (cleared to remove it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: A Marine Corps Humvee bought in October did not clear its end-use certificate until January, using all 12) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (weeks [Split Builds - CkfJvTDwa2w @ 00:01:49]. Another buyer reported 3-5 months of EUC approval with no) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (storage fees, then about 2 weeks to pick up [Kevin24Seven - k5WD_GKlQhs @ 00:25:16]. My calendar assumes the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (longest wait.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: listing_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Screen each Humvee listing by engine type, start clip behavior, blow-by at the radiator cap or oil filler, and) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 10 of 84) Tj ET
 endstream
 endobj
@@ -441,53 +436,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5374 >>
+<< /Length 5577 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: listing_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Screen each Humvee listing by engine type, start clip behavior, blow-by at the radiator cap or oil filler, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (wear on pedals and switches, and write the specific reason each truck passes or fails your screen before you watch its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (auction.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Mist coming out of the radiator cap at idle means an engine issue, and a healthy truck costs no more at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (auction [Kevin24Seven - gtS8l93r5cw @ 00:04:18]. A healthy 6.5 fires on the first crank with a smooth idle; a hard) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (start can mean glow plugs or a start control box near $1,000 [Kevin24Seven - gtS8l93r5cw @ 00:09:53]. Verdict: pass.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: configuration_targeting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Filter sold listings for the body configuration you want, such as two-door, soft top, topless, or truck body, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (record the model designations and price ranges you found, noting which configurations consistently draw fewer bidders) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (and lower hammers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Filter GovPlanet sold listings for two-door units with soft top and truck body, because two-doors go for far) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (less, and target M1123s [Kevin24Seven - d2qrhLbKEbI @ 00:02:24]. Topless trucks go for a lot less once bidding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (starts, and brand-new tops in camo, black, white, or tan are on eBay [Kevin24Seven - F0AkAibFp2g @ 00:02:37].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: overtime_walkaway) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Write your walk-away number for the truck before the auction closes, then describe how you will handle) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (repeated 30-second overtime extensions and $100 priority bid steps without chasing the price past the ceiling you set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (while calm.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: When the clock ends you haven't actually won, because 30-second extensions run four or five times and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (people can outbid you [Kevin24Seven - F0AkAibFp2g @ 00:09:46]. That creep pushed one truck from about $9,500 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (a final win at $12,500. My walk-away: written on paper, taped to the monitor, never raised mid-overtime.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: invoice_and_transport) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Project the full invoice on your target win, including transaction fees, SF-97 fee, and taxes, then add a broker) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (or self-haul transport quote from the pickup site to your home, and record the total landed cost before any repairs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: A $10,200 win invoiced at $12,290.40, built from a $1,030 transaction fee and a $50 SF-97 fee, before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (shipping [Kevin24Seven - gXjTPh7cGHU @ 00:09:22]. A broker driver hauled a truck from Albany, Georgia to St.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Louis, Missouri for about $850, with typical runs of $500 to $1,200 by distance [Kevin24Seven - F0AkAibFp2g @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (00:12:07].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: first_start_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Describe your first-start procedure for a truck listed as a non-runner, including battery or slave-cable jumping,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (steering and brake checks, and the order in which you will chase hard-start causes, before you commit to tearing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (anything apart.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Jump a listed non-runner with a slave cable from another 24-volt truck first; a 'non-runner' M1097 R1 only) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (needed batteries [Rasmussen Equipment - zqnmA4kt0RU @ 00:21:01]. If the brake pedal is equally hard running or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (off, it is a power steering issue, because the pump feeds the hydro-boost brakes [The Midnight Mechanic -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (_tJQ6S_OaBc @ 00:07:42]. Glow plugs get checked first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: title_path) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (wear on pedals and switches, and write the specific reason each truck passes or fails your screen before you watch its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (auction.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Mist coming out of the radiator cap at idle means an engine issue, and a healthy truck costs no more at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (auction [Kevin24Seven - gtS8l93r5cw @ 00:04:18]. A healthy 6.5 fires on the first crank with a smooth idle; a hard) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (start can mean glow plugs or a start control box near $1,000 [Kevin24Seven - gtS8l93r5cw @ 00:09:53]. Verdict: pass.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: configuration_targeting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Filter sold listings for the body configuration you want, such as two-door, soft top, topless, or truck body, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (record the model designations and price ranges you found, noting which configurations consistently draw fewer bidders) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (and lower hammers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Filter GovPlanet sold listings for two-door units with soft top and truck body, because two-doors go for far) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (less, and target M1123s [Kevin24Seven - d2qrhLbKEbI @ 00:02:24]. Topless trucks go for a lot less once bidding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (starts, and brand-new tops in camo, black, white, or tan are on eBay [Kevin24Seven - F0AkAibFp2g @ 00:02:37].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: overtime_walkaway) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Write your walk-away number for the truck before the auction closes, then describe how you will handle) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (repeated 30-second overtime extensions and $100 priority bid steps without chasing the price past the ceiling you set) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (while calm.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: When the clock ends you haven't actually won, because 30-second extensions run four or five times and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (people can outbid you [Kevin24Seven - F0AkAibFp2g @ 00:09:46]. That creep pushed one truck from about $9,500 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (a final win at $12,500. My walk-away: written on paper, taped to the monitor, never raised mid-overtime.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: invoice_and_transport) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Project the full invoice on your target win, including transaction fees, SF-97 fee, and taxes, then add a broker) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (or self-haul transport quote from the pickup site to your home, and record the total landed cost before any repairs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: A $10,200 win invoiced at $12,290.40, built from a $1,030 transaction fee and a $50 SF-97 fee, before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (shipping [Kevin24Seven - gXjTPh7cGHU @ 00:09:22]. A broker driver hauled a truck from Albany, Georgia to St.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Louis, Missouri for about $850, with typical runs of $500 to $1,200 by distance [Kevin24Seven - F0AkAibFp2g @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:12:07].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: first_start_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Describe your first-start procedure for a truck listed as a non-runner, including battery or slave-cable jumping,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (steering and brake checks, and the order in which you will chase hard-start causes, before you commit to tearing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (anything apart.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Jump a listed non-runner with a slave cable from another 24-volt truck first; a 'non-runner' M1097 R1 only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (needed batteries [Rasmussen Equipment - zqnmA4kt0RU @ 00:21:01]. If the brake pedal is equally hard running or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (off, it is a power steering issue, because the pump feeds the hydro-boost brakes [The Midnight Mechanic -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (_tJQ6S_OaBc @ 00:07:42]. Glow plugs get checked first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: title_path) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Identify exactly which ownership document the lot ships with, whether SF-97, MCO, title, or bill of sale only,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (and record what your DMV will accept, whether an insurer will cover the serial, and the expected wait for paperwork.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: You sign the end-user agreement, the bill of sale is $25, the SF-97 is $50, and the clean title arrives in up to) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 11 of 84) Tj ET
 endstream
 endobj
@@ -495,48 +490,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4830 >>
+<< /Length 4338 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Identify exactly which ownership document the lot ships with, whether SF-97, MCO, title, or bill of sale only,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (and record what your DMV will accept, whether an insurer will cover the serial, and the expected wait for paperwork.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: You sign the end-user agreement, the bill of sale is $25, the SF-97 is $50, and the clean title arrives in up to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (eight weeks [Dirt Legal - 9EAPaeoXhFs @ 00:01:46]. A bill of sale does not transfer ownership by itself [Zero Tax) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Tags - uOA3FOVLCGA @ 00:01:35]. Confirm the DMV and an insurer accept the six-digit serial.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: title_red_flags) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: List every title or record red flag on the lot, including a missing MCO, a scrap bill of sale on a DLA lot,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (certificate of destruction, or non-repairable status, and state whether the plan is registration or parts only.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Without the MCO there is no title record nine times out of 10, and the DMV may have to generate a VIN) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ([Wisdom & Authority Title Solutions - -S82T9iXF7Q @ 00:06:31]. Carfax does not cover salvage, so pull autostat or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Vindoctor at $7.99, and skip certificate of destruction titles [AutoHacker - wNIgM_BLGik @ 00:03:20]. Plan:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (registration only.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: true_build_cost) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Build a line-item total for the finished vehicle, covering winning bid, fees, shipping, registration, taxes, titling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (service, top or body kit, maintenance, and a dedicated repair reserve, then compare the bare-bones figure against your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (fully built target.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: A $12,500 win reached $17,777 bare-bones after shipping, registration, taxes, and $2,977.30 in maintenance,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (and $35,547 fully built [Kevin24Seven - Vl0TRUioSn0 @ 00:08:43]. A basic four-man build penciled out at $21,335:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ($11,000 truck with fees, $4,500 soft-top kit, $800 Dirt Legal titling, and $2,500 repairs [Kevin24Seven - d2qrhLbKEbI) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (@ 00:19:39]. Reserve $2,500 for start boxes and TCMs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: idle_hours_and_wear) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Record the odometer and engine hours for the target unit, convert idle hours into equivalent miles, and note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (driveline rust or listing claims you could not verify, so the true wear level drives your bid instead of the odometer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (alone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: One idle hour equals about 33 miles of wear, so 55,000 miles with 6,500 hours reads like about 214,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (miles, while 1,700 hours means an engine barely broken in [Vantor Insider - tBIT1SUqIz8 @ 00:08:24]. A listing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (claiming only a weak brake pedal turned out to be incorrect [Kevin24Seven - Vl0TRUioSn0 @ 00:01:15]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (aluminum body won't rust, but the steel driveline can.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Do not bid until bidding approval is confirmed, the listing passes the blow-by and start screen, the walk-away number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (is written down, the ownership document and DMV path are verified, and the line-item build total includes transport,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (titling, and a $2,500 repair reserve.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.82 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (eight weeks [Dirt Legal - 9EAPaeoXhFs @ 00:01:46]. A bill of sale does not transfer ownership by itself [Zero Tax) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Tags - uOA3FOVLCGA @ 00:01:35]. Confirm the DMV and an insurer accept the six-digit serial.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: title_red_flags) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: List every title or record red flag on the lot, including a missing MCO, a scrap bill of sale on a DLA lot,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (certificate of destruction, or non-repairable status, and state whether the plan is registration or parts only.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Without the MCO there is no title record nine times out of 10, and the DMV may have to generate a VIN) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ([Wisdom & Authority Title Solutions - -S82T9iXF7Q @ 00:06:31]. Carfax does not cover salvage, so pull autostat or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Vindoctor at $7.99, and skip certificate of destruction titles [AutoHacker - wNIgM_BLGik @ 00:03:20]. Plan:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (registration only.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: true_build_cost) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Build a line-item total for the finished vehicle, covering winning bid, fees, shipping, registration, taxes, titling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (service, top or body kit, maintenance, and a dedicated repair reserve, then compare the bare-bones figure against your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (fully built target.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: A $12,500 win reached $17,777 bare-bones after shipping, registration, taxes, and $2,977.30 in maintenance,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (and $35,547 fully built [Kevin24Seven - Vl0TRUioSn0 @ 00:08:43]. A basic four-man build penciled out at $21,335:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ($11,000 truck with fees, $4,500 soft-top kit, $800 Dirt Legal titling, and $2,500 repairs [Kevin24Seven - d2qrhLbKEbI) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (@ 00:19:39]. Reserve $2,500 for start boxes and TCMs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: idle_hours_and_wear) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Record the odometer and engine hours for the target unit, convert idle hours into equivalent miles, and note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (driveline rust or listing claims you could not verify, so the true wear level drives your bid instead of the odometer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (alone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: One idle hour equals about 33 miles of wear, so 55,000 miles with 6,500 hours reads like about 214,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (miles, while 1,700 hours means an engine barely broken in [Vantor Insider - tBIT1SUqIz8 @ 00:08:24]. A listing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (claiming only a weak brake pedal turned out to be incorrect [Kevin24Seven - Vl0TRUioSn0 @ 00:01:15]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (aluminum body won't rust, but the steel driveline can.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Do not bid until bidding approval is confirmed, the listing passes the blow-by and start screen, the walk-away number) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (is written down, the ownership document and DMV path are verified, and the line-item build total includes transport,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (titling, and a $2,500 repair reserve.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 144.50 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 12 of 84) Tj ET
 endstream
 endobj
@@ -544,20 +536,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 31 0 R >>
 endobj
 31 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 13 of 84) Tj ET
 endstream
 endobj
@@ -565,7 +556,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3478 >>
+<< /Length 3771 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -574,35 +565,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Screen DLA tactical trucks, generators, and condemned lots for paperwork traps and hidden service costs, then plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (local school, city, and agency surplus flips with locked pickup, known exit prices, and a tax reserve before a single bid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (goes in.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Pull the lot page, terms of sale, and every rider before filling any field, and keep the open lot numbers beside you while) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (you work.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Treat condition codes as paperwork, not wear: record what the data plate, hour meter, and preservation tag actually) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (show on the unit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Price every lot to landed cost, not hammer price, adding buyer premium, transport, parts, repairs, and any storage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (exposure you could face.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Confirm trailer, pickup vehicle, and helpers inside the removal window before you mark any lot as ready to bid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (For local lots, write the exit price and sold comps first; if the all-in cost lands above your ceiling, strike the lot from the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (list.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: demil_code_and_sf97_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Record the demilitarization code and title paperwork listed for the tactical truck you are watching. Note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (whether the lot confirms an original standard form 97 issued at sale, or only a scrap bill of sale, and decide whether to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (keep bidding.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: Lot screen: Vantor Insider says do not bid on any tactical truck until the lot confirms its demilitarization code) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (and an original standard form 97 issued at the time of sale [Vantor Insider - vkoGZ6Y4EhU @ 00:03:00]. Codes D and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (F are flagged as traps. My lot lists its demil code and an SF97 option, so it stays on the watch list.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: data_plate_and_hour_meter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: text) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Screen DLA tactical trucks, generators, and condemned lots for paperwork traps and hidden service costs, then plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (local school, city, and agency surplus flips with locked pickup, known exit prices, and a tax reserve before a single bid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (goes in.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Pull the lot page, terms of sale, and every rider before filling any field, and keep the open lot numbers beside you while) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (you work.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Treat condition codes as paperwork, not wear: record what the data plate, hour meter, and preservation tag actually) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (show on the unit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Price every lot to landed cost, not hammer price, adding buyer premium, transport, parts, repairs, and any storage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (exposure you could face.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Confirm trailer, pickup vehicle, and helpers inside the removal window before you mark any lot as ready to bid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (For local lots, write the exit price and sold comps first; if the all-in cost lands above your ceiling, strike the lot from the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (list.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: demil_code_and_sf97_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Record the demilitarization code and title paperwork listed for the tactical truck you are watching. Note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (whether the lot confirms an original standard form 97 issued at sale, or only a scrap bill of sale, and decide whether to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (keep bidding.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Lot screen: Vantor Insider says do not bid on any tactical truck until the lot confirms its demilitarization code) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (and an original standard form 97 issued at the time of sale [Vantor Insider - vkoGZ6Y4EhU @ 00:03:00]. Codes D and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (F are flagged as traps. My lot lists its demil code and an SF97 option, so it stays on the watch list.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: data_plate_and_hour_meter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Before placing an offer on any MEP generator, write down the data plate middle digit, the analog hour counter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (reading, and the preservation tag hours. State whether the plate confirms 60 Hz output and whether both hour figures) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (match each other.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 14 of 84) Tj ET
 endstream
 endobj
@@ -610,53 +602,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5452 >>
+<< /Length 5451 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Before placing an offer on any MEP generator, write down the data plate middle digit, the analog hour counter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (reading, and the preservation tag hours. State whether the plate confirms 60 Hz output and whether both hour figures) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (match each other.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Vantor Surplus: always verify the middle digit on the data plate is a zero for 60-Hz output, and check the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (analog hour counter against the preservation tag [Vantor Surplus - VA8oRw7jQuQ @ 00:20:09]. Condemned Tactical) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Quiet Generators sold under condition code H showed 0.8 to 2.4 hours, logged only during the factory acceptance load) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (test.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: landed_cost_gap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Calculate the full landed cost for your target lot by adding buyer premium, transport, parts, and repairs to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (hammer price. Compare the result to the hammer figure and express the difference as a percentage before you set your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (ceiling.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Vantor Insider puts the average gap between the winning hammer price and what a buyer spends to put the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (asset into service at 42% [Vantor Insider - WGe7vjs5ktc @ 00:00:00]. Engine Auction priced a surplus home backup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (install at $1,560 all-in, counting the winning bid, a 10% premium, interlock parts, and 6-gauge SOOW cord [Engine) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Auction - t9kRwYmHNpE @ 00:27:03].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: preserved_engine_first_start) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Write your step-by-step first-start plan for a long-parked or preserved tactical diesel. List how you will turn the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (engine by hand, prime the fuel system, and handle the fuel cell before anyone touches the key or starter.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Vantor Surplus: put a 3/4-inch breaker bar on the front crankshaft damper bolt for two full revolutions, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (work the manual primer for 5 minutes, because pooled preservative oil can bend a forged rod [Vantor Surplus -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (xwqMdeMDNSg @ 00:16:01]. Skip aerosol starting fluid; drain the fuel cell and flush the lines first [Vantor Surplus -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (VKFtBFmCW4U @ 00:13:00].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: environmental_rider_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: For any cheap transformer, communication shelter, or skid chiller you are watching, note whether the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (environmental rider mentions PCBs, asbestos, or hazmat removal. Describe who pays for removal and whether that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (obligation still leaves room for profit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Vantor Insider warns not to bid on a $25 to $100 transformer, communication shelter, or skid chiller until the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (environmental rider on PCBs and asbestos is read [Vantor Insider - vkoGZ6Y4EhU @ 00:15:04]. The same channel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (adds: stop looking at how cheap the current bid is and start calculating why the fleet manager refused to fix it [Vantor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Insider - vkoGZ6Y4EhU @ 00:15:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: removal_window_logistics) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Enter the removal window stated in the terms, the date your trailer and pickup vehicle are confirmed, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (daily storage penalty that applies afterward. Explain how you will finish loading inside the window if the first trip fails.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Vantor Surplus: do not bid until trailer and pickup are lined up inside the 10 working day removal window,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (because daily storage penalties erase the savings [Vantor Surplus - VKFtBFmCW4U @ 00:04:13]. My plan: trailer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (booked for day three, backup rental trailer held for day seven, and the lot's storage rate written beside my maximum) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (bid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: local_sale_source_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Vantor Surplus: always verify the middle digit on the data plate is a zero for 60-Hz output, and check the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (analog hour counter against the preservation tag [Vantor Surplus - VA8oRw7jQuQ @ 00:20:09]. Condemned Tactical) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Quiet Generators sold under condition code H showed 0.8 to 2.4 hours, logged only during the factory acceptance load) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (test.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: landed_cost_gap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Calculate the full landed cost for your target lot by adding buyer premium, transport, parts, and repairs to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (hammer price. Compare the result to the hammer figure and express the difference as a percentage before you set your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (ceiling.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Vantor Insider puts the average gap between the winning hammer price and what a buyer spends to put the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (asset into service at 42% [Vantor Insider - WGe7vjs5ktc @ 00:00:00]. Engine Auction priced a surplus home backup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (install at $1,560 all-in, counting the winning bid, a 10% premium, interlock parts, and 6-gauge SOOW cord [Engine) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Auction - t9kRwYmHNpE @ 00:27:03].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: preserved_engine_first_start) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Write your step-by-step first-start plan for a long-parked or preserved tactical diesel. List how you will turn the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (engine by hand, prime the fuel system, and handle the fuel cell before anyone touches the key or starter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Vantor Surplus: put a 3/4-inch breaker bar on the front crankshaft damper bolt for two full revolutions, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (work the manual primer for 5 minutes, because pooled preservative oil can bend a forged rod [Vantor Surplus -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (xwqMdeMDNSg @ 00:16:01]. Skip aerosol starting fluid; drain the fuel cell and flush the lines first [Vantor Surplus -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (VKFtBFmCW4U @ 00:13:00].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: environmental_rider_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: For any cheap transformer, communication shelter, or skid chiller you are watching, note whether the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (environmental rider mentions PCBs, asbestos, or hazmat removal. Describe who pays for removal and whether that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (obligation still leaves room for profit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Vantor Insider warns not to bid on a $25 to $100 transformer, communication shelter, or skid chiller until the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (environmental rider on PCBs and asbestos is read [Vantor Insider - vkoGZ6Y4EhU @ 00:15:04]. The same channel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (adds: stop looking at how cheap the current bid is and start calculating why the fleet manager refused to fix it [Vantor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Insider - vkoGZ6Y4EhU @ 00:15:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: removal_window_logistics) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Enter the removal window stated in the terms, the date your trailer and pickup vehicle are confirmed, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (daily storage penalty that applies afterward. Explain how you will finish loading inside the window if the first trip fails.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Vantor Surplus: do not bid until trailer and pickup are lined up inside the 10 working day removal window,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (because daily storage penalties erase the savings [Vantor Surplus - VKFtBFmCW4U @ 00:04:13]. My plan: trailer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (booked for day three, backup rental trailer held for day seven, and the lot's storage rate written beside my maximum) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (bid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: local_sale_source_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: List the school districts, cities, police departments, state agencies, and universities near you that sell surplus.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (For each, note the sale format, whether preview days exist, and typical starting prices, so you can plan which sales to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (attend.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 15 of 84) Tj ET
 endstream
 endobj
@@ -664,47 +656,44 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 4723 >>
+<< /Length 4336 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: List the school districts, cities, police departments, state agencies, and universities near you that sell surplus.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (For each, note the sale format, whether preview days exist, and typical starting prices, so you can plan which sales to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (attend.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Local sales run on GovDeals, live auctioneers, and preview-day formats, with starting prices from $5 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ($100. One local seller starts items at $100 and watches them end in the thousands [41NBC - QOcs7dzmhGk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (00:00:35]. At a sale where a box of knives went for six to $800, buyers planned to resell them [Good Day Sacramento -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (1Cxx4l6qQcA @ 00:02:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: exit_price_comps) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Before bidding on any local lot, record at least three sold comparables and the exit price you expect. Then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (calculate your all-in cost as a percentage of retail and confirm it lands inside your target buy ceiling.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Shannon Jean: 'I always tell you don't buy anything unless you know what you can sell it for' [Shannon Jean -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (u0nFlfog1Y0 @ 00:11:46]. Their target is 20-25% of retail all-in, always below 30%; a Costco patio lot with $10,990) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (retail sold for $2,000 and landed at 42%, well above the ceiling [Shannon Jean - i3yWMCnu2ac @ 00:12:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: pickup_and_account_limits) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Note your GovDeals account status, the number of items you can currently win, and the truck or rented trailer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (you will use. Confirm pickup is locked before bidding, since a missed pickup can end your ability to bid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: 2plot ai: new GovDeals accounts are limited to 3 items, and failing to pick up gets you banned, so confirm) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (the truck or a rented U-Haul trailer first [2plot ai - R8bNgZVNLAk @ 00:02:40]. Their San Antonio ISD kitchen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (equipment netted about $1,500 on $1,400 spent after a 6-hour round trip and four months holding [2plot ai -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (R8bNgZVNLAk @ 00:09:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: tax_reserve_and_testing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Describe your testing process for every item before it is listed and the percentage of sales you will set aside for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (taxes. Name where the tax reserve is held so it cannot be spent on trucks, tools, or new inventory.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Chase Thrifts got a PayPal 1099 on about $30,000 in sales, and the $2,500 tax bill wiped out a $2,000 truck) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (fund [Chase Thrifts - aKiF3bLLJJ4 @ 00:04:03]. Liquidation Motivation adds that you need some sort of process for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (testing to make sure everything is good before returned parts hit a listing [Liquidation Motivation - PyTXQNvVkKc @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (00:31:03].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Every watched lot shows a confirmed demil code and SF97 status where applicable, a verified data plate and hour) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (reading for generators, a landed cost with the percentage gap over hammer, a booked pickup inside the removal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (window, sold comps with an exit price, and a funded tax reserve.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Local sales run on GovDeals, live auctioneers, and preview-day formats, with starting prices from $5 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ($100. One local seller starts items at $100 and watches them end in the thousands [41NBC - QOcs7dzmhGk @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:00:35]. At a sale where a box of knives went for six to $800, buyers planned to resell them [Good Day Sacramento -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (1Cxx4l6qQcA @ 00:02:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: exit_price_comps) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Before bidding on any local lot, record at least three sold comparables and the exit price you expect. Then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (calculate your all-in cost as a percentage of retail and confirm it lands inside your target buy ceiling.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Shannon Jean: 'I always tell you don't buy anything unless you know what you can sell it for' [Shannon Jean -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (u0nFlfog1Y0 @ 00:11:46]. Their target is 20-25% of retail all-in, always below 30%; a Costco patio lot with $10,990) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (retail sold for $2,000 and landed at 42%, well above the ceiling [Shannon Jean - i3yWMCnu2ac @ 00:12:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: pickup_and_account_limits) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Note your GovDeals account status, the number of items you can currently win, and the truck or rented trailer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (you will use. Confirm pickup is locked before bidding, since a missed pickup can end your ability to bid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: 2plot ai: new GovDeals accounts are limited to 3 items, and failing to pick up gets you banned, so confirm) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (the truck or a rented U-Haul trailer first [2plot ai - R8bNgZVNLAk @ 00:02:40]. Their San Antonio ISD kitchen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (equipment netted about $1,500 on $1,400 spent after a 6-hour round trip and four months holding [2plot ai -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (R8bNgZVNLAk @ 00:09:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: tax_reserve_and_testing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Describe your testing process for every item before it is listed and the percentage of sales you will set aside for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (taxes. Name where the tax reserve is held so it cannot be spent on trucks, tools, or new inventory.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Chase Thrifts got a PayPal 1099 on about $30,000 in sales, and the $2,500 tax bill wiped out a $2,000 truck) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (fund [Chase Thrifts - aKiF3bLLJJ4 @ 00:04:03]. Liquidation Motivation adds that you need some sort of process for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (testing to make sure everything is good before returned parts hit a listing [Liquidation Motivation - PyTXQNvVkKc @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (00:31:03].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Every watched lot shows a confirmed demil code and SF97 status where applicable, a verified data plate and hour) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (reading for generators, a landed cost with the percentage gap over hammer, a booked pickup inside the removal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (window, sold comps with an exit price, and a funded tax reserve.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 159.72 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 16 of 84) Tj ET
 endstream
 endobj
@@ -712,20 +701,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 17 of 84) Tj ET
 endstream
 endobj
@@ -733,7 +721,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3606 >>
+<< /Length 3986 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -742,35 +730,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn a liquidation pallet or electronics scrap lot into a priced decision by quoting real freight, costing labor, vetting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (suppliers, and grading boards before anything is bought, shipped, or weighed.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Start with local pallets you can pick up yourself before committing cash to truckloads that carry heavy freight risk.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Replace every listed minimum shipping figure with an actual freight quote that includes residential, no-dock, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (liftgate charges.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Cost your own hours and any helper wages as real expenses; a pallet that only covers wages is a wash.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Open, sort, and test every item before listing, and check branded goods against known genuine details.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Strip boards of batteries, heat sinks, tape, and metal trays, then confirm grades with the buyer's own tool before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (shipping.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: sourcing_channel_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Name the pallet source you plan to use first, whether a local pallet seller or an online truckload channel.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Record the expected turnaround from purchase to sale and explain why that channel fits your current cash and storage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (space.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Levi Salas: the difference between pallet buying and truckload buying is freight [Levi Salas | Whatnot Selling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (& Liquidation - bGxomNwtOhQ @ 00:00:00]. They push beginners toward local pallets that turn in two to three days) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (instead of truckloads that took two weeks to arrive. My first source is a local warehouse within an hour's drive, picked) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (up by my own trailer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: real_freight_quote) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Record the listed minimum shipping, the actual freight quote, and every added charge such as residential,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (no-dock, or liftgate fees. Add these to your current bid and write the true all-in total before raising your bid at all.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn a liquidation pallet or electronics scrap lot into a priced decision by quoting real freight, costing labor, vetting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (suppliers, and grading boards before anything is bought, shipped, or weighed.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Start with local pallets you can pick up yourself before committing cash to truckloads that carry heavy freight risk.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Replace every listed minimum shipping figure with an actual freight quote that includes residential, no-dock, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (liftgate charges.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Cost your own hours and any helper wages as real expenses; a pallet that only covers wages is a wash.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Open, sort, and test every item before listing, and check branded goods against known genuine details.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Strip boards of batteries, heat sinks, tape, and metal trays, then confirm grades with the buyer's own tool before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (shipping.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: sourcing_channel_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Name the pallet source you plan to use first, whether a local pallet seller or an online truckload channel.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Record the expected turnaround from purchase to sale and explain why that channel fits your current cash and storage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (space.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Levi Salas: the difference between pallet buying and truckload buying is freight [Levi Salas | Whatnot Selling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (& Liquidation - bGxomNwtOhQ @ 00:00:00]. They push beginners toward local pallets that turn in two to three days) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (instead of truckloads that took two weeks to arrive. My first source is a local warehouse within an hour's drive, picked) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (up by my own trailer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: real_freight_quote) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Record the listed minimum shipping, the actual freight quote, and every added charge such as residential,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (no-dock, or liftgate fees. Add these to your current bid and write the true all-in total before raising your bid at all.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: T.J. Lovelady's $1,999 MSRP lot from Las Vegas advertised $100 minimum shipping, but the actual quote) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (was $543.96, plus $40 residential and $40 no-dock fees, pushing a $280 current bid near $1,000 all-in [T.J. Lovelady -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Lvrvr_hNtcE @ 00:19:19]. Shannon Jean unchecks the $50 liftgate on freighted lots [Shannon Jean - i3yWMCnu2ac) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 18 of 84) Tj ET
 endstream
 endobj
@@ -778,53 +767,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5589 >>
+<< /Length 5449 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: T.J. Lovelady's $1,999 MSRP lot from Las Vegas advertised $100 minimum shipping, but the actual quote) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (was $543.96, plus $40 residential and $40 no-dock fees, pushing a $280 current bid near $1,000 all-in [T.J. Lovelady -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Lvrvr_hNtcE @ 00:19:19]. Shannon Jean unchecks the $50 liftgate on freighted lots [Shannon Jean - i3yWMCnu2ac) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (@ 00:07:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: delivery_site_access) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: State whether your delivery address is commercial or residential, and whether you have a dock, forklift, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (other unloading equipment. Note the driver instructions you will send ahead, including a call request and a map to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (drop point.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: B-Stock: confirm commercial versus residential delivery and dock or forklift access before paying, or liftgate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (and residential fees attach [B-Stock - _JpPAyxnPLc @ 00:03:41]. Treat drivers well: tip them, buy them lunch, request) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (a call 30 minutes before delivery, and text a map to the drop point [B-Stock - _JpPAyxnPLc @ 00:06:26]. My site:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (residential, no dock, pallet jack only.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: buy_price_vs_retail) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Enter the pallet price, the stated retail value, and the percentage of retail you are paying. Then write the share) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (of retail you realistically expect back per item, and check the spread against your fixed costs and selling fees.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Operation Liquidation pays about 15% of retail on jumbo Amazon returns pallets at roughly $500 to $600) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (each and targets $50 to $60 back on each $100 retail item, noting the supplier screens out salvage but not with 100%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (accuracy [Operation Liquidation - f12reX7DS-U @ 00:01:01]. T.J. Lovelady pays roughly 10% of MSRP on lots.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: labor_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Estimate the hours needed to sort, test, photograph, and list everything on the pallet, and the wage cost of that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (labor. Subtract wages, pallet cost, and fees from projected revenue to confirm a real profit remains after every cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Niche Pursuits ran the quick math on three Amazon return pallets: revenue of $4,000 minus wages of $2,500) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (and minus pallet costs of $1,500 left exactly $0 in profit [Niche Pursuits - orDRxYfVypw @ 00:12:16]. Jona Shone) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (netted GBP 385.47 on GBP 1,592.50 gross after Whatnot's 13% fee, with two people working a full day [Jona Shone -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (WG6vp4_R0nc @ 00:42:34].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: supplier_vetting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: List the pallet suppliers you are considering and how you verified each one. Note where they advertise, any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (history you could confirm, and how you will spot counterfeit branded items once the pallet is opened and sorted.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Jona Shone: Facebook 'Amazon pallet return' sellers are full of scams, so stick with known suppliers like) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Gem Wholesale and Stockport Pallet Warehouse [Jona Shone - WG6vp4_R0nc @ 00:43:10]. To verify branded tools,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (they check a NOCO booster: on a genuine unit the rubber molding runs into the screw hole [Jona Shone -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (WG6vp4_R0nc @ 00:15:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: manifest_and_unboxing_checks) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Describe how you will review the manifest before buying and inspect boxes after delivery. Include how you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (check listing availability for each item, how you identify likely unopened stock, and how you test items whose origin is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (unknown.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: T.J. Lovelady checks every ASIN: 'currently unavailable' on Amazon means you would be the only seller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (listing it [T.J. Lovelady - Lvrvr_hNtcE @ 00:13:51]. Operation Liquidation reads factory banding as a sign the box is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (@ 00:07:49].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: delivery_site_access) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: State whether your delivery address is commercial or residential, and whether you have a dock, forklift, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (other unloading equipment. Note the driver instructions you will send ahead, including a call request and a map to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (drop point.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: B-Stock: confirm commercial versus residential delivery and dock or forklift access before paying, or liftgate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (and residential fees attach [B-Stock - _JpPAyxnPLc @ 00:03:41]. Treat drivers well: tip them, buy them lunch, request) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (a call 30 minutes before delivery, and text a map to the drop point [B-Stock - _JpPAyxnPLc @ 00:06:26]. My site:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (residential, no dock, pallet jack only.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: buy_price_vs_retail) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Enter the pallet price, the stated retail value, and the percentage of retail you are paying. Then write the share) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (of retail you realistically expect back per item, and check the spread against your fixed costs and selling fees.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Operation Liquidation pays about 15% of retail on jumbo Amazon returns pallets at roughly $500 to $600) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (each and targets $50 to $60 back on each $100 retail item, noting the supplier screens out salvage but not with 100%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (accuracy [Operation Liquidation - f12reX7DS-U @ 00:01:01]. T.J. Lovelady pays roughly 10% of MSRP on lots.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: labor_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Estimate the hours needed to sort, test, photograph, and list everything on the pallet, and the wage cost of that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (labor. Subtract wages, pallet cost, and fees from projected revenue to confirm a real profit remains after every cost.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Niche Pursuits ran the quick math on three Amazon return pallets: revenue of $4,000 minus wages of $2,500) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (and minus pallet costs of $1,500 left exactly $0 in profit [Niche Pursuits - orDRxYfVypw @ 00:12:16]. Jona Shone) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (netted GBP 385.47 on GBP 1,592.50 gross after Whatnot's 13% fee, with two people working a full day [Jona Shone -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (WG6vp4_R0nc @ 00:42:34].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: supplier_vetting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: List the pallet suppliers you are considering and how you verified each one. Note where they advertise, any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (history you could confirm, and how you will spot counterfeit branded items once the pallet is opened and sorted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Jona Shone: Facebook 'Amazon pallet return' sellers are full of scams, so stick with known suppliers like) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Gem Wholesale and Stockport Pallet Warehouse [Jona Shone - WG6vp4_R0nc @ 00:43:10]. To verify branded tools,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (they check a NOCO booster: on a genuine unit the rubber molding runs into the screw hole [Jona Shone -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (WG6vp4_R0nc @ 00:15:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: manifest_and_unboxing_checks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Describe how you will review the manifest before buying and inspect boxes after delivery. Include how you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (check listing availability for each item, how you identify likely unopened stock, and how you test items whose origin is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (unknown.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: T.J. Lovelady checks every ASIN: 'currently unavailable' on Amazon means you would be the only seller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (listing it [T.J. Lovelady - Lvrvr_hNtcE @ 00:13:51]. Operation Liquidation reads factory banding as a sign the box is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (likely unopened [Operation Liquidation - f12reX7DS-U @ 00:03:01]. You don't know where a pallet came from, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (test them yourself [T.J. Lovelady - 3LlA-ruuv7E @ 00:01:51].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: board_prep_and_grading) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 19 of 84) Tj ET
 endstream
 endobj
@@ -832,46 +821,42 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4384 >>
+<< /Length 3985 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (likely unopened [Operation Liquidation - f12reX7DS-U @ 00:03:01]. You don't know where a pallet came from, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (test them yourself [T.J. Lovelady - 3LlA-ruuv7E @ 00:01:51].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: board_prep_and_grading) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: List every removal step you will complete before a circuit board is weighed or shipped, such as batteries, heat) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (sinks, brackets, tape, and metal trays. Then explain how you will grade borderline boards and confirm the grade.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Storage Unit Scrapper: batteries off, heat sinks off, and tape heat-gunned off before any board ships, or it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (cannot be sent or gets downgraded [Storage Unit Scrapper - 4TJbVuWoX3A @ 00:15:37]. AI grading called some) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (boards high-grade that BoardSort's Fred tool graded low-grade, so run borderline boards through Fred, which allows 50) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (submissions a day [Storage Unit Scrapper - 4TJbVuWoX3A @ 00:04:45].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: scrap_price_ladder) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Build your price ladder for electronics scrap by listing what each category pays at your local yard versus a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (specialty buyer. Include whole laptops, RAM, and IC chips, and note whether the extra labor justifies separating each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (category.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Storage Unit Scrapper reports whole laptops at 15 cents a pound at the local yard, down from 98 cents) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ([Storage Unit Scrapper - 4TJbVuWoX3A @ 00:00:19], RAM at about $54 a pound at BoardSort [Storage Unit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Scrapper - 4TJbVuWoX3A @ 00:21:03], and IC chips at about $15 a pound, roughly 3 lb collected in 8 months) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ([Storage Unit Scrapper - bAvpAOGu8Kw @ 00:09:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: sorting_fee_and_blind_buys) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Before buying any mixed pallet or gaylord of boards, record the asking price, whether you inspected the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (contents, and the sorting fee you would charge or pay. Explain how the price reflects dirties, metal plates, and grading) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (risk.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Shark Scrapper: never buy a pallet or gaylord blind, and walk away unless the mixed-board price already) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (reflects the risk of dirties, metal plates, and mis-graded fractions [Shark Scrapper - 6XObIp5c91U @ 00:19:54]. Their) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (going rate for sorting a client's mixed boards is about 10%, waived once for a new computer-repair client to build) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (goodwill [Shark Scrapper - 6XObIp5c91U @ 00:06:47].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (The pallet or scrap lot shows a real freight quote, all-in cost as a share of retail, labor-adjusted profit above zero, a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (vetted supplier, a manifest and testing plan, prepped and buyer-graded boards, and a price that already reflects blind-lot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (risk.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.50 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.27 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: List every removal step you will complete before a circuit board is weighed or shipped, such as batteries, heat) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (sinks, brackets, tape, and metal trays. Then explain how you will grade borderline boards and confirm the grade.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Storage Unit Scrapper: batteries off, heat sinks off, and tape heat-gunned off before any board ships, or it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (cannot be sent or gets downgraded [Storage Unit Scrapper - 4TJbVuWoX3A @ 00:15:37]. AI grading called some) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (boards high-grade that BoardSort's Fred tool graded low-grade, so run borderline boards through Fred, which allows 50) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (submissions a day [Storage Unit Scrapper - 4TJbVuWoX3A @ 00:04:45].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: scrap_price_ladder) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Build your price ladder for electronics scrap by listing what each category pays at your local yard versus a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (specialty buyer. Include whole laptops, RAM, and IC chips, and note whether the extra labor justifies separating each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (category.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Storage Unit Scrapper reports whole laptops at 15 cents a pound at the local yard, down from 98 cents) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ([Storage Unit Scrapper - 4TJbVuWoX3A @ 00:00:19], RAM at about $54 a pound at BoardSort [Storage Unit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Scrapper - 4TJbVuWoX3A @ 00:21:03], and IC chips at about $15 a pound, roughly 3 lb collected in 8 months) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ([Storage Unit Scrapper - bAvpAOGu8Kw @ 00:09:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: sorting_fee_and_blind_buys) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Before buying any mixed pallet or gaylord of boards, record the asking price, whether you inspected the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (contents, and the sorting fee you would charge or pay. Explain how the price reflects dirties, metal plates, and grading) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (risk.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Shark Scrapper: never buy a pallet or gaylord blind, and walk away unless the mixed-board price already) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (reflects the risk of dirties, metal plates, and mis-graded fractions [Shark Scrapper - 6XObIp5c91U @ 00:19:54]. Their) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (going rate for sorting a client's mixed boards is about 10%, waived once for a new computer-repair client to build) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (goodwill [Shark Scrapper - 6XObIp5c91U @ 00:06:47].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (The pallet or scrap lot shows a real freight quote, all-in cost as a share of retail, labor-adjusted profit above zero, a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (vetted supplier, a manifest and testing plan, prepped and buyer-graded boards, and a price that already reflects blind-lot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (risk.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 190.17 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 20 of 84) Tj ET
 endstream
 endobj
@@ -899,7 +884,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3465 >>
+<< /Length 3765 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -908,35 +893,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Build the paperwork file that lets you buy surplus inventory tax-free, sell to other resellers without audit exposure, bid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (DLA awards at a workable margin, and close surplus-funds claims with every document ready.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Separate the permit from the certificate: one authorizes collecting and remitting sales tax, the other covers inventory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (bought for resale.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Record every registration, form number, and expiration date in one place, and set reminders well before December 31) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (rolls over.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Use the SST form first, then the MTC form, and register directly in states where neither form is accepted.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Keep certificates you accept complete, signed, dated, and plausible on their face, and retain them for at least four years) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (where Texas rules apply.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Answer DLA traceability requests and counteroffers in PDF on the original email thread, and walk away from any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (award whose math fails.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 255.72 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Name: permit_vs_certificate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Prompt: Explain in your own words the difference between your seller's permit and your resale certificate. Note which) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (agency issued each, the registration number, and the purchases where you plan to present the certificate to avoid paying) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (sales tax.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: Kai Ashley ED: a reseller certificate certifies that you do not have to pay sales tax on goods purchased that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (you intend to resell [Kai Ashley ED - -T-caQVAr7g @ 00:00:47]. James Baker CPA puts the stakes plainly: buying a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (million dollars of mice means $70,000 in sales taxes you did not have to pay [James Baker CPA - CiHy9lcx3x4 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (00:01:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: state_registration_steps) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build the paperwork file that lets you buy surplus inventory tax-free, sell to other resellers without audit exposure, bid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (DLA awards at a workable margin, and close surplus-funds claims with every document ready.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Separate the permit from the certificate: one authorizes collecting and remitting sales tax, the other covers inventory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (bought for resale.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Record every registration, form number, and expiration date in one place, and set reminders well before December 31) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (rolls over.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Use the SST form first, then the MTC form, and register directly in states where neither form is accepted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Keep certificates you accept complete, signed, dated, and plausible on their face, and retain them for at least four years) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (where Texas rules apply.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Answer DLA traceability requests and counteroffers in PDF on the original email thread, and walk away from any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (award whose math fails.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 309.60 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Name: permit_vs_certificate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Prompt: Explain in your own words the difference between your seller's permit and your resale certificate. Note which) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (agency issued each, the registration number, and the purchases where you plan to present the certificate to avoid paying) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (sales tax.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: Kai Ashley ED: a reseller certificate certifies that you do not have to pay sales tax on goods purchased that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (you intend to resell [Kai Ashley ED - -T-caQVAr7g @ 00:00:47]. James Baker CPA puts the stakes plainly: buying a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (million dollars of mice means $70,000 in sales taxes you did not have to pay [James Baker CPA - CiHy9lcx3x4 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (00:01:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: state_registration_steps) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: List the state registration steps you completed or still need, including the application form, the identification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (you supplied, and any confirmation email you must forward. Record the date each step finished and any processing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (problem you encountered.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 22 of 84) Tj ET
 endstream
 endobj
@@ -944,53 +930,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5767 >>
+<< /Length 5734 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: List the state registration steps you completed or still need, including the application form, the identification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (you supplied, and any confirmation email you must forward. Record the date each step finished and any processing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (problem you encountered.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: In Florida, the DR-1 online application covers registration. James Baker CPA: with no SSN or visa number,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (enter all ones in the SSN field, then forward the DR-1 confirmation email with a passport or ID photo to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (account-creation mailbox, or the application is never processed [James Baker CPA - L4NQWUrzH6A @ 00:08:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: multistate_form_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: For each vendor, write the ship-to state, whether it accepts the SST form, and whether you fell back to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (MTC form. Flag any state that requires its own registration and note the footnotes you reviewed on the MTC form.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: LedgerGurus: SST plus MTC covers 35 of 45 sales-tax states, while California, Illinois, and roughly 8 others) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (require registration [LedgerGurus: Ecommerce Accounting Experts - It-VnUi3x58 @ 00:01:49]. Their default is the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (SST form first, then the MTC form [LedgerGurus: Ecommerce Accounting Experts - Cn-vsd4HlTE @ 00:10:22]. My) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (vendor ships to Illinois, so registration is required.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: certificate_expiration_calendar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Record each certificate's issue date and expiration date, and list every vendor holding a copy. Note when you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (will send renewed certificates before the next buying cycle and where printed copies are kept for in-store purchases.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Check the certificate date against December 31st and push the new DR-13 to every vendor before the January) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (buying cycle [Santiago Cueto | Miami Business Litigation Lawyer - K5oBesJVonE @ 00:07:40]. Lester John prints) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (about 50 copies a year and keeps them in the glove box and laptop bag [Lester John - 7J3W8esngfU @ 00:03:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: filing_calendar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: List every state where you hold a registration, the filing frequency assigned to each, and the next due date.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Confirm that zero-sales periods are still on your calendar, since a registration carries filing duties even without in-state) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (sales.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: James Baker CPA: verify a return is on the calendar for every registered state, including zero-sales periods,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (because Florida expects a quarterly filing even if you sell zero inside the state [James Baker CPA - L4NQWUrzH6A @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:09:25]. My calendar: Florida quarterly, next return due after the current quarter closes, zero sales reported if nothing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (sold in-state.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: retailer_exemption_list) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: List the retailers where you plan to request a tax exemption, sorting them into yes, maybe, and definite no) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (groups. Note how you will submit the exemption, such as online chat, and what you will do if a retailer refuses.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Jack Hagwell: confirm a retailer sits on the yes list and not with Target-style definite nos that ban resellers on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (sight [Jack Hagwell - iNfW7YXuTOA @ 00:12:50]. They use online chat for cart-level exemptions to avoid questions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (about unit counts [Jack Hagwell - iNfW7YXuTOA @ 00:09:14], and would rather pay the sales tax than get banned) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm ([Jack Hagwell - iNfW7YXuTOA @ 00:11:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: certificate_misuse_guardrails) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Describe which purchases qualify for your resale certificate and which do not. List the items you resell, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (personal purchases you will always pay tax on, and the penalty exposure you face if the certificate is misused.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: T-SHIRT KINGS: only claim it on things you resell, like blanks that become customer shirts; getting one just) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: In Florida, the DR-1 online application covers registration. James Baker CPA: with no SSN or visa number,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (enter all ones in the SSN field, then forward the DR-1 confirmation email with a passport or ID photo to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (account-creation mailbox, or the application is never processed [James Baker CPA - L4NQWUrzH6A @ 00:08:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: multistate_form_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: For each vendor, write the ship-to state, whether it accepts the SST form, and whether you fell back to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (MTC form. Flag any state that requires its own registration and note the footnotes you reviewed on the MTC form.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: LedgerGurus: SST plus MTC covers 35 of 45 sales-tax states, while California, Illinois, and roughly 8 others) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (require registration [LedgerGurus: Ecommerce Accounting Experts - It-VnUi3x58 @ 00:01:49]. Their default is the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (SST form first, then the MTC form [LedgerGurus: Ecommerce Accounting Experts - Cn-vsd4HlTE @ 00:10:22]. My) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (vendor ships to Illinois, so registration is required.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: certificate_expiration_calendar) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Record each certificate's issue date and expiration date, and list every vendor holding a copy. Note when you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (will send renewed certificates before the next buying cycle and where printed copies are kept for in-store purchases.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Check the certificate date against December 31st and push the new DR-13 to every vendor before the January) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (buying cycle [Santiago Cueto | Miami Business Litigation Lawyer - K5oBesJVonE @ 00:07:40]. Lester John prints) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (about 50 copies a year and keeps them in the glove box and laptop bag [Lester John - 7J3W8esngfU @ 00:03:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: filing_calendar) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: List every state where you hold a registration, the filing frequency assigned to each, and the next due date.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Confirm that zero-sales periods are still on your calendar, since a registration carries filing duties even without in-state) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (sales.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: James Baker CPA: verify a return is on the calendar for every registered state, including zero-sales periods,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (because Florida expects a quarterly filing even if you sell zero inside the state [James Baker CPA - L4NQWUrzH6A @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:09:25]. My calendar: Florida quarterly, next return due after the current quarter closes, zero sales reported if nothing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (sold in-state.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: retailer_exemption_list) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: List the retailers where you plan to request a tax exemption, sorting them into yes, maybe, and definite no) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (groups. Note how you will submit the exemption, such as online chat, and what you will do if a retailer refuses.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Jack Hagwell: confirm a retailer sits on the yes list and not with Target-style definite nos that ban resellers on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (sight [Jack Hagwell - iNfW7YXuTOA @ 00:12:50]. They use online chat for cart-level exemptions to avoid questions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (about unit counts [Jack Hagwell - iNfW7YXuTOA @ 00:09:14], and would rather pay the sales tax than get banned) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm ([Jack Hagwell - iNfW7YXuTOA @ 00:11:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: certificate_misuse_guardrails) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Describe which purchases qualify for your resale certificate and which do not. List the items you resell, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (personal purchases you will always pay tax on, and the penalty exposure you face if the certificate is misused.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: T-SHIRT KINGS: only claim it on things you resell, like blanks that become customer shirts; getting one just) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (to dodge tax is fraud [T-SHIRT KINGS - 1YNFxlnPOZM @ 00:01:59]. In California, misuse brings the tax due plus a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (penalty of 10% of the tax or $500, whichever is more, per purchase [Matt Sokol Business - vwdB1U0_hGs @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (00:04:28].) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 23 of 84) Tj ET
 endstream
 endobj
@@ -998,47 +984,44 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4572 >>
+<< /Length 4210 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (to dodge tax is fraud [T-SHIRT KINGS - 1YNFxlnPOZM @ 00:01:59]. In California, misuse brings the tax due plus a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (penalty of 10% of the tax or $500, whichever is more, per purchase [Matt Sokol Business - vwdB1U0_hGs @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:04:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: buyer_certificate_file) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: When you sell tax-free to another reseller, record what is on file: a complete, signed, dated certificate, its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (stated reason, and any lookup you ran. Note the deadline for collecting missing certificates and how long you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (retain them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Hold a complete, signed, dated certificate whose stated reason matches what the customer buys [Tax Expert) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Today - WZL5m9rfNSQ @ 00:03:37]. Texas gives 90 days after written Comptroller notice and expects certificates) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (kept at least 4 years [Tax Expert Today - WZL5m9rfNSQ @ 00:03:20]. New York cuts off single-use certificates at 90) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (days [Sales Tax Sisters - uZA19ayitYY @ 00:16:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: dla_bid_and_award_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: For each DLA DIBBS quote, record vendor cost, packaging, inspection, and your target margin. Note the PR) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (number type, the inspection boxes on the award, any IDC minimum, and whether you would accept or refuse a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (counteroffer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Tristan Thomas targets a 10% to 15% margin, since 20% to 25% gets underbid [Secureframe - v7nJCLRc0uo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (@ 00:38:03]. A PR number of 1-0-0 means an estimated IDC quantity, while 700 or 090 means a firm quantity [Tris10) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (@ MeND - sG-wAF0b7kQ @ 00:15:16]. MeND has refused counteroffers with an informal cost breakdown and still) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (won [Tris10 @ MeND - Y895jCYSE5A @ 00:08:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: surplus_funds_claim_file) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: For a surplus-funds claim, list the documents you ordered, the date the signed contract arrived, and the date the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (claim was filed. Record your due diligence on debts and liens, and compare any attorney fee against the claimant's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (share.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Overage Acquisition: once the signed contract arrives, order the grant deed, not the tax deed, at about $4 per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (copy via Property Radar [Overage Acquisition - X_Oq8vv4j_c @ 00:01:22]. Check for any additional debt or liens) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([Money Making Juggernaut - KdtNDjlE4WQ @ 00:01:03]. A $2,500 attorney fee on $19,000 failed; $1,250) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (contingency worked [Money Making Juggernaut - MmWoRR82S9g @ 00:04:46].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Your file holds the permit and certificate numbers, a completed registration log, a vendor-by-vendor SST or MTC) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (record, a renewal calendar, a filing calendar including zero-sales periods, a retailer exemption list, misuse guardrails, a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (complete certificate file for tax-free sales, a priced DLA bid sheet, and a documented surplus-funds claim.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: buyer_certificate_file) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: When you sell tax-free to another reseller, record what is on file: a complete, signed, dated certificate, its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (stated reason, and any lookup you ran. Note the deadline for collecting missing certificates and how long you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (retain them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Hold a complete, signed, dated certificate whose stated reason matches what the customer buys [Tax Expert) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Today - WZL5m9rfNSQ @ 00:03:37]. Texas gives 90 days after written Comptroller notice and expects certificates) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (kept at least 4 years [Tax Expert Today - WZL5m9rfNSQ @ 00:03:20]. New York cuts off single-use certificates at 90) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (days [Sales Tax Sisters - uZA19ayitYY @ 00:16:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: dla_bid_and_award_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: For each DLA DIBBS quote, record vendor cost, packaging, inspection, and your target margin. Note the PR) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (number type, the inspection boxes on the award, any IDC minimum, and whether you would accept or refuse a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (counteroffer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Tristan Thomas targets a 10% to 15% margin, since 20% to 25% gets underbid [Secureframe - v7nJCLRc0uo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (@ 00:38:03]. A PR number of 1-0-0 means an estimated IDC quantity, while 700 or 090 means a firm quantity [Tris10) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (@ MeND - sG-wAF0b7kQ @ 00:15:16]. MeND has refused counteroffers with an informal cost breakdown and still) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (won [Tris10 @ MeND - Y895jCYSE5A @ 00:08:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: surplus_funds_claim_file) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: For a surplus-funds claim, list the documents you ordered, the date the signed contract arrived, and the date the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (claim was filed. Record your due diligence on debts and liens, and compare any attorney fee against the claimant's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (share.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Overage Acquisition: once the signed contract arrives, order the grant deed, not the tax deed, at about $4 per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (copy via Property Radar [Overage Acquisition - X_Oq8vv4j_c @ 00:01:22]. Check for any additional debt or liens) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm ([Money Making Juggernaut - KdtNDjlE4WQ @ 00:01:03]. A $2,500 attorney fee on $19,000 failed; $1,250) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (contingency worked [Money Making Juggernaut - MmWoRR82S9g @ 00:04:46].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Your file holds the permit and certificate numbers, a completed registration log, a vendor-by-vendor SST or MTC) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (record, a renewal calendar, a filing calendar including zero-sales periods, a retailer exemption list, misuse guardrails, a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (complete certificate file for tax-free sales, a priced DLA bid sheet, and a documented surplus-funds claim.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 159.72 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 24 of 84) Tj ET
 endstream
 endobj
@@ -1046,20 +1029,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 25 of 84) Tj ET
 endstream
 endobj
@@ -6073,596 +6055,596 @@ xref
 0000001196 00000 n 
 0000001987 00000 n 
 0000002133 00000 n 
-0000005883 00000 n 
-0000006031 00000 n 
-0000011499 00000 n 
-0000011647 00000 n 
-0000016558 00000 n 
-0000016706 00000 n 
-0000017499 00000 n 
-0000017647 00000 n 
-0000021343 00000 n 
-0000021491 00000 n 
-0000026926 00000 n 
-0000027074 00000 n 
-0000031999 00000 n 
-0000032147 00000 n 
-0000033074 00000 n 
-0000033222 00000 n 
-0000036872 00000 n 
-0000037020 00000 n 
-0000042447 00000 n 
-0000042595 00000 n 
-0000047478 00000 n 
-0000047626 00000 n 
-0000048350 00000 n 
-0000048498 00000 n 
-0000052029 00000 n 
-0000052177 00000 n 
-0000057682 00000 n 
-0000057830 00000 n 
-0000062606 00000 n 
-0000062754 00000 n 
-0000063478 00000 n 
-0000063626 00000 n 
-0000067285 00000 n 
-0000067433 00000 n 
-0000073075 00000 n 
-0000073223 00000 n 
-0000077660 00000 n 
-0000077808 00000 n 
-0000078468 00000 n 
-0000078616 00000 n 
-0000082134 00000 n 
-0000082282 00000 n 
-0000088102 00000 n 
-0000088250 00000 n 
-0000092875 00000 n 
-0000093023 00000 n 
-0000093747 00000 n 
-0000093923 00000 n 
-0000094100 00000 n 
-0000094276 00000 n 
-0000094453 00000 n 
-0000094629 00000 n 
-0000094806 00000 n 
-0000095006 00000 n 
-0000100153 00000 n 
-0000100330 00000 n 
-0000100508 00000 n 
-0000100683 00000 n 
-0000100859 00000 n 
-0000101035 00000 n 
-0000101212 00000 n 
-0000101386 00000 n 
-0000101561 00000 n 
-0000101775 00000 n 
-0000107008 00000 n 
-0000107183 00000 n 
-0000107359 00000 n 
-0000107535 00000 n 
-0000107712 00000 n 
-0000107887 00000 n 
-0000108063 00000 n 
-0000108263 00000 n 
-0000113488 00000 n 
-0000113663 00000 n 
-0000113839 00000 n 
-0000114015 00000 n 
-0000114192 00000 n 
-0000114367 00000 n 
-0000114543 00000 n 
-0000114719 00000 n 
-0000114895 00000 n 
-0000115109 00000 n 
-0000120541 00000 n 
-0000120716 00000 n 
-0000120892 00000 n 
-0000121068 00000 n 
-0000121245 00000 n 
-0000121421 00000 n 
-0000121598 00000 n 
-0000121798 00000 n 
-0000127082 00000 n 
-0000127258 00000 n 
-0000127435 00000 n 
-0000127612 00000 n 
-0000127790 00000 n 
-0000127968 00000 n 
-0000128147 00000 n 
-0000128324 00000 n 
-0000128501 00000 n 
-0000128725 00000 n 
-0000133767 00000 n 
-0000133945 00000 n 
-0000134124 00000 n 
-0000134301 00000 n 
-0000134479 00000 n 
-0000134656 00000 n 
-0000134834 00000 n 
-0000135008 00000 n 
-0000135224 00000 n 
-0000139963 00000 n 
-0000140140 00000 n 
-0000140316 00000 n 
-0000140493 00000 n 
-0000140670 00000 n 
-0000140848 00000 n 
-0000141025 00000 n 
-0000141203 00000 n 
-0000141419 00000 n 
-0000146553 00000 n 
-0000146728 00000 n 
-0000146904 00000 n 
-0000147079 00000 n 
-0000147255 00000 n 
-0000147430 00000 n 
-0000147606 00000 n 
-0000147783 00000 n 
-0000147961 00000 n 
-0000148185 00000 n 
-0000153386 00000 n 
-0000153563 00000 n 
-0000153741 00000 n 
-0000153918 00000 n 
-0000154096 00000 n 
-0000154273 00000 n 
-0000154451 00000 n 
-0000154626 00000 n 
-0000154802 00000 n 
-0000155026 00000 n 
-0000159955 00000 n 
-0000160132 00000 n 
-0000160310 00000 n 
-0000160488 00000 n 
-0000160667 00000 n 
-0000160844 00000 n 
-0000161022 00000 n 
-0000161230 00000 n 
-0000166611 00000 n 
-0000166788 00000 n 
-0000166966 00000 n 
-0000167143 00000 n 
-0000167321 00000 n 
-0000167498 00000 n 
-0000167676 00000 n 
-0000167853 00000 n 
-0000168031 00000 n 
-0000168255 00000 n 
-0000173685 00000 n 
-0000173862 00000 n 
-0000174040 00000 n 
-0000174218 00000 n 
-0000174397 00000 n 
-0000174575 00000 n 
-0000174754 00000 n 
-0000174929 00000 n 
-0000175145 00000 n 
-0000180447 00000 n 
-0000180625 00000 n 
-0000180802 00000 n 
-0000180980 00000 n 
-0000181158 00000 n 
-0000181337 00000 n 
-0000181514 00000 n 
-0000181692 00000 n 
-0000181908 00000 n 
-0000187323 00000 n 
-0000187501 00000 n 
-0000187680 00000 n 
-0000187857 00000 n 
-0000188035 00000 n 
-0000188212 00000 n 
-0000188390 00000 n 
-0000188566 00000 n 
-0000188742 00000 n 
-0000188966 00000 n 
-0000194109 00000 n 
-0000194286 00000 n 
-0000194464 00000 n 
-0000194640 00000 n 
-0000194817 00000 n 
-0000194994 00000 n 
-0000195172 00000 n 
-0000195380 00000 n 
-0000200485 00000 n 
-0000200663 00000 n 
-0000200842 00000 n 
-0000201018 00000 n 
-0000201195 00000 n 
-0000201372 00000 n 
-0000201550 00000 n 
-0000201727 00000 n 
-0000201905 00000 n 
-0000202129 00000 n 
-0000207145 00000 n 
-0000207321 00000 n 
-0000207498 00000 n 
-0000207675 00000 n 
-0000207853 00000 n 
-0000208031 00000 n 
-0000208210 00000 n 
-0000208387 00000 n 
-0000208565 00000 n 
-0000208789 00000 n 
-0000213612 00000 n 
-0000213788 00000 n 
-0000213965 00000 n 
-0000214142 00000 n 
-0000214320 00000 n 
-0000214498 00000 n 
-0000214677 00000 n 
-0000214852 00000 n 
-0000215068 00000 n 
-0000220270 00000 n 
-0000220448 00000 n 
-0000220626 00000 n 
-0000220805 00000 n 
-0000220982 00000 n 
-0000221160 00000 n 
-0000221337 00000 n 
-0000221515 00000 n 
-0000221731 00000 n 
-0000226885 00000 n 
-0000227062 00000 n 
-0000227240 00000 n 
-0000227417 00000 n 
-0000227595 00000 n 
-0000227772 00000 n 
-0000227950 00000 n 
-0000228158 00000 n 
-0000233711 00000 n 
-0000233888 00000 n 
-0000234066 00000 n 
-0000234243 00000 n 
-0000234421 00000 n 
-0000234598 00000 n 
-0000234776 00000 n 
-0000234953 00000 n 
-0000235131 00000 n 
-0000235355 00000 n 
-0000240726 00000 n 
-0000240903 00000 n 
-0000241081 00000 n 
-0000241258 00000 n 
-0000241436 00000 n 
-0000241613 00000 n 
-0000241791 00000 n 
-0000241999 00000 n 
-0000247317 00000 n 
-0000247494 00000 n 
-0000247672 00000 n 
-0000247849 00000 n 
-0000248027 00000 n 
-0000248204 00000 n 
-0000248382 00000 n 
-0000248558 00000 n 
-0000248735 00000 n 
-0000248959 00000 n 
-0000254217 00000 n 
-0000254394 00000 n 
-0000254572 00000 n 
-0000254749 00000 n 
-0000254927 00000 n 
-0000255105 00000 n 
-0000255284 00000 n 
-0000255492 00000 n 
-0000260766 00000 n 
-0000260944 00000 n 
-0000261123 00000 n 
-0000261301 00000 n 
-0000261480 00000 n 
-0000261657 00000 n 
-0000261835 00000 n 
-0000262011 00000 n 
-0000262188 00000 n 
-0000262412 00000 n 
-0000267399 00000 n 
-0000267575 00000 n 
-0000267752 00000 n 
-0000267929 00000 n 
-0000268107 00000 n 
-0000268284 00000 n 
-0000268462 00000 n 
-0000268639 00000 n 
-0000268817 00000 n 
-0000269041 00000 n 
-0000274213 00000 n 
-0000274390 00000 n 
-0000274568 00000 n 
-0000274745 00000 n 
-0000274923 00000 n 
-0000275099 00000 n 
-0000275276 00000 n 
-0000275454 00000 n 
-0000275632 00000 n 
-0000275856 00000 n 
-0000280953 00000 n 
-0000281130 00000 n 
-0000281308 00000 n 
-0000281485 00000 n 
-0000281663 00000 n 
-0000281839 00000 n 
-0000282016 00000 n 
-0000282224 00000 n 
-0000287391 00000 n 
-0000287569 00000 n 
-0000287748 00000 n 
-0000287926 00000 n 
-0000288105 00000 n 
-0000288282 00000 n 
-0000288460 00000 n 
-0000288636 00000 n 
-0000288812 00000 n 
-0000289036 00000 n 
-0000294573 00000 n 
-0000294750 00000 n 
-0000294928 00000 n 
-0000295105 00000 n 
-0000295283 00000 n 
-0000295460 00000 n 
-0000295638 00000 n 
-0000295846 00000 n 
-0000301243 00000 n 
-0000301420 00000 n 
-0000301598 00000 n 
-0000301775 00000 n 
-0000301953 00000 n 
-0000302131 00000 n 
-0000302310 00000 n 
-0000302487 00000 n 
-0000302665 00000 n 
-0000302889 00000 n 
-0000308309 00000 n 
-0000308487 00000 n 
-0000308666 00000 n 
-0000308843 00000 n 
-0000309021 00000 n 
-0000309197 00000 n 
-0000309374 00000 n 
-0000309582 00000 n 
-0000314839 00000 n 
-0000315016 00000 n 
-0000315194 00000 n 
-0000315372 00000 n 
-0000315551 00000 n 
-0000315727 00000 n 
-0000315904 00000 n 
-0000316081 00000 n 
-0000316259 00000 n 
-0000316483 00000 n 
-0000321973 00000 n 
-0000322151 00000 n 
-0000322330 00000 n 
-0000322506 00000 n 
-0000322683 00000 n 
-0000322861 00000 n 
-0000323040 00000 n 
-0000323215 00000 n 
-0000323431 00000 n 
-0000328271 00000 n 
-0000328449 00000 n 
-0000328626 00000 n 
-0000328804 00000 n 
-0000328981 00000 n 
-0000329159 00000 n 
-0000329336 00000 n 
-0000329514 00000 n 
-0000329730 00000 n 
-0000334710 00000 n 
-0000334887 00000 n 
-0000335065 00000 n 
-0000335242 00000 n 
-0000335420 00000 n 
-0000335597 00000 n 
-0000335775 00000 n 
-0000335952 00000 n 
-0000336130 00000 n 
-0000336354 00000 n 
-0000341200 00000 n 
-0000341377 00000 n 
-0000341555 00000 n 
-0000341733 00000 n 
-0000341912 00000 n 
-0000342088 00000 n 
-0000342265 00000 n 
-0000342443 00000 n 
-0000342622 00000 n 
-0000342846 00000 n 
-0000348172 00000 n 
-0000348349 00000 n 
-0000348527 00000 n 
-0000348704 00000 n 
-0000348882 00000 n 
-0000349058 00000 n 
-0000349235 00000 n 
-0000349410 00000 n 
-0000349585 00000 n 
-0000349809 00000 n 
-0000354887 00000 n 
-0000355063 00000 n 
-0000355240 00000 n 
-0000355417 00000 n 
-0000355595 00000 n 
-0000355772 00000 n 
-0000355950 00000 n 
-0000356158 00000 n 
-0000361023 00000 n 
-0000361201 00000 n 
-0000361380 00000 n 
-0000361557 00000 n 
-0000361735 00000 n 
-0000361912 00000 n 
-0000362090 00000 n 
-0000362267 00000 n 
-0000362445 00000 n 
-0000362669 00000 n 
-0000367868 00000 n 
-0000368043 00000 n 
-0000368219 00000 n 
-0000368396 00000 n 
-0000368574 00000 n 
-0000368752 00000 n 
-0000368931 00000 n 
-0000369108 00000 n 
-0000369285 00000 n 
-0000369509 00000 n 
-0000374534 00000 n 
-0000374712 00000 n 
-0000374891 00000 n 
-0000375069 00000 n 
-0000375248 00000 n 
-0000375425 00000 n 
-0000375603 00000 n 
-0000375778 00000 n 
-0000375994 00000 n 
-0000380950 00000 n 
-0000381128 00000 n 
-0000381305 00000 n 
-0000381483 00000 n 
-0000381659 00000 n 
-0000381836 00000 n 
-0000382013 00000 n 
-0000382191 00000 n 
-0000382407 00000 n 
-0000387402 00000 n 
-0000387579 00000 n 
-0000387757 00000 n 
-0000387934 00000 n 
-0000388112 00000 n 
-0000388289 00000 n 
-0000388467 00000 n 
-0000388643 00000 n 
-0000388820 00000 n 
-0000389044 00000 n 
-0000394002 00000 n 
-0000394179 00000 n 
-0000394357 00000 n 
-0000394533 00000 n 
-0000394710 00000 n 
-0000394887 00000 n 
-0000395065 00000 n 
-0000395242 00000 n 
-0000395419 00000 n 
-0000395643 00000 n 
-0000400784 00000 n 
-0000400961 00000 n 
-0000401139 00000 n 
-0000401316 00000 n 
-0000401494 00000 n 
-0000401671 00000 n 
-0000401849 00000 n 
-0000402024 00000 n 
-0000402240 00000 n 
-0000407363 00000 n 
-0000407541 00000 n 
-0000407717 00000 n 
-0000407894 00000 n 
-0000408071 00000 n 
-0000408249 00000 n 
-0000408425 00000 n 
-0000408602 00000 n 
-0000408818 00000 n 
-0000414134 00000 n 
-0000414309 00000 n 
-0000414485 00000 n 
-0000414662 00000 n 
-0000414840 00000 n 
-0000415018 00000 n 
-0000415197 00000 n 
-0000415372 00000 n 
-0000415548 00000 n 
-0000415772 00000 n 
-0000420965 00000 n 
-0000421141 00000 n 
-0000421318 00000 n 
-0000421494 00000 n 
-0000421671 00000 n 
-0000421848 00000 n 
-0000422026 00000 n 
-0000422234 00000 n 
-0000427775 00000 n 
-0000427952 00000 n 
-0000428130 00000 n 
-0000428307 00000 n 
-0000428485 00000 n 
-0000428661 00000 n 
-0000428838 00000 n 
-0000429015 00000 n 
-0000429193 00000 n 
-0000429417 00000 n 
-0000434719 00000 n 
-0000434896 00000 n 
-0000435074 00000 n 
-0000435251 00000 n 
-0000435429 00000 n 
-0000435606 00000 n 
-0000435784 00000 n 
-0000435959 00000 n 
-0000436135 00000 n 
-0000436359 00000 n 
-0000441869 00000 n 
-0000442045 00000 n 
-0000442222 00000 n 
-0000442399 00000 n 
-0000442577 00000 n 
-0000442754 00000 n 
-0000442932 00000 n 
-0000443140 00000 n 
-0000448618 00000 n 
-0000448794 00000 n 
-0000448971 00000 n 
-0000449148 00000 n 
-0000449326 00000 n 
-0000449503 00000 n 
-0000449681 00000 n 
-0000449858 00000 n 
-0000450036 00000 n 
-0000450260 00000 n 
-0000455457 00000 n 
-0000455634 00000 n 
-0000455812 00000 n 
-0000455988 00000 n 
-0000456165 00000 n 
-0000456342 00000 n 
-0000456520 00000 n 
-0000456696 00000 n 
-0000456872 00000 n 
-0000457096 00000 n 
-0000462510 00000 n 
-0000462686 00000 n 
-0000462863 00000 n 
-0000463039 00000 n 
-0000463216 00000 n 
-0000463393 00000 n 
-0000463571 00000 n 
-0000463779 00000 n 
-0000469070 00000 n 
-0000469247 00000 n 
-0000469425 00000 n 
-0000469602 00000 n 
-0000469780 00000 n 
-0000469956 00000 n 
-0000470133 00000 n 
-0000470310 00000 n 
-0000470488 00000 n 
-0000470712 00000 n 
-0000476038 00000 n 
-0000476216 00000 n 
-0000476395 00000 n 
-0000476572 00000 n 
-0000476750 00000 n 
-0000476927 00000 n 
-0000477105 00000 n 
-0000477280 00000 n 
-0000477456 00000 n 
-0000477680 00000 n 
-0000483012 00000 n 
-0000483189 00000 n 
-0000483367 00000 n 
-0000483543 00000 n 
+0000006075 00000 n 
+0000006223 00000 n 
+0000011787 00000 n 
+0000011935 00000 n 
+0000016534 00000 n 
+0000016682 00000 n 
+0000017341 00000 n 
+0000017489 00000 n 
+0000021386 00000 n 
+0000021534 00000 n 
+0000026867 00000 n 
+0000027015 00000 n 
+0000031886 00000 n 
+0000032034 00000 n 
+0000032757 00000 n 
+0000032905 00000 n 
+0000036750 00000 n 
+0000036898 00000 n 
+0000042528 00000 n 
+0000042676 00000 n 
+0000047067 00000 n 
+0000047215 00000 n 
+0000047875 00000 n 
+0000048023 00000 n 
+0000051847 00000 n 
+0000051995 00000 n 
+0000057499 00000 n 
+0000057647 00000 n 
+0000062036 00000 n 
+0000062184 00000 n 
+0000062844 00000 n 
+0000062992 00000 n 
+0000067031 00000 n 
+0000067179 00000 n 
+0000072681 00000 n 
+0000072829 00000 n 
+0000076867 00000 n 
+0000077015 00000 n 
+0000077675 00000 n 
+0000077823 00000 n 
+0000081641 00000 n 
+0000081789 00000 n 
+0000087576 00000 n 
+0000087724 00000 n 
+0000091987 00000 n 
+0000092135 00000 n 
+0000092795 00000 n 
+0000092971 00000 n 
+0000093148 00000 n 
+0000093324 00000 n 
+0000093501 00000 n 
+0000093677 00000 n 
+0000093854 00000 n 
+0000094054 00000 n 
+0000099201 00000 n 
+0000099378 00000 n 
+0000099556 00000 n 
+0000099731 00000 n 
+0000099907 00000 n 
+0000100083 00000 n 
+0000100260 00000 n 
+0000100434 00000 n 
+0000100609 00000 n 
+0000100823 00000 n 
+0000106056 00000 n 
+0000106231 00000 n 
+0000106407 00000 n 
+0000106583 00000 n 
+0000106760 00000 n 
+0000106935 00000 n 
+0000107111 00000 n 
+0000107311 00000 n 
+0000112536 00000 n 
+0000112711 00000 n 
+0000112887 00000 n 
+0000113063 00000 n 
+0000113240 00000 n 
+0000113415 00000 n 
+0000113591 00000 n 
+0000113767 00000 n 
+0000113943 00000 n 
+0000114157 00000 n 
+0000119589 00000 n 
+0000119764 00000 n 
+0000119940 00000 n 
+0000120116 00000 n 
+0000120293 00000 n 
+0000120469 00000 n 
+0000120646 00000 n 
+0000120846 00000 n 
+0000126130 00000 n 
+0000126306 00000 n 
+0000126483 00000 n 
+0000126660 00000 n 
+0000126838 00000 n 
+0000127016 00000 n 
+0000127195 00000 n 
+0000127372 00000 n 
+0000127549 00000 n 
+0000127773 00000 n 
+0000132815 00000 n 
+0000132993 00000 n 
+0000133172 00000 n 
+0000133349 00000 n 
+0000133527 00000 n 
+0000133704 00000 n 
+0000133882 00000 n 
+0000134056 00000 n 
+0000134272 00000 n 
+0000139011 00000 n 
+0000139188 00000 n 
+0000139364 00000 n 
+0000139541 00000 n 
+0000139718 00000 n 
+0000139896 00000 n 
+0000140073 00000 n 
+0000140251 00000 n 
+0000140467 00000 n 
+0000145601 00000 n 
+0000145776 00000 n 
+0000145952 00000 n 
+0000146127 00000 n 
+0000146303 00000 n 
+0000146478 00000 n 
+0000146654 00000 n 
+0000146831 00000 n 
+0000147009 00000 n 
+0000147233 00000 n 
+0000152434 00000 n 
+0000152611 00000 n 
+0000152789 00000 n 
+0000152966 00000 n 
+0000153144 00000 n 
+0000153321 00000 n 
+0000153499 00000 n 
+0000153674 00000 n 
+0000153850 00000 n 
+0000154074 00000 n 
+0000159003 00000 n 
+0000159180 00000 n 
+0000159358 00000 n 
+0000159536 00000 n 
+0000159715 00000 n 
+0000159892 00000 n 
+0000160070 00000 n 
+0000160278 00000 n 
+0000165659 00000 n 
+0000165836 00000 n 
+0000166014 00000 n 
+0000166191 00000 n 
+0000166369 00000 n 
+0000166546 00000 n 
+0000166724 00000 n 
+0000166901 00000 n 
+0000167079 00000 n 
+0000167303 00000 n 
+0000172733 00000 n 
+0000172910 00000 n 
+0000173088 00000 n 
+0000173266 00000 n 
+0000173445 00000 n 
+0000173623 00000 n 
+0000173802 00000 n 
+0000173977 00000 n 
+0000174193 00000 n 
+0000179495 00000 n 
+0000179673 00000 n 
+0000179850 00000 n 
+0000180028 00000 n 
+0000180206 00000 n 
+0000180385 00000 n 
+0000180562 00000 n 
+0000180740 00000 n 
+0000180956 00000 n 
+0000186371 00000 n 
+0000186549 00000 n 
+0000186728 00000 n 
+0000186905 00000 n 
+0000187083 00000 n 
+0000187260 00000 n 
+0000187438 00000 n 
+0000187614 00000 n 
+0000187790 00000 n 
+0000188014 00000 n 
+0000193157 00000 n 
+0000193334 00000 n 
+0000193512 00000 n 
+0000193688 00000 n 
+0000193865 00000 n 
+0000194042 00000 n 
+0000194220 00000 n 
+0000194428 00000 n 
+0000199533 00000 n 
+0000199711 00000 n 
+0000199890 00000 n 
+0000200066 00000 n 
+0000200243 00000 n 
+0000200420 00000 n 
+0000200598 00000 n 
+0000200775 00000 n 
+0000200953 00000 n 
+0000201177 00000 n 
+0000206193 00000 n 
+0000206369 00000 n 
+0000206546 00000 n 
+0000206723 00000 n 
+0000206901 00000 n 
+0000207079 00000 n 
+0000207258 00000 n 
+0000207435 00000 n 
+0000207613 00000 n 
+0000207837 00000 n 
+0000212660 00000 n 
+0000212836 00000 n 
+0000213013 00000 n 
+0000213190 00000 n 
+0000213368 00000 n 
+0000213546 00000 n 
+0000213725 00000 n 
+0000213900 00000 n 
+0000214116 00000 n 
+0000219318 00000 n 
+0000219496 00000 n 
+0000219674 00000 n 
+0000219853 00000 n 
+0000220030 00000 n 
+0000220208 00000 n 
+0000220385 00000 n 
+0000220563 00000 n 
+0000220779 00000 n 
+0000225933 00000 n 
+0000226110 00000 n 
+0000226288 00000 n 
+0000226465 00000 n 
+0000226643 00000 n 
+0000226820 00000 n 
+0000226998 00000 n 
+0000227206 00000 n 
+0000232759 00000 n 
+0000232936 00000 n 
+0000233114 00000 n 
+0000233291 00000 n 
+0000233469 00000 n 
+0000233646 00000 n 
+0000233824 00000 n 
+0000234001 00000 n 
+0000234179 00000 n 
+0000234403 00000 n 
+0000239774 00000 n 
+0000239951 00000 n 
+0000240129 00000 n 
+0000240306 00000 n 
+0000240484 00000 n 
+0000240661 00000 n 
+0000240839 00000 n 
+0000241047 00000 n 
+0000246365 00000 n 
+0000246542 00000 n 
+0000246720 00000 n 
+0000246897 00000 n 
+0000247075 00000 n 
+0000247252 00000 n 
+0000247430 00000 n 
+0000247606 00000 n 
+0000247783 00000 n 
+0000248007 00000 n 
+0000253265 00000 n 
+0000253442 00000 n 
+0000253620 00000 n 
+0000253797 00000 n 
+0000253975 00000 n 
+0000254153 00000 n 
+0000254332 00000 n 
+0000254540 00000 n 
+0000259814 00000 n 
+0000259992 00000 n 
+0000260171 00000 n 
+0000260349 00000 n 
+0000260528 00000 n 
+0000260705 00000 n 
+0000260883 00000 n 
+0000261059 00000 n 
+0000261236 00000 n 
+0000261460 00000 n 
+0000266447 00000 n 
+0000266623 00000 n 
+0000266800 00000 n 
+0000266977 00000 n 
+0000267155 00000 n 
+0000267332 00000 n 
+0000267510 00000 n 
+0000267687 00000 n 
+0000267865 00000 n 
+0000268089 00000 n 
+0000273261 00000 n 
+0000273438 00000 n 
+0000273616 00000 n 
+0000273793 00000 n 
+0000273971 00000 n 
+0000274147 00000 n 
+0000274324 00000 n 
+0000274502 00000 n 
+0000274680 00000 n 
+0000274904 00000 n 
+0000280001 00000 n 
+0000280178 00000 n 
+0000280356 00000 n 
+0000280533 00000 n 
+0000280711 00000 n 
+0000280887 00000 n 
+0000281064 00000 n 
+0000281272 00000 n 
+0000286439 00000 n 
+0000286617 00000 n 
+0000286796 00000 n 
+0000286974 00000 n 
+0000287153 00000 n 
+0000287330 00000 n 
+0000287508 00000 n 
+0000287684 00000 n 
+0000287860 00000 n 
+0000288084 00000 n 
+0000293621 00000 n 
+0000293798 00000 n 
+0000293976 00000 n 
+0000294153 00000 n 
+0000294331 00000 n 
+0000294508 00000 n 
+0000294686 00000 n 
+0000294894 00000 n 
+0000300291 00000 n 
+0000300468 00000 n 
+0000300646 00000 n 
+0000300823 00000 n 
+0000301001 00000 n 
+0000301179 00000 n 
+0000301358 00000 n 
+0000301535 00000 n 
+0000301713 00000 n 
+0000301937 00000 n 
+0000307357 00000 n 
+0000307535 00000 n 
+0000307714 00000 n 
+0000307891 00000 n 
+0000308069 00000 n 
+0000308245 00000 n 
+0000308422 00000 n 
+0000308630 00000 n 
+0000313887 00000 n 
+0000314064 00000 n 
+0000314242 00000 n 
+0000314420 00000 n 
+0000314599 00000 n 
+0000314775 00000 n 
+0000314952 00000 n 
+0000315129 00000 n 
+0000315307 00000 n 
+0000315531 00000 n 
+0000321021 00000 n 
+0000321199 00000 n 
+0000321378 00000 n 
+0000321554 00000 n 
+0000321731 00000 n 
+0000321909 00000 n 
+0000322088 00000 n 
+0000322263 00000 n 
+0000322479 00000 n 
+0000327319 00000 n 
+0000327497 00000 n 
+0000327674 00000 n 
+0000327852 00000 n 
+0000328029 00000 n 
+0000328207 00000 n 
+0000328384 00000 n 
+0000328562 00000 n 
+0000328778 00000 n 
+0000333758 00000 n 
+0000333935 00000 n 
+0000334113 00000 n 
+0000334290 00000 n 
+0000334468 00000 n 
+0000334645 00000 n 
+0000334823 00000 n 
+0000335000 00000 n 
+0000335178 00000 n 
+0000335402 00000 n 
+0000340248 00000 n 
+0000340425 00000 n 
+0000340603 00000 n 
+0000340781 00000 n 
+0000340960 00000 n 
+0000341136 00000 n 
+0000341313 00000 n 
+0000341491 00000 n 
+0000341670 00000 n 
+0000341894 00000 n 
+0000347220 00000 n 
+0000347397 00000 n 
+0000347575 00000 n 
+0000347752 00000 n 
+0000347930 00000 n 
+0000348106 00000 n 
+0000348283 00000 n 
+0000348458 00000 n 
+0000348633 00000 n 
+0000348857 00000 n 
+0000353935 00000 n 
+0000354111 00000 n 
+0000354288 00000 n 
+0000354465 00000 n 
+0000354643 00000 n 
+0000354820 00000 n 
+0000354998 00000 n 
+0000355206 00000 n 
+0000360071 00000 n 
+0000360249 00000 n 
+0000360428 00000 n 
+0000360605 00000 n 
+0000360783 00000 n 
+0000360960 00000 n 
+0000361138 00000 n 
+0000361315 00000 n 
+0000361493 00000 n 
+0000361717 00000 n 
+0000366916 00000 n 
+0000367091 00000 n 
+0000367267 00000 n 
+0000367444 00000 n 
+0000367622 00000 n 
+0000367800 00000 n 
+0000367979 00000 n 
+0000368156 00000 n 
+0000368333 00000 n 
+0000368557 00000 n 
+0000373582 00000 n 
+0000373760 00000 n 
+0000373939 00000 n 
+0000374117 00000 n 
+0000374296 00000 n 
+0000374473 00000 n 
+0000374651 00000 n 
+0000374826 00000 n 
+0000375042 00000 n 
+0000379998 00000 n 
+0000380176 00000 n 
+0000380353 00000 n 
+0000380531 00000 n 
+0000380707 00000 n 
+0000380884 00000 n 
+0000381061 00000 n 
+0000381239 00000 n 
+0000381455 00000 n 
+0000386450 00000 n 
+0000386627 00000 n 
+0000386805 00000 n 
+0000386982 00000 n 
+0000387160 00000 n 
+0000387337 00000 n 
+0000387515 00000 n 
+0000387691 00000 n 
+0000387868 00000 n 
+0000388092 00000 n 
+0000393050 00000 n 
+0000393227 00000 n 
+0000393405 00000 n 
+0000393581 00000 n 
+0000393758 00000 n 
+0000393935 00000 n 
+0000394113 00000 n 
+0000394290 00000 n 
+0000394467 00000 n 
+0000394691 00000 n 
+0000399832 00000 n 
+0000400009 00000 n 
+0000400187 00000 n 
+0000400364 00000 n 
+0000400542 00000 n 
+0000400719 00000 n 
+0000400897 00000 n 
+0000401072 00000 n 
+0000401288 00000 n 
+0000406411 00000 n 
+0000406589 00000 n 
+0000406765 00000 n 
+0000406942 00000 n 
+0000407119 00000 n 
+0000407297 00000 n 
+0000407473 00000 n 
+0000407650 00000 n 
+0000407866 00000 n 
+0000413182 00000 n 
+0000413357 00000 n 
+0000413533 00000 n 
+0000413710 00000 n 
+0000413888 00000 n 
+0000414066 00000 n 
+0000414245 00000 n 
+0000414420 00000 n 
+0000414596 00000 n 
+0000414820 00000 n 
+0000420013 00000 n 
+0000420189 00000 n 
+0000420366 00000 n 
+0000420542 00000 n 
+0000420719 00000 n 
+0000420896 00000 n 
+0000421074 00000 n 
+0000421282 00000 n 
+0000426823 00000 n 
+0000427000 00000 n 
+0000427178 00000 n 
+0000427355 00000 n 
+0000427533 00000 n 
+0000427709 00000 n 
+0000427886 00000 n 
+0000428063 00000 n 
+0000428241 00000 n 
+0000428465 00000 n 
+0000433767 00000 n 
+0000433944 00000 n 
+0000434122 00000 n 
+0000434299 00000 n 
+0000434477 00000 n 
+0000434654 00000 n 
+0000434832 00000 n 
+0000435007 00000 n 
+0000435183 00000 n 
+0000435407 00000 n 
+0000440917 00000 n 
+0000441093 00000 n 
+0000441270 00000 n 
+0000441447 00000 n 
+0000441625 00000 n 
+0000441802 00000 n 
+0000441980 00000 n 
+0000442188 00000 n 
+0000447666 00000 n 
+0000447842 00000 n 
+0000448019 00000 n 
+0000448196 00000 n 
+0000448374 00000 n 
+0000448551 00000 n 
+0000448729 00000 n 
+0000448906 00000 n 
+0000449084 00000 n 
+0000449308 00000 n 
+0000454505 00000 n 
+0000454682 00000 n 
+0000454860 00000 n 
+0000455036 00000 n 
+0000455213 00000 n 
+0000455390 00000 n 
+0000455568 00000 n 
+0000455744 00000 n 
+0000455920 00000 n 
+0000456144 00000 n 
+0000461558 00000 n 
+0000461734 00000 n 
+0000461911 00000 n 
+0000462087 00000 n 
+0000462264 00000 n 
+0000462441 00000 n 
+0000462619 00000 n 
+0000462827 00000 n 
+0000468118 00000 n 
+0000468295 00000 n 
+0000468473 00000 n 
+0000468650 00000 n 
+0000468828 00000 n 
+0000469004 00000 n 
+0000469181 00000 n 
+0000469358 00000 n 
+0000469536 00000 n 
+0000469760 00000 n 
+0000475086 00000 n 
+0000475264 00000 n 
+0000475443 00000 n 
+0000475620 00000 n 
+0000475798 00000 n 
+0000475975 00000 n 
+0000476153 00000 n 
+0000476328 00000 n 
+0000476504 00000 n 
+0000476728 00000 n 
+0000482060 00000 n 
+0000482237 00000 n 
+0000482415 00000 n 
+0000482591 00000 n 
 trailer
 << /Size 598 /Root 1 0 R >>
 startxref
-485327
+484375
 %%EOF

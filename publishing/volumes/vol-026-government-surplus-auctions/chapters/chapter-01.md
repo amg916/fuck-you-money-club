@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the inventory is real, public, and fragmented: East Coast Classics found Delaware, New Castle County, and Wilmington each selling through a different platform, while UX Auctions and GovAuctions name GSA Auctions, GovDeals, Public Surplus, and Municibid as the core channels, no dealer license required. The street math is fee-driven: GovDeals buyer's premiums run 5% to 12.5%, US Gov Bid charges a $100 one-time registration plus a $60 wire fee, and Public Surplus caps card purchases at $4,000. UX Auctions logged 310 Florida running vehicles under $3,000 and Norfolk keyed vehicles at a $1,300 middle price versus $550 without keys. Winning hinges on proxy bids, soft-close extensions, reserves, and short pickup windows. The split is over condition risk: Greg Berry sells $70-battery upside on non-runners, while East Coast Classics passed on Crown Vics too rough to export.
+Practitioners agree the inventory is real, public, and fragmented: East Coast Classics found Delaware, New Castle County, and Wilmington each selling through a different platform, while UX Auctions and GovAuctions name GSA Auctions, GovDeals, Public Surplus, and Municibid as the core channels, no dealer license required. The street math is fee-driven: GovDeals buyer's premiums run 5% to 12.5%, US Gov Bid charges a $100 one-time registration plus a $60 wire fee, and Public Surplus caps card purchases at $4,000. UX Auctions logged 310 Florida running vehicles under $3,000 and Norfolk keyed vehicles at a $1,300 middle price versus $550 without keys. Winning hinges on proxy bids, soft-close extensions, reserves, and short pickup windows. The split is over condition risk: Greg Berry sells $70-battery upside on non-runners, while East Coast Classics passed on Crown Vics too rough to export. [East Coast Classics — q09PUtJPIxs @ 00:02:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| GovDeals Buyer's Premium Range | 5% to 12.5% added to the final bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | East Coast Classics ([q09PUtJPIxs @ 00:04:12]) |
-| Keyed vs Keyless Vehicle Middle Price | $1,300 with a key vs $550 without | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UX Auctions ([Z87d62pWVEk @ 00:08:33]) |
-| Public Surplus Card Rules | Card hold once bidding passes $500; $4,000 credit card purchase cap | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | East Coast Classics ([q09PUtJPIxs @ 00:05:25]) |
-| Timed Auction Clock | 3-10 day auctions; 5-15 business days to pay; 1-4 week pickup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovAuctions ([Ie7zxVOXjeE @ 00:01:21]) |
+| GovDeals Buyer's Premium Range | 5% to 12.5% added to the final bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [East Coast Classics — q09PUtJPIxs @ 00:04:12] |
+| Keyed vs Keyless Vehicle Middle Price | $1,300 with a key vs $550 without | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UX Auctions — Z87d62pWVEk @ 00:08:33] |
+| Public Surplus Card Rules | Card hold once bidding passes $500; $4,000 credit card purchase cap | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [East Coast Classics — q09PUtJPIxs @ 00:05:25] |
+| Timed Auction Clock | 3-10 day auctions; 5-15 business days to pay; 1-4 week pickup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GovAuctions — Ie7zxVOXjeE @ 00:01:21] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate callers across Probate Mastery, All The Leads, and the wholesale camp converge on one playbook: dial first, lead with the family's hardest problem, and sell the relationship rather than the house. Kevin Ward says one-shot sell calls miss 95 to 99 percent of opportunities, while Bruce Hill's call-first math produces about 50 conversations per 100 leads for roughly $400 of ISA cost versus $900 for 600 mailers. The street mechanics are specific: an offshore VA scrubbing 25 prospects a day, three dials on day one, a resource package as the ask, follow-up inside 15 minutes, and no more than 50 calls per number per day before carriers flag it. The splits are sharp: concierge versus direct-to-sell openers, mail-first versus call-first, and Rick's 'half a mile from you' cover line versus full investor disclosure from Ward.
+Probate callers across Probate Mastery, All The Leads, and the wholesale camp converge on one playbook: dial first, lead with the family's hardest problem, and sell the relationship rather than the house. Kevin Ward says one-shot sell calls miss 95 to 99 percent of opportunities, while Bruce Hill's call-first math produces about 50 conversations per 100 leads for roughly $400 of ISA cost versus $900 for 600 mailers. The street mechanics are specific: an offshore VA scrubbing 25 prospects a day, three dials on day one, a resource package as the ask, follow-up inside 15 minutes, and no more than 50 calls per number per day before carriers flag it. The splits are sharp: concierge versus direct-to-sell openers, mail-first versus call-first, and Rick's 'half a mile from you' cover line versus full investor disclosure from Ward. [Probate Mastery — 6EHNu72T83s @ 01:04:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Live Contact Rate on Cold Probate Dials | About 10% of calls reach a person | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([URZzrpQSKmU @ 00:55:44]) |
-| Call-First Conversations per 100 Leads | About 50 conversations for roughly $400 ISA cost vs. $900 for 600 mailers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([y1TInRM-Flc @ 00:00:43]) |
-| Expired Rate on Estate Listings | 77% of probate listings expired in the local MLS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bill Gross, the LA Probate Expert ([-ZhpzThVK5o @ 00:01:39]) |
-| Raw Leads to Closed Deals | 100 raw leads (about 70 with real estate) yield about 1.5 deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([3UwWnM4igSY @ 00:22:52]) |
+| Live Contact Rate on Cold Probate Dials | About 10% of calls reach a person | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — URZzrpQSKmU @ 00:55:44] |
+| Call-First Conversations per 100 Leads | About 50 conversations for roughly $400 ISA cost vs. $900 for 600 mailers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — y1TInRM-Flc @ 00:00:43] |
+| Expired Rate on Estate Listings | 77% of probate listings expired in the local MLS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bill Gross, the LA Probate Expert — -ZhpzThVK5o @ 00:01:39] |
+| Raw Leads to Closed Deals | 100 raw leads (about 70 with real estate) yield about 1.5 deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — 3UwWnM4igSY @ 00:22:52] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Two plate regimes, one playbook: control the scarce credential and rent or operate around it. In NYC, the for-hire cap keeps plates scarce, so holders rent whole cars at $250+ a week or lease the plate alone at $250-$500 a month, while FastTrack locks plate-plus-insurance at $289 a week for 56 weeks against a $1,000 deposit. In California, BusinessRocket's Alex and Khushnud Numonov agree the TCP belongs inside an LLC or corporation. It runs $1,000 for Class B or $1,500 for Class A, and it dies on sequencing errors: no commercial registration, a blocking lienholder, or insurance bought before a pending TCP number exists. Fleet operators disagree hard on economics. I Touch claims roughly 10% margins, Michael calls that too optimistic, and Emil says plates are worthless next to cash flow.
+Two plate regimes, one playbook: control the scarce credential and rent or operate around it. In NYC, the for-hire cap keeps plates scarce, so holders rent whole cars at $250+ a week or lease the plate alone at $250-$500 a month, while FastTrack locks plate-plus-insurance at $289 a week for 56 weeks against a $1,000 deposit. In California, BusinessRocket's Alex and Khushnud Numonov agree the TCP belongs inside an LLC or corporation. It runs $1,000 for Class B or $1,500 for Class A, and it dies on sequencing errors: no commercial registration, a blocking lienholder, or insurance bought before a pending TCP number exists. Fleet operators disagree hard on economics. I Touch claims roughly 10% margins, Michael calls that too optimistic, and Emil says plates are worthless next to cash flow. [AutoMarketplace — DiLCf_drK0E @ 00:12:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| California TCP Filing Fee by Class | $1,000 (Class B, 125-mile limit) / $1,500 (Class A, unlimited) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Khushnud Numonov ([67saVKNzHxc @ 00:10:24]) |
-| FastTrack NYC Plate + Insurance Weekly Rate | $289/week ($115 plate + $174 insurance), locked for 56 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AutoMarketplace ([DiLCf_drK0E @ 00:08:31]) |
-| NYC Leasing Fleet Operating Margin | 5% (Michael, 2023), ~10% (I Touch), 6-7% (Emil) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AutoMarketplace ([kuB7bxLZKa0 @ 00:37:10]) |
-| NYC TLC Plate Application + DMV Pickup Cost | ~$650 TLC application + ~$425-$450 at the DMV within 20 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Soniclove21 ([TwvZcpkzAxo @ 00:03:13]) |
+| California TCP Filing Fee by Class | $1,000 (Class B, 125-mile limit) / $1,500 (Class A, unlimited) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Khushnud Numonov — 67saVKNzHxc @ 00:10:24] |
+| FastTrack NYC Plate + Insurance Weekly Rate | $289/week ($115 plate + $174 insurance), locked for 56 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AutoMarketplace — DiLCf_drK0E @ 00:08:31] |
+| NYC Leasing Fleet Operating Margin | 5% (Michael, 2023), ~10% (I Touch), 6-7% (Emil) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AutoMarketplace — kuB7bxLZKa0 @ 00:37:10] |
+| NYC TLC Plate Application + DMV Pickup Cost | ~$650 TLC application + ~$425-$450 at the DMV within 20 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Soniclove21 — TwvZcpkzAxo @ 00:03:13] |
 
 ## Section 1: The Practitioner Consensus
 

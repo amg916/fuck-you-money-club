@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Former IRS agents, whistleblower counsel and tax controversy litigators agree on the core deal: Form 211 is the only route to an award, payouts run 15 to 30 percent of proceeds actually collected, and nothing pays until the target exhausts every appeal. The working floor is more than $2 million in tax in dispute plus $200,000 of gross income for individual targets, but Brown says the IRS rarely moves below a likely $10 million collection. Winning files are insider-sourced, documented, current and packaged as a narrative memo with enabling-party, witness and document appendices. Timelines run seven to ten years, longer if litigated. The split: Brown and Sullivan want big splashes, while Green and Skarlatos say their billion-dollar claims never paid and the sweet spot is $10 million to $50 million of simple tax evasion.
+Former IRS agents, whistleblower counsel and tax controversy litigators agree on the core deal: Form 211 is the only route to an award, payouts run 15 to 30 percent of proceeds actually collected, and nothing pays until the target exhausts every appeal. The working floor is more than $2 million in tax in dispute plus $200,000 of gross income for individual targets, but Brown says the IRS rarely moves below a likely $10 million collection. Winning files are insider-sourced, documented, current and packaged as a narrative memo with enabling-party, witness and document appendices. Timelines run seven to ten years, longer if litigated. The split: Brown and Sullivan want big splashes, while Green and Skarlatos say their billion-dollar claims never paid and the sweet spot is $10 million to $50 million of simple tax evasion. [Brown, LLC - A Premier Whistleblower Law Firm — tQIkb01vCTw @ 00:07:20]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Mandatory award band | 15% to 30% of collected proceeds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Anti-Fraud Coalition ([fQss6bE5tKc @ 00:00:34]) |
-| Mandatory-award eligibility floor | More than $2,000,000 in dispute; more than $200,000 gross income for individual targets | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Anti-Fraud Coalition ([fQss6bE5tKc @ 00:01:27]) |
-| Average time to a paid claim | About 10 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brown, LLC - A Premier Whistleblower Law Firm ([tQIkb01vCTw @ 00:07:20]) |
-| Whistleblower Office intake load | About 1,000 claims per month against 32 reviewers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Where IRS Problems Get Solved ([ruRW_hNSDYk @ 00:07:31]) |
+| Mandatory award band | 15% to 30% of collected proceeds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Anti-Fraud Coalition — fQss6bE5tKc @ 00:00:34] |
+| Mandatory-award eligibility floor | More than $2,000,000 in dispute; more than $200,000 gross income for individual targets | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Anti-Fraud Coalition — fQss6bE5tKc @ 00:01:27] |
+| Average time to a paid claim | About 10 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brown, LLC - A Premier Whistleblower Law Firm — tQIkb01vCTw @ 00:07:20] |
+| Whistleblower Office intake load | About 1,000 claims per month against 32 reviewers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Where IRS Problems Get Solved — ruRW_hNSDYk @ 00:07:31] |
 
 ## 1. The Practitioner Consensus
 

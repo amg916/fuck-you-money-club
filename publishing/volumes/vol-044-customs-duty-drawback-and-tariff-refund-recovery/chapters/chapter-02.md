@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokers, attorneys and software teams agree on the core math. Drawback returns 99% of eligible duties, taxes and fees, including Section 301 and 201. Section 232, AD/CVD and over-quota duties are not recoverable. Substitution now depends on an 8-digit HTS match. 'Other' lines get pushed to 10 digits, 'other other' lines are barred, and the lesser-of rule caps every substituted claim. Execution runs through the 7553 notice, the 7551 claim, exact ACE data matching, and a privilege application filed on a chosen day to lock the 5-year look-back. Flexport reports optimal matching beating greedy logic 70 to 11 and averaging roughly 35% more on substitution. Practitioners split on notice periods, record retention, accelerated payment speed, liquidation delays and the minimum claim worth filing, which ranges from a $10-20k lookback to CEDA's $250K floor.
+Brokers, attorneys and software teams agree on the core math. Drawback returns 99% of eligible duties, taxes and fees, including Section 301 and 201. Section 232, AD/CVD and over-quota duties are not recoverable. Substitution now depends on an 8-digit HTS match. 'Other' lines get pushed to 10 digits, 'other other' lines are barred, and the lesser-of rule caps every substituted claim. Execution runs through the 7553 notice, the 7551 claim, exact ACE data matching, and a privilege application filed on a chosen day to lock the 5-year look-back. Flexport reports optimal matching beating greedy logic 70 to 11 and averaging roughly 35% more on substitution. Practitioners split on notice periods, record retention, accelerated payment speed, liquidation delays and the minimum claim worth filing, which ranges from a $10-20k lookback to CEDA's $250K floor. [Flexport — 1_L7fnmAAU0 @ 00:36:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Refund Rate on Eligible Duties, Taxes and Fees | 99% refunded; 1% kept by customs for administrative fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Thompson Hine LLP ([WqGvMD-AOqg @ 00:05:44]) |
-| Share of Eligible Drawback Left Unclaimed | About 70% unclaimed; $3.9B filed in 2023 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flexport ([1_L7fnmAAU0 @ 00:02:37]) |
-| Optimized Substitution Matching Uplift | 10-400% more recovery, about 35% average on substitution claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flexport ([A7RUPXhyx4M @ 00:20:38]) |
-| Contingency Provider Minimum Engagement | $250K in recoverable duties | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | World Trade Center Denver ([SO9sA-x5K0k @ 00:28:03]) |
+| Refund Rate on Eligible Duties, Taxes and Fees | 99% refunded; 1% kept by customs for administrative fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Thompson Hine LLP — WqGvMD-AOqg @ 00:05:44] |
+| Share of Eligible Drawback Left Unclaimed | About 70% unclaimed; $3.9B filed in 2023 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flexport — 1_L7fnmAAU0 @ 00:02:37] |
+| Optimized Substitution Matching Uplift | 10-400% more recovery, about 35% average on substitution claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flexport — A7RUPXhyx4M @ 00:20:38] |
+| Contingency Provider Minimum Engagement | $250K in recoverable duties | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [World Trade Center Denver — SO9sA-x5K0k @ 00:28:03] |
 
 ## Section 1: The Practitioner Consensus
 

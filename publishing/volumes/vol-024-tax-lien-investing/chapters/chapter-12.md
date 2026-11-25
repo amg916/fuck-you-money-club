@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners funding tax lien portfolios converge on three engines: self-directed retirement money, entity wrappers, and other people's money. Custodians at Advanta, Next Generation, NuView, and CamaPlan route bids, certified checks, and redemptions entirely through the IRA, with fees such as NuView's $95 per purchase batch and Next Generation's $325 per asset per year. Ted Thomas sets a $20-25K entry floor, while Stephen Morel says matching bank-level 15-18% yields takes six to seven figures because institutions absorb roughly 80% of delinquent liens. Scaling tactics include CamaPlan's mixed IRA-and-cash pools earning 20% APR, Ross Budrakey's 10% unsecured notes funding 20% Georgia redemptions, and Clint Coons's single Wyoming lien LLC paired with one LLC per deed. Practitioners split on checkbook control versus custodian-issued checks, whether to chase big counties, and whether over-the-counter liens are junk or maximum-rate bargains.
+Practitioners funding tax lien portfolios converge on three engines: self-directed retirement money, entity wrappers, and other people's money. Custodians at Advanta, Next Generation, NuView, and CamaPlan route bids, certified checks, and redemptions entirely through the IRA, with fees such as NuView's $95 per purchase batch and Next Generation's $325 per asset per year. Ted Thomas sets a $20-25K entry floor, while Stephen Morel says matching bank-level 15-18% yields takes six to seven figures because institutions absorb roughly 80% of delinquent liens. Scaling tactics include CamaPlan's mixed IRA-and-cash pools earning 20% APR, Ross Budrakey's 10% unsecured notes funding 20% Georgia redemptions, and Clint Coons's single Wyoming lien LLC paired with one LLC per deed. Practitioners split on checkbook control versus custodian-issued checks, whether to chase big counties, and whether over-the-counter liens are junk or maximum-rate bargains. [Next Generation — l9-Us7KWWPM @ 00:16:30]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Minimum Starting Bankroll | At least $20,000-$25,000; $500 is not enough | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REtipster ([jDYlxXpw-e4 @ 00:36:45]) |
-| Capital to Match Institutional Yield | Six to seven figures to earn 15-18% year over year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kevin Bupp - Cash Flow Investor ([UyiZp8ocowM @ 00:14:17]) |
-| OPM Spread on Georgia Redemptions | Borrow at 10%, earn 20%; 120% annualized on a one-month redemption | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ross Budrakey ([VmzztAnZ71w @ 01:24:13]) |
-| Custodian Fee Drag vs. Taxable Account | $390 first-year fees, $1,193 over 5 years vs. $2,700/year interest on $15K; about 50% more net | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CamaPlan Self Directed IRA ([U08uLxrDVE4 @ 00:49:01]) |
+| Minimum Starting Bankroll | At least $20,000-$25,000; $500 is not enough | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — jDYlxXpw-e4 @ 00:36:45] |
+| Capital to Match Institutional Yield | Six to seven figures to earn 15-18% year over year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kevin Bupp - Cash Flow Investor — UyiZp8ocowM @ 00:14:17] |
+| OPM Spread on Georgia Redemptions | Borrow at 10%, earn 20%; 120% annualized on a one-month redemption | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ross Budrakey — VmzztAnZ71w @ 01:24:13] |
+| Custodian Fee Drag vs. Taxable Account | $390 first-year fees, $1,193 over 5 years vs. $2,700/year interest on $15K; about 50% more net | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CamaPlan Self Directed IRA — U08uLxrDVE4 @ 00:49:01] |
 
 ## The Practitioner Consensus
 

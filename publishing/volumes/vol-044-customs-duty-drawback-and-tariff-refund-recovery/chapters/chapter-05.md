@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners working the ACE portal converge on one hard rule: since February 6, 2026, CBP refunds only move by ACH to bank details registered in the portal, and paying duty by ACH or periodic monthly statement does not register you. Scarbrough Global, TEU Global and Ask The Customs Manager walk the setup: apply with company and IOR data, unlock the account with the shared secret, then add routing and account numbers or route funds through a 4811 or notify party. The street mechanics center on Web Intelligence queries plus ES-001 and ES-003 line-tariff pulls covering 2025 forward, which flag IEEPA lines and liquidation dates against the 180-day protest clock. Speakers split on refund speed (about 3 business days versus 60-90 days under CAPE) and on tariff scale ($200B+ versus $166B).
+Practitioners working the ACE portal converge on one hard rule: since February 6, 2026, CBP refunds only move by ACH to bank details registered in the portal, and paying duty by ACH or periodic monthly statement does not register you. Scarbrough Global, TEU Global and Ask The Customs Manager walk the setup: apply with company and IOR data, unlock the account with the shared secret, then add routing and account numbers or route funds through a 4811 or notify party. The street mechanics center on Web Intelligence queries plus ES-001 and ES-003 line-tariff pulls covering 2025 forward, which flag IEEPA lines and liquidation dates against the 180-day protest clock. Speakers split on refund speed (about 3 business days versus 60-90 days under CAPE) and on tariff scale ($200B+ versus $166B). [Ask The Customs Manager — NRCd8c6t8rY @ 00:02:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Electronic-only refund start date | February 6, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ask The Customs Manager ([NRCd8c6t8rY @ 00:00:00]) |
-| CF28 response window | 30 days, as little as 5 left after a 3-week mail delay | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scarbrough Global ([P1YIRCE3BPQ @ 00:05:32]) |
-| Forgotten credit authorization penalty | $1,000 per entry | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scarbrough Global ([P1YIRCE3BPQ @ 00:28:53]) |
-| Protest deadline tracked from liquidation date | 180 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BGI Worldwide Logistics, Inc. ([zVrENO4RtLw @ 00:02:26]) |
+| Electronic-only refund start date | February 6, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ask The Customs Manager — NRCd8c6t8rY @ 00:00:00] |
+| CF28 response window | 30 days, as little as 5 left after a 3-week mail delay | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scarbrough Global — P1YIRCE3BPQ @ 00:05:32] |
+| Forgotten credit authorization penalty | $1,000 per entry | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scarbrough Global — P1YIRCE3BPQ @ 00:28:53] |
+| Protest deadline tracked from liquidation date | 180 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BGI Worldwide Logistics, Inc. — zVrENO4RtLw @ 00:02:26] |
 
 ## The Practitioner Consensus
 

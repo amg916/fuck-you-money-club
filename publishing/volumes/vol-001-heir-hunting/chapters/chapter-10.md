@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Logan Fullmer, Courtney Fricke, Stephanie Shepard, and their guests locate value between broken ownership and a sale that can actually close. Their shared mechanics are relationship tracing, ownership verification, explicit cure budgets, and enough margin to absorb delay. Matt Hecker quotes $0.15 per Smart Skip search; Fricke rejects a fractional purchase whose apparent $15,500 spread must still fund succession, negotiation, and occupancy resolution. Matt's ten-heir acquisition reports $99,600 after overlooked life estates and buyer concessions. The approaches diverge: Steve filters for seller communication and price before deep research, while Fricke wants preliminary title work before offering. Ellis explores deferred payments; Chad Corbett proposes partnering with the estate. Persistent research creates openings, but mistaken identity, missing interests, surprise assessments, and slow litigation consume the spread.
+Logan Fullmer, Courtney Fricke, Stephanie Shepard, and their guests locate value between broken ownership and a sale that can actually close. Their shared mechanics are relationship tracing, ownership verification, explicit cure budgets, and enough margin to absorb delay. Matt Hecker quotes $0.15 per Smart Skip search; Fricke rejects a fractional purchase whose apparent $15,500 spread must still fund succession, negotiation, and occupancy resolution. Matt's ten-heir acquisition reports $99,600 after overlooked life estates and buyer concessions. The approaches diverge: Steve filters for seller communication and price before deep research, while Fricke wants preliminary title work before offering. Ellis explores deferred payments; Chad Corbett proposes partnering with the estate. Persistent research creates openings, but mistaken identity, missing interests, surprise assessments, and slow litigation consume the spread. [Courtney Fricke — -QzABvCmtVc @ 00:05:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Smart Skip search price | $0.15 per skip trace | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Logan Fullmer ([dJ-LTFmMsTg @ 00:10:12]) |
-| Rejected fractional-interest spread | $15,500 before cure costs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Courtney Fricke ([-QzABvCmtVc @ 00:03:25]) |
-| Ten-heir reported earnings | $99,600 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Courtney Fricke ([nYQaov_liDw @ 00:03:46]) |
-| New Orleans code violations paid | $35,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Courtney Fricke ([2agNOU2taXA @ 00:17:26]) |
+| Smart Skip search price | $0.15 per skip trace | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Logan Fullmer — dJ-LTFmMsTg @ 00:10:12] |
+| Rejected fractional-interest spread | $15,500 before cure costs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Courtney Fricke — -QzABvCmtVc @ 00:03:25] |
+| Ten-heir reported earnings | $99,600 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Courtney Fricke — nYQaov_liDw @ 00:03:46] |
+| New Orleans code violations paid | $35,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Courtney Fricke — 2agNOU2taXA @ 00:17:26] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Back-end recovery operators converge on one model: AI agents draft appeals, verify eligibility and route denials, while humans review, sign and handle exceptions. Guidehouse claims 25 to 3500 appeals a week, KandR demos a 394-claim queue with $884,000 open, and OpenBots freed 4 FTE at a 550-patient-a-day behavioral health client, pricing inaction at $5 per manual check and $118 per denial rework. HealthLeaders panelists report 200,000 IDR submissions a month, providers paid 2 to 3 times the QPA and a 75% win rate. Practitioners insist on clean data, standardized processes and hard financial outcomes before scaling, with Hood arguing partial automation wins and the HealthLeaders panel warning AI cannot fix unstandardized processes. Splits emerge over vendor reliance, autonomy limits and whether IDR economics favor providers or payers.
+Back-end recovery operators converge on one model: AI agents draft appeals, verify eligibility and route denials, while humans review, sign and handle exceptions. Guidehouse claims 25 to 3500 appeals a week, KandR demos a 394-claim queue with $884,000 open, and OpenBots freed 4 FTE at a 550-patient-a-day behavioral health client, pricing inaction at $5 per manual check and $118 per denial rework. HealthLeaders panelists report 200,000 IDR submissions a month, providers paid 2 to 3 times the QPA and a 75% win rate. Practitioners insist on clean data, standardized processes and hard financial outcomes before scaling, with Hood arguing partial automation wins and the HealthLeaders panel warning AI cannot fix unstandardized processes. Splits emerge over vendor reliance, autonomy limits and whether IDR economics favor providers or payers. [Innobot Health — uMy2M4PPrMU @ 00:22:36]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Industry-Wide Claim Denial Rate | 12% of claims denied, with 24% of denials coming from eligibility | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OpenBots ([ZpELLvKSrF8 @ 00:00:25]) |
-| Cost to Rework a Single Denial | $118 per denial reworked; $5 per manual eligibility check | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OpenBots ([ZpELLvKSrF8 @ 00:36:03]) |
-| IDR Award Level and Provider Win Rate | Paid 2 to 3 times the QPA; providers win 75% of cases, some closer to 80 to 90% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HealthLeaders Media ([BKBNIfZ081U @ 00:55:37]) |
-| AI Appeal Agent Weekly Throughput | 25 to 3500 appeals in a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Guidehouse ([VQBtuhx0a5U @ 00:01:22]) |
+| Industry-Wide Claim Denial Rate | 12% of claims denied, with 24% of denials coming from eligibility | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OpenBots — ZpELLvKSrF8 @ 00:00:25] |
+| Cost to Rework a Single Denial | $118 per denial reworked; $5 per manual eligibility check | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OpenBots — ZpELLvKSrF8 @ 00:36:03] |
+| IDR Award Level and Provider Win Rate | Paid 2 to 3 times the QPA; providers win 75% of cases, some closer to 80 to 90% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HealthLeaders Media — BKBNIfZ081U @ 00:55:37] |
+| AI Appeal Agent Weekly Throughput | 25 to 3500 appeals in a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Guidehouse — VQBtuhx0a5U @ 00:01:22] |
 
 ## Section 1: The Practitioner Consensus
 

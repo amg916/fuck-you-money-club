@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators building CRM-driven attribution converge on one rule: pick a model, stay consistent, and stop hiding inside blended CAC. Chris Walker ran last touch on a nine-day cycle; Milton Anthony of SalesLabX anchors Salesforce on even distribution, matches the 180-day influence window to the real cycle, and automates campaign membership through hidden UTM campaign-ID fields and Flows. Sarah Lane-Hawn rebuilt multi-touch inside HubSpot Pro with seven workflows, 80-some fields and 12 baseline channels so board numbers total 100 percent. GrowthSpree claims platform data misses 60 to 85 percent of revenue against an 84-day average cycle, while Passetto argues attribution itself is part of the problem and should be a directional input beneath revenue visibility. CRM pricing, free-tier setup mechanics and the AI call-back layer round out the stack, with practitioners split on build versus buy and model trust.
+Operators building CRM-driven attribution converge on one rule: pick a model, stay consistent, and stop hiding inside blended CAC. Chris Walker ran last touch on a nine-day cycle; Milton Anthony of SalesLabX anchors Salesforce on even distribution, matches the 180-day influence window to the real cycle, and automates campaign membership through hidden UTM campaign-ID fields and Flows. Sarah Lane-Hawn rebuilt multi-touch inside HubSpot Pro with seven workflows, 80-some fields and 12 baseline channels so board numbers total 100 percent. GrowthSpree claims platform data misses 60 to 85 percent of revenue against an 84-day average cycle, while Passetto argues attribution itself is part of the problem and should be a directional input beneath revenue visibility. CRM pricing, free-tier setup mechanics and the AI call-back layer round out the stack, with practitioners split on build versus buy and model trust. [Business Solution — gKpbSCZMPqM @ 00:13:05]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average B2B Sales Cycle Versus Click Window | 84 days; a 30-day click window captures only 5-15% of revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GrowthSpree - AI Native B2B Marketing Agency ([fdPFLXFJlwo @ 00:00:18]) |
-| Target Closed-Won Share of Pipeline | About 30% (51% or 70-80% signals opportunities opened too late) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SalesLabX ([JkmlKUCHcmA @ 00:21:55]) |
-| Goldilocks HubSpot Pro Model Scope | 12 baseline channels (26 in one custom build); 7 workflows and 80-some fields | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Value-First ([NZUqq5BtQuU @ 00:14:17]) |
-| Last-Touch Sales Cycle at PatientPop | About nine days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chris Walker ([wkcuqfylydw @ 00:01:29]) |
+| Average B2B Sales Cycle Versus Click Window | 84 days; a 30-day click window captures only 5-15% of revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GrowthSpree - AI Native B2B Marketing Agency — fdPFLXFJlwo @ 00:00:18] |
+| Target Closed-Won Share of Pipeline | About 30% (51% or 70-80% signals opportunities opened too late) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SalesLabX — JkmlKUCHcmA @ 00:21:55] |
+| Goldilocks HubSpot Pro Model Scope | 12 baseline channels (26 in one custom build); 7 workflows and 80-some fields | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Value-First — NZUqq5BtQuU @ 00:14:17] |
+| Last-Touch Sales Cycle at PatientPop | About nine days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chris Walker — wkcuqfylydw @ 00:01:29] |
 
 ## The Practitioner Consensus: Pick a Model, Discipline the CRM, Treat Credit as Directional
 

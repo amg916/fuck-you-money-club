@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Death, stale addresses, dissolved companies, and overseas ownership change the recovery work; they do not automatically end it. Whitman starts company research with state business records, while Church and Fullmer pursue relatives, obituaries, and family trees. Pierce Law Group separates estate authority from an heir's eventual distribution. Danielle reports completing an overseas recovery through WhatsApp, Google Translate, and translated notarizations, negotiating a 20% fee after back taxes reduced the funds to $87,000. The playbooks diverge on probate appetite, outreach sequencing, fees, and even the California affidavit threshold quoted by Overage Acquisition. Church's unsigned paperwork, Fullmer's missing obituary, and Bucci's claimant dying before final documentation expose the bottlenecks behind apparently straightforward recoveries.
+Death, stale addresses, dissolved companies, and overseas ownership change the recovery work; they do not automatically end it. Whitman starts company research with state business records, while Church and Fullmer pursue relatives, obituaries, and family trees. Pierce Law Group separates estate authority from an heir's eventual distribution. Danielle reports completing an overseas recovery through WhatsApp, Google Translate, and translated notarizations, negotiating a 20% fee after back taxes reduced the funds to $87,000. The playbooks diverge on probate appetite, outreach sequencing, fees, and even the California affidavit threshold quoted by Overage Acquisition. Church's unsigned paperwork, Fullmer's missing obituary, and Bucci's claimant dying before final documentation expose the bottlenecks behind apparently straightforward recoveries. [People Locator Skip Tracing — mZfLBxhYGpw @ 00:01:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Overseas recovery after back taxes | $97,000 reduced to $87,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([WEohyFOyk2M @ 00:01:14]) |
-| Difficult sibling estate case | $66,000 overage; 30% cut | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nick Fullmer- Overage Syndicate ([zUGQVkbDEzc @ 00:01:35]) |
-| Church's reported closing conversations | Conversations 4 to 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([VGzK7EytsBw @ 00:06:43]) |
-| Separate deceased unmarried owners | Two separate estates | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | William Whitman, Esquire ([JRxMS-A2mXQ @ 00:01:04]) |
+| Overseas recovery after back taxes | $97,000 reduced to $87,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — WEohyFOyk2M @ 00:01:14] |
+| Difficult sibling estate case | $66,000 overage; 30% cut | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nick Fullmer- Overage Syndicate — zUGQVkbDEzc @ 00:01:35] |
+| Church's reported closing conversations | Conversations 4 to 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — VGzK7EytsBw @ 00:06:43] |
+| Separate deceased unmarried owners | Two separate estates | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Whitman, Esquire — JRxMS-A2mXQ @ 00:01:04] |
 
 ## The Practitioner Consensus
 

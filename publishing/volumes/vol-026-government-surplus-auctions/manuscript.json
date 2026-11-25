@@ -62,7 +62,8 @@
           "detection_metric": "County/state rejection notice rate and days-to-payout variance",
           "fallback": "Diversify across multi-state dockets and use attorney-backed filing partnerships where required"
         }
-      ]
+      ],
+      "practitioner_reference": "[Matthew Lesko — Ezeprg6O_GU @ 00:04:16]"
     },
     {
       "id": "government_rfp_subcontractor_brokerage",
@@ -92,7 +93,8 @@
           "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
           "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6"
         }
-      ]
+      ],
+      "practitioner_reference": "[Vantor Insider — tBIT1SUqIz8 @ 00:08:24]"
     },
     {
       "id": "verified_fan_ticketing_and_drop_allocation_farming",
@@ -123,7 +125,8 @@
           "detection_metric": "Post-checkout order survival rate (%) and queue-score tier telemetry",
           "fallback": "Maintain genuine distributed buyer consortiums with unique residential addresses, distinct bank BINs, and pre-sold wholesale buyer commitments before checkout"
         }
-      ]
+      ],
+      "practitioner_reference": "[IronPlanet — KyKSH6vNrZ8 @ 00:01:46]"
     },
     {
       "id": "section_321_de_minimis_bonded_tariff_arbitrage",
@@ -154,7 +157,8 @@
           "detection_metric": "Real-time HTS + Country-of-Origin eligibility screen in the WMS before container booking",
           "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties (16%–32% on apparel/footwear/textiles) remain 100% Section 321 exempt, and pair with CBP First-Sale Valuation for remaining SKUs"
         }
-      ]
+      ],
+      "practitioner_reference": "[B-Stock — _JpPAyxnPLc @ 00:04:19]"
     },
     {
       "id": "authorized_distributor_grey_market_diversion_arbitrage",
@@ -185,7 +189,8 @@
           "detection_metric": "Pre-purchase SKU inspection confirming identical UPC/EAN, multi-language compliant labeling, and identical physical formulation",
           "fallback": "Trade strictly in globally identical universal-packaging SKUs (duty-free prestige fragrances, universal OEM consumables) and sell primarily via direct B2B purchase orders to off-price retail chains and regional wholesalers rather than single-account Amazon storefronts"
         }
-      ]
+      ],
+      "practitioner_reference": "[Kai Ashley ED — -T-caQVAr7g @ 00:00:47]"
     },
     {
       "id": "con_decommissioned_medical_imaging_arbitrage",
@@ -216,7 +221,8 @@
           "detection_metric": "Outstanding regulatory conditions and days to permit expiry",
           "fallback": "Exit under approval contingencies or sell inspected equipment separately without representing transferable operating authority"
         }
-      ]
+      ],
+      "practitioner_reference": "[Data Center MEP System — SQ3IcEPrZ9g @ 00:05:34]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -279,7 +285,7 @@
       "subtitle": "GSAAuctions.gov online and offline bidding, GovDeals listings, Public Surplus, RealEstateSales.gov registration, UX Auctions search tools, and city, county, state, and federal sale sources",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the inventory is real, public, and fragmented: East Coast Classics found Delaware, New Castle County, and Wilmington each selling through a different platform, while UX Auctions and GovAuctions name GSA Auctions, GovDeals, Public Surplus, and Municibid as the core channels, no dealer license required. The street math is fee-driven: GovDeals buyer's premiums run 5% to 12.5%, US Gov Bid charges a $100 one-time registration plus a $60 wire fee, and Public Surplus caps card purchases at $4,000. UX Auctions logged 310 Florida running vehicles under $3,000 and Norfolk keyed vehicles at a $1,300 middle price versus $550 without keys. Winning hinges on proxy bids, soft-close extensions, reserves, and short pickup windows. The split is over condition risk: Greg Berry sells $70-battery upside on non-runners, while East Coast Classics passed on Crown Vics too rough to export.",
+      "executive_summary": "Practitioners agree the inventory is real, public, and fragmented: East Coast Classics found Delaware, New Castle County, and Wilmington each selling through a different platform, while UX Auctions and GovAuctions name GSA Auctions, GovDeals, Public Surplus, and Municibid as the core channels, no dealer license required. The street math is fee-driven: GovDeals buyer's premiums run 5% to 12.5%, US Gov Bid charges a $100 one-time registration plus a $60 wire fee, and Public Surplus caps card purchases at $4,000. UX Auctions logged 310 Florida running vehicles under $3,000 and Norfolk keyed vehicles at a $1,300 middle price versus $550 without keys. Winning hinges on proxy bids, soft-close extensions, reserves, and short pickup windows. The split is over condition risk: Greg Berry sells $70-battery upside on non-runners, while East Coast Classics passed on Crown Vics too rough to export. [East Coast Classics — q09PUtJPIxs @ 00:02:39]",
       "key_metrics": [
         {
           "label": "GovDeals Buyer's Premium Range",
@@ -287,7 +293,7 @@
           "value": "5% to 12.5% added to the final bid",
           "confidence": "attributed_practitioner_claim",
           "context": "Premium is set by each selling municipality; registration on GovDeals itself costs nothing.",
-          "source": "East Coast Classics ([q09PUtJPIxs @ 00:04:12])"
+          "source": "[East Coast Classics — q09PUtJPIxs @ 00:04:12]"
         },
         {
           "label": "Keyed vs Keyless Vehicle Middle Price",
@@ -295,7 +301,7 @@
           "value": "$1,300 with a key vs $550 without",
           "confidence": "attributed_practitioner_claim",
           "context": "Middle sold price for vehicles at Norfolk, Virginia government auctions, split by whether a key was present.",
-          "source": "UX Auctions ([Z87d62pWVEk @ 00:08:33])"
+          "source": "[UX Auctions — Z87d62pWVEk @ 00:08:33]"
         },
         {
           "label": "Public Surplus Card Rules",
@@ -303,7 +309,7 @@
           "value": "Card hold once bidding passes $500; $4,000 credit card purchase cap",
           "confidence": "attributed_practitioner_claim",
           "context": "Public Surplus places a hold for a portion of the bid above $500 and limits card purchases to $4,000.",
-          "source": "East Coast Classics ([q09PUtJPIxs @ 00:05:25])"
+          "source": "[East Coast Classics — q09PUtJPIxs @ 00:05:25]"
         },
         {
           "label": "Timed Auction Clock",
@@ -311,7 +317,7 @@
           "value": "3-10 day auctions; 5-15 business days to pay; 1-4 week pickup",
           "confidence": "attributed_practitioner_claim",
           "context": "Typical online government surplus auction run time, payment window, and removal window.",
-          "source": "GovAuctions ([Ie7zxVOXjeE @ 00:01:21])"
+          "source": "[GovAuctions — Ie7zxVOXjeE @ 00:01:21]"
         }
       ],
       "sections": [
@@ -930,7 +936,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "df14ab3528c3fea5"
+      "revision": "72c5f4919847bb22"
     },
     {
       "id": "Q2",
@@ -944,7 +950,7 @@
       "subtitle": "State and local vehicle sales, seized-vehicle lanes, GSA online truck buys, on-site F-250 inspections, sub-$5,000 rental-fleet picks, GovDeals tips for new accounts, and splitting a $900 Expedition for profit",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators buying retired fleet cars, trucks, and police units agree the vehicles come serviced but sold as-is: good tires and oil changes, no records, no test drives, and wrecks rarely repaired. Street mechanics center on GovDeals radius searches, GSA registration through the auction house, OBD scans and door-sticker checks at preview, a $12 to $15 VIN history, and buyer premiums running about 5% on GSA up to 15% at sheriff sales. Reported numbers range from a $900 Expedition landing near $2,000 all-in against a $5,000-plus KBB to an F-250 hammering at $4,150 and closing at $4,669 with fees. Practitioners split on sniping, with Top 5 Autos pushing last-minute bids while Street Rat Garage says extensions kill the tactic, and on whether real bargains exist at all, since East Coast Classics calls them few and far between.",
+      "executive_summary": "Operators buying retired fleet cars, trucks, and police units agree the vehicles come serviced but sold as-is: good tires and oil changes, no records, no test drives, and wrecks rarely repaired. Street mechanics center on GovDeals radius searches, GSA registration through the auction house, OBD scans and door-sticker checks at preview, a $12 to $15 VIN history, and buyer premiums running about 5% on GSA up to 15% at sheriff sales. Reported numbers range from a $900 Expedition landing near $2,000 all-in against a $5,000-plus KBB to an F-250 hammering at $4,150 and closing at $4,669 with fees. Practitioners split on sniping, with Top 5 Autos pushing last-minute bids while Street Rat Garage says extensions kill the tactic, and on whether real bargains exist at all, since East Coast Classics calls them few and far between. [Top 5 Autos — WFVGJDWST7I @ 00:04:44]",
       "key_metrics": [
         {
           "label": "Ex-Fire-Rescue Expedition All-In vs KBB",
@@ -952,7 +958,7 @@
           "value": "$900 buy, about $2,000 cash in, against KBB of $5,000 to $5,500",
           "confidence": "attributed_practitioner_claim",
           "context": "Former fire-rescue/police Ford Expedition bought under $1,000 because of an engine noise, repaired over about 4 days of labor, then sold below KBB to a friend.",
-          "source": "Tool Demos ([EFXJtp6q_B8 @ 00:08:56])"
+          "source": "[Tool Demos — EFXJtp6q_B8 @ 00:08:56]"
         },
         {
           "label": "Fleet F-250 Hammer vs All-In Price",
@@ -960,7 +966,7 @@
           "value": "$4,150 hammer after 47 bids; $4,669 with fees",
           "confidence": "attributed_practitioner_claim",
           "context": "2006 F-250 4x4, 5.4L, from the Southport fire department, showing 157,119 miles at onsite inspection.",
-          "source": "UX Auctions ([IUAs4NGQfyo @ 00:05:15])"
+          "source": "[UX Auctions — IUAs4NGQfyo @ 00:05:15]"
         },
         {
           "label": "Buyer Premium by Platform",
@@ -968,7 +974,7 @@
           "value": "About 5% on GSA Auctions, up to 10% on GovPlanet, up to 15% at sheriff auctions",
           "confidence": "attributed_practitioner_claim",
           "context": "Premium the speaker says must be added on top of the hammer price before setting a bid ceiling.",
-          "source": "Top 5 Autos ([WFVGJDWST7I @ 00:05:16])"
+          "source": "[Top 5 Autos — WFVGJDWST7I @ 00:05:16]"
         },
         {
           "label": "2019 AWD Charger Buy and Spread",
@@ -976,7 +982,7 @@
           "value": "$3,570 hammer with maybe $2,000 profit",
           "confidence": "attributed_practitioner_claim",
           "context": "Ex-state Charger sold at a public government surplus vehicle auction; profit is the speaker's estimate, not a realized sale.",
-          "source": "Street Rat Garage ([qieQr_fEJQ8 @ 00:40:24])"
+          "source": "[Street Rat Garage — qieQr_fEJQ8 @ 00:40:24]"
         }
       ],
       "sections": [
@@ -1276,12 +1282,12 @@
       "pull_quote": "\"You get a good deal either at the beginning or at the end.\" — Street Rat Garage (6chXsHCTJA4 @ 00:12:27).",
       "diagram_id": "diag-04-fleet-vehicle-price-ranges",
       "action_checklist": [
-        "Run GovDeals Advanced Search by ZIP and a 150-mile radius, then open 'Sellers other items' to see the seller's full inventory (Street Rat Garage, cqTAqIJLC10 @ 00:04:05).",
-        "Read the condition report for 'as is' language and pay the $12 to $15 VIN history fee before bidding (Top 5 Autos, WFVGJDWST7I @ 00:04:44).",
-        "On site, check all four tires, match the door sticker VIN and paint code to the listing, check brake fluid, and smell and rub the oil (UX Auctions, IUAs4NGQfyo @ 00:01:14).",
-        "Walk the lot the day before with your run list, start every unlocked unit, and plug in an OBD reader since no maintenance records are handed over (Handyman Process, FZRiWN_dcS4 @ 00:01:50).",
-        "Set a KBB stop price, then add buyer premium, sales tax, and $780-$1,400 transport quotes to get the true all-in before bidding (JR, 14j6GQVGkBk @ 00:02:42).",
-        "Clear new-account probation by completing three cheap auctions, meaning bid, win, pick up, before chasing a vehicle (Junk Solutions Experts LLC, El3cLMGi_9s @ 00:15:45)."
+        "Run GovDeals Advanced Search by ZIP and a 150-mile radius, then open 'Sellers other items' to see the seller's full inventory (Street Rat Garage, cqTAqIJLC10 @ 00:04:05). [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:01:54]",
+        "Read the condition report for 'as is' language and pay the $12 to $15 VIN history fee before bidding (Top 5 Autos, WFVGJDWST7I @ 00:04:44). [Top 5 Autos — WFVGJDWST7I @ 00:04:44]",
+        "On site, check all four tires, match the door sticker VIN and paint code to the listing, check brake fluid, and smell and rub the oil (UX Auctions, IUAs4NGQfyo @ 00:01:14). [UX Auctions — IUAs4NGQfyo @ 00:00:19]",
+        "Walk the lot the day before with your run list, start every unlocked unit, and plug in an OBD reader since no maintenance records are handed over (Handyman Process, FZRiWN_dcS4 @ 00:01:50). [Top 5 Autos — WFVGJDWST7I @ 00:04:44]",
+        "Set a KBB stop price, then add buyer premium, sales tax, and $780-$1,400 transport quotes to get the true all-in before bidding (JR, 14j6GQVGkBk @ 00:02:42). [JR — 14j6GQVGkBk @ 00:02:42]",
+        "Clear new-account probation by completing three cheap auctions, meaning bid, win, pick up, before chasing a vehicle (Junk Solutions Experts LLC, El3cLMGi_9s @ 00:15:45). [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:01:54]"
       ],
       "statutory_citations": [
         {
@@ -1579,7 +1585,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "4593494d0e816a9c"
+      "revision": "2c0dd8c65dce0af8"
     },
     {
       "id": "Q3",
@@ -1593,7 +1599,7 @@
       "subtitle": "Lot-by-lot prices for GSA pickups, vans, cars, and SUVs; county and city fleet vehicles; campers, trailers, boats, mowers, and generators; and the NH state surplus live auction day",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Jeff of Auction Reviews With Jeff and Retired and Winging it, Sean Drake, and Cereal Marshmallows walk GSA, Florida county and state, and New Hampshire surplus lots and report what iron actually hammered for. Consensus: buy government-titled units over private consignment, because fleets retire on mileage or age with mandated maintenance, then inspect in person since everything sells as-is and often absolute. Street numbers: a 2018 Silverado at $6,750, 2014 and 2012 Chevys at $3,200, ex-cop Chargers and Impalas at $3,000 to $4,000, a 55,000-mile Merrimack unit at $6,500, Jeff's 2021 Explorer at $15,000 and their 2008 Malibu at $2,800. Fees swing from zero at the GSA Orlando sale to 2% on some agency lots. Friction points: Jeff leans toward GSA prices beating state sales, while Drake watched New Hampshire vehicles go sky high past their ceilings.",
+      "executive_summary": "Jeff of Auction Reviews With Jeff and Retired and Winging it, Sean Drake, and Cereal Marshmallows walk GSA, Florida county and state, and New Hampshire surplus lots and report what iron actually hammered for. Consensus: buy government-titled units over private consignment, because fleets retire on mileage or age with mandated maintenance, then inspect in person since everything sells as-is and often absolute. Street numbers: a 2018 Silverado at $6,750, 2014 and 2012 Chevys at $3,200, ex-cop Chargers and Impalas at $3,000 to $4,000, a 55,000-mile Merrimack unit at $6,500, Jeff's 2021 Explorer at $15,000 and their 2008 Malibu at $2,800. Fees swing from zero at the GSA Orlando sale to 2% on some agency lots. Friction points: Jeff leans toward GSA prices beating state sales, while Drake watched New Hampshire vehicles go sky high past their ceilings. [Sean Drake — ovCY1VA7klw @ 00:04:22]",
       "key_metrics": [
         {
           "label": "Late-model ex-government Explorer purchase price",
@@ -1601,7 +1607,7 @@
           "value": "$15,000 for a 2021 Explorer with under 50,000 miles",
           "confidence": "attributed_practitioner_claim",
           "context": "Jeff's own buy: brand new tires, runs perfect, dash and seats in good shape",
-          "source": "Auction Reviews With Jeff ([YaIalHq0RVU @ 01:06:59])"
+          "source": "[Auction Reviews With Jeff — YaIalHq0RVU @ 01:06:59]"
         },
         {
           "label": "Hammer price versus bidder ceiling on a small pickup",
@@ -1609,7 +1615,7 @@
           "value": "$2,750 hammer versus a personal ceiling just under $2,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Two-wheel-drive Ranger at the New Hampshire state surplus live auction day",
-          "source": "Sean Drake ([ovCY1VA7klw @ 00:02:13])"
+          "source": "[Sean Drake — ovCY1VA7klw @ 00:02:13]"
         },
         {
           "label": "Government pickup sold-price spread",
@@ -1617,7 +1623,7 @@
           "value": "$3,200 (2014 Silverado, 2012 Chevrolet) up to $6,750 (2018 Silverado)",
           "confidence": "attributed_practitioner_claim",
           "context": "Results Jeff read off for a cluster of Chevy and Dodge pickups at a Florida government sale",
-          "source": "Auction Reviews With Jeff ([P82Ir2OeO50 @ 00:01:43])"
+          "source": "[Auction Reviews With Jeff — P82Ir2OeO50 @ 00:01:43]"
         },
         {
           "label": "Agency pickup buy versus going rate",
@@ -1625,7 +1631,7 @@
           "value": "About $8,588 paid while comparable trucks went for about 12 to 14",
           "confidence": "attributed_practitioner_claim",
           "context": "Jeff's 2005 Ford F-150 4x4 bought from the Florida Wildlife Commission and still driven",
-          "source": "Retired and Winging it ([pl4wTzpNWRQ @ 00:22:10])"
+          "source": "[Retired and Winging it — pl4wTzpNWRQ @ 00:22:10]"
         }
       ],
       "sections": [
@@ -2246,7 +2252,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "284bb025e63b89ab"
+      "revision": "cdade4d562a3d464"
     },
     {
       "id": "Q4",
@@ -2260,7 +2266,7 @@
       "subtitle": "IronPlanet online bidding and inspection guarantees, government sold prices for excavators, skid steers, and dump trucks, equipment-auction mistakes, aging-inventory liquidation, military forklifts, and on-site asset viewings",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators buying government and fleet iron agree the profit is locked in at the hammer, not at resale. Casey LaDelle preaches hard bid limits, worst-case leak math, and skipping MaxForce trucks. Quentin of Iron King Inc. shows GovPlanet military trucks bought for $800 to $9,000, with the $9,000 LVSR swelling to $25,000 to $30,000 once missing ECUs and parts land. IronPlanet pitches inspected iron left at the seller's site, roughly 15 bids per item from over 130 countries, no-reserve live bidding, and a Make Offer channel where offers exceed prior bids. Dave Doing Things counters that the offer haggle felt like getting played, yet it closed around $9,100. Auction Reviews With Jeff logs hours and lot numbers on county and state fleet sales, while Welding and Wheeling grabs $3 to $300 small-iron flips.",
+      "executive_summary": "Operators buying government and fleet iron agree the profit is locked in at the hammer, not at resale. Casey LaDelle preaches hard bid limits, worst-case leak math, and skipping MaxForce trucks. Quentin of Iron King Inc. shows GovPlanet military trucks bought for $800 to $9,000, with the $9,000 LVSR swelling to $25,000 to $30,000 once missing ECUs and parts land. IronPlanet pitches inspected iron left at the seller's site, roughly 15 bids per item from over 130 countries, no-reserve live bidding, and a Make Offer channel where offers exceed prior bids. Dave Doing Things counters that the offer haggle felt like getting played, yet it closed around $9,100. Auction Reviews With Jeff logs hours and lot numbers on county and state fleet sales, while Welding and Wheeling grabs $3 to $300 small-iron flips. [IronPlanet — KyKSH6vNrZ8 @ 00:01:46]",
       "key_metrics": [
         {
           "label": "LMTV M1087 Landed Cost",
@@ -2268,7 +2274,7 @@
           "value": "$800 bid, about $1,000 with fees, plus $5,000 shipping",
           "confidence": "attributed_practitioner_claim",
           "context": "Quentin bought the truck in Hawaii and had $6,000 in it before seeing it in person.",
-          "source": "iron king productions ([vlBL3apKXg0 @ 00:07:14])"
+          "source": "[iron king productions — vlBL3apKXg0 @ 00:07:14]"
         },
         {
           "label": "IronPlanet Bidder Reach",
@@ -2276,7 +2282,7 @@
           "value": "Over 15,000 bidders, about 15 bids per item, more than 130 countries",
           "confidence": "attributed_practitioner_claim",
           "context": "IronPlanet's stated per-auction reach used to pitch sellers on price competition.",
-          "source": "IronPlanet ([KyKSH6vNrZ8 @ 00:01:07])"
+          "source": "[IronPlanet — KyKSH6vNrZ8 @ 00:01:07]"
         },
         {
           "label": "Make Offer Final Price",
@@ -2284,7 +2290,7 @@
           "value": "Shown sold at $10,000; buyer pays about $9,100",
           "confidence": "attributed_practitioner_claim",
           "context": "2015 Silverado listed at 14,500; the seller absorbed the 10% fee after a multi-round offer haggle.",
-          "source": "Dave Doing Things ([8FXm7sOaFwg @ 00:02:52])"
+          "source": "[Dave Doing Things — 8FXm7sOaFwg @ 00:02:52]"
         },
         {
           "label": "Landoll Trailer Projected vs Actual Profit",
@@ -2292,7 +2298,7 @@
           "value": "$20,000 projected; about $280 actual",
           "confidence": "attributed_practitioner_claim",
           "context": "Casey LaDelle reports the auction hid defects that wiped out the planned margin.",
-          "source": "Casey LaDelle ([XAvSq6gx5KQ @ 01:04:09])"
+          "source": "[Casey LaDelle — XAvSq6gx5KQ @ 01:04:09]"
         }
       ],
       "sections": [
@@ -2895,7 +2901,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "14c9ac77d4f86db0"
+      "revision": "9f6df17d2ba95f05"
     },
     {
       "id": "Q5",
@@ -2909,7 +2915,7 @@
       "subtitle": "Account setup and bidding, what to avoid in listings, rising auction prices, scam concerns, GovPlanet versus Facebook Marketplace, Yermo pickup releases, trailering home, and first-start attempts on M1097R1 and M1114 units",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners who have bought, hauled, and wrenched on GovPlanet Humvees agree on the core loop: get approved to bid, buy semi sight unseen off detailed photos and a limited function check, clear an end-use certificate that runs from 12 weeks to half a year, and insist on an SF-97 for street legal paperwork. The street mechanics are hard numbers: priority bids climb in $100 steps, five-minute closes double or triple prices, and 30-second overtimes pushed one buyer from $9,500 to $12,500. A $10,200 win invoiced at $12,290.40, and broker shipping ran $850 from Georgia to Missouri. Screening keys on 6.5 overdrive trucks, zero blow-by, and wear on pedals and switches. The split: Kevin24Seven now leans toward Facebook Marketplace after watching GovPlanet trucks clear $35,000 to $50,000, while Rasmussen Equipment pulled a near-new non-runner that only needed batteries.",
+      "executive_summary": "Practitioners who have bought, hauled, and wrenched on GovPlanet Humvees agree on the core loop: get approved to bid, buy semi sight unseen off detailed photos and a limited function check, clear an end-use certificate that runs from 12 weeks to half a year, and insist on an SF-97 for street legal paperwork. The street mechanics are hard numbers: priority bids climb in $100 steps, five-minute closes double or triple prices, and 30-second overtimes pushed one buyer from $9,500 to $12,500. A $10,200 win invoiced at $12,290.40, and broker shipping ran $850 from Georgia to Missouri. Screening keys on 6.5 overdrive trucks, zero blow-by, and wear on pedals and switches. The split: Kevin24Seven now leans toward Facebook Marketplace after watching GovPlanet trucks clear $35,000 to $50,000, while Rasmussen Equipment pulled a near-new non-runner that only needed batteries. [Kevin24Seven — TLQhxsY7JoE @ 00:04:26]",
       "key_metrics": [
         {
           "label": "All-In Invoice On A $10,200 Win",
@@ -2917,7 +2923,7 @@
           "value": "$12,290.40",
           "confidence": "attributed_practitioner_claim",
           "context": "Kevin24Seven's GovPlanet invoice after winning at $10,200, built from a $1,030 transaction fee and a $50 SF-97 fee, before shipping.",
-          "source": "Kevin24Seven ([gXjTPh7cGHU @ 00:09:22])"
+          "source": "[Kevin24Seven — gXjTPh7cGHU @ 00:09:22]"
         },
         {
           "label": "Overtime Extension Price Creep",
@@ -2925,7 +2931,7 @@
           "value": "$9,500 to $12,500",
           "confidence": "attributed_practitioner_claim",
           "context": "Kevin24Seven thought the auction was won at about $9,500, then repeated 30-second extensions forced the final win at $12,500.",
-          "source": "Kevin24Seven ([F0AkAibFp2g @ 00:09:46])"
+          "source": "[Kevin24Seven — F0AkAibFp2g @ 00:09:46]"
         },
         {
           "label": "End-Use Certificate Clearance Wait",
@@ -2933,7 +2939,7 @@
           "value": "Up to 12 weeks (all 12 used, October to January)",
           "confidence": "attributed_practitioner_claim",
           "context": "Split Builds bought a Marine Corps Humvee in October and the EUC did not clear for pickup until January.",
-          "source": "Split Builds ([CkfJvTDwa2w @ 00:01:49])"
+          "source": "[Split Builds — CkfJvTDwa2w @ 00:01:49]"
         },
         {
           "label": "Broker Transport Cost",
@@ -2941,7 +2947,7 @@
           "value": "$850 Albany, Georgia to St. Louis, Missouri",
           "confidence": "attributed_practitioner_claim",
           "context": "Kevin24Seven's driver through broker LTI Delivers hauled the truck for about $850; Kevin24Seven puts the typical range at $500 to $1,200 by distance.",
-          "source": "Kevin24Seven ([F0AkAibFp2g @ 00:12:07])"
+          "source": "[Kevin24Seven — F0AkAibFp2g @ 00:12:07]"
         }
       ],
       "sections": [
@@ -3560,7 +3566,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "15708dddf23d9170"
+      "revision": "0461ab12c607e2a3"
     },
     {
       "id": "Q6",
@@ -3574,7 +3580,7 @@
       "subtitle": "SF-97 and MCO paperwork, bill-of-sale-only items, salvage-title registration, Humvee street-legal steps and total build costs, buying without a dealer license, Copart mistakes, and post-purchase GovDeals F-150 and Escape verdicts",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators buying government surplus agree that paperwork decides value. Kevin24Seven and Dirt Legal treat the SF-97 as the key to a clean title on GovPlanet Humvees. End-user approval runs 3-5 months and the SF-97 another 4-5. Zero Tax Tags and Wisdom & Authority Title Solutions warn that a bill of sale alone transfers nothing, and that a missing MCO usually means no title record. The street numbers are blunt. A $12,500 Humvee hit $14,800 after shipping and tax, $17,777 bare-bones, and $35,547 fully built. A basic four-man build pencils out at $21,335. Fees run 7-12% on GovDeals, 8% at Flying Wheels' New Hampshire auction, and 0% on GSA fleet sales. The disagreements are about three things: Missouri plate-versus-title sequencing, paid title services versus DIY, and whether New Hampshire's bill-of-sale registration travels to other states.",
+      "executive_summary": "Operators buying government surplus agree that paperwork decides value. Kevin24Seven and Dirt Legal treat the SF-97 as the key to a clean title on GovPlanet Humvees. End-user approval runs 3-5 months and the SF-97 another 4-5. Zero Tax Tags and Wisdom & Authority Title Solutions warn that a bill of sale alone transfers nothing, and that a missing MCO usually means no title record. The street numbers are blunt. A $12,500 Humvee hit $14,800 after shipping and tax, $17,777 bare-bones, and $35,547 fully built. A basic four-man build pencils out at $21,335. Fees run 7-12% on GovDeals, 8% at Flying Wheels' New Hampshire auction, and 0% on GSA fleet sales. The disagreements are about three things: Missouri plate-versus-title sequencing, paid title services versus DIY, and whether New Hampshire's bill-of-sale registration travels to other states. [Dirt Legal — 9EAPaeoXhFs @ 00:01:46]",
       "key_metrics": [
         {
           "label": "Bare-bones GovPlanet Humvee all-in cost",
@@ -3582,7 +3588,7 @@
           "value": "$17,777 (about $18k); about $20k with a few frills; $35,547 full build",
           "confidence": "attributed_practitioner_claim",
           "context": "Running total on a $12,500 winning bid after shipping, registration, taxes, and $2,977.30 in maintenance",
-          "source": "Kevin24Seven ([Vl0TRUioSn0 @ 00:08:43])"
+          "source": "[Kevin24Seven — Vl0TRUioSn0 @ 00:08:43]"
         },
         {
           "label": "Basic four-man Humvee build total",
@@ -3590,7 +3596,7 @@
           "value": "$21,335",
           "confidence": "attributed_practitioner_claim",
           "context": "Line-item build covering an $11,000 truck with fees, $4,500 soft-top kit, $800 Dirt Legal titling, and $2,500 repairs",
-          "source": "Kevin24Seven ([d2qrhLbKEbI @ 00:19:39])"
+          "source": "[Kevin24Seven — d2qrhLbKEbI @ 00:19:39]"
         },
         {
           "label": "GovPlanet EUC approval window",
@@ -3598,7 +3604,7 @@
           "value": "3-5 months, no storage fees, about 2 weeks to pick up after approval",
           "confidence": "attributed_practitioner_claim",
           "context": "Post-win wait before the truck can leave the GovPlanet site; the SF-97 followed in 4-5 months",
-          "source": "Kevin24Seven ([k5WD_GKlQhs @ 00:25:16])"
+          "source": "[Kevin24Seven — k5WD_GKlQhs @ 00:25:16]"
         },
         {
           "label": "GovDeals buyer fee range",
@@ -3606,7 +3612,7 @@
           "value": "7-12%, varying by city",
           "confidence": "attributed_practitioner_claim",
           "context": "Fee stacked on a $3,915 Ford Escape win, with comparable listings at $4,300-$10,000",
-          "source": "FlatBroke Garage ([mnHD_DqC7xk @ 00:17:17])"
+          "source": "[FlatBroke Garage — mnHD_DqC7xk @ 00:17:17]"
         }
       ],
       "sections": [
@@ -4279,7 +4285,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "9695c95af028afd9"
+      "revision": "5bda403c23ec620c"
     },
     {
       "id": "Q7",
@@ -4293,7 +4299,7 @@
       "subtitle": "DLA Disposition Services reverse logistics, agency disposal-code scrap traps, zero-hour trucks and generators sold as unserviceable, home-size surplus diesels, the hammer-to-service cost gap, CMP surplus rifles, and military surplus pallet sorting",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "DLA Disposition Services feeds public sales only after DoD reutilization, federal transfer and donation screening. Practitioners agree that the condition codes stamped on what reaches the block describe paperwork, not wear. Vantor Surplus documents condemned Tactical Quiet Generators showing 0.8 to 2.4 hours after COSIS inspection clocks expired, plus zero-hour trucks dumped as scrap under pure-fleet purges. Engine Auction tracks MEP-803A, Onan, WhisperWatt and Kohler diesels hammering between $890 and $1,350, each revived with a $15 to $22 fix, and prices a home install at $1,560 all-in. Vantor Insider counters that landed cost averages 42% above hammer price. The same channel flags demil codes D and F, missing SF97 titles, cannibalized fence queens and hazmat removal riders as traps. Gear Rack shows the soft-goods side: sort, wash, photograph and list pallet lots piece by piece.",
+      "executive_summary": "DLA Disposition Services feeds public sales only after DoD reutilization, federal transfer and donation screening. Practitioners agree that the condition codes stamped on what reaches the block describe paperwork, not wear. Vantor Surplus documents condemned Tactical Quiet Generators showing 0.8 to 2.4 hours after COSIS inspection clocks expired, plus zero-hour trucks dumped as scrap under pure-fleet purges. Engine Auction tracks MEP-803A, Onan, WhisperWatt and Kohler diesels hammering between $890 and $1,350, each revived with a $15 to $22 fix, and prices a home install at $1,560 all-in. Vantor Insider counters that landed cost averages 42% above hammer price. The same channel flags demil codes D and F, missing SF97 titles, cannibalized fence queens and hazmat removal riders as traps. Gear Rack shows the soft-goods side: sort, wash, photograph and list pallet lots piece by piece. [Vantor Surplus — VA8oRw7jQuQ @ 00:14:58]",
       "key_metrics": [
         {
           "label": "Hammer-to-Landed Cost Gap",
@@ -4301,7 +4307,7 @@
           "value": "42% average",
           "confidence": "attributed_practitioner_claim",
           "context": "Average financial gap between the winning hammer price at weekly government surplus auctions and what a buyer actually spends to put the asset into service",
-          "source": "Vantor Insider ([WGe7vjs5ktc @ 00:00:00])"
+          "source": "[Vantor Insider — WGe7vjs5ktc @ 00:00:00]"
         },
         {
           "label": "Hour Meter on Condemned Tactical Quiet Generators",
@@ -4309,7 +4315,7 @@
           "value": "0.8 to 2.4 hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Analog hour meter readings on MEP-803A and MEP-806B units sold under condition code H, logged only during the factory acceptance load test",
-          "source": "Vantor Surplus ([VA8oRw7jQuQ @ 00:04:09])"
+          "source": "[Vantor Surplus — VA8oRw7jQuQ @ 00:04:09]"
         },
         {
           "label": "MEP-803A Hammer Price",
@@ -4317,7 +4323,7 @@
           "value": "$1,080 with 410 hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Complete MEP-803A 10 kW skid sold on GovPlanet out of Red River Army Depot, tagged condition code H, cranks but will not start",
-          "source": "Engine Auction ([t9kRwYmHNpE @ 00:07:51])"
+          "source": "[Engine Auction — t9kRwYmHNpE @ 00:07:51]"
         },
         {
           "label": "All-In Surplus Home Backup Install",
@@ -4325,7 +4331,7 @@
           "value": "$1,560 vs $21,000 dealer quote",
           "confidence": "attributed_practitioner_claim",
           "context": "Winning bid plus 10% premium, interlock and inlet parts, and 30 ft of 6-gauge SOOW cord, against a turnkey 22 kW air-cooled standby install",
-          "source": "Engine Auction ([t9kRwYmHNpE @ 00:27:03])"
+          "source": "[Engine Auction — t9kRwYmHNpE @ 00:27:03]"
         }
       ],
       "sections": [
@@ -4924,7 +4930,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "3e842d4a56891e15"
+      "revision": "3a2036c3227ed27a"
     },
     {
       "id": "Q8",
@@ -4938,7 +4944,7 @@
       "subtitle": "School district, university, city, and state surplus auction days, GovDeals flips with real numbers and custom software, GovDeals and liquidation freight math, eBay consignment, and reselling auction pallets on Whatnot",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "School districts, cities, police departments, state agencies and universities sell surplus on a regular schedule. They use GovDeals, live auctioneers and preview-day sales, and starting prices run from $5 to $100. Hammer prices often land far below original cost: iMacs at $100, a 3D printer at $500, a Tesla Model 3 near $6,000. The operators agree on the rules. Know your exit price before you bid. Inspect in person. Buy within pickup range. Skip low-margin categories. The working numbers are concrete: zero-turn mowers bought at $2,000 to $3,000 and flipped for $4,000 to $5,000, a 20 to 25 percent all-in cost target, and a 3-item cap on new GovDeals accounts. Results split hard. 2plot ai cleared about $1,500 after four months and called the model not sustainable. Resale Rabbit and Liquidation Motivation report $75 and $200 pallets turning into four-figure returns.",
+      "executive_summary": "School districts, cities, police departments, state agencies and universities sell surplus on a regular schedule. They use GovDeals, live auctioneers and preview-day sales, and starting prices run from $5 to $100. Hammer prices often land far below original cost: iMacs at $100, a 3D printer at $500, a Tesla Model 3 near $6,000. The operators agree on the rules. Know your exit price before you bid. Inspect in person. Buy within pickup range. Skip low-margin categories. The working numbers are concrete: zero-turn mowers bought at $2,000 to $3,000 and flipped for $4,000 to $5,000, a 20 to 25 percent all-in cost target, and a 3-item cap on new GovDeals accounts. Results split hard. 2plot ai cleared about $1,500 after four months and called the model not sustainable. Resale Rabbit and Liquidation Motivation report $75 and $200 pallets turning into four-figure returns. [Shannon Jean — u0nFlfog1Y0 @ 00:11:46]",
       "key_metrics": [
         {
           "label": "Mower Flip Spread",
@@ -4946,7 +4952,7 @@
           "value": "Bought at $2,000-$3,000, resold at $4,000-$5,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Zero-turn mowers from government auctions retail near $10,000 and flip on Facebook Marketplace for an easy $1,000 to $2,000 in an afternoon",
-          "source": "Side Stacks ([JwkoiixPFmM @ 00:00:49])"
+          "source": "[Side Stacks — JwkoiixPFmM @ 00:00:49]"
         },
         {
           "label": "All-In Cost Target",
@@ -4954,7 +4960,7 @@
           "value": "20-25% of retail, always below 30%",
           "confidence": "attributed_practitioner_claim",
           "context": "A Costco patio lot with $10,990 retail sold for $2,000 and landed at 42% all-in, well above the buy ceiling",
-          "source": "Shannon Jean ([i3yWMCnu2ac @ 00:12:13])"
+          "source": "[Shannon Jean — i3yWMCnu2ac @ 00:12:13]"
         },
         {
           "label": "GovDeals Flip Net Profit",
@@ -4962,7 +4968,7 @@
           "value": "About $1,500 on $1,400 spent",
           "confidence": "attributed_practitioner_claim",
           "context": "School kitchen equipment from San Antonio ISD, held for four months after a 6-hour round trip; the buyer judged it not worth it",
-          "source": "2plot ai ([R8bNgZVNLAk @ 00:09:01])"
+          "source": "[2plot ai — R8bNgZVNLAk @ 00:09:01]"
         },
         {
           "label": "Pallet Landed Cost Stack",
@@ -4970,7 +4976,7 @@
           "value": "£190 hammer becomes £375 landed",
           "confidence": "attributed_practitioner_claim",
           "context": "John Pye pallet: £190 hammer + £38 VAT + £47.50 premium + £75 delivery; resold for £427 on Whatnot",
-          "source": "Shifting Stock | Matthew Wright ([Oe4lvXbQ80I @ 00:00:24])"
+          "source": "Shifting Stock | [Matthew Wright — Oe4lvXbQ80I @ 00:00:24]"
         }
       ],
       "sections": [
@@ -5605,7 +5611,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "e01e65c6e98c2857"
+      "revision": "99d39b441caa272a"
     },
     {
       "id": "Q9",
@@ -5619,7 +5625,7 @@
       "subtitle": "Surplus Hunter sourcing channels, buying a first pallet, Amazon return pallet unboxings, pallets versus truckloads, B-Stock freight guidance, mentorship, and pallet types and buildup",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who actually cut open returns pallets agree on three things: start local, buy at a fraction of retail, and treat freight as the line between profit and a wash. Levi Salas pushes beginners into local pallets that turn in two to three days instead of truckloads that took two weeks to arrive. T.J. Lovelady pays roughly 10% of MSRP and watched a $280 Liquidation.com bid balloon toward $1,000 once $543.96 freight landed. Operation Liquidation pays 15% of retail and hopes for 50-60% back. Jona Shone netted £385.47 after Whatnot's 13% cut on a £1,000 tool pallet, while Niche Pursuits showed teen wages zeroing out $4,000 of revenue. Matt Goldberg rejects buying returns pallets from middlemen entirely, brokering surplus for finder's fees without touching goods.",
+      "executive_summary": "Operators who actually cut open returns pallets agree on three things: start local, buy at a fraction of retail, and treat freight as the line between profit and a wash. Levi Salas pushes beginners into local pallets that turn in two to three days instead of truckloads that took two weeks to arrive. T.J. Lovelady pays roughly 10% of MSRP and watched a $280 Liquidation.com bid balloon toward $1,000 once $543.96 freight landed. Operation Liquidation pays 15% of retail and hopes for 50-60% back. Jona Shone netted £385.47 after Whatnot's 13% cut on a £1,000 tool pallet, while Niche Pursuits showed teen wages zeroing out $4,000 of revenue. Matt Goldberg rejects buying returns pallets from middlemen entirely, brokering surplus for finder's fees without touching goods. [T.J. Lovelady — Lvrvr_hNtcE @ 00:19:19]",
       "key_metrics": [
         {
           "label": "Liquidation.com Actual Freight on a 446 lb Lot",
@@ -5627,7 +5633,7 @@
           "value": "$543.96 actual shipping; about $1,000 all-in on a $280 current bid",
           "confidence": "attributed_practitioner_claim",
           "context": "A $1,999 MSRP lot shipped from Las Vegas advertised $100 minimum shipping, but the real quote plus $40 residential and $40 no-dock fees pushed freight to about $650 and the total near $1,000.",
-          "source": "T.J. Lovelady ([Lvrvr_hNtcE @ 00:19:19])"
+          "source": "[T.J. Lovelady — Lvrvr_hNtcE @ 00:19:19]"
         },
         {
           "label": "Whatnot Tool Pallet Net Profit",
@@ -5635,7 +5641,7 @@
           "value": "£385.47 profit on £1,592.50 gross after Whatnot's 13% fee",
           "confidence": "attributed_practitioner_claim",
           "context": "A £1,000-plus Gem Wholesale mystery tool returns pallet sold over a 4h26m Whatnot live auction, netting £1,385.47 for two people working a full day.",
-          "source": "Jona Shone ([WG6vp4_R0nc @ 00:42:34])"
+          "source": "[Jona Shone — WG6vp4_R0nc @ 00:42:34]"
         },
         {
           "label": "Labor-Adjusted Profit on Three Amazon Return Pallets",
@@ -5643,7 +5649,7 @@
           "value": "$0 ($4,000 revenue minus $2,500 wages minus $1,500 pallets)",
           "confidence": "attributed_practitioner_claim",
           "context": "Quick math on three Amazon return pallets bought for $1,500 total, with teen helpers paid $2,500 to process and list the goods.",
-          "source": "Niche Pursuits ([orDRxYfVypw @ 00:12:16])"
+          "source": "[Niche Pursuits — orDRxYfVypw @ 00:12:16]"
         },
         {
           "label": "Returns Pallet Buy Price Versus Retail",
@@ -5651,7 +5657,7 @@
           "value": "15% of retail paid; $50-$60 targeted back on each $100 retail item",
           "confidence": "attributed_practitioner_claim",
           "context": "Buying terms on jumbo Amazon returns pallets at about $500 to $600 each, with the supplier screening out salvage but not with 100% accuracy.",
-          "source": "Operation Liquidation ([f12reX7DS-U @ 00:01:01])"
+          "source": "[Operation Liquidation — f12reX7DS-U @ 00:01:01]"
         }
       ],
       "sections": [
@@ -6272,7 +6278,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "2457700f34a42176"
+      "revision": "6a621a137e0e3630"
     },
     {
       "id": "Q10",
@@ -6286,7 +6292,7 @@
       "subtitle": "Why Fluke meters hold value, Keysight refurbished gear, HP, Agilent, and Tektronix collections, Fluke network testers, Cisco lab hardware, data-center acceptance testing, rack crating, eBay industrial parts, and laptop and circuit-board scrapping",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Board scrappers and test-gear operators agree that value is set before anything hits the scale. Batteries, heat sinks, brackets, tape, and connector ends come off first, and every board is graded by color, socket, and chip content. Storage Unit Scrapper's price ladder runs from 15 cents a pound for whole laptops at the local yard to about $15 a pound for IC chips and about $54 a pound for RAM at BoardSort. Shark Scrapper sorts a mixed pallet into 19 categories, charges a 10% sorting fee, and warns never to buy a gaylord blind. On test equipment, EEVblog argues that a working 30-plus-year-old Fluke is almost certainly in spec. Keysight's refurbishment line ships with calibration data. The speakers split on AI versus BoardSort's Fred photo grading, on shipping versus selling locally, and on Fluke versus cheaper meters.",
+      "executive_summary": "Board scrappers and test-gear operators agree that value is set before anything hits the scale. Batteries, heat sinks, brackets, tape, and connector ends come off first, and every board is graded by color, socket, and chip content. Storage Unit Scrapper's price ladder runs from 15 cents a pound for whole laptops at the local yard to about $15 a pound for IC chips and about $54 a pound for RAM at BoardSort. Shark Scrapper sorts a mixed pallet into 19 categories, charges a 10% sorting fee, and warns never to buy a gaylord blind. On test equipment, EEVblog argues that a working 30-plus-year-old Fluke is almost certainly in spec. Keysight's refurbishment line ships with calibration data. The speakers split on AI versus BoardSort's Fred photo grading, on shipping versus selling locally, and on Fluke versus cheaper meters. [Shark Scrapper — 6XObIp5c91U @ 00:20:51]",
       "key_metrics": [
         {
           "label": "RAM payout at BoardSort",
@@ -6294,7 +6300,7 @@
           "value": "About $54 per pound",
           "confidence": "attributed_practitioner_claim",
           "context": "Price the storage-unit operator reports for RAM sticks pulled from laptops and boards and shipped to BoardSort.",
-          "source": "Storage Unit Scrapper ([4TJbVuWoX3A @ 00:21:03])"
+          "source": "[Storage Unit Scrapper — 4TJbVuWoX3A @ 00:21:03]"
         },
         {
           "label": "Whole-laptop local scrap price",
@@ -6302,7 +6308,7 @@
           "value": "15 cents per pound now, down from 98 cents per pound previously",
           "confidence": "attributed_practitioner_claim",
           "context": "Local scrapyard price for intact laptops, compared with the rate the same operator was paid earlier.",
-          "source": "Storage Unit Scrapper ([4TJbVuWoX3A @ 00:00:19])"
+          "source": "[Storage Unit Scrapper — 4TJbVuWoX3A @ 00:00:19]"
         },
         {
           "label": "IC chip recovery value",
@@ -6310,7 +6316,7 @@
           "value": "About $15 per pound; roughly 3 lb collected in 8 months",
           "confidence": "attributed_practitioner_claim",
           "context": "ICs snipped and chiseled off low-grade boards, then sold to BoardSort.",
-          "source": "Storage Unit Scrapper ([bAvpAOGu8Kw @ 00:09:15])"
+          "source": "[Storage Unit Scrapper — bAvpAOGu8Kw @ 00:09:15]"
         },
         {
           "label": "Board sorting fee",
@@ -6318,7 +6324,7 @@
           "value": "About 10%",
           "confidence": "attributed_practitioner_claim",
           "context": "Going rate for sorting a client's mixed boards. It was waived for a new computer-repair client to build goodwill.",
-          "source": "Shark Scrapper ([6XObIp5c91U @ 00:06:47])"
+          "source": "[Shark Scrapper — 6XObIp5c91U @ 00:06:47]"
         }
       ],
       "sections": [
@@ -6937,7 +6943,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "a5bf6a8e9be58690"
+      "revision": "d0381ba3db137af9"
     },
     {
       "id": "Q11",
@@ -6951,7 +6957,7 @@
       "subtitle": "Seller's permit versus resale certificate, state walkthroughs for California, Florida, and Ohio, multistate MTC and SST forms, dropshipping and Amazon FBA exemptions, and setting up tax-exempt status on Temu and SKU.io",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the seller's permit and the resale certificate are separate tools: the permit authorizes you to collect and remit sales tax, and the certificate lets you buy inventory tax-free because the tax is supposed to land once, on the end consumer. James Baker CPA puts the stakes at $70,000 on $1 million of inventory at 7%, and Santiago Cueto pegs Florida wholesale purchases at 7 to 7.5% once county surtax is added. The street mechanics center on Florida's DR-1 online application, the DR-13 annual certificate that dies every December 31, and the SST and MTC multistate forms, which LedgerGurus says cover 35 of 45 sales-tax states without registering there. The split is over risk: Jack Hagwell avoids gray-zone retailers after a three-year blacklist, while Lester John stockpiles 50 printed copies for in-store arbitrage. Every registration also carries filing duties, including zero-sales returns.",
+      "executive_summary": "Practitioners agree the seller's permit and the resale certificate are separate tools: the permit authorizes you to collect and remit sales tax, and the certificate lets you buy inventory tax-free because the tax is supposed to land once, on the end consumer. James Baker CPA puts the stakes at $70,000 on $1 million of inventory at 7%, and Santiago Cueto pegs Florida wholesale purchases at 7 to 7.5% once county surtax is added. The street mechanics center on Florida's DR-1 online application, the DR-13 annual certificate that dies every December 31, and the SST and MTC multistate forms, which LedgerGurus says cover 35 of 45 sales-tax states without registering there. The split is over risk: Jack Hagwell avoids gray-zone retailers after a three-year blacklist, while Lester John stockpiles 50 printed copies for in-store arbitrage. Every registration also carries filing duties, including zero-sales returns. [Hands Off Sales Tax (HOST) — InXP0n0EggQ @ 00:01:54]",
       "key_metrics": [
         {
           "label": "Sales Tax Overpaid Without a Certificate",
@@ -6959,7 +6965,7 @@
           "value": "$70,000 on $1,000,000 of inventory at 7%",
           "confidence": "attributed_practitioner_claim",
           "context": "Baker's bulk-mouse example: tax paid on wholesale inventory that the buyer never had to pay, because the buyer is not the ultimate user.",
-          "source": "James Baker CPA ([CiHy9lcx3x4 @ 00:01:26])"
+          "source": "[James Baker CPA — CiHy9lcx3x4 @ 00:01:26]"
         },
         {
           "label": "Florida Effective Rate on Wholesale Buys",
@@ -6967,7 +6973,7 @@
           "value": "6% state + 1% Miami-Dade surtax, up to 1.5% in Hillsborough (7% to 7.5%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Cueto's figure for what every wholesale purchase costs when no valid resale certificate is presented, multiplied across monthly inventory spend.",
-          "source": "Santiago Cueto | Miami Business Litigation Lawyer ([K5oBesJVonE @ 00:01:39])"
+          "source": "Santiago Cueto | [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:01:39]"
         },
         {
           "label": "Multistate Form Coverage",
@@ -6975,7 +6981,7 @@
           "value": "35 of 45 sales-tax states via SST or MTC; about 10 states require registration",
           "confidence": "attributed_practitioner_claim",
           "context": "Kelley's count for dropshippers without nexus: SST plus MTC covers 35 states, while California, Illinois, and roughly 8 others require a state registration.",
-          "source": "LedgerGurus: Ecommerce Accounting Experts ([It-VnUi3x58 @ 00:01:49])"
+          "source": "[LedgerGurus: Ecommerce Accounting Experts — It-VnUi3x58 @ 00:01:49]"
         },
         {
           "label": "California Certificate Misuse Penalty",
@@ -6983,7 +6989,7 @@
           "value": "Tax due plus a penalty of 10% of the tax or $500, whichever is more, per purchase",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Sokol reading the paragraph-six warning on the California resale certificate, alongside the misdemeanor exposure for knowingly misusing it.",
-          "source": "Matt Sokol Business ([vwdB1U0_hGs @ 00:04:28])"
+          "source": "[Matt Sokol Business — vwdB1U0_hGs @ 00:04:28]"
         }
       ],
       "sections": [
@@ -7588,7 +7594,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "19485c6e12d31aad"
+      "revision": "486d30b7d3b8bfb0"
     },
     {
       "id": "Q12",
@@ -7602,7 +7608,7 @@
       "subtitle": "Resale-certificate misuse and audit liability, NY ST-120 and Texas certificates, exemption certificate management, ITAR, EAR, and FTR export rules, DLA DIBBS awards, inspections, shipping, and counteroffers, and surplus-funds claim contracts",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across DLA awards, resale paperwork, and surplus-fund claims converge on one rule: the file wins. Tristan Thomas treats traceability requests, counteroffers, and informal cost breakdowns as signs an award is close, answers in PDF on the original thread, and has refused government counteroffers and still won. Thomas prices DLA bids at a 10 to 15 percent margin, judges profit in dollars, and reads every award for PR numbers, inspection boxes, and IDC minimums. Sales-tax operators insist a certificate must be complete, signed, dated, and plausible on its face, with Texas giving 90 days after written notice and New York cutting off single-use certificates at 90 days. Surplus-fund closers file the claim fast with a $4 grant deed. Disagreement centers on verification depth: New York good faith requires only retention, while others push lookups and periodic renewals.",
+      "executive_summary": "Practitioners across DLA awards, resale paperwork, and surplus-fund claims converge on one rule: the file wins. Tristan Thomas treats traceability requests, counteroffers, and informal cost breakdowns as signs an award is close, answers in PDF on the original thread, and has refused government counteroffers and still won. Thomas prices DLA bids at a 10 to 15 percent margin, judges profit in dollars, and reads every award for PR numbers, inspection boxes, and IDC minimums. Sales-tax operators insist a certificate must be complete, signed, dated, and plausible on its face, with Texas giving 90 days after written notice and New York cutting off single-use certificates at 90 days. Surplus-fund closers file the claim fast with a $4 grant deed. Disagreement centers on verification depth: New York good faith requires only retention, while others push lookups and periodic renewals. [Tax Expert Today — WZL5m9rfNSQ @ 00:01:50]",
       "key_metrics": [
         {
           "label": "DLA Bid Profit Margin Sweet Spot",
@@ -7610,7 +7616,7 @@
           "value": "10% to 15% (20% to 25% gets underbid)",
           "confidence": "attributed_practitioner_claim",
           "context": "Tristan Thomas's target margin when converting vendor cost, packaging, and inspection into a DIBBS bid price.",
-          "source": "Secureframe ([v7nJCLRc0uo @ 00:38:03])"
+          "source": "[Secureframe — v7nJCLRc0uo @ 00:38:03]"
         },
         {
           "label": "Informal Cost Breakdown Example",
@@ -7618,7 +7624,7 @@
           "value": "6.75% profit; $50,895 total over 195 pieces = $261 per unit",
           "confidence": "attributed_practitioner_claim",
           "context": "MeND's Excel template rolling material, overhead, labor, other direct costs, G&A, and packaging into a per-unit price used to answer counteroffers.",
-          "source": "Tris10 @ MeND ([Y895jCYSE5A @ 00:11:46])"
+          "source": "Tris10 @ [MeND — Y895jCYSE5A @ 00:11:46]"
         },
         {
           "label": "Texas Certificate Production Window",
@@ -7626,7 +7632,7 @@
           "value": "90 days after written Comptroller notice; keep certificates at least 4 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Deadline for a seller to produce missing exemption certificates in a Texas audit; later deliveries are not accepted.",
-          "source": "Tax Expert Today ([WZL5m9rfNSQ @ 00:03:20])"
+          "source": "[Tax Expert Today — WZL5m9rfNSQ @ 00:03:20]"
         },
         {
           "label": "Grant Deed Copy Cost",
@@ -7634,7 +7640,7 @@
           "value": "About $4 per copy via Property Radar",
           "confidence": "attributed_practitioner_claim",
           "context": "Greg's first move after a signed surplus-funds contract arrives: order the grant deed, not the tax deed, to support the county claim.",
-          "source": "Overage Acquisition ([X_Oq8vv4j_c @ 00:01:22])"
+          "source": "[Overage Acquisition — X_Oq8vv4j_c @ 00:01:22]"
         }
       ],
       "sections": [
@@ -8237,11 +8243,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "0ccecc7b1dc09e86"
+      "revision": "a282bd5263228fa5"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73916,
+  "total_word_count": 74034,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol026_government_surplus_auctions_corpus.json.",
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:44Z"
 }

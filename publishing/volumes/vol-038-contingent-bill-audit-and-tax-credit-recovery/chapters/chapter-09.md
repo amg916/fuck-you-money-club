@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the Work Opportunity Tax Credit is a dollar-for-dollar federal credit worth $2,400 for most targeted hires and up to $9,600 for certain veterans, with SNAP households supplying roughly 70 percent of qualified hires. The non-negotiable mechanic is the 28-day window: Form 8850, usually paired with Form 9061, must reach the State Workforce Agency within 28 days of the start date or the credit dies. The math runs 25 percent of first-year wages at 120 hours and 40 percent at 400 hours on a $6,000 base, claimed on Form 5884 with one-year carryback and 20-year carryforward. Everyone says screen every hire for capture rate. The split is on execution: vendors charge 20 to 25 percent, with outsourcing pitched above roughly 50 hires a year, while screening before the offer is pushed by Workstream and discouraged by MP.
+Practitioners agree the Work Opportunity Tax Credit is a dollar-for-dollar federal credit worth $2,400 for most targeted hires and up to $9,600 for certain veterans, with SNAP households supplying roughly 70 percent of qualified hires. The non-negotiable mechanic is the 28-day window: Form 8850, usually paired with Form 9061, must reach the State Workforce Agency within 28 days of the start date or the credit dies. The math runs 25 percent of first-year wages at 120 hours and 40 percent at 400 hours on a $6,000 base, claimed on Form 5884 with one-year carryback and 20-year carryforward. Everyone says screen every hire for capture rate. The split is on execution: vendors charge 20 to 25 percent, with outsourcing pitched above roughly 50 hires a year, while screening before the offer is pushed by Workstream and discouraged by MP. [Gift CPAs — RzWkA9XcT7g @ 00:05:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| WOTC.com Contingency Fee | 20 percent of credit, invoiced only after a credit exists and paid only after it is used | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The TLC Companies ([kuYWnLG5-A4 @ 00:17:36]) |
-| ADP Outsourcing Fee And Volume Threshold | Approximately 25 percent of credit claimed; worth it above about 50 new hires per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Linked Accounting, LLP ([yEWXbR-V5qs @ 00:01:01]) |
-| Five Guys Franchise First-Year Projection | $27,600 in projected tax credits from 86 qualifying new hires | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Official ReadyATS ([KqRldQ_XlyA @ 00:06:18]) |
-| SNAP Share Of Qualified Hires | About 70 percent of qualified hires are SNAP recipients; veterans about 7 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Workstream ([3hIbQPQR66Y @ 00:20:13]) |
+| WOTC.com Contingency Fee | 20 percent of credit, invoiced only after a credit exists and paid only after it is used | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The TLC Companies — kuYWnLG5-A4 @ 00:17:36] |
+| ADP Outsourcing Fee And Volume Threshold | Approximately 25 percent of credit claimed; worth it above about 50 new hires per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Linked Accounting, LLP — yEWXbR-V5qs @ 00:01:01] |
+| Five Guys Franchise First-Year Projection | $27,600 in projected tax credits from 86 qualifying new hires | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Official ReadyATS — KqRldQ_XlyA @ 00:06:18] |
+| SNAP Share Of Qualified Hires | About 70 percent of qualified hires are SNAP recipients; veterans about 7 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Workstream — 3hIbQPQR66Y @ 00:20:13] |
 
 ## The Practitioner Consensus: Dollar-for-Dollar Credit, a 28-Day Clock, and Screening Every Hire
 

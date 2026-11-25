@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-NEMT and medical courier operators line up on one sequence: form the LLC, pull the EIN, register a Type 2 NPI, then push state Medicaid enrollment and broker credentialing before a single paid trip runs. Geoff Cole prices an ambulatory single-van launch at $15,000 to $30,000 and flags a 60-to-120-day enrollment dead zone; Nemiton warns enrollment is three separate layers and that a missed state transportation registration cost one operator $45,000. North Carolina's NC Tracks portal charged Motivational Charles $631. On insurance, Brian Jungeberg puts commercial auto at $6,000 to $10,000 per vehicle and says cargo coverage protects nothing on a ruined biopsy; errors and omissions does. The splits: Alton Arell ran six figures without an LLC while The Couvent Collective calls sole proprietorship a trap, and NPI turnaround is quoted at two to five days versus ten.
+NEMT and medical courier operators line up on one sequence: form the LLC, pull the EIN, register a Type 2 NPI, then push state Medicaid enrollment and broker credentialing before a single paid trip runs. Geoff Cole prices an ambulatory single-van launch at $15,000 to $30,000 and flags a 60-to-120-day enrollment dead zone; Nemiton warns enrollment is three separate layers and that a missed state transportation registration cost one operator $45,000. North Carolina's NC Tracks portal charged Motivational Charles $631. On insurance, Brian Jungeberg puts commercial auto at $6,000 to $10,000 per vehicle and says cargo coverage protects nothing on a ruined biopsy; errors and omissions does. The splits: Alton Arell ran six figures without an LLC while The Couvent Collective calls sole proprietorship a trap, and NPI turnaround is quoted at two to five days versus ten. [Geoff Cole — dLgmDQavyEU @ 00:05:01]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Ambulatory single-van startup cost | $15,000 to $30,000 all in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Geoff Cole ([dLgmDQavyEU @ 00:05:52]) |
-| Medicaid enrollment dead zone | 60 to 120 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Geoff Cole ([dLgmDQavyEU @ 00:04:42]) |
-| North Carolina NC Tracks transportation application fee | $631 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Motivational Charles ([pFLQ24hu-Ac @ 00:00:35]) |
-| Commercial auto liability premium | $6,000 to $10,000 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Medical Courier Connection ([0eV-OzFHmX8 @ 00:05:40]) |
+| Ambulatory single-van startup cost | $15,000 to $30,000 all in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Geoff Cole — dLgmDQavyEU @ 00:05:52] |
+| Medicaid enrollment dead zone | 60 to 120 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Geoff Cole — dLgmDQavyEU @ 00:04:42] |
+| North Carolina NC Tracks transportation application fee | $631 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Motivational Charles — pFLQ24hu-Ac @ 00:00:35] |
+| Commercial auto liability premium | $6,000 to $10,000 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Medical Courier Connection — 0eV-OzFHmX8 @ 00:05:40] |
 
 ## Section 1: The Practitioner Consensus
 

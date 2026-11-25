@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Adobe and Google Workspace operators agree that list price is a negotiable anchor. Tech Meets East documents Creative Cloud Pro at $69.99 a month, a $150 million settlement, and Adobe deferring half a billion dollars of planned price increases while pushing free tiers, but only for consumer, prosumer and small business buyers; enterprise renewals absorb 8 to 12 percent hikes. Daniel Studios maps the stack: 50 percent off three months, regional offers like 13-euro Photoshop, and student cuts of 71 to 78 percent verified by school email. On Workspace, itGenius buys wholesale, sells retail, shares off-book discounts above 50 to 100 seats and unlocks split billing from 20 users, while InboxKit warns that sub-$2 seats often ride nonprofit, education or legacy panels Google is suspending. Rook shows a cheaper switch can cost $2,800 more in year one.
+Adobe and Google Workspace operators agree that list price is a negotiable anchor. Tech Meets East documents Creative Cloud Pro at $69.99 a month, a $150 million settlement, and Adobe deferring half a billion dollars of planned price increases while pushing free tiers, but only for consumer, prosumer and small business buyers; enterprise renewals absorb 8 to 12 percent hikes. Daniel Studios maps the stack: 50 percent off three months, regional offers like 13-euro Photoshop, and student cuts of 71 to 78 percent verified by school email. On Workspace, itGenius buys wholesale, sells retail, shares off-book discounts above 50 to 100 seats and unlocks split billing from 20 users, while InboxKit warns that sub-$2 seats often ride nonprofit, education or legacy panels Google is suspending. Rook shows a cheaper switch can cost $2,800 more in year one. [Tech Meets East — ZnXsR4iADwM @ 00:17:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Adobe Creative Cloud Pro list price | $69.99 per month after the introductory deal, about $840 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tech Meets East ([xCgcup4z6CI @ 00:02:28]) |
-| Adobe student first-year discount peak | 77% off the first year of Creative Cloud (Black Friday student sale) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daniel Studios ([lyQ4gisVObM @ 00:00:12]) |
-| Workspace split-billing eligibility floor | 20 user accounts (previously more than 100) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | itGenius 🤓 Biz Tech Experts ([aAQpTV4Ybnk @ 00:02:25]) |
-| Grey-market nonprofit panel seat price | Under $2 per seat, resold from $0-cost panels holding 500-plus seats | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | InboxKit ([0Vk8NzIt_RM @ 00:00:29]) |
+| Adobe Creative Cloud Pro list price | $69.99 per month after the introductory deal, about $840 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tech Meets East — xCgcup4z6CI @ 00:02:28] |
+| Adobe student first-year discount peak | 77% off the first year of Creative Cloud (Black Friday student sale) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daniel Studios — lyQ4gisVObM @ 00:00:12] |
+| Workspace split-billing eligibility floor | 20 user accounts (previously more than 100) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | itGenius 🤓 [Biz Tech Experts — aAQpTV4Ybnk @ 00:02:25] |
+| Grey-market nonprofit panel seat price | Under $2 per seat, resold from $0-cost panels holding 500-plus seats | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [InboxKit — 0Vk8NzIt_RM @ 00:00:29] |
 
 ## 1. The Practitioner Consensus: List Price Is an Anchor, the Margin Lives With Partners
 

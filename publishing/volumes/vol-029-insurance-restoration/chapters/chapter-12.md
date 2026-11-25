@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Storm roofing operators across adjusting, sales, and crew management converge on one rule: the evidence wins the roof. Adjuster TV's Matt shoots 90 to 120 photos per claim and walks every elevation in the same order, while Chris Zimmerman calls proof that replacement beats repair the linchpin of restoration sales. On the estimate, Xactimate macros, 10 to 15 percent waste, age-over-lifespan depreciation, and a hard self-check drive clean files; Claim Daddy's Haag-based worksheet prices repair at $24.80 per shingle against $368.78 per square. Crew economics are blunt: Adam Bensman targets $250 to $450 per square and calls $190 unprofitable, RoofCoach prices by dividing cost by 0.65, and ProLine warns that 54 percent markup is only 35 percent margin. Disagreements center on waste factors, O&P, 1099 labor, and coating-versus-tear-off commercial strategy.
+Storm roofing operators across adjusting, sales, and crew management converge on one rule: the evidence wins the roof. Adjuster TV's Matt shoots 90 to 120 photos per claim and walks every elevation in the same order, while Chris Zimmerman calls proof that replacement beats repair the linchpin of restoration sales. On the estimate, Xactimate macros, 10 to 15 percent waste, age-over-lifespan depreciation, and a hard self-check drive clean files; Claim Daddy's Haag-based worksheet prices repair at $24.80 per shingle against $368.78 per square. Crew economics are blunt: Adam Bensman targets $250 to $450 per square and calls $190 unprofitable, RoofCoach prices by dividing cost by 0.65, and ProLine warns that 54 percent markup is only 35 percent margin. Disagreements center on waste factors, O&P, 1099 labor, and coating-versus-tear-off commercial strategy. [Chris Zimmerman — 1quXRyfkTgo @ 00:02:32]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Photo Volume Per Hail Claim | About 30-50 roof photos and about 90-120 photos total | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adjuster TV ([6084H_VeZTA @ 01:03:52]) |
-| Profitable Scope Price Per Square | $250-$450 per square target; $190 per square is unprofitable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The STRONG Roofer w/ Adam Bensman ([-aZHNsY5qIY @ 00:04:06]) |
-| Margin-Based Price On A $10,000 Cost Job | $15,384 (cost / 0.65) versus $13,500 at 1.35 markup, 'short almost $2,000' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RoofCoach ([gLFs8l5O0j4 @ 00:02:17]) |
-| Repair Versus Replace Worksheet Values | $24.80 per shingle against $368.78 per square | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Claim Daddy ([yytgxtBGSF8 @ 00:26:11]) |
+| Photo Volume Per Hail Claim | About 30-50 roof photos and about 90-120 photos total | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adjuster TV — 6084H_VeZTA @ 01:03:52] |
+| Profitable Scope Price Per Square | $250-$450 per square target; $190 per square is unprofitable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The STRONG Roofer w/ Adam Bensman — -aZHNsY5qIY @ 00:04:06] |
+| Margin-Based Price On A $10,000 Cost Job | $15,384 (cost / 0.65) versus $13,500 at 1.35 markup, 'short almost $2,000' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RoofCoach — gLFs8l5O0j4 @ 00:02:17] |
+| Repair Versus Replace Worksheet Values | $24.80 per shingle against $368.78 per square | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Claim Daddy — yytgxtBGSF8 @ 00:26:11] |
 
 ## The Practitioner Consensus
 

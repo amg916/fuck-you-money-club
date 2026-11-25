@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators buying retired fleet cars, trucks, and police units agree the vehicles come serviced but sold as-is: good tires and oil changes, no records, no test drives, and wrecks rarely repaired. Street mechanics center on GovDeals radius searches, GSA registration through the auction house, OBD scans and door-sticker checks at preview, a $12 to $15 VIN history, and buyer premiums running about 5% on GSA up to 15% at sheriff sales. Reported numbers range from a $900 Expedition landing near $2,000 all-in against a $5,000-plus KBB to an F-250 hammering at $4,150 and closing at $4,669 with fees. Practitioners split on sniping, with Top 5 Autos pushing last-minute bids while Street Rat Garage says extensions kill the tactic, and on whether real bargains exist at all, since East Coast Classics calls them few and far between.
+Operators buying retired fleet cars, trucks, and police units agree the vehicles come serviced but sold as-is: good tires and oil changes, no records, no test drives, and wrecks rarely repaired. Street mechanics center on GovDeals radius searches, GSA registration through the auction house, OBD scans and door-sticker checks at preview, a $12 to $15 VIN history, and buyer premiums running about 5% on GSA up to 15% at sheriff sales. Reported numbers range from a $900 Expedition landing near $2,000 all-in against a $5,000-plus KBB to an F-250 hammering at $4,150 and closing at $4,669 with fees. Practitioners split on sniping, with Top 5 Autos pushing last-minute bids while Street Rat Garage says extensions kill the tactic, and on whether real bargains exist at all, since East Coast Classics calls them few and far between. [Top 5 Autos — WFVGJDWST7I @ 00:04:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Ex-Fire-Rescue Expedition All-In vs KBB | $900 buy, about $2,000 cash in, against KBB of $5,000 to $5,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tool Demos ([EFXJtp6q_B8 @ 00:08:56]) |
-| Fleet F-250 Hammer vs All-In Price | $4,150 hammer after 47 bids; $4,669 with fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UX Auctions ([IUAs4NGQfyo @ 00:05:15]) |
-| Buyer Premium by Platform | About 5% on GSA Auctions, up to 10% on GovPlanet, up to 15% at sheriff auctions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Top 5 Autos ([WFVGJDWST7I @ 00:05:16]) |
-| 2019 AWD Charger Buy and Spread | $3,570 hammer with maybe $2,000 profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Street Rat Garage ([qieQr_fEJQ8 @ 00:40:24]) |
+| Ex-Fire-Rescue Expedition All-In vs KBB | $900 buy, about $2,000 cash in, against KBB of $5,000 to $5,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tool Demos — EFXJtp6q_B8 @ 00:08:56] |
+| Fleet F-250 Hammer vs All-In Price | $4,150 hammer after 47 bids; $4,669 with fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UX Auctions — IUAs4NGQfyo @ 00:05:15] |
+| Buyer Premium by Platform | About 5% on GSA Auctions, up to 10% on GovPlanet, up to 15% at sheriff auctions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Top 5 Autos — WFVGJDWST7I @ 00:05:16] |
+| 2019 AWD Charger Buy and Spread | $3,570 hammer with maybe $2,000 profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Street Rat Garage — qieQr_fEJQ8 @ 00:40:24] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The last cluster is self-inflicted: bidding emotion and pickup logistics. Street
 
 ## Action Checklist
 
-- [ ] Run GovDeals Advanced Search by ZIP and a 150-mile radius, then open 'Sellers other items' to see the seller's full inventory (Street Rat Garage, cqTAqIJLC10 @ 00:04:05).
-- [ ] Read the condition report for 'as is' language and pay the $12 to $15 VIN history fee before bidding (Top 5 Autos, WFVGJDWST7I @ 00:04:44).
-- [ ] On site, check all four tires, match the door sticker VIN and paint code to the listing, check brake fluid, and smell and rub the oil (UX Auctions, IUAs4NGQfyo @ 00:01:14).
-- [ ] Walk the lot the day before with your run list, start every unlocked unit, and plug in an OBD reader since no maintenance records are handed over (Handyman Process, FZRiWN_dcS4 @ 00:01:50).
-- [ ] Set a KBB stop price, then add buyer premium, sales tax, and $780-$1,400 transport quotes to get the true all-in before bidding (JR, 14j6GQVGkBk @ 00:02:42).
-- [ ] Clear new-account probation by completing three cheap auctions, meaning bid, win, pick up, before chasing a vehicle (Junk Solutions Experts LLC, El3cLMGi_9s @ 00:15:45).
+- [ ] Run GovDeals Advanced Search by ZIP and a 150-mile radius, then open 'Sellers other items' to see the seller's full inventory (Street Rat Garage, cqTAqIJLC10 @ 00:04:05). [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:01:54]
+- [ ] Read the condition report for 'as is' language and pay the $12 to $15 VIN history fee before bidding (Top 5 Autos, WFVGJDWST7I @ 00:04:44). [Top 5 Autos — WFVGJDWST7I @ 00:04:44]
+- [ ] On site, check all four tires, match the door sticker VIN and paint code to the listing, check brake fluid, and smell and rub the oil (UX Auctions, IUAs4NGQfyo @ 00:01:14). [UX Auctions — IUAs4NGQfyo @ 00:00:19]
+- [ ] Walk the lot the day before with your run list, start every unlocked unit, and plug in an OBD reader since no maintenance records are handed over (Handyman Process, FZRiWN_dcS4 @ 00:01:50). [Top 5 Autos — WFVGJDWST7I @ 00:04:44]
+- [ ] Set a KBB stop price, then add buyer premium, sales tax, and $780-$1,400 transport quotes to get the true all-in before bidding (JR, 14j6GQVGkBk @ 00:02:42). [JR — 14j6GQVGkBk @ 00:02:42]
+- [ ] Clear new-account probation by completing three cheap auctions, meaning bid, win, pick up, before chasing a vehicle (Junk Solutions Experts LLC, El3cLMGi_9s @ 00:15:45). [Junk Solutions Experts LLC — El3cLMGi_9s @ 00:01:54]
 
 ## Statutory & Primary Authorities
 

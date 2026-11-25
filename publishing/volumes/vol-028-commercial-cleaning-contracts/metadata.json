@@ -61,7 +61,7 @@
   "title": "COMMERCIAL CLEANING CONTRACTS",
   "subtitle": "From a sub-$1,000 launch and 100 calls a day to production-rate bids, loaded-wage margins, porter and medical accounts, public bids, QR-verified quality, BBP-ready teams, W2 control, and the franchise fee traps that turn owners into glorified employees",
   "chapter_count": 12,
-  "total_word_count": 74034,
+  "total_word_count": 74108,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:47Z",
+  "provenance_verification": {
+    "volume_id": "vol-028-commercial-cleaning-contracts",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "1045e9e398adb0186266aa3baed25aa9b7fc292aaadf43e5904d73b41a77cb80",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Founders building from zero toward seven figures agree on a lean sequence: learn the work hands-on, price for the labor ",
+        "references": [
+          {
+            "channel": "Clean Ops Guide",
+            "video_id": "IgZO8_dFaeU",
+            "cited_sec": 172,
+            "ceil_bound": 411,
+            "lexical_overlap": 33
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Cost of First Google Ads Lead $1.75 of ad spend DJ The Boss ran Google's free $100 ad credit on a misconfigured campaign",
+        "references": [
+          {
+            "channel": "DJ The Boss",
+            "video_id": "ZVDOV6jG8Dw",
+            "cited_sec": 377,
+            "ceil_bound": 893,
+            "lexical_overlap": 21
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Lifetime Revenue From First Contract About $500K over 7 years The first signed 12-month account grew from 2 to 5 days a ",
+        "references": [
+          {
+            "channel": "DJ The Boss",
+            "video_id": "ZVDOV6jG8Dw",
+            "cited_sec": 682,
+            "ceil_bound": 893,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Cold-Call Funnel Yield 400 calls -> 1-4 walkthroughs in week one; 1,500 more -> 1-4 contracts, about $2K/month recurring",
+        "references": [
+          {
+            "channel": "AJ SIMMONS",
+            "video_id": "VrlDbQP4iQI",
+            "cited_sec": 860,
+            "ceil_bound": 1078,
+            "lexical_overlap": 23
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Cleaning Business Cost Structure Labor 60%, supplies 10%, marketing/ops 10%, net 15-20% UpFlip's operator, who grew from",
+        "references": [
+          {
+            "channel": "UpFlip",
+            "video_id": "d4Iip7BHXwg",
+            "cited_sec": 493,
+            "ceil_bound": 2024,
+            "lexical_overlap": 17
+          }
+        ]
+      }
+    ]
+  }
 }

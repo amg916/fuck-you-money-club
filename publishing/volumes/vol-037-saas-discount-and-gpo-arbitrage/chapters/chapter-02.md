@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Pax8 and Microsoft operators converge on one playbook: get enrolled in Microsoft Commerce Incentives early, clear the $25K trailing-12-month revenue floor plus a designation or 25 skilling-driven capability points, and stop leaning on the core incentive, which FY27 strips from Modern Work and Business Apps. Money now sits in Tier 2 strategic SKUs at 7%, the growth accelerator jumping from 7.5% to 12.5%, and tiered Azure growth at 12/10/7%. Payout splits 60% rebate to 40% co-op, with first payment roughly 75 days out. CPOR claims double Modern Work deployment points without touching CSP rebates. The managed intelligence pivot layers fixed-fee assessments, scoped builds and workflow-priced management on Copilot and Agent 365, though David Shaffron expects only 5% of MSPs to go all-in while 90% bolt it onto existing services.
+Pax8 and Microsoft operators converge on one playbook: get enrolled in Microsoft Commerce Incentives early, clear the $25K trailing-12-month revenue floor plus a designation or 25 skilling-driven capability points, and stop leaning on the core incentive, which FY27 strips from Modern Work and Business Apps. Money now sits in Tier 2 strategic SKUs at 7%, the growth accelerator jumping from 7.5% to 12.5%, and tiered Azure growth at 12/10/7%. Payout splits 60% rebate to 40% co-op, with first payment roughly 75 days out. CPOR claims double Modern Work deployment points without touching CSP rebates. The managed intelligence pivot layers fixed-fee assessments, scoped builds and workflow-priced management on Copilot and Agent 365, though David Shaffron expects only 5% of MSPs to go all-in while 90% bolt it onto existing services. [Pax8 — 1RKZdigqOf4 @ 00:09:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| MCI payout split | 60% rebate / 40% co-op | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Inside Microsoft AI Cloud Partner Program ([jcYTmMdEGPo @ 00:01:58]) |
-| Incentive revenue floor | $25K trailing 12-month revenue per location ID | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pax8 ([tsL0gg_Jy9U @ 00:11:07]) |
-| CPOR Modern Work SMB deployment points | 5 points versus 2.5 for CSP | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Inside Microsoft AI Cloud Partner Program ([uHFljjNXztI @ 00:04:19]) |
-| CSP growth accelerator | 12.5%, up from 7.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pax8 ([1RKZdigqOf4 @ 00:12:20]) |
+| MCI payout split | 60% rebate / 40% co-op | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Inside Microsoft AI Cloud Partner Program — jcYTmMdEGPo @ 00:01:58] |
+| Incentive revenue floor | $25K trailing 12-month revenue per location ID | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pax8 — tsL0gg_Jy9U @ 00:11:07] |
+| CPOR Modern Work SMB deployment points | 5 points versus 2.5 for CSP | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Inside Microsoft AI Cloud Partner Program — uHFljjNXztI @ 00:04:19] |
+| CSP growth accelerator | 12.5%, up from 7.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pax8 — 1RKZdigqOf4 @ 00:12:20] |
 
 ## The Practitioner Consensus
 

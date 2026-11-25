@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Pro prediction-market desks agree the edge is structural: retail buys emotional YES longshots, makers harvest them, and exchanges do not limit winners. Becker's 72M-trade Kalshi dataset shows 5-cent contracts winning 4.18% of the time and makers earning about +2.5% per trade, while only 22% of markets resolve YES. Street mechanics run from Clay's fully manual first-touchdown quoting at about $3K per primetime game and roughly 10% ROI on $60M volume, to Steven's RFQ combo desk where 40-plus NFL makers make five milliseconds decisive. InGenius by Veritasium finds market makers averaging $11,831 versus $3,243 for skilled winners. Disagreements center on taking versus making, with Steven still earning 7-8% taking against 2-3% making, on whether copying RFQ quotes works, and on whether competition has flipped the edge toward YES.
+Pro prediction-market desks agree the edge is structural: retail buys emotional YES longshots, makers harvest them, and exchanges do not limit winners. Becker's 72M-trade Kalshi dataset shows 5-cent contracts winning 4.18% of the time and makers earning about +2.5% per trade, while only 22% of markets resolve YES. Street mechanics run from Clay's fully manual first-touchdown quoting at about $3K per primetime game and roughly 10% ROI on $60M volume, to Steven's RFQ combo desk where 40-plus NFL makers make five milliseconds decisive. InGenius by Veritasium finds market makers averaging $11,831 versus $3,243 for skilled winners. Disagreements center on taking versus making, with Steven still earning 7-8% taking against 2-3% making, on whether copying RFQ quotes works, and on whether competition has flipped the edge toward YES. [OddsJam: Sports Betting Strategy & Education — zMU9NWt0gdE @ 00:01:19]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Five-Cent Longshot Win Rate | 4.18% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Part Time Larry ([vT0qMNgOkxo @ 00:04:34]) |
-| Maker Excess Return Per Trade | About +2.5% for makers, about -2.5% for takers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Part Time Larry ([vT0qMNgOkxo @ 00:05:36]) |
-| Manual Trader Volume and ROI | About $60M volume at roughly 10% ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Inside Prediction Markets ([tM5MKtoBoZ0 @ 00:19:59]) |
-| Market Maker vs Skilled Winner Profit | $11,831 average for market makers vs $3,243 for skilled winners | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | InGenius by Veritasium ([CTUqmUHvd2Y @ 00:22:13]) |
+| Five-Cent Longshot Win Rate | 4.18% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Part Time Larry — vT0qMNgOkxo @ 00:04:34] |
+| Maker Excess Return Per Trade | About +2.5% for makers, about -2.5% for takers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Part Time Larry — vT0qMNgOkxo @ 00:05:36] |
+| Manual Trader Volume and ROI | About $60M volume at roughly 10% ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Inside Prediction Markets — tM5MKtoBoZ0 @ 00:19:59] |
+| Market Maker vs Skilled Winner Profit | $11,831 average for market makers vs $3,243 for skilled winners | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [InGenius by Veritasium — CTUqmUHvd2Y @ 00:22:13] |
 
 ## The Practitioner Consensus
 

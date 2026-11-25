@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Ringba, TrackDrive, Matt Wacek, John Ventura, ceohec, John Casto, Leadbase and WordsAtScale converge on one model: a buyer pays a fixed price for a live inbound call that clears pre-agreed rules on duration, geography and hours, and the publisher or broker pockets the spread between what traffic costs and what the call sells for. The street numbers are concrete: TrackDrive's $50 revenue, $35 payout, $15 margin split; ceohec's 40% minimum markup that turns a $150 roofing call into $210; Ringba's $25 call costing $2 to generate; Ventura's $150-$400 personal-injury and $70-$1,000 water-damage payouts. The fight is over the starting lane: Leadbase argues pay-per-lead is two and a half times likelier to succeed for beginners, Wacek weighs easy network approval against fatter direct-client checks, and Casto would rather sell 100 calls than 1,000 leads.
+Practitioners from Ringba, TrackDrive, Matt Wacek, John Ventura, ceohec, John Casto, Leadbase and WordsAtScale converge on one model: a buyer pays a fixed price for a live inbound call that clears pre-agreed rules on duration, geography and hours, and the publisher or broker pockets the spread between what traffic costs and what the call sells for. The street numbers are concrete: TrackDrive's $50 revenue, $35 payout, $15 margin split; ceohec's 40% minimum markup that turns a $150 roofing call into $210; Ringba's $25 call costing $2 to generate; Ventura's $150-$400 personal-injury and $70-$1,000 water-damage payouts. The fight is over the starting lane: Leadbase argues pay-per-lead is two and a half times likelier to succeed for beginners, Wacek weighs easy network approval against fatter direct-client checks, and Casto would rather sell 100 calls than 1,000 leads. [WordsAtScale — DJFaYJ3O7aU @ 00:03:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Network Margin Per Qualified Call | $15 per call ($50 revenue minus $35 publisher payout) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TrackDrive ([V1FTIO7peWA @ 00:02:27]) |
-| Broker Minimum Markup | 40% minimum markup ($150 publisher call resold at $210) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ceohec ([Rcc1hu6P28g @ 00:04:34]) |
-| Advertiser Predictable Cost Per Customer | About $40 per customer ($10 per call at a 25% close rate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([4kaOQgGnpJo @ 00:01:48]) |
-| Legal Call Versus Web Lead Conversion | 25% to 33% for calls versus 5% to 15% for web leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Ventura ([KAXRt_1Gm_4 @ 00:02:00]) |
+| Network Margin Per Qualified Call | $15 per call ($50 revenue minus $35 publisher payout) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TrackDrive — V1FTIO7peWA @ 00:02:27] |
+| Broker Minimum Markup | 40% minimum markup ($150 publisher call resold at $210) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ceohec — Rcc1hu6P28g @ 00:04:34] |
+| Advertiser Predictable Cost Per Customer | About $40 per customer ($10 per call at a 25% close rate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — 4kaOQgGnpJo @ 00:01:48] |
+| Legal Call Versus Web Lead Conversion | 25% to 33% for calls versus 5% to 15% for web leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Ventura — KAXRt_1Gm_4 @ 00:02:00] |
 
 ## Section 1: The Practitioner Consensus
 

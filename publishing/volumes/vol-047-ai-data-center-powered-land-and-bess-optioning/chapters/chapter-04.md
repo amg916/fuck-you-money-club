@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the interconnection queue is a request process, not a construction schedule: Stats in Motion counts 14 GW withdrawn per 1 GW connected in 2025, and Andy Knows It puts historical withdrawal at 78%. FERC Order 2023 swapped serial first-come queuing for first-ready-first-served clusters, firm deadlines, site control and impact-based cost allocation, which Keentel Engineering reduces to 'cost follows impact, not MW.' Street mechanics are cash-heavy: TVA deposits scale to $300K plus readiness money, withdrawal penalties climb to 20% after the LGIA, and ISO-NE allocations ran from $0 to $2,700/kW. Dirt to Data and GridState warn that AI campuses now face generator-style studies on the load side. Disagreement centers on automation: SPP and MISO tout 50% time savings and under-a-day costing, while PJM calls AI roughly '80% right' and not ready for prime time.
+Practitioners agree the interconnection queue is a request process, not a construction schedule: Stats in Motion counts 14 GW withdrawn per 1 GW connected in 2025, and Andy Knows It puts historical withdrawal at 78%. FERC Order 2023 swapped serial first-come queuing for first-ready-first-served clusters, firm deadlines, site control and impact-based cost allocation, which Keentel Engineering reduces to 'cost follows impact, not MW.' Street mechanics are cash-heavy: TVA deposits scale to $300K plus readiness money, withdrawal penalties climb to 20% after the LGIA, and ISO-NE allocations ran from $0 to $2,700/kW. Dirt to Data and GridState warn that AI campuses now face generator-style studies on the load side. Disagreement centers on automation: SPP and MISO tout 50% time savings and under-a-day costing, while PJM calls AI roughly '80% right' and not ready for prime time. [Keentel Engineering — gGBYCEdn18o @ 00:00:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Withdrawn-to-Connected Ratio (2025) | 14 GW withdrawn for every 1 GW connected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stats in Motion ([Z2FdaH10ZCY @ 00:00:15]) |
-| ISO-NE Transitional Cluster Allocation Range | $0 to $541M per project, or $0 to $2,700/kW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Keentel Engineering ([TM7qt8CCWxk @ 00:05:05]) |
-| PJM Interconnection Cost Tail | About $50/kW median, about $400/kW at the 90th percentile | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Environmental Defense Fund ([M62wgLYBKBw @ 00:28:33]) |
-| TVA Readiness Deposit, 200 MW-Plus Tier | $925K (stated as 2x the $300K study deposit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Keentel Engineering ([gGBYCEdn18o @ 00:01:09]) |
+| Withdrawn-to-Connected Ratio (2025) | 14 GW withdrawn for every 1 GW connected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stats in Motion — Z2FdaH10ZCY @ 00:00:15] |
+| ISO-NE Transitional Cluster Allocation Range | $0 to $541M per project, or $0 to $2,700/kW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keentel Engineering — TM7qt8CCWxk @ 00:05:05] |
+| PJM Interconnection Cost Tail | About $50/kW median, about $400/kW at the 90th percentile | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Environmental Defense Fund — M62wgLYBKBw @ 00:28:33] |
+| TVA Readiness Deposit, 200 MW-Plus Tier | $925K (stated as 2x the $300K study deposit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keentel Engineering — gGBYCEdn18o @ 00:01:09] |
 
 ## Section 1: The Practitioner Consensus — Readiness, Impact and the Queue as an Asset
 

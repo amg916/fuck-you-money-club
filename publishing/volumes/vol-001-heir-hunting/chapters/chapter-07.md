@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Eric Richardson, David Church, and state claims teams converge on document-driven recovery: identify the owner, establish the claimant's relationship, collect the requested evidence, and finish submission rather than stopping at a search result. Richardson reports a $210,404.44 California heir recovery at a 25% success fee after nine months. California's declaration and heirship tutorials explain distinct forms; Michigan, Pennsylvania, and Ohio demonstrate their own filing sequences. The alternatives matter: Church favors complete document bundles, while Ohio invites claimants to submit available evidence and work with examiners. A California investigator questions the economics of a 10% recovery business. Ohio's February 2026 webinar also replaces the older forever-holding message with HB 96 deadline guidance and a higher notarization threshold.
+Eric Richardson, David Church, and state claims teams converge on document-driven recovery: identify the owner, establish the claimant's relationship, collect the requested evidence, and finish submission rather than stopping at a search result. Richardson reports a $210,404.44 California heir recovery at a 25% success fee after nine months. California's declaration and heirship tutorials explain distinct forms; Michigan, Pennsylvania, and Ohio demonstrate their own filing sequences. The alternatives matter: Church favors complete document bundles, while Ohio invites claimants to submit available evidence and work with examiners. A California investigator questions the economics of a 10% recovery business. Ohio's February 2026 webinar also replaces the older forever-holding message with HB 96 deadline guidance and a higher notarization threshold. [California State Controller's Office — 1ahhduhMdd0 @ 00:01:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| California mortgage-heir recovery | $210,404.44 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([MiiGrCZZAZk @ 00:05:06]) |
-| California investigator fee ceiling | Up to 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Security and Investigations Leadership Channel ([nI1xm6ZA2qo @ 00:01:43]) |
-| Ohio updated notarization threshold | Over $3,000 total claimed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ohiocommerce ([8nmo4S1v3Co @ 00:07:17]) |
-| Ohio February 2026 processing queue | 48,000 claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ohiocommerce ([8nmo4S1v3Co @ 00:10:52]) |
+| California mortgage-heir recovery | $210,404.44 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — MiiGrCZZAZk @ 00:05:06] |
+| California investigator fee ceiling | Up to 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Security and Investigations Leadership Channel — nI1xm6ZA2qo @ 00:01:43] |
+| Ohio updated notarization threshold | Over $3,000 total claimed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ohiocommerce — 8nmo4S1v3Co @ 00:07:17] |
+| Ohio February 2026 processing queue | 48,000 claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ohiocommerce — 8nmo4S1v3Co @ 00:10:52] |
 
 ## The Practitioner Consensus
 

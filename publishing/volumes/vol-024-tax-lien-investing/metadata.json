@@ -60,7 +60,7 @@
   "title": "TAX LIEN INVESTING",
   "subtitle": "Statutory-Rate Certificates, Bid-Down and Premium Auctions, Over-the-Counter Leftovers, Redeemable Deeds, Quiet Title Exits, and IRA-Funded Lien Portfolios as County Tax Sale Practitioners Actually Run Them",
   "chapter_count": 12,
-  "total_word_count": 75741,
+  "total_word_count": 75868,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:41Z",
+  "provenance_verification": {
+    "volume_id": "vol-024-tax-lien-investing",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "a7501f9a9c330de070736c24ecbe7683821bb894ac1c5c1dee683a119141f421",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Sixteen practitioners agree on the core trade: a county sells unpaid property taxes as a certificate, the occupant stays",
+        "references": [
+          {
+            "channel": "Lien Ledger",
+            "video_id": "H9fPhqUYPfc",
+            "cited_sec": 306,
+            "ceil_bound": 523,
+            "lexical_overlap": 32
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Florida Minimum Return on Redemption 5% of face value; a $1,000 lien bid at 0.25% and redeemed in 3 months pays $50 (rou",
+        "references": [
+          {
+            "channel": "Lien Ledger",
+            "video_id": "H9fPhqUYPfc",
+            "cited_sec": 280,
+            "ceil_bound": 523,
+            "lexical_overlap": 24
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Ten-Year Redemption Outcomes in Washington, D.C. 9,395 properties: 70% redeemed, 16% canceled, 13% in progress, 1% forec",
+        "references": [
+          {
+            "channel": "Lien Ledger",
+            "video_id": "H9fPhqUYPfc",
+            "cited_sec": 213,
+            "ceil_bound": 523,
+            "lexical_overlap": 22
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Statutory Interest Ceilings by State Florida 18%, Arizona 16%, Iowa 24%, Illinois 36% Ted Thomas lists the rates certifi",
+        "references": [
+          {
+            "channel": "Gerald Harris",
+            "video_id": "nMj50Itu21Q",
+            "cited_sec": 193,
+            "ceil_bound": 1163,
+            "lexical_overlap": 19
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Auction Competition Ratio Test Avoid 30 liens with 50 attendees; target 200 to 500 liens with 20 attendees Dustin Hahn a",
+        "references": [
+          {
+            "channel": "Dustin Hahn",
+            "video_id": "eNKIUQC6io0",
+            "cited_sec": 344,
+            "ceil_bound": 447,
+            "lexical_overlap": 12
+          }
+        ]
+      }
+    ]
+  }
 }

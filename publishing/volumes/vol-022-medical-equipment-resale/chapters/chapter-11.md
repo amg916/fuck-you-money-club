@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators selling into or running veterinary, dental, and ambulatory surgery clinics converge on one buying center: sterile processing. Henry Schein Medical pitches autoclaves, instrument washers, sinks, and cassettes as the room ASC owners overlook. Veterinary teams at Texas A&M, Four Paws, and Forever Family describe triple-wrapped packs, indicator tape, and ultrasonic-plus-milk cycles that burn consumables every day. MFI Medical openly sells certified used units, and Surgical Direct shows how a leak test separates a small bending-rubber repair from a full scope rebuild. ASC surgeons Ballard and Pickering quantify the cost pressure: total knee trays cut from five to two, 750 dollars saved per case against a roughly 8,400 dollar Medicare knee, and an 85 dollar blade challenged against a 45 dollar one. The split runs between premium German instruments built to last decades and AliExpress sterilization cases starting at 5.23 dollars.
+Operators selling into or running veterinary, dental, and ambulatory surgery clinics converge on one buying center: sterile processing. Henry Schein Medical pitches autoclaves, instrument washers, sinks, and cassettes as the room ASC owners overlook. Veterinary teams at Texas A&M, Four Paws, and Forever Family describe triple-wrapped packs, indicator tape, and ultrasonic-plus-milk cycles that burn consumables every day. MFI Medical openly sells certified used units, and Surgical Direct shows how a leak test separates a small bending-rubber repair from a full scope rebuild. ASC surgeons Ballard and Pickering quantify the cost pressure: total knee trays cut from five to two, 750 dollars saved per case against a roughly 8,400 dollar Medicare knee, and an 85 dollar blade challenged against a 45 dollar one. The split runs between premium German instruments built to last decades and AliExpress sterilization cases starting at 5.23 dollars. [Henry Schein Medical — VMonxNBLqE4 @ 00:04:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Total knee instrument trays after standardization | 5 trays reduced to 2 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Association of Hip and Knee Surgeons ([AQIyPCz9bJM @ 00:23:06]) |
-| ASC cost savings per total joint case | 750 dollars per case against a roughly 8,400 dollar Medicare knee reimbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Association of Hip and Knee Surgeons ([AQIyPCz9bJM @ 00:26:27]) |
-| Dental compliance service pricing | 4,000-8,000 dollars initial; 500-1,500 dollars per month ongoing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nuronus ([iAwNQ3QON9c @ 00:02:11]) |
-| Dental autoclave accessory price range | 5.23 dollars to about 21 dollars per item | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LopinMoetas ([8kG0BUAGcP4 @ 00:00:33]) |
+| Total knee instrument trays after standardization | 5 trays reduced to 2 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [American Association of Hip and Knee Surgeons — AQIyPCz9bJM @ 00:23:06] |
+| ASC cost savings per total joint case | 750 dollars per case against a roughly 8,400 dollar Medicare knee reimbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [American Association of Hip and Knee Surgeons — AQIyPCz9bJM @ 00:26:27] |
+| Dental compliance service pricing | 4,000-8,000 dollars initial; 500-1,500 dollars per month ongoing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nuronus — iAwNQ3QON9c @ 00:02:11] |
+| Dental autoclave accessory price range | 5.23 dollars to about 21 dollars per item | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LopinMoetas — 8kG0BUAGcP4 @ 00:00:33] |
 
 ## Section 1: The Practitioner Consensus
 

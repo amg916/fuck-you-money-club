@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners buying subject-to converge on one pitch: the asset being bought is the existing low-rate loan, not the house. Pace Morby, Lex Levinrad and Flipping Mastery TV all frame the seller's alternative as a retail sale that eats roughly 10% in commissions and closing costs, then offer to take over payments, cover arrears or commission, and hand the seller a small check. Street numbers include Morby's 80% equity-deferral rate, Flipping Mastery's 16% entry fee scored against a 25% ceiling, and kris haskins' roughly $50,000 reinstatement on a Virginia Beach preforeclosure. Disagreements center on due-on-sale risk, where Robert Crager reports zero calls in 25 years and Morby reports multiple; on interest, where Ben Jensen never mentions it; and on balloons, which Maximilian Dier hates.
+Practitioners buying subject-to converge on one pitch: the asset being bought is the existing low-rate loan, not the house. Pace Morby, Lex Levinrad and Flipping Mastery TV all frame the seller's alternative as a retail sale that eats roughly 10% in commissions and closing costs, then offer to take over payments, cover arrears or commission, and hand the seller a small check. Street numbers include Morby's 80% equity-deferral rate, Flipping Mastery's 16% entry fee scored against a 25% ceiling, and kris haskins' roughly $50,000 reinstatement on a Virginia Beach preforeclosure. Disagreements center on due-on-sale risk, where Robert Crager reports zero calls in 25 years and Morby reports multiple; on interest, where Ben Jensen never mentions it; and on balloons, which Maximilian Dier hates. [Flipping Mastery TV — rYMNGajRMfo @ 00:02:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Seller Equity Deferral Rate | 80% of sellers defer equity 3–4 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([bKMcgnoYXfQ @ 00:06:58]) |
-| Sub-To Entry Fee Score | 16% ($32,000 cash out of $192,000); under 25% is a high score | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([rYMNGajRMfo @ 00:02:27]) |
-| Seller Retail Sale Cost | About 10% (3% + 3% + about 4%), roughly $35,000 out of pocket | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([1GjR0GDWoyo @ 00:03:48]) |
-| Preforeclosure Reinstatement Entry | $46,000 reinstatement; roughly $50,000 to get in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | kris haskins ([DhOoZcypJCM @ 00:07:25]) |
+| Seller Equity Deferral Rate | 80% of sellers defer equity 3–4 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — bKMcgnoYXfQ @ 00:06:58] |
+| Sub-To Entry Fee Score | 16% ($32,000 cash out of $192,000); under 25% is a high score | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — rYMNGajRMfo @ 00:02:27] |
+| Seller Retail Sale Cost | About 10% (3% + 3% + about 4%), roughly $35,000 out of pocket | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — 1GjR0GDWoyo @ 00:03:48] |
+| Preforeclosure Reinstatement Entry | $46,000 reinstatement; roughly $50,000 to get in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [kris haskins — DhOoZcypJCM @ 00:07:25] |
 
 ## The Practitioner Consensus: You Are Buying the Loan, Not the House
 

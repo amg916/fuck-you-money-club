@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Priceline, Danske Bank, Roku, Under Armour and Avala treat SaaS and licensing as a second cloud bill carrying the same waste rate. Gartner's up-to-30% figure is quoted repeatedly, and SaaS now sits inside 90% of FinOps scopes. The consensus mechanics are to build one central vendor list, rank it by spend, focus on the top 20 to 25 vendors, and use identity and SSO data to reclaim inactive seats on 30- or 90-day thresholds. Street numbers include Danske's 3,000 discovered apps against a 600-800 target, a concurrent-license cut from 50 seats to 20 after peak use of 15, Mason's $100K shortfall example on a $1M commit, and soft caps giving 20% free overage. Disagreements center on headline waste stats (Danske rejects the 50% figure), on central versus business-unit ownership, and on whether a tool or Excel comes first.
+Practitioners from Priceline, Danske Bank, Roku, Under Armour and Avala treat SaaS and licensing as a second cloud bill carrying the same waste rate. Gartner's up-to-30% figure is quoted repeatedly, and SaaS now sits inside 90% of FinOps scopes. The consensus mechanics are to build one central vendor list, rank it by spend, focus on the top 20 to 25 vendors, and use identity and SSO data to reclaim inactive seats on 30- or 90-day thresholds. Street numbers include Danske's 3,000 discovered apps against a 600-800 target, a concurrent-license cut from 50 seats to 20 after peak use of 15, Mason's $100K shortfall example on a $1M commit, and soft caps giving 20% free overage. Disagreements center on headline waste stats (Danske rejects the 50% figure), on central versus business-unit ownership, and on whether a tool or Excel comes first. [Eddy Says Hi #EddySaysHi — sIJo4dVD-jc @ 00:02:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| SaaS spend lost to waste | Up to 30% of SaaS spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FinOps Foundation ([hQDjTANIaTo @ 00:04:01]) |
-| Danske Bank application sprawl | 3,000 apps found over two years; target estate of 600-800 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FinOps Foundation ([F-5GIklN_Ps @ 00:04:28]) |
-| Concurrent license right-size | Peak use of 15 of 50 seats; contract cut to 20 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FinOps Weekly ([sqpO85TKjEI @ 00:11:09]) |
-| Commitment shortfall exposure | $100K owed on a $1M 12-month commit with $900K spent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FinOps Foundation ([LF1AK1WypX0 @ 00:14:06]) |
+| SaaS spend lost to waste | Up to 30% of SaaS spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FinOps Foundation — hQDjTANIaTo @ 00:04:01] |
+| Danske Bank application sprawl | 3,000 apps found over two years; target estate of 600-800 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FinOps Foundation — F-5GIklN_Ps @ 00:04:28] |
+| Concurrent license right-size | Peak use of 15 of 50 seats; contract cut to 20 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FinOps Weekly — sqpO85TKjEI @ 00:11:09] |
+| Commitment shortfall exposure | $100K owed on a $1M 12-month commit with $900K spent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FinOps Foundation — LF1AK1WypX0 @ 00:14:06] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The third trap is data you cannot get and paper you did not check. Peter Greensh
 
 ## Action Checklist
 
-- [ ] Build a central vendor list, rank vendors by spend, deep-dive their contracts, and repeat year-round while removing auto-uplifts or lowering tiers at renewal (FinOps Weekly, sqpO85TKjEI @ 00:05:26).
-- [ ] Ask each vendor for a user list and the last time each user logged on, then map those users to cost centers (FinOps Foundation, iIwpcQbBkmM @ 00:42:52).
-- [ ] Review the auto-created reclaim rule's 30-day inactivity threshold and consider moving it to 90 days before reclaiming at scale (ServiceNow Community, 8mJc7j3DW28 @ 00:03:48).
-- [ ] Run a weekly procurement, tech and finance triad that reviews renewals 3, 6 and 9 months out and requires a competitor review (FinOps Foundation, hQDjTANIaTo @ 00:34:46).
-- [ ] Ask for discounted overages, free training and support, and an at-will termination clause with 30, 60 or 90-day notice (FinOps Foundation, LF1AK1WypX0 @ 00:25:11).
-- [ ] Strip premium Microsoft 365 licenses from disabled and never-signed-in users, then verify the reclaimed count in the admin portal (Scogo AI, hkNjUpPIx6M @ 00:01:34).
+- [ ] Build a central vendor list, rank vendors by spend, deep-dive their contracts, and repeat year-round while removing auto-uplifts or lowering tiers at renewal (FinOps Weekly, sqpO85TKjEI @ 00:05:26). [CodeLucky — 472D_UGqdxA @ 00:04:37]
+- [ ] Ask each vendor for a user list and the last time each user logged on, then map those users to cost centers (FinOps Foundation, iIwpcQbBkmM @ 00:42:52). [Scogo AI — hkNjUpPIx6M @ 00:00:41]
+- [ ] Review the auto-created reclaim rule's 30-day inactivity threshold and consider moving it to 90 days before reclaiming at scale (ServiceNow Community, 8mJc7j3DW28 @ 00:03:48). [ServiceNow Community — 8mJc7j3DW28 @ 00:03:48]
+- [ ] Run a weekly procurement, tech and finance triad that reviews renewals 3, 6 and 9 months out and requires a competitor review (FinOps Foundation, hQDjTANIaTo @ 00:34:46). [CodeLucky — 472D_UGqdxA @ 00:04:37]
+- [ ] Ask for discounted overages, free training and support, and an at-will termination clause with 30, 60 or 90-day notice (FinOps Foundation, LF1AK1WypX0 @ 00:25:11). [CodeLucky — 472D_UGqdxA @ 00:04:37]
+- [ ] Strip premium Microsoft 365 licenses from disabled and never-signed-in users, then verify the reclaimed count in the admin portal (Scogo AI, hkNjUpPIx6M @ 00:01:34). [Scogo AI — hkNjUpPIx6M @ 00:00:41]
 
 ## Statutory & Primary Authorities
 

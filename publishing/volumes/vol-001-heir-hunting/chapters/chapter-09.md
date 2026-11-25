@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Bill Gross, Courtney Fricke, and Jonathan of probatedata converge on a practical distinction: records become opportunities through qualification, investigation, and repeated contact. Source directly where access rewards persistence; use purchased data where matching, contact information, and fulfillment remove work. Brian Evins demonstrates manual public-notice extraction, Jonathan ranks available properties and revisits older filings, and Fricke builds a 50–100-property research sample before scaling. David Wilkerson favors bulk unclaimed-funds files for speed. Outreach divides sharply: Chad favors inbound education for pre-probate families, while Burton describes ordinary service offers without announcing the death trigger. Mail sequencing, widow outreach, and already-listed properties also split practitioners. The recurring economic checks are contact quality, remaining ownership problems, campaign labor, referral fit, and enough equity to absorb complexity.
+Bill Gross, Courtney Fricke, and Jonathan of probatedata converge on a practical distinction: records become opportunities through qualification, investigation, and repeated contact. Source directly where access rewards persistence; use purchased data where matching, contact information, and fulfillment remove work. Brian Evins demonstrates manual public-notice extraction, Jonathan ranks available properties and revisits older filings, and Fricke builds a 50–100-property research sample before scaling. David Wilkerson favors bulk unclaimed-funds files for speed. Outreach divides sharply: Chad favors inbound education for pre-probate families, while Burton describes ordinary service offers without announcing the death trigger. Mail sequencing, widow outreach, and already-listed properties also split practitioners. The recurring economic checks are contact quality, remaining ownership problems, campaign labor, referral fit, and enough equity to absorb complexity. [Probate Mastery — 4Z6pgZnoWi4 @ 00:04:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Curative-title starting sample | 50–100 properties; rank the best 10–20 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Courtney Fricke ([W-FX20iI9Jk @ 00:20:03]) |
-| ProbateData historical qualification | 228 cases narrowed to 71 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | probatedata ([nRRFhMEip8c @ 00:04:43]) |
-| Bulk unclaimed-funds preparation | 3,000 leads in five minutes; approximately ten more minutes to load the autodialer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Funds 101 ([h4Qz3EvAAnw @ 00:04:29]) |
-| Mail-sequence comparison | 12,000 pieces tracked; no measurable sequence advantage | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([AAF69oF79DU @ 00:14:32]) |
+| Curative-title starting sample | 50–100 properties; rank the best 10–20 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Courtney Fricke — W-FX20iI9Jk @ 00:20:03] |
+| ProbateData historical qualification | 228 cases narrowed to 71 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [probatedata — nRRFhMEip8c @ 00:04:43] |
+| Bulk unclaimed-funds preparation | 3,000 leads in five minutes; approximately ten more minutes to load the autodialer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Funds 101 — h4Qz3EvAAnw @ 00:04:29] |
+| Mail-sequence comparison | 12,000 pieces tracked; no measurable sequence advantage | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — AAF69oF79DU @ 00:14:32] |
 
 ## The Practitioner Consensus
 

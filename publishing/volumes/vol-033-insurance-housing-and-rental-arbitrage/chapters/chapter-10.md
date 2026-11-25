@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Arbitrage operators, landlords, and insurance specialists converge on one rule: if subleasing and short-stay hosting are not written into the lease or a one-page addendum, the deal does not exist. LoCasa and Short Term Sage report verbal approvals collapsing when landlords or management companies changed, while a midterm landlord publishes a clause voiding any unapproved sublease or Airbnb listing. Street mechanics include under-30-day hosting language, named platforms, a 60-day pandemic or ban opt-out, an addendum-prevails line, and corporate leases signed through an EIN-backed entity with a professional address. Insurance clauses require a liability certificate naming the landlord as additional insured at typically $1 million per occurrence, tenant liability minimums typically at $100,000, and renters insurance averaging about $132 a year. Disagreements center on whether arbitrage tenants help or hurt owners and whether exit clauses need leverage.
+Arbitrage operators, landlords, and insurance specialists converge on one rule: if subleasing and short-stay hosting are not written into the lease or a one-page addendum, the deal does not exist. LoCasa and Short Term Sage report verbal approvals collapsing when landlords or management companies changed, while a midterm landlord publishes a clause voiding any unapproved sublease or Airbnb listing. Street mechanics include under-30-day hosting language, named platforms, a 60-day pandemic or ban opt-out, an addendum-prevails line, and corporate leases signed through an EIN-backed entity with a professional address. Insurance clauses require a liability certificate naming the landlord as additional insured at typically $1 million per occurrence, tenant liability minimums typically at $100,000, and renters insurance averaging about $132 a year. Disagreements center on whether arbitrage tenants help or hurt owners and whether exit clauses need leverage. [LoCasa — VFt0XueZxpE @ 00:01:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Sublease Rent Spread | $500/month master rent, $700/month sublease, $200/month kept by the sublessor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Real Estate Classroom ([5XzcoZ5NWj4 @ 00:05:19]) |
-| Arbitrage Opt-Out Notice Period | 60 days notice, no penalty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LoCasa ([VFt0XueZxpE @ 00:07:05]) |
-| Required Liability Limit On Certificate | Typically $1,000,000 per occurrence | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Real Estate Pro Network ([ZVbVs2WDmLw @ 00:03:16]) |
-| Renters Insurance Average Cost | About $132 per year (roughly $11 per month) for a $100,000 coverage limit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BiggerPockets ([8MMoqEHoIn0 @ 00:03:49]) |
+| Sublease Rent Spread | $500/month master rent, $700/month sublease, $200/month kept by the sublessor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Real Estate Classroom — 5XzcoZ5NWj4 @ 00:05:19] |
+| Arbitrage Opt-Out Notice Period | 60 days notice, no penalty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LoCasa — VFt0XueZxpE @ 00:07:05] |
+| Required Liability Limit On Certificate | Typically $1,000,000 per occurrence | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Real Estate Pro Network — ZVbVs2WDmLw @ 00:03:16] |
+| Renters Insurance Average Cost | About $132 per year (roughly $11 per month) for a $100,000 coverage limit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BiggerPockets — 8MMoqEHoIn0 @ 00:03:49] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Funders and wholesalers agree that transactional funding is same-day capital that sits inside escrow. It funds the A-to-B purchase and is repaid from the B-to-C sale. Funders skip the credit check, income verification and underwriting as long as a contracted end buyer exists. The street price clusters around 1% of the A-to-B amount. Velocity Advantage Capital charges 1% or less, and Dave Dinkel calls anything above 1% overpaying. The Full Deal REI shows a 1.5% fee on $150,000 costing $2,250, which grows to $3,750 when two title companies or a rushed close add roughly another point. The traps are junk fees for entry, processing and cancellation, plus minimums as high as $1,795. Practitioners split on whether 30-to-90-day extended funding counts as transactional funding at all, and on whether price or execution should drive lender selection.
+Funders and wholesalers agree that transactional funding is same-day capital that sits inside escrow. It funds the A-to-B purchase and is repaid from the B-to-C sale. Funders skip the credit check, income verification and underwriting as long as a contracted end buyer exists. The street price clusters around 1% of the A-to-B amount. Velocity Advantage Capital charges 1% or less, and Dave Dinkel calls anything above 1% overpaying. The Full Deal REI shows a 1.5% fee on $150,000 costing $2,250, which grows to $3,750 when two title companies or a rushed close add roughly another point. The traps are junk fees for entry, processing and cancellation, plus minimums as high as $1,795. Practitioners split on whether 30-to-90-day extended funding counts as transactional funding at all, and on whether price or execution should drive lender selection. [LearnREInvesting — 0u7L7Q7CE5o @ 00:01:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Velocity Flat Funding Rate | 1% or less on each deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Velocity Advantage Capital ([HGfRd2Z2i24 @ 00:01:44]) |
-| Rate Spread On A $200,000 Double Close | $1,500 at 3/4 of 1% versus $4,000 at 2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LearnREInvesting ([0u7L7Q7CE5o @ 00:01:11]) |
-| Veteran Innovative Lending 2025 Volume | 424 deals closed and $21.1 million funded in 2025 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fund My Real Estate Deal ([a--96aHg5xs @ 00:00:21]) |
-| Tennessee No-Money Wholesale Net | $30,070.71 net profit at 1% plus a $50 wire fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LearnREInvesting ([BbugvWp8qsA @ 00:00:42]) |
+| Velocity Flat Funding Rate | 1% or less on each deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Velocity Advantage Capital — HGfRd2Z2i24 @ 00:01:44] |
+| Rate Spread On A $200,000 Double Close | $1,500 at 3/4 of 1% versus $4,000 at 2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LearnREInvesting — 0u7L7Q7CE5o @ 00:01:11] |
+| Veteran Innovative Lending 2025 Volume | 424 deals closed and $21.1 million funded in 2025 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fund My Real Estate Deal — a--96aHg5xs @ 00:00:21] |
+| Tennessee No-Money Wholesale Net | $30,070.71 net profit at 1% plus a $50 wire fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LearnREInvesting — BbugvWp8qsA @ 00:00:42] |
 
 ## Section 1: The Practitioner Consensus
 

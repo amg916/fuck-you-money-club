@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Main Street brokerage, SMB deal law, lower middle market private equity and the Axial platform agree that closing certainty is built before the buyer arrives. That means tax returns that tie to P&Ls, receipts for every add-back, honest CIMs and fast responses. Speed is treated as leverage: the target close is 3 to 6 months, and fatigue sets in at 4 to 6 months. Trust breaks the moment a buyer discovers what the seller hid. The street mechanics are specific: 60-to-90-day binding exclusivity, SBA debt under $5M, and an $800K/$100K/$100K stack with a subordinated seller note that carries set-off rights instead of escrow. Up market, indemnity caps run 10 to 20 percent, and R&W insurance costs 25 to 50 bps once deals pass $20M to $50M. Disagreements center on deposits, 100% seller financing, AI-drafted documents and how hard to push off-market terms.
+Practitioners from Main Street brokerage, SMB deal law, lower middle market private equity and the Axial platform agree that closing certainty is built before the buyer arrives. That means tax returns that tie to P&Ls, receipts for every add-back, honest CIMs and fast responses. Speed is treated as leverage: the target close is 3 to 6 months, and fatigue sets in at 4 to 6 months. Trust breaks the moment a buyer discovers what the seller hid. The street mechanics are specific: 60-to-90-day binding exclusivity, SBA debt under $5M, and an $800K/$100K/$100K stack with a subordinated seller note that carries set-off rights instead of escrow. Up market, indemnity caps run 10 to 20 percent, and R&W insurance costs 25 to 50 bps once deals pass $20M to $50M. Disagreements center on deposits, 100% seller financing, AI-drafted documents and how hard to push off-market terms. [SMB Law Group LLP — LASFByP_8g4 @ 00:07:37]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Attempted Deals That Actually Close | About 25% (roughly 2,500 of 10,000 per year) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Minds Capital Podcast ([8mBk6b5QR5I @ 00:13:18]) |
-| Binding LOI Exclusivity Window | 60 to 90 days (sometimes only 20 to 30) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | My SBA Loan Pro Podcast ([VaF6Cv0koYQ @ 00:11:21]) |
-| Indemnity Cap Range | 10 to 20 percent (sometimes 5 percent on smaller deals) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HALO Talks ([76I0zKp5FM0 @ 00:15:14]) |
-| Target Close Timeline | 3 to 6 months, with fatigue at 4 to 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amped Success - Matt Uhler ([uG64e1KV1S0 @ 00:16:06]) |
+| Attempted Deals That Actually Close | About 25% (roughly 2,500 of 10,000 per year) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Minds Capital Podcast — 8mBk6b5QR5I @ 00:13:18] |
+| Binding LOI Exclusivity Window | 60 to 90 days (sometimes only 20 to 30) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [My SBA Loan Pro Podcast — VaF6Cv0koYQ @ 00:11:21] |
+| Indemnity Cap Range | 10 to 20 percent (sometimes 5 percent on smaller deals) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HALO Talks — 76I0zKp5FM0 @ 00:15:14] |
+| Target Close Timeline | 3 to 6 months, with fatigue at 4 to 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amped Success - Matt Uhler — uG64e1KV1S0 @ 00:16:06] |
 
 ## The Practitioner Consensus: Certainty of Close Is Built Before the Buyer Arrives
 

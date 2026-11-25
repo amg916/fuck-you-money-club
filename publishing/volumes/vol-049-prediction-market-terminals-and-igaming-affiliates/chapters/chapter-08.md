@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from AffPapa, Mr Gamble, Income Access, Pin-Up Partners, SlotCatalog, and Catena Media agree affiliates are the permanent acquisition layer: over 74% of operators use them and they bring 30 to 50% of new depositors. Consensus has shifted from volume to relevance, with FTD no longer treated as the funnel's end. Street mechanics are concrete: test deposits as a player, demand an operator's top 10 GEOs and conversion data, require local payments like Interac, geo-target US state pages, and slow or stop traffic when EPC shifts. Pricing spans US CPAs from $250 to $1,000, with one source citing over $3000. Disagreements run on deal models, where Nikoghosyan says no CPA or rev-share model is best, and on GEO strategy, from Klosa's tier-2/3 rotation to Nikoghosyan's single-GEO focus.
+Practitioners from AffPapa, Mr Gamble, Income Access, Pin-Up Partners, SlotCatalog, and Catena Media agree affiliates are the permanent acquisition layer: over 74% of operators use them and they bring 30 to 50% of new depositors. Consensus has shifted from volume to relevance, with FTD no longer treated as the funnel's end. Street mechanics are concrete: test deposits as a player, demand an operator's top 10 GEOs and conversion data, require local payments like Interac, geo-target US state pages, and slow or stop traffic when EPC shifts. Pricing spans US CPAs from $250 to $1,000, with one source citing over $3000. Disagreements run on deal models, where Nikoghosyan says no CPA or rev-share model is best, and on GEO strategy, from Klosa's tier-2/3 rotation to Nikoghosyan's single-GEO focus. [CasinoRank+Insider — XU9tdzKAxdU @ 00:00:33]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Operators Using Affiliates | 74%+ of operators; affiliates bring 30 to 50% of all new depositing players | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CasinoRank+Insider ([XU9tdzKAxdU @ 00:00:33]) |
-| Revenue Burned Without GEO Segmentation | 10K earned and 90K burned out of a 100K-a-month potential | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Odys Podcast: The High Stakes Growth Show ([ohEZ5-gHckQ @ 00:20:12]) |
-| US Sports Betting CPA Range | Well up from $250 to as high as $1,000, hybrid deals included | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | iGaming Marketing Agency Tips by Christian Strutt ([MKTk-Y-xt1I @ 00:02:12]) |
-| Ad Accounts: Regulated vs Grey Markets | One optimized ad account instead of 100 to 300 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Revpanda Group ([qOL8mMQPJyI @ 00:07:53]) |
+| Operators Using Affiliates | 74%+ of operators; affiliates bring 30 to 50% of all new depositing players | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CasinoRank+Insider — XU9tdzKAxdU @ 00:00:33] |
+| Revenue Burned Without GEO Segmentation | 10K earned and 90K burned out of a 100K-a-month potential | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Odys Podcast: The High Stakes Growth Show — ohEZ5-gHckQ @ 00:20:12] |
+| US Sports Betting CPA Range | Well up from $250 to as high as $1,000, hybrid deals included | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [iGaming Marketing Agency Tips by Christian Strutt — MKTk-Y-xt1I @ 00:02:12] |
+| Ad Accounts: Regulated vs Grey Markets | One optimized ad account instead of 100 to 300 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Revpanda Group — qOL8mMQPJyI @ 00:07:53] |
 
 ## Section 1: The Practitioner Consensus — Affiliates Are the Permanent Acquisition Layer and Relevance Beats Volume
 

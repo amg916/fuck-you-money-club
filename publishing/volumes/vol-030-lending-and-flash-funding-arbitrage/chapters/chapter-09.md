@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators from hard money shops to coaching programs converge on one rule: match lender terms to the exit, lock first position, and never let the borrower run the deal without skin in the game. Pace Morby sorts capital into A, B and C lenders with different payoff clocks, while Ryan Dossey asks for 12 months when a project needs three. Pricing clusters at 12% plus 3 points for experienced flippers at SEP Capital, about 10% and 1 point for Gabrial Carter's High Roller borrowers, and 11.5-16% at Invest Away. Transactional funders charge a flat 14% or a small percentage fee for same-day double closes. The split: Toño Flores says private-lending paperwork protection means a legal battle and pushes 30-day transactional money, while Beth Pinkley Johnson maps four lending vehicles trading return against passivity.
+Operators from hard money shops to coaching programs converge on one rule: match lender terms to the exit, lock first position, and never let the borrower run the deal without skin in the game. Pace Morby sorts capital into A, B and C lenders with different payoff clocks, while Ryan Dossey asks for 12 months when a project needs three. Pricing clusters at 12% plus 3 points for experienced flippers at SEP Capital, about 10% and 1 point for Gabrial Carter's High Roller borrowers, and 11.5-16% at Invest Away. Transactional funders charge a flat 14% or a small percentage fee for same-day double closes. The split: Toño Flores says private-lending paperwork protection means a legal battle and pushes 30-day transactional money, while Beth Pinkley Johnson maps four lending vehicles trading return against passivity. [Toño Flores — fv1IoI6DQn8 @ 00:03:10]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| SEP Capital Base Loan Pricing | 12% interest + 3 points for experienced flippers; 4-6 points for everyone else | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hard Money Mastermind ([9ISIUnJvomU @ 00:16:20]) |
-| Transactional Funding Loss Record | 48 deals, zero losses, typical 30-day term (60 days max) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Toño Flores ([fv1IoI6DQn8 @ 00:03:10]) |
-| High Roller Program Terms | 90% of purchase, 100% of rehab, 1 point, about 10%, no appraisal, 24-48 hour close | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Beyond The Deals Podcast ([tbL4i7Pr1EM @ 00:17:56]) |
-| C-Bucket Lender Share | 80% of lenders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([UtlUmrdNU8Y @ 00:05:30]) |
+| SEP Capital Base Loan Pricing | 12% interest + 3 points for experienced flippers; 4-6 points for everyone else | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hard Money Mastermind — 9ISIUnJvomU @ 00:16:20] |
+| Transactional Funding Loss Record | 48 deals, zero losses, typical 30-day term (60 days max) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Toñ[o Flores — fv1IoI6DQn8 @ 00:03:10] |
+| High Roller Program Terms | 90% of purchase, 100% of rehab, 1 point, about 10%, no appraisal, 24-48 hour close | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Beyond The Deals Podcast — tbL4i7Pr1EM @ 00:17:56] |
+| C-Bucket Lender Share | 80% of lenders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — UtlUmrdNU8Y @ 00:05:30] |
 
 ## 1. The Practitioner Consensus
 

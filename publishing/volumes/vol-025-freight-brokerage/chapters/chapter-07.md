@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokers price from the truck up. They collect every load detail, pull DAT and FreightWaves lane data from several sources, fix an expected buy rate, and only then add margin. ShipLeague quotes about $1,850 on a lane where the truck should take about $1,700 and calls 15% standard. FreightBrokers works four numbers ($1,300 buy, $250 target, $1,550 sell, $1,350 ceiling) and books the truck at $1,325. Every money-side speaker separates gross from net and profit from cash: a $300 gross becomes $225 net, and 30-to-90-day terms force a choice. Quick pay costs 1-5% and covers one broker's loads. Factoring costs roughly 3-5% and advances 80-90% inside 24 hours. Practitioners split on quick pay versus factoring, on which AscendTMS perks are free, and on whether factoring rescues a thin operation or just helps it lose money faster.
+Brokers price from the truck up. They collect every load detail, pull DAT and FreightWaves lane data from several sources, fix an expected buy rate, and only then add margin. ShipLeague quotes about $1,850 on a lane where the truck should take about $1,700 and calls 15% standard. FreightBrokers works four numbers ($1,300 buy, $250 target, $1,550 sell, $1,350 ceiling) and books the truck at $1,325. Every money-side speaker separates gross from net and profit from cash: a $300 gross becomes $225 net, and 30-to-90-day terms force a choice. Quick pay costs 1-5% and covers one broker's loads. Factoring costs roughly 3-5% and advances 80-90% inside 24 hours. Practitioners split on quick pay versus factoring, on which AscendTMS perks are free, and on whether factoring rescues a thin operation or just helps it lose money faster. [FreightBrokers — Lpq9AHrz7nQ @ 00:03:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Standard Broker Margin on a Quoted Lane | 15% (about $1,850 quoted against about $1,700 expected truck pay) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ShipLeague ([rMpa5pbBWtI @ 00:04:10]) |
-| Net Profit Kept From a $300 Gross Margin | $225 net after about $75 of expenses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FreightBrokers ([Lpq9AHrz7nQ @ 00:05:20]) |
-| Broker Quick Pay Fee and Speed | 1-5% fee for payment in 2-7 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Porter Capital ([iJE2rZFL57E @ 00:00:13]) |
-| Factoring Advance Rate and Funding Window | About 80-90% advanced, usually within 24 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Porter Capital ([R4i90VgyHqk @ 00:00:00]) |
+| Standard Broker Margin on a Quoted Lane | 15% (about $1,850 quoted against about $1,700 expected truck pay) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ShipLeague — rMpa5pbBWtI @ 00:04:10] |
+| Net Profit Kept From a $300 Gross Margin | $225 net after about $75 of expenses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FreightBrokers — Lpq9AHrz7nQ @ 00:05:20] |
+| Broker Quick Pay Fee and Speed | 1-5% fee for payment in 2-7 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Porter Capital — iJE2rZFL57E @ 00:00:13] |
+| Factoring Advance Rate and Funding Window | About 80-90% advanced, usually within 24 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Porter Capital — R4i90VgyHqk @ 00:00:00] |
 
 ## The Practitioner Consensus
 

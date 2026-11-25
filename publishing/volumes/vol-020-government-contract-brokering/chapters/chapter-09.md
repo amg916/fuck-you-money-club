@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Federal set-aside primes agree on one hard rule: the small business that wins the award must keep a fixed share of the dollars, measured as amount paid to non-similarly-situated subs. Services and supplies cap subcontracted pay at 50%, general construction at 85%, and specialty trades at 75%, with materials excluded. Similarly situated entities, first-tier subs holding the prime's status and small under the subcontract NAICS, count as the prime's own work, and PilieroMazza says a WOSB can push 100% to a WOSB SSE. Compliance is measured per base or option period or task order, tracked monthly, and enforced through negative CPARS, debarment and rising DOJ probes. Practitioners split on whether construction self-performance is 15% or 25%, which NAICS governs SSE size, and whether leasing a sub's employees is a legitimate workaround.
+Federal set-aside primes agree on one hard rule: the small business that wins the award must keep a fixed share of the dollars, measured as amount paid to non-similarly-situated subs. Services and supplies cap subcontracted pay at 50%, general construction at 85%, and specialty trades at 75%, with materials excluded. Similarly situated entities, first-tier subs holding the prime's status and small under the subcontract NAICS, count as the prime's own work, and PilieroMazza says a WOSB can push 100% to a WOSB SSE. Compliance is measured per base or option period or task order, tracked monthly, and enforced through negative CPARS, debarment and rising DOJ probes. Practitioners split on whether construction self-performance is 15% or 25%, which NAICS governs SSE size, and whether leasing a sub's employees is a legitimate workaround. [Vet GovCon Blueprint — go1eoNNgFRM @ 00:04:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Services subcontracting cap to non-similarly-situated subs | 50% of amount paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PilieroMazza PLLC ([i9prjadeAyM @ 00:12:37]) |
-| Recommended subcontracting buffer under the services cap | Subcontract around 47-49% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PilieroMazza PLLC ([i9prjadeAyM @ 00:14:43]) |
-| Self-performance requirement in worked monthly example | $450K on $1M/month with $100K materials | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PilieroMazza PLLC ([i9prjadeAyM @ 00:32:49]) |
-| Economic dependence affiliation trigger | 70% or more of revenue from one company in the prior year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Theodore Watson ([k1ZkyITmwWM @ 00:02:49]) |
+| Services subcontracting cap to non-similarly-situated subs | 50% of amount paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PilieroMazza PLLC — i9prjadeAyM @ 00:12:37] |
+| Recommended subcontracting buffer under the services cap | Subcontract around 47-49% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PilieroMazza PLLC — i9prjadeAyM @ 00:14:43] |
+| Self-performance requirement in worked monthly example | $450K on $1M/month with $100K materials | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PilieroMazza PLLC — i9prjadeAyM @ 00:32:49] |
+| Economic dependence affiliation trigger | 70% or more of revenue from one company in the prior year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Theodore Watson — k1ZkyITmwWM @ 00:02:49] |
 
 ## 1. The Practitioner Consensus
 

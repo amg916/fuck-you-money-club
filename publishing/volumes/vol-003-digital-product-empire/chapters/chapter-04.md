@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brandon Timothy and Wholesale Ted favor Etsy when product research uncovers existing demand with limited competition; Travis Nicholson favors Gumroad's focused checkout and customer email list but accepts responsibility for traffic. The Etsy reviewers report strong results from both whole-shop art bundles and a tightly focused wedding-template catalog. Smart Capital, MakeMoneyOptimizer, and Stack Receipts show why platform commission, processing, discovery charges, and monthly plans need separate treatment. Framer demonstrates delivery through a remix link rather than an uploaded file. The payment-platform comparisons split on simplicity, control, and subscription infrastructure. Whop attracts commerce-focused sellers; Skool attracts community-focused educators. Their fee comparisons disagree sharply, while HelperMan and Maria Sparagis identify onboarding friction, billing limitations, and payment dependence as operational costs.
+Brandon Timothy and Wholesale Ted favor Etsy when product research uncovers existing demand with limited competition; Travis Nicholson favors Gumroad's focused checkout and customer email list but accepts responsibility for traffic. The Etsy reviewers report strong results from both whole-shop art bundles and a tightly focused wedding-template catalog. Smart Capital, MakeMoneyOptimizer, and Stack Receipts show why platform commission, processing, discovery charges, and monthly plans need separate treatment. Framer demonstrates delivery through a remix link rather than an uploaded file. The payment-platform comparisons split on simplicity, control, and subscription infrastructure. Whop attracts commerce-focused sellers; Skool attracts community-focused educators. Their fee comparisons disagree sharply, while HelperMan and Maria Sparagis identify onboarding friction, billing limitations, and payment dependence as operational costs. [Smart Capital — GmI0MYeyMg0 @ 00:08:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Gumroad commission on a $29 template | $2.90 before processing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smart Capital ([GmI0MYeyMg0 @ 00:08:46]) |
-| Lemon Squeezy proceeds on a $20 domestic-card sale | $18.50 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stack Receipts ([qakA8uDxH3o @ 00:00:00]) |
-| Payhip crossover for $20 products | 132 sales; $2,640 monthly revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stack Receipts ([qakA8uDxH3o @ 00:03:51]) |
-| Travis Nicholson's paid Gumroad conversion | 2% to 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Travis Nicholson ([Nyrwtuu1AQM @ 00:01:30]) |
+| Gumroad commission on a $29 template | $2.90 before processing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smart Capital — GmI0MYeyMg0 @ 00:08:46] |
+| Lemon Squeezy proceeds on a $20 domestic-card sale | $18.50 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stack Receipts — qakA8uDxH3o @ 00:00:00] |
+| Payhip crossover for $20 products | 132 sales; $2,640 monthly revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stack Receipts — qakA8uDxH3o @ 00:03:51] |
+| Travis Nicholson's paid Gumroad conversion | 2% to 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Travis Nicholson — Nyrwtuu1AQM @ 00:01:30] |
 
 ## The Practitioner Consensus
 

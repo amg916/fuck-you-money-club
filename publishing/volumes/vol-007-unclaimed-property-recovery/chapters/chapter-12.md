@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-State examiners in Utah, Tennessee, South Carolina and Texas agree with advisors at SimekScott, Friedman, Kodiak and Clarus on what triggers audits: non-filing, missing industry property types, and M&A. They also agree that receivable credit balances are where the real exposure hides. The mechanics run on hard numbers. Tennessee penalizes willful failure at $1,000 a day up to $25,000 plus 25 percent of the property value. South Carolina requires letters on items of $50 or more, sent no more than 120 days before filing. Texas sets a $250 notice floor and a July 1 deadline. Delaware gives VDA invitees 90 days before referring them to audit. Voluntary disclosure cuts the look-back to about ten years and waives penalties. The split is about posture: examiners say most holders just need training, while attorney Jennifer Borden urges holders to fight auditor overreach, even into litigation.
+State examiners in Utah, Tennessee, South Carolina and Texas agree with advisors at SimekScott, Friedman, Kodiak and Clarus on what triggers audits: non-filing, missing industry property types, and M&A. They also agree that receivable credit balances are where the real exposure hides. The mechanics run on hard numbers. Tennessee penalizes willful failure at $1,000 a day up to $25,000 plus 25 percent of the property value. South Carolina requires letters on items of $50 or more, sent no more than 120 days before filing. Texas sets a $250 notice floor and a July 1 deadline. Delaware gives VDA invitees 90 days before referring them to audit. Voluntary disclosure cuts the look-back to about ten years and waives penalties. The split is about posture: examiners say most holders just need training, while attorney Jennifer Borden urges holders to fight auditor overreach, even into litigation. [Friedman LLP — duwB7Y82flc @ 00:41:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tennessee willful failure penalty | $1,000 per day up to $25,000, plus 25% of the property value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TNTreasury ([KiR-ZUeCE5g @ 00:02:45]) |
-| Holder non-filing rate estimated by states | 65% to 90% of companies that should file are not filing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Friedman LLP ([duwB7Y82flc @ 00:02:38]) |
-| State claim rate on remitted property | Roughly 5% to 10% claimed; 90% to 95% kept by states | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kodiak Solutions ([2BplqmdsUpU @ 00:11:04]) |
-| KUPS processing throughput | 3.5 million records and 350,000 due diligence letters per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Keane Unclaimed Property ([UP88bQoP2JU @ 00:01:30]) |
+| Tennessee willful failure penalty | $1,000 per day up to $25,000, plus 25% of the property value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TNTreasury — KiR-ZUeCE5g @ 00:02:45] |
+| Holder non-filing rate estimated by states | 65% to 90% of companies that should file are not filing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Friedman LLP — duwB7Y82flc @ 00:02:38] |
+| State claim rate on remitted property | Roughly 5% to 10% claimed; 90% to 95% kept by states | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kodiak Solutions — 2BplqmdsUpU @ 00:11:04] |
+| KUPS processing throughput | 3.5 million records and 350,000 due diligence letters per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keane Unclaimed Property — UP88bQoP2JU @ 00:01:30] |
 
 ## 1. The Practitioner Consensus
 

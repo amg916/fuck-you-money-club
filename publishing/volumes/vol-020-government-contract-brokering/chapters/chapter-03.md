@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that micro-purchases under $10,000 and simplified acquisitions under $250,000 are the fastest door into federal work for small firms. SamSearch reports that 65% of simplified acquisition contracts went to small businesses, versus 26% of traditional contract spending. The consensus play is relationship-driven. Micro-purchases are rarely advertised, so operators call buyers, accept purchase cards, and stack small jobs into past performance. The street mechanics include Humam's SAM.gov and FPDS filter chains, Eric Coffie's Sources Sought CSV drill, Sheenapreneur's intelligence on card limits, and Kizzy Parks' $1,300-a-month Coast Guard profit. The disagreements run deep. Speakers quote micro ceilings from $2,500 to $10,000 and split on whether SAM registration is required. They contradict each other on lowest-price versus best-value awards and on whether two or three quotes are needed. Commercial-item buys add a separate FAR Part 12 layer.
+Practitioners agree that micro-purchases under $10,000 and simplified acquisitions under $250,000 are the fastest door into federal work for small firms. SamSearch reports that 65% of simplified acquisition contracts went to small businesses, versus 26% of traditional contract spending. The consensus play is relationship-driven. Micro-purchases are rarely advertised, so operators call buyers, accept purchase cards, and stack small jobs into past performance. The street mechanics include Humam's SAM.gov and FPDS filter chains, Eric Coffie's Sources Sought CSV drill, Sheenapreneur's intelligence on card limits, and Kizzy Parks' $1,300-a-month Coast Guard profit. The disagreements run deep. Speakers quote micro ceilings from $2,500 to $10,000 and split on whether SAM registration is required. They contradict each other on lowest-price versus best-value awards and on whether two or three quotes are needed. Commercial-item buys add a separate FAR Part 12 layer. [Eric Coffie — JVBkE6J1jPc @ 00:03:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Small-business share of simplified acquisitions | 65% of SAP contracts vs 26% of traditional contract spending | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SamSearch - AI for Government Contracting ([e7wypJIJZpw @ 00:05:43]) |
-| Coast Guard award monthly profit | $1,300/month profit on $14,000/month split across 10 vendors | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kizzy Parks ([Ac9lYLwR6QQ @ 00:11:25]) |
-| Markup on specialized items | 30-40% (5-10% under heavy competition; doubling with a single player) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Eric Coffie ([AOa0-iEhmks @ 00:30:07]) |
-| FPDS simplified-award filter funnel | 86 million records to 30,000 to 535 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovCon with Humam ([IEV3HAgB8jA @ 00:10:26]) |
+| Small-business share of simplified acquisitions | 65% of SAP contracts vs 26% of traditional contract spending | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SamSearch - AI for Government Contracting — e7wypJIJZpw @ 00:05:43] |
+| Coast Guard award monthly profit | $1,300/month profit on $14,000/month split across 10 vendors | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — Ac9lYLwR6QQ @ 00:11:25] |
+| Markup on specialized items | 30-40% (5-10% under heavy competition; doubling with a single player) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Eric Coffie — AOa0-iEhmks @ 00:30:07] |
+| FPDS simplified-award filter funnel | 86 million records to 30,000 to 535 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GovCon with Humam — IEV3HAgB8jA @ 00:10:26] |
 
 ## Section 1: The Practitioner Consensus
 

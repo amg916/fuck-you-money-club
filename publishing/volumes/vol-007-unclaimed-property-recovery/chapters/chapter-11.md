@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Royalty, insurance, share, and dividend money escheats on the same mechanic everywhere: a dormancy clock (3 years for Texas MI02 royalties, 3-5 years for most insurance, 7 consecutive years before Indian shares move to the IEPFA, 6 years before Nigerian dividends hit the trust fund), and then a state or statutory custodian holds it. Practitioners agree the search is free and must be run across every state, portal, and registrar. Death, moves, and undisclosed assets drive most losses. Street mechanics center on name-variant searches, operator and registrar identification, ID-plus-BVN or PAN packets, and probate or heirship proof. Texas caps finder fees at 10%, MIB charges $75, and Nigerian claims can pay the same day. The split is between DIY filers and paid services from Enterslice, Broadstreet's firm, and lawyers like Daggett Shuler.
+Royalty, insurance, share, and dividend money escheats on the same mechanic everywhere: a dormancy clock (3 years for Texas MI02 royalties, 3-5 years for most insurance, 7 consecutive years before Indian shares move to the IEPFA, 6 years before Nigerian dividends hit the trust fund), and then a state or statutory custodian holds it. Practitioners agree the search is free and must be run across every state, portal, and registrar. Death, moves, and undisclosed assets drive most losses. Street mechanics center on name-variant searches, operator and registrar identification, ID-plus-BVN or PAN packets, and probate or heirship proof. Texas caps finder fees at 10%, MIB charges $75, and Nigerian claims can pay the same day. The split is between DIY filers and paid services from Enterslice, Broadstreet's firm, and lawyers like Daggett Shuler. [Royalty Clerk — 8RccEFzRtl8 @ 00:04:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Texas Finder Fee Cap | 10% of what's recovered | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Royalty Clerk ([8RccEFzRtl8 @ 00:04:39]) |
-| Nigerian Unclaimed Dividend Pool | ₦272bn in 2026, up from ₦242bn the prior year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Broadstreet Radio ([ykLXSnb1CRE @ 00:03:16]) |
-| Texas Royalty Dormancy Period | 3 years (MI02) versus 1 year for wages (MS01) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | txcomptroller ([rGLI7Ry3sF0 @ 00:01:45]) |
-| MIB Policy Locator Fee | $75, covering policies after 1995 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Garden Shop Pro ([HMzGGSvJ104 @ 00:04:40]) |
+| Texas Finder Fee Cap | 10% of what's recovered | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Royalty Clerk — 8RccEFzRtl8 @ 00:04:39] |
+| Nigerian Unclaimed Dividend Pool | ₦272bn in 2026, up from ₦242bn the prior year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Broadstreet Radio — ykLXSnb1CRE @ 00:03:16] |
+| Texas Royalty Dormancy Period | 3 years (MI02) versus 1 year for wages (MS01) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [txcomptroller — rGLI7Ry3sF0 @ 00:01:45] |
+| MIB Policy Locator Fee | $75, covering policies after 1995 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Garden Shop Pro — HMzGGSvJ104 @ 00:04:40] |
 
 ## Section 1: The Practitioner Consensus
 

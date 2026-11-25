@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across three lanes agree the money sits below the surface. Data-center land brokers and engineers price power before acreage. AECOM defines powered land as a deliverable path to energization. Saunders Real Estate wants a 230 kV line at minimum and says a utility megawatt letter moves a site to the top of the list. The Industrial Real Estate Show cites roughly $1M-per-acre values against a couple grand as farmland. Flat-roof hail specialists at Jansen/Adjusters International and Digital Roofing Innovations core or cut the membrane to prove cracked ISO and split backing. They use 10x10 test squares, and about 20 hits in one square bought a roof. UCC speakers treat liens as public notice that blocks financing. The disagreements run hot: the Industrial Real Estate Show puts site qualification at a roughly 1% success rate and warns of obsolescence, while BizNick dismantles UCC-1 self-filing schemes.
+Practitioners across three lanes agree the money sits below the surface. Data-center land brokers and engineers price power before acreage. AECOM defines powered land as a deliverable path to energization. Saunders Real Estate wants a 230 kV line at minimum and says a utility megawatt letter moves a site to the top of the list. The Industrial Real Estate Show cites roughly $1M-per-acre values against a couple grand as farmland. Flat-roof hail specialists at Jansen/Adjusters International and Digital Roofing Innovations core or cut the membrane to prove cracked ISO and split backing. They use 10x10 test squares, and about 20 hits in one square bought a roof. UCC speakers treat liens as public notice that blocks financing. The disagreements run hot: the Industrial Real Estate Show puts site qualification at a roughly 1% success rate and warns of obsolescence, while BizNick dismantles UCC-1 self-filing schemes. [Saunders Real Estate — j0rQ27ZfIcU @ 00:36:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Data-Center Land Repricing Per Acre | About $1M per acre vs. a couple thousand dollars per acre as farmland | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Industrial Real Estate Show ([jak1MCZd_UQ @ 00:23:06]) |
-| Land Share of Total Development Deal | 6% of the overall development deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Saunders Real Estate ([j0rQ27ZfIcU @ 00:36:22]) |
-| Minimum Transmission Voltage for a Data-Center Site | 230 kV minimum; 500 kV better | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Saunders Real Estate ([j0rQ27ZfIcU @ 00:11:32]) |
-| Hail Hits in One 10x10 Test Square | About 20 circled hits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jansen/Adjusters International ([oAK4wMoYcMA @ 00:27:18]) |
+| Data-Center Land Repricing Per Acre | About $1M per acre vs. a couple thousand dollars per acre as farmland | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Industrial Real Estate Show — jak1MCZd_UQ @ 00:23:06] |
+| Land Share of Total Development Deal | 6% of the overall development deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Saunders Real Estate — j0rQ27ZfIcU @ 00:36:22] |
+| Minimum Transmission Voltage for a Data-Center Site | 230 kV minimum; 500 kV better | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Saunders Real Estate — j0rQ27ZfIcU @ 00:11:32] |
+| Hail Hits in One 10x10 Test Square | About 20 circled hits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jansen/Adjusters International — oAK4wMoYcMA @ 00:27:18] |
 
 ## 1. The Practitioner Consensus
 

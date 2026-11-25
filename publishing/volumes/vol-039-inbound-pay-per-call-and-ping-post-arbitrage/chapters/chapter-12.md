@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from TrackDrive, Ringba, ExclusiveLiveCall, Marketcall, John Ventura, Yoder, ceohec and DigitalTriggers agree on one rule: the payout rate alone never proves a deal is profitable. Margin lives in the spread between buyer price and publisher payout. Rejected calls, duplicates, callback fraud, telecom costs and buyer credit risk then eat into it. Street numbers cluster around $35 publisher payouts against $50+ buyer prices and 90-second billable thresholds. Marketcall's debt-settlement funnel converts 25-35% of calls to billable. Operators demand upfront buyer deposits, align net terms so wires clear before publishers are paid, and run QA as a profit center. They disagree on duration-based versus conversation-based billing and on network versus direct-to-business selling. They also split on whether to chase cheap calls or pricier calls that close one in three or four.
+Practitioners from TrackDrive, Ringba, ExclusiveLiveCall, Marketcall, John Ventura, Yoder, ceohec and DigitalTriggers agree on one rule: the payout rate alone never proves a deal is profitable. Margin lives in the spread between buyer price and publisher payout. Rejected calls, duplicates, callback fraud, telecom costs and buyer credit risk then eat into it. Street numbers cluster around $35 publisher payouts against $50+ buyer prices and 90-second billable thresholds. Marketcall's debt-settlement funnel converts 25-35% of calls to billable. Operators demand upfront buyer deposits, align net terms so wires clear before publishers are paid, and run QA as a profit center. They disagree on duration-based versus conversation-based billing and on network versus direct-to-business selling. They also split on whether to chase cheap calls or pricier calls that close one in three or four. [TrackDrive — yYZ5s6jFzQs @ 00:02:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Affiliate-to-Buyer Spread Per Call | $35 affiliate payout vs $50+ buyer price = $15 spread; 500 calls/day = $7,500/day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Ventura ([KeC4mKXnzs4 @ 00:03:05]) |
-| Margin Collapse When Paying On All Calls | 30% margin ($1,200) falls to 12.5% ($500) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TrackDrive ([yYZ5s6jFzQs @ 00:02:04]) |
-| Call-to-Billable Conversion Rate | 25-35% of calls go billable (>90s); 8-13% of billable calls enroll | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Marketcall ([Dq9KUpYUWsE @ 00:09:49]) |
-| Minimum Billable Rate Before Scaling | 50% or higher billable rate, plus positive post-reconciliation margin and clean QA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Ventura ([KeC4mKXnzs4 @ 00:09:37]) |
+| Affiliate-to-Buyer Spread Per Call | $35 affiliate payout vs $50+ buyer price = $15 spread; 500 calls/day = $7,500/day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Ventura — KeC4mKXnzs4 @ 00:03:05] |
+| Margin Collapse When Paying On All Calls | 30% margin ($1,200) falls to 12.5% ($500) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TrackDrive — yYZ5s6jFzQs @ 00:02:04] |
+| Call-to-Billable Conversion Rate | 25-35% of calls go billable (>90s); 8-13% of billable calls enroll | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Marketcall — Dq9KUpYUWsE @ 00:09:49] |
+| Minimum Billable Rate Before Scaling | 50% or higher billable rate, plus positive post-reconciliation margin and clean QA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Ventura — KeC4mKXnzs4 @ 00:09:37] |
 
 ## The Practitioner Consensus
 

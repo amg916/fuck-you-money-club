@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Restoration practitioners agree the deductible is withheld from the insurer's payout and handed by the homeowner to the contractor, and that a roofer who 'waives' or 'eats' it is usually inflating the estimate or cutting roof quality. Percentage deductibles blindside owners: 2% on a $500,000 dwelling is $10,000, and wind/hail riders can reach 5%. Mortgage-named checks run through a loss draft department demanding W-9s, lien waivers, contracts and inspections, with one lender releasing claims under $10,000 without holds. Chad Michael teaches legal deductible coverage by mining ACV-only other-structures money or subcontracting trades back to the owner, while calling invoice-lying a felony. Disagreement centers on assignment of benefits: Florida law honors post-loss AOBs, but carriers, public adjusters and regulators tie them to $40,000 water claims, liens and lawsuits.
+Restoration practitioners agree the deductible is withheld from the insurer's payout and handed by the homeowner to the contractor, and that a roofer who 'waives' or 'eats' it is usually inflating the estimate or cutting roof quality. Percentage deductibles blindside owners: 2% on a $500,000 dwelling is $10,000, and wind/hail riders can reach 5%. Mortgage-named checks run through a loss draft department demanding W-9s, lien waivers, contracts and inspections, with one lender releasing claims under $10,000 without holds. Chad Michael teaches legal deductible coverage by mining ACV-only other-structures money or subcontracting trades back to the owner, while calling invoice-lying a felony. Disagreement centers on assignment of benefits: Florida law honors post-loss AOBs, but carriers, public adjusters and regulators tie them to $40,000 water claims, liens and lawsuits. [AnnePullen — tLwSSUZ6Awc @ 00:01:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Percentage Deductible on a $500,000 Dwelling | 2% = $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AnnePullen ([tLwSSUZ6Awc @ 00:00:55]) |
-| Lender No-Holdback Threshold | Under $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Richard Levisee ([VFWDHse67ws @ 00:06:48]) |
-| RFG vs DMO Removal Pricing Gap | About 3x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chad Michael - The Practitioner ([DmesIP8hcak @ 00:11:37]) |
-| Subrogation Deductible Refund Time | About 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Collision Crash Course ([jcrOa0gm--g @ 00:01:54]) |
+| Percentage Deductible on a $500,000 Dwelling | 2% = $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AnnePullen — tLwSSUZ6Awc @ 00:00:55] |
+| Lender No-Holdback Threshold | Under $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Richard Levisee — VFWDHse67ws @ 00:06:48] |
+| RFG vs DMO Removal Pricing Gap | About 3x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chad Michael - The Practitioner — DmesIP8hcak @ 00:11:37] |
+| Subrogation Deductible Refund Time | About 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Collision Crash Course — jcrOa0gm--g @ 00:01:54] |
 
 ## Section 1: The Practitioner Consensus
 

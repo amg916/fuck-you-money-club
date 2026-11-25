@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Commercial recovery operators converge on one ladder: soft collection, a letter before action, a court claim, then enforcement agents, with mediation or litigation as the fork. Shergroup runs no-collect-no-fee collection at 15% plus VAT, The Business Disputes Register puts US agency fees at 20-25% with success often above 50 percent, and Mike Martinez says a $1 million file yields $170,000 to $350,000 in the first few months. Speed dominates: debtors stall with resend requests and partner excuses, 90% simply refuse, and Martinez wants accounts placed after six months. A judgment collects nothing alone; The Tribe stresses the sheriff will not hunt assets, so operators trace tuition payments, depose debtors, and run skip-trace data waterfalls retested quarterly. Disagreement is sharp: Zindo calls agencies harassment that damages a brand, while Taurus favours mediation over the irreversible lawsuit.
+Commercial recovery operators converge on one ladder: soft collection, a letter before action, a court claim, then enforcement agents, with mediation or litigation as the fork. Shergroup runs no-collect-no-fee collection at 15% plus VAT, The Business Disputes Register puts US agency fees at 20-25% with success often above 50 percent, and Mike Martinez says a $1 million file yields $170,000 to $350,000 in the first few months. Speed dominates: debtors stall with resend requests and partner excuses, 90% simply refuse, and Martinez wants accounts placed after six months. A judgment collects nothing alone; The Tribe stresses the sheriff will not hunt assets, so operators trace tuition payments, depose debtors, and run skip-trace data waterfalls retested quarterly. Disagreement is sharp: Zindo calls agencies harassment that damages a brand, while Taurus favours mediation over the irreversible lawsuit. [Danny Klein — 3AJVt6F_pYQ @ 00:10:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Agency Recovery on a $1M Placement | $170,000 to $350,000 in the first few months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Danny Klein ([3AJVt6F_pYQ @ 00:10:08]) |
-| US Agency Contingency Fee and Success Rate | 20-25% of amount collected; success often above 50 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Business Disputes Register ([bgQht-y6jWY @ 00:00:38]) |
-| UK No-Collect-No-Fee Collection Rate | 15% plus VAT, no take-on fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shergroup TV ([aPUKKsyL_NM @ 00:01:38]) |
-| Consumer Contact Data Decay | 60 to 70% incorrect after two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Receivables Info \| Debt Collection News ([1M9DIxuxJGA @ 00:24:47]) |
+| Agency Recovery on a $1M Placement | $170,000 to $350,000 in the first few months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Danny Klein — 3AJVt6F_pYQ @ 00:10:08] |
+| US Agency Contingency Fee and Success Rate | 20-25% of amount collected; success often above 50 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Business Disputes Register — bgQht-y6jWY @ 00:00:38] |
+| UK No-Collect-No-Fee Collection Rate | 15% plus VAT, no take-on fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shergroup TV — aPUKKsyL_NM @ 00:01:38] |
+| Consumer Contact Data Decay | 60 to 70% incorrect after two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Receivables Info \| [Debt Collection News — 1M9DIxuxJGA @ 00:24:47] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -26,13 +26,13 @@
     "low": 82,
     "high": 88
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Joe Verschoor — 5jY7d_1m1t0 @ 00:06:13].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 23/25. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution.",
-    "profit_margin_potential": "Profit Margin Potential: 22/25. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution.",
-    "team_efficiency": "Team Efficiency: 16/20. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution.",
-    "startup_accessibility": "Startup Accessibility: 12/15. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution.",
-    "automation_potential": "Automation Potential: 12/15. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution."
+    "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$800,000 USD/yr (gross $250,000–$2,000,000 USD/yr at 40% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 5–18% (12.5–45% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 16/20. Pod headcount 5 (2 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $15,000–$80,000 USD with 2–6 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 80%."
   },
   "economics": {
     "gross_revenue_range": "$250,000–$2,000,000 USD annually",

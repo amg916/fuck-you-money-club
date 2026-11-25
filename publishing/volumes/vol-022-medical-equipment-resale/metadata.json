@@ -61,7 +61,7 @@
   "title": "MEDICAL EQUIPMENT RESALE",
   "subtitle": "Buy Hospital Surplus, Biomed-Check Every Unit, Resell or Rerent It: Medicare Rentals, Cross-Border Refurbishing, Third-Party Service, Bench Safety Testing, QMSR and 510(k) Readiness, Helium-Safe Imaging Resale, Sterile-Processing Buyers, and Referral-Driven Device Sales",
   "chapter_count": 12,
-  "total_word_count": 72927,
+  "total_word_count": 73010,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:38Z",
+  "provenance_verification": {
+    "volume_id": "vol-022-medical-equipment-resale",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "2fa528f65ac3c99c329c6311efcddfc745c62cdf44178b1d3fbdd4ed99959476",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Operators converge on one engine: buy surplus hospital gear cheap, document and biomed-check it, then resell or rerent i",
+        "references": [
+          {
+            "channel": "All States MED",
+            "video_id": "60julptDir4",
+            "cited_sec": 107,
+            "ceil_bound": 301,
+            "lexical_overlap": 26
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Liquid Capital To Launch A Medicare-Billing Equipment Company $700,000 liquid Amount the founder says was required in li",
+        "references": [
+          {
+            "channel": "Earn Your Leisure",
+            "video_id": "hQY0qIkQ-xY",
+            "cited_sec": 164,
+            "ceil_bound": 856,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Medical Equipment Auction Throughput About 6,000 pieces per month; entire inventory turned every 5 weeks Centurion's mon",
+        "references": [
+          {
+            "channel": "Centurion Service Group: A TRIMEDX Company",
+            "video_id": "dUZz08G_Dzc",
+            "cited_sec": 21,
+            "ceil_bound": 135,
+            "lexical_overlap": 29
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Lifetime Refurbished Equipment Sales Over $100 million across 32 years Cumulative refurbished medical equipment sold by ",
+        "references": [
+          {
+            "channel": "Bill Whittemore",
+            "video_id": "zLW0PtGvqQE",
+            "cited_sec": 20,
+            "ceil_bound": 823,
+            "lexical_overlap": 33
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "SEO Keyword Filter For High-Ticket Medical Products Keyword difficulty 15 or below with at least 1,000 monthly searches ",
+        "references": [
+          {
+            "channel": "Joe Verschoor",
+            "video_id": "-23KPzW6CW8",
+            "cited_sec": 767,
+            "ceil_bound": 1199,
+            "lexical_overlap": 19
+          }
+        ]
+      }
+    ]
+  }
 }

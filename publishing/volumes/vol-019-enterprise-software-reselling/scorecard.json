@@ -26,13 +26,13 @@
     "low": 84,
     "high": 90
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Positive Results — z6rVTIy-FOg @ 00:02:59].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 24/25. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings.",
-    "profit_margin_potential": "Profit Margin Potential: 23/25. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings.",
-    "team_efficiency": "Team Efficiency: 17/20. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings.",
-    "startup_accessibility": "Startup Accessibility: 11/15. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings.",
-    "automation_potential": "Automation Potential: 12/15. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings."
+    "revenue_potential": "Revenue Potential: 24/25. Retained fee band $120,000–$1,000,000 USD/yr (gross $300,000–$2,500,000 USD/yr at 40% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 8–20% (20–50% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 17/20. Pod headcount 5 (2 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $15,000–$75,000 USD with 3–9 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 79%."
   },
   "economics": {
     "gross_revenue_range": "$300,000–$2,500,000 USD annually",

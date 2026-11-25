@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the big databases are crowded and incomplete: Apollo and Sales Navigator miss hotel, farm, and wholesale buyers, so operators stack LinkedIn pulls with Google Maps scrapes run city by city or zip code by zip code. Precision beats volume, with Alex Vacca favoring 50 matched prospects over 500 random names and Evaboot finding at least 20% of Sales Navigator results off-criteria. The mechanics are cheap: Apify's Google Maps Scraper at about $4 per thousand places, cookie-based Apify scrapers replacing PhantomBuster, and Evaboot at $9 per 100 credits. Email coverage is the choke point, from a 2% Philippines match rate to Prospeo's test showing 73% accuracy on verified Apollo leads. Disagreements center on change-job filters, Apollo's built-in intent data, and whether AI personalization still earns replies.
+Practitioners agree the big databases are crowded and incomplete: Apollo and Sales Navigator miss hotel, farm, and wholesale buyers, so operators stack LinkedIn pulls with Google Maps scrapes run city by city or zip code by zip code. Precision beats volume, with Alex Vacca favoring 50 matched prospects over 500 random names and Evaboot finding at least 20% of Sales Navigator results off-criteria. The mechanics are cheap: Apify's Google Maps Scraper at about $4 per thousand places, cookie-based Apify scrapers replacing PhantomBuster, and Evaboot at $9 per 100 credits. Email coverage is the choke point, from a 2% Philippines match rate to Prospeo's test showing 73% accuracy on verified Apollo leads. Disagreements center on change-job filters, Apollo's built-in intent data, and whether AI personalization still earns replies. [Alex Vacca — Ouq5ayjDmmI @ 00:09:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Apollo verified-email accuracy in a live campaign | 73% measured versus 91% claimed; over 270 of 1,000 verified emails bounced | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Prospeo ([QnSW0B2oztg @ 00:09:46]) |
-| Sales Navigator leads that miss the search criteria | At least 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | JB - Evaboot ([rryPKFY2BRI @ 00:05:44]) |
-| LinkedIn email match rate for Philippine targets | 2% on a 2,000-person audience; 20-25% is the stated healthy benchmark | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lead Gen PH ([i-oQ5e48OF8 @ 00:06:57]) |
-| Google Maps scrape yield across five New Jersey cities | 887 unique leads (816 companies pulled in about three minutes) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Georgey Tishin ([p1rfyeLoS2s @ 00:06:19]) |
+| Apollo verified-email accuracy in a live campaign | 73% measured versus 91% claimed; over 270 of 1,000 verified emails bounced | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Prospeo — QnSW0B2oztg @ 00:09:46] |
+| Sales Navigator leads that miss the search criteria | At least 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [JB - Evaboot — rryPKFY2BRI @ 00:05:44] |
+| LinkedIn email match rate for Philippine targets | 2% on a 2,000-person audience; 20-25% is the stated healthy benchmark | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lead Gen PH — i-oQ5e48OF8 @ 00:06:57] |
+| Google Maps scrape yield across five New Jersey cities | 887 unique leads (816 companies pulled in about three minutes) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Georgey Tishin — p1rfyeLoS2s @ 00:06:19] |
 
 ## 1. The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Tower Genius, Vertical Consultants, JP Tower Consulting, and Site Concepts agree the carrier side is an adversary, that cell sites are priced as utility infrastructure rather than real estate, and that market rent is a myth because every site carries its own value. Street mechanics center on refusing to name a number first, refusing term sheets, and treating time, space, and use as commodities: give 2,000 to 3,000 square feet instead of 10,000, demand 3% annual escalators or CPI, and structure revenue share as a percentage instead of a flat $200. Odum's Ohio client went from about $900 to over $6,000 a month over eight years through structure. The practitioners split on timing: JP Tower Consulting sees the strongest leverage within 2 years of expiration, while Tower Genius warns not to let leases fall below two years.
+Tower Genius, Vertical Consultants, JP Tower Consulting, and Site Concepts agree the carrier side is an adversary, that cell sites are priced as utility infrastructure rather than real estate, and that market rent is a myth because every site carries its own value. Street mechanics center on refusing to name a number first, refusing term sheets, and treating time, space, and use as commodities: give 2,000 to 3,000 square feet instead of 10,000, demand 3% annual escalators or CPI, and structure revenue share as a percentage instead of a flat $200. Odum's Ohio client went from about $900 to over $6,000 a month over eight years through structure. The practitioners split on timing: JP Tower Consulting sees the strongest leverage within 2 years of expiration, while Tower Genius warns not to let leases fall below two years. [LandSkills — hr88g_fSUMM @ 00:02:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Minimum Annual Rent Escalator | At least 3% per year, compounding annually (or a CPI adjustment) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vertical Consultants ([F1m9euwLJAQ @ 00:04:23]) |
-| Lease Value Per Dollar of Monthly Rent | $1 of monthly rent equals roughly $1,000 of lease value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vertical Consultants ([F1m9euwLJAQ @ 00:19:51]) |
-| Ohio Renegotiation Outcome | About $900 to about $2,000 per month, now over $6,000 per month eight years later | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vertical Consultants ([F1m9euwLJAQ @ 00:25:01]) |
-| Expiration Leverage Window | Under 10 years remaining is significant leverage; within 2 years is stronger; talks run 3 to 12 months or longer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | JP Tower Consulting ([gy9A1QN_8Jk @ 00:03:14]) |
+| Minimum Annual Rent Escalator | At least 3% per year, compounding annually (or a CPI adjustment) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vertical Consultants — F1m9euwLJAQ @ 00:04:23] |
+| Lease Value Per Dollar of Monthly Rent | $1 of monthly rent equals roughly $1,000 of lease value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vertical Consultants — F1m9euwLJAQ @ 00:19:51] |
+| Ohio Renegotiation Outcome | About $900 to about $2,000 per month, now over $6,000 per month eight years later | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vertical Consultants — F1m9euwLJAQ @ 00:25:01] |
+| Expiration Leverage Window | Under 10 years remaining is significant leverage; within 2 years is stronger; talks run 3 to 12 months or longer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [JP Tower Consulting — gy9A1QN_8Jk @ 00:03:14] |
 
 ## Section 1: The Practitioner Consensus
 

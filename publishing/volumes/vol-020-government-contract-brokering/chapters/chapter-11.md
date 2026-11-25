@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-DLA brokers on DIBBS agree the game is volume inside a narrow lane: register on SAM and DIBBS, pick three to five FSCs, screen each RFQ for approved-source restrictions, and quote every day, because roughly 99% of awards go to the cheapest bid and bid count tracks award count. Street mechanics are precise: read solicitations only to page 10, anchor price to procurement history, target 10 to 15% margin, take Net 30 since the government pays in 23 to 25 days, and call suppliers instead of emailing. Tooling splits the field, from FedOpp's browser-built batch files to DVN's DLA BUS catalog uploads and Gov Scraper at $100 a month. Practitioners clash over chasing RFQs older than 60 days, whether batch bidding needs thousands of NSNs, and how fast a bidding catalog can realistically be built.
+DLA brokers on DIBBS agree the game is volume inside a narrow lane: register on SAM and DIBBS, pick three to five FSCs, screen each RFQ for approved-source restrictions, and quote every day, because roughly 99% of awards go to the cheapest bid and bid count tracks award count. Street mechanics are precise: read solicitations only to page 10, anchor price to procurement history, target 10 to 15% margin, take Net 30 since the government pays in 23 to 25 days, and call suppliers instead of emailing. Tooling splits the field, from FedOpp's browser-built batch files to DVN's DLA BUS catalog uploads and Gov Scraper at $100 a month. Practitioners clash over chasing RFQs older than 60 days, whether batch bidding needs thousands of NSNs, and how fast a bidding catalog can realistically be built. [Tris10 @ MeND — v4ulUMKE5xA @ 00:15:55]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Daily DLA solicitation volume | 2,000-3,000 solicitations per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The DLA Vendor Network (DVN) ([jjX9klCZFKI @ 00:32:59]) |
-| Target bid margin | 10-15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Secureframe ([v7nJCLRc0uo @ 00:38:03]) |
-| Average government payment time | 23-25 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tris10 @ MeND ([v4ulUMKE5xA @ 00:05:57]) |
-| Active DIBBS vendor count | About 8,500 vendors, down from about 15,000 pre-pandemic | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The DLA Vendor Network (DVN) ([MyfmHjDF9HI @ 00:33:25]) |
+| Daily DLA solicitation volume | 2,000-3,000 solicitations per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The DLA Vendor Network (DVN) ([Practitioner — jjX9klCZFKI @ 00:32:59]) |
+| Target bid margin | 10-15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Secureframe — v7nJCLRc0uo @ 00:38:03] |
+| Average government payment time | 23-25 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tris10 @ [MeND — v4ulUMKE5xA @ 00:05:57] |
+| Active DIBBS vendor count | About 8,500 vendors, down from about 15,000 pre-pandemic | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The DLA Vendor Network (DVN) ([Practitioner — MyfmHjDF9HI @ 00:33:25]) |
 
 ## The Practitioner Consensus
 

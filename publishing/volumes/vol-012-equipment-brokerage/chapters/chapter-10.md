@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from garage starts to high-volume bar-automatic shops agree that a CNC machine is worth only the paid hours it runs. Money Machines prices a new Haas SD10 at about $65,000 versus $27-30K used and models $96K to $160K in yearly revenue at $80 per machine-hour, warning those figures are revenue, not profit. Subi Industries, CoxManufacturing Company, and MICHAEL WANG converge on setup reduction and long runs as the margin lever. TITANS of CNC Machining demands a machine payment survivable for six months with zero customers, while MachineshopLaunchpad maps a garage launch on a $288.55-a-month Tormach PCNC 440 feeding Xometry jobs. Contend Capital's used-equipment rules: inspect only under power, interrogate rigging markups, and never buy a dark machine. The split: TITANS went big with an investor and four machines; MachineshopLaunchpad warns against over-leverage.
+Practitioners from garage starts to high-volume bar-automatic shops agree that a CNC machine is worth only the paid hours it runs. Money Machines prices a new Haas SD10 at about $65,000 versus $27-30K used and models $96K to $160K in yearly revenue at $80 per machine-hour, warning those figures are revenue, not profit. Subi Industries, CoxManufacturing Company, and MICHAEL WANG converge on setup reduction and long runs as the margin lever. TITANS of CNC Machining demands a machine payment survivable for six months with zero customers, while MachineshopLaunchpad maps a garage launch on a $288.55-a-month Tormach PCNC 440 feeding Xometry jobs. Contend Capital's used-equipment rules: inspect only under power, interrogate rigging markups, and never buy a dark machine. The split: TITANS went big with an investor and four machines; MachineshopLaunchpad warns against over-leverage. [Subi Industries — iZJI5Y5wLUo @ 00:09:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Haas SD10 Lathe New vs Used Price | About $65,000 new; about $27-30K used | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Machines ([Q00deIDcQRw @ 00:00:15]) |
-| US and Western Machine-Hour Rate (2026) | $50-100 per machine-hour; $80/hr yields $96K / $128K / $160K at 1,200 / 1,600 / 2,000 productive hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Machines ([Q00deIDcQRw @ 00:03:14]) |
-| Machine Payment Survival Rule | Cover the machine payment for 6 months with zero customers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TITANS of CNC MACHINING ([bqSGI0L8zm0 @ 00:16:50]) |
-| Remote Under-Power Inspection Coverage | FaceTime video or third-party tech gets you 90% there; can save a $2K trip | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Contend Capital ([rLDoLaoEZ-A @ 00:03:33]) |
+| Haas SD10 Lathe New vs Used Price | About $65,000 new; about $27-30K used | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Machines — Q00deIDcQRw @ 00:00:15] |
+| US and Western Machine-Hour Rate (2026) | $50-100 per machine-hour; $80/hr yields $96K / $128K / $160K at 1,200 / 1,600 / 2,000 productive hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Machines — Q00deIDcQRw @ 00:03:14] |
+| Machine Payment Survival Rule | Cover the machine payment for 6 months with zero customers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TITANS of CNC MACHINING — bqSGI0L8zm0 @ 00:16:50] |
+| Remote Under-Power Inspection Coverage | FaceTime video or third-party tech gets you 90% there; can save a $2K trip | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Contend Capital — rLDoLaoEZ-A @ 00:03:33] |
 
 ## Section 1: The Practitioner Consensus
 

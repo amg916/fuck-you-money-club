@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one map: since January 1, 2022, the No Surprises Act caps patients at in-network cost sharing for emergency care, out-of-network doctors at in-network facilities, and air ambulance, while ground ambulance, urgent care, and non-hospital facilities sit outside it. Street mechanics start with refusing to pay, pulling an itemized bill with CPT codes, and auditing for the errors auditors find in up to 80% of bills. Escalation runs from an insurer reprocessing call to the 1-800-985-3059 Help Desk complaint, with the uninsured using a $25 dispute when a bill beats the good faith estimate by $400. The friction: FOX 26 says out-of-network labs can still balance bill while Insured and Informed argues labs are protected ancillary services, and AS DESIGNED shows a self-funded plan leaving a family paying a $3,180 ground ambulance ride.
+Practitioners converge on one map: since January 1, 2022, the No Surprises Act caps patients at in-network cost sharing for emergency care, out-of-network doctors at in-network facilities, and air ambulance, while ground ambulance, urgent care, and non-hospital facilities sit outside it. Street mechanics start with refusing to pay, pulling an itemized bill with CPT codes, and auditing for the errors auditors find in up to 80% of bills. Escalation runs from an insurer reprocessing call to the 1-800-985-3059 Help Desk complaint, with the uninsured using a $25 dispute when a bill beats the good faith estimate by $400. The friction: FOX 26 says out-of-network labs can still balance bill while Insured and Informed argues labs are protected ancillary services, and AS DESIGNED shows a self-funded plan leaving a family paying a $3,180 ground ambulance ride. [Covered USA — zDmKmfxl84c @ 00:02:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Ground Ambulance Balance Bill Left Standing | $3,180 billed; $1,340 allowed; $1,840 balance bill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AS DESIGNED \| Risk & Insurance Stories ([w_lpas-cNkc @ 00:06:25]) |
-| Out-of-Network Share of Ground Ambulance Transports | Over 50% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Law & Business ([88cpe80FbyY @ 00:01:41]) |
-| Uninsured Patient-Provider Dispute Trigger | $400 over the good faith estimate; $25 fee; 120 days from the first bill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Law Unpacked ([0NouMpFWLHI @ 00:02:32]) |
-| Help Desk Complaint Wipeout | $9,800 of $14,238 wiped within 6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bill Fighter ([OWN7CBskcIQ @ 00:09:41]) |
+| Ground Ambulance Balance Bill Left Standing | $3,180 billed; $1,340 allowed; $1,840 balance bill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AS DESIGNED \| [Risk & Insurance Stories — w_lpas-cNkc @ 00:06:25] |
+| Out-of-Network Share of Ground Ambulance Transports | Over 50% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Law & Business — 88cpe80FbyY @ 00:01:41] |
+| Uninsured Patient-Provider Dispute Trigger | $400 over the good faith estimate; $25 fee; 120 days from the first bill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Law Unpacked — 0NouMpFWLHI @ 00:02:32] |
+| Help Desk Complaint Wipeout | $9,800 of $14,238 wiped within 6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bill Fighter — OWN7CBskcIQ @ 00:09:41] |
 
 ## Section 1: The Practitioner Consensus
 

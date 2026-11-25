@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Community operators converge on simplicity, clear member direction, and recurring interaction, not merely accumulating lessons. Adnan Pilditch reports $45,000 in recurring revenue in 11 days, then describes onboarding repairs that reduced churn from 17% to 11%. Skool News demonstrates tier-specific courses, events, upgrades, and grandfathered pricing; Guides by Leonard connects Whop subscriptions to classroom access and timed lessons. The platform reviewers distinguish Skool's concentrated learning experience from Circle's customization, Whop's storefront, Mighty Networks' branded apps, and WordPress-based masterminds. The acquisition argument remains divided: Calvin Hollywood starts with a deliberately limited free community, while Brian O'Neill recommends one paid group for time-constrained operators. Doug Boughton removes nonpaying members and consolidates around implementation. Pricing, live-streaming, and customization claims also conflict across reviewers.
+Community operators converge on simplicity, clear member direction, and recurring interaction, not merely accumulating lessons. Adnan Pilditch reports $45,000 in recurring revenue in 11 days, then describes onboarding repairs that reduced churn from 17% to 11%. Skool News demonstrates tier-specific courses, events, upgrades, and grandfathered pricing; Guides by Leonard connects Whop subscriptions to classroom access and timed lessons. The platform reviewers distinguish Skool's concentrated learning experience from Circle's customization, Whop's storefront, Mighty Networks' branded apps, and WordPress-based masterminds. The acquisition argument remains divided: Calvin Hollywood starts with a deliberately limited free community, while Brian O'Neill recommends one paid group for time-constrained operators. Doug Boughton removes nonpaying members and consolidates around implementation. Pricing, live-streaming, and customization claims also conflict across reviewers. [Tool Clash — kM_eK170wvg @ 00:01:33]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Pilditch launch revenue | $45,000 in recurring revenue in 11 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adnan Pilditch ([mf1WAw0FyaI @ 00:00:15]) |
-| Pilditch churn repair | 17% churn reduced to 11% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adnan Pilditch ([mf1WAw0FyaI @ 00:02:27]) |
-| Skool Hobby pricing reported by Crawford | $9 per month plus a 10% transaction fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Crawford ([1Ch6SNdLTJY @ 00:00:47]) |
-| Boughton founding-member invitation | $47 per month or $284 for the year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Doug Boughton ([8lz_gy-Osw8 @ 00:21:48]) |
+| Pilditch launch revenue | $45,000 in recurring revenue in 11 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adnan Pilditch — mf1WAw0FyaI @ 00:00:15] |
+| Pilditch churn repair | 17% churn reduced to 11% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adnan Pilditch — mf1WAw0FyaI @ 00:02:27] |
+| Skool Hobby pricing reported by Crawford | $9 per month plus a 10% transaction fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Crawford — 1Ch6SNdLTJY @ 00:00:47] |
+| Boughton founding-member invitation | $47 per month or $284 for the year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Doug Boughton — 8lz_gy-Osw8 @ 00:21:48] |
 
 ## The Practitioner Consensus
 

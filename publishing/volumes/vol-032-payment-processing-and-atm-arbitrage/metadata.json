@@ -61,7 +61,7 @@
   "title": "ISO PAYMENT PROCESSING & ATM ARBITRAGE",
   "subtitle": "Board Merchants on Interchange Plus, Capture Level 3 Savings, Pass Fees Through Compliant Dual Pricing, Protect a Vested Residual Book, Defend High-Risk Accounts with Chargeback Alerts, and Build Location-First ATM Routes on Signed Agreements and Disciplined Vault Cash",
   "chapter_count": 12,
-  "total_word_count": 77503,
+  "total_word_count": 77579,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T23:07:52Z"
+  "updated_at": "2026-11-25T14:40:55Z",
+  "provenance_verification": {
+    "volume_id": "vol-032-payment-processing-and-atm-arbitrage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "aba8c68a646051eebec48aa990f1d8224e38d40c233573c3abddd95ee82c3417",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Merchant-services operators describe card acceptance as a fee-splitting machine: issuing banks collect interchange, Visa",
+        "references": [
+          {
+            "channel": "Joe Wagner | Merchant Services & Passive Income",
+            "video_id": "N58l9UMrKHY",
+            "cited_sec": 33,
+            "ceil_bound": 257,
+            "lexical_overlap": 43
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Agent Residual on a $20,000-per-Month Merchant $224 per month ($2,688 per year, $26,880 over 10 years) Mario's cafe exam",
+        "references": [
+          {
+            "channel": "Residual Builders",
+            "video_id": "lubvPaxm55o",
+            "cited_sec": 265,
+            "ceil_bound": 981,
+            "lexical_overlap": 25
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Durbin Regulated Debit Interchange Cap 0.05% of the transaction plus 21 cents plus 1 cent for fraud protection Cap appli",
+        "references": [
+          {
+            "channel": "All Things Money",
+            "video_id": "F87ku5Df-mA",
+            "cited_sec": 61,
+            "ceil_bound": 242,
+            "lexical_overlap": 24
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Proposed Fed Cut to the Debit Cap 21 cents down to 14.4 cents, a 31% revenue hit Kevin Von Holten says banks already ove",
+        "references": [
+          {
+            "channel": "Cornerstone Advisors",
+            "video_id": "FwB1KshUr5A",
+            "cited_sec": 75,
+            "ceil_bound": 227,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Card-Present vs Card-Not-Present Rate Bands About 1.25% to 2% card-present; about 2% to 3.5% card-not-present Bryan Mann",
+        "references": [
+          {
+            "channel": "BancardSales",
+            "video_id": "nLfsn6tUZh4",
+            "cited_sec": 284,
+            "ceil_bound": 727,
+            "lexical_overlap": 16
+          }
+        ]
+      }
+    ]
+  }
 }

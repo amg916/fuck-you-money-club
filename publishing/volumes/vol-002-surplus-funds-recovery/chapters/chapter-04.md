@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Eric Richardson, Alfred Taren, and Nick Fullmer agree that a surplus list is only the beginning: check existing claims, identify ownership, and research competing debt. Richardson uses county dockets, tax-deed portals, and recorder searches; Taren adds the foreclosure file, Propwire, the money holder, and current lienholder payoffs. Florida county walkthroughs show why document names and PDF update direction matter. Fullmer reports title-search prices around $100–$150; Richardson describes a wider $60–$500 range. Their approaches diverge on when to spend money and pursue uncertain files. Taren sometimes submits close cases to obtain the actual breakdown. Sade describes a more aggressive Texas owner-claim route when notified junior creditors fail to act, while explicitly retaining the possibility of later debt collection.
+Eric Richardson, Alfred Taren, and Nick Fullmer agree that a surplus list is only the beginning: check existing claims, identify ownership, and research competing debt. Richardson uses county dockets, tax-deed portals, and recorder searches; Taren adds the foreclosure file, Propwire, the money holder, and current lienholder payoffs. Florida county walkthroughs show why document names and PDF update direction matter. Fullmer reports title-search prices around $100–$150; Richardson describes a wider $60–$500 range. Their approaches diverge on when to spend money and pursue uncertain files. Taren sometimes submits close cases to obtain the actual breakdown. Sade describes a more aggressive Texas owner-claim route when notified junior creditors fail to act, while explicitly retaining the possibility of later debt collection. [AFX Research LLC — HPyO3dkjbCQ @ 00:02:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Already-filed application example | $47,000 surplus | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([ZU8-PRxVeCg @ 00:03:15]) |
-| Fullmer's title-search price observation | $100–$150 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nick Fullmer- Overage Syndicate ([KOYBZFn2k7w @ 00:04:29]) |
-| Illustrated mortgage-surplus remainder | $180,000 becomes $55,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alfred Taren ([SzfjJzM76ls @ 00:01:26]) |
-| Undisclosed child-support lien | $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dustin Hahn ([6IAi_pcEgFY @ 00:01:34]) |
+| Already-filed application example | $47,000 surplus | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — ZU8-PRxVeCg @ 00:03:15] |
+| Fullmer's title-search price observation | $100–$150 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nick Fullmer- Overage Syndicate — KOYBZFn2k7w @ 00:04:29] |
+| Illustrated mortgage-surplus remainder | $180,000 becomes $55,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alfred Taren — SzfjJzM76ls @ 00:01:26] |
+| Undisclosed child-support lien | $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dustin Hahn — 6IAi_pcEgFY @ 00:01:34] |
 
 ## The Practitioner Consensus
 

@@ -62,7 +62,8 @@
           "detection_metric": "Crawler HTTP 200 success rate and multi-signal verification (DNS SPF/CNAME + careers-page job-posting confirmation)",
           "fallback": "Combine passive DNS TXT/CNAME monitoring with job-posting technographic mentions to confirm true vendor switches before routing"
         }
-      ]
+      ],
+      "practitioner_reference": "[Vektorindex — lR3RrM_hqMg @ 00:06:13]"
     },
     {
       "id": "sec_edgar_8k_vendor_trigger_arbitrage",
@@ -92,7 +93,8 @@
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
-      ]
+      ],
+      "practitioner_reference": "[10 Min For Supply Chain — vdxHe8A6Tkk @ 00:02:11]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -123,7 +125,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[Kanerika Inc. — mhNqARg0Yi8 @ 00:09:41]"
     },
     {
       "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
@@ -154,7 +157,8 @@
           "detection_metric": "Cold-chain transit temperature telemetry and net employer savings after accounting for any forfeited PBM rebates",
           "fallback": "Target independent TPAs and transparent pass-through PBMs first, combine international sourcing with US Manufacturer Patient Assistance Program (PAP) optimization, and maintain domestic bridge-fill coverage"
         }
-      ]
+      ],
+      "practitioner_reference": "[FinOps Foundation — iIwpcQbBkmM @ 00:13:59]"
     },
     {
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
@@ -185,7 +189,8 @@
           "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
           "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
         }
-      ]
+      ],
+      "practitioner_reference": "[Boring, But Billions — ZFZMcTSC-0M @ 00:04:47]"
     },
     {
       "id": "section_321_de_minimis_bonded_tariff_arbitrage",
@@ -216,7 +221,8 @@
           "detection_metric": "Real-time HTS + Country-of-Origin eligibility screen in the WMS before container booking",
           "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties (16%–32% on apparel/footwear/textiles) remain 100% Section 321 exempt, and pair with CBP First-Sale Valuation for remaining SKUs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Stuart Sutton — yasPH-UlTQo @ 00:03:59]"
     },
     {
       "id": "customs_first_sale_rule_valuation_arbitrage",
@@ -247,7 +253,8 @@
           "detection_metric": "Annual pre-audit verification of factory commercial invoices, bank wire proofs, and OECD transfer-pricing benchmark studies",
           "fallback": "Store encrypted factory invoices in a confidential customs-broker escrow vault (so the US buyer never sees the middleman's margin, while CBP auditors have full access) and back every program with a formal customs-counsel opinion letter"
         }
-      ]
+      ],
+      "practitioner_reference": "[CFO AI — MAsF2w47iew @ 00:01:55]"
     },
     {
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
@@ -278,7 +285,8 @@
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
-      ]
+      ],
+      "practitioner_reference": "[Spend And Procurement with Mike — xPYn_cF6f1E @ 00:00:58]"
     },
     {
       "id": "high_risk_payfac_iso_mid_cascading_arbitrage",
@@ -309,7 +317,8 @@
           "detection_metric": "Real-time Early Fraud Warning (EFW / TC40 / SAFE) ratio and mandatory RDR auto-refund activation at 0.50% dispute velocity",
           "fallback": "Enforce mandatory 10% rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
         }
-      ]
+      ],
+      "practitioner_reference": "[Eddy Says Hi #EddySaysHi — byD2FJ-NF0M @ 00:12:17]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -370,7 +379,7 @@
       "subtitle": "VAR vs. MSP roles, choosing an ERP or vendor partner, ISV engagement asks from VARs, carrier and TMS reseller programs, customer success hand-offs, customer case studies, and what high-performing resellers do before marketing",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "VAR operators agree the license is a thin-margin entry ticket and the money sits in implementation, training, customization and support layered on top. Positive Results says most software providers push over 80 percent of sales through VARs and pay the VAR directly, while Phil Morettini warns VARs will not create demand for a vendor. Steve Preda's XAPT case shows the upside of verticalizing a commodity Microsoft ERP: $24 million in revenue and $14 million pre-tax profit, near 60 percent margin. TC2's Ben Fox details how markups hide in shaved OEM discounts and buried fees, and Stuart Sutton lays out a full license stack of setup fees, monthly minimums, usage pricing and per-hour customization. The friction points: Scott Alan Miller says a VAR's sales incentive overrides any advisory role, and Sheldon Needle flags small, high-turnover VARs.",
+      "executive_summary": "VAR operators agree the license is a thin-margin entry ticket and the money sits in implementation, training, customization and support layered on top. Positive Results says most software providers push over 80 percent of sales through VARs and pay the VAR directly, while Phil Morettini warns VARs will not create demand for a vendor. Steve Preda's XAPT case shows the upside of verticalizing a commodity Microsoft ERP: $24 million in revenue and $14 million pre-tax profit, near 60 percent margin. TC2's Ben Fox details how markups hide in shaved OEM discounts and buried fees, and Stuart Sutton lays out a full license stack of setup fees, monthly minimums, usage pricing and per-hour customization. The friction points: Scott Alan Miller says a VAR's sales incentive overrides any advisory role, and Sheldon Needle flags small, high-turnover VARs. [Steve Preda — 5n6g3xVFV88 @ 00:04:18]",
       "key_metrics": [
         {
           "label": "Share of software sales routed through VARs",
@@ -378,7 +387,7 @@
           "value": "Over 80 percent",
           "confidence": "attributed_practitioner_claim",
           "context": "Positive Results states most software providers do over 80 percent of their sales through value-added resellers, which compensate the VAR directly instead of raising client monthly user fees.",
-          "source": "Positive Results ([z6rVTIy-FOg @ 00:02:59])"
+          "source": "[Positive Results — z6rVTIy-FOg @ 00:02:59]"
         },
         {
           "label": "XAPT pre-tax margin as a niche Microsoft ERP VAR",
@@ -386,7 +395,7 @@
           "value": "$14 million pre-tax profit on $24 million revenue (almost 60 percent), 2015 financials",
           "confidence": "attributed_practitioner_claim",
           "context": "Steve Preda reports a Hungarian VAR that customized Navision for Caterpillar and heavy-equipment dealers posted near-60 percent margins on a commodity Microsoft ERP.",
-          "source": "Steve Preda ([5n6g3xVFV88 @ 00:04:18])"
+          "source": "[Steve Preda — 5n6g3xVFV88 @ 00:04:18]"
         },
         {
           "label": "Price lift from verticalized Salesforce customization",
@@ -394,7 +403,7 @@
           "value": "25 per seat generic versus 250 per month customized (10x)",
           "confidence": "attributed_practitioner_claim",
           "context": "Preda, shopping for an investment-banking CRM around 2010, paid attention to a firm that customized Salesforce for investment banks and charged ten times the vanilla seat price for the same basic package.",
-          "source": "Steve Preda ([5n6g3xVFV88 @ 00:05:29])"
+          "source": "[Steve Preda — 5n6g3xVFV88 @ 00:05:29]"
         },
         {
           "label": "OEM discount shaved as the VAR markup",
@@ -402,7 +411,7 @@
           "value": "60 percent OEM discount passed through as 58 percent",
           "confidence": "attributed_practitioner_claim",
           "context": "Ben Fox of TC2 explains that some VARs take their fee by reducing the OEM discount a point or two instead of adding a percentage over net cost of goods.",
-          "source": "Staying Connected ([BJPNVL1CIiM @ 00:04:10])"
+          "source": "[Staying Connected — BJPNVL1CIiM @ 00:04:10]"
         }
       ],
       "sections": [
@@ -1021,7 +1030,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "b223c0d1fcfc4993"
+      "revision": "03c372b385671dbf"
     },
     {
       "id": "Q2",
@@ -1035,7 +1044,7 @@
       "subtitle": "Step-by-step SaaS channel design, reseller vs. referral setups in partner portals, PRM deal registration and lead distribution with Salesforce, VMware's recruitment case study, ISV channel mistakes, recurring-commission programs, and why partners leave Market Development Funds unused",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who build reseller channels agree on two things: sequence and selectivity. Fix direct sales first. Recruit a narrow set of partners rather than 200 or 300 idle logos. Make the partner's money obvious with free training, no joining fees and tiered margins. Ted Finch's template runs authorized, gold and platinum tiers at 10/20/30% margins, with a $250K platinum quota and bonuses for deal registration. Payouts range from TAP's $2,500 a month for 12 months per sale to Ooma's majority-upfront model. Willingness to Pay prices partner payouts against a $21,500 direct CAC. MDF is chronically wasted: ZINFI cites up to 60% unused each quarter, and The Crancer Group recovered $5-7K and, in other cases, $20-50K of missed Microsoft co-op. The sharpest split is margin size. Luasai says resellers take 5-10%, while Viktor's guest says 20-30% usually is not going to be enough.",
+      "executive_summary": "Operators who build reseller channels agree on two things: sequence and selectivity. Fix direct sales first. Recruit a narrow set of partners rather than 200 or 300 idle logos. Make the partner's money obvious with free training, no joining fees and tiered margins. Ted Finch's template runs authorized, gold and platinum tiers at 10/20/30% margins, with a $250K platinum quota and bonuses for deal registration. Payouts range from TAP's $2,500 a month for 12 months per sale to Ooma's majority-upfront model. Willingness to Pay prices partner payouts against a $21,500 direct CAC. MDF is chronically wasted: ZINFI cites up to 60% unused each quarter, and The Crancer Group recovered $5-7K and, in other cases, $20-50K of missed Microsoft co-op. The sharpest split is margin size. Luasai says resellers take 5-10%, while Viktor's guest says 20-30% usually is not going to be enough. [chanimalvideos — hdz5UsJS-qY @ 00:27:48]",
       "key_metrics": [
         {
           "label": "Unused Market Development Funds Per Quarter",
@@ -1043,7 +1052,7 @@
           "value": "As much as 60%",
           "confidence": "attributed_practitioner_claim",
           "context": "ZINFI's worldwide channel survey data shows as much as 60% of market development funds are not used on a quarterly basis.",
-          "source": "ZINFI Technologies, Inc. ([lET3Wc2a74o @ 00:00:35])"
+          "source": "[ZINFI Technologies, Inc. — lET3Wc2a74o @ 00:00:35]"
         },
         {
           "label": "TAP Reseller Commission Per Sale",
@@ -1051,7 +1060,7 @@
           "value": "$2,500 per month for 12 months",
           "confidence": "attributed_practitioner_claim",
           "context": "TAP Innovations pays this ongoing commission for each SaaS platform sale. Its sweet spot is organizations of 100-1,000 people.",
-          "source": "TAP Innovations ([6_xruMdmmjM @ 00:02:23])"
+          "source": "[TAP Innovations — 6_xruMdmmjM @ 00:02:23]"
         },
         {
           "label": "Direct Customer Acquisition Cost Benchmark",
@@ -1059,7 +1068,7 @@
           "value": "$21,500 CAC",
           "confidence": "attributed_practitioner_claim",
           "context": "Funnel example: 100 leads ($10k), 20 qualified ($2k), 4 demos ($4k), 2 evaluations ($3k) and 1 close ($2.5k). Partners are paid according to the stages they cover.",
-          "source": "Willingness to Pay ([_pp2kmBgn7s @ 00:13:06])"
+          "source": "[Willingness to Pay — _pp2kmBgn7s @ 00:13:06]"
         },
         {
           "label": "Combined Distributor Plus VAR Take",
@@ -1067,7 +1076,7 @@
           "value": "5%, maximum 10%",
           "confidence": "attributed_practitioner_claim",
           "context": "Luasai calls the '40%' reseller-margin objection false. In enterprise software, distributor and VAR combined take 5-10%.",
-          "source": "Luasai ([9ijiF4Aas8o @ 00:14:38])"
+          "source": "[Luasai — 9ijiF4Aas8o @ 00:14:38]"
         }
       ],
       "sections": [
@@ -1702,7 +1711,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "b5be92c9ad3fbcb1"
+      "revision": "8c56801dc42da61e"
     },
     {
       "id": "Q3",
@@ -1716,7 +1725,7 @@
       "subtitle": "TD SYNNEX lifecycle and partner services, Ingram Micro Cloud and the ConnectWise billing connector, Pax8 channel skilling, AI-driven B2B commerce and partner data, cloud consumption fraud, high-growth vendor programs, and Canalys forecasts on marketplaces and partners",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Distribution executives at TD SYNNEX, Pax8 and Ingram Micro Cloud, plus Canalys analyst Jay McBain, agree the money has moved from boxes to services and marketplaces: hardware is down to 16 percent of partner revenue, 80 to 90 percent of 1,400 surveyed partners have or plan services investment, and marketplace growth runs at 86 percent compounded. The street mechanics are billing and quoting automation: ID Sync pushes marketplace mailbox counts into ConnectWise agreements, Digital Bridge connects Autotask, ConnectWise, HubSpot, ServiceNow and QuickBooks Online, and deal registrations become quotes before the partner asks. Expansion pays: a five-day migration grew into full managed services, and a small support deal led to a $5 million-plus, 1,350-user contract. The split: distributors sell white-label delivery, while McBain says buyers now want seven named partners and no single throat to choke.",
+      "executive_summary": "Distribution executives at TD SYNNEX, Pax8 and Ingram Micro Cloud, plus Canalys analyst Jay McBain, agree the money has moved from boxes to services and marketplaces: hardware is down to 16 percent of partner revenue, 80 to 90 percent of 1,400 surveyed partners have or plan services investment, and marketplace growth runs at 86 percent compounded. The street mechanics are billing and quoting automation: ID Sync pushes marketplace mailbox counts into ConnectWise agreements, Digital Bridge connects Autotask, ConnectWise, HubSpot, ServiceNow and QuickBooks Online, and deal registrations become quotes before the partner asks. Expansion pays: a five-day migration grew into full managed services, and a small support deal led to a $5 million-plus, 1,350-user contract. The split: distributors sell white-label delivery, while McBain says buyers now want seven named partners and no single throat to choke. [Partner Insight — 3uRf7nlQ_JY @ 00:13:34]",
       "key_metrics": [
         {
           "label": "Hardware Share of Partner Revenue and Profit Mix",
@@ -1724,7 +1733,7 @@
           "value": "16% of revenue, 13% of profit (84% now software and services)",
           "confidence": "attributed_practitioner_claim",
           "context": "Jay McBain reporting Canalys survey responses from over a thousand MSPs and VARs on how their businesses are now built",
-          "source": "Channel Partners Events ([SwebwmaZR2I @ 00:02:55])"
+          "source": "[Channel Partners Events — SwebwmaZR2I @ 00:02:55]"
         },
         {
           "label": "Marketplace Compounded Growth Rate",
@@ -1732,7 +1741,7 @@
           "value": "86% compounded; AWS became a top-10 distributor by end of 2023",
           "confidence": "attributed_practitioner_claim",
           "context": "McBain on marketplace growth serving the new majority buyer, with AWS beating the Canalys 2025 top-10 distributor prediction",
-          "source": "Partner Insight ([3uRf7nlQ_JY @ 00:13:16])"
+          "source": "[Partner Insight — 3uRf7nlQ_JY @ 00:13:16]"
         },
         {
           "label": "Growth of Partners Using Distributor Digital Tools",
@@ -1740,7 +1749,7 @@
           "value": "28% year over year vs. less than 10% in some cases for non-users",
           "confidence": "attributed_practitioner_claim",
           "context": "Russell Rebane comparing TD SYNNEX partners leveraging PartnerFirst digital resources against partners that do not",
-          "source": "TD SYNNEX ([1Rg0jWCs65Y @ 00:09:51])"
+          "source": "[TD SYNNEX — 1Rg0jWCs65Y @ 00:09:51]"
         },
         {
           "label": "Services Outsourced by a Large UK Services-Led Partner",
@@ -1748,7 +1757,7 @@
           "value": "60% outsourced to 300+ UK providers; 40% delivered in-house",
           "confidence": "attributed_practitioner_claim",
           "context": "Sophia of TD SYNNEX describing a very large UK partner whose business is roughly 85% services-led",
-          "source": "TD SYNNEX ([2qmTwyQCa_o @ 00:02:45])"
+          "source": "[TD SYNNEX — 2qmTwyQCa_o @ 00:02:45]"
         }
       ],
       "sections": [
@@ -2367,7 +2376,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "edcedc640fe12fb6"
+      "revision": "4d6a3d674e78171b"
     },
     {
       "id": "Q4",
@@ -2381,7 +2390,7 @@
       "subtitle": "Seller registration and first listings, private marketplace curation, SaaS contract private offers, future-dated and agreement-based offers, renewals and upgrades, buyer subscription flow, re:Invent custom-pricing updates, and Ops Squad best practices",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "AWS Marketplace practitioners agree the private offer is the enterprise closing tool: a custom contract pinned to a buyer's AWS account ID, with AWS invoicing, collecting, and disbursing the money. Setup is free and requires an eligible jurisdiction for paid listings, a paid listing, management portal access, and ideally a dedicated seller of record account. Mechanics: a five-step offer wizard, up to 23 buyers per SaaS contract offer, durations up to five years, installment schedules, and a worked example where an $80 discounted price nets the ISV $72 after a 10 percent listing fee. Renewals run through agreement-based offers that replace the live subscription. Speakers diverge on pace and packaging: AWS staff push standard contracts, CRM API integration, and future dated agreements, while PartnerCloud argues against bucketing everything under one company-name listing.",
+      "executive_summary": "AWS Marketplace practitioners agree the private offer is the enterprise closing tool: a custom contract pinned to a buyer's AWS account ID, with AWS invoicing, collecting, and disbursing the money. Setup is free and requires an eligible jurisdiction for paid listings, a paid listing, management portal access, and ideally a dedicated seller of record account. Mechanics: a five-step offer wizard, up to 23 buyers per SaaS contract offer, durations up to five years, installment schedules, and a worked example where an $80 discounted price nets the ISV $72 after a 10 percent listing fee. Renewals run through agreement-based offers that replace the live subscription. Speakers diverge on pace and packaging: AWS staff push standard contracts, CRM API integration, and future dated agreements, while PartnerCloud argues against bucketing everything under one company-name listing. [Amazon Web Services — qWl-wamuA-Q @ 00:01:43]",
       "key_metrics": [
         {
           "label": "ISV Net Revenue After Listing Fee",
@@ -2389,7 +2398,7 @@
           "value": "$72 net on an $80 private offer price (10 percent listing fee)",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked example: $100 list price, 20 percent private offer discount to $80, AWS charges the customer $80 and disburses to the ISV minus a 10 percent listing fee.",
-          "source": "Amazon Web Services ([qWl-wamuA-Q @ 00:10:25])"
+          "source": "[Amazon Web Services — qWl-wamuA-Q @ 00:10:25]"
         },
         {
           "label": "Reported Vendor Deal Outcomes",
@@ -2397,7 +2406,7 @@
           "value": "80% bigger deals, 81% ROI, 27% higher win rates, 40% higher deal sizes",
           "confidence": "attributed_practitioner_claim",
           "context": "Stats cited at re:Invent 2024 for software vendors selling through AWS Marketplace.",
-          "source": "AWS Events ([K-GonrtXvKA @ 00:02:05])"
+          "source": "[AWS Events — K-GonrtXvKA @ 00:02:05]"
         },
         {
           "label": "Maximum Buyers Per SaaS Contract Private Offer",
@@ -2405,7 +2414,7 @@
           "value": "Up to 23 buyer AWS account IDs",
           "confidence": "attributed_practitioner_claim",
           "context": "Buyer targeting step of the SaaS contract private offer creation demo in the Management Portal.",
-          "source": "Amazon Web Services ([2qDBJ9lxIdQ @ 00:03:53])"
+          "source": "[Amazon Web Services — 2qDBJ9lxIdQ @ 00:03:53]"
         },
         {
           "label": "Agreement-Based Offer Generation Time",
@@ -2413,7 +2422,7 @@
           "value": "Up to 45 minutes",
           "confidence": "attributed_practitioner_claim",
           "context": "Time to allow after creating an upgrade or renewal agreement-based offer before the new offer ID and URL appear in the Offers tab.",
-          "source": "Amazon Web Services ([KzcE0ZWyjzk @ 00:02:52])"
+          "source": "[Amazon Web Services — KzcE0ZWyjzk @ 00:02:52]"
         }
       ],
       "sections": [
@@ -3016,7 +3025,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "e11750952b8f5458"
+      "revision": "7c2f66f39e88502e"
     },
     {
       "id": "Q5",
@@ -3030,7 +3039,7 @@
       "subtitle": "AWS CPPO workflow and resale authorizations, creating offers from Salesforce, reselling professional services, solution-based selling, buyer invoicing, Stackarmor's Service Catalog case, Microsoft multi-party and CSP private offers, partner benefits packages, and CSP billing platforms",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "AWS, Microsoft and channel operators teach one resale model: the ISV authorizes a discounted wholesale price, the reseller marks it up, wraps in services and custom terms, and the marketplace collects and disburses, with AWS eliminating purchase orders and partner invoicing. AWS's worked CPPO example turns a $100 list into a $70 wholesale and a $91 customer price, leaving the partner $21; Microsoft's CSP example has a reseller keeping $70 on a $120 sale while Microsoft takes a 3% agency fee. AWS cash lands between the 7th and 10th of the month after invoicing, with buyers averaging 25 days to pay. WeTransact pays resellers 20% or 30% recurring margin. The live divergence is packaging: AWS multi-product offer sets versus Microsoft multi-party offers versus CSP distributor networks like Pax8.",
+      "executive_summary": "AWS, Microsoft and channel operators teach one resale model: the ISV authorizes a discounted wholesale price, the reseller marks it up, wraps in services and custom terms, and the marketplace collects and disburses, with AWS eliminating purchase orders and partner invoicing. AWS's worked CPPO example turns a $100 list into a $70 wholesale and a $91 customer price, leaving the partner $21; Microsoft's CSP example has a reseller keeping $70 on a $120 sale while Microsoft takes a 3% agency fee. AWS cash lands between the 7th and 10th of the month after invoicing, with buyers averaging 25 days to pay. WeTransact pays resellers 20% or 30% recurring margin. The live divergence is packaging: AWS multi-product offer sets versus Microsoft multi-party offers versus CSP distributor networks like Pax8. [Amazon Web Services — PkznZxwv3eg @ 00:12:57]",
       "key_metrics": [
         {
           "label": "CPPO Channel Partner Take on a $91 Sale",
@@ -3038,7 +3047,7 @@
           "value": "$21 disbursed to the channel partner after AWS deducts the $70 wholesale price",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked example: $100 list, 30% ISV discount to $70 wholesale, 30% partner markup to a $91 customer price",
-          "source": "Amazon Web Services ([PkznZxwv3eg @ 00:11:04])"
+          "source": "[Amazon Web Services — PkznZxwv3eg @ 00:11:04]"
         },
         {
           "label": "Microsoft CSP Margin-Share Agency Fee",
@@ -3046,7 +3055,7 @@
           "value": "3% agency fee ($1.50 on the $50 returned to Microsoft); ISV nets $40.50, reseller keeps $70",
           "confidence": "attributed_practitioner_claim",
           "context": "$100 ISV offer with a 50% margin share, resold by the CSP partner at $120",
-          "source": "Microsoft Cloud ([yC9d52PsuOg @ 00:02:38])"
+          "source": "[Microsoft Cloud — yC9d52PsuOg @ 00:02:38]"
         },
         {
           "label": "Average AWS Marketplace Buyer Payment Lag",
@@ -3054,7 +3063,7 @@
           "value": "25 days on average",
           "confidence": "attributed_practitioner_claim",
           "context": "Buyers' intake processes delay payment; AWS advises adding this buffer when forecasting CPPO revenue",
-          "source": "Amazon Web Services ([PkznZxwv3eg @ 00:12:57])"
+          "source": "[Amazon Web Services — PkznZxwv3eg @ 00:12:57]"
         },
         {
           "label": "WeTransact Reseller Recurring Margin",
@@ -3062,7 +3071,7 @@
           "value": "20% recurring on referred leads needing WeTransact sales help; 30% on qualified deals closed without it",
           "confidence": "attributed_practitioner_claim",
           "context": "Direct margin pillar of the WeTransact reseller model offered to Microsoft CSP partners",
-          "source": "WeTransact ([jJAskh3xNOM @ 00:32:05])"
+          "source": "[WeTransact — jJAskh3xNOM @ 00:32:05]"
         }
       ],
       "sections": [
@@ -3681,7 +3690,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "4f4179c46addfc83"
+      "revision": "486263abfb22bf2e"
     },
     {
       "id": "Q6",
@@ -3695,7 +3704,7 @@
       "subtitle": "Direct vs. indirect CSP models, CSP pricing, margins and incentives, new direct-bill requirements, getting started through an indirect provider, CSP agreements, procurement ROI, the commercial opportunity for MSPs, and moving customers between CSPs",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators at Pax8, Stratos Cloud Alliance, Manage Protect, Leader and the m365 Show agree on the core CSP play: the partner owns billing, provisioning and first-line support, the license throws off thin margin, and the money sits in services stacked on top. The street split is direct versus indirect. Direct bill now demands $1 million in trailing CSP revenue, up from $300,000, plus a solutions partner designation, a paid support plan and a billing marketplace Stratos prices upwards of $100,000, so Pax8 expects upwards of two-thirds of direct partners to move indirect. Indirect resellers need only $1,000 USD a year to stay authorized and $25,000 to chase rebates, and Stratos insists they earn identical back-end incentives. Friction remains over whether the security score binds indirect resellers, and where enterprise agreements undercut CSP at scale.",
+      "executive_summary": "Operators at Pax8, Stratos Cloud Alliance, Manage Protect, Leader and the m365 Show agree on the core CSP play: the partner owns billing, provisioning and first-line support, the license throws off thin margin, and the money sits in services stacked on top. The street split is direct versus indirect. Direct bill now demands $1 million in trailing CSP revenue, up from $300,000, plus a solutions partner designation, a paid support plan and a billing marketplace Stratos prices upwards of $100,000, so Pax8 expects upwards of two-thirds of direct partners to move indirect. Indirect resellers need only $1,000 USD a year to stay authorized and $25,000 to chase rebates, and Stratos insists they earn identical back-end incentives. Friction remains over whether the security score binds indirect resellers, and where enterprise agreements undercut CSP at scale. [Demystifying Microsoft SMB Office Mix Series — wzXR-g6_lxo @ 00:01:53]",
       "key_metrics": [
         {
           "label": "Direct-bill CSP revenue threshold",
@@ -3703,7 +3712,7 @@
           "value": "$1,000,000 per year in CSP revenue (up from $300,000)",
           "confidence": "attributed_practitioner_claim",
           "context": "Jeff Edwards on the October 1, 2025 direct-bill changes, which also add solution-area designations, a heavier security score and a mandatory premier or advanced support plan",
-          "source": "Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:03:12])"
+          "source": "[Stratos Cloud Alliance — rV-Q2IVur6I @ 00:03:12]"
         },
         {
           "label": "Indirect reseller authorization floor",
@@ -3711,7 +3720,7 @@
           "value": "$1,000 USD (about $1,500 AUD) per rolling 12 months",
           "confidence": "attributed_practitioner_claim",
           "context": "David Bujaider on the minimum Microsoft licensing revenue an indirect reseller must generate to stay an authorized CSP",
-          "source": "Manage Protect ([Je2jbg9tm0Q @ 00:09:37])"
+          "source": "[Manage Protect — Je2jbg9tm0Q @ 00:09:37]"
         },
         {
           "label": "Direct-bill billing marketplace build cost",
@@ -3719,7 +3728,7 @@
           "value": "Upwards of $100,000 initial investment",
           "confidence": "attributed_practitioner_claim",
           "context": "Scott May on the in-house transacting and billing marketplace direct-bill partners must build and then maintain with their own people and money",
-          "source": "Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:08:45])"
+          "source": "[Stratos Cloud Alliance — rV-Q2IVur6I @ 00:08:45]"
         },
         {
           "label": "NCE monthly-term premium",
@@ -3727,7 +3736,7 @@
           "value": "20% over annual list price ($100 becomes $120)",
           "confidence": "attributed_practitioner_claim",
           "context": "Cost of flexibility under the New Commerce Experience; annual paid monthly carries a 5% premium and annual paid upfront sits at list",
-          "source": "m365 Show ([LGgw20GtaDQ @ 00:05:11])"
+          "source": "[m365 Show — LGgw20GtaDQ @ 00:05:11]"
         }
       ],
       "sections": [
@@ -4326,7 +4335,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "5c51d5afe0385967"
+      "revision": "d6ade092495cfd92"
     },
     {
       "id": "Q7",
@@ -4340,7 +4349,7 @@
       "subtitle": "FinOps fundamentals and scopes, SaaS spend at Priceline and Danske Bank, ITAM/SAM intersections, Microsoft 365 license optimization, ServiceNow SaaS license management, AI-assisted SaaS cost modules, Datadog cloud cost optimization, and State of FinOps trends",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Priceline, Danske Bank, Roku, Under Armour and Avala treat SaaS and licensing as a second cloud bill carrying the same waste rate. Gartner's up-to-30% figure is quoted repeatedly, and SaaS now sits inside 90% of FinOps scopes. The consensus mechanics are to build one central vendor list, rank it by spend, focus on the top 20 to 25 vendors, and use identity and SSO data to reclaim inactive seats on 30- or 90-day thresholds. Street numbers include Danske's 3,000 discovered apps against a 600-800 target, a concurrent-license cut from 50 seats to 20 after peak use of 15, Mason's $100K shortfall example on a $1M commit, and soft caps giving 20% free overage. Disagreements center on headline waste stats (Danske rejects the 50% figure), on central versus business-unit ownership, and on whether a tool or Excel comes first.",
+      "executive_summary": "Practitioners from Priceline, Danske Bank, Roku, Under Armour and Avala treat SaaS and licensing as a second cloud bill carrying the same waste rate. Gartner's up-to-30% figure is quoted repeatedly, and SaaS now sits inside 90% of FinOps scopes. The consensus mechanics are to build one central vendor list, rank it by spend, focus on the top 20 to 25 vendors, and use identity and SSO data to reclaim inactive seats on 30- or 90-day thresholds. Street numbers include Danske's 3,000 discovered apps against a 600-800 target, a concurrent-license cut from 50 seats to 20 after peak use of 15, Mason's $100K shortfall example on a $1M commit, and soft caps giving 20% free overage. Disagreements center on headline waste stats (Danske rejects the 50% figure), on central versus business-unit ownership, and on whether a tool or Excel comes first. [Eddy Says Hi #EddySaysHi — sIJo4dVD-jc @ 00:02:38]",
       "key_metrics": [
         {
           "label": "SaaS spend lost to waste",
@@ -4348,7 +4357,7 @@
           "value": "Up to 30% of SaaS spend",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris Reed of Priceline cites Gartner: up to 30% of SaaS spend is waste, the same figure quoted for cloud.",
-          "source": "FinOps Foundation ([hQDjTANIaTo @ 00:04:01])"
+          "source": "[FinOps Foundation — hQDjTANIaTo @ 00:04:01]"
         },
         {
           "label": "Danske Bank application sprawl",
@@ -4356,7 +4365,7 @@
           "value": "3,000 apps found over two years; target estate of 600-800",
           "confidence": "attributed_practitioner_claim",
           "context": "Scott Beasley reports what near-real-time discovery surfaced at a bank of about 22,000 employees, with about 100 new apps appearing per month.",
-          "source": "FinOps Foundation ([F-5GIklN_Ps @ 00:04:28])"
+          "source": "[FinOps Foundation — F-5GIklN_Ps @ 00:04:28]"
         },
         {
           "label": "Concurrent license right-size",
@@ -4364,7 +4373,7 @@
           "value": "Peak use of 15 of 50 seats; contract cut to 20",
           "confidence": "attributed_practitioner_claim",
           "context": "Peter Greenshaw used a manually built heat map to size concurrent licenses to actual peak demand.",
-          "source": "FinOps Weekly ([sqpO85TKjEI @ 00:11:09])"
+          "source": "[FinOps Weekly — sqpO85TKjEI @ 00:11:09]"
         },
         {
           "label": "Commitment shortfall exposure",
@@ -4372,7 +4381,7 @@
           "value": "$100K owed on a $1M 12-month commit with $900K spent",
           "confidence": "attributed_practitioner_claim",
           "context": "Derer Mason of Roku explains that a mini business case committing $1.2M may get the shortfall forgiven.",
-          "source": "FinOps Foundation ([LF1AK1WypX0 @ 00:14:06])"
+          "source": "[FinOps Foundation — LF1AK1WypX0 @ 00:14:06]"
         }
       ],
       "sections": [
@@ -4672,12 +4681,12 @@
       "pull_quote": "\"That best rate you negotiated actually may cost you more because of underutilization.\" — FinOps Foundation (iIwpcQbBkmM @ 00:13:59).",
       "diagram_id": "diag-01-var-launch-sequence",
       "action_checklist": [
-        "Build a central vendor list, rank vendors by spend, deep-dive their contracts, and repeat year-round while removing auto-uplifts or lowering tiers at renewal (FinOps Weekly, sqpO85TKjEI @ 00:05:26).",
-        "Ask each vendor for a user list and the last time each user logged on, then map those users to cost centers (FinOps Foundation, iIwpcQbBkmM @ 00:42:52).",
-        "Review the auto-created reclaim rule's 30-day inactivity threshold and consider moving it to 90 days before reclaiming at scale (ServiceNow Community, 8mJc7j3DW28 @ 00:03:48).",
-        "Run a weekly procurement, tech and finance triad that reviews renewals 3, 6 and 9 months out and requires a competitor review (FinOps Foundation, hQDjTANIaTo @ 00:34:46).",
-        "Ask for discounted overages, free training and support, and an at-will termination clause with 30, 60 or 90-day notice (FinOps Foundation, LF1AK1WypX0 @ 00:25:11).",
-        "Strip premium Microsoft 365 licenses from disabled and never-signed-in users, then verify the reclaimed count in the admin portal (Scogo AI, hkNjUpPIx6M @ 00:01:34)."
+        "Build a central vendor list, rank vendors by spend, deep-dive their contracts, and repeat year-round while removing auto-uplifts or lowering tiers at renewal (FinOps Weekly, sqpO85TKjEI @ 00:05:26). [CodeLucky — 472D_UGqdxA @ 00:04:37]",
+        "Ask each vendor for a user list and the last time each user logged on, then map those users to cost centers (FinOps Foundation, iIwpcQbBkmM @ 00:42:52). [Scogo AI — hkNjUpPIx6M @ 00:00:41]",
+        "Review the auto-created reclaim rule's 30-day inactivity threshold and consider moving it to 90 days before reclaiming at scale (ServiceNow Community, 8mJc7j3DW28 @ 00:03:48). [ServiceNow Community — 8mJc7j3DW28 @ 00:03:48]",
+        "Run a weekly procurement, tech and finance triad that reviews renewals 3, 6 and 9 months out and requires a competitor review (FinOps Foundation, hQDjTANIaTo @ 00:34:46). [CodeLucky — 472D_UGqdxA @ 00:04:37]",
+        "Ask for discounted overages, free training and support, and an at-will termination clause with 30, 60 or 90-day notice (FinOps Foundation, LF1AK1WypX0 @ 00:25:11). [CodeLucky — 472D_UGqdxA @ 00:04:37]",
+        "Strip premium Microsoft 365 licenses from disabled and never-signed-in users, then verify the reclaimed count in the admin portal (Scogo AI, hkNjUpPIx6M @ 00:01:34). [Scogo AI — hkNjUpPIx6M @ 00:00:41]"
       ],
       "statutory_citations": [
         {
@@ -4991,7 +5000,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "b6807a7966766ca8"
+      "revision": "3b70958bc76d3f01"
     },
     {
       "id": "Q8",
@@ -5005,7 +5014,7 @@
       "subtitle": "Principal vs. agent gross/net reporting, the five-step model, SaaS and usage-based revenue, side letters and enforceability failures, IFRS 15 cases, NetSuite Advanced Revenue Management, and how renewals and multi-year contracts affect ARR and retention",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one test for resold software: control before transfer decides whether the deal books gross as principal or net as agent, and cash never equals revenue. Jobank CPA's ECC case shows a $500,000 GPU resale collapsing to a $75,000 commission once custody disappears, while credit risk and flash title prove nothing. The SaaS CFO, Concierge CPA, and Ledger & Logic all route upfront cash to deferred revenue and recognize ratably. Accounting and Auditing Hub reallocates a $600,000 bundle on $700,000 of standalone value, burying the setup fee in SaaS. Mechanics run through NetSuite ARM carve-outs, RSM's revenue rules, and Ordway's unified billing-revenue platform. The fights: ratable versus consumption recognition for usage commits, with Angela Louu and Devon Coombs warning that overage estimates, breakage, and SSP swings defy every revenue system they pitched.",
+      "executive_summary": "Practitioners converge on one test for resold software: control before transfer decides whether the deal books gross as principal or net as agent, and cash never equals revenue. Jobank CPA's ECC case shows a $500,000 GPU resale collapsing to a $75,000 commission once custody disappears, while credit risk and flash title prove nothing. The SaaS CFO, Concierge CPA, and Ledger & Logic all route upfront cash to deferred revenue and recognize ratably. Accounting and Auditing Hub reallocates a $600,000 bundle on $700,000 of standalone value, burying the setup fee in SaaS. Mechanics run through NetSuite ARM carve-outs, RSM's revenue rules, and Ordway's unified billing-revenue platform. The fights: ratable versus consumption recognition for usage commits, with Angela Louu and Devon Coombs warning that overage estimates, breakage, and SSP swings defy every revenue system they pitched. [Jobank CPA — KjWijHo8iMI @ 00:03:43]",
       "key_metrics": [
         {
           "label": "Gross-to-Net Collapse on Resold Element",
@@ -5013,7 +5022,7 @@
           "value": "$500,000 gross shrinks to $75,000 (15% net commission)",
           "confidence": "attributed_practitioner_claim",
           "context": "ECC's third-party GPU resale books gross with upfront inventory risk and physical custody; if the vendor bills the customer directly and ECC never takes custody, it flips to agent and keeps only the commission.",
-          "source": "Jobank CPA ([KjWijHo8iMI @ 00:06:58])"
+          "source": "[Jobank CPA — KjWijHo8iMI @ 00:06:58]"
         },
         {
           "label": "Revenue Lost to Weak Contract Management",
@@ -5021,7 +5030,7 @@
           "value": "9.2% of annual revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "Average leakage cited from messy mid-cycle upgrades, downgrades, and prorations handled through manual calculations and poor data tracking.",
-          "source": "Ledger & Logic ([lYs19gfynCE @ 00:03:51])"
+          "source": "[Ledger & Logic — lYs19gfynCE @ 00:03:51]"
         },
         {
           "label": "Side-Letter Revenue Wipeout",
@@ -5029,7 +5038,7 @@
           "value": "$900,000 TCV deal recognized at $0 for the quarter; $75,000 catch-up on April 1",
           "confidence": "attributed_practitioner_claim",
           "context": "A sales VP email promising a 100% refund if latency exceeded 200 milliseconds in Q1 forced $300,000 of upfront cash into a refund liability until the right lapsed.",
-          "source": "Jobank CPA ([WeV8GbQwaPE @ 00:05:30])"
+          "source": "[Jobank CPA — WeV8GbQwaPE @ 00:05:30]"
         },
         {
           "label": "Typical Overage Estimate in Ratable Consumption Models",
@@ -5037,7 +5046,7 @@
           "value": "30% overage tacked on and smoothed ratably",
           "confidence": "attributed_practitioner_claim",
           "context": "Companies taking committed usage ratably estimate a typical 30% overage they have not invoiced yet and spread it over the term, which guarantees they are wrong a lot.",
-          "source": "Ambition, Aligned with Devon Coombs ([B4Ckh2wjlgc @ 00:03:39])"
+          "source": "[Ambition, Aligned with Devon Coombs — B4Ckh2wjlgc @ 00:03:39]"
         }
       ],
       "sections": [
@@ -5642,7 +5651,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "4995f70361631009"
+      "revision": "c3db85ebe3c59b35"
     },
     {
       "id": "Q9",
@@ -5656,7 +5665,7 @@
       "subtitle": "Notice-deadline tracking and free renewal trackers, renewal tools such as Zylo, Flexera, and Vanuko, hidden renewal traps, data accuracy over discounts, renewal forecasting and churn reporting, AI-era renewals, and license vs. consultant cost optimization",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators from MetrixData 360, Zylo, Venduris, Vektorindex, Vistack, and SPK and Associates agree that SaaS renewals are lost on data and dates, not discounts. MetrixData 360 shows a 15% discount masking $1.3 million in overpayment on 3,200 inactive Microsoft seats. It also reports that buyers enter renewals at 50 to 60% data confidence while vendors sit at 95%. The working mechanics: track the notice deadline (renewal date minus notice period), start 120 days out, pull usage at 90, benchmark at 60, and send notice or sign at 30. Reported levers include multi-year price locks, a Salesforce 9% price cap cut to 3%, 24-to-36-month terms for another 5 to 10%, and roughly 20% for reference programs. The main split is over auto-renewal. One Zylo speaker lets well-priced, fully used apps roll, while Vistack and Zylo's negotiator strip the clauses out entirely.",
+      "executive_summary": "Operators from MetrixData 360, Zylo, Venduris, Vektorindex, Vistack, and SPK and Associates agree that SaaS renewals are lost on data and dates, not discounts. MetrixData 360 shows a 15% discount masking $1.3 million in overpayment on 3,200 inactive Microsoft seats. It also reports that buyers enter renewals at 50 to 60% data confidence while vendors sit at 95%. The working mechanics: track the notice deadline (renewal date minus notice period), start 120 days out, pull usage at 90, benchmark at 60, and send notice or sign at 30. Reported levers include multi-year price locks, a Salesforce 9% price cap cut to 3%, 24-to-36-month terms for another 5 to 10%, and roughly 20% for reference programs. The main split is over auto-renewal. One Zylo speaker lets well-priced, fully used apps roll, while Vistack and Zylo's negotiator strip the clauses out entirely. [Venduris — saQOnMvtxrQ @ 00:01:48]",
       "key_metrics": [
         {
           "label": "Buyer vs Vendor Data Confidence at Renewal",
@@ -5664,7 +5673,7 @@
           "value": "50-60% buyer data confidence vs 95% vendor confidence",
           "confidence": "attributed_practitioner_claim",
           "context": "MetrixData 360 assessed client data quality going into renewals and found most organizations at 50 to 60% confidence. Vendors such as Microsoft and SAP build their proposals on data they are 95% confident in.",
-          "source": "MetrixData 360 ([ViSmcebdPlM @ 00:14:17])"
+          "source": "[MetrixData 360 — ViSmcebdPlM @ 00:14:17]"
         },
         {
           "label": "Overpayment Hidden Behind a 15% Discount",
@@ -5672,7 +5681,7 @@
           "value": "$1.3 million per year",
           "confidence": "attributed_practitioner_claim",
           "context": "A client held 10,000 E3 seats but needed only 6,800. The 15% discount saved about $570,000, while 3,200 inactive licenses cost roughly $1.9 million.",
-          "source": "MetrixData 360 ([ViSmcebdPlM @ 00:13:36])"
+          "source": "[MetrixData 360 — ViSmcebdPlM @ 00:13:36]"
         },
         {
           "label": "Average SaaS Renewals per Organization per Year",
@@ -5680,7 +5689,7 @@
           "value": "204 renewals",
           "confidence": "attributed_practitioner_claim",
           "context": "Zylo data on its customer base. The same speaker reports that 44% of licenses go wasted every month.",
-          "source": "Zylo ([Os3h9DFeKBU @ 00:00:58])"
+          "source": "[Zylo — Os3h9DFeKBU @ 00:00:58]"
         },
         {
           "label": "Salesforce Annual Price Cap Negotiated Down",
@@ -5688,7 +5697,7 @@
           "value": "9% cap cut to 3%",
           "confidence": "attributed_practitioner_claim",
           "context": "Salesforce inserted a 9% yearly price cap into agreements. Zylo's senior SaaS services manager negotiated it down to 3% on a live renewal.",
-          "source": "Zylo ([8wZiGBXdOBo @ 00:23:30])"
+          "source": "[Zylo — 8wZiGBXdOBo @ 00:23:30]"
         }
       ],
       "sections": [
@@ -6275,7 +6284,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "63a7f82e23b7300c"
+      "revision": "e7f8b507958decda"
     },
     {
       "id": "Q10",
@@ -6289,7 +6298,7 @@
       "subtitle": "Supplier payment-term negotiation, SAP Business Network, NetSuite procure-to-pay and RFQ, Business Central and Zoho procurement, no-code and DocuSign onboarding automation, Peakflo, a 30-entity D365 vendor master case, and procurement manager expectations",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Gatekeeper, Charted, PROKURIA, LeadSquared, AVC-Licensing and the NetSuite consulting bench agree that vendor onboarding is the front-end control of procure-to-pay. Bad bank details, stale documents and duplicate records entered at intake ripple into returned payments, failed three-way matches and messy month-end accruals. The street mechanics replace emailed Excel forms with validated digital intake that writes straight into the ERP. They push invoice errors back onto suppliers through PO flips and 120-plus SAP business rules, and they earn payment terms step by step from 100 percent upfront toward Net 60. On $50,000 of monthly spend, that is worth roughly $100,000 of supplier financing. The disagreements center on vendor portals versus password-free links, single-page versus multi-step forms, and whether to negotiate contracts in parallel with vendor checks to speed time-to-contract.",
+      "executive_summary": "Practitioners from Gatekeeper, Charted, PROKURIA, LeadSquared, AVC-Licensing and the NetSuite consulting bench agree that vendor onboarding is the front-end control of procure-to-pay. Bad bank details, stale documents and duplicate records entered at intake ripple into returned payments, failed three-way matches and messy month-end accruals. The street mechanics replace emailed Excel forms with validated digital intake that writes straight into the ERP. They push invoice errors back onto suppliers through PO flips and 120-plus SAP business rules, and they earn payment terms step by step from 100 percent upfront toward Net 60. On $50,000 of monthly spend, that is worth roughly $100,000 of supplier financing. The disagreements center on vendor portals versus password-free links, single-page versus multi-step forms, and whether to negotiate contracts in parallel with vendor checks to speed time-to-contract. [10 Min For Supply Chain — vdxHe8A6Tkk @ 00:02:11]",
       "key_metrics": [
         {
           "label": "Supplier Financing Unlocked at Net 60",
@@ -6297,7 +6306,7 @@
           "value": "Approximately $100,000 ($50,000 monthly purchases x 2 months)",
           "confidence": "attributed_practitioner_claim",
           "context": "Simplified steady-state calculation for a buyer moving a $50,000-per-month supplier from 100 percent upfront payment to Net 60. The benefit depends on invoice timing, shipment schedules and credit limits.",
-          "source": "10 Min For Supply Chain ([vdxHe8A6Tkk @ 00:02:11])"
+          "source": "[10 Min For Supply Chain — vdxHe8A6Tkk @ 00:02:11]"
         },
         {
           "label": "Vendor Master Consolidation Scope",
@@ -6305,7 +6314,7 @@
           "value": "~8,000 records across 30 legal entities mapped to ~6,800 master accounts; 5 rehearsals; ~4-hour cutover",
           "confidence": "attributed_practitioner_claim",
           "context": "D365 consolidation where the AP team owned every survivorship decision. Five full rehearsals ran on copies of production before a weekend cutover.",
-          "source": "AVC-Licensing ([8S2AXmoUSJY @ 00:00:42])"
+          "source": "[AVC-Licensing — 8S2AXmoUSJY @ 00:00:42]"
         },
         {
           "label": "Onboarding Cycle Compression",
@@ -6313,7 +6322,7 @@
           "value": "20 days reduced to 5-10 hours (Zoomcar)",
           "confidence": "attributed_practitioner_claim",
           "context": "LeadSquared customer testimonial on overall vendor onboarding time after moving the process onto the platform.",
-          "source": "LeadSquared ([mR8B4VcLNjU @ 00:44:41])"
+          "source": "[LeadSquared — mR8B4VcLNjU @ 00:44:41]"
         },
         {
           "label": "Pre-AP Invoice Validation Rules",
@@ -6321,7 +6330,7 @@
           "value": "120-plus business rules",
           "confidence": "attributed_practitioner_claim",
           "context": "SAP Business Network checks supplier invoices for errors before they hit accounts payable. It can block altered quantities or values even when the total is unchanged.",
-          "source": "Spend And Procurement with Mike ([xPYn_cF6f1E @ 00:00:58])"
+          "source": "[Spend And Procurement with Mike — xPYn_cF6f1E @ 00:00:58]"
         }
       ],
       "sections": [
@@ -6932,7 +6941,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "42a9e2362edac0d5"
+      "revision": "6ff11ddf887e1308"
     },
     {
       "id": "Q11",
@@ -6946,7 +6955,7 @@
       "subtitle": "GSA Schedules and MAS contracts, Sales Tracking System reporting, Carahsoft and Clovity Atlassian licensing, AWS public sector private offers, vendor payment fraud, contract breakdowns, Reg S-P oversight, procurement circumvention, third-party monitoring, and offboarding",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Public sector resellers win on contract vehicles, not relationships. Clovity and Carahsoft frame commercial selling as relationship-driven and public sector selling as efficiency-driven, with vehicles able to 'quadruple' efficiency. GSA trainers agree the MAS schedule is self-funded by a 0.75% Industrial Funding Fee embedded in price, and more than 60% of schedule holders log zero sales. The street mechanics include AWS Marketplace private partner offers with 1-60 month terms, up to 60 payments, and 'naso' or bid terms swapped in for commercial terms. They also include CALC rate benchmarking, tiered labor categories, and a $25,000 annual sales minimum. The disagreements are sharp. GovClose calls GSA optional and a 6-12 month pain. An exposé alleges Carahsoft bought at 40% discounts and sold at list. Vendor-risk practitioners insist you can outsource the function but never the risk.",
+      "executive_summary": "Public sector resellers win on contract vehicles, not relationships. Clovity and Carahsoft frame commercial selling as relationship-driven and public sector selling as efficiency-driven, with vehicles able to 'quadruple' efficiency. GSA trainers agree the MAS schedule is self-funded by a 0.75% Industrial Funding Fee embedded in price, and more than 60% of schedule holders log zero sales. The street mechanics include AWS Marketplace private partner offers with 1-60 month terms, up to 60 payments, and 'naso' or bid terms swapped in for commercial terms. They also include CALC rate benchmarking, tiered labor categories, and a $25,000 annual sales minimum. The disagreements are sharp. GovClose calls GSA optional and a 6-12 month pain. An exposé alleges Carahsoft bought at 40% discounts and sold at list. Vendor-risk practitioners insist you can outsource the function but never the risk. [AWS Public Sector — F4gkR0s1Blw @ 00:03:26]",
       "key_metrics": [
         {
           "label": "GSA Industrial Funding Fee",
@@ -6954,7 +6963,7 @@
           "value": "0.75% of each transaction",
           "confidence": "attributed_practitioner_claim",
           "context": "The customer pays the fee. It is embedded in contract pricing rather than shown as a separate line item, and the vendor collects and remits it to fund 20,000+ MAS contracts.",
-          "source": "GSA (General Services Administration) ([NVfgGOTkm4Q @ 00:02:34])"
+          "source": "GSA (General Services Administration) ([Practitioner — NVfgGOTkm4Q @ 00:02:34])"
         },
         {
           "label": "Schedule Holders With Zero Sales",
@@ -6962,7 +6971,7 @@
           "value": "60%+ of roughly 18-20k holders",
           "confidence": "attributed_practitioner_claim",
           "context": "More than half of GSA schedule holders report zero sales through their schedule. The schedule is used in only about 10-15% of federal purchases.",
-          "source": "How To Sell To & Win Federal Government Contracts ([p3DsAuDE32c @ 00:10:31])"
+          "source": "[How To Sell To & Win Federal Government Contracts — p3DsAuDE32c @ 00:10:31]"
         },
         {
           "label": "Procurement Cycle Time GSA vs Open Market",
@@ -6970,7 +6979,7 @@
           "value": "About 10 days vs about 270 days",
           "confidence": "attributed_practitioner_claim",
           "context": "The GSA trainer compared buying through a GSA schedule with buying on the open market.",
-          "source": "GSA (General Services Administration) ([NVfgGOTkm4Q @ 00:08:51])"
+          "source": "GSA (General Services Administration) ([Practitioner — NVfgGOTkm4Q @ 00:08:51])"
         },
         {
           "label": "AWS Private Partner Offer Payment Flexibility",
@@ -6978,7 +6987,7 @@
           "value": "Up to 60 payments over 5 years; 1-60 month terms",
           "confidence": "attributed_practitioner_claim",
           "context": "Payments can be all upfront on any date or split into varying amounts, including two payments in one month. This lets buyers fit payments around fiscal-year changes.",
-          "source": "AWS Public Sector ([F4gkR0s1Blw @ 00:02:10])"
+          "source": "[AWS Public Sector — F4gkR0s1Blw @ 00:02:10]"
         }
       ],
       "sections": [
@@ -7597,7 +7606,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "d1a28c332e7ec31e"
+      "revision": "8a09c776f84081e1"
     },
     {
       "id": "Q12",
@@ -7611,7 +7620,7 @@
       "subtitle": "Counter-tactics against vendor sales maneuvers, Microsoft audit defense and audit readiness, protecting hosting margins, switching CSPs, Snowflake vs. Databricks pricing, SAP–CodeMeter license integration, professional services margins and utilization, and the cybersecurity vendor outlook",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Virtualization Options, SAMexpert TV, Innovia Consulting, ISM New Jersey, and The SaaS CFO converge on one rule: enterprise software leverage exists before signature, and vendor audits are commercial weapons aimed at new deals. The street mechanics are numeric. Microsoft audits penalize non-compliance of 5% or more with licenses at 125% of your discounted price list plus $27k to $40k in audit fees, under 30-day respond and settle deadlines. Contract defenses include a hard 3% escalator cap, 3-5% multi-year price locks, 50% ROI realization haircuts, and costed exit pilots. Resellers face SPLA prices rising about 10% a year, with inbound cost cuts lifting margin from roughly 5% to 35%. The split: Innovia calls Microsoft “very fair” in compliance dealings, while SAMexpert insists audit mistakes “are always in favor of microsoft” and settlements feed upsells.",
+      "executive_summary": "Practitioners from Virtualization Options, SAMexpert TV, Innovia Consulting, ISM New Jersey, and The SaaS CFO converge on one rule: enterprise software leverage exists before signature, and vendor audits are commercial weapons aimed at new deals. The street mechanics are numeric. Microsoft audits penalize non-compliance of 5% or more with licenses at 125% of your discounted price list plus $27k to $40k in audit fees, under 30-day respond and settle deadlines. Contract defenses include a hard 3% escalator cap, 3-5% multi-year price locks, 50% ROI realization haircuts, and costed exit pilots. Resellers face SPLA prices rising about 10% a year, with inbound cost cuts lifting margin from roughly 5% to 35%. The split: Innovia calls Microsoft “very fair” in compliance dealings, while SAMexpert insists audit mistakes “are always in favor of microsoft” and settlements feed upsells. [Virtualization Options LLC Free Learning Portal — fTqBORy9ePo @ 00:03:00]",
       "key_metrics": [
         {
           "label": "Microsoft audit penalty license price",
@@ -7619,7 +7628,7 @@
           "value": "125% of your discounted price list once non-compliance hits 5% or more",
           "confidence": "attributed_practitioner_claim",
           "context": "Penalty for buying shortfall licenses after an audit finds 5%+ non-compliance; formerly 125% of the public list price, and paired with reimbursement of audit fees.",
-          "source": "SAMexpert TV – Microsoft Licensing and Cloud ([7shzxv1SUFc @ 00:10:22])"
+          "source": "SAMexpert TV – [Microsoft Licensing and Cloud — 7shzxv1SUFc @ 00:10:22]"
         },
         {
           "label": "Audit fee reimbursement exposure",
@@ -7627,7 +7636,7 @@
           "value": "$27-28k up to about $40k",
           "confidence": "attributed_practitioner_claim",
           "context": "Daryl cites formal documents showing the auditor fee range a non-compliant customer must reimburse; the rumored figure is about $40k.",
-          "source": "SAMexpert TV – Microsoft Licensing and Cloud ([7shzxv1SUFc @ 00:18:31])"
+          "source": "SAMexpert TV – [Microsoft Licensing and Cloud — 7shzxv1SUFc @ 00:18:31]"
         },
         {
           "label": "Uncapped escalator compounding over three years",
@@ -7635,7 +7644,7 @@
           "value": "15-25% over a three-year term",
           "confidence": "attributed_practitioner_claim",
           "context": "Cumulative price drift when annual increases are left uncapped; the prescribed counter is a 3-5% annual cap.",
-          "source": "Virtualization Options LLC Free Learning Portal ([xP4R2F8hbBw @ 00:06:54])"
+          "source": "[Virtualization Options LLC Free Learning Portal — xP4R2F8hbBw @ 00:06:54]"
         },
         {
           "label": "SPLA margin after inbound cost cuts",
@@ -7643,7 +7652,7 @@
           "value": "Roughly 5% to 35% after a 30% inbound cost reduction",
           "confidence": "attributed_practitioner_claim",
           "context": "Goliff reports hosting providers cutting inbound SPLA costs by 30%, moving margin from about 5% to 35%, while 13% of surveyed providers break even or earn about 5%.",
-          "source": "SAMexpert TV – Microsoft Licensing and Cloud ([S-D4c7b8-94 @ 00:10:53])"
+          "source": "SAMexpert TV – [Microsoft Licensing and Cloud — S-D4c7b8-94 @ 00:10:53]"
         }
       ],
       "sections": [
@@ -8248,11 +8257,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "0c1966255966b03d"
+      "revision": "c450dbbb4f5fba47"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74514,
+  "total_word_count": 74635,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol019_enterprise_software_reselling_corpus.json.",
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:32Z"
 }

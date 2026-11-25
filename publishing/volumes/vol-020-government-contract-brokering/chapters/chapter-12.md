@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners agree that winning an award does not put cash in the bank. A contractor typically works about 30 days, invoices, and then waits roughly another 30, so someone has to cover that gap before the first dollar arrives. They teach four ways to fund it. Invoice factoring costs 3% to 5%, and one named factor charges 2.5%. Purchase-order terms and PO financing are the second. Credit cards cover small product buys. Success-fee mobilization lenders fund against a signed contract or Notice to Proceed. Getting paid on DoD and DLA work runs through WAWF inside PIEE. The wrong document type or a mismatched DoDAAC stalls payment and forfeits prompt-payment interest. A missing final-shipment Z draws DLA corrective action. The operators differ on which tool fits which job. Debra Smith matches factoring to services and credit cards to products. Business Cash Now warns that low-bid margins of 5% to 7% leave nothing to pay for any financing.
+The practitioners agree that winning an award does not put cash in the bank. A contractor typically works about 30 days, invoices, and then waits roughly another 30, so someone has to cover that gap before the first dollar arrives. They teach four ways to fund it. Invoice factoring costs 3% to 5%, and one named factor charges 2.5%. Purchase-order terms and PO financing are the second. Credit cards cover small product buys. Success-fee mobilization lenders fund against a signed contract or Notice to Proceed. Getting paid on DoD and DLA work runs through WAWF inside PIEE. The wrong document type or a mismatched DoDAAC stalls payment and forfeits prompt-payment interest. A missing final-shipment Z draws DLA corrective action. The operators differ on which tool fits which job. Debra Smith matches factoring to services and credit cards to products. Business Cash Now warns that low-bid margins of 5% to 7% leave nothing to pay for any financing. [Debra Smith — NusotbSsCa4 @ 00:15:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Fair Factoring Fee Range | 3% to 5% of the invoice; over 5% flagged as a bad factor; RTS Financial cited at 2.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Debra Smith ([NusotbSsCa4 @ 00:02:56]) |
-| Prompt Payment Window and Late Interest | Payment due within 30 days of a proper invoice; late interest quoted at 4.6% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Acquisition Pro Tips ([WXCymE9NjBg @ 00:07:17]) |
-| Progress and Performance-Based Payment Rates | Progress payments 80% for large and 95% for small businesses; performance-based up to 90% of contract value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Acquisition Pro Tips ([WXCymE9NjBg @ 00:05:32]) |
-| Low-Bid Gross Margin Trap | 5% to 7% gross margin on low bids versus 20% to 40% needed on rebids | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Business Cash Now ([4V1zq5q3VuQ @ 00:00:53]) |
+| Fair Factoring Fee Range | 3% to 5% of the invoice; over 5% flagged as a bad factor; RTS Financial cited at 2.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Debra Smith — NusotbSsCa4 @ 00:02:56] |
+| Prompt Payment Window and Late Interest | Payment due within 30 days of a proper invoice; late interest quoted at 4.6% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acquisition Pro Tips — WXCymE9NjBg @ 00:07:17] |
+| Progress and Performance-Based Payment Rates | Progress payments 80% for large and 95% for small businesses; performance-based up to 90% of contract value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acquisition Pro Tips — WXCymE9NjBg @ 00:05:32] |
+| Low-Bid Gross Margin Trap | 5% to 7% gross margin on low bids versus 20% to 40% needed on rebids | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Business Cash Now — 4V1zq5q3VuQ @ 00:00:53] |
 
 ## Section 1: The Practitioner Consensus
 

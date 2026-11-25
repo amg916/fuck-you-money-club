@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints.
+Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints. [The General Agency — FPcS3pupwwA @ 00:06:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Year-One Plan Spend Reduction (300-Employee Agricultural Group) | 41.4% ($819 to $480 per covered employee per month; $1.6M saved) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dysrupt Healthcare Podcast ([mPaz9R2yMrs @ 00:45:10]) |
-| Physician Acceptance After Proactive Outreach | 95% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dysrupt Healthcare Podcast ([mPaz9R2yMrs @ 00:12:17]) |
-| Montana State Plan Hospital Reimbursement Reset | 191-611% of Medicare cut to 200-220%; $15M hospital + $5M Rx = $20M saved | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([gpm3vtKEf5U @ 00:01:05]) |
-| ClaimDOC Facility Payment Formula | Greater of Medicare + 25% or hospital self-reported cost + 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dysrupt Healthcare Podcast ([mPaz9R2yMrs @ 00:24:54]) |
+| Year-One Plan Spend Reduction (300-Employee Agricultural Group) | 41.4% ($819 to $480 per covered employee per month; $1.6M saved) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:45:10] |
+| Physician Acceptance After Proactive Outreach | 95% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:12:17] |
+| Montana State Plan Hospital Reimbursement Reset | 191-611% of Medicare cut to 200-220%; $15M hospital + $5M Rx = $20M saved | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — gpm3vtKEf5U @ 00:01:05] |
+| ClaimDOC Facility Payment Formula | Greater of Medicare + 25% or hospital self-reported cost + 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:24:54] |
 
 ## Section 1: The Practitioner Consensus
 

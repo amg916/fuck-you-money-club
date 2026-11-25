@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Ringba, Landerlab, SignalWire, WildJar, GetVoIP and independent operators agree on one rule: the IVR is a qualification gate that sorts callers on the attribute that decides payout before any buyer phone rings. Ringba's debt example forwards only callers with more than $10,000 in unsecured credit card debt. Carlos Corona's ACA flow routes uninsured callers into RTB and re-asks anyone who claims coverage, because many callers press the wrong key the first time. Corona does not monetize non-qualified Medicare and Medicaid callers as calls. He converts them into an IVR SMS opt-in, and the opt-in webhook carries the call UUID, the E.164 number, the campaign and the state. Landerlab pushes quiz answers such as carrier into Ringba URL parameters so router filters can use them. Practitioners disagree on two points. The first is whether to route mismatched callers to adjacent buyers, which Corona says breeds complaints. The second is whether to use audible menus or silent background IVR functions.
+Practitioners from Ringba, Landerlab, SignalWire, WildJar, GetVoIP and independent operators agree on one rule: the IVR is a qualification gate that sorts callers on the attribute that decides payout before any buyer phone rings. Ringba's debt example forwards only callers with more than $10,000 in unsecured credit card debt. Carlos Corona's ACA flow routes uninsured callers into RTB and re-asks anyone who claims coverage, because many callers press the wrong key the first time. Corona does not monetize non-qualified Medicare and Medicaid callers as calls. He converts them into an IVR SMS opt-in, and the opt-in webhook carries the call UUID, the E.164 number, the campaign and the state. Landerlab pushes quiz answers such as carrier into Ringba URL parameters so router filters can use them. Practitioners disagree on two points. The first is whether to route mismatched callers to adjacent buyers, which Corona says breeds complaints. The second is whether to use audible menus or silent background IVR functions. [Ringba — 4dnXkZ7u6zw @ 00:00:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Debt Campaign IVR Qualification Threshold | More than $10,000 in unsecured credit card debt (press 1 = qualified, press 2 = not qualified) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([4dnXkZ7u6zw @ 00:00:51]) |
-| Inbound Call Webhook Timeout and Retries | 10-second timeout, retried up to 3 times, then falls back to the default agent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Henryk Brzozowski ([p7WavoW_6to @ 00:04:24]) |
-| Gather Failure Disconnect Rule | Disconnect after 2 failed attempts (timeout or unknown input) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SignalWire ([VByuomL6T0s @ 00:05:14]) |
-| Maximum Options Per IVR Menu | Limit each menu to 5 options, most common items listed first | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GetVoIP - Simplify your search ([7vsOEhARsdU @ 00:02:23]) |
+| Debt Campaign IVR Qualification Threshold | More than $10,000 in unsecured credit card debt (press 1 = qualified, press 2 = not qualified) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — 4dnXkZ7u6zw @ 00:00:51] |
+| Inbound Call Webhook Timeout and Retries | 10-second timeout, retried up to 3 times, then falls back to the default agent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Henryk Brzozowski — p7WavoW_6to @ 00:04:24] |
+| Gather Failure Disconnect Rule | Disconnect after 2 failed attempts (timeout or unknown input) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SignalWire — VByuomL6T0s @ 00:05:14] |
+| Maximum Options Per IVR Menu | Limit each menu to 5 options, most common items listed first | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GetVoIP - Simplify your search — 7vsOEhARsdU @ 00:02:23] |
 
 ## The Practitioner Consensus: Qualify Before the Buyer Ever Rings
 

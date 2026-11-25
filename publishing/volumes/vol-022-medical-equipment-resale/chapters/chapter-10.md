@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one point: a medical laser is a regulated radiation device, and leasing, renting, or borrowing it never shifts the safety burden off the facility. Vanji Dennis and Patty Owens insist every site needs a trained MLSO, a CMS-grade inventory with wavelength, class, and service history, and BAAs for rental operators. On the floor, 755/1064 platforms dominate: Marianne Urban runs full legs in about 45 minutes at a 24 mm spot and 2 Hz, while The Derma Glow logs 40-on-30 DCD settings and a 30-second calibration. Queensland adds 5 to 8 weeks for a user license and 2 to 3 months for a possession license. Splits emerge over cryogen versus cold-air cooling, alexandrite versus YAG versus IPL by skin tone, and one-hour online certificates versus board-approved two-day courses.
+Practitioners converge on one point: a medical laser is a regulated radiation device, and leasing, renting, or borrowing it never shifts the safety burden off the facility. Vanji Dennis and Patty Owens insist every site needs a trained MLSO, a CMS-grade inventory with wavelength, class, and service history, and BAAs for rental operators. On the floor, 755/1064 platforms dominate: Marianne Urban runs full legs in about 45 minutes at a 24 mm spot and 2 Hz, while The Derma Glow logs 40-on-30 DCD settings and a 30-second calibration. Queensland adds 5 to 8 weeks for a user license and 2 to 3 months for a possession license. Splits emerge over cryogen versus cold-air cooling, alexandrite versus YAG versus IPL by skin tone, and one-hour online certificates versus board-approved two-day courses. [K-Laser Australia — Hsmu9JQR5UM @ 00:04:36]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Queensland Possession License Lead Time | About 2 to 3 months, plus 1 to 2 weeks for approval to acquire | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | K-Laser Australia ([Hsmu9JQR5UM @ 00:04:36]) |
-| GentleMax Pro Full-Leg Throughput | 24 mm spot at 2 Hz; full legs in about 45 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Laser Coach ([2a1E_LFIa6I @ 00:00:32]) |
-| NCLC Exam and Renewal Thresholds | Passing score 70; 30-day retest gap; 3-year active period; 24+ CE hours to renew | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Laser Training ([KPlnFyWRwTQ @ 00:07:28]) |
-| DermaV Green-Light Treatment Price | 250 to 800 dollars depending on what is treated | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CBS Philadelphia ([NP8OXlNO1lE @ 00:01:20]) |
+| Queensland Possession License Lead Time | About 2 to 3 months, plus 1 to 2 weeks for approval to acquire | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [K-Laser Australia — Hsmu9JQR5UM @ 00:04:36] |
+| GentleMax Pro Full-Leg Throughput | 24 mm spot at 2 Hz; full legs in about 45 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Laser Coach — 2a1E_LFIa6I @ 00:00:32] |
+| NCLC Exam and Renewal Thresholds | Passing score 70; 30-day retest gap; 3-year active period; 24+ CE hours to renew | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Laser Training — KPlnFyWRwTQ @ 00:07:28] |
+| DermaV Green-Light Treatment Price | 250 to 800 dollars depending on what is treated | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CBS Philadelphia — NP8OXlNO1lE @ 00:01:20] |
 
 ## Section 1: The Practitioner Consensus
 

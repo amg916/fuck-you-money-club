@@ -7,7 +7,7 @@
       "subtitle": "Find existing demand, understand the work, identify distribution, and make a delivery promise you can honor.",
       "caption": "Rob Walling, Greg Isenberg, Fomin Unscripted, and founders featured on Starter Story describe complementary problem-selection checks.",
       "assumptions_note": "These checks combine Rob Walling's outside validation, Greg Isenberg's task mapping, Fomin Unscripted's distribution-first approach, and Starter Story cases; they are not one founder's reported sequence.",
-      "note": "Gil's Starter Story account reports $20,000 from 50 lifetime licenses before building Subscribr, with delivery promised in 60 days and refund access for two weeks after delivery.",
+      "note": "Gil's Starter Story account reports $20,000 from 50 lifetime licenses before building Subscribr, with delivery promised in 60 days and refund access for two weeks after delivery. [Starter Story — 7KqlwjBM_tM @ 00:05:34]",
       "chart_type": "process_flow",
       "stages": [
         {
@@ -49,7 +49,7 @@
       "subtitle": "Separate reported package amounts from eligibility, coverage periods, and the recurring bill.",
       "caption": "XRaise describes Google startup coverage and AWS Activate packages with different qualification routes.",
       "assumptions_note": "The XRaise amounts are independent package references arranged by size, not successive funnel populations. No applicant conversion rates or guaranteed awards are reported.",
-      "note": "XRaise recommends checking the AWS credit expiration date and setting a budget alert. Trapture Explains emphasizes that credits are temporary while the monthly bill remains.",
+      "note": "XRaise recommends checking the AWS credit expiration date and setting a budget alert. Trapture Explains emphasizes that credits are temporary while the monthly bill remains. [Trapture Explains — VmuCPx8GGTU @ 00:00:42]",
       "chart_type": "funnel",
       "stages": [
         {
@@ -96,7 +96,7 @@
       "subtitle": "Keep customer plan prices separate from infrastructure expense and model-spend crossover estimates.",
       "caption": "Mikey No Code demonstrates invoice-converter prices, The Bridge Dev demonstrates a subscription with overages, and Bryan Software presents gateway community math.",
       "assumptions_note": "All six bars are independent monthly dollar references from Mikey No Code, The Bridge Dev, or Bryan Software. They are standalone totals, not deductions or a reconciled profit bridge.",
-      "note": "Bryan Software explicitly distinguishes the approximate gateway crossover from an audited figure. Mikey No Code tests checkout, free-limit enforcement, and the paid-plan update after publishing.",
+      "note": "Bryan Software explicitly distinguishes the approximate gateway crossover from an audited figure. Mikey No Code tests checkout, free-limit enforcement, and the paid-plan update after publishing. [Bryan Software — SDB5hKMHUA8 @ 00:00:53]",
       "chart_type": "waterfall",
       "bars": [
         {
@@ -144,7 +144,7 @@
       "subtitle": "Founder objectives, contract values, savings, prompt chains, and evaluation depth describe different parts of vertical AI.",
       "caption": "Rob Walling, Bessemer Venture Partners, Jamie Cuffe on Sequoia Capital, and Y Combinator supply these distinct reference points.",
       "assumptions_note": "Units differ and bar lengths must not be read as a common ranking. For ranges reported by Rob Walling, Jamie Cuffe, and Jake Heller, typical repeats the lower endpoint solely as a plot marker; no central estimate is asserted.",
-      "note": "Rob Walling's ARR range is an objective, not an outcome guarantee. Bessemer's ACV comparison and Jamie Cuffe's customer savings have different denominators. Y Combinator's evaluation example concerns a specific marketplace setting.",
+      "note": "Rob Walling's ARR range is an objective, not an outcome guarantee. Bessemer's ACV comparison and Jamie Cuffe's customer savings have different denominators. Y Combinator's evaluation example concerns a specific marketplace setting. [Rob Walling — FlJaIqI0N10 @ 00:06:19]",
       "chart_type": "horizontal_bars",
       "unit": "Separate source units shown in each display; not comparable",
       "bars": [
@@ -192,7 +192,7 @@
       "subtitle": "Preserve reusable input, expire changing answers, evaluate routing, and inspect the actual operating result.",
       "caption": "IBM Technology, Mastra, Learn with Vichu, AmanAI Lab, Hunter Sneed, and Morning Maker Show with Sandra and Dan describe the checks behind cost optimization.",
       "assumptions_note": "Mastra's 90% cached-input discount is not a whole-bill reduction. Hunter Sneed's roughly 50% saving belongs to an eight-task demonstration, not every routed workload.",
-      "note": "Hunter Sneed includes routing costs and observes variable tier selection on borderline requests. Sandra on Morning Maker Show reports a launch-morning functionality failure that could otherwise be mistaken for weak demand.",
+      "note": "Hunter Sneed includes routing costs and observes variable tier selection on borderline requests. Sandra on Morning Maker Show reports a launch-morning functionality failure that could otherwise be mistaken for weak demand. [Efficient NLP — Q_U4pRggC5I @ 00:03:02]",
       "chart_type": "decision_tree",
       "nodes": [
         {
@@ -228,7 +228,7 @@
       "subtitle": "Connect customer language, comparison content, indexing, and attribution to qualified demand.",
       "caption": "Federico Jorge on UserActive, Rob Hoffman, Micael Coutinho, and Paul Ogonowski describe complementary discovery functions.",
       "assumptions_note": "These are operating responsibilities, not a reported staffing chart. Federico Jorge, Rob Hoffman, Micael Coutinho, and Paul Ogonowski do not establish a shared team size or hiring plan.",
-      "note": "Rob Hoffman reports roughly 10 qualified weekly demos from comparison pages. Paul Ogonowski contrasts 2% of visits attributed to AI in analytics with 23% of new signups reporting AI discovery; the populations differ.",
+      "note": "Rob Hoffman reports roughly 10 qualified weekly demos from comparison pages. Paul Ogonowski contrasts 2% of visits attributed to AI in analytics with 23% of new signups reporting AI discovery; the populations differ. [Paul Ogonowski — smAcRrXdcgw @ 00:01:38]",
       "chart_type": "org_architecture",
       "center": {
         "role": "Buyer discovery and qualified pipeline",
@@ -265,7 +265,7 @@
       "subtitle": "Audience response does not establish authorization safety, and a concurrency exercise does not establish market demand.",
       "caption": "Jack Smith reports Product Hunt launch observations; Alex Rusin reports a configuration-specific Prisma concurrency test.",
       "assumptions_note": "Each low and high repeats the same reported observation, not an estimated range. Jack Smith's upvotes, video audience, and hours cannot be added to Alex Rusin's request count or interpreted as shares of a common total.",
-      "note": "Alex Rusin limits the no-contamination result to the tested configuration and failure mode. Past The Diagram recommends testing isolation through the actual application role rather than relying on a privileged owner's apparent success.",
+      "note": "Alex Rusin limits the no-contamination result to the tested configuration and failure mode. Past The Diagram recommends testing isolation through the actual application role rather than relying on a privileged owner's apparent success. [Past The Diagram — h1KAW_izGl8 @ 00:03:52]",
       "chart_type": "stacked_comparison",
       "total_range": "No additive total; separate observations in upvotes, video views, hours, and concurrent requests",
       "buckets": [
@@ -302,7 +302,7 @@
       "subtitle": "Diagnose churn, validate first value, configure payment recovery, and inspect cohort economics.",
       "caption": "RonBuilds, Hormozi on Business Beast Mode, Freemius, Dodo Payments, Recurly, Gravy, and Ask a VC supply the operating checks.",
       "assumptions_note": "Week headings are planning slots, not a shared implementation schedule reported by these practitioners. Recurly's recovery windows and Gravy's 30-day claim remain separate observations, not weekly performance promises.",
-      "note": "Recurly reports median recovery of 47% for 1–7-day windows and 57.7% for 15–21-day windows. Gravy reports average recovery of 51% within 30 days. Neither establishes a universal recovery target or a like-for-like vendor comparison.",
+      "note": "Recurly reports median recovery of 47% for 1–7-day windows and 57.7% for 15–21-day windows. Gravy reports average recovery of 51% within 30 days. Neither establishes a universal recovery target or a like-for-like vendor comparison. [Gravy — 7MuS7PqfUyo @ 00:01:20]",
       "chart_type": "timeline_roadmap",
       "weeks": [
         {

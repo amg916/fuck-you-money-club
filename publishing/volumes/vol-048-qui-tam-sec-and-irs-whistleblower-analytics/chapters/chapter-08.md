@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Customs-fraud qui tam practitioners agree the False Claims Act squarely reaches tariff evasion, and that the attack surface is CBP Form 7501: origin, HTS code, description, and declared value. Tycko & Zavareei's Jon Tycko maps the schemes: undervaluation via dual invoicing, misclassification, transshipment, sham substantial transformation, omitted assists, and de minimis structuring. These run against Section 301 tariffs of 25% and AD/CVD orders reaching hundreds of percent, with only 1-2% of containers inspected. The street math: $2M evaded across 25 shipments becomes roughly $6.5M in liability, relators collect 15-30% (about 17-18% typical), seals average 18 months, and wins take 2.5-3 years. Beyond customs, PPP affiliate concealment, grant charging, and state FCAs paying up to 50% widen the field. Disagreement runs on scienter, intervention odds, and whether state policy enforcement belongs under the FCA.
+Customs-fraud qui tam practitioners agree the False Claims Act squarely reaches tariff evasion, and that the attack surface is CBP Form 7501: origin, HTS code, description, and declared value. Tycko & Zavareei's Jon Tycko maps the schemes: undervaluation via dual invoicing, misclassification, transshipment, sham substantial transformation, omitted assists, and de minimis structuring. These run against Section 301 tariffs of 25% and AD/CVD orders reaching hundreds of percent, with only 1-2% of containers inspected. The street math: $2M evaded across 25 shipments becomes roughly $6.5M in liability, relators collect 15-30% (about 17-18% typical), seals average 18 months, and wins take 2.5-3 years. Beyond customs, PPP affiliate concealment, grant charging, and state FCAs paying up to 50% widen the field. Disagreement runs on scienter, intervention odds, and whether state policy enforcement belongs under the FCA. [Tycko & Zavareei LLP — A2nRu5da_9k @ 00:12:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Customs Evasion Liability Multiplier | $2M evaded across 25 shipments -> about $6.5M liability | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tycko & Zavareei LLP ([A2nRu5da_9k @ 00:25:04]) |
-| Container Inspection Rate | About 1% to 2% of containers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fraud in America ([MTKHmo8s-kc @ 00:21:23]) |
-| Typical Customs Relator Award | About 17% (15-25% range; above 20% hard to get) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stephen Teller - Teller Law ([QNzd1e6e8UE @ 00:12:30]) |
-| California Non-Intervened Relator Share | Up to 50% (vs. 25-30% federally) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Husch Blackwell ([_n3NJXxKz_8 @ 00:03:13]) |
+| Customs Evasion Liability Multiplier | $2M evaded across 25 shipments -> about $6.5M liability | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tycko & Zavareei LLP — A2nRu5da_9k @ 00:25:04] |
+| Container Inspection Rate | About 1% to 2% of containers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fraud in America — MTKHmo8s-kc @ 00:21:23] |
+| Typical Customs Relator Award | About 17% (15-25% range; above 20% hard to get) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stephen Teller - Teller Law — QNzd1e6e8UE @ 00:12:30] |
+| California Non-Intervened Relator Share | Up to 50% (vs. 25-30% federally) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Husch Blackwell — _n3NJXxKz_8 @ 00:03:13] |
 
 ## The Practitioner Consensus
 

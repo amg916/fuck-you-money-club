@@ -26,13 +26,13 @@
     "low": 77,
     "high": 83
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Wanda Rochelle, Probate Resource — Ghymi1mvrRQ @ 00:01:06].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 23/25. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping.",
-    "profit_margin_potential": "Profit Margin Potential: 20/25. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping.",
-    "team_efficiency": "Team Efficiency: 16/20. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping.",
-    "startup_accessibility": "Startup Accessibility: 10/15. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping.",
-    "automation_potential": "Automation Potential: 11/15. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping."
+    "revenue_potential": "Revenue Potential: 23/25. Retained fee band $120,000–$900,000 USD/yr (gross $120,000–$900,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 20/25. Net margin band 20–35% (20–35% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 16/20. Pod headcount 5 (2 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 10/15. Startup capital $15,000–$100,000 USD with 4–18 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 67%."
   },
   "economics": {
     "gross_revenue_range": "$120,000–$900,000 USD annually",

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Parking operators agree on the core loop: point a domain's nameservers or DNS records at a parking service, let it serve a keyword-matched ad lander, and collect a revenue share on every click while the name sits for sale. David Utke treats it as a portfolio game where 100 names at $5 a month yield $500 a month, while Michael Gilmour of ParkLogic routes each visit through a 100-millisecond auction because the best single provider wins only 25% of traffic. Payout floors run $20 at Sedo and $25 at Domain Notebook, and ParkLogic gates entry at $250 a month in existing revenue. The fault lines are sharp: Semantic Mastery's Bradley has never earned a penny from parking, Braden Pollock says parking revenue is going into the toilet, and USENIX researchers classified about 45% of parking traffic as click fraud.
+Parking operators agree on the core loop: point a domain's nameservers or DNS records at a parking service, let it serve a keyword-matched ad lander, and collect a revenue share on every click while the name sits for sale. David Utke treats it as a portfolio game where 100 names at $5 a month yield $500 a month, while Michael Gilmour of ParkLogic routes each visit through a 100-millisecond auction because the best single provider wins only 25% of traffic. Payout floors run $20 at Sedo and $25 at Domain Notebook, and ParkLogic gates entry at $250 a month in existing revenue. The fault lines are sharp: Semantic Mastery's Bradley has never earned a penny from parking, Braden Pollock says parking revenue is going into the toilet, and USENIX researchers classified about 45% of parking traffic as click fraud. [David Utke — ck1VMki_11Q @ 00:02:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Per-Domain Parking Revenue Target | $5+/month per domain; 100 domains x $5 = $500/month passive | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | David Utke ([ck1VMki_11Q @ 00:02:24]) |
-| Best Single Provider Traffic Win Rate | 25% of traffic (underperforms 75% of the time) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HostMaria ([SE1nkvW6rGw @ 00:12:59]) |
-| ParkLogic Entry Threshold | $250/month existing revenue; about 98% of applicants rejected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HostMaria ([SE1nkvW6rGw @ 00:34:40]) |
-| Click Fraud Share of Parking Traffic | About 45% of classified traffic | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | USENIX ([XyzbG8sP8iA @ 00:14:29]) |
+| Per-Domain Parking Revenue Target | $5+/month per domain; 100 domains x $5 = $500/month passive | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Utke — ck1VMki_11Q @ 00:02:24] |
+| Best Single Provider Traffic Win Rate | 25% of traffic (underperforms 75% of the time) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HostMaria — SE1nkvW6rGw @ 00:12:59] |
+| ParkLogic Entry Threshold | $250/month existing revenue; about 98% of applicants rejected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HostMaria — SE1nkvW6rGw @ 00:34:40] |
+| Click Fraud Share of Parking Traffic | About 45% of classified traffic | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [USENIX — XyzbG8sP8iA @ 00:14:29] |
 
 ## Section 1: The Practitioner Consensus
 

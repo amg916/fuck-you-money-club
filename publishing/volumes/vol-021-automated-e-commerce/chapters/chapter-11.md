@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators from Grow My Ads, Ecom Chris, KeyCommerce, Max Crakanthorp and Abdul Rauf Ali converge on one rule: in Shopping and Performance Max, the feed is the targeting, and price is the lever that rules all. They front-load titles with the converting search term, use most of the 150 characters, pick the deepest product category, keep price, sale price and availability identical to the site, and never change product IDs. Street numbers include a 10x click-and-impression jump from a Home Reserve sofa retitle, a 2-3x CTR lift from lifestyle imagery, 20-30% more sales from one winter-jacket retitle, and CPCs 2-3x higher on poorly optimized feeds. Custom labels built through attribute rules, Google Sheets or supplemental feeds segment by margin, price bucket and season. Practitioners split on brand-first versus keyword-first titles, description effort, Google's generative image tools and whether GTINs are essential.
+Operators from Grow My Ads, Ecom Chris, KeyCommerce, Max Crakanthorp and Abdul Rauf Ali converge on one rule: in Shopping and Performance Max, the feed is the targeting, and price is the lever that rules all. They front-load titles with the converting search term, use most of the 150 characters, pick the deepest product category, keep price, sale price and availability identical to the site, and never change product IDs. Street numbers include a 10x click-and-impression jump from a Home Reserve sofa retitle, a 2-3x CTR lift from lifestyle imagery, 20-30% more sales from one winter-jacket retitle, and CPCs 2-3x higher on poorly optimized feeds. Custom labels built through attribute rules, Google Sheets or supplemental feeds segment by margin, price bucket and season. Practitioners split on brand-first versus keyword-first titles, description effort, Google's generative image tools and whether GTINs are essential. [Grow My Ads — hY8ZBC3A4uQ @ 00:10:45]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Home Reserve Title Rewrite Lift | 10x jump in clicks and impressions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Grow My Ads ([hY8ZBC3A4uQ @ 00:10:45]) |
-| Lifestyle Image CTR Lift | 2-3x CTR lift | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Grow My Ads ([hY8ZBC3A4uQ @ 00:13:00]) |
-| Converting Search Term Retitle | 20-30% more sales in about a week at the same ROAS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ecom Chris ([d9kULGtUBD4 @ 00:12:01]) |
-| Poorly Optimized Feed CPC Penalty | CPC 2-3x higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ecom Chris ([XQTEnn-3t0E @ 00:23:16]) |
+| Home Reserve Title Rewrite Lift | 10x jump in clicks and impressions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Grow My Ads — hY8ZBC3A4uQ @ 00:10:45] |
+| Lifestyle Image CTR Lift | 2-3x CTR lift | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Grow My Ads — hY8ZBC3A4uQ @ 00:13:00] |
+| Converting Search Term Retitle | 20-30% more sales in about a week at the same ROAS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ecom Chris — d9kULGtUBD4 @ 00:12:01] |
+| Poorly Optimized Feed CPC Penalty | CPC 2-3x higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ecom Chris — XQTEnn-3t0E @ 00:23:16] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Tech transfer operators from MIT, Columbia, Ohio State, Salk, NYU, UW and FedTech agree the business is a lottery of home runs. Nelsen says only a dozen US offices make money at any time. Columbia's Herschwitz reports that 84% of universities lose money on a gross basis. Salk's director says two or three inventions drive 80-90% of revenue. The mechanics are tight. A provisional goes in before publication at $1,200-$1,500 and non-provisionals cost $15-30K. Income takes a 15% admin fee, then inventors split one-third. Startups get an option, then a license, with equity taken as deferred compensation. Royalties are back-loaded, and missing a diligence milestone triggers termination. Disagreements center on patent-first filing versus getting industry feedback before filing, and on exclusive versus non-exclusive grants: three of Columbia's four biggest earners were non-exclusive. Practitioners also split on whether foundation money is a red flag and whether a royalty ever goes up after signing.
+Tech transfer operators from MIT, Columbia, Ohio State, Salk, NYU, UW and FedTech agree the business is a lottery of home runs. Nelsen says only a dozen US offices make money at any time. Columbia's Herschwitz reports that 84% of universities lose money on a gross basis. Salk's director says two or three inventions drive 80-90% of revenue. The mechanics are tight. A provisional goes in before publication at $1,200-$1,500 and non-provisionals cost $15-30K. Income takes a 15% admin fee, then inventors split one-third. Startups get an option, then a license, with equity taken as deferred compensation. Royalties are back-loaded, and missing a diligence milestone triggers termination. Disagreements center on patent-first filing versus getting industry feedback before filing, and on exclusive versus non-exclusive grants: three of Columbia's four biggest earners were non-exclusive. Practitioners also split on whether foundation money is a red flag and whether a royalty ever goes up after signing. [American Physiological Society — jxdKIK4n-Dk @ 00:08:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Licensing Revenue per Research Dollar | 4 cents earned per $1 of research funding | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Technology Licensing Office (TLO) ([BtnDins-U4g @ 00:26:21]) |
-| Universities Losing Money on Tech Transfer | 84% lose money on a gross basis | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Columbia TechVentures ([ZzczaFujs3A @ 00:13:48]) |
-| MIT Inventor Royalty Share | 1/3 to inventors after a 15% admin fee and patent-cost recovery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Technology Licensing Office (TLO) ([2ADE7tP4bYM @ 00:10:33]) |
-| Invention Success Rate | 0.1% of disclosed inventions reach $1M cumulative (Stanford 0.8%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OSU Center for Clinical and Translational Science ([HKAvhkDKxNQ @ 00:27:16]) |
+| Licensing Revenue per Research Dollar | 4 cents earned per $1 of research funding | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Technology Licensing Office (TLO) ([Practitioner — BtnDins-U4g @ 00:26:21]) |
+| Universities Losing Money on Tech Transfer | 84% lose money on a gross basis | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Columbia TechVentures — ZzczaFujs3A @ 00:13:48] |
+| MIT Inventor Royalty Share | 1/3 to inventors after a 15% admin fee and patent-cost recovery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Technology Licensing Office (TLO) ([Practitioner — 2ADE7tP4bYM @ 00:10:33]) |
+| Invention Success Rate | 0.1% of disclosed inventions reach $1M cumulative (Stanford 0.8%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OSU Center for Clinical and Translational Science — HKAvhkDKxNQ @ 00:27:16] |
 
 ## The Practitioner Consensus
 

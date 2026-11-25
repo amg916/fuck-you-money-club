@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Every practitioner here lands on the same verdict: once a tenant, guest, or room renter moves in, the homeowner's policy is a dead letter, and the carrier's first claim question is who was living there. The fix is a dwelling fire policy, pushed to DP3 with replacement cost, loss of rent, vandalism, and water coverage, stacked with $500,000 to $1 million of liability and an umbrella. Hannigan prices the switch at about $1,200 a year against an $895 Michigan home policy; Steadily and BiggerPockets peg the landlord premium around 25 percent higher. Scaled operators move to scheduled or monthly reporting policies, with American Modern bundling up to 30 homes on one bill. Splits show up on self-insuring a dozen doors, skipping deposits on Airbnb but charging them on Vrbo, and surety versus true-insurance deposit replacements.
+Every practitioner here lands on the same verdict: once a tenant, guest, or room renter moves in, the homeowner's policy is a dead letter, and the carrier's first claim question is who was living there. The fix is a dwelling fire policy, pushed to DP3 with replacement cost, loss of rent, vandalism, and water coverage, stacked with $500,000 to $1 million of liability and an umbrella. Hannigan prices the switch at about $1,200 a year against an $895 Michigan home policy; Steadily and BiggerPockets peg the landlord premium around 25 percent higher. Scaled operators move to scheduled or monthly reporting policies, with American Modern bundling up to 30 homes on one bill. Splits show up on self-insuring a dozen doors, skipping deposits on Airbnb but charging them on Vrbo, and surety versus true-insurance deposit replacements. [The CoLiving Insider — RyLyOzBiWEs @ 00:02:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Landlord Policy Annual Premium (Michigan) | $1,200 per year ($100 per month) versus $895 for a typical Michigan home policy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hannigan Insurance Agency ([aGvo7Dq3gTM @ 00:02:29]) |
-| Landlord vs Homeowner Premium Uplift | About 25 percent more for the same property | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steadily ([8qVhmrP1DZM @ 00:01:22]) |
-| Rescinded Room-Rental Claim (Lopez v. Allstate) | About $371,000 loss; policy rescinded back to inception | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The CoLiving Insider ([RyLyOzBiWEs @ 00:02:42]) |
-| Homes Bundled on One Rental Policy | Up to 30 homes, one bill, one renewal date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AmericanModernIns ([fR49bewBEuo @ 00:00:44]) |
+| Landlord Policy Annual Premium (Michigan) | $1,200 per year ($100 per month) versus $895 for a typical Michigan home policy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hannigan Insurance Agency — aGvo7Dq3gTM @ 00:02:29] |
+| Landlord vs Homeowner Premium Uplift | About 25 percent more for the same property | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Steadily — 8qVhmrP1DZM @ 00:01:22] |
+| Rescinded Room-Rental Claim (Lopez v. Allstate) | About $371,000 loss; policy rescinded back to inception | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The CoLiving Insider — RyLyOzBiWEs @ 00:02:42] |
+| Homes Bundled on One Rental Policy | Up to 30 homes, one bill, one renewal date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AmericanModernIns — fR49bewBEuo @ 00:00:44] |
 
 ## Section 1: The Practitioner Consensus
 

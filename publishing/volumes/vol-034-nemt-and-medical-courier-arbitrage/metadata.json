@@ -61,7 +61,7 @@
   "title": "NEMT & MEDICAL COURIER DISPATCH ARBITRAGE",
   "subtitle": "Land the contract before the van, price every route on miles, hours and deadhead, stack STAT and direct facility work over gig apps, enroll before you bill, diversify off broker dependence, and prove every trip",
   "chapter_count": 12,
-  "total_word_count": 74940,
+  "total_word_count": 75049,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T23:07:52Z"
+  "updated_at": "2026-11-25T14:40:59Z",
+  "provenance_verification": {
+    "volume_id": "vol-034-nemt-and-medical-courier-arbitrage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "688c58028a646e4abb4a0b91d125015cd2222546f75e46ccac1cbae41433a9ff",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners converge on one launch sequence for medical courier work: land the contract before buying the vehicle, car",
+        "references": [
+          {
+            "channel": "Giganomic Era",
+            "video_id": "2w9s8G4Gx9Q",
+            "cited_sec": 41,
+            "ceil_bound": 554,
+            "lexical_overlap": 36
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Average third-party medical courier day rate About $200 per day Typical range LearnCargo reports from third-party compan",
+        "references": [
+          {
+            "channel": "LearnCargo",
+            "video_id": "TkA2pcOAGoQ",
+            "cited_sec": 118,
+            "ceil_bound": 166,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Non-CDL box truck weekly income $4,000 to $8,000 per week Top tier of JT Automations' vehicle ladder, versus $800-$1,500",
+        "references": [
+          {
+            "channel": "JT Automations",
+            "video_id": "gpeFpvbyWg4",
+            "cited_sec": 242,
+            "ceil_bound": 1946,
+            "lexical_overlap": 13
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Large-company per-stop spread $10 per stop to driver vs. $20 to $50 per stop billed to client Margin captured by big cou",
+        "references": [
+          {
+            "channel": "Giganomic Era",
+            "video_id": "YewfRfz9eUI",
+            "cited_sec": 86,
+            "ceil_bound": 492,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Operating cash reserve 3 months of operating expenses Reserve Ken and Linda require to survive 20-30 day billing cycles ",
+        "references": [
+          {
+            "channel": "Medical Courier Connection",
+            "video_id": "o1VRiVMJTpY",
+            "cited_sec": 840,
+            "ceil_bound": 4312,
+            "lexical_overlap": 11
+          }
+        ]
+      }
+    ]
+  }
 }

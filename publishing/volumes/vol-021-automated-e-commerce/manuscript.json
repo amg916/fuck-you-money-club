@@ -62,7 +62,8 @@
           "detection_metric": "CWS policy warning alerts and 100% user-initiated click-event attestation per affiliate redirect",
           "fallback": "Never auto-fire background affiliate links; use narrow activeTab/declarativeContent permissions and require an explicit user click on every offer"
         }
-      ]
+      ],
+      "practitioner_reference": "[ICandT — ebKN15qGOxo @ 00:05:45]"
     },
     {
       "id": "viral_distribution_loops",
@@ -92,7 +93,8 @@
           "detection_metric": "Non-follower reach ratio and outbound link CTR per post",
           "fallback": "Rotate native creative formats, avoid spammy engagement bait, and convert viewers into owned email/SMS channels"
         }
-      ]
+      ],
+      "practitioner_reference": "[MoreMozi — raqfsvgSW0o @ 00:04:59]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -122,7 +124,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Pedro Bermudez — nm9aWWMYnEg @ 00:05:23]"
     },
     {
       "id": "freight_detention_audit_contingency",
@@ -152,7 +155,8 @@
           "detection_metric": "Claim approval ratio per carrier and % of audit recovery derived from billing/dim-weight errors vs. GSR",
           "fallback": "Pivot audit rules toward non-waivable dimensional-weight, duplicate-charge, LTL freight class, and contract-rate benchmarking recoveries"
         }
-      ]
+      ],
+      "practitioner_reference": "[Trade Counsel — -WXoF_u08g0 @ 00:03:34]"
     },
     {
       "id": "ad_library_spend_velocity_arbitrage",
@@ -182,7 +186,8 @@
           "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
           "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets"
         }
-      ]
+      ],
+      "practitioner_reference": "[WorkflowLife — etEhM2kyodk @ 00:05:39]"
     },
     {
       "id": "amazon_asin_hijack_brand_protection_trigger",
@@ -212,7 +217,8 @@
           "detection_metric": "Zero false counterfeit filings and 100% unilateral Colgate-policy / material-difference legal review",
           "fallback": "Enforce strictly via lawful unilateral MAP policies, warranty/packaging material-difference rules, and supply-chain lot serialization rather than false IP strikes"
         }
-      ]
+      ],
+      "practitioner_reference": "[Monopoly — SeloMfYsYk0 @ 00:03:59]"
     },
     {
       "id": "ssl_ada_wcag_compliance_scanner_outbound",
@@ -242,7 +248,8 @@
           "detection_metric": "Zero 'lawsuit immunity' claims and 100% native HTML/ARIA source-code remediation verification",
           "fallback": "Never claim a single JS snippet prevents lawsuits; deliver verifiable HTML/liquid template code fixes, manual screen-reader testing, and accurate WCAG audit logs"
         }
-      ]
+      ],
+      "practitioner_reference": "[GroPulse — El6hMZ1_77w @ 00:01:14]"
     },
     {
       "id": "expired_chrome_extension_acquisitions",
@@ -272,7 +279,8 @@
           "detection_metric": "Zero CWS permission-scope expansion without user opt-in and daily 1-star review velocity monitor",
           "fallback": "Never inject hidden tracking or background ad scripts; keep existing permissions narrow, grandfather all legacy free features, and monetize strictly via additive Pro workflows"
         }
-      ]
+      ],
+      "practitioner_reference": "[Sales Tax at Scale — 5Dtw2cworM0 @ 00:05:47]"
     },
     {
       "id": "coupon_checkout_tab_under_injection",
@@ -302,7 +310,8 @@
           "detection_metric": "100% working-code verification rate and zero forced/background redirect scripts",
           "fallback": "Never use tab-unders or fake coupon buttons; negotiate real exclusive partner discounts with merchants so last-click attribution is 100% earned and approved"
         }
-      ]
+      ],
+      "practitioner_reference": "[KeyCommerce — jmjy6G9akyM @ 00:01:32]"
     },
     {
       "id": "pinterest_flipboard_visual_serp_arbitrage",
@@ -332,7 +341,8 @@
           "detection_metric": "Daily pin-to-unique-URL ratio (<=3 fresh pins per URL/week) and 100% official Pinterest API v5 compliance",
           "fallback": "Respect official API rate limits, map pins across distinct data-rich guide URLs, and capture 3–5% of visitors into owned email digests"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ecom Chris — XQTEnn-3t0E @ 00:15:27]"
     },
     {
       "id": "free_trial_concierge_cpa_arbitrage",
@@ -363,7 +373,8 @@
           "detection_metric": "Day-30 and Day-60 paid retention rate (%) per traffic source and partner program",
           "fallback": "Qualify applicants on active business status, embed sticky daily-use workflows (live phone numbers, domain DNS, CRM pipelines) into the free setup, and blend CPA offers with 30–40% recurring rev-share programs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Asonjf — 91zki-xXArY @ 00:21:02]"
     },
     {
       "id": "verified_fan_ticketing_and_drop_allocation_farming",
@@ -394,7 +405,8 @@
           "detection_metric": "Post-checkout order survival rate (%) and queue-score tier telemetry",
           "fallback": "Maintain genuine distributed buyer consortiums with unique residential addresses, distinct bank BINs, and pre-sold wholesale buyer commitments before checkout"
         }
-      ]
+      ],
+      "practitioner_reference": "[SKUio — BAGqaHYyMlA @ 00:02:49]"
     },
     {
       "id": "section_321_de_minimis_bonded_tariff_arbitrage",
@@ -425,7 +437,8 @@
           "detection_metric": "Real-time HTS + Country-of-Origin eligibility screen in the WMS before container booking",
           "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties (16%–32% on apparel/footwear/textiles) remain 100% Section 321 exempt, and pair with CBP First-Sale Valuation for remaining SKUs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Trade Counsel — -WXoF_u08g0 @ 00:03:34]"
     },
     {
       "id": "authorized_distributor_grey_market_diversion_arbitrage",
@@ -456,7 +469,8 @@
           "detection_metric": "Pre-purchase SKU inspection confirming identical UPC/EAN, multi-language compliant labeling, and identical physical formulation",
           "fallback": "Trade strictly in globally identical universal-packaging SKUs (duty-free prestige fragrances, universal OEM consumables) and sell primarily via direct B2B purchase orders to off-price retail chains and regional wholesalers rather than single-account Amazon storefronts"
         }
-      ]
+      ],
+      "practitioner_reference": "[Marcus Lam | High Ticket Dropshipping (AI) — ic0HLQbBhQA @ 00:11:13]"
     },
     {
       "id": "customs_first_sale_rule_valuation_arbitrage",
@@ -487,7 +501,8 @@
           "detection_metric": "Annual pre-audit verification of factory commercial invoices, bank wire proofs, and OECD transfer-pricing benchmark studies",
           "fallback": "Store encrypted factory invoices in a confidential customs-broker escrow vault (so the US buyer never sees the middleman's margin, while CBP auditors have full access) and back every program with a formal customs-counsel opinion letter"
         }
-      ]
+      ],
+      "practitioner_reference": "[Trade Counsel — -WXoF_u08g0 @ 00:03:34]"
     },
     {
       "id": "high_risk_payfac_iso_mid_cascading_arbitrage",
@@ -518,7 +533,8 @@
           "detection_metric": "Real-time Early Fraud Warning (EFW / TC40 / SAFE) ratio and mandatory RDR auto-refund activation at 0.50% dispute velocity",
           "fallback": "Enforce mandatory 10% rolling reserves, automated Verifi RDR pre-dispute refunds, 3DS2 step-up authentication on high-risk BINs, and strict merchant descriptor transparency"
         }
-      ]
+      ],
+      "practitioner_reference": "[Thomas Sleeth — HMXZkRAYR5Y @ 00:02:50]"
     },
     {
       "id": "web2app_quiz_subscription_billing_bypass",
@@ -549,7 +565,8 @@
           "detection_metric": "Store review violations and billing-related complaint rate",
           "fallback": "Use approved in-app billing where required and simplify subscription disclosures and cancellation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Intel by CandiMentor — CvHvBnjwlJg @ 00:05:57]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -580,7 +597,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[LedgerGurus: Ecommerce Accounting Experts — e5r7-KT6mQ0 @ 00:02:14]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -644,7 +662,7 @@
       "subtitle": "Branded US-supplier dropshipping, the authorized-dealer role, realistic income math, niche selection for 2025–2026, $3,000–$6,000 AOV product research, B2B high-ticket buyers, and case studies from $90K months to $8.3M stores",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners running authorized-dealer stores converge on one model: list $1,000-plus products from established US brands, collect the customer's money first, and let the supplier ship within days. Margins cluster at 15-30%, with Joe Verschoor putting realistic net at 15-20% of revenue. Google Shopping is the near-universal traffic engine, with Meta pushed to remarketing. Street mechanics are specific: validate demand with WordStream or Semrush, confirm evergreen trends, count thriving online-only dealers through Similarweb math, and insist on strict MAP. Kenny's store hit about $207,953 in a month on $4,376.72 of ad spend; Brook Hiddink did about $4.7M in 16 months. Disagreements center on the price floor, competitor counts, conversion assumptions of 0.5% versus 1%, and whether cold-email B2B can replace paid ads entirely.",
+      "executive_summary": "Practitioners running authorized-dealer stores converge on one model: list $1,000-plus products from established US brands, collect the customer's money first, and let the supplier ship within days. Margins cluster at 15-30%, with Joe Verschoor putting realistic net at 15-20% of revenue. Google Shopping is the near-universal traffic engine, with Meta pushed to remarketing. Street mechanics are specific: validate demand with WordStream or Semrush, confirm evergreen trends, count thriving online-only dealers through Similarweb math, and insist on strict MAP. Kenny's store hit about $207,953 in a month on $4,376.72 of ad spend; Brook Hiddink did about $4.7M in 16 months. Disagreements center on the price floor, competitor counts, conversion assumptions of 0.5% versus 1%, and whether cold-email B2B can replace paid ads entirely. [built with ali — pbk_t9e4Xpo @ 00:23:17]",
       "key_metrics": [
         {
           "label": "Single-Month Store Revenue vs Ad Spend",
@@ -652,7 +670,7 @@
           "value": "About $207,953 revenue on $4,376.72 ad spend (about 47.5x ROAS)",
           "confidence": "attributed_practitioner_claim",
           "context": "Student Kenny's dashboard: about 9,000 sessions, 199 orders, about 2% conversion, AOV about $1,200, with $42-43k profit at a margin above 20%",
-          "source": "Asonjf ([91zki-xXArY @ 00:37:42])"
+          "source": "[Asonjf — 91zki-xXArY @ 00:37:42]"
         },
         {
           "label": "Realistic Net Margin on Gross Revenue",
@@ -660,7 +678,7 @@
           "value": "15-20% net of all gross revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "After COGS, ads, website subscription, apps, VA, contractors, and AI costs, from margins that start at 20-50%",
-          "source": "Joe Verschoor ([5jY7d_1m1t0 @ 00:06:13])"
+          "source": "[Joe Verschoor — 5jY7d_1m1t0 @ 00:06:13]"
         },
         {
           "label": "First High-Ticket Store Run",
@@ -668,7 +686,7 @@
           "value": "$14k first sale, $177k in the next 39 days, about $4.7M in 16 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Brook Hiddink's sauna and massage chair store after about 10 failed low-ticket stores; the first supplier alone produced over $2M",
-          "source": "Theo Clarke Podcast ([8V2vAoy6GNA @ 00:03:41])"
+          "source": "[Theo Clarke Podcast — 8V2vAoy6GNA @ 00:03:41]"
         },
         {
           "label": "Multi-Year Store Sales and Peak Month",
@@ -676,7 +694,7 @@
           "value": "$8.3M in under 4 years; best month $474k",
           "confidence": "attributed_practitioner_claim",
           "context": "Natan's US-supplier store started February 2023 with a $429 AOV across products priced $100 to $3-4k",
-          "source": "Natan ([YHmvKbjg81E @ 00:00:28])"
+          "source": "[Natan — YHmvKbjg81E @ 00:00:28]"
         }
       ],
       "sections": [
@@ -1279,7 +1297,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "e884697a21c0a80b"
+      "revision": "8aee21649129dbf8"
     },
     {
       "id": "Q2",
@@ -1293,7 +1311,7 @@
       "subtitle": "US supplier research and outreach, approval tactics and dealer applications, handling suppliers with no price lists, distributor vs. brand-direct buying, finding authorized distributors, live distributor calls, and getting past \"we don't sell to Amazon sellers\"",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one playbook: register a real business, find brands through search strings, retailer catalogs and distributor rosters, then win accounts with persistent, relationship-first outreach. Ecommerce Paradise reports 30-50% acceptance when applying to 10-20 brands at once, and a day-8 phone call converting at 3x the rate of a second email. Marcus Lam sets a $500 profit floor per sale against a $100-200 cost to get each sale, while Daniel Boufford pegs distributor markups at 20-50%. Pedro Bermudez and Sertac Altun filter for small, under-served brands: under 50 people, or under $200K a month. The fault lines are sharp. Thomas Sleeth promises brands he will never list on Amazon, while Brad Sherman tells them on purpose. David Scheuer's coach starts with distributors, while Pedro calls them crowded.",
+      "executive_summary": "Practitioners converge on one playbook: register a real business, find brands through search strings, retailer catalogs and distributor rosters, then win accounts with persistent, relationship-first outreach. Ecommerce Paradise reports 30-50% acceptance when applying to 10-20 brands at once, and a day-8 phone call converting at 3x the rate of a second email. Marcus Lam sets a $500 profit floor per sale against a $100-200 cost to get each sale, while Daniel Boufford pegs distributor markups at 20-50%. Pedro Bermudez and Sertac Altun filter for small, under-served brands: under 50 people, or under $200K a month. The fault lines are sharp. Thomas Sleeth promises brands he will never list on Amazon, while Brad Sherman tells them on purpose. David Scheuer's coach starts with distributors, while Pedro calls them crowded. [Sertac Altun — B-HQodfgIG4 @ 00:08:29]",
       "key_metrics": [
         {
           "label": "Supplier Acceptance Rate on Batch Applications",
@@ -1301,7 +1319,7 @@
           "value": "30-50% acceptance when applying to 10-20 brands at once",
           "confidence": "attributed_practitioner_claim",
           "context": "Expected approval ratio when a new high-ticket store applies to many brands in parallel",
-          "source": "Ecommerce Paradise | High Ticket Dropshipping ([hHXf1_WdANY @ 00:17:39])"
+          "source": "Ecommerce Paradise | [High Ticket Dropshipping — hHXf1_WdANY @ 00:17:39]"
         },
         {
           "label": "Minimum Profit Per High-Ticket Sale",
@@ -1309,7 +1327,7 @@
           "value": "At least $500 profit per sale",
           "confidence": "attributed_practitioner_claim",
           "context": "Floor set because getting a single sale costs $100-200",
-          "source": "Marcus Lam | High Ticket Dropshipping (AI) ([g_OL9gG7q_I @ 00:01:43])"
+          "source": "Marcus Lam | High Ticket Dropshipping (AI) ([Practitioner — g_OL9gG7q_I @ 00:01:43])"
         },
         {
           "label": "Distributor Markup Over Brand Direct",
@@ -1317,7 +1335,7 @@
           "value": "20-50% markup",
           "confidence": "attributed_practitioner_claim",
           "context": "Distributor accounts are easier to open, but their markup leaves profit dependent on negotiating price down",
-          "source": "Daniel Boufford ([jYFh4ucNZuw @ 00:00:15])"
+          "source": "[Daniel Boufford — jYFh4ucNZuw @ 00:00:15]"
         },
         {
           "label": "Day-8 Phone Call Conversion Lift",
@@ -1325,7 +1343,7 @@
           "value": "3x the conversion of a second email",
           "confidence": "attributed_practitioner_claim",
           "context": "Measured inside a GMass follow-up cadence of day 1, day 4, call on day 8, LinkedIn on day 12, final email on day 18",
-          "source": "Ecommerce Paradise | High Ticket Dropshipping ([hHXf1_WdANY @ 00:12:28])"
+          "source": "Ecommerce Paradise | [High Ticket Dropshipping — hHXf1_WdANY @ 00:12:28]"
         }
       ],
       "sections": [
@@ -1906,7 +1924,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "bac3166aef70d4e2"
+      "revision": "893d01af2f9230f9"
     },
     {
       "id": "Q3",
@@ -1920,7 +1938,7 @@
       "subtitle": "Gross vs. contribution margin, CM1–CM3 and where marketing costs sit (OPEX vs. CM3), contribution-margin-to-CAC ratios, lifecycle benchmarks from idea to exit, tracking and reporting CM, and the 50%-off vs. BOGO case that lost $500K",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Accountants, agency operators and finance coaches converge on one spine: contribution margin is net revenue minus every cost that moves with an order, including product, fulfillment, payment fees and, for most, marketing, and it caps both operating margin and the CAC you can afford. Eric Andrews targets a contribution-margin-to-CAC ratio above 1 and break-even or better on the first order; Common Thread Collective turns $53 of fuel profit minus a $20 net target into a $33 target CAC; Mark Builds Brands targets 60 percent gross margin and a 1.3 break-even ROAS. Street-tested levers include two-for-one offers instead of 50 percent off and pushing ad spend into the highest-margin SKU. Disagreements center on whether marketing belongs inside contribution margin, how to classify agency and creative fees, and whether to scale on lifetime value.",
+      "executive_summary": "Accountants, agency operators and finance coaches converge on one spine: contribution margin is net revenue minus every cost that moves with an order, including product, fulfillment, payment fees and, for most, marketing, and it caps both operating margin and the CAC you can afford. Eric Andrews targets a contribution-margin-to-CAC ratio above 1 and break-even or better on the first order; Common Thread Collective turns $53 of fuel profit minus a $20 net target into a $33 target CAC; Mark Builds Brands targets 60 percent gross margin and a 1.3 break-even ROAS. Street-tested levers include two-for-one offers instead of 50 percent off and pushing ad spend into the highest-margin SKU. Disagreements center on whether marketing belongs inside contribution margin, how to classify agency and creative fees, and whether to scale on lifetime value. [Bloom Analytics — mWL3C_COYk8 @ 00:00:00]",
       "key_metrics": [
         {
           "label": "Contribution Margin to CAC Ratio Target",
@@ -1928,7 +1946,7 @@
           "value": "Better than 1.0 on the first order (1.5 in the idea-phase plan, 2.1 at late stage in the optimal scenario)",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Andrews' lifecycle benchmarks for an apparel brand moving from idea to late stage, where the optimal business always breaks even or better on the first order",
-          "source": "Eric Andrews ([gG33a-ErNRQ @ 00:13:30])"
+          "source": "[Eric Andrews — gG33a-ErNRQ @ 00:13:30]"
         },
         {
           "label": "Break-Even Revenue Point",
@@ -1936,7 +1954,7 @@
           "value": "$1,000,000 ($300,000 fixed costs divided by a 30% contribution margin ratio)",
           "confidence": "attributed_practitioner_claim",
           "context": "Stephen's worked example of using the contribution margin ratio and fixed costs to find the revenue at which profit starts",
-          "source": "LedgerGurus: Ecommerce Accounting Experts ([e5r7-KT6mQ0 @ 00:02:28])"
+          "source": "[LedgerGurus: Ecommerce Accounting Experts — e5r7-KT6mQ0 @ 00:02:28]"
         },
         {
           "label": "Target Gross Margin and Break-Even ROAS",
@@ -1944,7 +1962,7 @@
           "value": "60% gross margin KPI; 1.3 personal break-even ROAS target (1.84 called tough to scale)",
           "confidence": "attributed_practitioner_claim",
           "context": "Mark's unit economics calculator KPIs for scaling a new product on paid ads",
-          "source": "Mark Builds Brands Highlights ([eTADhJ3N_oo @ 00:03:21])"
+          "source": "[Mark Builds Brands Highlights — eTADhJ3N_oo @ 00:03:21]"
         },
         {
           "label": "BOGO vs 50% Off Contribution Margin",
@@ -1952,7 +1970,7 @@
           "value": "$69 vs $29 contribution margin per order; $36 contribution margin after CAC on two-for-one",
           "confidence": "attributed_practitioner_claim",
           "context": "Black Friday case study of a brand that lost $500,000 running 50% off sitewide, re-run as a two-for-one offer",
-          "source": "Eric Andrews ([t2H3gJHuw6k @ 00:08:56])"
+          "source": "[Eric Andrews — t2H3gJHuw6k @ 00:08:56]"
         }
       ],
       "sections": [
@@ -2541,7 +2559,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "c559c3792a06c118"
+      "revision": "30ddd031dac4bc95"
     },
     {
       "id": "Q4",
@@ -2555,7 +2573,7 @@
       "subtitle": "Landed-cost formulas for US, Canadian, and Dubai imports, tariff and de minimis (Section 321) changes, customs mistakes importers make, multi-country calculators, capitalizing estimated duty and reconciling broker bills, jewelry set costing, dimensional-weight overcharges, and margin models after shipping",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Forwarders, customs brokers, inventory-software operators and e-commerce finance modelers agree on one rule: the supplier invoice is only the starting point. Landed cost per unit is goods plus freight, insurance, duty, taxes, fees and delivery, divided by units received. CandiMentor's worked example turns a $10 supplier price into $12 per unit. Trade Counsel stacks 3.4%, 7.5% and 12.5% layers into 23.4% duty on Chinese plastic bins. ICandT shows a $100 China gearbox quote landing at $190.17. SKUio puts estimated duty into stock cost at receipt and corrects it once the broker's bill arrives. The practitioners split on three questions: FOB-valuation countries like the US versus CIF-valuation countries, DDP quotes versus export pricing, and whether to allocate shared freight by value or by weight. Racklify adds a parcel point: dimensional-weight pricing means you pay for the whole box, so fill it.",
+      "executive_summary": "Forwarders, customs brokers, inventory-software operators and e-commerce finance modelers agree on one rule: the supplier invoice is only the starting point. Landed cost per unit is goods plus freight, insurance, duty, taxes, fees and delivery, divided by units received. CandiMentor's worked example turns a $10 supplier price into $12 per unit. Trade Counsel stacks 3.4%, 7.5% and 12.5% layers into 23.4% duty on Chinese plastic bins. ICandT shows a $100 China gearbox quote landing at $190.17. SKUio puts estimated duty into stock cost at receipt and corrects it once the broker's bill arrives. The practitioners split on three questions: FOB-valuation countries like the US versus CIF-valuation countries, DDP quotes versus export pricing, and whether to allocate shared freight by value or by weight. Racklify adds a parcel point: dimensional-weight pricing means you pay for the whole box, so fill it. [RRA Group | Freight Forwarding & Logistics — 007vdtJ5XrY @ 00:01:18]",
       "key_metrics": [
         {
           "label": "True unit cost versus supplier price",
@@ -2563,7 +2581,7 @@
           "value": "$12 per unit versus $10 supplier price",
           "confidence": "attributed_practitioner_claim",
           "context": "$10,000 of product, $1,200 freight, $500 duty and $300 fees on 1,000 units produce a $12,000 landed cost.",
-          "source": "Intel by CandiMentor ([CvHvBnjwlJg @ 00:05:57])"
+          "source": "[Intel by CandiMentor — CvHvBnjwlJg @ 00:05:57]"
         },
         {
           "label": "Stacked US duty on Chinese plastic bins",
@@ -2571,7 +2589,7 @@
           "value": "23.4% ($2,340 on $10,000 of goods)",
           "confidence": "attributed_practitioner_claim",
           "context": "3.4% normal rate plus 7.5% original Section 301 plus 12.5% newer Section 301 since July 2026, charged on goods value only.",
-          "source": "Trade Counsel ([-WXoF_u08g0 @ 00:01:56])"
+          "source": "[Trade Counsel — -WXoF_u08g0 @ 00:01:56]"
         },
         {
           "label": "Offshore gearbox landed cost",
@@ -2579,7 +2597,7 @@
           "value": "$100 China quote lands at $190.17 versus $117.63 from a US supplier",
           "confidence": "attributed_practitioner_claim",
           "context": "With three-year currency risk the China part reaches 193; the US buy is shown saving $3.77 million over five years.",
-          "source": "ICandT ([ebKN15qGOxo @ 00:05:45])"
+          "source": "[ICandT — ebKN15qGOxo @ 00:05:45]"
         },
         {
           "label": "Customs duty share of jewelry landed cost",
@@ -2587,7 +2605,7 @@
           "value": "$1.65 of an $11.93 unit landed cost, close to 14%",
           "confidence": "attributed_practitioner_claim",
           "context": "Landed Cost Breakdown report across 56,029 units sold over 365 days for the demo jewelry brand.",
-          "source": "SKUio ([DFZ8XDRkuCE @ 00:04:33])"
+          "source": "[SKUio — DFZ8XDRkuCE @ 00:04:33]"
         }
       ],
       "sections": [
@@ -3192,7 +3210,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "f9f9c5e8d738482a"
+      "revision": "09b17aceebd94d2c"
     },
     {
       "id": "Q5",
@@ -3206,7 +3224,7 @@
       "subtitle": "DIO + DSO − DPO, inventory estimates, why profit and cash diverge in e-commerce, shortening the cycle, and working-capital pegs, seasonal normalization, and purchase-price adjustments in a business sale",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one formula: inventory days plus sales days minus payable days, the number of days cash sits locked between paying suppliers and collecting from customers. LedgerGurus typically sees e-commerce cycles of at least 90 days, with some brands carrying 180 to 240 days of inventory, while Dell, Costco, Procter & Gamble, and Amazon run near-zero or negative cycles. The street mechanics convert days into dollars: InstructorTom prices a 65-day cycle at 59 million dollars of working capital and about 4 million a year in interest, and Kurtis Hanni cut a client's cycle from 230 to 45 days, slashing required cash from 235,000 to 67,000 dollars. Speakers split on how far to stretch payables, on whether the metric moves valuation, and on how to set the working capital peg when a business is sold.",
+      "executive_summary": "Practitioners converge on one formula: inventory days plus sales days minus payable days, the number of days cash sits locked between paying suppliers and collecting from customers. LedgerGurus typically sees e-commerce cycles of at least 90 days, with some brands carrying 180 to 240 days of inventory, while Dell, Costco, Procter & Gamble, and Amazon run near-zero or negative cycles. The street mechanics convert days into dollars: InstructorTom prices a 65-day cycle at 59 million dollars of working capital and about 4 million a year in interest, and Kurtis Hanni cut a client's cycle from 230 to 45 days, slashing required cash from 235,000 to 67,000 dollars. Speakers split on how far to stretch payables, on whether the metric moves valuation, and on how to set the working capital peg when a business is sold. [LedgerGurus: Ecommerce Accounting Experts — F-Y1cubdesE @ 00:06:05]",
       "key_metrics": [
         {
           "label": "Client cash conversion cycle after supplier and collection fixes",
@@ -3214,7 +3232,7 @@
           "value": "230 days cut to 45 days; cash required cut from $235,000 to $67,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Bison CFO client importing inventory: shipping cut from 185 to 15 days, supplier billed only on arrival, cash positive moved to month two.",
-          "source": "Kurtis Hanni ([0WBeNhRVKHY @ 00:11:29])"
+          "source": "[Kurtis Hanni — 0WBeNhRVKHY @ 00:11:29]"
         },
         {
           "label": "Typical e-commerce cash conversion cycle observed",
@@ -3222,7 +3240,7 @@
           "value": "At least 90 days; some brands hold 180 to 240 days of inventory",
           "confidence": "attributed_practitioner_claim",
           "context": "What the LedgerGurus team reports seeing across e-commerce clients, especially those with slow supply chains or wholesale terms.",
-          "source": "LedgerGurus: Ecommerce Accounting Experts ([F-Y1cubdesE @ 00:04:57])"
+          "source": "[LedgerGurus: Ecommerce Accounting Experts — F-Y1cubdesE @ 00:04:57]"
         },
         {
           "label": "Annualized cost of skipping a 2/10 net 30 discount",
@@ -3230,7 +3248,7 @@
           "value": "37.2%",
           "confidence": "attributed_practitioner_claim",
           "context": "Letting a 2 percent 10-day discount lapse to hold cash 20 extra days, framed as an expensive way to finance the business.",
-          "source": "One Minute Finance ([7yuWFm95LDw @ 00:07:11])"
+          "source": "[One Minute Finance — 7yuWFm95LDw @ 00:07:11]"
         },
         {
           "label": "Working capital tied up by a 65-day cycle",
@@ -3238,7 +3256,7 @@
           "value": "$59 million of working capital; about $4 million a year in interest at 7%",
           "confidence": "attributed_practitioner_claim",
           "context": "Average daily cost of goods sold multiplied by 65 cycle days, then multiplied by a 7 percent cost of debt.",
-          "source": "InstructorTom ([Ju1MGgf9RUw @ 00:03:32])"
+          "source": "[InstructorTom — Ju1MGgf9RUw @ 00:03:32]"
         }
       ],
       "sections": [
@@ -3532,12 +3550,12 @@
       "pull_quote": "Businesses don't always fail because they're unprofitable, but they definitely fail because they don't have enough cash. — LedgerGurus: Ecommerce Accounting Experts (F-Y1cubdesE @ 00:07:52).",
       "diagram_id": "diag-05-cash-cycle-gates",
       "action_checklist": [
-        "Calculate your cash conversion cycle from income statement and balance sheet averages, then chart it across the last one to three years to catch shifts before you feel them (Kurtis Hanni, 0WBeNhRVKHY @ 00:12:48).",
-        "Pick the worst of inventory, receivable, and payable days, brainstorm term changes with vendors and customers, and report back on the result in 90 days (Kurtis Hanni, 0WBeNhRVKHY @ 00:13:26).",
-        "Negotiate better supplier terms, including accepting a slightly higher unit price in exchange for payment terms that shorten the cycle (LedgerGurus: Ecommerce Accounting Experts, F-Y1cubdesE @ 00:06:37).",
-        "Clear inventory that is not selling and tighten reorder points to free cash without adding ad channels or sales channels (LedgerGurus: Ecommerce Accounting Experts, F-Y1cubdesE @ 00:06:56).",
-        "Convert cycle days into dollars by multiplying average daily cost of goods sold by the cycle, then apply your cost of debt to price the carry (InstructorTom, Ju1MGgf9RUw @ 00:03:03).",
-        "Cut receivables days with e-invoicing, automated payment reminders, and strategic early payment discounts aimed at past-due accounts (One Minute Finance, 7yuWFm95LDw @ 00:06:04)."
+        "Calculate your cash conversion cycle from income statement and balance sheet averages, then chart it across the last one to three years to catch shifts before you feel them (Kurtis Hanni, 0WBeNhRVKHY @ 00:12:48). [Kurtis Hanni — 0WBeNhRVKHY @ 00:11:29]",
+        "Pick the worst of inventory, receivable, and payable days, brainstorm term changes with vendors and customers, and report back on the result in 90 days (Kurtis Hanni, 0WBeNhRVKHY @ 00:13:26). [Invoice Finance News — Ooq0PnAEf5s @ 00:02:22]",
+        "Negotiate better supplier terms, including accepting a slightly higher unit price in exchange for payment terms that shorten the cycle (LedgerGurus: Ecommerce Accounting Experts, F-Y1cubdesE @ 00:06:37). [LedgerGurus: Ecommerce Accounting Experts — F-Y1cubdesE @ 00:07:52]",
+        "Clear inventory that is not selling and tighten reorder points to free cash without adding ad channels or sales channels (LedgerGurus: Ecommerce Accounting Experts, F-Y1cubdesE @ 00:06:56). [LedgerGurus: Ecommerce Accounting Experts — F-Y1cubdesE @ 00:06:05]",
+        "Convert cycle days into dollars by multiplying average daily cost of goods sold by the cycle, then apply your cost of debt to price the carry (InstructorTom, Ju1MGgf9RUw @ 00:03:03). [InstructorTom — Ju1MGgf9RUw @ 00:03:50]",
+        "Cut receivables days with e-invoicing, automated payment reminders, and strategic early payment discounts aimed at past-due accounts (One Minute Finance, 7yuWFm95LDw @ 00:06:04). [One Minute Finance — 7yuWFm95LDw @ 00:07:28]"
       ],
       "statutory_citations": [
         {
@@ -3835,7 +3853,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "a4f853552e9c1b5b"
+      "revision": "f354d09d131ea7d0"
     },
     {
       "id": "Q6",
@@ -3849,7 +3867,7 @@
       "subtitle": "Economic nexus after Wayfair, marketplace facilitator rules, duties vs. taxes, Avalara vs. TaxJar vs. Taxify vs. TaxCloud vs. Numeral comparisons, the AvaTax and TaxJar demos, the SAP Commerce Cloud integration, and US obligations for Canadian sellers",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree that sales tax is now a growth-triggered liability: since the 2018 Wayfair ruling, most states key economic nexus to $100,000 in sales or 200 transactions, and FBA or 3PL inventory creates physical presence on its own. The working cycle is nexus, register, calculate, handle exemptions, then file and remit, and Avalara and LedgerGurus both insist you never collect before registering. Amazon, Walmart, and Etsy collect as marketplace facilitators; Shopify does not. Street numbers run from TaxJar at about $20 a month with AutoFile near $30 to $35 per filing up to Avalara engines at $10k to $30k plus $40 to $50 per return. The fights are over tooling: Avalara's 10-out-of-10 engine versus its price, TaxJar's March 2026 repricing and backfiling gaps, and Numeral, Taxify, and TaxCloud pitched as leaner challengers.",
+      "executive_summary": "Practitioners agree that sales tax is now a growth-triggered liability: since the 2018 Wayfair ruling, most states key economic nexus to $100,000 in sales or 200 transactions, and FBA or 3PL inventory creates physical presence on its own. The working cycle is nexus, register, calculate, handle exemptions, then file and remit, and Avalara and LedgerGurus both insist you never collect before registering. Amazon, Walmart, and Etsy collect as marketplace facilitators; Shopify does not. Street numbers run from TaxJar at about $20 a month with AutoFile near $30 to $35 per filing up to Avalara engines at $10k to $30k plus $40 to $50 per return. The fights are over tooling: Avalara's 10-out-of-10 engine versus its price, TaxJar's March 2026 repricing and backfiling gaps, and Numeral, Taxify, and TaxCloud pitched as leaner challengers. [Arthur Glinkin — 1Cr_iHc8p4s @ 00:07:21]",
       "key_metrics": [
         {
           "label": "Common Economic Nexus Threshold",
@@ -3857,7 +3875,7 @@
           "value": "$100,000 in sales or 200 transactions",
           "confidence": "attributed_practitioner_claim",
           "context": "Most states use this bar since June 2018, while California, New York, and Texas set higher thresholds.",
-          "source": "Cherry Bekaert ([rUvJ4UwGqiA @ 00:01:00])"
+          "source": "[Cherry Bekaert — rUvJ4UwGqiA @ 00:01:00]"
         },
         {
           "label": "Rate and Rule Permutations",
@@ -3865,7 +3883,7 @@
           "value": "13,000 permutations changing monthly",
           "confidence": "attributed_practitioner_claim",
           "context": "Avalara's webinar presenters cite 13,000 rate, rule, and boundary permutations that change every month, with ZIP 30024 spanning three counties.",
-          "source": "Avalara ([EtT3YoVfP0c @ 00:38:55])"
+          "source": "[Avalara — EtT3YoVfP0c @ 00:38:55]"
         },
         {
           "label": "TaxJar AutoFile Cost Per Filing",
@@ -3873,7 +3891,7 @@
           "value": "About $30 to $35 per filing",
           "confidence": "attributed_practitioner_claim",
           "context": "Arthur Glinkin prices TaxJar subscriptions from about $20 a month and calls AutoFile at roughly $30 to $35 per filing worth it.",
-          "source": "Arthur Glinkin ([1Cr_iHc8p4s @ 00:07:44])"
+          "source": "[Arthur Glinkin — 1Cr_iHc8p4s @ 00:07:44]"
         },
         {
           "label": "Avalara Engine and Filing Cost",
@@ -3881,7 +3899,7 @@
           "value": "$10k to $30k engine plus $40 to $50 per return",
           "confidence": "attributed_practitioner_claim",
           "context": "LedgerGurus quotes the Avalara engine at $10k to $30k and filing at $40 to $50 per return, fitting businesses over $5M or on Shopify Plus.",
-          "source": "LedgerGurus: Ecommerce Accounting Experts ([-DhtTN5_Rh4 @ 00:13:07])"
+          "source": "[LedgerGurus: Ecommerce Accounting Experts — -DhtTN5_Rh4 @ 00:13:07]"
         }
       ],
       "sections": [
@@ -4486,7 +4504,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "f7e205620d6ad38f"
+      "revision": "04f3d9af44cf0f69"
     },
     {
       "id": "Q7",
@@ -4500,7 +4518,7 @@
       "subtitle": "Receiving, picking, packing, and shipping walkthroughs, apparel and B2B/B2C fulfillment, 3PL onboarding steps, 2-day shipping networks, outgrowing your own warehouse, inventory-sync and order-edit exceptions, and throughput case studies",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators agree on one loop: pre-declared inbound, scanned receiving, bin-level storage, scan-verified pick and pack, and labeled outbound with tracking pushed back. They also agree on one failure point, which is SKU-level inventory sync. Radial cites about four weeks to onboard, including one to two weeks of system setup. Smart Capital puts the self-fulfillment ceiling at roughly 100 to 500 orders a month or 15 to 20 weekly packing hours. It prices pick and pack at $2 to $5 plus about $1 per extra item, and models $15.50 per self-shipped order versus about $12 through a 3PL. ShipWise and CartonCloud operators credit software with faster go-lives, rate-shopping rules, four fewer full-time staff, and up to 20% lower overhead. Unbound Merino co-founder Dan rejects 3PLs because multi-item baskets make per-item fees cost prohibitive. SHIPHYPE warns that headline pick fees hide the real invoice.",
+      "executive_summary": "Operators agree on one loop: pre-declared inbound, scanned receiving, bin-level storage, scan-verified pick and pack, and labeled outbound with tracking pushed back. They also agree on one failure point, which is SKU-level inventory sync. Radial cites about four weeks to onboard, including one to two weeks of system setup. Smart Capital puts the self-fulfillment ceiling at roughly 100 to 500 orders a month or 15 to 20 weekly packing hours. It prices pick and pack at $2 to $5 plus about $1 per extra item, and models $15.50 per self-shipped order versus about $12 through a 3PL. ShipWise and CartonCloud operators credit software with faster go-lives, rate-shopping rules, four fewer full-time staff, and up to 20% lower overhead. Unbound Merino co-founder Dan rejects 3PLs because multi-item baskets make per-item fees cost prohibitive. SHIPHYPE warns that headline pick fees hide the real invoice. [Smart Capital — 8R8um_CLrWI @ 00:34:26]",
       "key_metrics": [
         {
           "label": "Realistic 3PL Onboarding Timeline",
@@ -4508,7 +4526,7 @@
           "value": "About 4 weeks (best case a few days; system setup 1 to 2 weeks)",
           "confidence": "attributed_practitioner_claim",
           "context": "Anthony from Radial gave this timeline for a brand moving from a known platform with default fields. The time beyond system setup goes to getting goods to the dock, receiving them, and finishing setup.",
-          "source": "WorkflowLife ([etEhM2kyodk @ 00:05:39])"
+          "source": "[WorkflowLife — etEhM2kyodk @ 00:05:39]"
         },
         {
           "label": "Per-Order Cost: Garage vs 3PL",
@@ -4516,7 +4534,7 @@
           "value": "About $15.50 self-fulfilled vs about $12 through a 3PL",
           "confidence": "attributed_practitioner_claim",
           "context": "Olivia's spreadsheet uses a seller shipping 300 one-item orders a month at a $40 average price. The self-fulfilled figure includes about $6 per order of the seller's time, valued at $20 an hour.",
-          "source": "Smart Capital ([8R8um_CLrWI @ 00:33:10])"
+          "source": "[Smart Capital — 8R8um_CLrWI @ 00:33:10]"
         },
         {
           "label": "WMS Switch Overhead Reduction",
@@ -4524,7 +4542,7 @@
           "value": "Up to 20% lower overhead and about 4 fewer full-time equivalents",
           "confidence": "attributed_practitioner_claim",
           "context": "A 40-client B2C and food 3PL replaced manual sales and purchase order entry with CartonCloud. The operator says this turned an unprofitable operation into a profitable one.",
-          "source": "CartonCloud ([EYQU96qv5rk @ 00:01:06])"
+          "source": "[CartonCloud — EYQU96qv5rk @ 00:01:06]"
         },
         {
           "label": "Shipping Software Cutover Speed",
@@ -4532,7 +4550,7 @@
           "value": "About 95% of production live in 2 days; old TMS off in 5 business days",
           "confidence": "attributed_practitioner_claim",
           "context": "The ShipWise client ships roughly 55,000 to 60,000 direct-to-consumer orders a month across three buildings. This is how fast they moved onto rule-based rate shopping.",
-          "source": "ShipWise ([PTU-PzhQg_4 @ 00:01:55])"
+          "source": "[ShipWise — PTU-PzhQg_4 @ 00:01:55]"
         }
       ],
       "sections": [
@@ -4600,7 +4618,7 @@
         {
           "heading": "Section 2: Exact Street Mechanics, Tools & Numbers",
           "paragraphs": [
-            "Olivia at Smart Capital gives the clearest trigger points. Somewhere between roughly 100 and 500 orders a month, packing stops fitting around the day and becomes the day. Ten orders a day takes about an hour. Thirty a day takes three to four hours, and mistakes start creeping in. Fifty a day eats most working hours [8R8um_CLrWI @ 00:05:27]. Olivia's spreadsheet models a seller moving 300 one-item orders a month at a $40 average price. Self-fulfillment comes to about $15.50 per order: $1.50 of packaging, about $8 of shipping, and roughly $6 of the seller's time at $20 an hour. The 3PL version comes to about $12: $3 pick and pack, $1 packaging, $7 shipping, and about $1 of storage, minimums, and software spread across orders [8R8um_CLrWI @ 00:33:10]. Dan, co-founder of Unbound Merino, finds the math runs the other way for multi-item baskets. With three or more items in the average order, per-item pick and pack charges make 3PLs cost prohibitive for that business [088tKYu7kKY @ 00:07:07]. SHIPHYPE Fulfillment agrees that the headline pick fee never shows the real invoice. Multi-line orders, bundles, inserts, returns, pallet and bin storage, and manual edits all change the number [CB8e30IUILU @ 00:26:00]. The rule that follows is to model your own order profile, not the headline rate.",
+            "Olivia at Smart Capital gives the clearest trigger points. Somewhere between roughly 100 and 500 orders a month, packing stops fitting around the day and becomes the day. Ten orders a day takes about an hour. Thirty a day takes three to four hours, and mistakes start creeping in. Fifty a day eats most working hours [8R8um_CLrWI @ 00:05:27]. Olivia's spreadsheet models a seller moving 300 one-item orders a month at a $40 average price. Self-fulfillment comes to about $15.50 per order: $1.50 of packaging, about $8 of shipping, and roughly $6 of the seller's time at $20 an hour. The 3PL version comes to about $12: $3 pick and pack, $1 packaging, $7 shipping, and about $1 of storage, minimums, and software spread across orders [8R8um_CLrWI @ 00:33:10]. Dan, co-founder of Unbound Merino, finds the math runs the other way for multi-item baskets. With three or more items in the average order, per-item pick and pack charges make 3PLs cost prohibitive for that business [088tKYu7kKY @ 00:07:07]. SHIPHYPE Fulfillment agrees that the headline pick fee never shows the real invoice. Multi-line orders, bundles, inserts, returns, pallet and bin storage, and manual edits all change the number [SHIPHYPE Fulfillment — CB8e30IUILU @ 00:00:35]. The rule that follows is to model your own order profile, not the headline rate.",
             "Onboarding follows a fixed sequence across the shops. Chris at Einstein Fulfillment lays out five steps. First is discovery and planning, ending in a custom proposal with prices, services, and timelines. Second is system integration for Shopify, Amazon, WooCommerce, or custom builds. Third is inbound prep, where every item is inspected, scanned, and logged into bins, pallets, racks, and zones. Fourth is custom fulfillment training for kitting, gift wrap, and inserts. Fifth is go-live, with a portal walkthrough and test orders [7Xr-2wI5LJo @ 00:00:00]. Corrina, ShipSage's customer success manager, overlaps the steps to save time. Corrina's team runs marketplace integrations for Amazon, Shopify, and eBay while the first inbound is still in transit, so orders can go live the moment stock hits the warehouse [5V9d55NqxRw @ 00:00:38]. Anthony from Radial puts a clock on it: a few days in the best case and about four weeks realistically. System setup takes one to two weeks, and the rest goes to getting goods to the dock and received [etEhM2kyodk @ 00:05:39]. Olivia adds the catalog rule that makes or breaks go-live. The SKU in Shopify must match the SKU in the warehouse system character for character. Otherwise the connection fails silently, and the failure shows up as an order that never ships [8R8um_CLrWI @ 00:22:03].",
             "Inside the warehouse, the tools that make the biggest difference are rate-shopping engines, modern WMS platforms, and goods-to-person automation. The ShipWise client runs roughly 55,000 to 60,000 direct-to-consumer shipments a month across three buildings totaling about 400,000 square feet. Its operator says one person rating 3,000 shipments in a day cannot get every one right. Business rules now pick the cheapest rate and the best service, and staff just scan and ship [PTU-PzhQg_4 @ 00:02:48]. The same operator reports about 95% of production running within two days and the old TMS fully switched off in five business days [PTU-PzhQg_4 @ 00:01:55]. A CartonCloud warehouse had grown to 40 clients and was picking 16 hours a day. It replaced manual sales and purchase order entry, cut about four full-time equivalents, and reduced overhead by as much as 20%. The operator says that turned an unprofitable operation into a profitable one [EYQU96qv5rk @ 00:01:06]. Ben Pu, founder of ShipSage, is going further. ShipSage is building an AS/RS goods-to-person system at its Chicago facility, an in-house pick-to-light system for tote picking, and a put-to-wall inbound sort that feeds the AS/RS bins [CVklpdSeqOA @ 00:02:13]. The common thread is taking judgment calls off the floor so throughput can grow without adding staff."
           ],
@@ -5135,7 +5153,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "541feb947fc1b409"
+      "revision": "efd803de88348802"
     },
     {
       "id": "Q8",
@@ -5149,7 +5167,7 @@
       "subtitle": "Shopify inventory tracking, ABC analysis and stock alerts, Prediko forecasting and purchase orders, multi-store stock sync, Shopify–NetSuite–3PL integration with Celigo, Claude-run stores, a full operations playbook, FTC cases against Walmart/Amazon automation and AI-store schemes, and product liability insurance",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators building back offices agree the work after the order is where time and money leak, and they automate it in chains: Fazil Automates runs a scheduled Claude prompt that turns a paid Shopify order into a customer, sales order, invoice, Trello card and Slack ping, while Novutech pushes enterprise brands onto Celigo flows instead of black-box connectors. Inventory consensus is safety stock, ABC grading and one source of truth, with Prediko demanding lead time, days of cover, safety stock and supplier per SKU. Fogarty puts numbers on it: a $7 unit-cost edge equals 14% more profit at a $50 CAC, and 30-40% of 3PL clients get overcharged. They split on tooling, Fogarty's Excel and Inventory Planner versus app stacks, while Coffeezilla, NET not GROSS and Amazon Seller School expose done-for-you automation stores, about $77M in alleged FTC losses.",
+      "executive_summary": "Operators building back offices agree the work after the order is where time and money leak, and they automate it in chains: Fazil Automates runs a scheduled Claude prompt that turns a paid Shopify order into a customer, sales order, invoice, Trello card and Slack ping, while Novutech pushes enterprise brands onto Celigo flows instead of black-box connectors. Inventory consensus is safety stock, ABC grading and one source of truth, with Prediko demanding lead time, days of cover, safety stock and supplier per SKU. Fogarty puts numbers on it: a $7 unit-cost edge equals 14% more profit at a $50 CAC, and 30-40% of 3PL clients get overcharged. They split on tooling, Fogarty's Excel and Inventory Planner versus app stacks, while Coffeezilla, NET not GROSS and Amazon Seller School expose done-for-you automation stores, about $77M in alleged FTC losses. [Fazil Automates — 4OmfNbuCmDQ @ 00:00:32]",
       "key_metrics": [
         {
           "label": "Brand A Unit-Cost Advantage",
@@ -5157,7 +5175,7 @@
           "value": "$7 per unit ($21 vs $28 landed), equal to 14% more profit on a $50 CAC",
           "confidence": "attributed_practitioner_claim",
           "context": "Fogarty compares freight, product, courier and warehousing costs for two brands selling against the same customer acquisition cost.",
-          "source": "Davie Fogarty ([313GvO3pScc @ 00:13:30])"
+          "source": "[Davie Fogarty — 313GvO3pScc @ 00:13:30]"
         },
         {
           "label": "Alleged Consumer Losses Across Four FTC Automation Cases",
@@ -5165,7 +5183,7 @@
           "value": "About $77M",
           "confidence": "attributed_practitioner_claim",
           "context": "Automators AI, Passive Scaling/FBA Machine, Ascend Ecom and Ecommerce Empire Builders, all four settled without admission.",
-          "source": "NET not GROSS ([El3a3K2N_sY @ 00:00:22])"
+          "source": "[NET not GROSS — El3a3K2N_sY @ 00:00:22]"
         },
         {
           "label": "Celigo Share of Shopify Traffic on Black Friday/Cyber Monday",
@@ -5173,7 +5191,7 @@
           "value": "About 5% of all Shopify traffic, over 200 billion records",
           "confidence": "attributed_practitioner_claim",
           "context": "Celigo partner Tal sizing the iPaaS that Novutech uses to sync Shopify orders into NetSuite.",
-          "source": "Novutech ([kjk-aLs-t1g @ 00:09:55])"
+          "source": "[Novutech — kjk-aLs-t1g @ 00:09:55]"
         },
         {
           "label": "Walmart Automation Upfront Fee",
@@ -5181,7 +5199,7 @@
           "value": "$50K upfront against a projected $100K a year in profit, plus inventory and a 70/30 split",
           "confidence": "attributed_practitioner_claim",
           "context": "Coffeezilla dissecting a done-for-you Walmart automation seller's pitch and contract terms.",
-          "source": "Coffeezilla ([fPLMdewUMQw @ 00:02:25])"
+          "source": "[Coffeezilla — fPLMdewUMQw @ 00:02:25]"
         }
       ],
       "sections": [
@@ -5483,12 +5501,12 @@
       "pull_quote": "“It's everything after the order that eats your day.” — Fazil Automates (4OmfNbuCmDQ @ 00:00:32).",
       "diagram_id": "diag-04-supplier-account-ranges",
       "action_checklist": [
-        "Enable track quantity on every product, set low-stock alerts and add warehouse locations as the baseline inventory safety net (GroPulse, El6hMZ1_77w @ 00:00:14).",
-        "Fill lead time, days of cover, safety stock and supplier for every SKU and finish settings before opening the buy table (Prediko AI Inventory Management, IWUFOfiPmUI @ 00:05:42).",
-        "Write the order-fulfillment routine with a duplicate check and a message-and-skip error rule, then re-run a test order to confirm no duplicate invoices (Fazil Automates, 4OmfNbuCmDQ @ 00:03:13).",
-        "Set reorder point as daily demand times lead days plus safety stock and email it to purchasing every morning (Report Pundit, bX6lGJtCxao @ 00:02:07).",
-        "Audit 3PL pick-pack, inbound and outbound fees monthly, because 30 to 40% of clients are overcharged (Davie Fogarty, 313GvO3pScc @ 01:09:18).",
-        "Run new Celigo flows in test mode first, then schedule delta flows anywhere from 15 minutes to weekly (Novutech, kjk-aLs-t1g @ 00:36:02)."
+        "Enable track quantity on every product, set low-stock alerts and add warehouse locations as the baseline inventory safety net (GroPulse, El6hMZ1_77w @ 00:00:14). [GroPulse — El6hMZ1_77w @ 00:01:14]",
+        "Fill lead time, days of cover, safety stock and supplier for every SKU and finish settings before opening the buy table (Prediko AI Inventory Management, IWUFOfiPmUI @ 00:05:42). [Crescent Kao — qeqvFEGP-7g @ 00:05:38]",
+        "Write the order-fulfillment routine with a duplicate check and a message-and-skip error rule, then re-run a test order to confirm no duplicate invoices (Fazil Automates, 4OmfNbuCmDQ @ 00:03:13). [Fazil Automates — 4OmfNbuCmDQ @ 00:00:32]",
+        "Set reorder point as daily demand times lead days plus safety stock and email it to purchasing every morning (Report Pundit, bX6lGJtCxao @ 00:02:07). [Report Pundit — bX6lGJtCxao @ 00:01:46]",
+        "Audit 3PL pick-pack, inbound and outbound fees monthly, because 30 to 40% of clients are overcharged (Davie Fogarty, 313GvO3pScc @ 01:09:18). [Davie Fogarty — 313GvO3pScc @ 01:06:24]",
+        "Run new Celigo flows in test mode first, then schedule delta flows anywhere from 15 minutes to weekly (Novutech, kjk-aLs-t1g @ 00:36:02). [FlexSync: Shopify Stock & Order Sync — oYy3k8xOKpA @ 00:03:32]"
       ],
       "statutory_citations": [
         {
@@ -5786,7 +5804,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "872a143db3cf20b6"
+      "revision": "d3ff5ec079b1ad3e"
     },
     {
       "id": "Q9",
@@ -5800,7 +5818,7 @@
       "subtitle": "Shopify self-serve returns and exchanges, Loop Returns and AI return apps, the pre-order integration, dropshipping return policies and supplier realities, chargeback prevention and disputes, and product-injury claim exposure",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners treat returns as a budgeted line item, not an emergency. The consensus: publish a plain-language return policy before the first sale (30 days is the common window), ship only with tracking, reply to every customer fast, and refund-and-let-keep on cheap overseas goods where reverse shipping costs more than the item. Dropshipping Deep Dive puts online returns near 19.3%, apparel at 20 to 40%, a $15 Shopify Payments chargeback fee, and CJ's three-day damage-dispute window, then builds a per-order reserve around those figures. Shopify Mastery refunds without a return under $20 and prices in a 3 to 5% buffer. Operators split on deflection versus generosity: Flying Start Online makes refund-seekers ship to a virtual US address, while others push partial refunds, exchanges, store credit, or instant make-it-right resolutions.",
+      "executive_summary": "Practitioners treat returns as a budgeted line item, not an emergency. The consensus: publish a plain-language return policy before the first sale (30 days is the common window), ship only with tracking, reply to every customer fast, and refund-and-let-keep on cheap overseas goods where reverse shipping costs more than the item. Dropshipping Deep Dive puts online returns near 19.3%, apparel at 20 to 40%, a $15 Shopify Payments chargeback fee, and CJ's three-day damage-dispute window, then builds a per-order reserve around those figures. Shopify Mastery refunds without a return under $20 and prices in a 3 to 5% buffer. Operators split on deflection versus generosity: Flying Start Online makes refund-seekers ship to a virtual US address, while others push partial refunds, exchanges, store credit, or instant make-it-right resolutions. [Shopify Mastery — EjZsqaOIDsc @ 00:04:21]",
       "key_metrics": [
         {
           "label": "Online Return Rate Benchmark",
@@ -5808,7 +5826,7 @@
           "value": "About 19.3% of online sales (apparel online commonly 20 to 40%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Roughly one in five online orders comes back in some form; apparel stores are told to plan on the apparel band, not the average.",
-          "source": "Dropshipping Deep Dive ([1L4TNDjsICQ @ 00:02:33])"
+          "source": "[Dropshipping Deep Dive — 1L4TNDjsICQ @ 00:02:33]"
         },
         {
           "label": "Shopify Payments Chargeback Fee",
@@ -5816,7 +5834,7 @@
           "value": "$15 per chargeback, plus the disputed amount pulled from the next payout",
           "confidence": "attributed_practitioner_claim",
           "context": "Evidence window typically 7 to 21 days; amount and fee return only if the seller wins the dispute.",
-          "source": "Dropshipping Deep Dive ([1L4TNDjsICQ @ 00:08:13])"
+          "source": "[Dropshipping Deep Dive — 1L4TNDjsICQ @ 00:08:13]"
         },
         {
           "label": "CJ Damage Dispute Window",
@@ -5824,7 +5842,7 @@
           "value": "3 days from customer receipt (7 days for electronics)",
           "confidence": "attributed_practitioner_claim",
           "context": "Miss the window and the seller holds the entire cost of a damaged item instead of sharing it with the supplier.",
-          "source": "Dropshipping Deep Dive ([1L4TNDjsICQ @ 00:13:07])"
+          "source": "[Dropshipping Deep Dive — 1L4TNDjsICQ @ 00:13:07]"
         },
         {
           "label": "Refund-Without-Return Threshold",
@@ -5832,7 +5850,7 @@
           "value": "Items under $20: almost always refund without requiring a return",
           "confidence": "attributed_practitioner_claim",
           "context": "Return friction is not justified at low item values; issue the refund, mark it resolved, and move on.",
-          "source": "Shopify Mastery ([EjZsqaOIDsc @ 00:04:21])"
+          "source": "[Shopify Mastery — EjZsqaOIDsc @ 00:04:21]"
         }
       ],
       "sections": [
@@ -6453,7 +6471,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "4f5ec543158a6fe7"
+      "revision": "7cab51095eadc24d"
     },
     {
       "id": "Q10",
@@ -6467,7 +6485,7 @@
       "subtitle": "Gorgias help desk and AI Agent setup, pricing, and alternatives, AI handling of \"where is my order\" and damaged-item tickets, Klaviyo email and SMS flows, post-purchase thank-you flows, Recharge subscription flows, and a case study that tripled email revenue",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Support and retention operators agree on one split: AI handles order-status tickets, humans own refunds and exceptions, and Klaviyo post-purchase flows chase the second order, where the profit lives. Macha prices Gorgias AI Agent at $0.90 annual or $1 monthly per automated interaction, with $1.50 over the allowance, and shows the bill climbing as the resolution rate rises. Macha's own agent starts at $299 for 750 tickets and breaks even against Gorgias only near 50% resolution. Amol Walunj sends refunds over $75 to a manager queue. Tarun Brar shows a 3x ROAS first order leaving $26 while the second order earns $60. Derek Stroh targets a repurchase inside 30 to 60 days. The practitioners split on per-resolution versus flat pricing, on 10-minute versus 20-minute delays behind Shopify emails, and on how early to fire offers and review requests.",
+      "executive_summary": "Support and retention operators agree on one split: AI handles order-status tickets, humans own refunds and exceptions, and Klaviyo post-purchase flows chase the second order, where the profit lives. Macha prices Gorgias AI Agent at $0.90 annual or $1 monthly per automated interaction, with $1.50 over the allowance, and shows the bill climbing as the resolution rate rises. Macha's own agent starts at $299 for 750 tickets and breaks even against Gorgias only near 50% resolution. Amol Walunj sends refunds over $75 to a manager queue. Tarun Brar shows a 3x ROAS first order leaving $26 while the second order earns $60. Derek Stroh targets a repurchase inside 30 to 60 days. The practitioners split on per-resolution versus flat pricing, on 10-minute versus 20-minute delays behind Shopify emails, and on how early to fire offers and review requests. [Macha — eusN-cV9bSQ @ 00:04:06]",
       "key_metrics": [
         {
           "label": "Gorgias AI Agent Price Per Automated Interaction",
@@ -6475,7 +6493,7 @@
           "value": "$0.90 annual billing / $1 monthly billing / $1.50 over the plan allowance",
           "confidence": "attributed_practitioner_claim",
           "context": "Macha's pricing breakdown of Gorgias AI Agent, checked 20 Nov 2026. Flow resolutions draw on the same allowance as AI resolutions.",
-          "source": "Macha ([7Ac3MIM55Yc @ 00:00:00])"
+          "source": "[Macha — 7Ac3MIM55Yc @ 00:00:00]"
         },
         {
           "label": "Post-Purchase Flow Open Rate Benchmark",
@@ -6483,7 +6501,7 @@
           "value": "Over 50% average; 74% for the top 10% of senders",
           "confidence": "attributed_practitioner_claim",
           "context": "Tarun Brar calls post-purchase the highest-engagement flow. Placed-order rate is 0.4% on average and 2% for the top 10%.",
-          "source": "Tarun Brar - eCom Email Marketing ([coevagBV6wU @ 00:02:13])"
+          "source": "[Tarun Brar - eCom Email Marketing — coevagBV6wU @ 00:02:13]"
         },
         {
           "label": "Scooch Subscription Retention Result",
@@ -6491,7 +6509,7 @@
           "value": "Churn down 33%, subscriber LTV tripled, ad spend down 48%",
           "confidence": "attributed_practitioner_claim",
           "context": "Milan Raviji's Recharge plus Klaviyo client result. They report revenue fell only 5% while ad spend dropped 48%.",
-          "source": "Milan Raviji│Klaviyo & Email Marketing ([6xiaPZPDBCQ @ 00:00:39])"
+          "source": "Milan Raviji│[Klaviyo & Email Marketing — 6xiaPZPDBCQ @ 00:00:39]"
         },
         {
           "label": "Second-Order Loyalty Window",
@@ -6499,7 +6517,7 @@
           "value": "Repeat purchase inside the first 30 to 60 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Derek Stroh reports that loyalty is much higher when the buyer purchases again within 30 to 60 days of the first order.",
-          "source": "Derek Stroh ([cerX0RFHJ0c @ 00:09:35])"
+          "source": "[Derek Stroh — cerX0RFHJ0c @ 00:09:35]"
         }
       ],
       "sections": [
@@ -7126,7 +7144,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "6e054fa586eb781c"
+      "revision": "bca3fc54a6951b89"
     },
     {
       "id": "Q11",
@@ -7140,7 +7158,7 @@
       "subtitle": "Merchant Center setup for Shopify, titles and product categories, attribute rules, custom labels with Google Sheets, Merchant Center promotions, feed fixes for Performance Max ROAS, organic free listings, and high-ticket SEO niches",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators from Grow My Ads, Ecom Chris, KeyCommerce, Max Crakanthorp and Abdul Rauf Ali converge on one rule: in Shopping and Performance Max, the feed is the targeting, and price is the lever that rules all. They front-load titles with the converting search term, use most of the 150 characters, pick the deepest product category, keep price, sale price and availability identical to the site, and never change product IDs. Street numbers include a 10x click-and-impression jump from a Home Reserve sofa retitle, a 2-3x CTR lift from lifestyle imagery, 20-30% more sales from one winter-jacket retitle, and CPCs 2-3x higher on poorly optimized feeds. Custom labels built through attribute rules, Google Sheets or supplemental feeds segment by margin, price bucket and season. Practitioners split on brand-first versus keyword-first titles, description effort, Google's generative image tools and whether GTINs are essential.",
+      "executive_summary": "Operators from Grow My Ads, Ecom Chris, KeyCommerce, Max Crakanthorp and Abdul Rauf Ali converge on one rule: in Shopping and Performance Max, the feed is the targeting, and price is the lever that rules all. They front-load titles with the converting search term, use most of the 150 characters, pick the deepest product category, keep price, sale price and availability identical to the site, and never change product IDs. Street numbers include a 10x click-and-impression jump from a Home Reserve sofa retitle, a 2-3x CTR lift from lifestyle imagery, 20-30% more sales from one winter-jacket retitle, and CPCs 2-3x higher on poorly optimized feeds. Custom labels built through attribute rules, Google Sheets or supplemental feeds segment by margin, price bucket and season. Practitioners split on brand-first versus keyword-first titles, description effort, Google's generative image tools and whether GTINs are essential. [Grow My Ads — hY8ZBC3A4uQ @ 00:10:45]",
       "key_metrics": [
         {
           "label": "Home Reserve Title Rewrite Lift",
@@ -7148,7 +7166,7 @@
           "value": "10x jump in clicks and impressions",
           "confidence": "attributed_practitioner_claim",
           "context": "Retitling an 'Alley sofa' listing to 'kid and pet friendly sectional sofa... washable' produced a 10x jump in clicks and impressions, and sales rose.",
-          "source": "Grow My Ads ([hY8ZBC3A4uQ @ 00:10:45])"
+          "source": "[Grow My Ads — hY8ZBC3A4uQ @ 00:10:45]"
         },
         {
           "label": "Lifestyle Image CTR Lift",
@@ -7156,7 +7174,7 @@
           "value": "2-3x CTR lift",
           "confidence": "attributed_practitioner_claim",
           "context": "Lifestyle images versus plain product shots in Shopping listings; the white-background main image is kept and lifestyle shots added as additional images.",
-          "source": "Grow My Ads ([hY8ZBC3A4uQ @ 00:13:00])"
+          "source": "[Grow My Ads — hY8ZBC3A4uQ @ 00:13:00]"
         },
         {
           "label": "Converting Search Term Retitle",
@@ -7164,7 +7182,7 @@
           "value": "20-30% more sales in about a week at the same ROAS",
           "confidence": "attributed_practitioner_claim",
           "context": "A winter jacket title was rewritten to match the search term that was already converting.",
-          "source": "Ecom Chris ([d9kULGtUBD4 @ 00:12:01])"
+          "source": "[Ecom Chris — d9kULGtUBD4 @ 00:12:01]"
         },
         {
           "label": "Poorly Optimized Feed CPC Penalty",
@@ -7172,7 +7190,7 @@
           "value": "CPC 2-3x higher",
           "confidence": "attributed_practitioner_claim",
           "context": "Tracked alongside CTR, bounce rate, CVR and ROAS; poorly optimized feeds pay two to three times the CPC.",
-          "source": "Ecom Chris ([XQTEnn-3t0E @ 00:23:16])"
+          "source": "[Ecom Chris — XQTEnn-3t0E @ 00:23:16]"
         }
       ],
       "sections": [
@@ -7791,7 +7809,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "333bff45af17312b"
+      "revision": "3a51d38ad24bf54f"
     },
     {
       "id": "Q12",
@@ -7805,7 +7823,7 @@
       "subtitle": "Shopify CRO to 4x conversion, stage-by-stage scaling from $0 to $10M+, cash-first and bootstrapped scaling (Bottle Keeper, Prestige Labs), when not to scale, financial metrics beyond ROAS, scaling ads on unit economics, the three scaling systems, operations-led growth, and omnichannel personalization and DTC in Europe",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators agree that conversion and scaling are one math problem: revenue per visitor, contribution profit, and CAC payback decide whether more traffic makes money or just more noise. Davie Fogarty puts average Shopify stores at 1 to 3% conversion with the top 1% at 6 to 8%; Chase Chappell pegs the average at 1.4% and charges 7% of conversion for every second of load delay. Adam Callinan builds scale on pricing, AOV, conversion, a negative-log ad-budget curve, and MER over pixel attribution, while Leading Social and Bloom Analytics gate spend on 30 to 60 day payback. Splits are sharp: Justin Lalonde and Hormozi push hero SKUs and brand over SKU sprawl, Paul Waddy argues breadth across categories, and Lalonde insists many owners near $1M want better, not more.",
+      "executive_summary": "Operators agree that conversion and scaling are one math problem: revenue per visitor, contribution profit, and CAC payback decide whether more traffic makes money or just more noise. Davie Fogarty puts average Shopify stores at 1 to 3% conversion with the top 1% at 6 to 8%; Chase Chappell pegs the average at 1.4% and charges 7% of conversion for every second of load delay. Adam Callinan builds scale on pricing, AOV, conversion, a negative-log ad-budget curve, and MER over pixel attribution, while Leading Social and Bloom Analytics gate spend on 30 to 60 day payback. Splits are sharp: Justin Lalonde and Hormozi push hero SKUs and brand over SKU sprawl, Paul Waddy argues breadth across categories, and Lalonde insists many owners near $1M want better, not more. [Davie Fogarty Mentors — A-7pTamjBIw @ 00:01:26]",
       "key_metrics": [
         {
           "label": "Conversion Loss Per Second Of Load Delay",
@@ -7813,7 +7831,7 @@
           "value": "7% decrease in conversion rate for every 1-second delay",
           "confidence": "attributed_practitioner_claim",
           "context": "Chappell names high-resolution images as the biggest speed drag and fixes them with the Tiny Image Optimizer app before any other CRO work.",
-          "source": "Chase Chappell ([daDsoHXE52A @ 00:01:49])"
+          "source": "[Chase Chappell — daDsoHXE52A @ 00:01:49]"
         },
         {
           "label": "Price Increase Survival Threshold",
@@ -7821,7 +7839,7 @@
           "value": "$20 to $25 likely survives a 25% conversion-rate drop",
           "confidence": "attributed_practitioner_claim",
           "context": "Callinan tests price increases in 5, 10 and 20% steps after moving his own product from $20 to $40 over two years.",
-          "source": "Adam Callinan ([VCXWZQgbKXw @ 00:17:28])"
+          "source": "[Adam Callinan — VCXWZQgbKXw @ 00:17:28]"
         },
         {
           "label": "CAC Payback Window For Confident Scaling",
@@ -7829,7 +7847,7 @@
           "value": "30 to 60 days; six months or more means you are financing growth",
           "confidence": "attributed_practitioner_claim",
           "context": "Leading Social uses payback period to decide whether to scale and to size the working capital that growth will require.",
-          "source": "Leading Social ([KpmUvCBEKK4 @ 00:01:48])"
+          "source": "[Leading Social — KpmUvCBEKK4 @ 00:01:48]"
         },
         {
           "label": "Abandoned Cart Recovery Rate",
@@ -7837,7 +7855,7 @@
           "value": "15-30% of carts recovered at 10-15x ROI",
           "confidence": "attributed_practitioner_claim",
           "context": "Chappell runs AI SMS recovery where the bot offers a 5% or 10% discount; Heights District recovered +$60K in month one.",
-          "source": "Chase Chappell ([daDsoHXE52A @ 00:23:30])"
+          "source": "[Chase Chappell — daDsoHXE52A @ 00:23:30]"
         }
       ],
       "sections": [
@@ -8456,11 +8474,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "0be879cd3894c522"
+      "revision": "f25008eb0ef0a09b"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73095,
+  "total_word_count": 73256,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol021_automated_e_commerce_corpus.json.",
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:36Z"
 }

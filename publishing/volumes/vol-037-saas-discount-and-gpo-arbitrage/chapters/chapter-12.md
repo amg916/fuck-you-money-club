@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the seat is no longer the whole price; it survives as a base fee wrapped in credits, metered overage, and contractual uplifts. Hybrid models are gaining share, with one Growth Unhinged cut showing hybrid rising from 27% to 41% and posting 105% net revenue retention, while AI drags classical 85% to 95% gross margins toward roughly 50%. The heaviest users drive losses: a P90 user can cost five times a P50 user, and unlimited AI let about 5% of heavy users bleed an image-generation company. Street mechanics include fixed or maximum renewal uplifts enforced in quoting software, 3% to 7% escalators that open at seven, 60% gross margin targets at P50, 90-day repricing, and price-last validation decks. Disagreement centers on repricing cadence, whether outcome pricing works, and whether hybrids simply revive shelfware risk.
+Practitioners agree the seat is no longer the whole price; it survives as a base fee wrapped in credits, metered overage, and contractual uplifts. Hybrid models are gaining share, with one Growth Unhinged cut showing hybrid rising from 27% to 41% and posting 105% net revenue retention, while AI drags classical 85% to 95% gross margins toward roughly 50%. The heaviest users drive losses: a P90 user can cost five times a P50 user, and unlimited AI let about 5% of heavy users bleed an image-generation company. Street mechanics include fixed or maximum renewal uplifts enforced in quoting software, 3% to 7% escalators that open at seven, 60% gross margin targets at P50, 90-day repricing, and price-last validation decks. Disagreement centers on repricing cadence, whether outcome pricing works, and whether hybrids simply revive shelfware risk. [The Innovation Attorney — ubYfOw6FSPA @ 00:10:16]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Hybrid pricing net revenue retention | 105% (vs 102% subscription, 100% outcome, 99% consumption) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Innovation Attorney ([ubYfOw6FSPA @ 00:09:42]) |
-| AI-era gross margin compression | 85% to 95% classical SaaS gross margin falls to about 50% with AI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Champion Leadership ([jOL79tUtq3o @ 00:06:14]) |
-| Post-2020 startups on usage or outcome pricing | 56% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Andrew Garberson ([l1Q6q8yDjTQ @ 00:01:21]) |
-| Contract price escalator range | 3% to 7% per year (Salesforce runs 7%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Champion Leadership ([jOL79tUtq3o @ 00:29:27]) |
+| Hybrid pricing net revenue retention | 105% (vs 102% subscription, 100% outcome, 99% consumption) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Innovation Attorney — ubYfOw6FSPA @ 00:09:42] |
+| AI-era gross margin compression | 85% to 95% classical SaaS gross margin falls to about 50% with AI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Champion Leadership — jOL79tUtq3o @ 00:06:14] |
+| Post-2020 startups on usage or outcome pricing | 56% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Andrew Garberson — l1Q6q8yDjTQ @ 00:01:21] |
+| Contract price escalator range | 3% to 7% per year (Salesforce runs 7%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Champion Leadership — jOL79tUtq3o @ 00:29:27] |
 
 ## The Practitioner Consensus: The Seat Survives Only as a Base Fee
 

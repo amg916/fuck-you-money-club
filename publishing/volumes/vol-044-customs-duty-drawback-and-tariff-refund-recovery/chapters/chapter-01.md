@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Licensed brokers, drawback specialists, and KPMG's trade group converge on one pitch: Customs refunds 99% of duties, taxes, and fees on imports later exported or destroyed, keeps 1%, and lets first-time claimants reach back five years from import. Estimates of the unclaimed pool range from a $2 billion opportunity with only $300 million claimed to 70-80% of eligible refunds left on the table. The street mechanics hinge on HTS-level substitution under TFTEA, which lets domestic or duty-free exports offset Section 301 China duties, plus waiver of prior notice and accelerated payment privileges that pay in roughly 30 days or 4-6 weeks. Specialists bill a percentage of recovery, around 10% as a starting point. Practitioners split on Section 232 and trade remedy eligibility, the filing clock, and the minimum recovery worth chasing.
+Licensed brokers, drawback specialists, and KPMG's trade group converge on one pitch: Customs refunds 99% of duties, taxes, and fees on imports later exported or destroyed, keeps 1%, and lets first-time claimants reach back five years from import. Estimates of the unclaimed pool range from a $2 billion opportunity with only $300 million claimed to 70-80% of eligible refunds left on the table. The street mechanics hinge on HTS-level substitution under TFTEA, which lets domestic or duty-free exports offset Section 301 China duties, plus waiver of prior notice and accelerated payment privileges that pay in roughly 30 days or 4-6 weeks. Specialists bill a percentage of recovery, around 10% as a starting point. Practitioners split on Section 232 and trade remedy eligibility, the filing clock, and the minimum recovery worth chasing. [Evana — 6bp1bi4-zH4 @ 00:03:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Refund Ceiling on Eligible Duties, Taxes and Fees | 99% refunded; Customs keeps 1% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Connecticut District Export Council ([bOFLeOBOaF0 @ 00:06:41]) |
-| Share of Eligible Drawback Left Unclaimed | 70-80% annually; $10-12 billion unclaimed against about $33 billion processed in 2022 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | USA Customs Clearance ([QX8vx-rrO4A @ 00:00:52]) |
-| Accelerated Payment Turnaround | About 30 days from filing; approval can take Customs 120 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | International Trade Council ([O5a8FOALaXk @ 00:45:22]) |
-| Drawback Specialist Fee Benchmark | About 10% of recovery as a starting point | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | International Trade Council ([O5a8FOALaXk @ 00:59:22]) |
+| Refund Ceiling on Eligible Duties, Taxes and Fees | 99% refunded; Customs keeps 1% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Connecticut District Export Council — bOFLeOBOaF0 @ 00:06:41] |
+| Share of Eligible Drawback Left Unclaimed | 70-80% annually; $10-12 billion unclaimed against about $33 billion processed in 2022 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [USA Customs Clearance — QX8vx-rrO4A @ 00:00:52] |
+| Accelerated Payment Turnaround | About 30 days from filing; approval can take Customs 120 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [International Trade Council — O5a8FOALaXk @ 00:45:22] |
+| Drawback Specialist Fee Benchmark | About 10% of recovery as a starting point | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [International Trade Council — O5a8FOALaXk @ 00:59:22] |
 
 ## Section 1: The Practitioner Consensus: 99%, Five Years, and the Paper Trail
 

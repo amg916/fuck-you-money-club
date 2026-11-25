@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-HeirSearch, Leslie Lawson, and Eileen O'Duill describe a business built on identifying the correct family, tracing living relatives, and documenting kinship. PBI adds a two-source relationship check and a second reviewer. The commercial models diverge: Lawson bills hourly, HeirSearch rejects percentage fees, Fraser and Fraser offers four charging options, and John and Char describe a one-third recovery commission. Filmed cases show the work behind those fees: surname variants, missing certificates, door knocks, uncertain assets, and beneficiaries who refuse to sign. Finders reports international property recoveries but also research written off when a will appears. Probate TV's counterweight is independent verification: official-looking references and telephone numbers do not establish that an inheritance letter is genuine.
+HeirSearch, Leslie Lawson, and Eileen O'Duill describe a business built on identifying the correct family, tracing living relatives, and documenting kinship. PBI adds a two-source relationship check and a second reviewer. The commercial models diverge: Lawson bills hourly, HeirSearch rejects percentage fees, Fraser and Fraser offers four charging options, and John and Char describe a one-third recovery commission. Filmed cases show the work behind those fees: surname variants, missing certificates, door knocks, uncertain assets, and beneficiaries who refuse to sign. Finders reports international property recoveries but also research written off when a will appears. Probate TV's counterweight is independent verification: official-looking references and telephone numbers do not establish that an inheritance letter is genuine. [My Lawyer In Spain — ywaYY4cPtAY @ 00:24:32]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| PBI relative-location result | Over 95% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PBI Research Services ([rR4YCKGVNmg @ 00:11:55]) |
-| Fraser and Fraser charging options | 4 fee options | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fraser and Fraser ([EPZo6YVIMi4 @ 00:00:03]) |
-| Wilkerson's stated recovery-fee range | 10% to 40% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Funds 101 ([TTMtgtc31k4 @ 00:04:26]) |
-| John and Char's stated commission | One-third | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Heir Hunters International ([A8ywogOJn9I @ 00:14:32]) |
+| PBI relative-location result | Over 95% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PBI Research Services — rR4YCKGVNmg @ 00:11:55] |
+| Fraser and Fraser charging options | 4 fee options | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fraser and Fraser — EPZo6YVIMi4 @ 00:00:03] |
+| Wilkerson's stated recovery-fee range | 10% to 40% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Funds 101 — TTMtgtc31k4 @ 00:04:26] |
+| John and Char's stated commission | One-third | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Heir Hunters International — A8ywogOJn9I @ 00:14:32] |
 
 ## The Practitioner Consensus
 

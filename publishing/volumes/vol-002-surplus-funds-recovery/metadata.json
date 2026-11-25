@@ -61,7 +61,7 @@
   "title": "SURPLUS FUNDS RECOVERY",
   "subtitle": "Find the Funds, Prove the Claim, Reach Owners and Heirs, and Build a Repeatable Recovery Pipeline",
   "chapter_count": 12,
-  "total_word_count": 68341,
+  "total_word_count": 68423,
   "expert_youtube_link_count": 194,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T01:10:44Z"
+  "updated_at": "2026-11-25T14:39:51Z",
+  "provenance_verification": {
+    "volume_id": "vol-002-surplus-funds-recovery",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "1420fc7d5827c48e46f3334019397776f055c8b0331c59a48759d0be99392a05",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Ted Thomas, Bob Diamond, Tax Sale Academy, and Overage Acquisition describe the same starting point: an auction generate",
+        "references": [
+          {
+            "channel": "Overage Acquisition",
+            "video_id": "q2gk3WmK5xs",
+            "cited_sec": 286,
+            "ceil_bound": 397,
+            "lexical_overlap": 42
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Illustrated tax-sale overage $90,000 Overage Acquisition illustrates a $100,000 auction sale against $10,000 in back tax",
+        "references": [
+          {
+            "channel": "Overage Acquisition",
+            "video_id": "zed9ZTbgUfI",
+            "cited_sec": 50,
+            "ceil_bound": 153,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Batch skip-tracing example $14 to $15 for 100 leads Eric Richardson quotes this batch cost for Skip Matrix using the cod",
+        "references": [
+          {
+            "channel": "Money Making Juggernaut",
+            "video_id": "_vsvjD8JvgU",
+            "cited_sec": 175,
+            "ceil_bound": 284,
+            "lexical_overlap": 21
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Student mail-campaign cost $0.85 per letter; $850 for 1,000 letters A student in Richardson's webinar reports 20 cents f",
+        "references": [
+          {
+            "channel": "Money Making Juggernaut",
+            "video_id": "vs2o6Zz48Oc",
+            "cited_sec": 1106,
+            "ceil_bound": 1416,
+            "lexical_overlap": 19
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Diamond's reported mathematical average $52,000 average claim Diamond reports this average in the 2024 discussion and de",
+        "references": [
+          {
+            "channel": "Bob Diamond - America's Tax Sale Attorney",
+            "video_id": "3GWaY7tvULM",
+            "cited_sec": 742,
+            "ceil_bound": 1607,
+            "lexical_overlap": 13
+          }
+        ]
+      }
+    ]
+  }
 }

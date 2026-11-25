@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Relator counsel, a former EDVA U.S. Attorney, a DOJ fraud-section alumna and contractor-side defense firms converge on one point: since DOJ's October 2021 Civil Cyber-Fraud Initiative, a cybersecurity gap stops being a fixable contract defect and becomes a knowing false claim the moment an invoice goes out. Three theories drive the cases: deficient cyber products or services, misrepresented controls such as NIST 800-171 and SPRS certifications, and late incident reporting. The economics are brutal: treble damages, per-claim penalties quoted from about $11,665 to $28,619, relator shares of 15-30%, and settlements ranging from Georgia Tech's roughly $1M to Aerojet Rocketdyne's $9M. The pipeline is insider-fed, led by overworked security officers who say nobody listened. Practitioners split on whether a misrepresented security posture is automatically material, whether a breach is needed to prove materiality, and how hard relator counsel should push the government during the seal period.
+Relator counsel, a former EDVA U.S. Attorney, a DOJ fraud-section alumna and contractor-side defense firms converge on one point: since DOJ's October 2021 Civil Cyber-Fraud Initiative, a cybersecurity gap stops being a fixable contract defect and becomes a knowing false claim the moment an invoice goes out. Three theories drive the cases: deficient cyber products or services, misrepresented controls such as NIST 800-171 and SPRS certifications, and late incident reporting. The economics are brutal: treble damages, per-claim penalties quoted from about $11,665 to $28,619, relator shares of 15-30%, and settlements ranging from Georgia Tech's roughly $1M to Aerojet Rocketdyne's $9M. The pipeline is insider-fed, led by overworked security officers who say nobody listened. Practitioners split on whether a misrepresented security posture is automatically material, whether a breach is needed to prove materiality, and how hard relator counsel should push the government during the seal period. [Jones Day — ah8GhXnbe-8 @ 00:02:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Relator Share of Government Recovery | 15% to 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ClearanceJobs ([j_QEFJG-ON4 @ 00:05:12]) |
-| Per-Claim Civil Penalty (July 2025) | $14,308 to $28,619 per claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UAP Legion ([Y9DOny35SW0 @ 00:03:15]) |
-| Aerojet Rocketdyne Cyber Settlement | $9M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Thompson Coburn LLP ([CNlX3Qfdluw @ 00:31:43]) |
-| Average Qui Tam Lifecycle | 2 to 3 years from filing to resolution | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ClearanceJobs ([j_QEFJG-ON4 @ 00:15:32]) |
+| Relator Share of Government Recovery | 15% to 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ClearanceJobs — j_QEFJG-ON4 @ 00:05:12] |
+| Per-Claim Civil Penalty (July 2025) | $14,308 to $28,619 per claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UAP Legion — Y9DOny35SW0 @ 00:03:15] |
+| Aerojet Rocketdyne Cyber Settlement | $9M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Thompson Coburn LLP — CNlX3Qfdluw @ 00:31:43] |
+| Average Qui Tam Lifecycle | 2 to 3 years from filing to resolution | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ClearanceJobs — j_QEFJG-ON4 @ 00:15:32] |
 
 ## Section 1: The Practitioner Consensus
 

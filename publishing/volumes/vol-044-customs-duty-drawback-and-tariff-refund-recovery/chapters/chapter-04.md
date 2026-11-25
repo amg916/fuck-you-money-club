@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Customs refund operators agree that liquidation status decides everything. Unliquidated entries move through PSC or CAPE, and liquidated entries get a protest inside 180 days. Older liquidated IEEPA entries need entry-specific court orders, while CBP processes $80B on the unliquidated side. Section 301 drawback recovers up to 99% through ACE-only filing, but AD/CVD goods sit outside drawback entirely. AD/CVD scope language also overrides the HTS code, which exposes importers to retroactive 250% bills after clean 0% clearances. Bond specialists treat the bond as a revenue guarantee, not insurance. They size it at 10% of trailing annual duties, taxes and fees, with a $50K floor, and warn that one-size bumps fail nine times out of 10. Practitioners split on refund odds: Great Lakes Customs Law reports very successful protests, while CSIS panelists say small importers lose and DOJ is banking on fatigue.
+Customs refund operators agree that liquidation status decides everything. Unliquidated entries move through PSC or CAPE, and liquidated entries get a protest inside 180 days. Older liquidated IEEPA entries need entry-specific court orders, while CBP processes $80B on the unliquidated side. Section 301 drawback recovers up to 99% through ACE-only filing, but AD/CVD goods sit outside drawback entirely. AD/CVD scope language also overrides the HTS code, which exposes importers to retroactive 250% bills after clean 0% clearances. Bond specialists treat the bond as a revenue guarantee, not insurance. They size it at 10% of trailing annual duties, taxes and fees, with a $50K floor, and warn that one-size bumps fail nine times out of 10. Practitioners split on refund odds: Great Lakes Customs Law reports very successful protests, while CSIS panelists say small importers lose and DOJ is banking on fatigue. [Freightos — cIMBwZ9J60I @ 00:00:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Section 301 Drawback Recovery Ceiling | Up to 99% of duties paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | USA Customs Clearance ([khfmXSwD3DE @ 00:01:40]) |
-| Continuous Bond Sufficiency Formula | Annual duties, taxes and fees x 10%, $50K minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Trade Risk Guaranty ([M68ZVWdgp9I @ 00:02:15]) |
-| CAPE Refunds Paid vs. Estimated Pool | $100B paid of about $166B by July 31 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Trade Winds Report ([xJrKO4dLXJ4 @ 00:02:34]) |
-| AD/CVD Penalty Duty Range | 50% to over 300% of value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ask The Customs Manager ([Ze1pOvT4KsI @ 00:01:18]) |
+| Section 301 Drawback Recovery Ceiling | Up to 99% of duties paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [USA Customs Clearance — khfmXSwD3DE @ 00:01:40] |
+| Continuous Bond Sufficiency Formula | Annual duties, taxes and fees x 10%, $50K minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Trade Risk Guaranty — M68ZVWdgp9I @ 00:02:15] |
+| CAPE Refunds Paid vs. Estimated Pool | $100B paid of about $166B by July 31 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Trade Winds Report — xJrKO4dLXJ4 @ 00:02:34] |
+| AD/CVD Penalty Duty Range | 50% to over 300% of value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ask The Customs Manager — Ze1pOvT4KsI @ 00:01:18] |
 
 ## Section 1: The Practitioner Consensus
 

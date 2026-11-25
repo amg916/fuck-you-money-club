@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that modern shale wells front-load their value. Steven Hatcher says 70-80% of volume comes in the first two years, Mr. Business models a 60-70% first-year decline, and Troy Eckard warns that the first royalty check bundles one to five months of production. The street toolkit is Arps-style decline curve analysis: hyperbolic fits with b capped near 1.3, exponential tails around 8%, flowback excluded, and economic limits solved where revenue equals operating cost. TopDogEngineer used that method to reach 140.3 bbl/month. Valuation layers price and development timing on the curve, from Matt Sands's 50-70x three-month-royalty multiple up to full NPV10 builds. Disagreements center on three questions: whether to fit an average type curve or each well, whether type curves are useful for PDP, and how far auction comps can be trusted.
+Practitioners agree that modern shale wells front-load their value. Steven Hatcher says 70-80% of volume comes in the first two years, Mr. Business models a 60-70% first-year decline, and Troy Eckard warns that the first royalty check bundles one to five months of production. The street toolkit is Arps-style decline curve analysis: hyperbolic fits with b capped near 1.3, exponential tails around 8%, flowback excluded, and economic limits solved where revenue equals operating cost. TopDogEngineer used that method to reach 140.3 bbl/month. Valuation layers price and development timing on the curve, from Matt Sands's 50-70x three-month-royalty multiple up to full NPV10 builds. Disagreements center on three questions: whether to fit an average type curve or each well, whether type curves are useful for PDP, and how far auction comps can be trusted. [Matt Sands — VYytHJ0lMVw @ 00:38:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Shale two-year recovery share | 70-80% of total well volume within the first two years of production | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| Minerals Guy ([CiR-w5lHfvI @ 00:11:46]) |
-| Producing royalty valuation multiple | 50-70x the average of the last 3 months of royalty, up to 100x in hot areas | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([86mQK92f7Bg @ 00:29:36]) |
-| DIY decline fit constraints | b-factor below 1.3 with an 8% terminal decline | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([VYytHJ0lMVw @ 00:38:39]) |
-| Economic limit rate | 140.3 bbl/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TopDogEngineer ([4mzbNb16NQc @ 00:08:25]) |
+| Shale two-year recovery share | 70-80% of total well volume within the first two years of production | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| [Minerals Guy — CiR-w5lHfvI @ 00:11:46] |
+| Producing royalty valuation multiple | 50-70x the average of the last 3 months of royalty, up to 100x in hot areas | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — 86mQK92f7Bg @ 00:29:36] |
+| DIY decline fit constraints | b-factor below 1.3 with an 8% terminal decline | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — VYytHJ0lMVw @ 00:38:39] |
+| Economic limit rate | 140.3 bbl/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TopDogEngineer — 4mzbNb16NQc @ 00:08:25] |
 
 ## Section 1: The Practitioner Consensus
 

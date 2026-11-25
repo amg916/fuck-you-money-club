@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Sell the business problem before the AI. Michael Reimer diagnoses missed calls, response delays, and customer value; Lily Latzo packages one workflow, a one-page offer, and a five-minute demo. Ian Cushing turns local cold-email replies into phone conversations, while Tom Gaddis opens relationships through directory listings and audits. Johnny automates research and personalization but keeps appointment setting human. Aaron Shepherd's volume experiment generated about 20 booked meetings while missing its sending target after infrastructure problems. Practitioners split over direct pitches versus conversation-first outreach, automated versus human replies, and free versus paid entry offers. Beyond individual builds, Bennett Black sells catalog systems and micro-SaaS, Rico Parnaste teaches team training, and Aletto extends implementation into proposals, onboarding, reporting, and customer success.
+Sell the business problem before the AI. Michael Reimer diagnoses missed calls, response delays, and customer value; Lily Latzo packages one workflow, a one-page offer, and a five-minute demo. Ian Cushing turns local cold-email replies into phone conversations, while Tom Gaddis opens relationships through directory listings and audits. Johnny automates research and personalization but keeps appointment setting human. Aaron Shepherd's volume experiment generated about 20 booked meetings while missing its sending target after infrastructure problems. Practitioners split over direct pitches versus conversation-first outreach, automated versus human replies, and free versus paid entry offers. Beyond individual builds, Bennett Black sells catalog systems and micro-SaaS, Rico Parnaste teaches team training, and Aletto extends implementation into proposals, onboarding, reporting, and customer success. [Aletto — IfS3QohXxG8 @ 00:12:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Lily's reported outreach sprint | 3 AI automation clients in 7 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lily Latzo \| AI Automation ([NjvNF17_97w @ 00:00:01]) |
-| HousePro's typical local outbound volume | 2,000–4,000 emails monthly; 8–12 warm qualified billable leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Workbench ([NT0JXm1lCyE @ 00:17:04]) |
-| GrowthFlare's counted meeting outcome | About 20 booked meetings | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Aaron Shepherd \| GrowthFlare ([RQg5jgraVg8 @ 00:19:17]) |
-| Aletto's unconfirmed-call show-rate change | 20% to 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Aletto ([IfS3QohXxG8 @ 00:09:07]) |
+| Lily's reported outreach sprint | 3 AI automation clients in 7 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lily Latzo \| [AI Automation — NjvNF17_97w @ 00:00:01] |
+| HousePro's typical local outbound volume | 2,000–4,000 emails monthly; 8–12 warm qualified billable leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Workbench — NT0JXm1lCyE @ 00:17:04] |
+| GrowthFlare's counted meeting outcome | About 20 booked meetings | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Aaron Shepherd \| [GrowthFlare — RQg5jgraVg8 @ 00:19:17] |
+| Aletto's unconfirmed-call show-rate change | 20% to 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Aletto — IfS3QohXxG8 @ 00:09:07] |
 
 ## The Practitioner Consensus
 

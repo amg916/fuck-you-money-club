@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Pharmacy benefit managers sit between plan sponsors, drugmakers, wholesalers and pharmacies, and every practitioner here agrees the money is made in the gaps between contracts the buyer never sees. Three PBMs, CVS Caremark, Express Scripts and OptumRx, control roughly 80 to 85 percent of the market, run the formulary auction, and own mail-order and specialty pharmacies. The street math is consistent: brand rebates priced as a percentage of list (PBM retention estimated at 20 to 45 percent), generic spread pricing ($6 billed, $2 paid to the pharmacy, 30 cents acquisition cost), and one worked example extracting $175 gross from a single $1,000 specialty script. Practitioners split on remedies: transparent pass-through PBMs and carve-outs versus legislated delinking and fiduciary duties, with ERISA preemption already knocking back state reform in Oklahoma.
+Pharmacy benefit managers sit between plan sponsors, drugmakers, wholesalers and pharmacies, and every practitioner here agrees the money is made in the gaps between contracts the buyer never sees. Three PBMs, CVS Caremark, Express Scripts and OptumRx, control roughly 80 to 85 percent of the market, run the formulary auction, and own mail-order and specialty pharmacies. The street math is consistent: brand rebates priced as a percentage of list (PBM retention estimated at 20 to 45 percent), generic spread pricing ($6 billed, $2 paid to the pharmacy, 30 cents acquisition cost), and one worked example extracting $175 gross from a single $1,000 specialty script. Practitioners split on remedies: transparent pass-through PBMs and carve-outs versus legislated delinking and fiduciary duties, with ERISA preemption already knocking back state reform in Oklahoma. [Vault of Profit — 351RCg-LQ6I @ 00:10:55]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| PBM share of manufacturer rebate retained | 55 to 80 percent passed to the plan; PBM keeps 20 to 45 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([vT0NNXYjQ_Y @ 00:03:31]) |
-| Generic spread stack per monthly script | $30 AWP; plan pays $6; pharmacy paid $2 MAC; NADAC 30 cents | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([-xH2R8NZ4pU @ 00:16:24]) |
-| Spread game net retained on one fill | $92 retained on a $10 pharmacy payment invoiced at $112 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RxPreferred ([15IQO_jTMUM @ 00:01:17]) |
-| Gross PBM extraction on a $1,000 specialty script | $175 ($90 spread + $80 rebate retention + $5 admin fee) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vault of Profit ([351RCg-LQ6I @ 00:07:49]) |
+| PBM share of manufacturer rebate retained | 55 to 80 percent passed to the plan; PBM keeps 20 to 45 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:03:31] |
+| Generic spread stack per monthly script | $30 AWP; plan pays $6; pharmacy paid $2 MAC; NADAC 30 cents | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — -xH2R8NZ4pU @ 00:16:24] |
+| Spread game net retained on one fill | $92 retained on a $10 pharmacy payment invoiced at $112 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RxPreferred — 15IQO_jTMUM @ 00:01:17] |
+| Gross PBM extraction on a $1,000 specialty script | $175 ($90 spread + $80 rebate retention + $5 admin fee) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vault of Profit — 351RCg-LQ6I @ 00:07:49] |
 
 ## The Practitioner Consensus
 
@@ -133,12 +133,12 @@ The third trap lives in PBM-owned pharmacies. RxPreferred's repackaging game lur
 
 ## Action Checklist
 
-- [ ] Learn the seven-player money flow cold, plan sponsor, health plan, PBM, manufacturer, wholesaler, pharmacy and patient, until you can redraw it on a napkin (AHealthcareZ - Healthcare Finance Explained, vT0NNXYjQ_Y @ 00:00:50).
-- [ ] If self-funded, carve the PBM out of the medical carrier and bid small independents or a competing insurer's PBM (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:12:22).
-- [ ] Partner with a transparent PBM that passes 100 percent of manufacturer rebates and discounts to the plan sponsor, and run fee-discovery tools to surface hidden PBM fees (Benefits On The Fly, 0ga6iJF0H1I @ 00:01:57).
-- [ ] Push for a flat, non-percentage fee per claim so PBM compensation is delinked from drug price, rebate retention and spread (American Health Law Association, bO0c-bD-CEA @ 00:16:42).
-- [ ] Audit the formulary for low-efficacy, heavily advertised drugs and steer to evidence-proven medications that cost a fraction as much (Benefits On The Fly, 0ga6iJF0H1I @ 00:02:12).
-- [ ] Check generic cash prices against the copay, since a $1.80 cash cream beat a $10 copay, and use first-line generics like methotrexate before jumping to specialty drugs (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:04:25).
+- [ ] Learn the seven-player money flow cold, plan sponsor, health plan, PBM, manufacturer, wholesaler, pharmacy and patient, until you can redraw it on a napkin (AHealthcareZ - Healthcare Finance Explained, vT0NNXYjQ_Y @ 00:00:50). [AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:03:31]
+- [ ] If self-funded, carve the PBM out of the medical carrier and bid small independents or a competing insurer's PBM (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:12:22). [Vault of Profit — 351RCg-LQ6I @ 00:10:55]
+- [ ] Partner with a transparent PBM that passes 100 percent of manufacturer rebates and discounts to the plan sponsor, and run fee-discovery tools to surface hidden PBM fees (Benefits On The Fly, 0ga6iJF0H1I @ 00:01:57). [Benefits On The Fly — 0ga6iJF0H1I @ 00:01:57]
+- [ ] Push for a flat, non-percentage fee per claim so PBM compensation is delinked from drug price, rebate retention and spread (American Health Law Association, bO0c-bD-CEA @ 00:16:42). [American Health Law Association — bO0c-bD-CEA @ 00:16:42]
+- [ ] Audit the formulary for low-efficacy, heavily advertised drugs and steer to evidence-proven medications that cost a fraction as much (Benefits On The Fly, 0ga6iJF0H1I @ 00:02:12). [Benefits On The Fly — 0ga6iJF0H1I @ 00:01:57]
+- [ ] Check generic cash prices against the copay, since a $1.80 cash cream beat a $10 copay, and use first-line generics like methotrexate before jumping to specialty drugs (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:04:25). [CancerCare — f8oI5KtxoXM @ 00:03:45]
 
 ## Statutory & Primary Authorities
 

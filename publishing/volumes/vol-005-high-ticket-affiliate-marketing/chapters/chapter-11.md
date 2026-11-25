@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on relevant readers, strong editorial value, and acquisition payback rather than raw subscriber totals. Louis Nicholls concentrates monetization in signup flows and early emails; Office Party reports buying subscribers for less than its SparkLoop earnings after expensive initial tests. Matt McGarry and Gunnar Holm connect ad creative, landing-page promises, and downstream engagement. Marketing Max reports moving landing-page conversion from 7% to 35%. Josh Spector sells outcomes and expertise, while Geoff Sharpe and Ryan Sneddon demonstrate different local membership and advertising models. Disagreements concern organic versus paid growth, onboarding intensity, referral rewards, and page design. Colton Sakamoto demonstrates Beehiiv installation, but Wanda Zelaya reports final rejection from paid recommendations. Jen Ransom adds expensive affiliate training and offer-dependency risks.
+Practitioners converge on relevant readers, strong editorial value, and acquisition payback rather than raw subscriber totals. Louis Nicholls concentrates monetization in signup flows and early emails; Office Party reports buying subscribers for less than its SparkLoop earnings after expensive initial tests. Matt McGarry and Gunnar Holm connect ad creative, landing-page promises, and downstream engagement. Marketing Max reports moving landing-page conversion from 7% to 35%. Josh Spector sells outcomes and expertise, while Geoff Sharpe and Ryan Sneddon demonstrate different local membership and advertising models. Disagreements concern organic versus paid growth, onboarding intensity, referral rewards, and page design. Colton Sakamoto demonstrates Beehiiv installation, but Wanda Zelaya reports final rejection from paid recommendations. Jen Ransom adds expensive affiliate training and offer-dependency risks. [Jen Ransom — 6sEWUIZ-3R0 @ 00:03:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Marketing Max landing-page conversion | 7% to 35% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SparkLoop ([wW2Mpe3uxT8 @ 00:27:40]) |
-| Office Party optimized acquisition cost | $0.50–$1.50 per subscriber | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SparkLoop ([6rbq9lhZYqY @ 00:14:09]) |
-| Lookout membership revenue share | Approximately 75% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SparkLoop ([7x3W0vKolWY @ 00:12:03]) |
-| Naptown annual revenue distinction | $200,000 previous year; $350,000 interview-year target | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SparkLoop ([55VTgJoSWco @ 00:37:00]) |
+| Marketing Max landing-page conversion | 7% to 35% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SparkLoop — wW2Mpe3uxT8 @ 00:27:40] |
+| Office Party optimized acquisition cost | $0.50–$1.50 per subscriber | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SparkLoop — 6rbq9lhZYqY @ 00:14:09] |
+| Lookout membership revenue share | Approximately 75% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SparkLoop — 7x3W0vKolWY @ 00:12:03] |
+| Naptown annual revenue distinction | $200,000 previous year; $350,000 interview-year target | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SparkLoop — 55VTgJoSWco @ 00:37:00] |
 
 ## The Practitioner Consensus
 

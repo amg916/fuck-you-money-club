@@ -61,7 +61,7 @@
   "title": "COMMERCIAL LEAD GENERATION",
   "subtitle": "Own the Asset, Price Backward from Buyer ROAS, and Touch Every Lead in Minutes - Pay-Per-Lead Arbitrage, Waterfall-Verified Lists, Protected Sending Fleets, One-to-One Consent and Ping-Post Routing from the Operators Who Run Them",
   "chapter_count": 12,
-  "total_word_count": 71995,
+  "total_word_count": 72096,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:08Z",
+  "provenance_verification": {
+    "volume_id": "vol-008-commercial-lead-generation",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "8518dd5a64d15e80f91cfc0ad01187804814e735e9d191e99027a54de6c625fa",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Operators who left retainers agree that the money in commercial lead generation comes from owned assets: one niche, one ",
+        "references": [
+          {
+            "channel": "Billy Robinson",
+            "video_id": "-_uHG2CwBjA",
+            "cited_sec": 90,
+            "ceil_bound": 734,
+            "lexical_overlap": 22
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Pay-per-lead scale after leaving retainers $80K/month agency to $250K/month in lead sales Robinson scaled from a roughly",
+        "references": [
+          {
+            "channel": "Billy Robinson",
+            "video_id": "NStq42nosUk",
+            "cited_sec": 369,
+            "ceil_bound": 443,
+            "lexical_overlap": 19
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Buyer ROAS floor used to set lead price 2x to 3x minimum client ROAS Ceroy, reporting $600K a month, works every lead pr",
+        "references": [
+          {
+            "channel": "Hunter Ceroy",
+            "video_id": "0Cfp-Fc0sag",
+            "cited_sec": 27,
+            "ceil_bound": 509,
+            "lexical_overlap": 7
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Unit margin on $1k of lead spend $1,400 profit on $2,400 revenue (58% margin) At a $25 CPL, $1k of spend buys 40 leads s",
+        "references": [
+          {
+            "channel": "Kelly Joseph",
+            "video_id": "muQkzU3fXJY",
+            "cited_sec": 353,
+            "ceil_bound": 2899,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "20-client pay-per-lead P&L $75K/month revenue, just under $40K cost, $35K profit Costs are media 25K, AI 500, GHL 300, c",
+        "references": [
+          {
+            "channel": "Billy Robinson",
+            "video_id": "-_uHG2CwBjA",
+            "cited_sec": 609,
+            "ceil_bound": 734,
+            "lexical_overlap": 27
+          }
+        ]
+      }
+    ]
+  }
 }

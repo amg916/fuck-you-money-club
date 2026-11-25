@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners converge on audience fit, useful content, and offer-specific economics: PartnerStack centers on B2B software, while Impact spans consumer and business brands. Register as a partner, complete the network profile, inspect individual programs, apply, and retrieve tracking links after acceptance. Khris Steven shows roughly $3,000 available for withdrawal; Mr. Money reports more than $2,000 from approximately 1,500 Doola video views over five months. Those results sit beside much weaker Gelato earnings and Kris the Entrepreneur's slow early traction. The playbooks diverge on lifetime revenue share versus fixed payouts, articles versus video, and network discovery versus direct brand searches. Operationally, practitioners emphasize application details, commission duration, cookie windows, payout timing, product familiarity, and contact with partner managers rather than collecting links indiscriminately.
+The practitioners converge on audience fit, useful content, and offer-specific economics: PartnerStack centers on B2B software, while Impact spans consumer and business brands. Register as a partner, complete the network profile, inspect individual programs, apply, and retrieve tracking links after acceptance. Khris Steven shows roughly $3,000 available for withdrawal; Mr. Money reports more than $2,000 from approximately 1,500 Doola video views over five months. Those results sit beside much weaker Gelato earnings and Kris the Entrepreneur's slow early traction. The playbooks diverge on lifetime revenue share versus fixed payouts, articles versus video, and network discovery versus direct brand searches. Operationally, practitioners emphasize application details, commission duration, cookie windows, payout timing, product familiarity, and contact with partner managers rather than collecting links indiscriminately. [Kris the Entrepreneur — JFjxGPpUYBk @ 00:04:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Doola content earnings | More than $2,000 from approximately 1,500 views | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mr. Money ([VHaXNPiHd6Q @ 00:00:49]) |
-| PartnerStack withdrawal balance | About $3,000 USD | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Khris Steven ([-C4gk3OAfmk @ 00:02:26]) |
-| Impact application and focus plan | Apply to 10–20 companies; focus on 3–5 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kris the Entrepreneur ([JFjxGPpUYBk @ 00:09:56]) |
-| Long-running content income | $1,000–$2,000 per month from videos made five years earlier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ToThePoint Guide ([fAqhUrhwABs @ 00:03:07]) |
+| Doola content earnings | More than $2,000 from approximately 1,500 views | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mr. Money — VHaXNPiHd6Q @ 00:00:49] |
+| PartnerStack withdrawal balance | About $3,000 USD | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Khris Steven — -C4gk3OAfmk @ 00:02:26] |
+| Impact application and focus plan | Apply to 10–20 companies; focus on 3–5 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kris the Entrepreneur — JFjxGPpUYBk @ 00:09:56] |
+| Long-running content income | $1,000–$2,000 per month from videos made five years earlier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ToThePoint Guide — fAqhUrhwABs @ 00:03:07] |
 
 ## The Practitioner Consensus
 

@@ -61,7 +61,7 @@
   "title": "INBOUND PAY-PER-CALL & RTB PING-POST ARBITRAGE",
   "subtitle": "Own the Tracking Layer, Gate Every Caller with IVR, Bid in Milliseconds, Prove One-to-One Consent, and Broker the Spread from Network Offers to Direct Buyers Who Pay Up Front",
   "chapter_count": 12,
-  "total_word_count": 72306,
+  "total_word_count": 72376,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T23:55:16Z"
+  "updated_at": "2026-11-25T14:41:09Z",
+  "provenance_verification": {
+    "volume_id": "vol-039-inbound-pay-per-call-and-ping-post-arbitrage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "555eaafb7005166801947f261d420405e8b340ac74ba101234f82a80b2011a69",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners from Ringba, TrackDrive, Matt Wacek, John Ventura, ceohec, John Casto, Leadbase and WordsAtScale converge ",
+        "references": [
+          {
+            "channel": "WordsAtScale",
+            "video_id": "DJFaYJ3O7aU",
+            "cited_sec": 227,
+            "ceil_bound": 434,
+            "lexical_overlap": 36
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Network Margin Per Qualified Call $15 per call ($50 revenue minus $35 publisher payout) Worked example of how revenue, p",
+        "references": [
+          {
+            "channel": "TrackDrive",
+            "video_id": "V1FTIO7peWA",
+            "cited_sec": 147,
+            "ceil_bound": 309,
+            "lexical_overlap": 23
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Broker Minimum Markup 40% minimum markup ($150 publisher call resold at $210) Roofing call bought on a 120-second buffer",
+        "references": [
+          {
+            "channel": "ceohec",
+            "video_id": "Rcc1hu6P28g",
+            "cited_sec": 274,
+            "ceil_bound": 686,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Advertiser Predictable Cost Per Customer About $40 per customer ($10 per call at a 25% close rate) Illustrates why buyer",
+        "references": [
+          {
+            "channel": "Ringba",
+            "video_id": "4kaOQgGnpJo",
+            "cited_sec": 108,
+            "ceil_bound": 914,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Legal Call Versus Web Lead Conversion 25% to 33% for calls versus 5% to 15% for web leads Consultation-to-signed-retaine",
+        "references": [
+          {
+            "channel": "John Ventura",
+            "video_id": "KAXRt_1Gm_4",
+            "cited_sec": 120,
+            "ceil_bound": 726,
+            "lexical_overlap": 18
+          }
+        ]
+      }
+    ]
+  }
 }

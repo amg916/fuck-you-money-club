@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Private lenders and JV operators converge on one rule: the promissory note is the IOU, but the recorded deed of trust or mortgage is what lets you take the house. Hard Money Mastermind runs about 80 pages per loan, puts personal guarantees on 98% of deals, and treats the closing instruction letter as the single most important document. The Real Estate Lender pegs recording at $38, the lender title premium near $1,850, and insurance around $2,400 a year. Usury is the kill switch: Lender Link fixes California at a 10% APR cap with points included, Scott Horne pegs Texas at 18% individual and 24% corporate, and fees can turn a six-month loan into 50%. The split comes on JVs: Clint Coons calls JV agreements lawsuit generators, while Molly Tennant teaches them for quick $20,000 closing money.
+Private lenders and JV operators converge on one rule: the promissory note is the IOU, but the recorded deed of trust or mortgage is what lets you take the house. Hard Money Mastermind runs about 80 pages per loan, puts personal guarantees on 98% of deals, and treats the closing instruction letter as the single most important document. The Real Estate Lender pegs recording at $38, the lender title premium near $1,850, and insurance around $2,400 a year. Usury is the kill switch: Lender Link fixes California at a 10% APR cap with points included, Scott Horne pegs Texas at 18% individual and 24% corporate, and fees can turn a six-month loan into 50%. The split comes on JVs: Clint Coons calls JV agreements lawsuit generators, while Molly Tennant teaches them for quick $20,000 closing money. [Investor Army — ltZrMvVSfdw @ 00:02:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Share of Loans Carrying Personal Guarantees | 98% of loans; self-directed IRA loans are the exception, with LTV dropped from 65% to 50% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hard Money Mastermind ([bNJYDcDSFxU @ 00:05:23]) |
-| California Usury Cap on Private Mortgage Loans | 10% maximum, measured on an APR basis with points and fees included | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lender Link ([W1fiiFnsFhE @ 00:01:20]) |
-| Texas Usury Caps by Borrower Type | 18% for individuals, 24% for corporate entities | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scott Horne's Owner Finance Network ([XdrwPF-D1FI @ 00:00:32]) |
-| Default Interest Rate in Live Trial | 21% default rate on a $5M loan; balance grew to about $6.4M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ayala Law PA ([0cBnXayz9w4 @ 00:01:58]) |
+| Share of Loans Carrying Personal Guarantees | 98% of loans; self-directed IRA loans are the exception, with LTV dropped from 65% to 50% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hard Money Mastermind — bNJYDcDSFxU @ 00:05:23] |
+| California Usury Cap on Private Mortgage Loans | 10% maximum, measured on an APR basis with points and fees included | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lender Link — W1fiiFnsFhE @ 00:01:20] |
+| Texas Usury Caps by Borrower Type | 18% for individuals, 24% for corporate entities | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scott Horne's Owner Finance Network — XdrwPF-D1FI @ 00:00:32] |
+| Default Interest Rate in Live Trial | 21% default rate on a $5M loan; balance grew to about $6.4M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ayala Law PA — 0cBnXayz9w4 @ 00:01:58] |
 
 ## Section 1: The Practitioner Consensus
 

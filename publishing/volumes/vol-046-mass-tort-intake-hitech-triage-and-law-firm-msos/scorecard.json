@@ -26,13 +26,13 @@
     "low": 90,
     "high": 96
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Searcy Law Video — yIQ0NYXRsmQ @ 00:01:12].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 25/25. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers.",
-    "profit_margin_potential": "Profit Margin Potential: 23/25. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers.",
-    "team_efficiency": "Team Efficiency: 19/20. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers.",
-    "startup_accessibility": "Startup Accessibility: 13/15. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers.",
-    "automation_potential": "Automation Potential: 13/15. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers."
+    "revenue_potential": "Revenue Potential: 25/25. Retained fee band $160,000–$1,250,000 USD/yr (gross $160,000–$1,250,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 26–50% (26–50% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $12,000–$50,000 USD with 1–4 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 87%."
   },
   "economics": {
     "gross_revenue_range": "$160,000–$1,250,000 USD annually",

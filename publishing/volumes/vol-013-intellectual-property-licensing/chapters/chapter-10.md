@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Across music, publishing, brand, and patent licensing, practitioners agree royalty statements are wrong more often than not: Uncover Fraud cites up to 89% of audited licensees underreporting, and CPA Julie Tate finds errors about 75% of the time, typically 10-20% underreported. The consensus playbook is to lock audit rights, cost-shifting thresholds of 5-10%, and long look-back windows into the contract, then escalate from desktop review to formal audit. Street mechanics include Flowhaven's line-by-line contract-matched statement checks, Keith Bernstein's seasonal-quarter sampling with a 36-month fallback, Tate's per-ISBN unit tracking and BookScan checks at about $50-65 per ISBN, and BISG's proposed 35-field rights statement standard. Recoveries reportedly run 5-20 times audit cost. Disagreements center on gross versus net royalty bases, paying undisputed amounts immediately, and whether audits are worth their cost versus switching distributors.
+Across music, publishing, brand, and patent licensing, practitioners agree royalty statements are wrong more often than not: Uncover Fraud cites up to 89% of audited licensees underreporting, and CPA Julie Tate finds errors about 75% of the time, typically 10-20% underreported. The consensus playbook is to lock audit rights, cost-shifting thresholds of 5-10%, and long look-back windows into the contract, then escalate from desktop review to formal audit. Street mechanics include Flowhaven's line-by-line contract-matched statement checks, Keith Bernstein's seasonal-quarter sampling with a 36-month fallback, Tate's per-ISBN unit tracking and BookScan checks at about $50-65 per ISBN, and BISG's proposed 35-field rights statement standard. Recoveries reportedly run 5-20 times audit cost. Disagreements center on gross versus net royalty bases, paying undisputed amounts immediately, and whether audits are worth their cost versus switching distributors. [Uncover Fraud — 9Fku-QlhyHc @ 00:05:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Audited licensees that underreport | Up to 89% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Uncover Fraud ([9Fku-QlhyHc @ 00:03:28]) |
-| Royalty recovery multiple versus audit cost | 5 to 20 times the cost of the audit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Uncover Fraud ([9Fku-QlhyHc @ 00:05:08]) |
-| Frequency of errors in reviewed royalty statements | About 75% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Authors Guild ([NrMiKZwGTD4 @ 00:45:56]) |
-| Audit cost reimbursement trigger | Underpayment finding of 5% or greater | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Authors Guild ([NrMiKZwGTD4 @ 00:57:10]) |
+| Audited licensees that underreport | Up to 89% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Uncover Fraud — 9Fku-QlhyHc @ 00:03:28] |
+| Royalty recovery multiple versus audit cost | 5 to 20 times the cost of the audit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Uncover Fraud — 9Fku-QlhyHc @ 00:05:08] |
+| Frequency of errors in reviewed royalty statements | About 75% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Authors Guild — NrMiKZwGTD4 @ 00:45:56] |
+| Audit cost reimbursement trigger | Underpayment finding of 5% or greater | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Authors Guild — NrMiKZwGTD4 @ 00:57:10] |
 
 ## The Practitioner Consensus
 

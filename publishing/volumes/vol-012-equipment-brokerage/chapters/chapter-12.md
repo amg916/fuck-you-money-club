@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators working salvage, surplus, auctions, consignment, finance brokerage, and import deals converge on one playbook: buy or broker equipment the market has mislabeled, and own the buyer network rather than the iron. EquipmentWorld's contractor has run a flood-submerged machine about 2,000 hours after a cheap rebuild; Vantor Surplus shows Code H bulldozers whose fix starts with a $10 filter and takes about half a day; CapitalCode turns a $1,500 F-150 into $4,000 of parts. Plain Finance's auction house stacks a 6% seller fee on a 10% buyer premium, earning $3,200 per $20K machine and $500K in year three. Jermane Cheathem reports $50M+ in brokered equipment deals. SwiftBridge Trading ships excavators only against verified purchase orders on 50/50 terms. The split: Plain Finance lost $150K on a net guarantee, while Flying Wheels refuses $5,000-$6,000 monthly rent and a three-year lease.
+Operators working salvage, surplus, auctions, consignment, finance brokerage, and import deals converge on one playbook: buy or broker equipment the market has mislabeled, and own the buyer network rather than the iron. EquipmentWorld's contractor has run a flood-submerged machine about 2,000 hours after a cheap rebuild; Vantor Surplus shows Code H bulldozers whose fix starts with a $10 filter and takes about half a day; CapitalCode turns a $1,500 F-150 into $4,000 of parts. Plain Finance's auction house stacks a 6% seller fee on a 10% buyer premium, earning $3,200 per $20K machine and $500K in year three. Jermane Cheathem reports $50M+ in brokered equipment deals. SwiftBridge Trading ships excavators only against verified purchase orders on 50/50 terms. The split: Plain Finance lost $150K on a net guarantee, while Flying Wheels refuses $5,000-$6,000 monthly rent and a three-year lease. [Plain Finance — 9kP-CdkchRk @ 00:11:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Auction House Take on a $20K Machine | $3,200 (6% seller fee + 10% buyer premium) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Plain Finance ([9kP-CdkchRk @ 00:02:57]) |
-| Junkyard F-150 Operating Profit | About $1,400 on a $1,500 purchase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CapitalCode ([5TO0VTTHS0w @ 00:01:54]) |
-| Equipment Finance Broker Track Record | $50M+ in equipment deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jermane Cheathem ([5RrEsxEZyes @ 00:02:16]) |
-| Hours on Flood-Salvaged Machine | About 2,000 hours since submersion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | EquipmentWorld ([w3saQAgnyLI @ 00:01:29]) |
+| Auction House Take on a $20K Machine | $3,200 (6% seller fee + 10% buyer premium) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Plain Finance — 9kP-CdkchRk @ 00:02:57] |
+| Junkyard F-150 Operating Profit | About $1,400 on a $1,500 purchase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CapitalCode — 5TO0VTTHS0w @ 00:01:54] |
+| Equipment Finance Broker Track Record | $50M+ in equipment deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jermane Cheathem — 5RrEsxEZyes @ 00:02:16] |
+| Hours on Flood-Salvaged Machine | About 2,000 hours since submersion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [EquipmentWorld — w3saQAgnyLI @ 00:01:29] |
 
 ## Section 1: The Practitioner Consensus
 

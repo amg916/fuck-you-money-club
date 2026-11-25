@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the personal auto policy that gets a driver or host onboarded collapses once the car earns money. Rideshare drivers face a Period 1 gap with thin platform limits and no collision, while Turo and HyreCar hosts lose coverage the moment the rental ends. The fix ladder is concrete: rideshare endorsements at $15 to $40 a month, all-in rideshare insurance at $50 to $200 a month, commercial at $2,500 to $5,500 a year for a rideshare fleet, and roughly $8,161 a year for an Uber Black sedan. Rental operators split between Period X gap cover, Lula fleet policies near $130 per car monthly, and cheap commercial liability paired with renter-paid damage waivers at $15 to $30 a day. Speakers disagree on whether full-coverage commercial is worth it, given reports of carriers dropping small fleets after a single claim.
+Practitioners agree the personal auto policy that gets a driver or host onboarded collapses once the car earns money. Rideshare drivers face a Period 1 gap with thin platform limits and no collision, while Turo and HyreCar hosts lose coverage the moment the rental ends. The fix ladder is concrete: rideshare endorsements at $15 to $40 a month, all-in rideshare insurance at $50 to $200 a month, commercial at $2,500 to $5,500 a year for a rideshare fleet, and roughly $8,161 a year for an Uber Black sedan. Rental operators split between Period X gap cover, Lula fleet policies near $130 per car monthly, and cheap commercial liability paired with renter-paid damage waivers at $15 to $30 a day. Speakers disagree on whether full-coverage commercial is worth it, given reports of carriers dropping small fleets after a single claim. [Fin Saint — kyXtImFfyxA @ 00:01:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Rideshare endorsement monthly cost | $15 to $40 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Freelancer's Wealth Blueprint ([Hxl9pLAo8c0 @ 00:02:17]) |
-| Uber Black sedan commercial premium | $8,161 per year cash price, $2,155 down | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Khushnud Numonov ([IqvMzwtwzrI @ 00:05:26]) |
-| Lula commercial fleet price per car | About $130 per car per month at two cars; under $100 at six to seven cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike_Thebusinessman ([XGJGK0LyMno @ 00:13:30]) |
-| Platform contingent physical damage deductible | $2,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fin Saint ([kyXtImFfyxA @ 00:01:38]) |
+| Rideshare endorsement monthly cost | $15 to $40 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Freelancer's Wealth Blueprint — Hxl9pLAo8c0 @ 00:02:17] |
+| Uber Black sedan commercial premium | $8,161 per year cash price, $2,155 down | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Khushnud Numonov — IqvMzwtwzrI @ 00:05:26] |
+| Lula commercial fleet price per car | About $130 per car per month at two cars; under $100 at six to seven cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike_[Thebusinessman — XGJGK0LyMno @ 00:13:30] |
+| Platform contingent physical damage deductible | $2,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fin Saint — kyXtImFfyxA @ 00:01:38] |
 
 ## The Practitioner Consensus
 

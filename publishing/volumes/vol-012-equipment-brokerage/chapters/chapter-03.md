@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators working Ritchie Bros., IronPlanet, AuctionTime and BidSpotter agree on one core rule: on Ritchie's unreserved floor the hammer price is the price, so the edge belongs to the buyer who inspects in person, reads the terms, and sets a hard ceiling before the clock runs. ET Transport's Ronin used the Bid Agent Chrome extension and $500k of Ritchie credit to land a 2023 Cascadia at $76k against $81k-$85k comps. The same session walked away when a favored unit hit $102k. Street costs stack fast: 12-19% buyer's premiums, a 10% auction fee plus 13% HST, a 3-4% card surcharge, and wire-preferred payment. Operators split on gambling on inoperable iron and on buying sight unseen. Burned buyers report hidden rust, dead batteries and no returns, and one seller's results landed about $18k under expectation.
+Operators working Ritchie Bros., IronPlanet, AuctionTime and BidSpotter agree on one core rule: on Ritchie's unreserved floor the hammer price is the price, so the edge belongs to the buyer who inspects in person, reads the terms, and sets a hard ceiling before the clock runs. ET Transport's Ronin used the Bid Agent Chrome extension and $500k of Ritchie credit to land a 2023 Cascadia at $76k against $81k-$85k comps. The same session walked away when a favored unit hit $102k. Street costs stack fast: 12-19% buyer's premiums, a 10% auction fee plus 13% HST, a 3-4% card surcharge, and wire-preferred payment. Operators split on gambling on inoperable iron and on buying sight unseen. Burned buyers report hidden rust, dead batteries and no returns, and one seller's results landed about $18k under expectation. [ET Transport — UnNSCtlW-0k @ 00:12:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cascadia Win vs. Auction Comps | $76,000 for 572,000 km vs. comps of $85k, $82k and $81k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ET Transport ([wzN9KKrhTBo @ 00:43:07]) |
-| Buyer's Premium Range | 12-19% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Make Everything ([x7M1QNicFvc @ 00:01:05]) |
-| Seller Expectation vs. Realized Result | $250,250 expected vs. $232,000 realized | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ET Transport ([UnNSCtlW-0k @ 00:22:56]) |
-| Ritchie Financing Credit Line | $500,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ET Transport ([ubGpPmWhLFE @ 00:06:08]) |
+| Cascadia Win vs. Auction Comps | $76,000 for 572,000 km vs. comps of $85k, $82k and $81k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ET Transport — wzN9KKrhTBo @ 00:43:07] |
+| Buyer's Premium Range | 12-19% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Make Everything — x7M1QNicFvc @ 00:01:05] |
+| Seller Expectation vs. Realized Result | $250,250 expected vs. $232,000 realized | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ET Transport — UnNSCtlW-0k @ 00:22:56] |
+| Ritchie Financing Credit Line | $500,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ET Transport — ubGpPmWhLFE @ 00:06:08] |
 
 ## Section 1: The Practitioner Consensus
 

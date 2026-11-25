@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds.
+AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds. [AidensGotGuides — xEM0K5YLBZk @ 00:02:09]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Organizer Add-On Fee Bundled Into Service Fees | 5% or 10% on top of ticket price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PromoTix ([IdHpcPxQTfU @ 00:10:46]) |
-| Automatic Confirmation Email Resend Window | 24 hours before event start | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PromoTix ([IdHpcPxQTfU @ 00:17:15]) |
-| Bulk Ticket Import Row Cap Per File | Up to 1,000 rows per file | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zippykind ([OaCa2-zmCe8 @ 00:00:51]) |
-| AXS Tickets App Footprint | Over 10 million downloads, 3.9-star rating | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Web Mind ([RDQeHkadlqk @ 00:00:16]) |
+| Organizer Add-On Fee Bundled Into Service Fees | 5% or 10% on top of ticket price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PromoTix — IdHpcPxQTfU @ 00:10:46] |
+| Automatic Confirmation Email Resend Window | 24 hours before event start | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PromoTix — IdHpcPxQTfU @ 00:17:15] |
+| Bulk Ticket Import Row Cap Per File | Up to 1,000 rows per file | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Zippykind — OaCa2-zmCe8 @ 00:00:51] |
+| AXS Tickets App Footprint | Over 10 million downloads, 3.9-star rating | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Web Mind — RDQeHkadlqk @ 00:00:16] |
 
 ## Section 1: The Practitioner Consensus
 

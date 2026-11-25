@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree on the basic design of a medical stop-loss captive. A self-funded employer keeps claims below a specific deductible, a member-owned pool absorbs the next layer, and an A-rated excess carrier sits on top. The goal is to stop year-two lasers, 50 percent renewal spikes, and opaque carrier pricing. The street mechanics are concrete. Captive Resources shows a $100,000 specific deductible with a $600,000 aggregate attachment. CRI reports that 60 to 65% of premium is ceded to the loss fund and $35M has been returned over 10 years. Self-Funded prices a $5 to $6 retail vendor at about $1 inside the captive. BeneSmart reports $215,000 in year-one Rx savings for one 150-life manufacturer. Operators split on three points: size floors and ceilings (16 lives to 1,000+), block versus individual underwriting, and whether retention runs at 98% or 95%.
+Practitioners agree on the basic design of a medical stop-loss captive. A self-funded employer keeps claims below a specific deductible, a member-owned pool absorbs the next layer, and an A-rated excess carrier sits on top. The goal is to stop year-two lasers, 50 percent renewal spikes, and opaque carrier pricing. The street mechanics are concrete. Captive Resources shows a $100,000 specific deductible with a $600,000 aggregate attachment. CRI reports that 60 to 65% of premium is ceded to the loss fund and $35M has been returned over 10 years. Self-Funded prices a $5 to $6 retail vendor at about $1 inside the captive. BeneSmart reports $215,000 in year-one Rx savings for one 150-life manufacturer. Operators split on three points: size floors and ceilings (16 lives to 1,000+), block versus individual underwriting, and whether retention runs at 98% or 95%. [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:04:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Stop-Loss Share of Total Health Spend | 15-20% of total spend; below-deductible claims 75-80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Captive Resources ([BQVeLgnIx8A @ 00:09:40]) |
-| Premium Returned to Captive Members | $35M returned over 10 years at a 93-101% captive loss ratio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Christopher Martens ([M8zhsS8szwY @ 00:55:23]) |
-| Year-One Rx Savings After Captive Move | $215,000 saved in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BeneSmart - A Modern Approach to Benefits ([WXjUaMhMjcQ @ 00:04:53]) |
-| Health Captive Member Retention | 98%+ retention year in and year out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Captive Resources ([BQVeLgnIx8A @ 00:18:27]) |
+| Stop-Loss Share of Total Health Spend | 15-20% of total spend; below-deductible claims 75-80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Captive Resources — BQVeLgnIx8A @ 00:09:40] |
+| Premium Returned to Captive Members | $35M returned over 10 years at a 93-101% captive loss ratio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Christopher Martens — M8zhsS8szwY @ 00:55:23] |
+| Year-One Rx Savings After Captive Move | $215,000 saved in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:04:53] |
+| Health Captive Member Retention | 98%+ retention year in and year out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Captive Resources — BQVeLgnIx8A @ 00:18:27] |
 
 ## Section 1: The Practitioner Consensus - Ownership, Pooling and Control
 

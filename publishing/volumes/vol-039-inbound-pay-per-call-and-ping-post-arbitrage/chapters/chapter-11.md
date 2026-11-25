@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one arc: start as an affiliate sending calls into networks, load-balance across several, then go direct to buyers as fast as possible because a network-to-direct jump is worth 100 to 300 points. Ringba's masterclass pegs network margins at 35-100% on average, has seen 100-400%, and pushes operators to own tracking, lock payout bumps in writing, and never bluff a takeaway. ExclusiveLiveCall frames the business as a flywheel where buyer coverage attracts publishers, held together by vetted sources, separate sub IDs, conservative caps, and on-time publisher pay. Street numbers include a $200 prepayment to open local buyers, five free calls to build a track record, 8-12 network applications for 4-6 acceptances, and a $1 card check unlocking $250 credit. The disagreements are prepayment versus credit, and whether opening a network is worth the grind.
+Practitioners converge on one arc: start as an affiliate sending calls into networks, load-balance across several, then go direct to buyers as fast as possible because a network-to-direct jump is worth 100 to 300 points. Ringba's masterclass pegs network margins at 35-100% on average, has seen 100-400%, and pushes operators to own tracking, lock payout bumps in writing, and never bluff a takeaway. ExclusiveLiveCall frames the business as a flywheel where buyer coverage attracts publishers, held together by vetted sources, separate sub IDs, conservative caps, and on-time publisher pay. Street numbers include a $200 prepayment to open local buyers, five free calls to build a track record, 8-12 network applications for 4-6 acceptances, and a $1 card check unlocking $250 credit. The disagreements are prepayment versus credit, and whether opening a network is worth the grind. [Ringba — AMwEMCOuhA0 @ 00:56:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average Network Margin | 35-100% on average; 100-400% observed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([20s5iGyl_MY @ 00:24:29]) |
-| Direct Buyer Uplift | 100 to 300 points; a $10 network call becomes $30-$80 direct | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([RhODbxB4ylU @ 00:01:36]) |
-| Network Application Hit Rate | Apply to 8-12 networks, expect 4-6 acceptances | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ryan Moran ([NC4s18S7p00 @ 00:04:32]) |
-| Capacity Test Payout Gap | 50 calls each: Network A paid 8, Network B paid 19 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([20s5iGyl_MY @ 00:52:19]) |
+| Average Network Margin | 35-100% on average; 100-400% observed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — 20s5iGyl_MY @ 00:24:29] |
+| Direct Buyer Uplift | 100 to 300 points; a $10 network call becomes $30-$80 direct | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — RhODbxB4ylU @ 00:01:36] |
+| Network Application Hit Rate | Apply to 8-12 networks, expect 4-6 acceptances | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ryan Moran — NC4s18S7p00 @ 00:04:32] |
+| Capacity Test Payout Gap | 50 calls each: Network A paid 8, Network B paid 19 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — 20s5iGyl_MY @ 00:52:19] |
 
 ## Section 1: The Practitioner Consensus
 

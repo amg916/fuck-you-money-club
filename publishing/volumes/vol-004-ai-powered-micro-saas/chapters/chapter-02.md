@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Rob Walling favors vertical SaaS for founders pursuing focused, capital-efficient businesses; Jordan Crawford and Abdalla Emam put buyer knowledge ahead of easily copied features. Jake Heller shows the machinery behind specialization: legal databases, document integrations, OCR handling, chained prompts, and extensive tests. Jamie Cuffe targets insurance work already outsourced under documented procedures and reports 50–75% customer cost savings. Bessemer reports vertical AI contracts reaching around 80% of existing software contract values among overlapping customers. The disagreement is substantial: Sean and BergTube describe seat-based software giving way to outcomes, while Practical Founders argues for software plus AI plus data. MicroConf challenges switching-cost defenses; Sahill Poddar emphasizes relationships, capital, and services beyond software. Wrapper speed opens the door; workflow execution, customer understanding, and operating depth determine what follows.
+Rob Walling favors vertical SaaS for founders pursuing focused, capital-efficient businesses; Jordan Crawford and Abdalla Emam put buyer knowledge ahead of easily copied features. Jake Heller shows the machinery behind specialization: legal databases, document integrations, OCR handling, chained prompts, and extensive tests. Jamie Cuffe targets insurance work already outsourced under documented procedures and reports 50–75% customer cost savings. Bessemer reports vertical AI contracts reaching around 80% of existing software contract values among overlapping customers. The disagreement is substantial: Sean and BergTube describe seat-based software giving way to outcomes, while Practical Founders argues for software plus AI plus data. MicroConf challenges switching-cost defenses; Sahill Poddar emphasizes relationships, capital, and services beyond software. Wrapper speed opens the door; workflow execution, customer understanding, and operating depth determine what follows. [Valen I AI Agent for Work — CJf8KAHBVKA @ 00:02:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Walling's vertical SaaS revenue objective | $2–20 million ARR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rob Walling ([FlJaIqI0N10 @ 00:05:51]) |
-| Vertical AI contract pricing comparison | Around 80% of existing software ACVs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bessemer Venture Partners ([icnddcX1NFA @ 00:02:17]) |
-| Pace customer cost savings | 50–75% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sequoia Capital ([Uqr2U24uxOs @ 00:13:38]) |
-| Gig ML marketplace evaluation depth | 10,000 test cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Y Combinator ([ASABxNenD_U @ 00:28:14]) |
+| Walling's vertical SaaS revenue objective | $2–20 million ARR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rob Walling — FlJaIqI0N10 @ 00:05:51] |
+| Vertical AI contract pricing comparison | Around 80% of existing software ACVs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bessemer Venture Partners — icnddcX1NFA @ 00:02:17] |
+| Pace customer cost savings | 50–75% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sequoia Capital — Uqr2U24uxOs @ 00:13:38] |
+| Gig ML marketplace evaluation depth | 10,000 test cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Y Combinator — ASABxNenD_U @ 00:28:14] |
 
 ## The Practitioner Consensus
 

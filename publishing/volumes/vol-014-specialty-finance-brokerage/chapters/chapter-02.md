@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from CLBI, CCTG, CommLoan, Loan Officer Training, and AD Mortgage agree a commercial loan brokerage launches without a license, degree, or bank tenure (California excepted), feeding on bank declines that Derek Brown pegs at 90% of businesses. Deal flow comes from centers of influence (CRE brokers, CPAs, attorneys, hard-money lenders) and relentless follow-up. Street mechanics: 1-10 points, so $2M at 1% pays $20k; USDA B&I lenders charge 2 points and pass 1 to the broker; files are sized on rent roll, P&L, PFS, DSCR, and debt yield; Zevi Shafran collects milestone fees at term sheet and commitment. Ian Tucker banked $49,500 on a 147-rail-car refinance. Disagreements center on cost and focus: launch budgets run $500 to $100k, Kevin Smith says go generalist before niching, while Shafran preaches niches and Bill Rapp warns gross fees are not take-home.
+Practitioners from CLBI, CCTG, CommLoan, Loan Officer Training, and AD Mortgage agree a commercial loan brokerage launches without a license, degree, or bank tenure (California excepted), feeding on bank declines that Derek Brown pegs at 90% of businesses. Deal flow comes from centers of influence (CRE brokers, CPAs, attorneys, hard-money lenders) and relentless follow-up. Street mechanics: 1-10 points, so $2M at 1% pays $20k; USDA B&I lenders charge 2 points and pass 1 to the broker; files are sized on rent roll, P&L, PFS, DSCR, and debt yield; Zevi Shafran collects milestone fees at term sheet and commitment. Ian Tucker banked $49,500 on a 147-rail-car refinance. Disagreements center on cost and focus: launch budgets run $500 to $100k, Kevin Smith says go generalist before niching, while Shafran preaches niches and Bill Rapp warns gross fees are not take-home. [Bill Rapp, CCIM - Director - Commloan — TlDScaCI3fE @ 00:05:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Broker Point Range | 1% to 10% points; $2M at 1% = $20k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Loan Broker Institute ([dIwbKzTxcQk @ 00:10:16]) |
-| Single-Deal Rail-Car Refinance Commission | $49,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Capital Training Group, LLC ([vakBYx8RoD0 @ 00:02:38]) |
-| Brokerage Launch Budget Range | $500 to $100,000; roughly $20k common package | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Loan Broker Institute ([SrGiDqgbdf8 @ 00:07:24]) |
-| USDA B&I Broker Point Split | Lender charges 2 points, usually gives 1 to broker; 1 point on $4-5M = $70,000-$80,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Capital Training Group, LLC ([UBxQzlMJT7k @ 00:20:02]) |
+| Broker Point Range | 1% to 10% points; $2M at 1% = $20k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Loan Broker Institute — dIwbKzTxcQk @ 00:10:16] |
+| Single-Deal Rail-Car Refinance Commission | $49,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Capital Training Group, LLC — vakBYx8RoD0 @ 00:02:38] |
+| Brokerage Launch Budget Range | $500 to $100,000; roughly $20k common package | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Loan Broker Institute — SrGiDqgbdf8 @ 00:07:24] |
+| USDA B&I Broker Point Split | Lender charges 2 points, usually gives 1 to broker; 1 point on $4-5M = $70,000-$80,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:20:02] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ Time and clients kill deals as surely as credit does. Host Chris of Commercial C
 
 ## Action Checklist
 
-- [ ] Set up the plumbing first: EIN, Secretary of State filing, LLC, and business bank accounts (Commercial Loan Broker Institute, SrGiDqgbdf8 @ 00:08:27).
-- [ ] Build a centers-of-influence list of commercial real estate brokers, CPAs, bankers, title companies, and attorneys, and work them before cold channels (Commercial Loan Broker Institute, QPWj0c48x1o @ 00:07:00).
-- [ ] Size up every deal with the rent roll, the profit and loss, and the personal financial statement before asking for anything else (Loan Officer Training | Zevi Shafran, SPUcp-lnZ4w @ 00:06:14).
-- [ ] Run LTV, DSCR, and debt yield on each request so the loan amount you pitch matches what the lender's test supports (Bill Rapp, CCIM - Director - Commloan, TlDScaCI3fE @ 00:06:00).
-- [ ] For rural business deals, check the USDA eligibility map for a population of 50,000 or less before quoting a term sheet (Commercial Capital Training Group, LLC, UBxQzlMJT7k @ 00:10:32).
-- [ ] Respond to every lead within 24 to 48 hours and keep following up, because the money is in the follow-up, not the first contact (Loan Officer Training | Zevi Shafran, SPUcp-lnZ4w @ 00:09:07).
+- [ ] Set up the plumbing first: EIN, Secretary of State filing, LLC, and business bank accounts (Commercial Loan Broker Institute, SrGiDqgbdf8 @ 00:08:27). [Commercial Loan Broker Institute — SrGiDqgbdf8 @ 00:09:17]
+- [ ] Build a centers-of-influence list of commercial real estate brokers, CPAs, bankers, title companies, and attorneys, and work them before cold channels (Commercial Loan Broker Institute, QPWj0c48x1o @ 00:07:00). [Beau Eckstein, Business Ownership Coach — M48iXqAIzwE @ 00:01:06]
+- [ ] Size up every deal with the rent roll, the profit and loss, and the personal financial statement before asking for anything else (Loan Officer Training | Zevi Shafran, SPUcp-lnZ4w @ 00:06:14). [Bill Rapp, CCIM - Director - Commloan — TlDScaCI3fE @ 00:05:28]
+- [ ] Run LTV, DSCR, and debt yield on each request so the loan amount you pitch matches what the lender's test supports (Bill Rapp, CCIM - Director - Commloan, TlDScaCI3fE @ 00:06:00). [Bill Rapp, CCIM - Director - Commloan — TlDScaCI3fE @ 00:05:28]
+- [ ] For rural business deals, check the USDA eligibility map for a population of 50,000 or less before quoting a term sheet (Commercial Capital Training Group, LLC, UBxQzlMJT7k @ 00:10:32). [Bill Rapp, CCIM - Director - Commloan — TlDScaCI3fE @ 00:05:28]
+- [ ] Respond to every lead within 24 to 48 hours and keep following up, because the money is in the follow-up, not the first contact (Loan Officer Training | Zevi Shafran, SPUcp-lnZ4w @ 00:09:07). [Commercial Capital Training Group, LLC — UBxQzlMJT7k @ 00:22:52]
 
 ## Statutory & Primary Authorities
 

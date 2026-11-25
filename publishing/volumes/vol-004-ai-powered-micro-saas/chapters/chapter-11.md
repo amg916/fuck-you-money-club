@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Win the evaluation, not merely the impression. Josh Gallant, Rob Hoffman, Minuttia, and Rock The Rankings put comparison content in front of buyers already weighing software. Federico Jorge builds the message from customer interviews; Gonçalo Builds extends discovery through solutions, case studies, and integrations. Sabyr Nurgaliyev reports Reddit-driven ChatGPT citations without website changes. Paul Ogonowski pairs owned pages with buyer-reported attribution. The economics vary sharply: Micael Coutinho reached €300 MRR after nine months, while Hoffman reports roughly ten qualified weekly demos from comparison pages. Execution divides the field: Vasco advocates automated publishing, Coutinho favors weekly indexing work, and MicroConf challenges feature-table selling. Agency rankings also disagree on providers and pricing; both ask operators to judge pipeline rather than traffic.
+Win the evaluation, not merely the impression. Josh Gallant, Rob Hoffman, Minuttia, and Rock The Rankings put comparison content in front of buyers already weighing software. Federico Jorge builds the message from customer interviews; Gonçalo Builds extends discovery through solutions, case studies, and integrations. Sabyr Nurgaliyev reports Reddit-driven ChatGPT citations without website changes. Paul Ogonowski pairs owned pages with buyer-reported attribution. The economics vary sharply: Micael Coutinho reached €300 MRR after nine months, while Hoffman reports roughly ten qualified weekly demos from comparison pages. Execution divides the field: Vasco advocates automated publishing, Coutinho favors weekly indexing work, and MicroConf challenges feature-table selling. Agency rankings also disagree on providers and pricing; both ask operators to judge pipeline rather than traffic. [Agency Review Insider — 7smrgVmHACQ @ 00:07:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Mock Clip recurring revenue | €300 MRR after 9 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Micael Coutinho ([KYpd0fJp3Qw @ 00:00:45]) |
-| Viewst AI visibility movement | ChatGPT citations: 0 to 2; Google AI Overviews: 4 to 11 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sabyr Nurgaliyev ([YVRP3QoP6bs @ 00:03:33]) |
-| AI discovery attribution gap | 2% of visits in analytics; 23% of new signups reporting AI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Paul Ogonowski ([smAcRrXdcgw @ 00:00:41]) |
-| Team Town comparison-page demos | Roughly 10 qualified demos every week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rob Hoffman ([mPeQxVCunPU @ 00:32:55]) |
+| Mock Clip recurring revenue | €300 MRR after 9 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Micael Coutinho — KYpd0fJp3Qw @ 00:00:45] |
+| Viewst AI visibility movement | ChatGPT citations: 0 to 2; Google AI Overviews: 4 to 11 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sabyr Nurgaliyev — YVRP3QoP6bs @ 00:03:33] |
+| AI discovery attribution gap | 2% of visits in analytics; 23% of new signups reporting AI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Paul Ogonowski — smAcRrXdcgw @ 00:00:41] |
+| Team Town comparison-page demos | Roughly 10 qualified demos every week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rob Hoffman — mPeQxVCunPU @ 00:32:55] |
 
 ## The Practitioner Consensus
 

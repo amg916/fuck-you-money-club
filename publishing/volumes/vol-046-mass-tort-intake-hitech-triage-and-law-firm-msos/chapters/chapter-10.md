@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Mass-tort practitioners agree that funding has shifted from single-case bets to loan-like portfolio facilities lent to law firms, mostly to buy advertising and work up thousands of claims, with the funder paid from the lawyers' 20 to 40 percent fee rather than the plaintiff's share. Ted Farrell prices the workup at about $3,000 per case, or roughly $30 million for 10,000 clients; Bloomberg puts portfolio pricing around a 20 percent interest rate, and Rocade writes $10 million to $50 million facilities with a $10 million minimum. Funders say they take no control, select only 5 to 10 percent of deals, and underwrite by injury subtype because "Data is everything." Disagreement runs through the mechanics: Bloomberg's sources call mass-tort deals win-or-lose repayment loans, while commercial funders sell non-recourse ratchets of 2x to 3x and a 10x value-to-commitment rule.
+Mass-tort practitioners agree that funding has shifted from single-case bets to loan-like portfolio facilities lent to law firms, mostly to buy advertising and work up thousands of claims, with the funder paid from the lawyers' 20 to 40 percent fee rather than the plaintiff's share. Ted Farrell prices the workup at about $3,000 per case, or roughly $30 million for 10,000 clients; Bloomberg puts portfolio pricing around a 20 percent interest rate, and Rocade writes $10 million to $50 million facilities with a $10 million minimum. Funders say they take no control, select only 5 to 10 percent of deals, and underwrite by injury subtype because "Data is everything." Disagreement runs through the mechanics: Bloomberg's sources call mass-tort deals win-or-lose repayment loans, while commercial funders sell non-recourse ratchets of 2x to 3x and a 10x value-to-commitment rule. [ResTech Solutions — fTOe5KR6QSE @ 00:04:31]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Mass-Tort Portfolio Funding Rate | Around a 20% interest rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bloomberg Law ([D9nqJXMXzRI @ 00:06:01]) |
-| Docket Workup Capital Requirement | $3,000 per case x 10,000 clients = about $30M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Slarskey LLC ([gdDT2WSKYs0 @ 00:10:38]) |
-| Funder Deal Selection Rate | 5-10% of deals selected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TownCenter Partners Litigation Finance ([5XWpCPDxugc @ 00:02:00]) |
-| Rocade Law-Firm Facility Size | $10-50M typical; $10M minimum; some deals above $100M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Heart of Law Podcast ([Zz1HlCrfQPY @ 00:07:26]) |
+| Mass-Tort Portfolio Funding Rate | Around a 20% interest rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bloomberg Law — D9nqJXMXzRI @ 00:06:01] |
+| Docket Workup Capital Requirement | $3,000 per case x 10,000 clients = about $30M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Slarskey LLC — gdDT2WSKYs0 @ 00:10:38] |
+| Funder Deal Selection Rate | 5-10% of deals selected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TownCenter Partners Litigation Finance — 5XWpCPDxugc @ 00:02:00] |
+| Rocade Law-Firm Facility Size | $10-50M typical; $10M minimum; some deals above $100M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Heart of Law Podcast — Zz1HlCrfQPY @ 00:07:26] |
 
 ## Section 1: The Practitioner Consensus
 

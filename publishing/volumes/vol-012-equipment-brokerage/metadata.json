@@ -60,7 +60,7 @@
   "title": "EQUIPMENT BROKERAGE",
   "subtitle": "Consign the Iron, Price on Condition, Measure the Wear, Clear the Lien, and Broker the Money Behind the Seller",
   "chapter_count": 12,
-  "total_word_count": 73718,
+  "total_word_count": 73795,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:19Z",
+  "provenance_verification": {
+    "volume_id": "vol-012-equipment-brokerage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "43a23d0cdf5a093b6c53589ea83fec0de24734585025fef40a49bc303e6da27b",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners converge on a consignment model: the broker never owns iron, works from a home office and truck, and earns",
+        "references": [
+          {
+            "channel": "Equipment Broker Academy",
+            "video_id": "_c4_PRT-_rE",
+            "cited_sec": 42,
+            "ceil_bound": 219,
+            "lexical_overlap": 33
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Equipment broker commission band 5% to 12% of unit value; $12,500 on a $250,000 unit at 5% Average equipment broker comm",
+        "references": [
+          {
+            "channel": "Equipment Broker Academy",
+            "video_id": "_c4_PRT-_rE",
+            "cited_sec": 42,
+            "ceil_bound": 219,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Average retail commission per sale $2,700 to $4,500 per retail sale Charles Petrov's average earnings when retailing a d",
+        "references": [
+          {
+            "channel": "Equipment Broker Academy",
+            "video_id": "C4UjO7bAqGI",
+            "cited_sec": 188,
+            "ceil_bound": 772,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Units consigned per average seller 3.5 units per client; first 100 units equals about 27 clients Petrov's client-book si",
+        "references": [
+          {
+            "channel": "Equipment Broker Academy",
+            "video_id": "C4UjO7bAqGI",
+            "cited_sec": 639,
+            "ceil_bound": 772,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Days on market for a 972M wheel loader 105 days Average wait before purchase, per Machinery Trader data, used to argue s",
+        "references": [
+          {
+            "channel": "Mike Whicita- Where To Sell My Used Equipment",
+            "video_id": "h_gTFo7GYEo",
+            "cited_sec": 35,
+            "ceil_bound": 143,
+            "lexical_overlap": 16
+          }
+        ]
+      }
+    ]
+  }
 }

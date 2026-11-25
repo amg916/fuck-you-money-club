@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from HBS, Booth, INSEAD, the brokerage desk and the M&A bar converge on one thesis: buy a cash-flowing small business rather than build one. Startups fail at roughly one in five in year one and half by year five, while the SBA default rate sits at 2%, and small firms trade at a half to a third of private equity multiples. The street mechanics are specific: source through brokers, trade-show lists and direct outreach; screen at about 4x cash flow; close on an LOI, 60 days of diligence and a QoE; and fund with SBA 7(a) debt up to $5M, a seller note and $100-150K of working capital. Disagreements center on brokers, who are fertile ground to one buyer and picked over to another; deal-size floors; entry multiples of 4x versus 6.3x; and whether to take investor money.
+Practitioners from HBS, Booth, INSEAD, the brokerage desk and the M&A bar converge on one thesis: buy a cash-flowing small business rather than build one. Startups fail at roughly one in five in year one and half by year five, while the SBA default rate sits at 2%, and small firms trade at a half to a third of private equity multiples. The street mechanics are specific: source through brokers, trade-show lists and direct outreach; screen at about 4x cash flow; close on an LOI, 60 days of diligence and a QoE; and fund with SBA 7(a) debt up to $5M, a seller note and $100-150K of working capital. Disagreements center on brokers, who are fertile ground to one buyer and picked over to another; deal-size floors; entry multiples of 4x versus 6.3x; and whether to take investor money. [Acquiring Minds — c1OtHjDpymM @ 00:06:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average ETA Return on Investment | 34% average ROI versus about 9-10% for the stock market | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joel Ankney ([cl31TiHq92Y @ 00:06:23]) |
-| Small-Firm Multiple Discount | $1M EBITDA sells for about $4M; $10M EBITDA sells for $100M at 10x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Acquiring Minds ([c1OtHjDpymM @ 00:07:37]) |
-| SBA Default Rate vs Startup Failure | 2% SBA default rate versus 20% startup failure in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kevin Henderson ([YXFpxJrIjD0 @ 00:08:33]) |
-| Search Fund Loss Distribution | About 20% partial loss and 10% total loss; search fund IRR 25-35% versus VC 13-15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | INSEAD ([i7FBr84AUfY @ 00:07:55]) |
+| Average ETA Return on Investment | 34% average ROI versus about 9-10% for the stock market | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joel Ankney — cl31TiHq92Y @ 00:06:23] |
+| Small-Firm Multiple Discount | $1M EBITDA sells for about $4M; $10M EBITDA sells for $100M at 10x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acquiring Minds — c1OtHjDpymM @ 00:07:37] |
+| SBA Default Rate vs Startup Failure | 2% SBA default rate versus 20% startup failure in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kevin Henderson — YXFpxJrIjD0 @ 00:08:33] |
+| Search Fund Loss Distribution | About 20% partial loss and 10% total loss; search fund IRR 25-35% versus VC 13-15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [INSEAD — i7FBr84AUfY @ 00:07:55] |
 
 ## The Practitioner Consensus
 

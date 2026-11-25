@@ -60,7 +60,7 @@
   "title": "HEIR HUNTING",
   "subtitle": "Trace the Family, Prove the Heir, Verify the Assets — Documented Kinship, Probate Discovery, Recovery Claims, and Curative Title",
   "chapter_count": 12,
-  "total_word_count": 67398,
+  "total_word_count": 67454,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T15:53:32Z"
+  "updated_at": "2026-11-25T14:39:49Z",
+  "provenance_verification": {
+    "volume_id": "vol-001-heir-hunting",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "a86ed6211797a263562b1b39769304c94d2f7b946ecb2cb18c70a6ac5fd58897",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "HeirSearch, Leslie Lawson, and Eileen O'Duill describe a business built on identifying the correct family, tracing livin",
+        "references": [
+          {
+            "channel": "My Lawyer In Spain",
+            "video_id": "ywaYY4cPtAY",
+            "cited_sec": 1472,
+            "ceil_bound": 2097,
+            "lexical_overlap": 31
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "PBI relative-location result Over 95% PBI reports finding at least one relative over 95% of the time.",
+        "references": [
+          {
+            "channel": "PBI Research Services",
+            "video_id": "rR4YCKGVNmg",
+            "cited_sec": 715,
+            "ceil_bound": 1766,
+            "lexical_overlap": 7
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Fraser and Fraser charging options 4 fee options The firm presents beneficiary contingency, finder's fee contingency, ti",
+        "references": [
+          {
+            "channel": "Fraser and Fraser",
+            "video_id": "EPZo6YVIMi4",
+            "cited_sec": 3,
+            "ceil_bound": 347,
+            "lexical_overlap": 11
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Wilkerson's stated recovery-fee range 10% to 40% David Wilkerson describes this percentage range for unclaimed-property ",
+        "references": [
+          {
+            "channel": "Surplus Funds 101",
+            "video_id": "TTMtgtc31k4",
+            "cited_sec": 266,
+            "ceil_bound": 386,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "John and Char's stated commission One-third In the Lydia Matthews engagement, John explains that the team normally takes",
+        "references": [
+          {
+            "channel": "Heir Hunters International",
+            "video_id": "A8ywogOJn9I",
+            "cited_sec": 872,
+            "ceil_bound": 3607,
+            "lexical_overlap": 9
+          }
+        ]
+      }
+    ]
+  }
 }

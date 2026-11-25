@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Maria Wendt, Jan Pole, and Sam O'Halloran put acquisition cost against customer spending, not merely the advertised entry price. Their mechanics include order bumps, upsells, angle testing, and separate scaling campaigns. Wendt reports a $160 average first order; Pole describes roughly $30 acquisition costs and customers worth $60–$70. Sarah Tynan uses paid entry products to feed larger offers, while Richard Yu connects content, conversations, products, and calls. Money Talk With Leon instead reports creator partnerships without ad spending. The disagreements matter: KelvinEcomKings builds freebie-led email funnels, Tynan rejects that approach, Inayah McMillan favors a premium core offer, and Rochelle Be deliberately keeps offers low-ticket. Jamie McAdam and O'Halloran expose the operational friction: delayed upgrades, weak call conversion, misleading tracking, and ads that attract clicks without buyers.
+Maria Wendt, Jan Pole, and Sam O'Halloran put acquisition cost against customer spending, not merely the advertised entry price. Their mechanics include order bumps, upsells, angle testing, and separate scaling campaigns. Wendt reports a $160 average first order; Pole describes roughly $30 acquisition costs and customers worth $60–$70. Sarah Tynan uses paid entry products to feed larger offers, while Richard Yu connects content, conversations, products, and calls. Money Talk With Leon instead reports creator partnerships without ad spending. The disagreements matter: KelvinEcomKings builds freebie-led email funnels, Tynan rejects that approach, Inayah McMillan favors a premium core offer, and Rochelle Be deliberately keeps offers low-ticket. Jamie McAdam and O'Halloran expose the operational friction: delayed upgrades, weak call conversion, misleading tracking, and ads that attract clicks without buyers. [Jan Pole — J5lslxUECxE @ 00:02:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Wendt's average first order | $160 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Maria Wendt ([zQQZEPMxT6U @ 00:10:53]) |
-| Pole's acquisition cost | Around $30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jan Pole ([J5lslxUECxE @ 00:02:29]) |
-| Tynan's six-week funnel revenue | $46K revenue; about $6K on ads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sarah Tynan ([fLmxcn5iXmY @ 00:06:41]) |
-| Leon's creator-partnership sales | Over $700,000 in two days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Talk With Leon ([Qqjup9J9CdI @ 00:04:33]) |
+| Wendt's average first order | $160 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Maria Wendt — zQQZEPMxT6U @ 00:10:53] |
+| Pole's acquisition cost | Around $30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jan Pole — J5lslxUECxE @ 00:02:29] |
+| Tynan's six-week funnel revenue | $46K revenue; about $6K on ads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sarah Tynan — fLmxcn5iXmY @ 00:06:41] |
+| Leon's creator-partnership sales | Over $700,000 in two days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Talk With Leon — Qqjup9J9CdI @ 00:04:33] |
 
 ## The Practitioner Consensus
 

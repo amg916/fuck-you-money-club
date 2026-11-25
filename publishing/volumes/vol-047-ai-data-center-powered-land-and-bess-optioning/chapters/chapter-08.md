@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners include turbine OEMs, recip packagers, gas marketers and builders. They agree that the grid clock now sets data-center timelines, not compute. Buildings rise in 12 to 24 months while wires take 3 to 7 years or more, so operators build their own gas plant. The street mechanics are consistent. Never size to the load. Overbuild for reliability with many smaller units plus redundancy, and put batteries between the generators to absorb AI load swings. Collicutt's math shows 115 units of 2.5 megawatts delivering three nines on a 250 megawatt islanded campus, with first power at 13 months. VoltaGrid permitted 200 megawatts in 21 days in a severe nonattainment zone. The disagreement is about whether on-site plants are a bridge that gets dismantled when the grid arrives, as happened in Tennessee, or a permanent strategic asset, as INNIO argues.
+The practitioners include turbine OEMs, recip packagers, gas marketers and builders. They agree that the grid clock now sets data-center timelines, not compute. Buildings rise in 12 to 24 months while wires take 3 to 7 years or more, so operators build their own gas plant. The street mechanics are consistent. Never size to the load. Overbuild for reliability with many smaller units plus redundancy, and put batteries between the generators to absorb AI load swings. Collicutt's math shows 115 units of 2.5 megawatts delivering three nines on a 250 megawatt islanded campus, with first power at 13 months. VoltaGrid permitted 200 megawatts in 21 days in a severe nonattainment zone. The disagreement is about whether on-site plants are a bridge that gets dismantled when the grid arrives, as happened in Tennessee, or a permanent strategic asset, as INNIO argues. [Behind the Ordinary — s-MjCamBeVI @ 00:07:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Recip fleet for three nines on 250 MW islanded | 115 units of 2.5 MW (290 MW installed for 250 MW firm) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Collicutt Energy Services ([CVfxSDNW3G4 @ 00:26:50]) |
-| Air permit speed in severe nonattainment | 200 MW approved in 21 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | VoltaGrid ([rQu_8zcOaZU @ 00:02:16]) |
-| Modular recip time to first power | 13 months from PO to first power; 16 months to full 50 MW block | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Collicutt Energy Services ([CVfxSDNW3G4 @ 00:53:19]) |
-| BESS sizing starting heuristic | About 30 percent of designed gas capacity at two-hour duration | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Uintah County Economic Development (Official) ([169FuRa1T-0 @ 00:18:34]) |
+| Recip fleet for three nines on 250 MW islanded | 115 units of 2.5 MW (290 MW installed for 250 MW firm) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Collicutt Energy Services — CVfxSDNW3G4 @ 00:26:50] |
+| Air permit speed in severe nonattainment | 200 MW approved in 21 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [VoltaGrid — rQu_8zcOaZU @ 00:02:16] |
+| Modular recip time to first power | 13 months from PO to first power; 16 months to full 50 MW block | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Collicutt Energy Services — CVfxSDNW3G4 @ 00:53:19] |
+| BESS sizing starting heuristic | About 30 percent of designed gas capacity at two-hour duration | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Uintah County Economic Development (Official) ([Practitioner — 169FuRa1T-0 @ 00:18:34]) |
 
 ## Section 1: The Practitioner Consensus
 

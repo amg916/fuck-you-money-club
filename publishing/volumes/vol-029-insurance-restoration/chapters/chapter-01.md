@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Working practitioners boil the IICRC standards down to a hard consensus: remove mold physically, never fog or bleach it, and judge jobs by Conditions 1, 2 and 3 rather than visible square footage. “Should” is the standard of care, and any deviation needs documentation and written authorization, because courts measure remediators against the book. The street mechanics are specific: 6 mil fire-retardant poly, -5 pascals on a manometer, HEPA at 99.97% at 0.3 microns, a HEPA filter near $153, moisture readings every 5 ft, 12 to 16 air movers for 750 square feet, and the same meter used daily. Disagreements are real: Mark Cornelius says cleaning to zero prices remediation out of the market, Nicole Bijlsma ranks species order over spore counts, and speakers split on whether remediators may test their own work.
+Working practitioners boil the IICRC standards down to a hard consensus: remove mold physically, never fog or bleach it, and judge jobs by Conditions 1, 2 and 3 rather than visible square footage. “Should” is the standard of care, and any deviation needs documentation and written authorization, because courts measure remediators against the book. The street mechanics are specific: 6 mil fire-retardant poly, -5 pascals on a manometer, HEPA at 99.97% at 0.3 microns, a HEPA filter near $153, moisture readings every 5 ft, 12 to 16 air movers for 750 square feet, and the same meter used daily. Disagreements are real: Mark Cornelius says cleaning to zero prices remediation out of the market, Nicole Bijlsma ranks species order over spore counts, and speakers split on whether remediators may test their own work. [Balanced Building Biology — YdUmzaa5wO0 @ 00:04:41]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Containment negative pressure target | -5 Pa | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Balanced Building Biology ([YdUmzaa5wO0 @ 00:02:47]) |
-| Air movers for a 750 sq ft loss | 12-16 air movers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | APPALeadership ([cPAFOZbMKQE @ 00:42:22]) |
-| HEPA filter replacement cost | About $153 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | APPALeadership ([cPAFOZbMKQE @ 00:29:36]) |
-| MRS certification fees | $150 application + $300 exam ($200 re-exam) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TheIICRC ([tPPswF112gY @ 00:00:49]) |
+| Containment negative pressure target | -5 Pa | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Balanced Building Biology — YdUmzaa5wO0 @ 00:02:47] |
+| Air movers for a 750 sq ft loss | 12-16 air movers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [APPALeadership — cPAFOZbMKQE @ 00:42:22] |
+| HEPA filter replacement cost | About $153 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [APPALeadership — cPAFOZbMKQE @ 00:29:36] |
+| MRS certification fees | $150 application + $300 exam ($200 re-exam) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TheIICRC — tPPswF112gY @ 00:00:49] |
 
 ## Section 1: The Practitioner Consensus
 

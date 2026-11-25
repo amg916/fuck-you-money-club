@@ -52,7 +52,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3530 >>
+<< /Length 3821 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -61,35 +61,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Pressure-test a high-ticket closing seat before you commit your calendar to it, build the call and funnel math that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (produces repeatable closings, and choose the intermediary lane whose deal size, buyer pool, and fee structure match the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (companies you can actually source.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Work through the fields in order, because the seat economics and owner interview decide whether the remaining call,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (funnel, and outreach math is worth building at all.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Use real numbers from the offer you are evaluating, not hoped-for numbers, and write each dollar figure after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (clawbacks and splits are applied.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Interview the offer owner back before accepting the seat, and record every answer you received along with any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (question they dodged.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Check your funnel and close-rate figures weekly, not monthly, and diagnose any drop by identifying exactly which rate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (fell.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Finish by choosing one intermediary lane and confirming that your fee schedule and valuation rules match that lane's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (buyer pool.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: offer_commission_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Record the exact ticket price of the offer you plan to close, the commission percentage you will earn as setter,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (closer, self-setter, or affiliate, and the dollar amount that lands in your pocket per closed deal after any clawback risk.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: A $10K coaching offer paying the standard split: 10% closer, 5% setter, 15% self-set [Hudson Cosper -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (4HgyBCSnkLE @ 00:07:25]. As a self-setter I earn $1,500 per deal, but refunds trigger clawbacks on commission) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (already paid. Compare affiliates at 30 to 45 percent, where 45 percent of 20K is $9,000 [Asher Shaw - aFs-x6HJabU @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (00:05:58].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: owner_interview_questions) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Pressure-test a high-ticket closing seat before you commit your calendar to it, build the call and funnel math that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (produces repeatable closings, and choose the intermediary lane whose deal size, buyer pool, and fee structure match the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (companies you can actually source.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Work through the fields in order, because the seat economics and owner interview decide whether the remaining call,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (funnel, and outreach math is worth building at all.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Use real numbers from the offer you are evaluating, not hoped-for numbers, and write each dollar figure after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (clawbacks and splits are applied.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Interview the offer owner back before accepting the seat, and record every answer you received along with any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (question they dodged.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Check your funnel and close-rate figures weekly, not monthly, and diagnose any drop by identifying exactly which rate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (fell.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Finish by choosing one intermediary lane and confirming that your fee schedule and valuation rules match that lane's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (buyer pool.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: offer_commission_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Record the exact ticket price of the offer you plan to close, the commission percentage you will earn as setter,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (closer, self-setter, or affiliate, and the dollar amount that lands in your pocket per closed deal after any clawback risk.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: A $10K coaching offer paying the standard split: 10% closer, 5% setter, 15% self-set [Hudson Cosper -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (4HgyBCSnkLE @ 00:07:25]. As a self-setter I earn $1,500 per deal, but refunds trigger clawbacks on commission) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (already paid. Compare affiliates at 30 to 45 percent, where 45 percent of 20K is $9,000 [Asher Shaw - aFs-x6HJabU @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (00:05:58].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: owner_interview_questions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: List the questions you will ask the offer owner before accepting the seat, covering rep headcount, what current) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (reps actually earn, how long the program has run, and which case studies and testimonials you will demand to see in) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 2 of 83) Tj ET
 endstream
 endobj
@@ -97,53 +98,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5539 >>
+<< /Length 5622 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: List the questions you will ask the offer owner before accepting the seat, covering rep headcount, what current) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (reps actually earn, how long the program has run, and which case studies and testimonials you will demand to see in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (writing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: I asked: How many reps are on the team? What do reps make? How long has this program run? Send me case) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (studies and testimonials [Colby Lyman - IlInXj9aPFg @ 00:03:13]. I also asked for proof of the call numbers, since) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (under 20 calls a week is a flag [Frankie Isaac - _ZU2OAxnSMI @ 00:08:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: red_flag_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Screen the seat against the disqualifiers: pay-to-apply terms, murky commission language, tickets under 2K,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (guaranteed-income pitches, and thin calendars. Write each flag you found, the evidence behind it, and whether it kills) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (the seat outright or simply needs clarification.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Seat A asked for a $297 application fee and promised '10K guaranteed', so it is dead on two counts [Hudson) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Cosper - 4HgyBCSnkLE @ 00:08:04]. Seat B sells a $1,500 ticket, under the 2K floor. Seat C pays 10% in writing but) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (books only 12 calls a week, under 20 [Frankie Isaac - _ZU2OAxnSMI @ 00:08:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: daily_call_and_close_targets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Set your daily call volume, typical call length, and minimum acceptable close rate. Then state the target close) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (rate you are working toward and the specific number of calls per week you need to hit your monthly commission goal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: I will take 6 calls a day, each a 30-45 minute diagnostic call. My floor is a 30-40% close rate, and my target) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (is the 70-80% Cosper sets for closers on 5-10 calls a day [Hudson Cosper - 4HgyBCSnkLE @ 00:15:12]. At 30 calls a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (week and 35%, that is about 10 closes weekly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: funnel_reverse_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Reverse-engineer your weekly funnel from one buyer backward. Write the visitor count, page-to-application) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (rate, applications, bookings, calls held, and close rate you are assuming, and flag which stage you will check first when) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (weekly results drop. Note why that stage matters most.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Using ZK's math: about 170 visitors, 8-9 applications at 20-25%, 5 bookings, 3-4 calls held, and 1 buyer at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (roughly one in three [Scale Like ZK - uBQvqV_-nz0 @ 00:01:09]. I check KPIs weekly and look at show rate first,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (because a bad show rate alone can turn $50K into $5K [Scale Like ZK - uBQvqV_-nz0 @ 00:13:44].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: cash_on_hand_qualifier) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Write the exact cash-on-hand question you will place on the application, the dollar threshold that triggers a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (cancelled call, and the low-ticket downsell you will offer instead so that unqualified prospects never burn a closer slot.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Include where the book-a-call invite sits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Application question: How much cash do you have on hand to invest right now? A '$500' answer means I) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (cancel or offer the low-ticket downsell rather than burn a closer slot [Scale Like ZK - uBQvqV_-nz0 @ 00:07:41]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (book-a-call invite sits on the thank-you page, where the most excitement happens [Hernan Vazquez - PeOr6rOEN2Q) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (@ 00:04:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: discovery_and_objection_script) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Draft your pain-first discovery opening and the what, why, and how probes you will use when an objection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (appears. Explain how your process is designed so that objections rarely surface, and what you do when one still does.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (writing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: I asked: How many reps are on the team? What do reps make? How long has this program run? Send me case) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (studies and testimonials [Colby Lyman - IlInXj9aPFg @ 00:03:13]. I also asked for proof of the call numbers, since) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (under 20 calls a week is a flag [Frankie Isaac - _ZU2OAxnSMI @ 00:08:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: red_flag_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Screen the seat against the disqualifiers: pay-to-apply terms, murky commission language, tickets under 2K,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (guaranteed-income pitches, and thin calendars. Write each flag you found, the evidence behind it, and whether it kills) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (the seat outright or simply needs clarification.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Seat A asked for a $297 application fee and promised '10K guaranteed', so it is dead on two counts [Hudson) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Cosper - 4HgyBCSnkLE @ 00:08:04]. Seat B sells a $1,500 ticket, under the 2K floor. Seat C pays 10% in writing but) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (books only 12 calls a week, under 20 [Frankie Isaac - _ZU2OAxnSMI @ 00:08:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: daily_call_and_close_targets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Set your daily call volume, typical call length, and minimum acceptable close rate. Then state the target close) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (rate you are working toward and the specific number of calls per week you need to hit your monthly commission goal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: I will take 6 calls a day, each a 30-45 minute diagnostic call. My floor is a 30-40% close rate, and my target) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (is the 70-80% Cosper sets for closers on 5-10 calls a day [Hudson Cosper - 4HgyBCSnkLE @ 00:15:12]. At 30 calls a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (week and 35%, that is about 10 closes weekly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: funnel_reverse_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Reverse-engineer your weekly funnel from one buyer backward. Write the visitor count, page-to-application) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (rate, applications, bookings, calls held, and close rate you are assuming, and flag which stage you will check first when) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (weekly results drop. Note why that stage matters most.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Using ZK's math: about 170 visitors, 8-9 applications at 20-25%, 5 bookings, 3-4 calls held, and 1 buyer at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (roughly one in three [Scale Like ZK - uBQvqV_-nz0 @ 00:01:09]. I check KPIs weekly and look at show rate first,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (because a bad show rate alone can turn $50K into $5K [Scale Like ZK - uBQvqV_-nz0 @ 00:13:44].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: cash_on_hand_qualifier) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Write the exact cash-on-hand question you will place on the application, the dollar threshold that triggers a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (cancelled call, and the low-ticket downsell you will offer instead so that unqualified prospects never burn a closer slot.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Include where the book-a-call invite sits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Application question: How much cash do you have on hand to invest right now? A '$500' answer means I) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (cancel or offer the low-ticket downsell rather than burn a closer slot [Scale Like ZK - uBQvqV_-nz0 @ 00:07:41]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (book-a-call invite sits on the thank-you page, where the most excitement happens [Hernan Vazquez - PeOr6rOEN2Q) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (@ 00:04:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: discovery_and_objection_script) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Draft your pain-first discovery opening and the what, why, and how probes you will use when an objection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (appears. Explain how your process is designed so that objections rarely surface, and what you do when one still does.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: I open on pain before any pitch. If the prospect says 'I need to think about it,' I act really dumb: What) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (specifically? Why now? How would you decide? Every objection is a smokescreen [Daniel Coutts - RHobLxb_gLQ @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (00:15:24]. The goal is no objections if discovery is done correctly [Daniel Coutts - RHobLxb_gLQ @ 00:12:32].) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 3 of 83) Tj ET
 endstream
 endobj
@@ -151,47 +152,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4583 >>
+<< /Length 4050 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: I open on pain before any pitch. If the prospect says 'I need to think about it,' I act really dumb: What) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (specifically? Why now? How would you decide? Every objection is a smokescreen [Daniel Coutts - RHobLxb_gLQ @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:15:24]. The goal is no objections if discovery is done correctly [Daniel Coutts - RHobLxb_gLQ @ 00:12:32].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: seat_outreach_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Plan how you will land the seat itself as a sales process. Record your daily DM count, Loom length, target) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (number of Looms before you review results, and the interview conversion you expect based on documented student) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (outcomes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: I send 100 DMs a day to offer owners and attach a 60-second Loom to every warm reply. I will review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (results after 30 Looms, because Isaac's student Lucas landed nine interviews from 30, and another student, Adam,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (earned $9K in month one [Frankie Isaac - _ZU2OAxnSMI @ 00:25:32]. My benchmark: roughly 3 interviews per 10) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Looms.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: intermediary_lane_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Choose your lane on the intermediary ladder: Main Street business broker, M&A advisor, or investment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (banker. Record the deal size band, typical buyer pool, fee structure, and why the companies you can source actually fit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (that lane rather than the next one up.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Main Street broker: owner-operated companies under $1 million in SDE, sold to individual buyers through) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (web listings at a 10% to 15% success fee with nothing upfront. My clients run $400K SDE, under the $3 million to $5) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (million EBITDA band where most PE groups show interest [Exit On Your Terms - Dx_mEuS7ipk @ 00:03:26], so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (auctions alone fail.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: fee_and_valuation_discipline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Write your fee schedule and the valuation rules you refuse to break. Include any double Lehman math, upfront) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (fee terms and what they are tied to, and the documents you must review before quoting any price to a seller.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: On a $4M sale, double Lehman pays 10% of the first million, then 8%, 6%, and 4%: $280,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm ([CompassPointCapital - bjJIoxsFNY8 @ 00:01:33]. Any upfront fee is tied to a deliverable such as an accredited) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (appraiser's valuation [CompassPointCapital - bjJIoxsFNY8 @ 00:00:37]. I never quote a price before seeing the returns) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([Ryan C. Winter, Business Broker - If4qHRijbWg @ 00:01:59].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Do not accept the seat or sign a mandate until every field is complete, the owner interview has produced written proof) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (of rep earnings and call volume, no disqualifying red flag remains open, your weekly funnel math reaches at least one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (buyer, and your chosen lane matches the buyer pool your sourced companies can reach.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.27 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: seat_outreach_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Plan how you will land the seat itself as a sales process. Record your daily DM count, Loom length, target) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (number of Looms before you review results, and the interview conversion you expect based on documented student) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (outcomes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: I send 100 DMs a day to offer owners and attach a 60-second Loom to every warm reply. I will review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (results after 30 Looms, because Isaac's student Lucas landed nine interviews from 30, and another student, Adam,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (earned $9K in month one [Frankie Isaac - _ZU2OAxnSMI @ 00:25:32]. My benchmark: roughly 3 interviews per 10) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Looms.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: intermediary_lane_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Choose your lane on the intermediary ladder: Main Street business broker, M&A advisor, or investment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (banker. Record the deal size band, typical buyer pool, fee structure, and why the companies you can source actually fit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (that lane rather than the next one up.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Main Street broker: owner-operated companies under $1 million in SDE, sold to individual buyers through) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (web listings at a 10% to 15% success fee with nothing upfront. My clients run $400K SDE, under the $3 million to $5) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (million EBITDA band where most PE groups show interest [Exit On Your Terms - Dx_mEuS7ipk @ 00:03:26], so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (auctions alone fail.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: fee_and_valuation_discipline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Write your fee schedule and the valuation rules you refuse to break. Include any double Lehman math, upfront) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (fee terms and what they are tied to, and the documents you must review before quoting any price to a seller.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: On a $4M sale, double Lehman pays 10% of the first million, then 8%, 6%, and 4%: $280,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ([CompassPointCapital - bjJIoxsFNY8 @ 00:01:33]. Any upfront fee is tied to a deliverable such as an accredited) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (appraiser's valuation [CompassPointCapital - bjJIoxsFNY8 @ 00:00:37]. I never quote a price before seeing the returns) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm ([Ryan C. Winter, Business Broker - If4qHRijbWg @ 00:01:59].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Do not accept the seat or sign a mandate until every field is complete, the owner interview has produced written proof) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (of rep earnings and call volume, no disqualifying red flag remains open, your weekly funnel math reaches at least one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (buyer, and your chosen lane matches the buyer pool your sourced companies can reach.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 4 of 83) Tj ET
 endstream
 endobj
@@ -219,7 +216,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3555 >>
+<< /Length 3840 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -228,35 +225,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Determine whether a deal places you inside broker-dealer law, qualify it under the M&A broker exemption where) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (possible, map every state with jurisdiction, and set the licensing, supervision, recordkeeping, and reserve controls that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (keep your fees collectible.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Start with the deal structure, because whether securities change hands decides which of the remaining fields carry real) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (legal weight.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Treat every state where a buyer, seller, or business sits as a possible regulator, and fill the jurisdiction map before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (signing any engagement letter.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Write the reasonable belief on buyer control into the engagement letter first, then repeat it in the closing documents.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Route every dollar through a third-party escrow and record the escrow details here so no one on the team takes custody) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (of funds.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Review the licensing, supervision, and recordkeeping fields whenever ownership changes, a new office opens, or a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (listing lands in a new state.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: securities_exposure_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Describe the deal structure and decide whether securities change hands. Note whether it is an asset sale, equity) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (sale, F-reorg, equity exchange, or earnout, and record which elements would put you inside broker-dealer law whether) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (you register or not.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: Seller wants a stock sale with an F-reorg, which is almost certainly a securities transaction. I am proposing a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (non-assignable earnout, which is usually not a security [International Business Brokers Association - 7mV4t9a4PvE @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (00:40:53]. Because equity may still change hands, I am treating this mandate as inside broker-dealer law and qualifying) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (it under the M&A exemption.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: target_eligibility) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Determine whether a deal places you inside broker-dealer law, qualify it under the M&A broker exemption where) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (possible, map every state with jurisdiction, and set the licensing, supervision, recordkeeping, and reserve controls that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (keep your fees collectible.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start with the deal structure, because whether securities change hands decides which of the remaining fields carry real) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (legal weight.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Treat every state where a buyer, seller, or business sits as a possible regulator, and fill the jurisdiction map before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (signing any engagement letter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Write the reasonable belief on buyer control into the engagement letter first, then repeat it in the closing documents.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Route every dollar through a third-party escrow and record the escrow details here so no one on the team takes custody) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (of funds.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Review the licensing, supervision, and recordkeeping fields whenever ownership changes, a new office opens, or a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (listing lands in a new state.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: securities_exposure_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Describe the deal structure and decide whether securities change hands. Note whether it is an asset sale, equity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (sale, F-reorg, equity exchange, or earnout, and record which elements would put you inside broker-dealer law whether) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (you register or not.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Seller wants a stock sale with an F-reorg, which is almost certainly a securities transaction. I am proposing a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (non-assignable earnout, which is usually not a security [International Business Brokers Association - 7mV4t9a4PvE @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (00:40:53]. Because equity may still change hands, I am treating this mandate as inside broker-dealer law and qualifying) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (it under the M&A exemption.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: target_eligibility) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Confirm the target qualifies for the M&A broker exemption. Record whether it is privately held, not a public) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (or shell company, has made no public offering, and, if Florida applies, whether it sits under the size cap. Cite the) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 6 of 83) Tj ET
 endstream
 endobj
@@ -264,53 +262,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5519 >>
+<< /Length 5442 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Confirm the target qualifies for the M&A broker exemption. Record whether it is privately held, not a public) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (or shell company, has made no public offering, and, if Florida applies, whether it sits under the size cap. Cite the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (evidence you reviewed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Target is a privately held distributor with no Exchange Act registration or reports, no public offering, and no) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (shell history [ALC Lawcast: Finance in Focus - bfazVN-7QhQ @ 00:03:17]. The seller is in Florida; cap check: prior) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (fiscal year EBITDA of $3.1M, under $25M, and revenue under $250M [ALC Lawcast: Finance in Focus -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (rl3PWicoIaE @ 00:02:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: buyer_control_belief) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Document your reasonable belief that the buyer will take control and actively operate the business. State the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (ownership percentage acquired, the presumption threshold that applies federally or in Florida, and where this belief is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (written into your paperwork.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Buyer acquires 60% of the equity, above both the 25% federal presumption and the 20% Florida presumption) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ([ALC Lawcast: Finance in Focus - o-XOblDUBuI @ 00:02:38]. The reasonable belief on control and operation is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (written into the engagement letter and repeated in the closing documents [International Business Brokers Association -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (7mV4t9a4PvE @ 00:21:04]. No buyer groups are involved.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: funds_and_escrow) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Explain how every dollar in this deal will move from buyer to seller without you taking custody. Name the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (third-party escrow, list what triggers release, and note any wire limits or verification steps that could delay closing day.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: All deposits and the purchase price go through a third-party escrow agent; I never touch funds in a securities) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (deal [International Business Brokers Association - 7mV4t9a4PvE @ 00:21:44]. Release triggers on signed closing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (documents. My fee is protected only because I qualify; unregistered fees, even recouped expenses, become) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (uncollectible [International Business Brokers Association - 7mV4t9a4PvE @ 00:11:48].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: state_jurisdiction_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Map every state where the buyer, seller, or business is located. For each state, record whether M&A broker) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (relief exists, whether a real estate license or permit is required, and how you will cover any gap before signing the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (engagement letter.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Seller and business are in Nevada; buyer is in Texas. Each state may have jurisdiction [International Business) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Brokers Association - 7mV4t9a4PvE @ 00:33:49]. Nevada requires a business broker permit on top of the real estate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (license [Business Broker Crowd Call - Wj1uuYyuyQk @ 00:02:38]. Texas is non-licensed. Coverage: 24 states have) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (M&A relief; 26 plus DC do not.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: license_state_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Check the business location against the license-state list. Record whether the state requires a real estate license,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (a business broker permit, or securities registration, and what penalty you would face for selling there without the right) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (credential.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Business is in Florida, one of the 17 license states, where Law 475 requires a valid real estate license [We) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Sell Construction Businesses - JkYDV-Gr_qE @ 00:00:06]. Without it, I face disgorged fees, rescinded deals, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (unpaid commissions; one unlicensed broker literally did not get paid [Business Broker Crowd Call - 22hjuZT2usA @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (00:03:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (evidence you reviewed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Target is a privately held distributor with no Exchange Act registration or reports, no public offering, and no) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (shell history [ALC Lawcast: Finance in Focus - bfazVN-7QhQ @ 00:03:17]. The seller is in Florida; cap check: prior) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (fiscal year EBITDA of $3.1M, under $25M, and revenue under $250M [ALC Lawcast: Finance in Focus -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (rl3PWicoIaE @ 00:02:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: buyer_control_belief) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Document your reasonable belief that the buyer will take control and actively operate the business. State the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (ownership percentage acquired, the presumption threshold that applies federally or in Florida, and where this belief is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (written into your paperwork.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Buyer acquires 60% of the equity, above both the 25% federal presumption and the 20% Florida presumption) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ([ALC Lawcast: Finance in Focus - o-XOblDUBuI @ 00:02:38]. The reasonable belief on control and operation is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (written into the engagement letter and repeated in the closing documents [International Business Brokers Association -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (7mV4t9a4PvE @ 00:21:04]. No buyer groups are involved.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: funds_and_escrow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Explain how every dollar in this deal will move from buyer to seller without you taking custody. Name the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (third-party escrow, list what triggers release, and note any wire limits or verification steps that could delay closing day.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: All deposits and the purchase price go through a third-party escrow agent; I never touch funds in a securities) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (deal [International Business Brokers Association - 7mV4t9a4PvE @ 00:21:44]. Release triggers on signed closing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (documents. My fee is protected only because I qualify; unregistered fees, even recouped expenses, become) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (uncollectible [International Business Brokers Association - 7mV4t9a4PvE @ 00:11:48].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: state_jurisdiction_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Map every state where the buyer, seller, or business is located. For each state, record whether M&A broker) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (relief exists, whether a real estate license or permit is required, and how you will cover any gap before signing the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (engagement letter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Seller and business are in Nevada; buyer is in Texas. Each state may have jurisdiction [International Business) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Brokers Association - 7mV4t9a4PvE @ 00:33:49]. Nevada requires a business broker permit on top of the real estate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (license [Business Broker Crowd Call - Wj1uuYyuyQk @ 00:02:38]. Texas is non-licensed. Coverage: 24 states have) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (M&A relief; 26 plus DC do not.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: license_state_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Check the business location against the license-state list. Record whether the state requires a real estate license,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (a business broker permit, or securities registration, and what penalty you would face for selling there without the right) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (credential.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Business is in Florida, one of the 17 license states, where Law 475 requires a valid real estate license [We) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Sell Construction Businesses - JkYDV-Gr_qE @ 00:00:06]. Without it, I face disgorged fees, rescinded deals, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (unpaid commissions; one unlicensed broker literally did not get paid [Business Broker Crowd Call - 22hjuZT2usA @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (00:03:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: non_license_state_boundaries) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: If the deal sits in a non-license state, write the exact boundaries you will hold: where your work stops, who) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 7 of 83) Tj ET
 endstream
 endobj
@@ -318,49 +316,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4955 >>
+<< /Length 4723 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: non_license_state_boundaries) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: If the deal sits in a non-license state, write the exact boundaries you will hold: where your work stops, who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (handles the lease assignment and any real estate, and which home-state standard you will act under for protection.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Texas deal: I sell personal property freely but stop at the non-binding LOI and stay out of the lease) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (assignment [Business Broker Crowd Call - Py7d57O-Rxs @ 00:02:21]. A licensed agent handles the real estate. I leave) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (purchase agreement blanks alone, and I act under my home-state license rules [Business Broker Crowd Call -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (_4qKlVp4-8s @ 00:02:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: partner_licensee_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: When a listing lands in a licensed state where you hold nothing, name the local licensee you will partner with,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (whose name and license number go on the paperwork, how fees split, and what insurance covers the business sale.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Florida listing, no Florida license: I partner with a local licensee whose name and license number go on all) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (paperwork while I work in the background [Business Broker Crowd Call - Wj1uuYyuyQk @ 00:01:41]. Because eXp) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Realty E&O does not cover business sales, the partner sits at eXp Commercial with the business broker addendum.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: supervision_structure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: If you run or join a registered firm, describe the supervision structure. Record who approves new accounts,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (whether any office must operate as an OSJ, its inspection cycle, and which ownership changes would trigger a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (continuing membership application.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: New-account approval stays with the principal, so our branch manager does not create an OSJ with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (mandatory annual inspections; branches run on three-year cycles [The Finance Lab - dKOzaPUjfHM @ 00:07:12]. A) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (30% stake sale crosses the Rule 1017 trigger of 25%, so we file at least 30 days before the change [The Finance Lab -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (dKOzaPUjfHM @ 00:09:44].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: records_and_reserves) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Set your recordkeeping and reserve controls. Record your retention buckets, which records stay easily) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (accessible, how fast you can produce records on a regulator's written demand, and how often you reconcile cash) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (suspense and compute reserves for customer credits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Records sit in six-year and three-year buckets, with the latest two years easily accessible, because once the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (SEC drops a written demand we have exactly 14 days to produce [CertFuel - MhYKFYS6gTI @ 00:04:25]. Cash) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (suspense is reconciled daily and large credit balances go up the line before they are resolved [FINOP Controller -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (-3SAUcV8ljM @ 00:09:03].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Do not sign the mandate or market the business until the target is confirmed private and non-shell, the buyer control) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (belief is written into the engagement letter, every state with jurisdiction is mapped and covered by relief, a license, or a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (licensed partner, and all deal money is routed through a named third-party escrow.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (handles the lease assignment and any real estate, and which home-state standard you will act under for protection.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Texas deal: I sell personal property freely but stop at the non-binding LOI and stay out of the lease) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (assignment [Business Broker Crowd Call - Py7d57O-Rxs @ 00:02:21]. A licensed agent handles the real estate. I leave) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (purchase agreement blanks alone, and I act under my home-state license rules [Business Broker Crowd Call -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (_4qKlVp4-8s @ 00:02:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: partner_licensee_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: When a listing lands in a licensed state where you hold nothing, name the local licensee you will partner with,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (whose name and license number go on the paperwork, how fees split, and what insurance covers the business sale.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Florida listing, no Florida license: I partner with a local licensee whose name and license number go on all) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (paperwork while I work in the background [Business Broker Crowd Call - Wj1uuYyuyQk @ 00:01:41]. Because eXp) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Realty E&O does not cover business sales, the partner sits at eXp Commercial with the business broker addendum.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: supervision_structure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: If you run or join a registered firm, describe the supervision structure. Record who approves new accounts,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (whether any office must operate as an OSJ, its inspection cycle, and which ownership changes would trigger a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (continuing membership application.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: New-account approval stays with the principal, so our branch manager does not create an OSJ with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (mandatory annual inspections; branches run on three-year cycles [The Finance Lab - dKOzaPUjfHM @ 00:07:12]. A) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (30% stake sale crosses the Rule 1017 trigger of 25%, so we file at least 30 days before the change [The Finance Lab -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (dKOzaPUjfHM @ 00:09:44].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: records_and_reserves) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Set your recordkeeping and reserve controls. Record your retention buckets, which records stay easily) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (accessible, how fast you can produce records on a regulator's written demand, and how often you reconcile cash) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (suspense and compute reserves for customer credits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Records sit in six-year and three-year buckets, with the latest two years easily accessible, because once the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (SEC drops a written demand we have exactly 14 days to produce [CertFuel - MhYKFYS6gTI @ 00:04:25]. Cash) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (suspense is reconciled daily and large credit balances go up the line before they are resolved [FINOP Controller -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (-3SAUcV8ljM @ 00:09:03].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Do not sign the mandate or market the business until the target is confirmed private and non-shell, the buyer control) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (belief is written into the engagement letter, every state with jurisdiction is mapped and covered by relief, a license, or a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (licensed partner, and all deal money is routed through a named third-party escrow.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 8 of 83) Tj ET
 endstream
 endobj
@@ -368,21 +364,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 741 >>
+<< /Length 607 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 9 of 83) Tj ET
 endstream
 endobj
@@ -390,7 +384,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3422 >>
+<< /Length 3819 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -400,33 +394,35 @@ q 0 0 0 RG 54.00 655.70 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 659.70 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 637.48 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 529.73 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 498.08 Tm (Choose and verify the right protective instrument before any disclosure, screen counterparties and clauses for fakes and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 482.85 Tm (buried terms, then build an entry plan, commission model, pricing discipline, and closing safeguards for a yacht or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (aircraft brokerage seat.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 391.52 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 359.88 Tm (Complete the instrument, counterparty, and authenticity fields before sharing any protected name, price, or shipping) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 344.65 Tm (detail with anyone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 329.42 Tm (Reject any document citing ICC 400, 500, or 600 regulations, or calling itself an ICC IMFPA, before reading further.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 314.20 Tm (Read every draft line by line for buried non-competes and commission-liability language, and record what you struck.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 298.97 Tm (Run the commission math on a realistic target sale using the tiered schedule, the co-broker split, and your house split.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 283.75 Tm (Confirm every seat and closing safeguard in writing before you accept a brokerage seat or take on an acquisition) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 268.52 Tm (mandate.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 246.30 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 214.65 Tm (Name: nda_vs_ncnda) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 199.42 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 184.20 Tm (Prompt: Decide which instrument this disclosure needs: a plain NDA that only stops talking, or a non-circumvention) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 168.97 Tm (agreement that stops the deal closing without you. Explain the specific risk that drove your choice and what each paper) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 153.75 Tm (leaves uncovered.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 138.52 Tm (Example: I am introducing a grain supplier to an importer, where nothing gets signed and the broker gets cut out [IXH) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 123.30 Tm (TRADING Academy - 5VMFuBur4kI @ 00:07:09]. An NDA only stops talking; I need a clause stopping the deal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 108.07 Tm (closing without me [Attorney Nancy Greene - FOUV15TeRLY @ 00:01:00]. So I require a true NCNDA covering) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 92.85 Tm (affiliates, survival period, and remedy.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 77.62 Tm (Name: counterparty_identification) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Choose and verify the right protective instrument before any disclosure, screen counterparties and clauses for fakes and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (buried terms, then build an entry plan, commission model, pricing discipline, and closing safeguards for a yacht or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (aircraft brokerage seat.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Complete the instrument, counterparty, and authenticity fields before sharing any protected name, price, or shipping) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (detail with anyone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Reject any document citing ICC 400, 500, or 600 regulations, or calling itself an ICC IMFPA, before reading further.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (Read every draft line by line for buried non-competes and commission-liability language, and record what you struck.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Run the commission math on a realistic target sale using the tiered schedule, the co-broker split, and your house split.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (Confirm every seat and closing safeguard in writing before you accept a brokerage seat or take on an acquisition) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (mandate.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 300.17 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 268.52 Tm (Name: nda_vs_ncnda) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 253.30 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (Prompt: Decide which instrument this disclosure needs: a plain NDA that only stops talking, or a non-circumvention) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (agreement that stops the deal closing without you. Explain the specific risk that drove your choice and what each paper) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (leaves uncovered.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Example: I am introducing a grain supplier to an importer, where nothing gets signed and the broker gets cut out [IXH) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (TRADING Academy - 5VMFuBur4kI @ 00:07:09]. An NDA only stops talking; I need a clause stopping the deal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (closing without me [Attorney Nancy Greene - FOUV15TeRLY @ 00:01:00]. So I require a true NCNDA covering) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (affiliates, survival period, and remedy.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (Name: counterparty_identification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Prompt: Identify every counterparty before any disclosure. Record the authorized signatories, their government photo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (ID or KYC status, the client information sheet, registration and bank references, and how many intermediaries stand) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (between you and the principal on both the buy and sell sides.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 10 of 83) Tj ET
 endstream
 endobj
@@ -434,53 +430,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5478 >>
+<< /Length 5382 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Identify every counterparty before any disclosure. Record the authorized signatories, their government photo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (ID or KYC status, the client information sheet, registration and bank references, and how many intermediaries stand) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (between you and the principal on both the buy and sell sides.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Seller signatory verified by government photo ID and a completed client information sheet; no protected) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (names, prices, or shipping data go out until execution [Trade Base Hub - yrJW_zsMUXM @ 00:00:33]. Registration) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (and bank references checked first [IXH TRADING Academy - 5VMFuBur4kI @ 00:08:10]. Buy side shows two) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (mandates before the principal, which is my limit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: icc_authenticity) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Verify the paperwork is genuine before signing. Record the publication number cited, whether it quotes ICC) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (400, 500, or 600 regulations, whether it calls itself an IMFPA, and whether any advance fee is requested to issue) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (documents or guarantees.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: The counterparty sent an 'ICC IMFPA' citing ICC 500 regulations. There is no such thing as an ICC IMFPA,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (so it went in the garbage bin [Cangem Global Corporation - HldBP9R47Bg @ 00:01:10]. I replaced it with ICC) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (publication 769E, the 27-page model occasional intermediary contract bought from the ICC website and reusable for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (any number of deals.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: defined_opportunity_and_term) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Define the specific opportunity the agreement protects and the substantive non-public information being) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (shared. Set the term in years, explain why it is reasonable for this sector, and confirm the document is executed before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (any disclosure happens.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Opportunity: one named supplier's grain contract with one importer, plus supplier pricing and shipping) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (schedules. Term is two years, the safe default within 2 to 5 years [IXH TRADING Academy - 5VMFuBur4kI @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:02:58]. Even 3 years will be a hard bet, and beyond that is daydreaming [Cangem Global Corporation -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (HldBP9R47Bg @ 00:09:43]. Signed before disclosure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: clause_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Read the draft line by line for buried terms. Record any non-compete, non-solicitation, or commission-liability) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (language, how broadly the restricted work is defined, what you crossed out, and which governing law and dispute) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (forum you selected and why.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: As buyer, I crossed out language making me liable for the broker's commission, since that sits between seller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (and broker [David C Barnett Small Business and Deal Making SMB - wHxYmcrcq4M @ 00:07:36]. I also struck a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (two-year non-compete defined as broadly as video production [Rafael Ludwig - WjchmVIKv5M @ 00:02:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Governing law left blank; ICC arbitration chosen.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: execution_and_remedy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Record how the agreement will be executed and enforced. Note the e-signature platform, whether signing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (unlocks a data room, the liquidated damages clause, the arbitration seat, and whether your client is likely to be plaintiff) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (or defendant.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Confidentiality agreement goes out by DocuSign and auto-grants data-room access on signing, as roughly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (99% of CRE agreements now do [Adventures in CRE - EL2eIKZ_OV8 @ 00:01:01]. A liquidated damages clause sets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (the remedy. My seller client would be the plaintiff in any breach, so I chose arbitration, the plaintiff-friendly forum) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Seller signatory verified by government photo ID and a completed client information sheet; no protected) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (names, prices, or shipping data go out until execution [Trade Base Hub - yrJW_zsMUXM @ 00:00:33]. Registration) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (and bank references checked first [IXH TRADING Academy - 5VMFuBur4kI @ 00:08:10]. Buy side shows two) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (mandates before the principal, which is my limit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: icc_authenticity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Verify the paperwork is genuine before signing. Record the publication number cited, whether it quotes ICC) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (400, 500, or 600 regulations, whether it calls itself an IMFPA, and whether any advance fee is requested to issue) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (documents or guarantees.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: The counterparty sent an 'ICC IMFPA' citing ICC 500 regulations. There is no such thing as an ICC IMFPA,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (so it went in the garbage bin [Cangem Global Corporation - HldBP9R47Bg @ 00:01:10]. I replaced it with ICC) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (publication 769E, the 27-page model occasional intermediary contract bought from the ICC website and reusable for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (any number of deals.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: defined_opportunity_and_term) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Define the specific opportunity the agreement protects and the substantive non-public information being) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (shared. Set the term in years, explain why it is reasonable for this sector, and confirm the document is executed before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (any disclosure happens.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Opportunity: one named supplier's grain contract with one importer, plus supplier pricing and shipping) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (schedules. Term is two years, the safe default within 2 to 5 years [IXH TRADING Academy - 5VMFuBur4kI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (00:02:58]. Even 3 years will be a hard bet, and beyond that is daydreaming [Cangem Global Corporation -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (HldBP9R47Bg @ 00:09:43]. Signed before disclosure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: clause_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Read the draft line by line for buried terms. Record any non-compete, non-solicitation, or commission-liability) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (language, how broadly the restricted work is defined, what you crossed out, and which governing law and dispute) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (forum you selected and why.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: As buyer, I crossed out language making me liable for the broker's commission, since that sits between seller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (and broker [David C Barnett Small Business and Deal Making SMB - wHxYmcrcq4M @ 00:07:36]. I also struck a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (two-year non-compete defined as broadly as video production [Rafael Ludwig - WjchmVIKv5M @ 00:02:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Governing law left blank; ICC arbitration chosen.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: execution_and_remedy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Record how the agreement will be executed and enforced. Note the e-signature platform, whether signing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (unlocks a data room, the liquidated damages clause, the arbitration seat, and whether your client is likely to be plaintiff) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (or defendant.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Confidentiality agreement goes out by DocuSign and auto-grants data-room access on signing, as roughly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (99% of CRE agreements now do [Adventures in CRE - EL2eIKZ_OV8 @ 00:01:01]. A liquidated damages clause sets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (the remedy. My seller client would be the plaintiff in any breach, so I chose arbitration, the plaintiff-friendly forum) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm ([Adventures in CRE - EL2eIKZ_OV8 @ 00:03:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: yacht_aircraft_entry_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Lay out your entry plan into yacht or aircraft brokerage. Record the hub you will live in, the first yachting or) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 11 of 83) Tj ET
 endstream
 endobj
@@ -488,49 +484,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4928 >>
+<< /Length 4533 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([Adventures in CRE - EL2eIKZ_OV8 @ 00:03:33].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: yacht_aircraft_entry_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Lay out your entry plan into yacht or aircraft brokerage. Record the hub you will live in, the first yachting or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (aviation job you will take, whether your state licenses brokers, and the captains or managers you will farm for leads.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: I am moving to a Florida yacht hub, because to succeed you need to live where there are yachts and yacht) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (owners [Yacht Broker Masterclass - -7bW4uN98Hc @ 00:00:00]. Florida is one of two states licensing yacht brokers,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (so I will get licensed. I will take any yachting job first and farm captains and managers weekly for leads.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: commission_schedule_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Work the commission math for a realistic target sale. Apply the tiered yacht schedule or aircraft percentage,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (the co-broker split between buyer and seller sides, and your house split, then write the net dollars that actually reach) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: A $30M yacht carries $1.75M: 10% on the first $10M, 5% on the next $10M, 2.5% on the last $10M [Yachts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (For Sale - FpmvbD9-7yc @ 00:05:18]. Representing the buyer, I take 60%, or $1.05M [Yacht Broker Masterclass -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (_Shd1I2mefI @ 00:06:24]. On a 50/50 house split I keep $525,000.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: pricing_and_listing_discipline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Write the asking price strategy you will present to the owner. Record the number you will ask, where you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (expect it to land, the fantasy number you refuse to promise, and how you will move on off-market aircraft offers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: I advised asking 30 to land near 27 rather than win the listing on 35 and watch it sit two years [Yachts For) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Sale - FpmvbD9-7yc @ 00:25:05]. On off-market aircraft I move early and treat the first offer as one of the best before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (it becomes a stinky fish [Own The Jet - i36Xg_tsVAY @ 00:15:19].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: seat_and_closing_safeguards) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Before accepting a brokerage seat or acquisition mandate, record whether base pay is a clawback advance, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (escrow arrangement for closing, the team you will assemble up front, and any deposit or retainer you will collect on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (buy side.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Confirmed in writing: my base pay is a clawback advance recovered from my first sale [Yacht Broker) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Masterclass - _Shd1I2mefI @ 00:03:06]. Every closing runs through escrow [Alex Bengoechea - p6XXGAWrnB8 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (00:21:23]. Jet acquisitions: aviation tax adviser, finance, escrow agent, escrow agreement, and broker contract up front,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (plus a retainer [Own The Jet - i36Xg_tsVAY @ 00:18:24].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Do not disclose protected information, accept a brokerage seat, or open a listing until a verified non-circumvention) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (instrument with identified signatories is executed, every fake ICC reference is rejected, buried clauses are struck, your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (net commission is calculated after all splits, and base pay, escrow, and retainer terms are confirmed in writing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.60 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (aviation job you will take, whether your state licenses brokers, and the captains or managers you will farm for leads.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: I am moving to a Florida yacht hub, because to succeed you need to live where there are yachts and yacht) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (owners [Yacht Broker Masterclass - -7bW4uN98Hc @ 00:00:00]. Florida is one of two states licensing yacht brokers,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (so I will get licensed. I will take any yachting job first and farm captains and managers weekly for leads.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: commission_schedule_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Work the commission math for a realistic target sale. Apply the tiered yacht schedule or aircraft percentage,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (the co-broker split between buyer and seller sides, and your house split, then write the net dollars that actually reach) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: A $30M yacht carries $1.75M: 10% on the first $10M, 5% on the next $10M, 2.5% on the last $10M [Yachts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (For Sale - FpmvbD9-7yc @ 00:05:18]. Representing the buyer, I take 60%, or $1.05M [Yacht Broker Masterclass -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (_Shd1I2mefI @ 00:06:24]. On a 50/50 house split I keep $525,000.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: pricing_and_listing_discipline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Write the asking price strategy you will present to the owner. Record the number you will ask, where you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (expect it to land, the fantasy number you refuse to promise, and how you will move on off-market aircraft offers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: I advised asking 30 to land near 27 rather than win the listing on 35 and watch it sit two years [Yachts For) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Sale - FpmvbD9-7yc @ 00:25:05]. On off-market aircraft I move early and treat the first offer as one of the best before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (it becomes a stinky fish [Own The Jet - i36Xg_tsVAY @ 00:15:19].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: seat_and_closing_safeguards) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Before accepting a brokerage seat or acquisition mandate, record whether base pay is a clawback advance, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (escrow arrangement for closing, the team you will assemble up front, and any deposit or retainer you will collect on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (buy side.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Confirmed in writing: my base pay is a clawback advance recovered from my first sale [Yacht Broker) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Masterclass - _Shd1I2mefI @ 00:03:06]. Every closing runs through escrow [Alex Bengoechea - p6XXGAWrnB8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (00:21:23]. Jet acquisitions: aviation tax adviser, finance, escrow agent, escrow agreement, and broker contract up front,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (plus a retainer [Own The Jet - i36Xg_tsVAY @ 00:18:24].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Do not disclose protected information, accept a brokerage seat, or open a listing until a verified non-circumvention) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (instrument with identified signatories is executed, every fake ICC reference is rejected, buried clauses are struck, your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (net commission is calculated after all splits, and base pay, escrow, and retainer terms are confirmed in writing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 144.50 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 12 of 83) Tj ET
 endstream
 endobj
@@ -538,20 +530,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 31 0 R >>
 endobj
 31 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 13 of 83) Tj ET
 endstream
 endobj
@@ -559,7 +550,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3594 >>
+<< /Length 3979 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -568,35 +559,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Secure every fee in writing before a single identifier leaves your hands, harden closing-day wires against loss, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (design a brokerage pricing, recruiting, and overhead model that survives thin margins, agent attrition, and long sale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (cycles.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Complete every field with figures from a live or recently closed deal, not a hypothetical one.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Release no tail numbers, serial numbers, or maintenance reports until the fee-lock fields are signed and filed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Treat closing-day wires as the main point of loss and confirm every bank contact by an independent call.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Price your brokerage on value and ancillary revenue, never on the cheapest split alone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Revisit the recruiting, overhead, and seller-deposit fields every quarter as agent count and deal volume change.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 301.40 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Name: written_fee_lock) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Prompt: Before any aircraft, yacht, or business package leaves your hands, write the exact document that locks your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (fee. Name the instrument, the principal it binds, the percentage or flat figure, and the moment payment triggers at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (closing, so nobody can argue later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Example: One-page commission agreement naming the buyer, because 'the most important thing is that you have) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (something in writing that says how you're going to get paid before you start sending specs' [The Ultimate Jet Guide -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (1ILeO7AapJM @ 00:05:44]. On a 2006 Hawker 850 XB sold for $5M, 1.5% equals $75,000 [Alex Bengoechea -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Uhqo4raDQ0k @ 00:00:38].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: scrubbed_spec_sheet) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: List every identifier you will strip from the first package until a signed fee agreement exists. Cover tail) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (numbers, serial numbers, maintenance reports, and cockpit photos, and state who checks each image before anything is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (sent to a co-broker.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Secure every fee in writing before a single identifier leaves your hands, harden closing-day wires against loss, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (design a brokerage pricing, recruiting, and overhead model that survives thin margins, agent attrition, and long sale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (cycles.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Complete every field with figures from a live or recently closed deal, not a hypothetical one.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Release no tail numbers, serial numbers, or maintenance reports until the fee-lock fields are signed and filed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Treat closing-day wires as the main point of loss and confirm every bank contact by an independent call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Price your brokerage on value and ancillary revenue, never on the cheapest split alone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Revisit the recruiting, overhead, and seller-deposit fields every quarter as agent count and deal volume change.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: written_fee_lock) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Before any aircraft, yacht, or business package leaves your hands, write the exact document that locks your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (fee. Name the instrument, the principal it binds, the percentage or flat figure, and the moment payment triggers at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (closing, so nobody can argue later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: One-page commission agreement naming the buyer, because 'the most important thing is that you have) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (something in writing that says how you're going to get paid before you start sending specs' [The Ultimate Jet Guide -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (1ILeO7AapJM @ 00:05:44]. On a 2006 Hawker 850 XB sold for $5M, 1.5% equals $75,000 [Alex Bengoechea -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Uhqo4raDQ0k @ 00:00:38].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: scrubbed_spec_sheet) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: List every identifier you will strip from the first package until a signed fee agreement exists. Cover tail) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (numbers, serial numbers, maintenance reports, and cockpit photos, and state who checks each image before anything is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (sent to a co-broker.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Scrubbed spec sheet only: no tail number, no serial number, no maintenance reports [The Ultimate Jet Guide) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (- 1ILeO7AapJM @ 00:05:44]. Second reviewer zooms into every cockpit photo, because a visible tail number there is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (where packages leak most often [The Ultimate Jet Guide - 1ILeO7AapJM @ 00:01:38]. Full logs release only after the) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 14 of 83) Tj ET
 endstream
 endobj
@@ -604,53 +596,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5507 >>
+<< /Length 5502 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Scrubbed spec sheet only: no tail number, no serial number, no maintenance reports [The Ultimate Jet Guide) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (- 1ILeO7AapJM @ 00:05:44]. Second reviewer zooms into every cockpit photo, because a visible tail number there is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (where packages leak most often [The Ultimate Jet Guide - 1ILeO7AapJM @ 00:01:38]. Full logs release only after the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (commission agreement is countersigned and filed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: co_broker_fee_figure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Write the exact dollar figure you will counter with when a co-broker offers 'whatever you think.' Separate an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (introduction-only fee from a closing-work fee, and note what happens to your fee if a pre-buy squawk cuts the price by) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (a hundred grand.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Intro only: $10,000. Intro plus closing work: $25,000 [The Ultimate Jet Guide - 1ILeO7AapJM @ 00:08:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Fixed figure, not a spread, because 'if it goes into pre-buy, then there's squawks and they have to reduce the price by a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (hundred grand, and now you get paid nothing' [The Ultimate Jet Guide - 1ILeO7AapJM @ 00:04:39].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: chain_length_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Map every entity standing between you and the actual principal on this deal. Count the intermediaries, name) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (each one, and decide in writing whether the chain passes your walk-away rule before you invest another hour chasing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (the fee.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Chain: me, a mandate holder, a second broker, then the principal's office. That is two entities between me and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (the principal, the upper limit. An NCNDA that arrived listing 14 intermediaries was declined the same day, per the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (walk-away rule [Sam Cutting - Red Flags Verification - QguZjBADFoA @ 00:00:42]. Principal contact verified by) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (direct call before signing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: wire_verification_protocol) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Describe the exact wire-verification sequence for closing day. Specify the test-wire amount, how you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (confirm it, where the phone number comes from, and what you will do within the first 72 hours if funds are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (misdirected, and who owns each step.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Send a small test wire first, confirm receipt through a number looked up independently or in person at the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (office, never one taken from the email [Family Split Strategy - DZe5D7_TCDA @ 00:09:23]. If funds are misdirected,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (file with IC3 and call contacts at both banks, since reversal usually happens within 72 hours [Family Split Strategy -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (DZe5D7_TCDA @ 00:10:24].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: disbursement_form_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Audit the disbursement form two days before closing. List every agent-side field, the funding entity's wire) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (amount, bank name, and contact details, and record who confirmed each item and when the funding entity was last) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (contacted. Note any daily wire limit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Title attorney coached to list the wire amount, their bank's name, and their contact information so a failed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (transfer can be traced [Equity Real Estate - mVFdzEqW2M4 @ 00:00:51]. Funding entity called 48 hours ahead; every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (field checked, because a clean form pays by direct deposit within 24 hours [Equity Real Estate - mVFdzEqW2M4 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (00:01:21]. Buyer's daily wire cap confirmed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: brokerage_pricing_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Choose the split and fee structure your brokerage will charge agents. State the split, any cap, transaction fee,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (and servicing fee, then estimate your margin and explain how the model survives without relying on a flat fee alone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (commission agreement is countersigned and filed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: co_broker_fee_figure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Write the exact dollar figure you will counter with when a co-broker offers 'whatever you think.' Separate an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (introduction-only fee from a closing-work fee, and note what happens to your fee if a pre-buy squawk cuts the price by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (a hundred grand.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Intro only: $10,000. Intro plus closing work: $25,000 [The Ultimate Jet Guide - 1ILeO7AapJM @ 00:08:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Fixed figure, not a spread, because 'if it goes into pre-buy, then there's squawks and they have to reduce the price by a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (hundred grand, and now you get paid nothing' [The Ultimate Jet Guide - 1ILeO7AapJM @ 00:04:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: chain_length_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Map every entity standing between you and the actual principal on this deal. Count the intermediaries, name) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (each one, and decide in writing whether the chain passes your walk-away rule before you invest another hour chasing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (the fee.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Chain: me, a mandate holder, a second broker, then the principal's office. That is two entities between me and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (the principal, the upper limit. An NCNDA that arrived listing 14 intermediaries was declined the same day, per the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (walk-away rule [Sam Cutting - Red Flags Verification - QguZjBADFoA @ 00:00:42]. Principal contact verified by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (direct call before signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: wire_verification_protocol) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Describe the exact wire-verification sequence for closing day. Specify the test-wire amount, how you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (confirm it, where the phone number comes from, and what you will do within the first 72 hours if funds are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (misdirected, and who owns each step.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Send a small test wire first, confirm receipt through a number looked up independently or in person at the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (office, never one taken from the email [Family Split Strategy - DZe5D7_TCDA @ 00:09:23]. If funds are misdirected,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (file with IC3 and call contacts at both banks, since reversal usually happens within 72 hours [Family Split Strategy -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (DZe5D7_TCDA @ 00:10:24].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: disbursement_form_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Audit the disbursement form two days before closing. List every agent-side field, the funding entity's wire) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (amount, bank name, and contact details, and record who confirmed each item and when the funding entity was last) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (contacted. Note any daily wire limit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Title attorney coached to list the wire amount, their bank's name, and their contact information so a failed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (transfer can be traced [Equity Real Estate - mVFdzEqW2M4 @ 00:00:51]. Funding entity called 48 hours ahead; every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (field checked, because a clean form pays by direct deposit within 24 hours [Equity Real Estate - mVFdzEqW2M4 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (00:01:21]. Buyer's daily wire cap confirmed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: brokerage_pricing_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Choose the split and fee structure your brokerage will charge agents. State the split, any cap, transaction fee,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (and servicing fee, then estimate your margin and explain how the model survives without relying on a flat fee alone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Start at 70/30 with a $500 transaction fee and a 2.25% servicing fee, the structure Garth Ward rebuilt toward) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (after a 90/10 split with a $15K cap, while still running near 10% margins at multi-office scale [Mike Sherrard -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (OFzI2gK-nps @ 00:33:14]. No $500 flat-fee-only model, which Joe Mendoza calls a path to going broke without) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 15 of 83) Tj ET
 endstream
 endobj
@@ -658,47 +650,44 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 4597 >>
+<< /Length 4122 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Start at 70/30 with a $500 transaction fee and a 2.25% servicing fee, the structure Garth Ward rebuilt toward) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (after a 90/10 split with a $15K cap, while still running near 10% margins at multi-office scale [Mike Sherrard -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (OFzI2gK-nps @ 00:33:14]. No $500 flat-fee-only model, which Joe Mendoza calls a path to going broke without) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (ancillary revenue.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: recruiting_target_profile) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Define the agent you will recruit first. Give the production band, the custom presentation you will build for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (each appointment, the retention evidence that justifies skipping new-licensee seminars in favor of experienced) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (producers, and the day-one event that seeds your roster.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Target $2-10M producers, the pivot Jim Remley made after 87% attrition from new-agent seminars [Smart) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Agents - YKfvldXPHWw @ 00:08:38]. Each appointment gets a custom deck, treated like a million-dollar listing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ([Mike Sherrard - OFzI2gK-nps @ 00:14:03]. Seed event: a coffee-shop gathering, the format where Garth Ward signed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (10+ agents on day one.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: overhead_and_management) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Set your overhead triggers. State the agent count at which you will sign a long office lease, when a manager) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (joins, and how every advertisement, including social media posts, will display your broker ID and license number.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: No long lease before 30 to 40 agents, following Ward's 80 sq ft broom-closet first office [Mike Sherrard -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (OFzI2gK-nps @ 00:10:07]. Manager hired early, since re-routing agents later hurt culture [Mike Sherrard -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (OFzI2gK-nps @ 00:29:15]. Broker ID and license number on every ad, no blind ads [Dee Kumar Real Estate -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (V5gUCAcegsY @ 00:04:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: seller_deposit_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Write the commitment terms you will require from a business seller before working the deal. Include the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (deposit amount, how it credits toward the success fee, any performance guarantee, and the follow-up cadence you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (run with each serious buyer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: $15K to $20K seller deposit credited toward the success fee [Business Broker Growth - 7jkOz9WXEh8 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (00:43:36]. Refunded if no solid LOI from a qualified buyer with access to capital arrives within 90 days [Business) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Broker Growth - 7jkOz9WXEh8 @ 00:09:54]. Fifteen-touch follow-up cadence; five deals carried at once on a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (seven-month average sale cycle.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Signed commission agreement on file, scrubbed spec sheet approved, intermediary chain at two entities or fewer,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (test-wire protocol rehearsed, disbursement form complete two days before closing, and brokerage split, lease trigger,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (recruiting profile, and seller deposit terms written down.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (ancillary revenue.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: recruiting_target_profile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Define the agent you will recruit first. Give the production band, the custom presentation you will build for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (each appointment, the retention evidence that justifies skipping new-licensee seminars in favor of experienced) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (producers, and the day-one event that seeds your roster.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Target $2-10M producers, the pivot Jim Remley made after 87% attrition from new-agent seminars [Smart) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Agents - YKfvldXPHWw @ 00:08:38]. Each appointment gets a custom deck, treated like a million-dollar listing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ([Mike Sherrard - OFzI2gK-nps @ 00:14:03]. Seed event: a coffee-shop gathering, the format where Garth Ward signed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (10+ agents on day one.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: overhead_and_management) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Set your overhead triggers. State the agent count at which you will sign a long office lease, when a manager) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (joins, and how every advertisement, including social media posts, will display your broker ID and license number.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: No long lease before 30 to 40 agents, following Ward's 80 sq ft broom-closet first office [Mike Sherrard -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (OFzI2gK-nps @ 00:10:07]. Manager hired early, since re-routing agents later hurt culture [Mike Sherrard -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (OFzI2gK-nps @ 00:29:15]. Broker ID and license number on every ad, no blind ads [Dee Kumar Real Estate -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (V5gUCAcegsY @ 00:04:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: seller_deposit_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Write the commitment terms you will require from a business seller before working the deal. Include the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (deposit amount, how it credits toward the success fee, any performance guarantee, and the follow-up cadence you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (run with each serious buyer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: $15K to $20K seller deposit credited toward the success fee [Business Broker Growth - 7jkOz9WXEh8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:43:36]. Refunded if no solid LOI from a qualified buyer with access to capital arrives within 90 days [Business) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Broker Growth - 7jkOz9WXEh8 @ 00:09:54]. Fifteen-touch follow-up cadence; five deals carried at once on a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (seven-month average sale cycle.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Signed commission agreement on file, scrubbed spec sheet approved, intermediary chain at two entities or fewer,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (test-wire protocol rehearsed, disbursement form complete two days before closing, and brokerage split, lease trigger,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (recruiting profile, and seller deposit terms written down.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 159.72 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 16 of 83) Tj ET
 endstream
 endobj
@@ -706,20 +695,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 17 of 83) Tj ET
 endstream
 endobj
@@ -727,7 +715,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3741 >>
+<< /Length 3939 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -736,35 +724,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Build a disciplined off-market outreach engine that reaches owners who already lean toward selling, qualify them by) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (phone before any meeting, then price each business on normalized earnings, a defensible multiple, lender-ready) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (coverage, and a closable structure.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Build the list and sending infrastructure before writing a single line of outreach copy.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Never ask an owner outright whether they want to sell; lead with a guide, prospectus, or valuation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Book no meeting until a caller has confirmed trailing-twelve-month revenue and EBITDA.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Start every valuation from the tax return, since lenders treat returns as the source of truth.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Run coverage and structure math before listing, not after a buyer's lender pushes back.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 301.40 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Name: target_list_build) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Prompt: Define the owner list you will build for off-market outreach. Name the data source, the headcount filter, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (scraping method and cost per search, and how you will re-import the company list before any sequence starts sending.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Example: Apollo search filtered by employee headcount in one service niche, scraped through Export List at about $50) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (per search URL, then the company list is re-imported into Apollo [Nick Abraham - Wdk1N79_WyM @ 00:04:22]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (benchmark is Equity Front Capital's campaign, which produced 142 meeting-ready leads [Nick Abraham -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Wdk1N79_WyM @ 00:00:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Name: sending_infrastructure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Prompt: Describe your sending infrastructure. List the secondary domains and inboxes, the platform you send from, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (spare capacity you will hold, and the bounce-rate signal that forces you to rotate a mailbox out of the active pool.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Example: Secondary inboxes only, sent through Smartlead, because 'never send from your primary domain, because it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (ruins your deliverability' [Nick Abraham - Wdk1N79_WyM @ 00:05:04]. Hold about 50 percent spare inbox capacity) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build a disciplined off-market outreach engine that reaches owners who already lean toward selling, qualify them by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (phone before any meeting, then price each business on normalized earnings, a defensible multiple, lender-ready) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (coverage, and a closable structure.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Build the list and sending infrastructure before writing a single line of outreach copy.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Never ask an owner outright whether they want to sell; lead with a guide, prospectus, or valuation.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Book no meeting until a caller has confirmed trailing-twelve-month revenue and EBITDA.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Start every valuation from the tax return, since lenders treat returns as the source of truth.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Run coverage and structure math before listing, not after a buyer's lender pushes back.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: target_list_build) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Define the owner list you will build for off-market outreach. Name the data source, the headcount filter, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (scraping method and cost per search, and how you will re-import the company list before any sequence starts sending.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: Apollo search filtered by employee headcount in one service niche, scraped through Export List at about $50) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (per search URL, then the company list is re-imported into Apollo [Nick Abraham - Wdk1N79_WyM @ 00:04:22]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (benchmark is Equity Front Capital's campaign, which produced 142 meeting-ready leads [Nick Abraham -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Wdk1N79_WyM @ 00:00:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Name: sending_infrastructure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Prompt: Describe your sending infrastructure. List the secondary domains and inboxes, the platform you send from, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (spare capacity you will hold, and the bounce-rate signal that forces you to rotate a mailbox out of the active pool.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Example: Secondary inboxes only, sent through Smartlead, because 'never send from your primary domain, because it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (ruins your deliverability' [Nick Abraham - Wdk1N79_WyM @ 00:05:04]. Hold about 50 percent spare inbox capacity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (and rotate out any mailbox throwing high bounce rates [Wolf of Main Street - FZ98S2zrji0 @ 00:12:27]. No .edu or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (institutional domains.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Name: cold_email_copy) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 18 of 83) Tj ET
 endstream
 endobj
@@ -772,53 +761,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5495 >>
+<< /Length 5519 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (and rotate out any mailbox throwing high bounce rates [Wolf of Main Street - FZ98S2zrji0 @ 00:12:27]. No .edu or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (institutional domains.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: cold_email_copy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Draft the first cold email exactly as it will be sent. Keep it plain text, count the words, and state the single) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (yes-or-no question you end on, plus the guide, prospectus, or valuation you are offering instead of asking to buy.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Plain text, 48 words, no links, no images, no name or firm in the copy, ending with one question: would a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (short guide on what businesses like yours sell for be useful? [Wolf of Main Street - FZ98S2zrji0 @ 00:04:05].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Valuation offer saved for the follow-up, the opener Nick Abraham favors, never 'are you looking to sell' [Paul) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Macaluso - Cn4V6pWhbMk @ 00:02:44].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: seven_touch_sequence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Lay out your full multi-channel touch sequence by day. Specify each email, call, social, and handwritten-letter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (touch, how each references the one before, and what personal detail, such as the receptionist's name, you will reuse on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (later touches.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Seven touches: day 1 email, day 3 call, day 5 social, day 8 email, day 12 handwritten letter, day 15 call, day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (20 email. Every touch references the previous one, and later touches use the receptionist's name [Wolf of Main Street -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (FZ98S2zrji0 @ 00:03:35]. Cold owners stay on a long-term nurture, so 'no' becomes 'not yet' [Paul Macaluso -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Cn4V6pWhbMk @ 00:00:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: phone_qualification_gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Write the qualification script your caller runs before any calendar invite goes out. List the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (trailing-twelve-month revenue and EBITDA questions, the minimum size you accept, and the Do Not Call check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (completed on every number before dialing or texting.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Caller asks for trailing-12-month revenue and EBITDA before booking, because 'a lot of the people replying) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (are very small businesses' [Nick Abraham - Wdk1N79_WyM @ 00:07:45]. Every number is checked against the Do) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Not Call list first, with no spam texts [Brandon Thomas - vOB7Te243ew @ 00:03:52]. Expect one live owner per five) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (dials, as LoCasa reached about 5 of 28.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: pipeline_stage_definitions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Define every stage in your CRM pipeline from first touch to signed engagement. For each stage, state the entry) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (criterion, the required document, the follow-up flag in days, and the diligence items that must exist before a deal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (advances.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Stages in HubSpot: Contacted, Qualified by phone, Confidentiality Signed, Financials Received, Diligence.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (A 5-day follow-up flag sits on every open record [Smart Agents - YKfvldXPHWw @ 00:27:56]. No deal moves past) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Diligence without 3 years of tax returns, a customer-concentration check, and a quality-of-earnings review of about) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm ($15K [Frankie Finance - 1PRKZu79Zg4 @ 00:16:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: earnings_basis_and_sde) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Rebuild the target's normalized earnings from the tax return outward. Choose SDE or adjusted EBITDA based) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (on size, list net profit, owner salary, and each add-back line, and total the figure a buyer will actually pay a multiple on.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Under roughly $500K-$1M of earnings, so SDE applies. Peter Nola's bakery math: $100K of profit plus a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm ($50K owner salary plus a $10K car equals $160K of SDE [Peter Nola - RoGz5NZF96I @ 00:01:16]. PPP money and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Draft the first cold email exactly as it will be sent. Keep it plain text, count the words, and state the single) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (yes-or-no question you end on, plus the guide, prospectus, or valuation you are offering instead of asking to buy.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Plain text, 48 words, no links, no images, no name or firm in the copy, ending with one question: would a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (short guide on what businesses like yours sell for be useful? [Wolf of Main Street - FZ98S2zrji0 @ 00:04:05].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Valuation offer saved for the follow-up, the opener Nick Abraham favors, never 'are you looking to sell' [Paul) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Macaluso - Cn4V6pWhbMk @ 00:02:44].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: seven_touch_sequence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Lay out your full multi-channel touch sequence by day. Specify each email, call, social, and handwritten-letter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (touch, how each references the one before, and what personal detail, such as the receptionist's name, you will reuse on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (later touches.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Seven touches: day 1 email, day 3 call, day 5 social, day 8 email, day 12 handwritten letter, day 15 call, day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (20 email. Every touch references the previous one, and later touches use the receptionist's name [Wolf of Main Street -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (FZ98S2zrji0 @ 00:03:35]. Cold owners stay on a long-term nurture, so 'no' becomes 'not yet' [Paul Macaluso -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Cn4V6pWhbMk @ 00:00:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: phone_qualification_gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Write the qualification script your caller runs before any calendar invite goes out. List the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (trailing-twelve-month revenue and EBITDA questions, the minimum size you accept, and the Do Not Call check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (completed on every number before dialing or texting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Caller asks for trailing-12-month revenue and EBITDA before booking, because 'a lot of the people replying) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (are very small businesses' [Nick Abraham - Wdk1N79_WyM @ 00:07:45]. Every number is checked against the Do) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Not Call list first, with no spam texts [Brandon Thomas - vOB7Te243ew @ 00:03:52]. Expect one live owner per five) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (dials, as LoCasa reached about 5 of 28.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: pipeline_stage_definitions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Define every stage in your CRM pipeline from first touch to signed engagement. For each stage, state the entry) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (criterion, the required document, the follow-up flag in days, and the diligence items that must exist before a deal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (advances.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Stages in HubSpot: Contacted, Qualified by phone, Confidentiality Signed, Financials Received, Diligence.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (A 5-day follow-up flag sits on every open record [Smart Agents - YKfvldXPHWw @ 00:27:56]. No deal moves past) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Diligence without 3 years of tax returns, a customer-concentration check, and a quality-of-earnings review of about) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm ($15K [Frankie Finance - 1PRKZu79Zg4 @ 00:16:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: earnings_basis_and_sde) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Rebuild the target's normalized earnings from the tax return outward. Choose SDE or adjusted EBITDA based) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (on size, list net profit, owner salary, and each add-back line, and total the figure a buyer will actually pay a multiple on.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Under roughly $500K-$1M of earnings, so SDE applies. Peter Nola's bakery math: $100K of profit plus a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm ($50K owner salary plus a $10K car equals $160K of SDE [Peter Nola - RoGz5NZF96I @ 00:01:16]. PPP money and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (lawsuit settlement removed as non-operating income; recruiter fees added back as one-time [Nate Lind - Business) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Broker and Beyond - yaZZzBKh86I @ 00:01:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: multiple_selection) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 19 of 83) Tj ET
 endstream
 endobj
@@ -826,47 +815,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4433 >>
+<< /Length 4052 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (lawsuit settlement removed as non-operating income; recruiter fees added back as one-time [Nate Lind - Business) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Broker and Beyond - yaZZzBKh86I @ 00:01:39].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: multiple_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Select the multiple you will defend and justify it. Name the size band, the comparable range, and how owner) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (dependence, customer concentration, trend, recurring revenue, and clean books push the number up or down from the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (midpoint.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Owner-operated, $160K SDE, so the working range is 2-3.5x SDE [Deal Street - Small to Lower Middle) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Market M&A - ggUaT-lHV0A @ 00:04:13]. Clean books and a rising trend support 3x; heavy owner dependence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (keeps it below 3.5x. Never listed on revenue, because 'buyers buy cash flow, not revenue' [Deal Street - Small to Lower) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Middle Market M&A - ggUaT-lHV0A @ 00:01:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: dscr_and_lender_fit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Run debt service coverage before listing. State the SBA floor, the lender appetite you are testing against, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (buyer injection, how you treat the buyer's livable wage, and which lender matches your add-back schedule on salary) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (and depreciation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: DSCR run at 1.5, above the 1.25 SBA floor, and again with a 20 percent down-payment return [Brent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Freeman - The CBB Group - pzqh4R8Hppk @ 00:12:28]. Tax returns treated as the source of truth. Lender chosen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (because it adds back owner salary in full, since lenders vary on salary and depreciation [Keira Hamilton -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (1dJeO4qEAhU @ 00:02:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: deal_structure_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Design the deal structure that bridges headline price and cash at closing. Specify the SBA debt, buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (injection, seller note amortization and balloon, any earnout, and how a rollover or equity exchange changes the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (securities analysis.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: 10% buyer injection, SBA 7\(a\) debt for the balance, plus a seller note amortized over 10-plus years with a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (balloon at year 3 to 5 that usually gets refinanced [Deal Street - Small to Lower Middle Market M&A - a5Z--B3Uhrg) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (@ 00:05:13]. Any earnout kept non-assignable; equity exchanges treated as securities transactions [International) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Business Brokers Association - 7mV4t9a4PvE @ 00:40:53].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Owner list scraped and re-imported, secondary inboxes warmed with spare capacity, sub-60-word email approved,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (seven-touch sequence scheduled, phone qualification script in use, pipeline stages defined, normalized earnings tied to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (returns, multiple justified, DSCR passing at 1.5, and deal structure drafted.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.27 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Select the multiple you will defend and justify it. Name the size band, the comparable range, and how owner) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (dependence, customer concentration, trend, recurring revenue, and clean books push the number up or down from the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (midpoint.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Owner-operated, $160K SDE, so the working range is 2-3.5x SDE [Deal Street - Small to Lower Middle) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Market M&A - ggUaT-lHV0A @ 00:04:13]. Clean books and a rising trend support 3x; heavy owner dependence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (keeps it below 3.5x. Never listed on revenue, because 'buyers buy cash flow, not revenue' [Deal Street - Small to Lower) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Middle Market M&A - ggUaT-lHV0A @ 00:01:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: dscr_and_lender_fit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Run debt service coverage before listing. State the SBA floor, the lender appetite you are testing against, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (buyer injection, how you treat the buyer's livable wage, and which lender matches your add-back schedule on salary) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (and depreciation.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: DSCR run at 1.5, above the 1.25 SBA floor, and again with a 20 percent down-payment return [Brent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Freeman - The CBB Group - pzqh4R8Hppk @ 00:12:28]. Tax returns treated as the source of truth. Lender chosen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (because it adds back owner salary in full, since lenders vary on salary and depreciation [Keira Hamilton -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (1dJeO4qEAhU @ 00:02:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: deal_structure_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Design the deal structure that bridges headline price and cash at closing. Specify the SBA debt, buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (injection, seller note amortization and balloon, any earnout, and how a rollover or equity exchange changes the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (securities analysis.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: 10% buyer injection, SBA 7\(a\) debt for the balance, plus a seller note amortized over 10-plus years with a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (balloon at year 3 to 5 that usually gets refinanced [Deal Street - Small to Lower Middle Market M&A - a5Z--B3Uhrg) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (@ 00:05:13]. Any earnout kept non-assignable; equity exchanges treated as securities transactions [International) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Business Brokers Association - 7mV4t9a4PvE @ 00:40:53].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Owner list scraped and re-imported, secondary inboxes warmed with spare capacity, sub-60-word email approved,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (seven-touch sequence scheduled, phone qualification script in use, pipeline stages defined, normalized earnings tied to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (returns, multiple justified, DSCR passing at 1.5, and deal structure drafted.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 20 of 83) Tj ET
 endstream
 endobj
@@ -894,7 +879,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3857 >>
+<< /Length 4009 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -903,35 +888,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Price digital businesses, tower leases, powered land, and transferred tax credits on the paper rather than the pitch, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (carry any deal from honest presentation through binding exclusivity, protected post-closing claims, and a controlled) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (timeline to funded close.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Benchmark every specialist offer against a published fee ladder or multiple before discussing price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Demand actual figures over annualized ones and signed agreements over promised ones.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Disclose known problems before listing, because a problem found at week six lands as broken trust.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Judge competing offers on certainty of close after price, not on headline number alone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Keep part of the seller's money in your pocket and keep every milestone moving inside the month.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 301.40 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Name: digital_broker_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Prompt: Compare the brokers or marketplaces you would use to sell or buy a digital business. Record each one's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (commission ladder, minimum fee, buyer fee, close rate, and how tightly it controls confidential details in the teaser.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Example: Quiet Light: 10% of the first $1M plus 9% on the next $500,000, so $145,000 on a $1.5M sale [Colin Matcha) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (- l-9E6P1CSEc @ 00:08:09]. Empire Flippers: $7,000 minimum, then 15% up to about $700,000 [Business Solution -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (zcYOmZ8cAGE @ 00:01:36]. FE International: 94% of listings closed, buyer fee of $1,000 or less.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Name: digital_underwriting_window) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Prompt: Set the minimum data window you will underwrite for an online business. State how many months of actual) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (revenue and profit you require, which traffic pulls you request, and which code-level red flags you search for first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Example: Listing annualized on the last three months was rejected; six months of actual figures plus targeted traffic) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (pulls requested [Colin Matcha - r4fmjknWB7o @ 00:06:30]. SaaS code reviewed for lifetime plans, discounting, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (founder dependence before diligence opens, since 'lifetime plans are suicidal for a SaaS valuation' and one surfaced) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Price digital businesses, tower leases, powered land, and transferred tax credits on the paper rather than the pitch, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (carry any deal from honest presentation through binding exclusivity, protected post-closing claims, and a controlled) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (timeline to funded close.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Benchmark every specialist offer against a published fee ladder or multiple before discussing price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Demand actual figures over annualized ones and signed agreements over promised ones.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Disclose known problems before listing, because a problem found at week six lands as broken trust.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Judge competing offers on certainty of close after price, not on headline number alone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Keep part of the seller's money in your pocket and keep every milestone moving inside the month.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: digital_broker_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Compare the brokers or marketplaces you would use to sell or buy a digital business. Record each one's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (commission ladder, minimum fee, buyer fee, close rate, and how tightly it controls confidential details in the teaser.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: Quiet Light: 10% of the first $1M plus 9% on the next $500,000, so $145,000 on a $1.5M sale [Colin Matcha) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (- l-9E6P1CSEc @ 00:08:09]. Empire Flippers: $7,000 minimum, then 15% up to about $700,000 [Business Solution -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (zcYOmZ8cAGE @ 00:01:36]. FE International: 94% of listings closed, buyer fee of $1,000 or less.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Name: digital_underwriting_window) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Prompt: Set the minimum data window you will underwrite for an online business. State how many months of actual) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (revenue and profit you require, which traffic pulls you request, and which code-level red flags you search for first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Example: Listing annualized on the last three months was rejected; six months of actual figures plus targeted traffic) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (pulls requested [Colin Matcha - r4fmjknWB7o @ 00:06:30]. SaaS code reviewed for lifetime plans, discounting, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (founder dependence before diligence opens, since 'lifetime plans are suicidal for a SaaS valuation' and one surfaced) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (within 24 hours [Quiet Light Brokerage - oJsHo5vaDus @ 00:39:54].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Name: saas_off_market_sourcing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 22 of 83) Tj ET
 endstream
 endobj
@@ -939,53 +925,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5532 >>
+<< /Length 5568 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (within 24 hours [Quiet Light Brokerage - oJsHo5vaDus @ 00:39:54].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: saas_off_market_sourcing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Describe how you will find SaaS or website deals before they reach a public listing. Name the communities) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (you will join, the exact business type and budget you will announce, and the broker newsletters you will brief.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Post in SaaS Facebook groups and forums that I am buying, because some owners who never considered) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (selling say yes once asked [Jaryd Krause - Buying Online Businesses - XbluQ7u-9nc @ 00:03:20]. Brief FE) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (International's newsletter team with the exact SaaS type and budget so only matching deals arrive [Jaryd Krause -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Buying Online Businesses - XbluQ7u-9nc @ 00:01:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: tower_lease_benchmark) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Benchmark a cell tower lease buyout offer before anyone signs. Record annual rent, whether a right of first) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (refusal exists, the resulting multiple, the easement versus lease structure, and how a lender objection on title would be) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (handled.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Annual rent $24,000 with a right of first refusal, so a fair offer lands near 16-17x, or $384,000 to $408,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ([Tower Genius - V2LGinURueI @ 00:01:03]. Perpetual easement weighed for a bigger upfront check [SiteBid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Infrastructure - EsfznycDU6I @ 00:01:30]. If the lender objects, structure it as a Master Lease so no easement shows) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ([Nexus Towers - YjzN5Uo5yf8 @ 00:01:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: powered_land_and_credits) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Before paying a powered-land premium or buying a transferred tax credit, list the documents you demand.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Cover the power agreement, dated load ramp, off ramp, and how you will verify a credit beyond its IRS registration) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (number.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Powered land: signed power agreement, a dated load ramp, and an off ramp if power or a moratorium blocks) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (the build [Reed Smith LLP - HXjpQWcZ6F8 @ 00:02:17]. Section 6418 credit: registration number is not proof of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (validity, because the buyer bears the IRS risk after transfer and must recover from the seller [Andrew Dubinsky -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (h0qEAIoQ4Jo @ 00:08:50].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: books_to_returns_tie_out) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Tie the seller's last three years of tax returns to the P&L line by line. List every mismatch, every add-back) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (lacking a receipt, and every disclosure item such as settled suits, state tax matters, and change-of-control leases.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Three years of returns tied to the P&L; two add-backs without receipts stripped before going to market) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm ([CHARLES WEATHERLY - 55kqfOfgIZw @ 00:01:47]. A settled suit and a change-of-control lease disclosed before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (listing, because a problem found at week six lands as broken trust [Charles Weatherly - 55kqfOfgIZw @ 00:05:09].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Matching returns made a $450,000 educational product SBA pre-qualified.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: cim_honesty_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Outline your confidential information memorandum and flag every weakness you will disclose openly. State) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (how projections for new product lines are handled, who drafts each section, and how quickly you commit to answering) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (buyer data requests once diligence begins.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: CIM discloses customer concentration and owner dependence up front, because 'hiding weaknesses only) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (creates distrust' [iGOTHAM - r1DSXPxZzu8 @ 00:00:48]. New product line priced through structure, not hockey-stick) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (projections [Amped Success - Matt Uhler - uG64e1KV1S0 @ 00:37:45]. Data requests answered inside the month,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Describe how you will find SaaS or website deals before they reach a public listing. Name the communities) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (you will join, the exact business type and budget you will announce, and the broker newsletters you will brief.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Post in SaaS Facebook groups and forums that I am buying, because some owners who never considered) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (selling say yes once asked [Jaryd Krause - Buying Online Businesses - XbluQ7u-9nc @ 00:03:20]. Brief FE) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (International's newsletter team with the exact SaaS type and budget so only matching deals arrive [Jaryd Krause -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Buying Online Businesses - XbluQ7u-9nc @ 00:01:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: tower_lease_benchmark) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Benchmark a cell tower lease buyout offer before anyone signs. Record annual rent, whether a right of first) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (refusal exists, the resulting multiple, the easement versus lease structure, and how a lender objection on title would be) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (handled.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Annual rent $24,000 with a right of first refusal, so a fair offer lands near 16-17x, or $384,000 to $408,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ([Tower Genius - V2LGinURueI @ 00:01:03]. Perpetual easement weighed for a bigger upfront check [SiteBid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Infrastructure - EsfznycDU6I @ 00:01:30]. If the lender objects, structure it as a Master Lease so no easement shows) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ([Nexus Towers - YjzN5Uo5yf8 @ 00:01:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: powered_land_and_credits) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Before paying a powered-land premium or buying a transferred tax credit, list the documents you demand.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Cover the power agreement, dated load ramp, off ramp, and how you will verify a credit beyond its IRS registration) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (number.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Powered land: signed power agreement, a dated load ramp, and an off ramp if power or a moratorium blocks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the build [Reed Smith LLP - HXjpQWcZ6F8 @ 00:02:17]. Section 6418 credit: registration number is not proof of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (validity, because the buyer bears the IRS risk after transfer and must recover from the seller [Andrew Dubinsky -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (h0qEAIoQ4Jo @ 00:08:50].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: books_to_returns_tie_out) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Tie the seller's last three years of tax returns to the P&L line by line. List every mismatch, every add-back) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (lacking a receipt, and every disclosure item such as settled suits, state tax matters, and change-of-control leases.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Three years of returns tied to the P&L; two add-backs without receipts stripped before going to market) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm ([CHARLES WEATHERLY - 55kqfOfgIZw @ 00:01:47]. A settled suit and a change-of-control lease disclosed before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (listing, because a problem found at week six lands as broken trust [Charles Weatherly - 55kqfOfgIZw @ 00:05:09].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Matching returns made a $450,000 educational product SBA pre-qualified.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: cim_honesty_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Outline your confidential information memorandum and flag every weakness you will disclose openly. State) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (how projections for new product lines are handled, who drafts each section, and how quickly you commit to answering) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (buyer data requests once diligence begins.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: CIM discloses customer concentration and owner dependence up front, because 'hiding weaknesses only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (creates distrust' [iGOTHAM - r1DSXPxZzu8 @ 00:00:48]. New product line priced through structure, not hockey-stick) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (projections [Amped Success - Matt Uhler - uG64e1KV1S0 @ 00:37:45]. Data requests answered inside the month,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (since stretching to three months turns buyers off [Amped Success - Matt Uhler - uG64e1KV1S0 @ 00:09:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: loi_terms_and_exclusivity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: text) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 23 of 83) Tj ET
 endstream
 endobj
@@ -993,46 +979,42 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4322 >>
+<< /Length 3975 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (since stretching to three months turns buyers off [Amped Success - Matt Uhler - uG64e1KV1S0 @ 00:09:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: loi_terms_and_exclusivity) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Draft the key LOI terms you will accept or offer. Separate binding from non-binding provisions, state the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (exclusivity window, and explain how you will judge certainty of close rather than headline price when comparing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (competing offers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Binding exclusivity of 60 to 90 days; price and terms non-binding [My SBA Loan Pro Podcast -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (VaF6Cv0koYQ @ 00:11:21]. After price, the deciding criterion is certainty of close, 'because anyone can write a good) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (offer' [Carter Morse & Goodrich - a71tQJb9UFE @ 00:00:02]. A 100% seller-financed 'full price' LOI was rejected,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (since the seller keeps the risk without the money.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: post_close_protection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Choose how post-closing claims will be covered for this transaction. State whether you use escrow, a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (seller-note set-off, indemnity caps, or representation and warranty insurance, the percentage held, the hold period, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (the deal size triggering each tool.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Main Street deal of $1M: $800K SBA debt, $100K buyer cash, $100K subordinated seller note with set-off) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (rights instead of escrow, which is market on Main Street [SMB Law Group LLP - LASFByP_8g4 @ 00:07:37]. On a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ($10M deal, a 10 to 20 percent indemnity cap holds $1M to $2M for 12 to 18 months [HALO Talks - 76I0zKp5FM0 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (00:15:14].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: closing_timeline_control) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Build the closing calendar from signed LOI to funded close. Assign week-by-week milestones, the person) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (owning each, the point where deal fatigue usually sets in, and the escalation you trigger when any milestone slips past) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (its date.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Target close inside 3 to 6 months, with fatigue expected at months 4 to 6 [Amped Success - Matt Uhler -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (uG64e1KV1S0 @ 00:16:06]. Weekly status call with lender, attorney, and escrow agent; any slip over five business) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (days escalates to principals the same day, because 'simply put, time kills all deals' [M&A Synergy AI - h3OE0enrIxg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (00:01:58].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Broker fee ladders compared, six months of actual digital figures in hand, tower offer benchmarked at 16 to 18 times) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (rent, power and credit documents verified, returns tied to the P&L with receipts, honest CIM approved, LOI exclusivity) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (set, set-off or indemnity terms agreed, and closing calendar owned week by week.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.50 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.27 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Draft the key LOI terms you will accept or offer. Separate binding from non-binding provisions, state the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (exclusivity window, and explain how you will judge certainty of close rather than headline price when comparing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (competing offers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Binding exclusivity of 60 to 90 days; price and terms non-binding [My SBA Loan Pro Podcast -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (VaF6Cv0koYQ @ 00:11:21]. After price, the deciding criterion is certainty of close, 'because anyone can write a good) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (offer' [Carter Morse & Goodrich - a71tQJb9UFE @ 00:00:02]. A 100% seller-financed 'full price' LOI was rejected,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (since the seller keeps the risk without the money.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: post_close_protection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Choose how post-closing claims will be covered for this transaction. State whether you use escrow, a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (seller-note set-off, indemnity caps, or representation and warranty insurance, the percentage held, the hold period, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (the deal size triggering each tool.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Main Street deal of $1M: $800K SBA debt, $100K buyer cash, $100K subordinated seller note with set-off) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (rights instead of escrow, which is market on Main Street [SMB Law Group LLP - LASFByP_8g4 @ 00:07:37]. On a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ($10M deal, a 10 to 20 percent indemnity cap holds $1M to $2M for 12 to 18 months [HALO Talks - 76I0zKp5FM0 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (00:15:14].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: closing_timeline_control) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Build the closing calendar from signed LOI to funded close. Assign week-by-week milestones, the person) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (owning each, the point where deal fatigue usually sets in, and the escalation you trigger when any milestone slips past) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (its date.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Target close inside 3 to 6 months, with fatigue expected at months 4 to 6 [Amped Success - Matt Uhler -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (uG64e1KV1S0 @ 00:16:06]. Weekly status call with lender, attorney, and escrow agent; any slip over five business) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (days escalates to principals the same day, because 'simply put, time kills all deals' [M&A Synergy AI - h3OE0enrIxg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:01:58].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (Broker fee ladders compared, six months of actual digital figures in hand, tower offer benchmarked at 16 to 18 times) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (rent, power and credit documents verified, returns tied to the P&L with receipts, honest CIM approved, LOI exclusivity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (set, set-off or indemnity terms agreed, and closing calendar owned week by week.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 190.17 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 24 of 83) Tj ET
 endstream
 endobj
@@ -6000,588 +5982,588 @@ xref
 0000001189 00000 n 
 0000001974 00000 n 
 0000002120 00000 n 
-0000005702 00000 n 
-0000005850 00000 n 
-0000011442 00000 n 
-0000011590 00000 n 
-0000016226 00000 n 
-0000016374 00000 n 
-0000017033 00000 n 
-0000017181 00000 n 
-0000020789 00000 n 
-0000020937 00000 n 
-0000026509 00000 n 
-0000026657 00000 n 
-0000031665 00000 n 
-0000031813 00000 n 
-0000032606 00000 n 
-0000032754 00000 n 
-0000036229 00000 n 
-0000036377 00000 n 
-0000041908 00000 n 
-0000042056 00000 n 
-0000047037 00000 n 
-0000047185 00000 n 
-0000047909 00000 n 
-0000048057 00000 n 
-0000051704 00000 n 
-0000051852 00000 n 
-0000057412 00000 n 
-0000057560 00000 n 
-0000062210 00000 n 
-0000062358 00000 n 
-0000063082 00000 n 
-0000063230 00000 n 
-0000067024 00000 n 
-0000067172 00000 n 
-0000072720 00000 n 
-0000072868 00000 n 
-0000077354 00000 n 
-0000077502 00000 n 
-0000078162 00000 n 
-0000078310 00000 n 
-0000082220 00000 n 
-0000082368 00000 n 
-0000087953 00000 n 
-0000088101 00000 n 
-0000092476 00000 n 
-0000092624 00000 n 
-0000093284 00000 n 
-0000093459 00000 n 
-0000093635 00000 n 
-0000093811 00000 n 
-0000093988 00000 n 
-0000094164 00000 n 
-0000094341 00000 n 
-0000094541 00000 n 
-0000099369 00000 n 
-0000099545 00000 n 
-0000099722 00000 n 
-0000099898 00000 n 
-0000100075 00000 n 
-0000100251 00000 n 
-0000100428 00000 n 
-0000100603 00000 n 
-0000100779 00000 n 
-0000100993 00000 n 
-0000105871 00000 n 
-0000106048 00000 n 
-0000106226 00000 n 
-0000106403 00000 n 
-0000106581 00000 n 
-0000106757 00000 n 
-0000106934 00000 n 
-0000107108 00000 n 
-0000107283 00000 n 
-0000107497 00000 n 
-0000112546 00000 n 
-0000112722 00000 n 
-0000112899 00000 n 
-0000113075 00000 n 
-0000113252 00000 n 
-0000113429 00000 n 
-0000113607 00000 n 
-0000113780 00000 n 
-0000113954 00000 n 
-0000114168 00000 n 
-0000119370 00000 n 
-0000119546 00000 n 
-0000119723 00000 n 
-0000119899 00000 n 
-0000120076 00000 n 
-0000120252 00000 n 
-0000120429 00000 n 
-0000120631 00000 n 
-0000125850 00000 n 
-0000126026 00000 n 
-0000126203 00000 n 
-0000126380 00000 n 
-0000126558 00000 n 
-0000126735 00000 n 
-0000126913 00000 n 
-0000127121 00000 n 
-0000132817 00000 n 
-0000132994 00000 n 
-0000133172 00000 n 
-0000133349 00000 n 
-0000133527 00000 n 
-0000133703 00000 n 
-0000133880 00000 n 
-0000134056 00000 n 
-0000134233 00000 n 
-0000134457 00000 n 
-0000139779 00000 n 
-0000139956 00000 n 
-0000140134 00000 n 
-0000140311 00000 n 
-0000140489 00000 n 
-0000140666 00000 n 
-0000140844 00000 n 
-0000141052 00000 n 
-0000146690 00000 n 
-0000146868 00000 n 
-0000147047 00000 n 
-0000147225 00000 n 
-0000147404 00000 n 
-0000147581 00000 n 
-0000147759 00000 n 
-0000147935 00000 n 
-0000148112 00000 n 
-0000148336 00000 n 
-0000153841 00000 n 
-0000154017 00000 n 
-0000154194 00000 n 
-0000154370 00000 n 
-0000154547 00000 n 
-0000154725 00000 n 
-0000154904 00000 n 
-0000155112 00000 n 
-0000160416 00000 n 
-0000160593 00000 n 
-0000160771 00000 n 
-0000160948 00000 n 
-0000161126 00000 n 
-0000161303 00000 n 
-0000161481 00000 n 
-0000161657 00000 n 
-0000161834 00000 n 
-0000162058 00000 n 
-0000167137 00000 n 
-0000167314 00000 n 
-0000167492 00000 n 
-0000167669 00000 n 
-0000167847 00000 n 
-0000168024 00000 n 
-0000168202 00000 n 
-0000168379 00000 n 
-0000168557 00000 n 
-0000168781 00000 n 
-0000173949 00000 n 
-0000174126 00000 n 
-0000174304 00000 n 
-0000174481 00000 n 
-0000174659 00000 n 
-0000174836 00000 n 
-0000175014 00000 n 
-0000175190 00000 n 
-0000175366 00000 n 
-0000175590 00000 n 
-0000180516 00000 n 
-0000180693 00000 n 
-0000180871 00000 n 
-0000181049 00000 n 
-0000181228 00000 n 
-0000181404 00000 n 
-0000181581 00000 n 
-0000181789 00000 n 
-0000186815 00000 n 
-0000186991 00000 n 
-0000187168 00000 n 
-0000187346 00000 n 
-0000187525 00000 n 
-0000187702 00000 n 
-0000187880 00000 n 
-0000188055 00000 n 
-0000188230 00000 n 
-0000188454 00000 n 
-0000194114 00000 n 
-0000194289 00000 n 
-0000194465 00000 n 
-0000194641 00000 n 
-0000194818 00000 n 
-0000194995 00000 n 
-0000195173 00000 n 
-0000195381 00000 n 
-0000200936 00000 n 
-0000201113 00000 n 
-0000201291 00000 n 
-0000201468 00000 n 
-0000201646 00000 n 
-0000201823 00000 n 
-0000202001 00000 n 
-0000202209 00000 n 
-0000207890 00000 n 
-0000208067 00000 n 
-0000208245 00000 n 
-0000208421 00000 n 
-0000208598 00000 n 
-0000208775 00000 n 
-0000208953 00000 n 
-0000209130 00000 n 
-0000209308 00000 n 
-0000209532 00000 n 
-0000214969 00000 n 
-0000215146 00000 n 
-0000215324 00000 n 
-0000215501 00000 n 
-0000215679 00000 n 
-0000215856 00000 n 
-0000216034 00000 n 
-0000216209 00000 n 
-0000216384 00000 n 
-0000216608 00000 n 
-0000221876 00000 n 
-0000222053 00000 n 
-0000222231 00000 n 
-0000222408 00000 n 
-0000222586 00000 n 
-0000222762 00000 n 
-0000222939 00000 n 
-0000223147 00000 n 
-0000228442 00000 n 
-0000228619 00000 n 
-0000228797 00000 n 
-0000228974 00000 n 
-0000229152 00000 n 
-0000229328 00000 n 
-0000229505 00000 n 
-0000229682 00000 n 
-0000229860 00000 n 
-0000230084 00000 n 
-0000235467 00000 n 
-0000235643 00000 n 
-0000235820 00000 n 
-0000235996 00000 n 
-0000236173 00000 n 
-0000236350 00000 n 
-0000236528 00000 n 
-0000236705 00000 n 
-0000236883 00000 n 
-0000237107 00000 n 
-0000242313 00000 n 
-0000242489 00000 n 
-0000242666 00000 n 
-0000242843 00000 n 
-0000243021 00000 n 
-0000243197 00000 n 
-0000243374 00000 n 
-0000243549 00000 n 
-0000243724 00000 n 
-0000243948 00000 n 
-0000249399 00000 n 
-0000249576 00000 n 
-0000249754 00000 n 
-0000249931 00000 n 
-0000250109 00000 n 
-0000250287 00000 n 
-0000250466 00000 n 
-0000250674 00000 n 
-0000255884 00000 n 
-0000256061 00000 n 
-0000256239 00000 n 
-0000256416 00000 n 
-0000256594 00000 n 
-0000256769 00000 n 
-0000256945 00000 n 
-0000257122 00000 n 
-0000257300 00000 n 
-0000257524 00000 n 
-0000262735 00000 n 
-0000262913 00000 n 
-0000263092 00000 n 
-0000263270 00000 n 
-0000263449 00000 n 
-0000263627 00000 n 
-0000263806 00000 n 
-0000263982 00000 n 
-0000264159 00000 n 
-0000264383 00000 n 
-0000269457 00000 n 
-0000269632 00000 n 
-0000269808 00000 n 
-0000269985 00000 n 
-0000270163 00000 n 
-0000270339 00000 n 
-0000270516 00000 n 
-0000270724 00000 n 
-0000275938 00000 n 
-0000276116 00000 n 
-0000276295 00000 n 
-0000276472 00000 n 
-0000276650 00000 n 
-0000276827 00000 n 
-0000277005 00000 n 
-0000277182 00000 n 
-0000277360 00000 n 
-0000277584 00000 n 
-0000282378 00000 n 
-0000282554 00000 n 
-0000282731 00000 n 
-0000282907 00000 n 
-0000283084 00000 n 
-0000283261 00000 n 
-0000283439 00000 n 
-0000283614 00000 n 
-0000283790 00000 n 
-0000284014 00000 n 
-0000289294 00000 n 
-0000289471 00000 n 
-0000289649 00000 n 
-0000289826 00000 n 
-0000290004 00000 n 
-0000290180 00000 n 
-0000290357 00000 n 
-0000290565 00000 n 
-0000295965 00000 n 
-0000296141 00000 n 
-0000296318 00000 n 
-0000296495 00000 n 
-0000296673 00000 n 
-0000296850 00000 n 
-0000297028 00000 n 
-0000297205 00000 n 
-0000297382 00000 n 
-0000297606 00000 n 
-0000302918 00000 n 
-0000303094 00000 n 
-0000303271 00000 n 
-0000303448 00000 n 
-0000303626 00000 n 
-0000303802 00000 n 
-0000303979 00000 n 
-0000304187 00000 n 
-0000309498 00000 n 
-0000309674 00000 n 
-0000309851 00000 n 
-0000310028 00000 n 
-0000310206 00000 n 
-0000310383 00000 n 
-0000310561 00000 n 
-0000310737 00000 n 
-0000310914 00000 n 
-0000311138 00000 n 
-0000316470 00000 n 
-0000316646 00000 n 
-0000316823 00000 n 
-0000316999 00000 n 
-0000317176 00000 n 
-0000317353 00000 n 
-0000317531 00000 n 
-0000317706 00000 n 
-0000317882 00000 n 
-0000318106 00000 n 
-0000323349 00000 n 
-0000323526 00000 n 
-0000323704 00000 n 
-0000323881 00000 n 
-0000324059 00000 n 
-0000324237 00000 n 
-0000324416 00000 n 
-0000324624 00000 n 
-0000329863 00000 n 
-0000330040 00000 n 
-0000330218 00000 n 
-0000330393 00000 n 
-0000330569 00000 n 
-0000330747 00000 n 
-0000330926 00000 n 
-0000331104 00000 n 
-0000331283 00000 n 
-0000331507 00000 n 
-0000336667 00000 n 
-0000336843 00000 n 
-0000337020 00000 n 
-0000337197 00000 n 
-0000337375 00000 n 
-0000337553 00000 n 
-0000337732 00000 n 
-0000337940 00000 n 
-0000343386 00000 n 
-0000343564 00000 n 
-0000343743 00000 n 
-0000343920 00000 n 
-0000344098 00000 n 
-0000344275 00000 n 
-0000344453 00000 n 
-0000344630 00000 n 
-0000344808 00000 n 
-0000345032 00000 n 
-0000350211 00000 n 
-0000350387 00000 n 
-0000350564 00000 n 
-0000350740 00000 n 
-0000350917 00000 n 
-0000351094 00000 n 
-0000351272 00000 n 
-0000351449 00000 n 
-0000351627 00000 n 
-0000351851 00000 n 
-0000356806 00000 n 
-0000356983 00000 n 
-0000357161 00000 n 
-0000357338 00000 n 
-0000357516 00000 n 
-0000357693 00000 n 
-0000357871 00000 n 
-0000358046 00000 n 
-0000358222 00000 n 
-0000358446 00000 n 
-0000363590 00000 n 
-0000363768 00000 n 
-0000363947 00000 n 
-0000364124 00000 n 
-0000364302 00000 n 
-0000364479 00000 n 
-0000364657 00000 n 
-0000364865 00000 n 
-0000370028 00000 n 
-0000370205 00000 n 
-0000370383 00000 n 
-0000370559 00000 n 
-0000370736 00000 n 
-0000370913 00000 n 
-0000371091 00000 n 
-0000371268 00000 n 
-0000371446 00000 n 
-0000371670 00000 n 
-0000376885 00000 n 
-0000377062 00000 n 
-0000377240 00000 n 
-0000377416 00000 n 
-0000377593 00000 n 
-0000377770 00000 n 
-0000377948 00000 n 
-0000378125 00000 n 
-0000378303 00000 n 
-0000378527 00000 n 
-0000383712 00000 n 
-0000383889 00000 n 
-0000384067 00000 n 
-0000384243 00000 n 
-0000384420 00000 n 
-0000384598 00000 n 
-0000384777 00000 n 
-0000384985 00000 n 
-0000390101 00000 n 
-0000390278 00000 n 
-0000390456 00000 n 
-0000390633 00000 n 
-0000390811 00000 n 
-0000390988 00000 n 
-0000391166 00000 n 
-0000391342 00000 n 
-0000391519 00000 n 
-0000391743 00000 n 
-0000397109 00000 n 
-0000397285 00000 n 
-0000397462 00000 n 
-0000397639 00000 n 
-0000397817 00000 n 
-0000397994 00000 n 
-0000398172 00000 n 
-0000398349 00000 n 
-0000398527 00000 n 
-0000398751 00000 n 
-0000403927 00000 n 
-0000404104 00000 n 
-0000404282 00000 n 
-0000404458 00000 n 
-0000404635 00000 n 
-0000404812 00000 n 
-0000404990 00000 n 
-0000405167 00000 n 
-0000405345 00000 n 
-0000405569 00000 n 
-0000410578 00000 n 
-0000410755 00000 n 
-0000410933 00000 n 
-0000411110 00000 n 
-0000411288 00000 n 
-0000411466 00000 n 
-0000411645 00000 n 
-0000411853 00000 n 
-0000417106 00000 n 
-0000417283 00000 n 
-0000417461 00000 n 
-0000417638 00000 n 
-0000417816 00000 n 
-0000417992 00000 n 
-0000418169 00000 n 
-0000418346 00000 n 
-0000418524 00000 n 
-0000418748 00000 n 
-0000424113 00000 n 
-0000424290 00000 n 
-0000424468 00000 n 
-0000424645 00000 n 
-0000424823 00000 n 
-0000425000 00000 n 
-0000425178 00000 n 
-0000425386 00000 n 
-0000430874 00000 n 
-0000431050 00000 n 
-0000431227 00000 n 
-0000431403 00000 n 
-0000431580 00000 n 
-0000431756 00000 n 
-0000431933 00000 n 
-0000432107 00000 n 
-0000432282 00000 n 
-0000432506 00000 n 
-0000437846 00000 n 
-0000438022 00000 n 
-0000438199 00000 n 
-0000438375 00000 n 
-0000438552 00000 n 
-0000438729 00000 n 
-0000438907 00000 n 
-0000439115 00000 n 
-0000444612 00000 n 
-0000444789 00000 n 
-0000444967 00000 n 
-0000445144 00000 n 
-0000445322 00000 n 
-0000445499 00000 n 
-0000445677 00000 n 
-0000445853 00000 n 
-0000446030 00000 n 
-0000446254 00000 n 
-0000451449 00000 n 
-0000451626 00000 n 
-0000451804 00000 n 
-0000451981 00000 n 
-0000452159 00000 n 
-0000452337 00000 n 
-0000452516 00000 n 
-0000452724 00000 n 
-0000458159 00000 n 
-0000458334 00000 n 
-0000458510 00000 n 
-0000458687 00000 n 
-0000458865 00000 n 
-0000459042 00000 n 
-0000459220 00000 n 
-0000459396 00000 n 
-0000459573 00000 n 
-0000459797 00000 n 
-0000464870 00000 n 
-0000465047 00000 n 
-0000465225 00000 n 
-0000465401 00000 n 
-0000465578 00000 n 
-0000465754 00000 n 
-0000465931 00000 n 
-0000466107 00000 n 
-0000466283 00000 n 
-0000466507 00000 n 
-0000471555 00000 n 
-0000471732 00000 n 
-0000471910 00000 n 
-0000472088 00000 n 
-0000472267 00000 n 
-0000472444 00000 n 
-0000472622 00000 n 
-0000472830 00000 n 
-0000477778 00000 n 
-0000477955 00000 n 
-0000478133 00000 n 
-0000478311 00000 n 
-0000478490 00000 n 
-0000478668 00000 n 
-0000478847 00000 n 
-0000479055 00000 n 
+0000005993 00000 n 
+0000006141 00000 n 
+0000011816 00000 n 
+0000011964 00000 n 
+0000016067 00000 n 
+0000016215 00000 n 
+0000016874 00000 n 
+0000017022 00000 n 
+0000020915 00000 n 
+0000021063 00000 n 
+0000026558 00000 n 
+0000026706 00000 n 
+0000031482 00000 n 
+0000031630 00000 n 
+0000032289 00000 n 
+0000032437 00000 n 
+0000036309 00000 n 
+0000036457 00000 n 
+0000041892 00000 n 
+0000042040 00000 n 
+0000046626 00000 n 
+0000046774 00000 n 
+0000047434 00000 n 
+0000047582 00000 n 
+0000051614 00000 n 
+0000051762 00000 n 
+0000057317 00000 n 
+0000057465 00000 n 
+0000061640 00000 n 
+0000061788 00000 n 
+0000062448 00000 n 
+0000062596 00000 n 
+0000066588 00000 n 
+0000066736 00000 n 
+0000072308 00000 n 
+0000072456 00000 n 
+0000076561 00000 n 
+0000076709 00000 n 
+0000077369 00000 n 
+0000077517 00000 n 
+0000081579 00000 n 
+0000081727 00000 n 
+0000087348 00000 n 
+0000087496 00000 n 
+0000091524 00000 n 
+0000091672 00000 n 
+0000092332 00000 n 
+0000092507 00000 n 
+0000092683 00000 n 
+0000092859 00000 n 
+0000093036 00000 n 
+0000093212 00000 n 
+0000093389 00000 n 
+0000093589 00000 n 
+0000098417 00000 n 
+0000098593 00000 n 
+0000098770 00000 n 
+0000098946 00000 n 
+0000099123 00000 n 
+0000099299 00000 n 
+0000099476 00000 n 
+0000099651 00000 n 
+0000099827 00000 n 
+0000100041 00000 n 
+0000104919 00000 n 
+0000105096 00000 n 
+0000105274 00000 n 
+0000105451 00000 n 
+0000105629 00000 n 
+0000105805 00000 n 
+0000105982 00000 n 
+0000106156 00000 n 
+0000106331 00000 n 
+0000106545 00000 n 
+0000111594 00000 n 
+0000111770 00000 n 
+0000111947 00000 n 
+0000112123 00000 n 
+0000112300 00000 n 
+0000112477 00000 n 
+0000112655 00000 n 
+0000112828 00000 n 
+0000113002 00000 n 
+0000113216 00000 n 
+0000118418 00000 n 
+0000118594 00000 n 
+0000118771 00000 n 
+0000118947 00000 n 
+0000119124 00000 n 
+0000119300 00000 n 
+0000119477 00000 n 
+0000119679 00000 n 
+0000124898 00000 n 
+0000125074 00000 n 
+0000125251 00000 n 
+0000125428 00000 n 
+0000125606 00000 n 
+0000125783 00000 n 
+0000125961 00000 n 
+0000126169 00000 n 
+0000131865 00000 n 
+0000132042 00000 n 
+0000132220 00000 n 
+0000132397 00000 n 
+0000132575 00000 n 
+0000132751 00000 n 
+0000132928 00000 n 
+0000133104 00000 n 
+0000133281 00000 n 
+0000133505 00000 n 
+0000138827 00000 n 
+0000139004 00000 n 
+0000139182 00000 n 
+0000139359 00000 n 
+0000139537 00000 n 
+0000139714 00000 n 
+0000139892 00000 n 
+0000140100 00000 n 
+0000145738 00000 n 
+0000145916 00000 n 
+0000146095 00000 n 
+0000146273 00000 n 
+0000146452 00000 n 
+0000146629 00000 n 
+0000146807 00000 n 
+0000146983 00000 n 
+0000147160 00000 n 
+0000147384 00000 n 
+0000152889 00000 n 
+0000153065 00000 n 
+0000153242 00000 n 
+0000153418 00000 n 
+0000153595 00000 n 
+0000153773 00000 n 
+0000153952 00000 n 
+0000154160 00000 n 
+0000159464 00000 n 
+0000159641 00000 n 
+0000159819 00000 n 
+0000159996 00000 n 
+0000160174 00000 n 
+0000160351 00000 n 
+0000160529 00000 n 
+0000160705 00000 n 
+0000160882 00000 n 
+0000161106 00000 n 
+0000166185 00000 n 
+0000166362 00000 n 
+0000166540 00000 n 
+0000166717 00000 n 
+0000166895 00000 n 
+0000167072 00000 n 
+0000167250 00000 n 
+0000167427 00000 n 
+0000167605 00000 n 
+0000167829 00000 n 
+0000172997 00000 n 
+0000173174 00000 n 
+0000173352 00000 n 
+0000173529 00000 n 
+0000173707 00000 n 
+0000173884 00000 n 
+0000174062 00000 n 
+0000174238 00000 n 
+0000174414 00000 n 
+0000174638 00000 n 
+0000179564 00000 n 
+0000179741 00000 n 
+0000179919 00000 n 
+0000180097 00000 n 
+0000180276 00000 n 
+0000180452 00000 n 
+0000180629 00000 n 
+0000180837 00000 n 
+0000185863 00000 n 
+0000186039 00000 n 
+0000186216 00000 n 
+0000186394 00000 n 
+0000186573 00000 n 
+0000186750 00000 n 
+0000186928 00000 n 
+0000187103 00000 n 
+0000187278 00000 n 
+0000187502 00000 n 
+0000193162 00000 n 
+0000193337 00000 n 
+0000193513 00000 n 
+0000193689 00000 n 
+0000193866 00000 n 
+0000194043 00000 n 
+0000194221 00000 n 
+0000194429 00000 n 
+0000199984 00000 n 
+0000200161 00000 n 
+0000200339 00000 n 
+0000200516 00000 n 
+0000200694 00000 n 
+0000200871 00000 n 
+0000201049 00000 n 
+0000201257 00000 n 
+0000206938 00000 n 
+0000207115 00000 n 
+0000207293 00000 n 
+0000207469 00000 n 
+0000207646 00000 n 
+0000207823 00000 n 
+0000208001 00000 n 
+0000208178 00000 n 
+0000208356 00000 n 
+0000208580 00000 n 
+0000214017 00000 n 
+0000214194 00000 n 
+0000214372 00000 n 
+0000214549 00000 n 
+0000214727 00000 n 
+0000214904 00000 n 
+0000215082 00000 n 
+0000215257 00000 n 
+0000215432 00000 n 
+0000215656 00000 n 
+0000220924 00000 n 
+0000221101 00000 n 
+0000221279 00000 n 
+0000221456 00000 n 
+0000221634 00000 n 
+0000221810 00000 n 
+0000221987 00000 n 
+0000222195 00000 n 
+0000227490 00000 n 
+0000227667 00000 n 
+0000227845 00000 n 
+0000228022 00000 n 
+0000228200 00000 n 
+0000228376 00000 n 
+0000228553 00000 n 
+0000228730 00000 n 
+0000228908 00000 n 
+0000229132 00000 n 
+0000234515 00000 n 
+0000234691 00000 n 
+0000234868 00000 n 
+0000235044 00000 n 
+0000235221 00000 n 
+0000235398 00000 n 
+0000235576 00000 n 
+0000235753 00000 n 
+0000235931 00000 n 
+0000236155 00000 n 
+0000241361 00000 n 
+0000241537 00000 n 
+0000241714 00000 n 
+0000241891 00000 n 
+0000242069 00000 n 
+0000242245 00000 n 
+0000242422 00000 n 
+0000242597 00000 n 
+0000242772 00000 n 
+0000242996 00000 n 
+0000248447 00000 n 
+0000248624 00000 n 
+0000248802 00000 n 
+0000248979 00000 n 
+0000249157 00000 n 
+0000249335 00000 n 
+0000249514 00000 n 
+0000249722 00000 n 
+0000254932 00000 n 
+0000255109 00000 n 
+0000255287 00000 n 
+0000255464 00000 n 
+0000255642 00000 n 
+0000255817 00000 n 
+0000255993 00000 n 
+0000256170 00000 n 
+0000256348 00000 n 
+0000256572 00000 n 
+0000261783 00000 n 
+0000261961 00000 n 
+0000262140 00000 n 
+0000262318 00000 n 
+0000262497 00000 n 
+0000262675 00000 n 
+0000262854 00000 n 
+0000263030 00000 n 
+0000263207 00000 n 
+0000263431 00000 n 
+0000268505 00000 n 
+0000268680 00000 n 
+0000268856 00000 n 
+0000269033 00000 n 
+0000269211 00000 n 
+0000269387 00000 n 
+0000269564 00000 n 
+0000269772 00000 n 
+0000274986 00000 n 
+0000275164 00000 n 
+0000275343 00000 n 
+0000275520 00000 n 
+0000275698 00000 n 
+0000275875 00000 n 
+0000276053 00000 n 
+0000276230 00000 n 
+0000276408 00000 n 
+0000276632 00000 n 
+0000281426 00000 n 
+0000281602 00000 n 
+0000281779 00000 n 
+0000281955 00000 n 
+0000282132 00000 n 
+0000282309 00000 n 
+0000282487 00000 n 
+0000282662 00000 n 
+0000282838 00000 n 
+0000283062 00000 n 
+0000288342 00000 n 
+0000288519 00000 n 
+0000288697 00000 n 
+0000288874 00000 n 
+0000289052 00000 n 
+0000289228 00000 n 
+0000289405 00000 n 
+0000289613 00000 n 
+0000295013 00000 n 
+0000295189 00000 n 
+0000295366 00000 n 
+0000295543 00000 n 
+0000295721 00000 n 
+0000295898 00000 n 
+0000296076 00000 n 
+0000296253 00000 n 
+0000296430 00000 n 
+0000296654 00000 n 
+0000301966 00000 n 
+0000302142 00000 n 
+0000302319 00000 n 
+0000302496 00000 n 
+0000302674 00000 n 
+0000302850 00000 n 
+0000303027 00000 n 
+0000303235 00000 n 
+0000308546 00000 n 
+0000308722 00000 n 
+0000308899 00000 n 
+0000309076 00000 n 
+0000309254 00000 n 
+0000309431 00000 n 
+0000309609 00000 n 
+0000309785 00000 n 
+0000309962 00000 n 
+0000310186 00000 n 
+0000315518 00000 n 
+0000315694 00000 n 
+0000315871 00000 n 
+0000316047 00000 n 
+0000316224 00000 n 
+0000316401 00000 n 
+0000316579 00000 n 
+0000316754 00000 n 
+0000316930 00000 n 
+0000317154 00000 n 
+0000322397 00000 n 
+0000322574 00000 n 
+0000322752 00000 n 
+0000322929 00000 n 
+0000323107 00000 n 
+0000323285 00000 n 
+0000323464 00000 n 
+0000323672 00000 n 
+0000328911 00000 n 
+0000329088 00000 n 
+0000329266 00000 n 
+0000329441 00000 n 
+0000329617 00000 n 
+0000329795 00000 n 
+0000329974 00000 n 
+0000330152 00000 n 
+0000330331 00000 n 
+0000330555 00000 n 
+0000335715 00000 n 
+0000335891 00000 n 
+0000336068 00000 n 
+0000336245 00000 n 
+0000336423 00000 n 
+0000336601 00000 n 
+0000336780 00000 n 
+0000336988 00000 n 
+0000342434 00000 n 
+0000342612 00000 n 
+0000342791 00000 n 
+0000342968 00000 n 
+0000343146 00000 n 
+0000343323 00000 n 
+0000343501 00000 n 
+0000343678 00000 n 
+0000343856 00000 n 
+0000344080 00000 n 
+0000349259 00000 n 
+0000349435 00000 n 
+0000349612 00000 n 
+0000349788 00000 n 
+0000349965 00000 n 
+0000350142 00000 n 
+0000350320 00000 n 
+0000350497 00000 n 
+0000350675 00000 n 
+0000350899 00000 n 
+0000355854 00000 n 
+0000356031 00000 n 
+0000356209 00000 n 
+0000356386 00000 n 
+0000356564 00000 n 
+0000356741 00000 n 
+0000356919 00000 n 
+0000357094 00000 n 
+0000357270 00000 n 
+0000357494 00000 n 
+0000362638 00000 n 
+0000362816 00000 n 
+0000362995 00000 n 
+0000363172 00000 n 
+0000363350 00000 n 
+0000363527 00000 n 
+0000363705 00000 n 
+0000363913 00000 n 
+0000369076 00000 n 
+0000369253 00000 n 
+0000369431 00000 n 
+0000369607 00000 n 
+0000369784 00000 n 
+0000369961 00000 n 
+0000370139 00000 n 
+0000370316 00000 n 
+0000370494 00000 n 
+0000370718 00000 n 
+0000375933 00000 n 
+0000376110 00000 n 
+0000376288 00000 n 
+0000376464 00000 n 
+0000376641 00000 n 
+0000376818 00000 n 
+0000376996 00000 n 
+0000377173 00000 n 
+0000377351 00000 n 
+0000377575 00000 n 
+0000382760 00000 n 
+0000382937 00000 n 
+0000383115 00000 n 
+0000383291 00000 n 
+0000383468 00000 n 
+0000383646 00000 n 
+0000383825 00000 n 
+0000384033 00000 n 
+0000389149 00000 n 
+0000389326 00000 n 
+0000389504 00000 n 
+0000389681 00000 n 
+0000389859 00000 n 
+0000390036 00000 n 
+0000390214 00000 n 
+0000390390 00000 n 
+0000390567 00000 n 
+0000390791 00000 n 
+0000396157 00000 n 
+0000396333 00000 n 
+0000396510 00000 n 
+0000396687 00000 n 
+0000396865 00000 n 
+0000397042 00000 n 
+0000397220 00000 n 
+0000397397 00000 n 
+0000397575 00000 n 
+0000397799 00000 n 
+0000402975 00000 n 
+0000403152 00000 n 
+0000403330 00000 n 
+0000403506 00000 n 
+0000403683 00000 n 
+0000403860 00000 n 
+0000404038 00000 n 
+0000404215 00000 n 
+0000404393 00000 n 
+0000404617 00000 n 
+0000409626 00000 n 
+0000409803 00000 n 
+0000409981 00000 n 
+0000410158 00000 n 
+0000410336 00000 n 
+0000410514 00000 n 
+0000410693 00000 n 
+0000410901 00000 n 
+0000416154 00000 n 
+0000416331 00000 n 
+0000416509 00000 n 
+0000416686 00000 n 
+0000416864 00000 n 
+0000417040 00000 n 
+0000417217 00000 n 
+0000417394 00000 n 
+0000417572 00000 n 
+0000417796 00000 n 
+0000423161 00000 n 
+0000423338 00000 n 
+0000423516 00000 n 
+0000423693 00000 n 
+0000423871 00000 n 
+0000424048 00000 n 
+0000424226 00000 n 
+0000424434 00000 n 
+0000429922 00000 n 
+0000430098 00000 n 
+0000430275 00000 n 
+0000430451 00000 n 
+0000430628 00000 n 
+0000430804 00000 n 
+0000430981 00000 n 
+0000431155 00000 n 
+0000431330 00000 n 
+0000431554 00000 n 
+0000436894 00000 n 
+0000437070 00000 n 
+0000437247 00000 n 
+0000437423 00000 n 
+0000437600 00000 n 
+0000437777 00000 n 
+0000437955 00000 n 
+0000438163 00000 n 
+0000443660 00000 n 
+0000443837 00000 n 
+0000444015 00000 n 
+0000444192 00000 n 
+0000444370 00000 n 
+0000444547 00000 n 
+0000444725 00000 n 
+0000444901 00000 n 
+0000445078 00000 n 
+0000445302 00000 n 
+0000450497 00000 n 
+0000450674 00000 n 
+0000450852 00000 n 
+0000451029 00000 n 
+0000451207 00000 n 
+0000451385 00000 n 
+0000451564 00000 n 
+0000451772 00000 n 
+0000457207 00000 n 
+0000457382 00000 n 
+0000457558 00000 n 
+0000457735 00000 n 
+0000457913 00000 n 
+0000458090 00000 n 
+0000458268 00000 n 
+0000458444 00000 n 
+0000458621 00000 n 
+0000458845 00000 n 
+0000463918 00000 n 
+0000464095 00000 n 
+0000464273 00000 n 
+0000464449 00000 n 
+0000464626 00000 n 
+0000464802 00000 n 
+0000464979 00000 n 
+0000465155 00000 n 
+0000465331 00000 n 
+0000465555 00000 n 
+0000470603 00000 n 
+0000470780 00000 n 
+0000470958 00000 n 
+0000471136 00000 n 
+0000471315 00000 n 
+0000471492 00000 n 
+0000471670 00000 n 
+0000471878 00000 n 
+0000476826 00000 n 
+0000477003 00000 n 
+0000477181 00000 n 
+0000477359 00000 n 
+0000477538 00000 n 
+0000477716 00000 n 
+0000477895 00000 n 
+0000478103 00000 n 
 trailer
 << /Size 590 /Root 1 0 R >>
 startxref
-482377
+481425
 %%EOF

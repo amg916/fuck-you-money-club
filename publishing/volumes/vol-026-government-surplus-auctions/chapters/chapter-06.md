@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators buying government surplus agree that paperwork decides value. Kevin24Seven and Dirt Legal treat the SF-97 as the key to a clean title on GovPlanet Humvees. End-user approval runs 3-5 months and the SF-97 another 4-5. Zero Tax Tags and Wisdom & Authority Title Solutions warn that a bill of sale alone transfers nothing, and that a missing MCO usually means no title record. The street numbers are blunt. A $12,500 Humvee hit $14,800 after shipping and tax, $17,777 bare-bones, and $35,547 fully built. A basic four-man build pencils out at $21,335. Fees run 7-12% on GovDeals, 8% at Flying Wheels' New Hampshire auction, and 0% on GSA fleet sales. The disagreements are about three things: Missouri plate-versus-title sequencing, paid title services versus DIY, and whether New Hampshire's bill-of-sale registration travels to other states.
+Operators buying government surplus agree that paperwork decides value. Kevin24Seven and Dirt Legal treat the SF-97 as the key to a clean title on GovPlanet Humvees. End-user approval runs 3-5 months and the SF-97 another 4-5. Zero Tax Tags and Wisdom & Authority Title Solutions warn that a bill of sale alone transfers nothing, and that a missing MCO usually means no title record. The street numbers are blunt. A $12,500 Humvee hit $14,800 after shipping and tax, $17,777 bare-bones, and $35,547 fully built. A basic four-man build pencils out at $21,335. Fees run 7-12% on GovDeals, 8% at Flying Wheels' New Hampshire auction, and 0% on GSA fleet sales. The disagreements are about three things: Missouri plate-versus-title sequencing, paid title services versus DIY, and whether New Hampshire's bill-of-sale registration travels to other states. [Dirt Legal — 9EAPaeoXhFs @ 00:01:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Bare-bones GovPlanet Humvee all-in cost | $17,777 (about $18k); about $20k with a few frills; $35,547 full build | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kevin24Seven ([Vl0TRUioSn0 @ 00:08:43]) |
-| Basic four-man Humvee build total | $21,335 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kevin24Seven ([d2qrhLbKEbI @ 00:19:39]) |
-| GovPlanet EUC approval window | 3-5 months, no storage fees, about 2 weeks to pick up after approval | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kevin24Seven ([k5WD_GKlQhs @ 00:25:16]) |
-| GovDeals buyer fee range | 7-12%, varying by city | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FlatBroke Garage ([mnHD_DqC7xk @ 00:17:17]) |
+| Bare-bones GovPlanet Humvee all-in cost | $17,777 (about $18k); about $20k with a few frills; $35,547 full build | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kevin24Seven — Vl0TRUioSn0 @ 00:08:43] |
+| Basic four-man Humvee build total | $21,335 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kevin24Seven — d2qrhLbKEbI @ 00:19:39] |
+| GovPlanet EUC approval window | 3-5 months, no storage fees, about 2 weeks to pick up after approval | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kevin24Seven — k5WD_GKlQhs @ 00:25:16] |
+| GovDeals buyer fee range | 7-12%, varying by city | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FlatBroke Garage — mnHD_DqC7xk @ 00:17:17] |
 
 ## The Practitioner Consensus
 

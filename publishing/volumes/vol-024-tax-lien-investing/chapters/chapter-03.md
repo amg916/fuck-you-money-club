@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators working Florida, New Jersey, Illinois, Arizona, Indiana, Maryland and Georgia converge on one rule: there is no national lien playbook, only state and even municipal rulebooks. Bob Diamond, Dustin Hahn and Ted Thomas agree liens are an interest play where 90 to 97 percent redeem, with Chicago's south and west sides dropping to about 70 percent. Street mechanics vary sharply: Florida and New Jersey bid down from 18 percent, Arizona from 16 with no penalty floor, Illinois offers 12 percent subsequent taxes, Indiana pays flat 10 and 15 percent penalties, Maryland stacks interest-free premiums, and Georgia's redeemable deeds escalate from 20 to 50 percent. Paperwork such as New Jersey recording and the Illinois 22-5 notice decides whether a lien holds. The fights center on zero-percent bidding, Florida's foreclosure path, and whether the Texas 25 percent redemption penalty is ever actually collected.
+Operators working Florida, New Jersey, Illinois, Arizona, Indiana, Maryland and Georgia converge on one rule: there is no national lien playbook, only state and even municipal rulebooks. Bob Diamond, Dustin Hahn and Ted Thomas agree liens are an interest play where 90 to 97 percent redeem, with Chicago's south and west sides dropping to about 70 percent. Street mechanics vary sharply: Florida and New Jersey bid down from 18 percent, Arizona from 16 with no penalty floor, Illinois offers 12 percent subsequent taxes, Indiana pays flat 10 and 15 percent penalties, Maryland stacks interest-free premiums, and Georgia's redeemable deeds escalate from 20 to 50 percent. Paperwork such as New Jersey recording and the Illinois 22-5 notice decides whether a lien holds. The fights center on zero-percent bidding, Florida's foreclosure path, and whether the Texas 25 percent redemption penalty is ever actually collected. [Bob Diamond - America's Tax Sale Attorney — B0WBR5swuac @ 00:03:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cook County Lien Redemption Rate | 96% redeem overall; about 70% on Chicago's south and west sides | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bob Diamond - America's Tax Sale Attorney ([B0WBR5swuac @ 00:03:17]) |
-| Georgia Redeemable Deed Penalty Ladder | 20% in year one, 30% in year two, 40% in year three, 50% in year four | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ted Thomas ([DPKvfqp7T9g @ 00:02:26]) |
-| Illinois Maximum Lien Return | Up to 36%, built on roughly 3% per month in stacked multiples | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dustin Hahn ([rYcTmrny9JQ @ 00:04:03]) |
-| Arizona Lien-to-REO Conversion | Less than 3% of liens become REO | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Resources ([46pI-T2mHZs @ 00:11:37]) |
+| Cook County Lien Redemption Rate | 96% redeem overall; about 70% on Chicago's south and west sides | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bob Diamond - America's Tax Sale Attorney — B0WBR5swuac @ 00:03:17] |
+| Georgia Redeemable Deed Penalty Ladder | 20% in year one, 30% in year two, 40% in year three, 50% in year four | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ted Thomas — DPKvfqp7T9g @ 00:02:26] |
+| Illinois Maximum Lien Return | Up to 36%, built on roughly 3% per month in stacked multiples | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dustin Hahn — rYcTmrny9JQ @ 00:04:03] |
+| Arizona Lien-to-REO Conversion | Less than 3% of liens become REO | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Resources — 46pI-T2mHZs @ 00:11:37] |
 
 ## The Practitioner Consensus
 

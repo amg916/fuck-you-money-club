@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Richard Yu, Nick Nyxson, and Nataleh Nicole put the buyer's problem ahead of follower count: useful content attracts attention, demonstrates value, and points toward a relevant offer. Success With Sam demonstrates screen recordings, narrated images, NotebookLM planning, and AI-built ebooks; Brem connects branded PDFs to Gumroad checkout. Yu's Instagram route adds keyword comments, automated freebies, and real DM conversations. DIGITAL INCOME PROJECT reports 10,000 followers and over 500,000 views in 30 days, while explicitly separating that audience result from monetization still being tested. The approaches diverge on audience-first versus product-first sequencing, original products versus affiliate arbitrage, and low-ticket entry offers versus larger commissions. The operational friction is concrete: weak early posts, inconsistent AI characters, awkward generated text, unconnected checkout buttons, expensive offers without trust, and affiliate commissions that can disappear after refunds.
+Richard Yu, Nick Nyxson, and Nataleh Nicole put the buyer's problem ahead of follower count: useful content attracts attention, demonstrates value, and points toward a relevant offer. Success With Sam demonstrates screen recordings, narrated images, NotebookLM planning, and AI-built ebooks; Brem connects branded PDFs to Gumroad checkout. Yu's Instagram route adds keyword comments, automated freebies, and real DM conversations. DIGITAL INCOME PROJECT reports 10,000 followers and over 500,000 views in 30 days, while explicitly separating that audience result from monetization still being tested. The approaches diverge on audience-first versus product-first sequencing, original products versus affiliate arbitrage, and low-ticket entry offers versus larger commissions. The operational friction is concrete: weak early posts, inconsistent AI characters, awkward generated text, unconnected checkout buttons, expensive offers without trust, and affiliate commissions that can disappear after refunds. [Richard Yu — uIJUmvmJnCo @ 00:08:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Faceless Instagram audience experiment | 10,000 followers and over 500,000 views in 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | DIGITAL INCOME PROJECT ([h_KMRUYNThE @ 00:12:01]) |
-| Lila's faceless product sales | Over $13,000 in 3 and 1/2 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Richard Yu ([oOlis65AmAs @ 00:02:56]) |
-| Small-channel PDF illustration | 1,000 views; 1% buying; $49 guide; $490 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | One Person Business ([2IiIYnZmTg0 @ 00:00:37]) |
-| Early Instagram traction bottleneck | 17 uploads before a post exceeded 2,000 views | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | DIGITAL INCOME PROJECT ([h_KMRUYNThE @ 00:06:12]) |
+| Faceless Instagram audience experiment | 10,000 followers and over 500,000 views in 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [DIGITAL INCOME PROJECT — h_KMRUYNThE @ 00:12:01] |
+| Lila's faceless product sales | Over $13,000 in 3 and 1/2 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Richard Yu — oOlis65AmAs @ 00:02:56] |
+| Small-channel PDF illustration | 1,000 views; 1% buying; $49 guide; $490 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [One Person Business — 2IiIYnZmTg0 @ 00:00:37] |
+| Early Instagram traction bottleneck | 17 uploads before a post exceeded 2,000 views | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [DIGITAL INCOME PROJECT — h_KMRUYNThE @ 00:06:12] |
 
 ## The Practitioner Consensus
 

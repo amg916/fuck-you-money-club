@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Stop-loss practitioners agree on the foundation: it is a reimbursement contract owned by the self-funded employer, split into specific coverage for catastrophic individual claims and aggregate coverage capping total plan spend. Spencer, Pete Dorne, and the Self-Funded Sketchbook put 80 to 90% of premium into the specific layer, while aggregate is cheap sleep insurance built on expected claims plus a 25% corridor that pays out for under 3% of groups. The street mechanics turn on numbers: a $600,000 laser on a $150,000 spec quietly adds $450,000 of exposure, a $50,000 ag spec trades roughly dollar for dollar against premium, and unbundled PBM and TPA reporting can hide a breached deductible entirely. The fault lines run between carrier laser leverage and ag-spec counter-moves, paying for experience refunds versus taking a premium cut, and who files claims when BUCA ASO setups never send them.
+Stop-loss practitioners agree on the foundation: it is a reimbursement contract owned by the self-funded employer, split into specific coverage for catastrophic individual claims and aggregate coverage capping total plan spend. Spencer, Pete Dorne, and the Self-Funded Sketchbook put 80 to 90% of premium into the specific layer, while aggregate is cheap sleep insurance built on expected claims plus a 25% corridor that pays out for under 3% of groups. The street mechanics turn on numbers: a $600,000 laser on a $150,000 spec quietly adds $450,000 of exposure, a $50,000 ag spec trades roughly dollar for dollar against premium, and unbundled PBM and TPA reporting can hide a breached deductible entirely. The fault lines run between carrier laser leverage and ag-spec counter-moves, paying for experience refunds versus taking a premium cut, and who files claims when BUCA ASO setups never send them. [ParetoHealth — 4VhWXTCGo74 @ 00:02:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Share of Stop-Loss Premium Going to Specific Coverage | 85 to 90% of premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ParetoHealth ([4VhWXTCGo74 @ 00:01:52]) |
-| Typical Aggregate Corridor Over Expected Claims | 25% buffer ($1M expected becomes $1.25M attachment point) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Self-Funded ([Dy4S9Ie5mEM @ 00:01:15]) |
-| Frequency of Aggregate Claims | Less than 3% of self-funded groups | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ParetoHealth ([4VhWXTCGo74 @ 00:08:54]) |
-| Large Claim Severity Growth in One Policy Year | 45% increase in million-dollar-plus claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ParetoHealth ([4VhWXTCGo74 @ 00:02:21]) |
+| Share of Stop-Loss Premium Going to Specific Coverage | 85 to 90% of premium | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ParetoHealth — 4VhWXTCGo74 @ 00:01:52] |
+| Typical Aggregate Corridor Over Expected Claims | 25% buffer ($1M expected becomes $1.25M attachment point) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Self-Funded — Dy4S9Ie5mEM @ 00:01:15] |
+| Frequency of Aggregate Claims | Less than 3% of self-funded groups | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ParetoHealth — 4VhWXTCGo74 @ 00:08:54] |
+| Large Claim Severity Growth in One Policy Year | 45% increase in million-dollar-plus claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ParetoHealth — 4VhWXTCGo74 @ 00:02:21] |
 
 ## 1. The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who moved from crypto mining to AI rentals agree the money now sits in renting VRAM, not hashing. Red Panda Mining calls GPU mining dead at residential power, while Modern Mining and BearMarketMiner report daily rental income from 4090, 5090 and 4060 Ti rigs. The shared prerequisites are fiber or strong symmetric upload, high system RAM, NVMe storage, and power infrastructure held near 80% load. The street numbers: Vast takes about 25%, SimplePod 20%, and Salad 10% plus 40 cents. A 4090 on Salad nets about $2.92 a day, a 10x 170HX server pulled $36.37 in a day, and Alec Glover's chassis run $1,500-$2,000. The disagreements are newest-generation hardware versus cheap PCIe 3.0 servers, building versus buying with a warranty, and high-end versus budget cards.
+Operators who moved from crypto mining to AI rentals agree the money now sits in renting VRAM, not hashing. Red Panda Mining calls GPU mining dead at residential power, while Modern Mining and BearMarketMiner report daily rental income from 4090, 5090 and 4060 Ti rigs. The shared prerequisites are fiber or strong symmetric upload, high system RAM, NVMe storage, and power infrastructure held near 80% load. The street numbers: Vast takes about 25%, SimplePod 20%, and Salad 10% plus 40 cents. A 4090 on Salad nets about $2.92 a day, a 10x 170HX server pulled $36.37 in a day, and Alec Glover's chassis run $1,500-$2,000. The disagreements are newest-generation hardware versus cheap PCIe 3.0 servers, building versus buying with a warranty, and high-end versus budget cards. [Red Panda Mining — mfQE_CptyLA @ 00:04:26]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Marketplace cut on Vast, RunPod and ShadeForm | About 25% of rental revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alec Glover ([iuLuDflfEE4 @ 00:15:18]) |
-| Salad 4090 net daily profit | $2.92 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Modern Mining ([WJnsgbZsg0U @ 00:37:51]) |
-| 10x 170HX server earnings over about 24 hours | $36.37 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Red Panda Mining ([SJbOF9Ufm0Q @ 00:08:10]) |
-| Steady-state power load target | 80% of rated capacity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alec Glover ([CgsDEFaGLJ0 @ 00:27:22]) |
+| Marketplace cut on Vast, RunPod and ShadeForm | About 25% of rental revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alec Glover — iuLuDflfEE4 @ 00:15:18] |
+| Salad 4090 net daily profit | $2.92 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Modern Mining — WJnsgbZsg0U @ 00:37:51] |
+| 10x 170HX server earnings over about 24 hours | $36.37 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Red Panda Mining — SJbOF9Ufm0Q @ 00:08:10] |
+| Steady-state power load target | 80% of rated capacity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alec Glover — CgsDEFaGLJ0 @ 00:27:22] |
 
 ## 1. The Practitioner Consensus: Rented VRAM Replaced Hashrate
 

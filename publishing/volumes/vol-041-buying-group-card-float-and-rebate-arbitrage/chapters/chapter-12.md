@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the wallet only works on a pay-in-full floor. Revolving APRs of 18-28.74% erase rewards, so every multiplier and credit assumes the statement is cleared. The dominant architecture is a 2x or 2% catch-all card wrapped by category specialists, which Rob Berger says lands close to 3% blended. Fee math is a utilization test. Dutcher Capital puts the Blue Cash Preferred grocery crossover at about $264 a month. Leo's Travel Hacks shows the $325 Gold swinging from +$199 to -$85 depending on credit capture. Card & Capital models the $895 Platinum from +$1,000 to -$715. Fat Stacks Academy layers a 0% APR float on the Blue Business Plus for $926.66 profit. Operators split on whether premium cards are a bargain or a part-time job, and on how to handle shifting Amex rules such as the 2027 FHR 2-night minimum.
+Practitioners agree the wallet only works on a pay-in-full floor. Revolving APRs of 18-28.74% erase rewards, so every multiplier and credit assumes the statement is cleared. The dominant architecture is a 2x or 2% catch-all card wrapped by category specialists, which Rob Berger says lands close to 3% blended. Fee math is a utilization test. Dutcher Capital puts the Blue Cash Preferred grocery crossover at about $264 a month. Leo's Travel Hacks shows the $325 Gold swinging from +$199 to -$85 depending on credit capture. Card & Capital models the $895 Platinum from +$1,000 to -$715. Fat Stacks Academy layers a 0% APR float on the Blue Business Plus for $926.66 profit. Operators split on whether premium cards are a bargain or a part-time job, and on how to handle shifting Amex rules such as the 2027 FHR 2-night minimum. [Dutcher Capital — 1e8-M6z0R7c @ 00:02:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Blue Cash Preferred grocery-only crossover | About $264 per month in supermarket spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dutcher Capital ([1e8-M6z0R7c @ 00:02:06]) |
-| Amex Gold net value by credit capture | +$199 using all credits; -$85 using only dining and Uber | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Leo's Travel Hacks ([4uIEMf5mkHg @ 00:08:15]) |
-| Blue Business Plus 0% APR float profit | $926.66 profit on $12,282.88 spend (7.54x); $861.34 after a 15% tax set-aside | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fat Stacks Academy ([9JkcZCA1q_M @ 00:10:31]) |
-| Amex Platinum light-user net result | -$715 against the $895 fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Card & Capital ([-JFBxMqq458 @ 00:07:27]) |
+| Blue Cash Preferred grocery-only crossover | About $264 per month in supermarket spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dutcher Capital — 1e8-M6z0R7c @ 00:02:06] |
+| Amex Gold net value by credit capture | +$199 using all credits; -$85 using only dining and Uber | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Leo's Travel Hacks — 4uIEMf5mkHg @ 00:08:15] |
+| Blue Business Plus 0% APR float profit | $926.66 profit on $12,282.88 spend (7.54x); $861.34 after a 15% tax set-aside | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fat Stacks Academy — 9JkcZCA1q_M @ 00:10:31] |
+| Amex Platinum light-user net result | -$715 against the $895 fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Card & Capital — -JFBxMqq458 @ 00:07:27] |
 
 ## Section 1: The Practitioner Consensus
 

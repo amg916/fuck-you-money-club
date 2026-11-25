@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Business Broker Crowd Call operators agree that 17 states require a real estate license to sell a business, with Nevada adding a business broker permit and Illinois demanding securities registration; unlicensed operators face disgorged fees, rescinded deals, and unpaid commissions. In non-licensed states like Texas, Virginia, Maryland and DC, brokers sell personal property freely but stop at the LOI, stay out of lease assignments, and hand real estate to a licensed agent. Street numbers: 10-15% commissions with a $20,000 minimum, a Lehman-style ladder from 10% down to 6%, Rule 1017 triggered at 25% ownership change, OSJs inspected annually versus three-year branch cycles, and six-year and three-year record buckets with two years easily accessible. Disagreement centers on whether a non-required Texas license lets a broker fill purchase agreements, and how far consultant status protects unlicensed operators.
+Business Broker Crowd Call operators agree that 17 states require a real estate license to sell a business, with Nevada adding a business broker permit and Illinois demanding securities registration; unlicensed operators face disgorged fees, rescinded deals, and unpaid commissions. In non-licensed states like Texas, Virginia, Maryland and DC, brokers sell personal property freely but stop at the LOI, stay out of lease assignments, and hand real estate to a licensed agent. Street numbers: 10-15% commissions with a $20,000 minimum, a Lehman-style ladder from 10% down to 6%, Rule 1017 triggered at 25% ownership change, OSJs inspected annually versus three-year branch cycles, and six-year and three-year record buckets with two years easily accessible. Disagreement centers on whether a non-required Texas license lets a broker fill purchase agreements, and how far consultant status protects unlicensed operators. [The Finance Lab — dKOzaPUjfHM @ 00:07:12]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| States Requiring a License to Sell a Business | 17 states (one speaker refines it to 16 real estate license states plus Illinois securities registration) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Business Broker Crowd Call ([uRVS3zWAYwI @ 00:00:47]) |
-| Typical Business Broker Commission | 10-15%, e.g., 12% with a $20,000 minimum fee (effective 20% on a $100,000 sale) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Business Broker Crowd Call ([_4qKlVp4-8s @ 00:00:25]) |
-| Rule 1017 Continuing Membership Trigger | 25% of assets or ownership control; ownership changes filed at least 30 days before the change | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Finance Lab ([dKOzaPUjfHM @ 00:09:44]) |
-| Daily Reserve Computation Threshold | Average reported total credits above $500 million over the most recent 12 month-end FOCUS reports | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Public Company Accounting Oversight Board - PCAOB ([BV647oU5rB0 @ 00:02:34]) |
+| States Requiring a License to Sell a Business | 17 states (one speaker refines it to 16 real estate license states plus Illinois securities registration) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Business Broker Crowd Call — uRVS3zWAYwI @ 00:00:47] |
+| Typical Business Broker Commission | 10-15%, e.g., 12% with a $20,000 minimum fee (effective 20% on a $100,000 sale) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Business Broker Crowd Call — _4qKlVp4-8s @ 00:00:25] |
+| Rule 1017 Continuing Membership Trigger | 25% of assets or ownership control; ownership changes filed at least 30 days before the change | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Finance Lab — dKOzaPUjfHM @ 00:09:44] |
+| Daily Reserve Computation Threshold | Average reported total credits above $500 million over the most recent 12 month-end FOCUS reports | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Public Company Accounting Oversight Board - PCAOB — BV647oU5rB0 @ 00:02:34] |
 
 ## 1. The Practitioner Consensus: The 17-State Map, the LOI Ceiling, and Unlicensed Exposure
 

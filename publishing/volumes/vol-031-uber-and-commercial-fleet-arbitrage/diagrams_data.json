@@ -8,7 +8,7 @@
       "subtitle": "Account setup, VIN-first insurance, one vehicle, renter vetting, weekly pricing",
       "caption": "Fleet operators sequence the launch so the costly mistakes happen on paper, not after the truck is bought: quote insurance on the VIN, start with one vehicle, and refuse renters who arrive without a limousine license and full payment.",
       "assumptions_note": "Step order follows the practitioner gates as reported. The $600 Suburban rate and $794 Houston permit stickers are single-operator figures, not market-wide rates.",
-      "note": "Sources are Norman Tutorials (70EXcECzC70 @ 00:01:33), TJackk (GBM9d0WqM-0 @ 00:20:42, 9mwQox6xtqw @ 00:02:56, 4NPuQA-V4ZA @ 00:04:57, UTnHLaPqh1s @ 00:04:02), and Rideshare Professor (tKKCFcEvdl4 @ 00:05:29, 7e3yD_HEDec @ 00:01:28, 4Y5_eWf85tM @ 00:13:13).",
+      "note": "Sources are Norman Tutorials (70EXcECzC70 @ 00:01:33), TJackk (GBM9d0WqM-0 @ 00:20:42, 9mwQox6xtqw @ 00:02:56, 4NPuQA-V4ZA @ 00:04:57, UTnHLaPqh1s @ 00:04:02), and Rideshare Professor (tKKCFcEvdl4 @ 00:05:29, 7e3yD_HEDec @ 00:01:28, 4Y5_eWf85tM @ 00:13:13). [TJackk — GBM9d0WqM-0 @ 00:20:42]",
       "stages": [
         {
           "step": "01",
@@ -50,7 +50,7 @@
       "subtitle": "Monthly economics of a cheap economy car rented weekly to gig drivers",
       "caption": "Etienne Elsaesser strips the influencer math on a $3,000-$6,000 Corolla-class rental down to about $700 net per car per month once insurance, maintenance, a total-loss reserve, processing, and cleaning are paid.",
       "assumptions_note": "Gross and net endpoints are as stated by Etienne Elsaesser; intermediate stages are simple subtraction of the stated deductions, and insurance is reported as $300 or more, so the post-insurance stage is an upper bound.",
-      "note": "Etienne Elsaesser (amfsF8yd5hg @ 00:06:15, l8b3Oi2g48I @ 00:00:00); $400+ per week yielding a $1,600 monthly minimum per Alex Auto (Sukdr8-ecMM @ 00:05:14).",
+      "note": "Etienne Elsaesser (amfsF8yd5hg @ 00:06:15, l8b3Oi2g48I @ 00:00:00); $400+ per week yielding a $1,600 monthly minimum per Alex Auto (Sukdr8-ecMM @ 00:05:14). [Etienne Elsaesser — APhEXHTB4uU @ 00:05:22]",
       "stages": [
         {
           "label": "Monthly gross at $400+ per week",
@@ -97,7 +97,7 @@
       "subtitle": "Uber commission and driver share leave the owner $225 per vehicle",
       "caption": "Owners Risk models a small fleet where $1,500 in weekly fares loses 25% to Uber and $900 to the driver, leaving $225 per car and about $4,500 per month across five cars, with the warning that Uber's algorithm controls the margin.",
       "assumptions_note": "Gross, commission rate, driver share, per-car net, and five-car monthly net are as stated by Owners Risk; the $375 commission and $1,125 subtotal are arithmetic on those figures. The final bar is on a monthly, five-car basis.",
-      "note": "Owners Risk (oDmpBy9CTek @ 00:07:27).",
+      "note": "Owners Risk (oDmpBy9CTek @ 00:07:27). [Practitioner — oDmpBy9CTek @ 00:06:58]",
       "bars": [
         {
           "label": "Weekly gross fares",
@@ -145,7 +145,7 @@
       "subtitle": "Black SUV all-in costs versus the components and a WAV minivan route",
       "caption": "Stack the full monthly cost before signing: a 100 percent financed Navigator runs $3,000 to $3,300 all in, a 2025 Escalade at a 620 credit score lands near $3,500, and a used Sienna WAV runs about $1,300 while still qualifying for XL.",
       "assumptions_note": "Where a speaker gave a single figure, min, max, and typical are set equal. Navigator typical uses the almost-$3,000 figure cited when renting out the former Tesla. Escalade figures reflect one caller's credit profile.",
-      "note": "ESCAPE THE MATRIX (fPh6slkW9Tk @ 00:05:15, fPh6slkW9Tk @ 00:06:08, fPh6slkW9Tk @ 00:09:45, Y8ppyxLqw9E @ 00:02:13) and Yusuf Benallal (xrJ-xGav6Xo @ 00:03:19).",
+      "note": "ESCAPE THE MATRIX (fPh6slkW9Tk @ 00:05:15, fPh6slkW9Tk @ 00:06:08, fPh6slkW9Tk @ 00:09:45, Y8ppyxLqw9E @ 00:02:13) and Yusuf Benallal (xrJ-xGav6Xo @ 00:03:19). [ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:05:15]",
       "unit": "USD per month",
       "bars": [
         {
@@ -193,7 +193,7 @@
       "subtitle": "Four gates before taking direct bookings",
       "caption": "Operators who left the app agree Uber Black is a launchpad, not a business. Black Truck Mick grossed $15,070 in month one on a rented SUV, but only after pricing for the day and moving direct work to $100 an hour.",
       "assumptions_note": "Gate order is an editorial sequence of practitioner gates; rates and the $300 daily break-even reflect one rented SUV costing $1,250 a week.",
-      "note": "Fares and Frustrations (_UpXw8QDal8 @ 00:06:26), Business with Mide (4TzKcRuyrHY @ 00:00:44), Black Truck Mick (uODRGjORQF4 @ 00:10:28, uODRGjORQF4 @ 00:14:11), My Chauffeur Life (Y-1AudoR8JA @ 00:04:09), and Luxury Transportation Academy / Podcast (yg-RtCxYcG8 @ 00:09:02).",
+      "note": "Fares and Frustrations (_UpXw8QDal8 @ 00:06:26), Business with Mide (4TzKcRuyrHY @ 00:00:44), Black Truck Mick (uODRGjORQF4 @ 00:10:28, uODRGjORQF4 @ 00:14:11), My Chauffeur Life (Y-1AudoR8JA @ 00:04:09), and Luxury Transportation Academy / Podcast (yg-RtCxYcG8 @ 00:09:02). [Fares and Frustrations — _UpXw8QDal8 @ 00:03:43]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "subtitle": "The software spokes around an off-Turo rental operator",
       "caption": "After Turo revoked the unofficial API access Fleetwire and CarSync relied on, operators converged on a direct website plus automated contracts, payment links, e-signatures, and double-booking blocks.",
       "assumptions_note": "Pricing is as quoted by each speaker at the time; Brandon Duff reported a $34 Fleetwire entry plan versus the roughly $20 tier cited by Alex Auto.",
-      "note": "Alex Auto (0Q8BZGkkigM @ 00:01:39, 0Q8BZGkkigM @ 00:05:17), Mike_Thebusinessman (1Va2FwAMf2A @ 00:05:18, 1Va2FwAMf2A @ 00:06:27, 1Va2FwAMf2A @ 00:17:13), and Fleet Brothers (VCL-xD3r5VU @ 00:01:08).",
+      "note": "Alex Auto (0Q8BZGkkigM @ 00:01:39, 0Q8BZGkkigM @ 00:05:17), Mike_Thebusinessman (1Va2FwAMf2A @ 00:05:18, 1Va2FwAMf2A @ 00:06:27, 1Va2FwAMf2A @ 00:17:13), and Fleet Brothers (VCL-xD3r5VU @ 00:01:08). [How To Mr — reD8ApAoQBQ @ 00:01:24]",
       "center": {
         "role": "Off-Turo rental operator",
         "headcount": "Owner plus two staff accounts on the Fleetwire entry tier",
@@ -266,7 +266,7 @@
       "subtitle": "Khushnud Numonov's EPN, TCP filing, commercial premium, and card fee",
       "caption": "The TCP belongs inside an LLC or corporation and dies on sequencing errors; the bigger bill is the commercial premium, which Khushnud Numonov paid upfront on a 0 percent APR card instead of a 23.8 percent APR loan.",
       "assumptions_note": "Bucket figures are as reported by Khushnud Numonov; the total range is the arithmetic sum of the buckets, with the low end on Class B and the high end on Class A. Airport permits are excluded because no cost was given.",
-      "note": "Khushnud Numonov (67saVKNzHxc @ 00:07:16, 67saVKNzHxc @ 00:10:24, IqvMzwtwzrI @ 00:05:26, IqvMzwtwzrI @ 00:10:07).",
+      "note": "Khushnud Numonov (67saVKNzHxc @ 00:07:16, 67saVKNzHxc @ 00:10:24, IqvMzwtwzrI @ 00:05:26, IqvMzwtwzrI @ 00:10:07). [Rideshare Professor — sYJ0eQpgXks @ 00:05:27]",
       "total_range": "About $9,516 to $10,016",
       "buckets": [
         {
@@ -303,7 +303,7 @@
       "subtitle": "Four weeks of systems before the fleet grows",
       "caption": "Operators running 15 to 300+ cars agree scale only works once systems exist; King of Rentals warns that adding cars to a bad process just adds fuel to the fire.",
       "assumptions_note": "The four-week grouping is an editorial sequence of practitioner gates and pro-tips, not a timeline any single operator reported.",
-      "note": "King of Rentals (706e4cdleYQ @ 00:00:22, OBbGsDAi0xA @ 00:08:08), Etienne Elsaesser (3dvvSrh_cus @ 00:06:44, VUKM00PHEmI @ 00:25:20, 3dvvSrh_cus @ 00:09:28, VUKM00PHEmI @ 00:07:36), and Car Rental Coach (lOTgf5qQVJ8 @ 00:02:35).",
+      "note": "King of Rentals (706e4cdleYQ @ 00:00:22, OBbGsDAi0xA @ 00:08:08), Etienne Elsaesser (3dvvSrh_cus @ 00:06:44, VUKM00PHEmI @ 00:25:20, 3dvvSrh_cus @ 00:09:28, VUKM00PHEmI @ 00:07:36), and Car Rental Coach (lOTgf5qQVJ8 @ 00:02:35). [King of Rentals — 706e4cdleYQ @ 00:00:22]",
       "weeks": [
         {
           "week": "Week 1",

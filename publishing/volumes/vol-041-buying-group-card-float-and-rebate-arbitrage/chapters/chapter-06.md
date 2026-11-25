@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators across sixteen practitioner reviews converge on one read of Capital One's business stack: Spark Cash Plus and Venture X Business are no-preset-limit charge cards paying a flat 2% or 2x on everything, built for heavy, uncategorized spend that must be cleared every month. The street math is concrete: Ask Sebby pegs Spark Cash Plus break-even at $7,500 and the no-fee opportunity-cost line at $30,000, the $150 fee is refunded at $150,000 annual spend, and Ryan Maya reports over $50,000 in cash back. The highest-leverage move is the two-card setup that converts Spark cash back into Capital One miles for partner transfers, turning $1,320 into an $8,500 Singapore seat. The fight is over reporting: HowToCredit, Wholesome Financials and Just Money Ish say Spark products hit personal credit, Just Money Ish adds a triple-bureau pull, and that reporting wrecks stacking and Chase 5/24 math.
+Operators across sixteen practitioner reviews converge on one read of Capital One's business stack: Spark Cash Plus and Venture X Business are no-preset-limit charge cards paying a flat 2% or 2x on everything, built for heavy, uncategorized spend that must be cleared every month. The street math is concrete: Ask Sebby pegs Spark Cash Plus break-even at $7,500 and the no-fee opportunity-cost line at $30,000, the $150 fee is refunded at $150,000 annual spend, and Ryan Maya reports over $50,000 in cash back. The highest-leverage move is the two-card setup that converts Spark cash back into Capital One miles for partner transfers, turning $1,320 into an $8,500 Singapore seat. The fight is over reporting: HowToCredit, Wholesome Financials and Just Money Ish say Spark products hit personal credit, Just Money Ish adds a triple-bureau pull, and that reporting wrecks stacking and Chase 5/24 math. [Bytes Media — Z-sM6DX4rEM @ 00:01:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Spark Cash Plus Break-Even Spend | $7,500 per year to cover the $150 fee; about $30,000 per year to beat no-fee 1.5% cards | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ask Sebby Business ([x9-GMvg8lPA @ 00:02:10]) |
-| Annual Fee Refund Threshold | $150 annual fee refunded at $150,000+ annual spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bytes Media ([RUlyCRTmgxI @ 00:00:51]) |
-| Cash-Back-to-Miles Transfer Yield | $1,320 cash back converted to 132,000 miles for an ~$8,500 one-way seat (6.x back) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ask Sebby Business ([x9-GMvg8lPA @ 00:06:34]) |
-| Venture X Business Welcome Offer | 150,000 miles after $30,000 spend in the first 3 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daily Drop ([aO-QS7hMLE0 @ 00:01:01]) |
+| Spark Cash Plus Break-Even Spend | $7,500 per year to cover the $150 fee; about $30,000 per year to beat no-fee 1.5% cards | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ask Sebby Business — x9-GMvg8lPA @ 00:02:10] |
+| Annual Fee Refund Threshold | $150 annual fee refunded at $150,000+ annual spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bytes Media — RUlyCRTmgxI @ 00:00:51] |
+| Cash-Back-to-Miles Transfer Yield | $1,320 cash back converted to 132,000 miles for an ~$8,500 one-way seat (6.x back) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ask Sebby Business — x9-GMvg8lPA @ 00:06:34] |
+| Venture X Business Welcome Offer | 150,000 miles after $30,000 spend in the first 3 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daily Drop — aO-QS7hMLE0 @ 00:01:01] |
 
 ## Section 1: The Practitioner Consensus
 

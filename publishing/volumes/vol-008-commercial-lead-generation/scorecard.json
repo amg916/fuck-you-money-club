@@ -26,13 +26,13 @@
     "low": 86,
     "high": 92
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Billy Robinson — -_uHG2CwBjA @ 00:01:30].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 23/25. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod.",
-    "profit_margin_potential": "Profit Margin Potential: 21/25. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod.",
-    "team_efficiency": "Team Efficiency: 18/20. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod.",
-    "startup_accessibility": "Startup Accessibility: 14/15. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod.",
-    "automation_potential": "Automation Potential: 13/15. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod."
+    "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$750,000 USD/yr (gross $100,000–$750,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $5,000–$40,000 USD with 1–4 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 81%."
   },
   "economics": {
     "gross_revenue_range": "$100,000–$750,000 USD annually",

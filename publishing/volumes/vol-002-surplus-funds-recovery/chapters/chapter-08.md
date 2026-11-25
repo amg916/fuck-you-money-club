@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Eric Richardson, Alfred Taren, David Church, and Bob Diamond put credible information, patient listening, and a concrete next step ahead of a hard opening pitch. Richardson targets an initial call under five minutes; Taren opens with auction results and pauses; Church leads with identifying data. Their follow-up expectations differ: Richardson describes three to ten follow-ups after documents, while Diamond describes two or three conversations plus other communications. The sharper disagreements concern detailed versus curiosity-driven voicemail, immediate closing versus sending proof first, and how much pressure to apply after rejection. Live examples also separate agreement to receive paperwork from completed recovery: Church calls a $16,000 day verbal commissions with contracts still unsigned, and Spencer Vann describes a first-call result as a potential deal.
+Eric Richardson, Alfred Taren, David Church, and Bob Diamond put credible information, patient listening, and a concrete next step ahead of a hard opening pitch. Richardson targets an initial call under five minutes; Taren opens with auction results and pauses; Church leads with identifying data. Their follow-up expectations differ: Richardson describes three to ten follow-ups after documents, while Diamond describes two or three conversations plus other communications. The sharper disagreements concern detailed versus curiosity-driven voicemail, immediate closing versus sending proof first, and how much pressure to apply after rejection. Live examples also separate agreement to receive paperwork from completed recovery: Church calls a $16,000 day verbal commissions with contracts still unsigned, and Spencer Vann describes a first-call result as a potential deal. [Alfred Taren — CqlbwGPmv64 @ 00:02:01]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Richardson's first-call time target | Five minutes or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([JJObKyLY5YY @ 00:00:27]) |
-| Follow-ups after sending documents | 3 to 10 follow-ups | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([MbdEoM3KDC0 @ 00:04:31]) |
-| Church's callback and follow-up contribution | 80% of deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([xqpLsq3JVlU @ 00:15:33]) |
-| Church's verbal commission day | $16,000 in verbal commissions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([ieI6zKICpKo @ 00:00:31]) |
+| Richardson's first-call time target | Five minutes or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — JJObKyLY5YY @ 00:00:27] |
+| Follow-ups after sending documents | 3 to 10 follow-ups | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — MbdEoM3KDC0 @ 00:04:31] |
+| Church's callback and follow-up contribution | 80% of deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — xqpLsq3JVlU @ 00:15:33] |
+| Church's verbal commission day | $16,000 in verbal commissions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — ieI6zKICpKo @ 00:00:31] |
 
 ## The Practitioner Consensus
 

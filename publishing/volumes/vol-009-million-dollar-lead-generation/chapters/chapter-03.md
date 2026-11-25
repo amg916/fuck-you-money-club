@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Enterprise account plays pay only where deal size carries the cost. Practitioners set the floor anywhere from roughly $10K a year to deals of 50,000-100,000 or more. They agree that sales capacity, not marketing ambition, sizes the list: Snowflake's Casey Patterson targets 10 of a rep's 100 accounts. Gifting works warm and fails cold. Alyce's Nick Bennett and Rocket SaaS both refuse cold sends, and Outgage calls gifting without follow-up a waste of budget. The numbers behind the mechanics are concrete. Steve Armenti's agent-researched executive experiences turned 11 of 30 contacts into meetings and a $1.3M result. Outgage's Wrike box drew 41% clicks. Ronen Pessar's re-scored phone list lifted the conversation rate from 1.6% to 39.6%. The main disagreement is over paid digital: Ramp is stopping paid-social ABM awareness, while Hightouch still reports lift by rotating creative every 2-3 weeks.
+Enterprise account plays pay only where deal size carries the cost. Practitioners set the floor anywhere from roughly $10K a year to deals of 50,000-100,000 or more. They agree that sales capacity, not marketing ambition, sizes the list: Snowflake's Casey Patterson targets 10 of a rep's 100 accounts. Gifting works warm and fails cold. Alyce's Nick Bennett and Rocket SaaS both refuse cold sends, and Outgage calls gifting without follow-up a waste of budget. The numbers behind the mechanics are concrete. Steve Armenti's agent-researched executive experiences turned 11 of 30 contacts into meetings and a $1.3M result. Outgage's Wrike box drew 41% clicks. Ronen Pessar's re-scored phone list lifted the conversation rate from 1.6% to 39.6%. The main disagreement is over paid digital: Ramp is stopping paid-social ABM awareness, while Hightouch still reports lift by rotating creative every 2-3 weeks. [Ronen Pessar — dpDcjwreO8o @ 00:05:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| 1:1 Executive Experience Meeting Rate | 11 of 30 contacts became meetings; $1.3M result at roughly 10x ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steve Armenti ([Mv1ZTzPcy5A @ 00:07:56]) |
-| Locked-Box Gift CTA Click Rate | At least 41% clicked the button to learn more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AI Marketers Guild ([v0lXcZYhFXc @ 00:28:14]) |
-| Treated Dream-Account Stage Conversion Lift | 32% higher unengaged-to-Stage 1; about 38% higher Stage 1-to-Stage 2 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Exit Five ([q_PvrQsWu-E @ 00:09:37]) |
-| Scored Phone List Conversation Rate | 39.6% (21 conversations from 53 dials) versus 1.6% (1 per 60 dials) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ronen Pessar ([dpDcjwreO8o @ 00:08:10]) |
+| 1:1 Executive Experience Meeting Rate | 11 of 30 contacts became meetings; $1.3M result at roughly 10x ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Steve Armenti — Mv1ZTzPcy5A @ 00:07:56] |
+| Locked-Box Gift CTA Click Rate | At least 41% clicked the button to learn more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AI Marketers Guild — v0lXcZYhFXc @ 00:28:14] |
+| Treated Dream-Account Stage Conversion Lift | 32% higher unengaged-to-Stage 1; about 38% higher Stage 1-to-Stage 2 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Exit Five — q_PvrQsWu-E @ 00:09:37] |
+| Scored Phone List Conversation Rate | 39.6% (21 conversations from 53 dials) versus 1.6% (1 per 60 dials) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ronen Pessar — dpDcjwreO8o @ 00:08:10] |
 
 ## Section 1: The Practitioner Consensus
 

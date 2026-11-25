@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Off-market deal flow comes from owners who already lean toward selling, reached through stacked, low-pressure touches and tracked in a disciplined pipeline. Wolf of Main Street's Michael Lucvich and Paul Macaluso agree never to ask an owner outright whether they want to sell; Nick Abraham opens with a valuation offer instead, and Lucvich offers a guide or prospectus. Mechanics are specific: Abraham builds lists by headcount in Apollo, scrapes via Export List at about $50 per search, and sends from secondary inboxes in Smartlead; Lucvich runs a seven-touch email, call, social, and handwritten-letter sequence with sub-60-word plain-text emails. LoCasa reached about 5 of 28 owners in a couple of hours. Practitioners split on the low-commitment ask, on whether a letter should precede the call, and on who qualifies leads before the buyer gets involved.
+Off-market deal flow comes from owners who already lean toward selling, reached through stacked, low-pressure touches and tracked in a disciplined pipeline. Wolf of Main Street's Michael Lucvich and Paul Macaluso agree never to ask an owner outright whether they want to sell; Nick Abraham opens with a valuation offer instead, and Lucvich offers a guide or prospectus. Mechanics are specific: Abraham builds lists by headcount in Apollo, scrapes via Export List at about $50 per search, and sends from secondary inboxes in Smartlead; Lucvich runs a seven-touch email, call, social, and handwritten-letter sequence with sub-60-word plain-text emails. LoCasa reached about 5 of 28 owners in a couple of hours. Practitioners split on the low-commitment ask, on whether a letter should precede the call, and on who qualifies leads before the buyer gets involved. [Nick Abraham — Wdk1N79_WyM @ 00:05:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Meeting-ready leads from one acquisition cold-email campaign | 142 meeting-ready leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nick Abraham ([Wdk1N79_WyM @ 00:00:43]) |
-| Maximum cold email length | Under 60 words, plain text, no links or images | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Wolf of Main Street ([FZ98S2zrji0 @ 00:04:05]) |
-| Live cold-call session contact rate | About 28 properties called, about 5 reached (20%), roughly 3 maybes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LoCasa ([Fug5C3kFHsA @ 00:18:40]) |
-| Lead-list scrape cost | About $50 per Apollo search URL via Export List | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nick Abraham ([Wdk1N79_WyM @ 00:04:22]) |
+| Meeting-ready leads from one acquisition cold-email campaign | 142 meeting-ready leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nick Abraham — Wdk1N79_WyM @ 00:00:43] |
+| Maximum cold email length | Under 60 words, plain text, no links or images | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Wolf of Main Street — FZ98S2zrji0 @ 00:04:05] |
+| Live cold-call session contact rate | About 28 properties called, about 5 reached (20%), roughly 3 maybes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LoCasa — Fug5C3kFHsA @ 00:18:40] |
+| Lead-list scrape cost | About $50 per Apollo search URL via Export List | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nick Abraham — Wdk1N79_WyM @ 00:04:22] |
 
 ## The Practitioner Consensus: Find Owners Already Leaning In, Ask Small, Stack Touches
 

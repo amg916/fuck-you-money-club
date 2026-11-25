@@ -26,13 +26,13 @@
     "low": 82,
     "high": 88
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Matt Krause — bP4Dnpd58PE @ 00:06:30].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 24/25. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings.",
-    "profit_margin_potential": "Profit Margin Potential: 21/25. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings.",
-    "team_efficiency": "Team Efficiency: 17/20. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings.",
-    "startup_accessibility": "Startup Accessibility: 12/15. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings.",
-    "automation_potential": "Automation Potential: 11/15. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings."
+    "revenue_potential": "Revenue Potential: 24/25. Retained fee band $200,000–$1,000,000 USD/yr (gross $1,000,000–$5,000,000 USD/yr at 20% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 3–8% (15–40% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 17/20. Pod headcount 5 (3 FT + 2 contractors).",
+    "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $15,000–$80,000 USD with 2–6 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 76%."
   },
   "economics": {
     "gross_revenue_range": "$1,000,000–$5,000,000 USD annually",

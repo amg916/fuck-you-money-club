@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-First revenue starts with reachable buyers, direct conversations, and a product people return to. Andrew Zacker reports $133 MRR; Philip reaches $40K MRR after repairing conversion, retention, and Reddit-account capacity. Tibo scales acquisition only after stickiness, while Mike finances content through lifetime deals. Adam Robinson reaches $1M ARR in 17 months, 27 weeks, and 16 weeks across successive businesses using different distribution engines. Product Hunt operators emphasize clear positioning, prepared communities, and active launch-day engagement. Their playbooks diverge on free access, paid promotion, launch timing, and team structure. Spencer reports a $3.5M exit, while Startup Island evaluates an acquisition through recurring revenue and usage history. The recurring traps are churn, exhausting a channel, overbuilding, and confusing attention with paying customers.
+First revenue starts with reachable buyers, direct conversations, and a product people return to. Andrew Zacker reports $133 MRR; Philip reaches $40K MRR after repairing conversion, retention, and Reddit-account capacity. Tibo scales acquisition only after stickiness, while Mike finances content through lifetime deals. Adam Robinson reaches $1M ARR in 17 months, 27 weeks, and 16 weeks across successive businesses using different distribution engines. Product Hunt operators emphasize clear positioning, prepared communities, and active launch-day engagement. Their playbooks diverge on free access, paid promotion, launch timing, and team structure. Spencer reports a $3.5M exit, while Startup Island evaluates an acquisition through recurring revenue and usage history. The recurring traps are churn, exhausting a channel, overbuilding, and confusing attention with paying customers. [SaaS Club — 2zqbvgoQRsk @ 00:46:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Andrew's early recurring revenue | $133 MRR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Andrew Zacker ([-LhzMIH0ktI @ 00:00:00]) |
-| Philip's post-interview growth | $15K to $40K MRR in three weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Starter Story ([Ce_wXQ1BJjE @ 00:16:26]) |
-| Successive journeys to $1M ARR | 17 months; 27 weeks; 16 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SaaS Club ([2zqbvgoQRsk @ 00:46:07]) |
-| Non-technical founder exit | $140K MRR within three years; $3.5M exit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MicroConf ([C-e54fVQUlg @ 00:01:38]) |
+| Andrew's early recurring revenue | $133 MRR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Andrew Zacker — -LhzMIH0ktI @ 00:00:00] |
+| Philip's post-interview growth | $15K to $40K MRR in three weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — Ce_wXQ1BJjE @ 00:16:26] |
+| Successive journeys to $1M ARR | 17 months; 27 weeks; 16 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SaaS Club — 2zqbvgoQRsk @ 00:46:07] |
+| Non-technical founder exit | $140K MRR within three years; $3.5M exit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MicroConf — C-e54fVQUlg @ 00:01:38] |
 
 ## The Practitioner Consensus
 

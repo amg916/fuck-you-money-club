@@ -32,18 +32,18 @@
       ],
       "hypothesis": true,
       "paid_checkout_enabled": false,
-      "notes": "8.5x11 Executive Digital PDF + Reflowable EPUB 3.0 + Clickable Source Index (97.1% direct net margin)."
+      "notes": "8.5x11 Executive Digital PDF + Reflowable EPUB 3.0 + Clickable Source Index (v2026.11 model: $1.14 Stripe 2.9%+$0.30 fee -> $27.86 direct net, 96.1% estimated contribution)."
     },
     "print_paperback": {
       "label": "6×9 Print Paperback Edition (Concept B)",
-      "range_label": "$34 Approved ($2.99–$4.36 KDP COGS)",
+      "range_label": "$34 Approved ($29–$39 Band · $4.36–$4.96 KDP US B&W COGS)",
       "test_price_usd": 34,
       "includes": [
         "6×9 Print Paperback Edition",
         "14 Editorial Interior Templates",
         "8 Structured Vector Diagrams"
       ],
-      "notes": "Spec B (78pp Standard Color: $2.99 KDP COGS, +$17.41 KDP net, +$28.56 Direct net) & Spec D (280pp Expanded B&W: $4.36 KDP COGS, +$16.04 KDP net, +$27.11 Direct net).",
+      "notes": "v2026.11 model: Amazon KDP US B&W paperback schedule ($1.00 + $0.012/page, 280-330pp = $4.36-$4.96 KDP print cost, ~$15.55 estimated KDP royalty at ~321pp); Direct short-run POD + pack estimate ~$6.81 + $1.19 Stripe = ~$26.00 estimated direct net.",
       "hypothesis": true,
       "paid_checkout_enabled": false
     },
@@ -58,33 +58,61 @@
       ],
       "hypothesis": true,
       "paid_checkout_enabled": false,
-      "notes": "6x9 Print Paperback + 8.5x11 Digital PDF + EPUB 3.0 + 6-Worksheet Operator Companion Workbook."
+      "notes": "6x9 Print Paperback + 8.5x11 Digital PDF + EPUB 3.0 + 6-Worksheet Operator Companion Workbook (v2026.11 model: $2.59 Stripe + ~$8.10 short-run paperback+workbook POD estimate -> ~$68.31 estimated direct net, 86.5% estimated contribution)."
     },
     "founder_collection": {
-      "label": "Multi-Volume Playbook Collection",
-      "range_label": "$199–$399",
+      "label": "5-Volume Flagship Playbook Collection",
+      "range_label": "$249 ($199–$399 Band · $49.80/vol)",
       "test_price_usd": 249,
+      "billing_period": "one_time",
+      "interval_count": 1,
+      "provider_plan_key": "fymc_founder_5vol",
+      "included_volume_ids": [
+        "vol-001-heir-hunting",
+        "vol-002-surplus-funds-recovery",
+        "vol-003-digital-product-empire",
+        "vol-004-ai-powered-micro-saas",
+        "vol-005-high-ticket-affiliate-marketing"
+      ],
       "includes": [
-        "5-Volume Flagship Boxed/Digital Set",
+        "5-Volume Flagship Boxed/Digital Set (Vols. 001–005)",
         "49-Business Money-to-Manpower Atlas",
-        "All Companion Workbooks"
+        "All 5 Flagship Companion Workbooks"
       ],
       "hypothesis": true,
       "paid_checkout_enabled": false
     },
     "club_membership": {
-      "label": "The Fuck You Money Club Charter Membership",
-      "range_label": "$290/yr ($39/mo Charter Tier)",
+      "label": "The Fuck You Money Club Annual Charter Membership",
+      "range_label": "$290/yr Annual ($24.17/mo eq. · save 38% vs monthly)",
       "test_price_usd": 290,
-      "billing_period": "monthly",
+      "billing_period": "year",
+      "interval_count": 1,
+      "provider_plan_key": "fymc_charter_annual",
       "includes": [
         "New Playbook Releases",
         "Live Money-to-Manpower Deal Scorecards",
-        "Research Briefings & Operator Templates"
+        "Practitioner Source Briefings & Operator Workbooks"
       ],
       "hypothesis": true,
       "paid_checkout_enabled": false,
-      "notes": "All Big Money Playbook releases, live 49-business Money-to-Manpower deal scorecards, and operator templates."
+      "notes": "Annual Charter billing ($290/yr = $24.17/mo effective, saving $178/yr or 38.03% vs $39/mo monthly billing)."
+    },
+    "club_membership_monthly": {
+      "label": "The Fuck You Money Club Monthly Membership",
+      "range_label": "$39/mo Monthly ($468/yr annualized)",
+      "test_price_usd": 39,
+      "billing_period": "month",
+      "interval_count": 1,
+      "provider_plan_key": "fymc_charter_monthly",
+      "includes": [
+        "New Playbook Releases",
+        "Live Money-to-Manpower Deal Scorecards",
+        "Practitioner Source Briefings & Operator Workbooks"
+      ],
+      "hypothesis": true,
+      "paid_checkout_enabled": false,
+      "notes": "Flexible month-to-month access ($39/mo = $468/yr annualized; upgrade anytime to $290/yr Annual Charter)."
     }
   },
   "workflow_stages": [
@@ -172,7 +200,7 @@
       "summary": "Aggressive, high-velocity acquisition mechanics—parasitic SEO, high-velocity affiliate funnels, trigger-based DM outbound systems, SERP Navboost CTR engineering, viral distribution loops, and paid-to-organic media arbitrage—paired with forensic teardowns of naive blackhat traps and explicit platform-policy fallbacks."
     }
   },
-  "editorial_notes": "OWNER APPROVED: (1) Concept B — Bold Editorial (#09090B / #FFD400 / #FFFFFF) locked as Owner-Approved Series Master; (2) Volume 001 — Heir Hunting (87/100) and Volume 002 — Surplus Funds Recovery (86/100) completed through Quality Assurance with 5-layer FYMC content architecture; (3) Public deploy and paid checkout remain disabled pending final Publication Approval.",
-  "generated_at": "2026-11-25T01:04:41Z",
-  "updated_at": "2026-11-25T01:04:41Z"
+  "editorial_notes": "OWNER APPROVED: (1) Concept B — Bold Editorial (#09090B / #FFD400 / #FFFFFF) locked as Owner-Approved Series Master; (2) All 49 Golden Standard Playbook Volumes (001–049) completed through Quality Assurance strictly from attributed English YouTube practitioner transcripts; (3) Public deploy and paid checkout remain disabled pending final Publication Approval.",
+  "generated_at": "2026-11-25T14:39:47Z",
+  "updated_at": "2026-11-25T14:39:47Z"
 }

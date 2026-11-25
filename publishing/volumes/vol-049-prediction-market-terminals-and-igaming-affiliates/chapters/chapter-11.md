@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that SEO still delivers the highest-value players, but the content-only game is over. The winners now own a product, a tool, or an audience. John Wright says to go product-first all the way. Big Pond Digital calls SEO the channel where player value peaks. Revpanda guests push app, email and Telegram capture over vanity traffic. The street numbers are concrete: rev share of 25–50%, German CPAs of €800–900 with click-to-FTD guarantees, link quotes reaching 7 grand apiece, and roughly 7% of links lost every year. The fault line is black hat. Big Pond and SEO Jesus document expired domains, canonical tricks and parasite plays that rank right now. Christian Strutt reports black hat getting zeroed on core updates, and EVERNET warns that tricks which borrow authority tend to get caught.
+Practitioners agree that SEO still delivers the highest-value players, but the content-only game is over. The winners now own a product, a tool, or an audience. John Wright says to go product-first all the way. Big Pond Digital calls SEO the channel where player value peaks. Revpanda guests push app, email and Telegram capture over vanity traffic. The street numbers are concrete: rev share of 25–50%, German CPAs of €800–900 with click-to-FTD guarantees, link quotes reaching 7 grand apiece, and roughly 7% of links lost every year. The fault line is black hat. Big Pond and SEO Jesus document expired domains, canonical tricks and parasite plays that rank right now. Christian Strutt reports black hat getting zeroed on core updates, and EVERNET warns that tricks which borrow authority tend to get caught. [Revpanda Group — OlzqNLFabLI @ 00:14:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Lifetime Value Per Referred Casino Player | $500–$2,000 per player on 25–50% revenue share | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Powerhouse Affiliate ([pihR_hy7xRU @ 00:00:15]) |
-| Effective German Cost Per FTD | €1,600 effective, from an €800–900 headline CPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Big Pond Digital ([jWqa6ck6G3Y @ 00:21:00]) |
-| Annual Backlink Loss Rate | About 7% of links lost per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Big Pond Digital ([0_KHkuMmtVQ @ 00:44:49]) |
-| Owned-Traffic Conversion Target | 20%+ conversion versus well under 1% for vanity traffic | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Revpanda Group ([OlzqNLFabLI @ 00:14:21]) |
+| Lifetime Value Per Referred Casino Player | $500–$2,000 per player on 25–50% revenue share | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Powerhouse Affiliate — pihR_hy7xRU @ 00:00:15] |
+| Effective German Cost Per FTD | €1,600 effective, from an €800–900 headline CPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Big Pond Digital — jWqa6ck6G3Y @ 00:21:00] |
+| Annual Backlink Loss Rate | About 7% of links lost per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Big Pond Digital — 0_KHkuMmtVQ @ 00:44:49] |
+| Owned-Traffic Conversion Target | 20%+ conversion versus well under 1% for vanity traffic | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Revpanda Group — OlzqNLFabLI @ 00:14:21] |
 
 ## The Practitioner Consensus
 

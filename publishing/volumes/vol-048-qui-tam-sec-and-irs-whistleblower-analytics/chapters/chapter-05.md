@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Whistleblower counsel, defense lawyers, investigators, and fraud educators converge on one playbook: systemic billing fraud by providers, not a neighbor misusing benefits, is what pays under the False Claims Act, and the deciding element is knowing conduct, including reckless disregard and deliberate ignorance. Insiders win cases because the government already holds the claims data but lacks state of mind, and emails are the top proof. Street numbers: relators take 15 to 30 percent; intervened cases average about $13 million versus $3 million declined; damages run up to treble plus per-claim penalties. Schemes run as assembly lines: call centers selling signed prescriptions, signers paid $12 to $15 per file, labs billing $463 million. Practitioners split on whether to report internally, on per-claim penalty ranges, and on how much the government finds fraud through data analytics without any relator.
+Whistleblower counsel, defense lawyers, investigators, and fraud educators converge on one playbook: systemic billing fraud by providers, not a neighbor misusing benefits, is what pays under the False Claims Act, and the deciding element is knowing conduct, including reckless disregard and deliberate ignorance. Insiders win cases because the government already holds the claims data but lacks state of mind, and emails are the top proof. Street numbers: relators take 15 to 30 percent; intervened cases average about $13 million versus $3 million declined; damages run up to treble plus per-claim penalties. Schemes run as assembly lines: call centers selling signed prescriptions, signers paid $12 to $15 per file, labs billing $463 million. Practitioners split on whether to report internally, on per-claim penalty ranges, and on how much the government finds fraud through data analytics without any relator. [Brown, LLC - A Premier Whistleblower Law Firm — faQOCnnY-QI @ 00:07:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Relator Award Range | 15% to 30% of funds recovered by the government | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brown, LLC - A Premier Whistleblower Law Firm ([faQOCnnY-QI @ 00:07:25]) |
-| Average Settlement: Intervened vs. Declined | About $13 million intervened vs. about $3 million non-intervened | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brown, LLC - A Premier Whistleblower Law Firm ([faQOCnnY-QI @ 00:07:11]) |
-| Annual DME Fraud Waste | At least $700 million of $6.7 billion in yearly DME spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Senior Medicare Patrol National Resource Center ([ZkOLz_FNG3c @ 00:00:48]) |
-| Per-Claim Civil Penalty | Between $11,000 and $23,000 per false claim, adjusted from time to time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Baker Donelson ([-Vss5I_7dHM @ 00:30:25]) |
+| Relator Award Range | 15% to 30% of funds recovered by the government | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brown, LLC - A Premier Whistleblower Law Firm — faQOCnnY-QI @ 00:07:25] |
+| Average Settlement: Intervened vs. Declined | About $13 million intervened vs. about $3 million non-intervened | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brown, LLC - A Premier Whistleblower Law Firm — faQOCnnY-QI @ 00:07:11] |
+| Annual DME Fraud Waste | At least $700 million of $6.7 billion in yearly DME spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Senior Medicare Patrol National Resource Center — ZkOLz_FNG3c @ 00:00:48] |
+| Per-Claim Civil Penalty | Between $11,000 and $23,000 per false claim, adjusted from time to time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Baker Donelson — -Vss5I_7dHM @ 00:30:25] |
 
 ## Section 1: The Practitioner Consensus
 

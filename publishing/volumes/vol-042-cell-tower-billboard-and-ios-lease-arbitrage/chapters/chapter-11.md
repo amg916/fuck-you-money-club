@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators building IOS and truck parking yards agree on a land-first, low-coverage thesis: zoning that allows outdoor storage by right, sites under roughly 20-30% building coverage, infill highway access, and a city that will actually sign off. Ron Rohde pushed DFW stall rents from $100 to $215-225 on a 5.5-acre yard, and models one acre at about 40 spaces at $175 per month. Build costs run $16 per linear foot for chain link, about $30K for a cantilever gate, and $1,000 per light pole, with self-management via Easy Storage, PDK text-to-gate, or Rig Hut app access tied to payment. Practitioners split on pavement versus gravel, single versus multi-tenant, padlocks versus automation, and daily versus monthly parkers, while Truck Parking Club runs a 70/30 marketplace split for hosts monetizing spare spaces.
+Operators building IOS and truck parking yards agree on a land-first, low-coverage thesis: zoning that allows outdoor storage by right, sites under roughly 20-30% building coverage, infill highway access, and a city that will actually sign off. Ron Rohde pushed DFW stall rents from $100 to $215-225 on a 5.5-acre yard, and models one acre at about 40 spaces at $175 per month. Build costs run $16 per linear foot for chain link, about $30K for a cantilever gate, and $1,000 per light pole, with self-management via Easy Storage, PDK text-to-gate, or Rig Hut app access tied to payment. Practitioners split on pavement versus gravel, single versus multi-tenant, padlocks versus automation, and daily versus monthly parkers, while Truck Parking Club runs a 70/30 marketplace split for hosts monetizing spare spaces. [Ronald Rohde Law — gcg4K6xqYaU @ 00:05:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Truck Stall Rent Lift | $100 to $215-225 per stall per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ronald Rohde Law ([gcg4K6xqYaU @ 00:04:24]) |
-| One-Acre Truck Parking Gross and NOI | About 40 spaces x $175/mo = $7,000/mo gross; about $57K NOI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tyler Cauble ([q7HQGiIiT_8 @ 00:19:30]) |
-| Marketplace Host Revenue Split | 70/30 owner/platform starting rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REtipster ([Ombo8TjihMk @ 00:12:41]) |
-| Automatic Cantilever Gate Cost | About $30K installed for a 30 ft cantilever; operator about $5K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ronald Rohde Law ([rPXHwXgqWs8 @ 00:06:59]) |
+| Truck Stall Rent Lift | $100 to $215-225 per stall per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ronald Rohde Law — gcg4K6xqYaU @ 00:04:24] |
+| One-Acre Truck Parking Gross and NOI | About 40 spaces x $175/mo = $7,000/mo gross; about $57K NOI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tyler Cauble — q7HQGiIiT_8 @ 00:19:30] |
+| Marketplace Host Revenue Split | 70/30 owner/platform starting rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — Ombo8TjihMk @ 00:12:41] |
+| Automatic Cantilever Gate Cost | About $30K installed for a 30 ft cantilever; operator about $5K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ronald Rohde Law — rPXHwXgqWs8 @ 00:06:59] |
 
 ## 1. The Practitioner Consensus
 

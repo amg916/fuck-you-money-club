@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-State property, foreclosure surplus, and bankruptcy distributions share a recovery business, not a single claim process. Eric Richardson, Unclaimed Funds Finder, and Darius distinguish forgotten accounts, sale proceeds, and undelivered bankruptcy payments. Scott White starts with availability and entitlement; Richardson uses court records to explain the money before contracting. David Wilkerson demonstrates California's investigator agreement and reports a 10% fee limit. Pierce Law Group describes different North Carolina timing and fee restrictions. Bankruptcy operators use the federal locator, PACER, skip tracing, and deposit records. Richardson's guest reports a claim slightly above $34,000 at a 20% fee, paid after three or four months. Operators disagree over disclosure, preferred niches, and payment control; court backlogs and reluctant claimants complicate the faster-payout pitch.
+State property, foreclosure surplus, and bankruptcy distributions share a recovery business, not a single claim process. Eric Richardson, Unclaimed Funds Finder, and Darius distinguish forgotten accounts, sale proceeds, and undelivered bankruptcy payments. Scott White starts with availability and entitlement; Richardson uses court records to explain the money before contracting. David Wilkerson demonstrates California's investigator agreement and reports a 10% fee limit. Pierce Law Group describes different North Carolina timing and fee restrictions. Bankruptcy operators use the federal locator, PACER, skip tracing, and deposit records. Richardson's guest reports a claim slightly above $34,000 at a 20% fee, paid after three or four months. Operators disagree over disclosure, preferred niches, and payment control; court backlogs and reluctant claimants complicate the faster-payout pitch. [Pierce Law Group — Uxc6KOSzdLc @ 00:00:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| California investigator percentage | 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Funds 101 ([QbqHu-FTlPY @ 00:05:12]) |
-| North Carolina agreement timing | First 24 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pierce Law Group ([Uxc6KOSzdLc @ 00:00:29]) |
-| Paid bankruptcy case fee | 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([waps0YmW8BI @ 00:07:14]) |
-| Paid bankruptcy case elapsed time | Three or four months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([waps0YmW8BI @ 00:08:13]) |
+| California investigator percentage | 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Funds 101 — QbqHu-FTlPY @ 00:05:12] |
+| North Carolina agreement timing | First 24 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pierce Law Group — Uxc6KOSzdLc @ 00:00:29] |
+| Paid bankruptcy case fee | 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — waps0YmW8BI @ 00:07:14] |
+| Paid bankruptcy case elapsed time | Three or four months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — waps0YmW8BI @ 00:08:13] |
 
 ## The Practitioner Consensus
 

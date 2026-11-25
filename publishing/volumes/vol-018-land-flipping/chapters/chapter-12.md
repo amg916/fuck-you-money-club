@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators across RV hospitality and energy leasing converge on one thesis: land earns most when it is repositioned into a use that zoning and capital keep scarce. Heather Blankenship and Dr. Jeff Anzalone hunt mom-and-pop RV parks, stack propane, golf carts, cabins and dynamic pricing, and Anzalone buys at 9-11+ caps to sell at a lower cap. The Owner's Math shows RV storage swinging from roughly 12% cash-on-cash to about 1% purely on site layout. On the energy side, LandGate's Dan prices solar leases at $300-$2,000 per acre per year with a 2% escalator and storage sites bought outright at $30,000 per acre. The fights: American Fault Lines frames corporate RV repricing as a squeeze on fixed-income residents, and the Financial Times hears that Texas batteries 'eat their own lunch.'
+Operators across RV hospitality and energy leasing converge on one thesis: land earns most when it is repositioned into a use that zoning and capital keep scarce. Heather Blankenship and Dr. Jeff Anzalone hunt mom-and-pop RV parks, stack propane, golf carts, cabins and dynamic pricing, and Anzalone buys at 9-11+ caps to sell at a lower cap. The Owner's Math shows RV storage swinging from roughly 12% cash-on-cash to about 1% purely on site layout. On the energy side, LandGate's Dan prices solar leases at $300-$2,000 per acre per year with a 2% escalator and storage sites bought outright at $30,000 per acre. The fights: American Fault Lines frames corporate RV repricing as a squeeze on fixed-income residents, and the Financial Times hears that Texas batteries 'eat their own lunch.' [Heather Blankenship — FY9TF9ZkLwk @ 00:17:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| RV Park Entry Cap Rate | 9-11+ cap rate versus 3-4 cap on apartments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Debt Free Doctor - Dr. Jeff Anzalone ([tZwHEMuaXiQ @ 00:03:05]) |
-| Solar Lease Rent Per Acre | $300-$2,000 per acre per year with a 2% escalator | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LandApp by LandGate ([Uaymin1wo40 @ 00:03:33]) |
-| Battery Storage Site Purchase Price | $30,000 per acre ($450,000 total) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LandApp by LandGate ([Uaymin1wo40 @ 00:09:18]) |
-| RV Storage Cash-on-Cash Swing | About 12% at 240 spaces versus roughly 1% at 160 spaces | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Owner's Math ([xjNh4eemKCs @ 00:18:13]) |
+| RV Park Entry Cap Rate | 9-11+ cap rate versus 3-4 cap on apartments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Debt Free Doctor - Dr. Jeff Anzalone — tZwHEMuaXiQ @ 00:03:05] |
+| Solar Lease Rent Per Acre | $300-$2,000 per acre per year with a 2% escalator | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LandApp by LandGate — Uaymin1wo40 @ 00:03:33] |
+| Battery Storage Site Purchase Price | $30,000 per acre ($450,000 total) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LandApp by LandGate — Uaymin1wo40 @ 00:09:18] |
+| RV Storage Cash-on-Cash Swing | About 12% at 240 spaces versus roughly 1% at 160 spaces | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Owner's Math — xjNh4eemKCs @ 00:18:13] |
 
 ## The Practitioner Consensus
 

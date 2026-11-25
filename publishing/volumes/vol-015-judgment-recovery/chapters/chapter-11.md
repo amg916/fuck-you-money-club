@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Consumer attorneys and collection-side insiders agree the FDCPA hits third-party collectors and debt buyers on consumer debt, and that Regulation F turned contact limits into countable violations: seven call attempts per seven days per account, no calls outside 8:00 a.m. to 9:00 p.m., opt-outs on every text, and a validation notice within five days. Fee-shifting is the engine. Statutory damages run up to $1,000, and Aaron Swift's bronze file turned two technical violations into a roughly $4,000 debt wipe, a deleted tradeline, and about $4,500 in fees. Street mechanics center on Reg F restriction letters, certified mail, itemization audits, and contract-fee checks. Practitioners split on whether seven-in-seven is a hard cap or a presumption, whether payment restarts the limitations clock in almost every state or only some, and how much validation letters actually demand.
+Consumer attorneys and collection-side insiders agree the FDCPA hits third-party collectors and debt buyers on consumer debt, and that Regulation F turned contact limits into countable violations: seven call attempts per seven days per account, no calls outside 8:00 a.m. to 9:00 p.m., opt-outs on every text, and a validation notice within five days. Fee-shifting is the engine. Statutory damages run up to $1,000, and Aaron Swift's bronze file turned two technical violations into a roughly $4,000 debt wipe, a deleted tradeline, and about $4,500 in fees. Street mechanics center on Reg F restriction letters, certified mail, itemization audits, and contract-fee checks. Practitioners split on whether seven-in-seven is a hard cap or a presumption, whether payment restarts the limitations clock in almost every state or only some, and how much validation letters actually demand. [Night Ferry — 7HVra7o-cZg @ 00:04:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Reg F call-attempt ceiling per account | 7 call attempts per 7 days per account; 5 accounts means up to 35 calls | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SeniorLiving.Org ([9RtU4rpS3pw @ 00:05:51]) |
-| FDCPA damages exposure | Actual damages plus up to $1,000 additional; class actions capped at the lesser of $500,000 or 1% of net worth, plus costs and fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LawShelf ([i6PAssklgJg @ 00:05:05]) |
-| Bronze-tier case payout | About $4,000 debt forgiven, tradeline deleted, $1,000 statutory damages, about $4,500 attorney fees, about $450 to affiliate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Consumer Law 101 by Attorney Aaron Swift ([owpVxkqEbEk @ 00:05:22]) |
-| Collection law firm filing volume | About 50 lawsuits a week, roughly 10 a day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | KillDebt & ParkerGPT: The New Way To Law ([RwXTJhX-rxo @ 00:21:52]) |
+| Reg F call-attempt ceiling per account | 7 call attempts per 7 days per account; 5 accounts means up to 35 calls | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SeniorLiving.Org — 9RtU4rpS3pw @ 00:05:51] |
+| FDCPA damages exposure | Actual damages plus up to $1,000 additional; class actions capped at the lesser of $500,000 or 1% of net worth, plus costs and fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LawShelf — i6PAssklgJg @ 00:05:05] |
+| Bronze-tier case payout | About $4,000 debt forgiven, tradeline deleted, $1,000 statutory damages, about $4,500 attorney fees, about $450 to affiliate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Consumer Law 101 by Attorney Aaron Swift — owpVxkqEbEk @ 00:05:22] |
+| Collection law firm filing volume | About 50 lawsuits a week, roughly 10 a day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [KillDebt & ParkerGPT: The New Way To Law — RwXTJhX-rxo @ 00:21:52] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ On the other side of the table, the economics run on volume, and volume breaks. 
 
 ## Action Checklist
 
-- [ ] Screenshot and preserve every collector text, reply stop to the opt-out, and treat any contact after that as actionable (SeniorLiving.Org, 9RtU4rpS3pw @ 00:08:21).
-- [ ] Send the written dispute by certified mail with return receipt inside the 30-day window (WealthCurve, cKYmFnf_o2Q @ 00:05:45).
-- [ ] Tell the collector you cannot receive personal calls at work; any call after that is a violation (Solo – Resolve Your Debt, n3SZjPQDSHc @ 00:20:44).
-- [ ] On medical debt, request your records including billing under HIPAA plus an insurance accounting to catch double billing and code changes (Solo – Resolve Your Debt, n3SZjPQDSHc @ 00:41:14).
-- [ ] Audit every charge against the four corners of the contract; an unauthorized 25% collection fee violates section 1692f (KillDebt & ParkerGPT: The New Way To Law, YYdsx06msa0 @ 00:03:38).
-- [ ] File FDCPA suits in state court to blunt Spokeo standing fights, and amend the complaint as of right rather than litigating baseless motions to dismiss (Alabama Consumer Protection Lawyers, Ce0D7z4zJFo @ 00:00:30).
+- [ ] Screenshot and preserve every collector text, reply stop to the opt-out, and treat any contact after that as actionable (SeniorLiving.Org, 9RtU4rpS3pw @ 00:08:21). [SeniorLiving.Org — 9RtU4rpS3pw @ 00:05:51]
+- [ ] Send the written dispute by certified mail with return receipt inside the 30-day window (WealthCurve, cKYmFnf_o2Q @ 00:05:45). [Night Ferry — 7HVra7o-cZg @ 00:04:04]
+- [ ] Tell the collector you cannot receive personal calls at work; any call after that is a violation (Solo – Resolve Your Debt, n3SZjPQDSHc @ 00:20:44). [WealthCurve — cKYmFnf_o2Q @ 00:03:01]
+- [ ] On medical debt, request your records including billing under HIPAA plus an insurance accounting to catch double billing and code changes (Solo – Resolve Your Debt, n3SZjPQDSHc @ 00:41:14). [Alabama Consumer Protection Lawyers — z04uhB8lcJU @ 00:04:45]
+- [ ] Audit every charge against the four corners of the contract; an unauthorized 25% collection fee violates section 1692f (KillDebt & ParkerGPT: The New Way To Law, YYdsx06msa0 @ 00:03:38). [Alabama Consumer Protection Lawyers — Ce0D7z4zJFo @ 00:01:26]
+- [ ] File FDCPA suits in state court to blunt Spokeo standing fights, and amend the complaint as of right rather than litigating baseless motions to dismiss (Alabama Consumer Protection Lawyers, Ce0D7z4zJFo @ 00:00:30). [Alabama Consumer Protection Lawyers — Ce0D7z4zJFo @ 00:01:26]
 
 ## Statutory & Primary Authorities
 

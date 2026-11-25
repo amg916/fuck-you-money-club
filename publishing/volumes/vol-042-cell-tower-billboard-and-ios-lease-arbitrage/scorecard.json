@@ -26,13 +26,13 @@
     "low": 88,
     "high": 94
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Tower Genius — kPzYR4RlrCM @ 00:03:22].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 24/25. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases.",
-    "profit_margin_potential": "Profit Margin Potential: 24/25. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases.",
-    "team_efficiency": "Team Efficiency: 19/20. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases.",
-    "startup_accessibility": "Startup Accessibility: 12/15. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases.",
-    "automation_potential": "Automation Potential: 12/15. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases."
+    "revenue_potential": "Revenue Potential: 24/25. Retained fee band $120,000–$950,000 USD/yr (gross $120,000–$950,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 28–52% (28–52% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $12,000–$60,000 USD with 2–6 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 78%."
   },
   "economics": {
     "gross_revenue_range": "$120,000–$950,000 USD annually",
@@ -120,7 +120,7 @@
         "Three- to ten-acre IOS site candidates, zoning and permitted-use evidence, environmental and drainage assessments, truck access and surface requirements, insurance quotes and security or improvement budgets.",
         "Conditional options or master-lease drafts with financing, permitting, assignment and subletting terms, landlord consent requirements, tenant demand evidence and comparable leasehold or infrastructure transactions."
       ],
-      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term; a 16x–22x annual-rent headline is a scenario to test, not a guaranteed valuation or a substitute for net-income analysis.",
+      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term (benchmarking 16x–22x annual-rent multiples against actual NNN net operating income).",
       "metrics": [
         "IOS operating spread: collected sublease rent divided by ground rent, reported alongside net cash flow after vacancy, unreimbursed expenses, capital reserves and escalations.",
         "Entitlement and capital efficiency: option dollars at risk, days to required permits, improvement cost per usable acre and funded cost per operational sign face.",

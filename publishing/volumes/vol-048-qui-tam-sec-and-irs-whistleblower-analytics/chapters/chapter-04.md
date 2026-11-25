@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Foley & Lardner, Seyfarth Shaw, Epstein Becker Green, Reed Smith and Analysis Group converge on one picture: DOJ is centralizing FCA enforcement, healthcare dominates the money, and data miners now drive a large slice of the docket. FY2025 recoveries topped $6.8B, with $5.7B from healthcare, roughly 1,300 qui tams filed, and data miners behind more than 45% of qui tams since FY2024. The street mechanics are concrete: the FOCUS initiative demands correlations tethered to falsity and scienter, Rule 9(b) is the first motion-to-dismiss weapon against algorithmic complaints, CID signatures reveal case value, and a civil self-disclosure pilot prices repayment at 1.25-1.6x. Disagreement centers on filing counts, cyber recovery totals, relator share ranges, and whether DOJ will actually use its dismissal power against weak declined cases.
+Practitioners from Foley & Lardner, Seyfarth Shaw, Epstein Becker Green, Reed Smith and Analysis Group converge on one picture: DOJ is centralizing FCA enforcement, healthcare dominates the money, and data miners now drive a large slice of the docket. FY2025 recoveries topped $6.8B, with $5.7B from healthcare, roughly 1,300 qui tams filed, and data miners behind more than 45% of qui tams since FY2024. The street mechanics are concrete: the FOCUS initiative demands correlations tethered to falsity and scienter, Rule 9(b) is the first motion-to-dismiss weapon against algorithmic complaints, CID signatures reveal case value, and a civil self-disclosure pilot prices repayment at 1.25-1.6x. Disagreement centers on filing counts, cyber recovery totals, relator share ranges, and whether DOJ will actually use its dismissal power against weak declined cases. [HB Litigation News — mNX2NY20ks0 @ 00:16:16]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| FY2025 Total FCA Recoveries | More than $6.8B, with $5.7B+ from healthcare | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Foley & Lardner LLP ([J1-aE0W1Eu8 @ 00:02:11]) |
-| Data-Miner Share of Qui Tam Filings | More than 45% of qui tams since FY2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Epstein Becker Green ([rxUll524o5w @ 00:16:24]) |
-| 2025 Qui Tam Filings vs Prior Record | 1,297 filings against a prior record of 979 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Health Law Association ([U_YfcwE9PJk @ 00:28:50]) |
-| Civil Self-Disclosure Pilot Repayment Multiplier | 1.25-1.6x, deadline April 22, 2027 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Seyfarth Shaw LLP ([QLVKZRh_ArE @ 00:30:43]) |
+| FY2025 Total FCA Recoveries | More than $6.8B, with $5.7B+ from healthcare | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Foley & Lardner LLP — J1-aE0W1Eu8 @ 00:02:11] |
+| Data-Miner Share of Qui Tam Filings | More than 45% of qui tams since FY2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Epstein Becker Green — rxUll524o5w @ 00:16:24] |
+| 2025 Qui Tam Filings vs Prior Record | 1,297 filings against a prior record of 979 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [American Health Law Association — U_YfcwE9PJk @ 00:28:50] |
+| Civil Self-Disclosure Pilot Repayment Multiplier | 1.25-1.6x, deadline April 22, 2027 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Seyfarth Shaw LLP — QLVKZRh_ArE @ 00:30:43] |
 
 ## 1. The Practitioner Consensus: Central Command, Healthcare Money and the Rise of Data Miners
 

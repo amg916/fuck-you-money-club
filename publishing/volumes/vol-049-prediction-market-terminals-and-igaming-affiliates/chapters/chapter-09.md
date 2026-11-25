@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across licensing, payments, platforms and tipster commerce converge on one rule: the license holder owns every partner's behavior. Bulgaria now licenses performance affiliates at roughly €6,000 a year plus 10% withholding, and Brazil makes operators liable for partner ads. KYC is the universal core, from passport-and-criminal-record license files to Pennsylvania's selfie face-match, after which chargebacks fell 50%. Street mechanics are concrete: white labels launch in 2-6 weeks for a 10-15% NGR share, card processing runs on MCC 7995 or 7801 with no 3-D Secure liability shift, and a €30 CPA on a €5 deposit can bleed €30,000 to fake accounts. Cappers chase $10K a month through $14.99 weekly and $39.99 monthly plans. Metablock's own pricing conflicts: zero GGR share versus a 10-15% NGR cut.
+Practitioners across licensing, payments, platforms and tipster commerce converge on one rule: the license holder owns every partner's behavior. Bulgaria now licenses performance affiliates at roughly €6,000 a year plus 10% withholding, and Brazil makes operators liable for partner ads. KYC is the universal core, from passport-and-criminal-record license files to Pennsylvania's selfie face-match, after which chargebacks fell 50%. Street mechanics are concrete: white labels launch in 2-6 weeks for a 10-15% NGR share, card processing runs on MCC 7995 or 7801 with no 3-D Secure liability shift, and a €30 CPA on a €5 deposit can bleed €30,000 to fake accounts. Cappers chase $10K a month through $14.99 weekly and $39.99 monthly plans. Metablock's own pricing conflicts: zero GGR share versus a 10-15% NGR cut. [Metablock iGaming — 3O-jguNKEvw @ 00:20:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Bulgarian affiliate license cost | About €6,000 per year plus 10% of commission withheld by the operator for the state | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 3SNET ([XUPjmWHBPq4 @ 00:01:32]) |
-| Pennsylvania chargeback reduction | Chargebacks down 50% over the last 10 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PA Gaming Control Board ([gpGZLcIMERI @ 00:18:34]) |
-| White-label sportsbook launch window | 2-6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Metablock iGaming ([3O-jguNKEvw @ 00:06:26]) |
-| CPA fraud exposure | €30,000 lost on 1,000 fake accounts at a €30 CPA triggered by a €5 deposit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | License Gentlemen ([CmKMSqyx4r0 @ 00:03:54]) |
+| Bulgarian affiliate license cost | About €6,000 per year plus 10% of commission withheld by the operator for the state | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [3SNET — XUPjmWHBPq4 @ 00:01:32] |
+| Pennsylvania chargeback reduction | Chargebacks down 50% over the last 10 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PA Gaming Control Board — gpGZLcIMERI @ 00:18:34] |
+| White-label sportsbook launch window | 2-6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Metablock iGaming — 3O-jguNKEvw @ 00:06:26] |
+| CPA fraud exposure | €30,000 lost on 1,000 fake accounts at a €30 CPA triggered by a €5 deposit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [License Gentlemen — CmKMSqyx4r0 @ 00:03:54] |
 
 ## Section 1: The Practitioner Consensus
 

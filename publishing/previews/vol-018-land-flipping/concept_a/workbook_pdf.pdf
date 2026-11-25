@@ -52,7 +52,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3476 >>
+<< /Length 3774 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -61,35 +61,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Lock in the buy price, county selection, parcel scrub, offer math, and direct mail economics that turn scrubbed county) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (lists into signed contracts with vacant landowners who own free and clear.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Work through one target county at a time and complete every field before pulling a list or paying for a single mail piece) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (or text.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Use sold land-only numbers for every price input, and write each figure as a specific dollar amount, percentage, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (count rather than a range you hope for.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Cite the practitioner benchmark you are measuring against next to each answer so later campaign results can be) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (compared to a known standard.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Revisit fields five through ten after every completed mail drop and update the ratios with your own conversations had) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (and cash collected.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Do not move to the outbound and data worksheet until funding for six months of drops is set aside and the completion) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (gate below is signed.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: target_buy_percentage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Write the exact percentage of market value you will pay for vacant parcels, and explain where that number sits) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (against the practitioner range of 5% to 30%, 50% to 55%, and roughly 80% with subdividing to manufacture margin.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: Target buy: 30% to 40% of market value through direct mail, the band the Apke Brothers describe [Apke) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Brothers - U4C3AVYK9M4 @ 00:00:01]. Deep-discount floor reference: Seth Williams buys at 5% to 30% of value,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (and one REtipster parcel bought for $4,587 sold for $20,000 [REtipster - pBstDNy9IuM @ 00:10:47]. Anything above) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (55% requires a subdivide plan before signing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: county_selection_criteria) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Lock in the buy price, county selection, parcel scrub, offer math, and direct mail economics that turn scrubbed county) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (lists into signed contracts with vacant landowners who own free and clear.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Work through one target county at a time and complete every field before pulling a list or paying for a single mail piece) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (or text.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Use sold land-only numbers for every price input, and write each figure as a specific dollar amount, percentage, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (count rather than a range you hope for.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Cite the practitioner benchmark you are measuring against next to each answer so later campaign results can be) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (compared to a known standard.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Revisit fields five through ten after every completed mail drop and update the ratios with your own conversations had) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (and cash collected.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Do not move to the outbound and data worksheet until funding for six months of drops is set aside and the completion) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (gate below is signed.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: target_buy_percentage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Write the exact percentage of market value you will pay for vacant parcels, and explain where that number sits) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (against the practitioner range of 5% to 30%, 50% to 55%, and roughly 80% with subdividing to manufacture margin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: Target buy: 30% to 40% of market value through direct mail, the band the Apke Brothers describe [Apke) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Brothers - U4C3AVYK9M4 @ 00:00:01]. Deep-discount floor reference: Seth Williams buys at 5% to 30% of value,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (and one REtipster parcel bought for $4,587 sold for $20,000 [REtipster - pBstDNy9IuM @ 00:10:47]. Anything above) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (55% requires a subdivide plan before signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: county_selection_criteria) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: List the counties you will market to and prove each one clears the volume screen: annual land sales count,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (active listings versus sold listings, and days on market. Note which small counties must be bundled with neighbors) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (before a campaign launches.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 82) Tj ET
 endstream
 endobj
@@ -97,53 +98,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5569 >>
+<< /Length 5657 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: List the counties you will market to and prove each one clears the volume screen: annual land sales count,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (active listings versus sold listings, and days on market. Note which small counties must be bundled with neighbors) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (before a campaign launches.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Ocala-area target county: 412 land sales last year, fewer active listings than sold listings, and median days on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (market of 74, so it clears the 200-sale floor Thomas uses [Thomas | Land Flipping - ZfyoS572Kbk @ 00:52:56]. A) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (smaller neighbor produced only 780 text records, so it gets bundled with adjoining counties to avoid burnout [Thomas |) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Land Flipping - ZfyoS572Kbk @ 02:01:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: parcel_scrub_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Define the scrub rules you will run on every pulled list before an offer is priced. Name each disqualifier, such) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (as wetlands, flood zone, steep slope, or missing access, and estimate what share of the raw list you expect to remove.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Remove parcels with wetlands, flood zone, slope, or bad access, which strips 40% to 50% of a county list.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Then delete the 30% to 40% of DataTree records that are garbage before any letter is merged [Sumner Healey -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (R4icAmTE4WI @ 00:04:05]. Map-only frontage gets flagged: sometimes it looks like you have access, but you don't) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ([DealMachine Podcast - HE45qWS8txg @ 00:12:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: offer_formula) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Show the math behind your offer price for one county. Start from the median price per acre of sold comps,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (subtract agent, closing, and lender costs, then apply your target buy percentage and write the final per-acre offer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (number.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Median sold price is $10,000 per acre; subtract agent, closing, and lender costs to reach a net resale figure,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (then apply the target percentage to land the per-acre offer. Every county is priced from a few great comps and acreage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (bands before upload, never auto-priced, since one user sent 50,000 mailers and got 2 deals [Apke Brothers -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (JRIbKp3FaEs @ 00:04:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: channel_mix_roas) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Decide your opening channel mix between direct mail and texting, and record the return on ad spend you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (hold each channel to. Explain how you will split budget if one channel outperforms the other over the first ninety days.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Texting carries the larger share because Landon Bleau reports about 9x return on ad spend for texts versus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (about 3x for mail, with texting producing 60% to 70% of deals [REtipster - Uaqe67xWZN0 @ 00:38:55]. Mail stays in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (the mix at a 5x floor, matching the low end of the 5 to 10x band Clayton Hepler reports [DealMachine Podcast -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (HE45qWS8txg @ 00:09:38].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: marketing_volume_per_deal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Estimate how many mailers or texts you must send to close one deal, and multiply that by your per-piece cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Write the resulting marketing spend per deal next to the average profit you expect, and flag the gap.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Model one deal per 2,500 mailers at about 60 cents each, or roughly $1,500 of marketing per deal against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (about $18,500 net [Apke Brothers - U4C3AVYK9M4 @ 00:01:03]. Stress case: 6,000 to 8,000 mailers or 30,000 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (40,000 texts per deal at about $25K average profit, still a clearly positive return on every closed deal [DealMachine) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Podcast - HE45qWS8txg @ 00:09:38].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: mail_cost_and_runway) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Record your all-in cost per mail piece and the monthly volume you can sustain. Confirm in writing that your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Ocala-area target county: 412 land sales last year, fewer active listings than sold listings, and median days on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (market of 74, so it clears the 200-sale floor Thomas uses [Thomas | Land Flipping - ZfyoS572Kbk @ 00:52:56]. A) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (smaller neighbor produced only 780 text records, so it gets bundled with adjoining counties to avoid burnout [Thomas |) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Land Flipping - ZfyoS572Kbk @ 02:01:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: parcel_scrub_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Define the scrub rules you will run on every pulled list before an offer is priced. Name each disqualifier, such) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (as wetlands, flood zone, steep slope, or missing access, and estimate what share of the raw list you expect to remove.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Remove parcels with wetlands, flood zone, slope, or bad access, which strips 40% to 50% of a county list.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Then delete the 30% to 40% of DataTree records that are garbage before any letter is merged [Sumner Healey -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (R4icAmTE4WI @ 00:04:05]. Map-only frontage gets flagged: sometimes it looks like you have access, but you don't) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ([DealMachine Podcast - HE45qWS8txg @ 00:12:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: offer_formula) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Show the math behind your offer price for one county. Start from the median price per acre of sold comps,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (subtract agent, closing, and lender costs, then apply your target buy percentage and write the final per-acre offer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (number.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Median sold price is $10,000 per acre; subtract agent, closing, and lender costs to reach a net resale figure,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (then apply the target percentage to land the per-acre offer. Every county is priced from a few great comps and acreage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (bands before upload, never auto-priced, since one user sent 50,000 mailers and got 2 deals [Apke Brothers -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (JRIbKp3FaEs @ 00:04:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: channel_mix_roas) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Decide your opening channel mix between direct mail and texting, and record the return on ad spend you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (hold each channel to. Explain how you will split budget if one channel outperforms the other over the first ninety days.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Texting carries the larger share because Landon Bleau reports about 9x return on ad spend for texts versus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (about 3x for mail, with texting producing 60% to 70% of deals [REtipster - Uaqe67xWZN0 @ 00:38:55]. Mail stays in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (the mix at a 5x floor, matching the low end of the 5 to 10x band Clayton Hepler reports [DealMachine Podcast -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (HE45qWS8txg @ 00:09:38].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: marketing_volume_per_deal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Estimate how many mailers or texts you must send to close one deal, and multiply that by your per-piece cost.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Write the resulting marketing spend per deal next to the average profit you expect, and flag the gap.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Model one deal per 2,500 mailers at about 60 cents each, or roughly $1,500 of marketing per deal against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (about $18,500 net [Apke Brothers - U4C3AVYK9M4 @ 00:01:03]. Stress case: 6,000 to 8,000 mailers or 30,000 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (40,000 texts per deal at about $25K average profit, still a clearly positive return on every closed deal [DealMachine) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Podcast - HE45qWS8txg @ 00:09:38].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: mail_cost_and_runway) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Record your all-in cost per mail piece and the monthly volume you can sustain. Confirm in writing that your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (cash covers at least six months of drops, including slow early results, before the first batch leaves the print house.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: All-in cost is $0.69 per piece with no minimum, the same price for 1 or 10,000 pieces [Apke Brothers -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (cFfiZJm0txo @ 00:30:07]. At 2,000 pieces a month that is $1,380 monthly, so six months of runway equals $8,280 set) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 82) Tj ET
 endstream
 endobj
@@ -151,47 +152,44 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4671 >>
+<< /Length 4190 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (cash covers at least six months of drops, including slow early results, before the first batch leaves the print house.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: All-in cost is $0.69 per piece with no minimum, the same price for 1 or 10,000 pieces [Apke Brothers -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (cFfiZJm0txo @ 00:30:07]. At 2,000 pieces a month that is $1,380 monthly, so six months of runway equals $8,280 set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (aside before the first drop [Apke Brothers - cFfiZJm0txo @ 00:08:16]. Funding stays separate from purchase capital for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (parcels.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: offer_letter_style) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Choose your letter format, whether blind priced offer, neutral letter, or range letter, and justify it. Describe) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (what goes inside the envelope, including any enclosed purchase agreement, and how you will confirm merged pricing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (before the full drop.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Blind priced offer, because the seller needs a number to react to. A one-page purchase agreement rides in the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (envelope, and sellers have texted back a photo of the signed agreement [Land Investing Pros - gMTr4Kngzx8 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (00:05:52]. A merged proof of 10 to 20 letters confirms the offer price variable before the full drop [Land Insights -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Tj5JsRK_YdQ @ 00:29:27].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: template_tracking) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Assign a reference number to every mailer or text template you run. Describe the tracking sheet you will keep,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (including conversations had and cash collected per template, and state the rule for when you double down on a winner.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Template M-01 is the long handwritten letter and M-02 is the short priced postcard, each stamped with its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (reference number and logged for conversations had and cash collected [Olufemi Ajose - tF_EbilAGj4 @ 00:14:48].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Text openers get trimmed to roughly 100 characters, the change that lifted Landon Bleau's reply rate from 13% toward) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (nearly 20% [REtipster - Uaqe67xWZN0 @ 00:43:33].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: remail_and_stale_leads) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Write your remail calendar and stale-lead rules. State how many months you wait before remailing a list that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (produced zero deals, how you handle sellers who said no, and how long old leads stay in active follow-up.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Lists that flop get remailed after 3 months, since one mailer got zero deals and the same data remailed three) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (months later made $100,000 [Sumner Healey - R4icAmTE4WI @ 00:06:24]. Red sellers stay in follow-up for up to 2.5) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (years [Sumner Healey - R4icAmTE4WI @ 00:08:35], because someone who says no in April can turn around and sell) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (in June.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Complete only when every target county clears the 200-sale floor, the scrub removes flood, wetland, slope, and access) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (problems, offers are hand-priced from comps and acreage bands, a merged proof has been checked, and six months of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (mailing runway sits in a dedicated account.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (aside before the first drop [Apke Brothers - cFfiZJm0txo @ 00:08:16]. Funding stays separate from purchase capital for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (parcels.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: offer_letter_style) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Choose your letter format, whether blind priced offer, neutral letter, or range letter, and justify it. Describe) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (what goes inside the envelope, including any enclosed purchase agreement, and how you will confirm merged pricing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (before the full drop.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Blind priced offer, because the seller needs a number to react to. A one-page purchase agreement rides in the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (envelope, and sellers have texted back a photo of the signed agreement [Land Investing Pros - gMTr4Kngzx8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:05:52]. A merged proof of 10 to 20 letters confirms the offer price variable before the full drop [Land Insights -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Tj5JsRK_YdQ @ 00:29:27].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: template_tracking) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Assign a reference number to every mailer or text template you run. Describe the tracking sheet you will keep,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (including conversations had and cash collected per template, and state the rule for when you double down on a winner.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Template M-01 is the long handwritten letter and M-02 is the short priced postcard, each stamped with its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (reference number and logged for conversations had and cash collected [Olufemi Ajose - tF_EbilAGj4 @ 00:14:48].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Text openers get trimmed to roughly 100 characters, the change that lifted Landon Bleau's reply rate from 13% toward) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (nearly 20% [REtipster - Uaqe67xWZN0 @ 00:43:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: remail_and_stale_leads) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Write your remail calendar and stale-lead rules. State how many months you wait before remailing a list that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (produced zero deals, how you handle sellers who said no, and how long old leads stay in active follow-up.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Lists that flop get remailed after 3 months, since one mailer got zero deals and the same data remailed three) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (months later made $100,000 [Sumner Healey - R4icAmTE4WI @ 00:06:24]. Red sellers stay in follow-up for up to 2.5) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (years [Sumner Healey - R4icAmTE4WI @ 00:08:35], because someone who says no in April can turn around and sell) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (in June.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Complete only when every target county clears the 200-sale floor, the scrub removes flood, wetland, slope, and access) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (problems, offers are hand-priced from comps and acreage bands, a merged proof has been checked, and six months of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (mailing runway sits in a dedicated account.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 159.72 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 82) Tj ET
 endstream
 endobj
@@ -199,6 +197,174 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 15 0 R >>
 endobj
 15 0 obj
+<< /Length 607 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F2 8 Tf 277.20 30 Td (Page 5 of 82) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 3904 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (02 / Outbound Acquisition, Compliance, and List Building) Tj ET
+q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
+BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Choose and budget outbound channels, write compliant openers, scrub every list against registries and litigator files,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (and build stacked raw-land lists from public-record data verified at the Recorder before the first dial or text.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Fill in the channel and budget fields first, because channel math decides how many records you need to buy and which) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (platform fits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Write openers, scripts, and scrub schedules word for word so a partner or assistant can run them exactly without) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (improvising.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Test every filter setting on a small pull before buying the full county export, and record any field that comes back) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (empty or broken.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Log the scrub date for every list and every campaign so compliance can be proven later if a demand letter ever arrives.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Review your texts-per-contract and calls-per-lead numbers monthly and replace practitioner benchmarks with your own) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (results once you have three months of data.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 309.60 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Name: channel_start_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Prompt: Pick the first outbound channel you will launch, whether texting, cold calling, or mail, and defend the choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (using cost per contract, your skill level, and the sellers each channel reaches on the same county list.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Example: Launch with texting, because if I were to start over I'd start with texting first [Apke Brothers - Ls2lelB6ImM) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (@ 00:16:11]. Budget assumes $1,300 to $1,500 per contract from A/B-tested openers and automated follow-ups [Dylan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Applegate - Hyk7GilIJ8g @ 00:13:37]. Mail joins in month three, since calling, texting and mail reach different sellers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (on the same county list, as Michael Bull observes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: texts_per_contract_benchmark) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: Set your own texts-per-contract benchmark for a beginner and for a skilled texter. Multiply your planned) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (monthly send volume by those ratios and write how many contracts per month that volume realistically produces at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (each skill level.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Example: Skilled benchmark is about 10,000 texts per contract; unskilled is 30,000 to 40,000 [Michael Bull -) Tj ET
+BT /F2 8 Tf 277.20 30 Td (Page 6 of 82) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 5332 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (PMSn1EaZ42Y @ 00:06:01]. At 100,000 texts a month, that is only three contracts a month on the weaker ratio) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ([Michael Bull - PMSn1EaZ42Y @ 00:06:15]. The Apke Brothers range of one per 5,000 skilled versus one per 20,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (beginner sets the stretch goal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: text_opener_compliance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Draft your first outbound text word for word. Confirm it states who you are, who you are contacting, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (marketing purpose, stays near 100 characters, and contains nothing casual or cryptic that could become screenshot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (evidence later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Opener: 'Hi, this is Dana with Ridge Land Co, reaching out to the owner of the parcel on County Road 12) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (about buying it.' It names the sender, the recipient, and the marketing purpose [REIPrintMail - L4oZCP8R6RQ @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (00:14:59]. From a TCPA perspective, calls and texts are the exact same thing, so the same rules apply [REIPrintMail -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (L4oZCP8R6RQ @ 00:13:11].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: dnc_litigator_scrub) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Document your compliance scrub schedule. List each registry and litigator database you will run before first) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (contact, how often the scrub repeats, and the deadline your team follows for honoring removal requests once a seller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (asks to stop.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Before first contact and every 30 days after, the list runs against the national and state DNC registries plus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (LexisNexis, Blacklist Alliance, and Contact Center Compliance litigator files, and removals are honored within 10) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (business days [REIPrintMail - L4oZCP8R6RQ @ 00:30:55]. The scrub date and file version are logged on every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (campaign sheet for audit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: honey_pot_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Write the warning signs that tell you a seller may be a honey pot setting up a TCPA demand letter. Describe) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (exactly how you will respond when an overeager seller pushes for the purchase and sale agreement before any real) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (negotiation.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Red flags: feigned motivation, no questions about price, and repeated demands for paperwork, because what) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (they're waiting for is for you to send them the purchase and sale agreement for their property [Ryan Dossey -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (hzDGK6PCjPg @ 00:02:41]. Response: pause, verify ownership and the contact record, and send nothing until the lead) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (passes review.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: list_stacking) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Explain how you will stack lists before any outreach. Name the distress lists you will overlay, such as code) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (violations, pre-foreclosure, or tax delinquency, and assign each stack tier its own treatment of hand-dials, texts, video,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (or power dialer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Tier 1 is code violations stacked with tax delinquency, which gets hand-dials, texts, and a 20-second video;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (single-list records get the power dialer and text blast [Maximilian Dier - xPy40xTlt64 @ 00:04:41]. Stacked) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (government lists run about 1,000 records per deal versus 12,000 on regular data, roughly 10x better, so Tier 1 gets the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (best callers [Maximilian Dier - xPy40xTlt64 @ 00:22:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: raw_land_filter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Write the exact filter settings you will use to isolate raw land on your data platform. Include improvement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (value, acreage range, land-use codes, and owner location, and note any field on that platform known to be poorly) Tj ET
+BT /F2 8 Tf 277.20 30 Td (Page 7 of 82) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 4580 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (populated or broken.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Improvement value set to 0 so only parcels with no improvements remain [Apke Brothers - tZnXE47jWp4 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:02:39]. Acreage range 1 to 100.01, so the filter does not round to 99.99 and drop parcels [PRYCD - 7jGQIvwqBwc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (@ 00:07:50]. Owner mailing address must sit outside the county, and PropStream improvement-value fields get) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (spot-checked before trusting the final pull.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: data_platform_cost) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Compare the per-record cost of the data platforms you are considering, such as DataTree, PropStream,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (PRYCD, or free county GIS. Estimate your total list cost after deduping owners, and note which platform also delivers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (offer pricing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: DataTree exports run $0.10 per record with membership, and deduping owners lowers the charge, though the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (deduped count is not shown in advance [Apke Brothers - tZnXE47jWp4 @ 00:07:14]. PRYCD priced 300 records for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ($24, with the offer price included at a 25% default slider [PRYCD - 7jGQIvwqBwc @ 00:20:36]. Estimated list of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (5,000 deduped records costs about $500.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: ownership_source_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Describe how you will confirm current ownership before an offer goes out. Name the county office you treat) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (as the source of truth, the layers you treat as secondary, and how you request bulk files when a clerk resists.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Ownership comes from the Recorder, not the Assessor or GIS layer, which update later and can be stale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([Country Land Sellers - 6qNh515jvww @ 00:04:53]. When a clerk resists, the request is framed as a private tax-paying) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (citizen doing private independent research, with the file asked for in Excel [Zach Ginn - 3VKazhO11yk @ 00:04:24].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Mismatches get pulled from the campaign.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: budget_channel_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Run your monthly marketing budget against channel math before dialing. Using the calls-per-lead and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (leads-per-deal ratios, show how many records, dials, and weeks of work one deal requires, and state whether cold) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (calling fits your budget.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: At 1,000 calls per lead and 30 leads per deal, one deal needs about 30,000 dials, so 10,000 records get called) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (three times [Maximilian Dier - KmEcpx-t8YM @ 00:01:55]. With only $1,000 a month, cold calling is off the table,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (because a VA yields only one to two good leads a day [Maximilian Dier - uQ2jDRUrtoY @ 00:33:47]. Texting takes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (that budget instead.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Complete only when the opening channel fits the monthly budget, every opener names sender, recipient, and purpose,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (registry and litigator scrubs are scheduled every 30 days, the honey-pot response is written, and raw-land filters are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (proven on a test pull.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F2 8 Tf 277.20 30 Td (Page 8 of 82) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
 << /Length 671 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
@@ -213,178 +379,6 @@ q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
 0.6 w 62.00 564.35 m 550.00 564.35 l S
 BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
 BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
-BT /F2 8 Tf 277.20 30 Td (Page 5 of 82) Tj ET
-endstream
-endobj
-16 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
-endobj
-17 0 obj
-<< /Length 3624 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (02 / Outbound Acquisition, Compliance, and List Building) Tj ET
-q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
-BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Choose and budget outbound channels, write compliant openers, scrub every list against registries and litigator files,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (and build stacked raw-land lists from public-record data verified at the Recorder before the first dial or text.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Fill in the channel and budget fields first, because channel math decides how many records you need to buy and which) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (platform fits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Write openers, scripts, and scrub schedules word for word so a partner or assistant can run them exactly without) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (improvising.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Test every filter setting on a small pull before buying the full county export, and record any field that comes back) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (empty or broken.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Log the scrub date for every list and every campaign so compliance can be proven later if a demand letter ever arrives.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Review your texts-per-contract and calls-per-lead numbers monthly and replace practitioner benchmarks with your own) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (results once you have three months of data.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 255.72 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Name: channel_start_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Prompt: Pick the first outbound channel you will launch, whether texting, cold calling, or mail, and defend the choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (using cost per contract, your skill level, and the sellers each channel reaches on the same county list.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Example: Launch with texting, because if I were to start over I'd start with texting first [Apke Brothers - Ls2lelB6ImM) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (@ 00:16:11]. Budget assumes $1,300 to $1,500 per contract from A/B-tested openers and automated follow-ups [Dylan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Applegate - Hyk7GilIJ8g @ 00:13:37]. Mail joins in month three, since calling, texting and mail reach different sellers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (on the same county list, as Michael Bull observes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: texts_per_contract_benchmark) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: Set your own texts-per-contract benchmark for a beginner and for a skilled texter. Multiply your planned) Tj ET
-BT /F2 8 Tf 277.20 30 Td (Page 6 of 82) Tj ET
-endstream
-endobj
-18 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
-endobj
-19 0 obj
-<< /Length 5328 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (monthly send volume by those ratios and write how many contracts per month that volume realistically produces at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (each skill level.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Skilled benchmark is about 10,000 texts per contract; unskilled is 30,000 to 40,000 [Michael Bull -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (PMSn1EaZ42Y @ 00:06:01]. At 100,000 texts a month, that is only three contracts a month on the weaker ratio) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ([Michael Bull - PMSn1EaZ42Y @ 00:06:15]. The Apke Brothers range of one per 5,000 skilled versus one per 20,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (beginner sets the stretch goal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: text_opener_compliance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Draft your first outbound text word for word. Confirm it states who you are, who you are contacting, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (marketing purpose, stays near 100 characters, and contains nothing casual or cryptic that could become screenshot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (evidence later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Opener: 'Hi, this is Dana with Ridge Land Co, reaching out to the owner of the parcel on County Road 12) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (about buying it.' It names the sender, the recipient, and the marketing purpose [REIPrintMail - L4oZCP8R6RQ @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (00:14:59]. From a TCPA perspective, calls and texts are the exact same thing, so the same rules apply [REIPrintMail -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (L4oZCP8R6RQ @ 00:13:11].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: dnc_litigator_scrub) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Document your compliance scrub schedule. List each registry and litigator database you will run before first) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (contact, how often the scrub repeats, and the deadline your team follows for honoring removal requests once a seller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (asks to stop.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Before first contact and every 30 days after, the list runs against the national and state DNC registries plus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (LexisNexis, Blacklist Alliance, and Contact Center Compliance litigator files, and removals are honored within 10) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (business days [REIPrintMail - L4oZCP8R6RQ @ 00:30:55]. The scrub date and file version are logged on every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (campaign sheet for audit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: honey_pot_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Write the warning signs that tell you a seller may be a honey pot setting up a TCPA demand letter. Describe) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (exactly how you will respond when an overeager seller pushes for the purchase and sale agreement before any real) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (negotiation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Red flags: feigned motivation, no questions about price, and repeated demands for paperwork, because what) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (they're waiting for is for you to send them the purchase and sale agreement for their property [Ryan Dossey -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (hzDGK6PCjPg @ 00:02:41]. Response: pause, verify ownership and the contact record, and send nothing until the lead) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (passes review.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: list_stacking) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Explain how you will stack lists before any outreach. Name the distress lists you will overlay, such as code) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (violations, pre-foreclosure, or tax delinquency, and assign each stack tier its own treatment of hand-dials, texts, video,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (or power dialer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Tier 1 is code violations stacked with tax delinquency, which gets hand-dials, texts, and a 20-second video;) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (single-list records get the power dialer and text blast [Maximilian Dier - xPy40xTlt64 @ 00:04:41]. Stacked) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (government lists run about 1,000 records per deal versus 12,000 on regular data, roughly 10x better, so Tier 1 gets the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (best callers [Maximilian Dier - xPy40xTlt64 @ 00:22:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: raw_land_filter) Tj ET
-BT /F2 8 Tf 277.20 30 Td (Page 7 of 82) Tj ET
-endstream
-endobj
-20 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
-endobj
-21 0 obj
-<< /Length 4952 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Write the exact filter settings you will use to isolate raw land on your data platform. Include improvement) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (value, acreage range, land-use codes, and owner location, and note any field on that platform known to be poorly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (populated or broken.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Improvement value set to 0 so only parcels with no improvements remain [Apke Brothers - tZnXE47jWp4 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (00:02:39]. Acreage range 1 to 100.01, so the filter does not round to 99.99 and drop parcels [PRYCD - 7jGQIvwqBwc) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (@ 00:07:50]. Owner mailing address must sit outside the county, and PropStream improvement-value fields get) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (spot-checked before trusting the final pull.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: data_platform_cost) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Compare the per-record cost of the data platforms you are considering, such as DataTree, PropStream,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (PRYCD, or free county GIS. Estimate your total list cost after deduping owners, and note which platform also delivers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (offer pricing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: DataTree exports run $0.10 per record with membership, and deduping owners lowers the charge, though the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (deduped count is not shown in advance [Apke Brothers - tZnXE47jWp4 @ 00:07:14]. PRYCD priced 300 records for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ($24, with the offer price included at a 25% default slider [PRYCD - 7jGQIvwqBwc @ 00:20:36]. Estimated list of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (5,000 deduped records costs about $500.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: ownership_source_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Describe how you will confirm current ownership before an offer goes out. Name the county office you treat) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (as the source of truth, the layers you treat as secondary, and how you request bulk files when a clerk resists.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Ownership comes from the Recorder, not the Assessor or GIS layer, which update later and can be stale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([Country Land Sellers - 6qNh515jvww @ 00:04:53]. When a clerk resists, the request is framed as a private tax-paying) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (citizen doing private independent research, with the file asked for in Excel [Zach Ginn - 3VKazhO11yk @ 00:04:24].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Mismatches get pulled from the campaign.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: budget_channel_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Run your monthly marketing budget against channel math before dialing. Using the calls-per-lead and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (leads-per-deal ratios, show how many records, dials, and weeks of work one deal requires, and state whether cold) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (calling fits your budget.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: At 1,000 calls per lead and 30 leads per deal, one deal needs about 30,000 dials, so 10,000 records get called) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (three times [Maximilian Dier - KmEcpx-t8YM @ 00:01:55]. With only $1,000 a month, cold calling is off the table,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (because a VA yields only one to two good leads a day [Maximilian Dier - uQ2jDRUrtoY @ 00:33:47]. Texting takes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (that budget instead.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (Complete only when the opening channel fits the monthly budget, every opener names sender, recipient, and purpose,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (registry and litigator scrubs are scheduled every 30 days, the honey-pot response is written, and raw-land filters are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (proven on a test pull.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.02 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 75.37 Tm ([ ] Review assumptions) Tj ET
-BT /F2 8 Tf 277.20 30 Td (Page 8 of 82) Tj ET
-endstream
-endobj
-22 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
-endobj
-23 0 obj
-<< /Length 741 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 9 of 82) Tj ET
 endstream
 endobj
@@ -392,7 +386,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3506 >>
+<< /Length 3793 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -401,35 +395,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Value each parcel from sold land-only comps in a tight size band, adjust for wetlands, soils, and access, and run perc,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (septic, survey, and overlay checks inside the diligence window while walking away is still possible.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Complete one copy of this worksheet for every parcel under contract, and attach the exported comp list and overlay) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (screenshots.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Start the comp search as narrow as possible on size, time, and distance, and widen only when too few sold comps) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (remain.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Order soil, septic, and survey work the same day the contract is signed, because scheduling delays eat the diligence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (window.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Write the end buyer's exit next to every cost so septic, access, and survey findings are judged against what the buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (will actually build.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (If any field reveals a deal killer, amend to extend closing before earnest money goes hard, or cancel inside the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (inspection period.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: comp_window_size_band) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Define your comp rules for one target parcel: the sold-only requirement, the acreage band around the subject,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (the lookback window in months, and the radius. Explain why larger tracts cannot be compared directly to a small lot.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: Subject is 8 acres, so comps stay between 5 and 10 acres sold in the last six to twelve months, because 36 and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (50 acre sales cannot be compared with 8 as price per acre shrinks with size [Cool Wholesaling+ Land Deals-Real) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Estate Investing - 3x8J7AdyCEw @ 00:01:22]. Start as narrow as possible and only expand if needed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: price_per_acre_calc) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: Build the price-per-acre average for your subject parcel from an exported sold list. Record the source, the) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Value each parcel from sold land-only comps in a tight size band, adjust for wetlands, soils, and access, and run perc,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (septic, survey, and overlay checks inside the diligence window while walking away is still possible.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Complete one copy of this worksheet for every parcel under contract, and attach the exported comp list and overlay) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (screenshots.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Start the comp search as narrow as possible on size, time, and distance, and widen only when too few sold comps) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (remain.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Order soil, septic, and survey work the same day the contract is signed, because scheduling delays eat the diligence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (window.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Write the end buyer's exit next to every cost so septic, access, and survey findings are judged against what the buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (will actually build.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (If any field reveals a deal killer, amend to extend closing before earnest money goes hard, or cancel inside the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (inspection period.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: comp_window_size_band) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Define your comp rules for one target parcel: the sold-only requirement, the acreage band around the subject,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (the lookback window in months, and the radius. Explain why larger tracts cannot be compared directly to a small lot.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: Subject is 8 acres, so comps stay between 5 and 10 acres sold in the last six to twelve months, because 36 and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (50 acre sales cannot be compared with 8 as price per acre shrinks with size [Cool Wholesaling+ Land Deals-Real) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Estate Investing - 3x8J7AdyCEw @ 00:01:22]. Start as narrow as possible and only expand if needed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: price_per_acre_calc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: Build the price-per-acre average for your subject parcel from an exported sold list. Record the source, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (number of comps used, the average per-acre value, and the resulting retail estimate, then write your target and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (maximum buy prices.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Example: Zillow sold comps of 5 acres at $30,000 and 9 acres at $50,000 put Fairmont retail at $5,000 to $6,000 an) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 10 of 82) Tj ET
 endstream
 endobj
@@ -437,53 +432,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5500 >>
+<< /Length 5588 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (number of comps used, the average per-acre value, and the resulting retail estimate, then write your target and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (maximum buy prices.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Zillow sold comps of 5 acres at $30,000 and 9 acres at $50,000 put Fairmont retail at $5,000 to $6,000 an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (acre, so 8 acres is about $40,000 retail, with a target buy of $30,000 and a $35,000 maximum [Cool Wholesaling+) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Land Deals-Real Estate Investing - 3x8J7AdyCEw @ 00:03:12]. Brent Bowers aims under 50 cents on the dollar.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: outlier_removal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: List each comp you removed from the average and the reason. Flag sales that sit landlocked behind the main) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (road, carry wetlands or poor soils, or simply do not line up with the rest of the sold list before averaging.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Removed a $6,500 sale that looks landlocked behind the main road, so it is probably not a good comp [Cool) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Wholesaling+ Land Deals-Real Estate Investing - t8XDRE0ZjFc @ 00:02:04]. Removed one high sale that did not line) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (up with the rest, since one odd sale throws everything else off [REtipster - rYCHQ59jzhY @ 00:06:17]. Eleven comps) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (remain for the final per-acre average.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: non_disclosure_method) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: If your county sits in a non-disclosure state, describe your workaround for missing sold prices. Show the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (days-on-market haircut you apply to last list prices, which listings you exclude, and which websites supply) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (self-reported sold prices.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Haircuts on last list price: 0-15% at 1-90 days, about 20-30% at 3-6 months, 35% and up to 50% at 6-12) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (months, with listings older than one year excluded [Sumner Advanced - 8pB5HoHJ4Bk @ 00:04:05]. Land.com sold) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (listings supply self-reported prices, usually accurate, while LandFlip shows only actives [Sumner Advanced -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (8pB5HoHJ4Bk @ 00:05:17]. A trusted realtor opinion backs thin markets.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: demand_signals) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Record the demand signals you read from active listing pages in your target area. Note typical days on market,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (view counts, saves, and how long comparable lots have sat, then state whether the market reads as healthy or dead.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Most Cedar Springs lots sit under 100 days, and one lot pulled 498 views in 57 days, which signals decent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (land demand [REtipster - 9cX2NuhnYro @ 00:13:12]. A comparison county showed 10 to 20 views and no saves after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (months, which reads as a dead market, so it is dropped. Sold comps outrank actives when setting price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: realtor_blowout_price) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Write the script you will use when calling a local land realtor for pricing. Ask for the fast-sale number rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (than the hopeful one, record the answer and timeframe, and note whether the realtor might become a buyer or listing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (partner.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Script: 'What is the 30-day blowout price? I want the get it done number, not the pie in the sky one year from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (now number' [Brent Bowers - JNufnuENoDM @ 00:09:15]. Brent Bowers heard about $10,000 within 45 days on a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (parcel held at $285, then took the realtor's own $5,000 offer and closed four days later [Brent Bowers - JNufnuENoDM) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (@ 00:07:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: overlay_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Describe the five-to-ten-minute overlay screen you run on every parcel before offering. List each layer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (checked, including slope, access, wetlands, flood zone, and soils, and the threshold on each layer that kills or reprices) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (the deal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (acre, so 8 acres is about $40,000 retail, with a target buy of $30,000 and a $35,000 maximum [Cool Wholesaling+) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Land Deals-Real Estate Investing - 3x8J7AdyCEw @ 00:03:12]. Brent Bowers aims under 50 cents on the dollar.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: outlier_removal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: List each comp you removed from the average and the reason. Flag sales that sit landlocked behind the main) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (road, carry wetlands or poor soils, or simply do not line up with the rest of the sold list before averaging.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Removed a $6,500 sale that looks landlocked behind the main road, so it is probably not a good comp [Cool) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Wholesaling+ Land Deals-Real Estate Investing - t8XDRE0ZjFc @ 00:02:04]. Removed one high sale that did not line) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (up with the rest, since one odd sale throws everything else off [REtipster - rYCHQ59jzhY @ 00:06:17]. Eleven comps) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (remain for the final per-acre average.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: non_disclosure_method) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: If your county sits in a non-disclosure state, describe your workaround for missing sold prices. Show the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (days-on-market haircut you apply to last list prices, which listings you exclude, and which websites supply) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (self-reported sold prices.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Haircuts on last list price: 0-15% at 1-90 days, about 20-30% at 3-6 months, 35% and up to 50% at 6-12) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (months, with listings older than one year excluded [Sumner Advanced - 8pB5HoHJ4Bk @ 00:04:05]. Land.com sold) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (listings supply self-reported prices, usually accurate, while LandFlip shows only actives [Sumner Advanced -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (8pB5HoHJ4Bk @ 00:05:17]. A trusted realtor opinion backs thin markets.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: demand_signals) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Record the demand signals you read from active listing pages in your target area. Note typical days on market,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (view counts, saves, and how long comparable lots have sat, then state whether the market reads as healthy or dead.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Most Cedar Springs lots sit under 100 days, and one lot pulled 498 views in 57 days, which signals decent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (land demand [REtipster - 9cX2NuhnYro @ 00:13:12]. A comparison county showed 10 to 20 views and no saves after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (months, which reads as a dead market, so it is dropped. Sold comps outrank actives when setting price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: realtor_blowout_price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Write the script you will use when calling a local land realtor for pricing. Ask for the fast-sale number rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (than the hopeful one, record the answer and timeframe, and note whether the realtor might become a buyer or listing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (partner.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Script: 'What is the 30-day blowout price? I want the get it done number, not the pie in the sky one year from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (now number' [Brent Bowers - JNufnuENoDM @ 00:09:15]. Brent Bowers heard about $10,000 within 45 days on a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (parcel held at $285, then took the realtor's own $5,000 offer and closed four days later [Brent Bowers - JNufnuENoDM) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (@ 00:07:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: overlay_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Describe the five-to-ten-minute overlay screen you run on every parcel before offering. List each layer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (checked, including slope, access, wetlands, flood zone, and soils, and the threshold on each layer that kills or reprices) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (the deal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Wetlands, flood zone, and soil layers are pulled before any acreage comp is trusted, because a lot about 40) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (percent wet with very poorly drained Kinault peat sold at 20,000 after an 85,000 ask [Acrewell Land Company -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (TbH_4hSsYHU @ 00:06:46]. Any parcel over 25% wet gets repriced; any with no visible access path gets killed) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 11 of 82) Tj ET
 endstream
 endobj
@@ -491,47 +486,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4553 >>
+<< /Length 4019 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Wetlands, flood zone, and soil layers are pulled before any acreage comp is trusted, because a lot about 40) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (percent wet with very poorly drained Kinault peat sold at 20,000 after an 85,000 ask [Acrewell Land Company -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (TbH_4hSsYHU @ 00:06:46]. Any parcel over 25% wet gets repriced; any with no visible access path gets killed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (pending records.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: perc_septic_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: For any parcel without city sewer, write your soil and septic verification plan. State who orders the perc test or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (site evaluation, the expected cost, how long scheduling takes, and confirm it finishes inside the due diligence window.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: County health department perc runs $150 to $1,500 [REtipster - yp6qPMTkjgE @ 00:02:04]. The evaluation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (is booked the day the contract is signed, since evaluator scheduling can eat weeks, and closing waits until results are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (back [Florida Land Facts - zWTn3NY8wqc @ 00:02:14]. On resale, the buyer verifies inside the inspection period) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (instead of paying about $600 per test.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: septic_cost_vs_exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Price the septic system the soil actually demands and compare it to the end buyer's total build budget. Note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (conventional, mound, treatment unit, or drip costs, and decide whether the system cost kills the intended exit for that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (lot.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: A $30,000 to $50,000 alternative system kills a $5,000 lot meant for a $30,000 mobile home [Jack Bosch -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (nVJMPjUWdZw @ 00:09:46]. Conventional Florida installs run $10,000 to $15,000, often more than an $8,000 lot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([Florida Land Facts - zWTn3NY8wqc @ 00:02:34]. This parcel needs a mound, so the exit shifts to a buyer with a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (larger build budget and longer timeline.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: survey_and_diligence_window) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Set your diligence timeline and survey policy. State the maximum hours standard diligence may take, when) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (you order a survey, how you handle a failed test hole on a large tract, and how you protect earnest money if the deal is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (unsold.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Standard diligence is capped at 48 hours max [Apke Brothers - j3-xqUjgb7k @ 00:29:06]. A survey is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (ordered on every purchase, since boundaries differ from GIS 25 to 30% of the time [REtipster - w08yc3MEaGE @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:10:54]. One failed hole gets retested elsewhere, as a 12-acre tract passed in one corner. Unsold deals get a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (30-to-45-day extension amendment.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Complete only when the subject is priced from cleaned sold comps, outliers are removed, wetlands, flood, slope, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (soils are screened, the perc or site evaluation is back, septic cost fits the exit, and a survey is ordered before closing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.27 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (pending records.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: perc_septic_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: For any parcel without city sewer, write your soil and septic verification plan. State who orders the perc test or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (site evaluation, the expected cost, how long scheduling takes, and confirm it finishes inside the due diligence window.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: County health department perc runs $150 to $1,500 [REtipster - yp6qPMTkjgE @ 00:02:04]. The evaluation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (is booked the day the contract is signed, since evaluator scheduling can eat weeks, and closing waits until results are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (back [Florida Land Facts - zWTn3NY8wqc @ 00:02:14]. On resale, the buyer verifies inside the inspection period) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (instead of paying about $600 per test.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: septic_cost_vs_exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Price the septic system the soil actually demands and compare it to the end buyer's total build budget. Note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (conventional, mound, treatment unit, or drip costs, and decide whether the system cost kills the intended exit for that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (lot.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: A $30,000 to $50,000 alternative system kills a $5,000 lot meant for a $30,000 mobile home [Jack Bosch -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (nVJMPjUWdZw @ 00:09:46]. Conventional Florida installs run $10,000 to $15,000, often more than an $8,000 lot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ([Florida Land Facts - zWTn3NY8wqc @ 00:02:34]. This parcel needs a mound, so the exit shifts to a buyer with a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (larger build budget and longer timeline.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: survey_and_diligence_window) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Set your diligence timeline and survey policy. State the maximum hours standard diligence may take, when) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (you order a survey, how you handle a failed test hole on a large tract, and how you protect earnest money if the deal is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (unsold.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Standard diligence is capped at 48 hours max [Apke Brothers - j3-xqUjgb7k @ 00:29:06]. A survey is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (ordered on every purchase, since boundaries differ from GIS 25 to 30% of the time [REtipster - w08yc3MEaGE @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:10:54]. One failed hole gets retested elsewhere, as a 12-acre tract passed in one corner. Unsold deals get a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (30-to-45-day extension amendment.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Complete only when the subject is priced from cleaned sold comps, outliers are removed, wetlands, flood, slope, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (soils are screened, the perc or site evaluation is back, septic cost fits the exit, and a survey is ordered before closing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 12 of 82) Tj ET
 endstream
 endobj
@@ -559,7 +550,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3596 >>
+<< /Length 3796 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -568,35 +559,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Confirm that every parcel has recorded legal access and a known flood status before it is priced, then test whether a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (split can legally and profitably multiply its value. A parcel without access, or a split without frontage, is not a deal until) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (the paperwork proves otherwise.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Pull county deed records, recorded easements, and the FEMA flood map for the parcel before entering any offer price) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (on this worksheet.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Treat a parcel as truly landlocked only when it lacks both legal access and a long-used physical road, and cut its value) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (before you calculate the offer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Never count permissive access as legal access; convert any informal driveway or shared lane into written, recorded) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (access before resale.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (For any subdivide, divide total frontage by the county minimum lot width, round down, and confirm road access and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (public frontage for every proposed lot.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Complete every field with real numbers and named sources, and leave no field blank; an unknown access or flood) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (answer means the deal is not ready to price.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: access_status_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Record whether the parcel has legal access, physical access, both, or neither. List the county records you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (checked for a recorded easement and any long-used road, then state plainly whether the parcel qualifies as truly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (landlocked before pricing begins.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Ten rural acres show no recorded easement in county deed records and no long-used physical road across the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (neighboring tract. Following the Bosch rule, only a parcel lacking both legal and actual road access counts as truly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (landlocked, so this one qualifies and gets repriced before any offer [Land Profit Generator with Jack & Michelle Bosch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (- tfERI-RnheU @ 00:01:59].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Confirm that every parcel has recorded legal access and a known flood status before it is priced, then test whether a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (split can legally and profitably multiply its value. A parcel without access, or a split without frontage, is not a deal until) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (the paperwork proves otherwise.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Pull county deed records, recorded easements, and the FEMA flood map for the parcel before entering any offer price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (on this worksheet.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Treat a parcel as truly landlocked only when it lacks both legal access and a long-used physical road, and cut its value) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (before you calculate the offer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Never count permissive access as legal access; convert any informal driveway or shared lane into written, recorded) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (access before resale.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (For any subdivide, divide total frontage by the county minimum lot width, round down, and confirm road access and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (public frontage for every proposed lot.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Complete every field with real numbers and named sources, and leave no field blank; an unknown access or flood) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (answer means the deal is not ready to price.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: access_status_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Record whether the parcel has legal access, physical access, both, or neither. List the county records you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (checked for a recorded easement and any long-used road, then state plainly whether the parcel qualifies as truly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (landlocked before pricing begins.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Ten rural acres show no recorded easement in county deed records and no long-used physical road across the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (neighboring tract. Following the Bosch rule, only a parcel lacking both legal and actual road access counts as truly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (landlocked, so this one qualifies and gets repriced before any offer [Land Profit Generator with Jack & Michelle Bosch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (- tfERI-RnheU @ 00:01:59].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: landlocked_value_haircut) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Enter the accessible market value, the landlocked value after your haircut, and the resulting offer. Show the) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 14 of 82) Tj ET
 endstream
 endobj
@@ -604,53 +596,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5462 >>
+<< /Length 5375 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: landlocked_value_haircut) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Enter the accessible market value, the landlocked value after your haircut, and the resulting offer. Show the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (percentage cut you applied and explain why the reduction comes before the offer rather than being negotiated away) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (after the seller says yes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Accessible value $40,000; landlocked value $15,000 to $20,000 after cutting at least half; offer near $4,000.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Bosch states that the moment a property proves landlocked, the value goes down and therefore the offer goes down, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (the haircut is applied first and the offer is built from that reduced number [Land Profit Generator with Jack & Michelle) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Bosch - tfERI-RnheU @ 00:05:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: neighbor_easement_negotiation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Name each adjoining owner who could grant an access strip, the price you plan to offer, and your fallback if) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (they refuse or overprice. Note the spread between landlocked and accessible value that the easement would unlock for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (the flip.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Adjoining owner to the north controls the shortest route to the county road; planned offer is $500, the price) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Bosch says a reasonable neighbor might ask. That payment unlocks the spread between a $20,000 landlocked value and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (a $40,000 accessible value. Fallback: sell as-is to a cash buyer at $12,000 to $15,000 [Land Profit Generator with Jack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (& Michelle Bosch - tfERI-RnheU @ 00:09:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: easement_appraisal_leverage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: If a neighbor overprices the easement, describe how you will reframe the valuation and estimate what litigation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (would cost. Record whether the route is the only option and how that fact sets the ceiling on your negotiating room.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: The neighbor wants far more than the strip is worth. The appraiser values the neighbor's diminution in value) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (rather than the lot's gain, and notes that roughly $20,000 in legal fees likely wins an easement-by-necessity suit when) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (the route is the only option, so negotiating room tops out near that litigation cost [dhall3000 - GpQWztIpKSo @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:05:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: permissive_vs_legal_access) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: List every driveway, two-track, or shared lane currently used to reach the parcel. For each, state whether it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (rests on a recorded easement or mere permission, and describe how you will convert informal use into written, recorded) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (access.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: A gravel driveway has crossed the neighbor's land for years without paperwork, which is permissive use that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (can be terminated at any time [Law Case Summaries - wij1Dm2XEX8 @ 00:01:14]. That history is also leverage: the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (crossed owner is already used to the access, so getting it in writing is easier [David Miller - orMrWlpfWj4 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (00:03:10].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: flood_zone_lookup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Record the FEMA flood zone shown for the parcel, the share of the lot inside any special flood hazard area,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (and whether planned building or renovation could exceed the threshold that triggers costly elevation requirements for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (the end buyer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Address entered into the flood map search bar in the top left corner; a lot of blue appeared along the rear line,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (signaling nearby flood hazards [LAVERNE MCGEE TV - ptM7-3KSnO4 @ 00:00:57]. Any build or renovation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (exceeding 50% of pre-improvement market value can trigger $30,000 to $100,000 or more in elevation costs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (percentage cut you applied and explain why the reduction comes before the offer rather than being negotiated away) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (after the seller says yes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Accessible value $40,000; landlocked value $15,000 to $20,000 after cutting at least half; offer near $4,000.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Bosch states that the moment a property proves landlocked, the value goes down and therefore the offer goes down, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (the haircut is applied first and the offer is built from that reduced number [Land Profit Generator with Jack & Michelle) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Bosch - tfERI-RnheU @ 00:05:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: neighbor_easement_negotiation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Name each adjoining owner who could grant an access strip, the price you plan to offer, and your fallback if) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (they refuse or overprice. Note the spread between landlocked and accessible value that the easement would unlock for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (the flip.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Adjoining owner to the north controls the shortest route to the county road; planned offer is $500, the price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Bosch says a reasonable neighbor might ask. That payment unlocks the spread between a $20,000 landlocked value and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (a $40,000 accessible value. Fallback: sell as-is to a cash buyer at $12,000 to $15,000 [Land Profit Generator with Jack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (& Michelle Bosch - tfERI-RnheU @ 00:09:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: easement_appraisal_leverage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: If a neighbor overprices the easement, describe how you will reframe the valuation and estimate what litigation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (would cost. Record whether the route is the only option and how that fact sets the ceiling on your negotiating room.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: The neighbor wants far more than the strip is worth. The appraiser values the neighbor's diminution in value) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (rather than the lot's gain, and notes that roughly $20,000 in legal fees likely wins an easement-by-necessity suit when) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the route is the only option, so negotiating room tops out near that litigation cost [dhall3000 - GpQWztIpKSo @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (00:05:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: permissive_vs_legal_access) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: List every driveway, two-track, or shared lane currently used to reach the parcel. For each, state whether it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (rests on a recorded easement or mere permission, and describe how you will convert informal use into written, recorded) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (access.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: A gravel driveway has crossed the neighbor's land for years without paperwork, which is permissive use that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (can be terminated at any time [Law Case Summaries - wij1Dm2XEX8 @ 00:01:14]. That history is also leverage: the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (crossed owner is already used to the access, so getting it in writing is easier [David Miller - orMrWlpfWj4 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (00:03:10].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: flood_zone_lookup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Record the FEMA flood zone shown for the parcel, the share of the lot inside any special flood hazard area,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (and whether planned building or renovation could exceed the threshold that triggers costly elevation requirements for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (the end buyer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Address entered into the flood map search bar in the top left corner; a lot of blue appeared along the rear line,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (signaling nearby flood hazards [LAVERNE MCGEE TV - ptM7-3KSnO4 @ 00:00:57]. Any build or renovation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (exceeding 50% of pre-improvement market value can trigger $30,000 to $100,000 or more in elevation costs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm ([PushLeads - fXtOfFlKqmc @ 00:04:24].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: loma_decision) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 15 of 82) Tj ET
 endstream
 endobj
@@ -658,50 +650,49 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 5058 >>
+<< /Length 4990 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([PushLeads - fXtOfFlKqmc @ 00:04:24].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: loma_decision) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: If a survey suggests the parcel sits above base flood elevation but was mapped into a high-risk zone, estimate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (the cost of a letter of map amendment, the yearly premium savings, and what the amendment will not change.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Survey shows the pad above BFE despite a high-risk mapping. Budget $1,500 to $5,000 for engineering and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (survey; a successful LOMA can cut premiums by $1,000 or more per year [PushLeads - fXtOfFlKqmc @ 00:04:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Buyer disclosure note: a LOMA does not change flood risk, and the property may still flood even after removal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ([Compass Land USA - bPbMFP-bGyU @ 00:03:48].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: subdivide_lot_yield) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Calculate how many lots the parcel can legally yield. Enter total road frontage, the county minimum lot width,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (the minimum lot size, and the result rounded down, then confirm physical road access and public frontage for every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (proposed lot.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Total frontage is 1,300 feet against a 350-foot county minimum width; 1,300 divided by 350 rounds down to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (three lots, not four [Dr. Dirt l Land Investor - 7wJsf4BbLHY @ 00:54:54]. Each of the three lots was checked for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (physical road access and public frontage, because skipping that check is the biggest subdivision mistake [Clay Hepler -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (o_c7zC-iYqE @ 00:03:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: split_profit_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Model the bulk purchase price against the combined resale value of the smaller lots. List acquisition cost,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (survey or perc testing, buy-side and sale-side closing costs, the projected total from all lots, net profit, and the expected) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (timeline.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Eighty Minnesota acres worth about $180,000 whole were split into four lots that sold for $369,000. Costs) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (included $2,000 buy-side closing, $5,000 in perc testing, and roughly $22,000 or 6% sale-side closing, for $134,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (total cost and $235,000 net in under six months [Clay Hepler - o_c7zC-iYqE @ 00:01:35]. Twenty-five acres at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm ($125,000 split five ways sells for $250,000 [Apke Brothers - 8LneZstpCGY @ 00:01:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: subdivide_approval_risk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Describe the approval path for the split: paper split, exempt plat, minor or major subdivision. Note application) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (fees, expected timeline, utility and sewer checks, and whether the contract carries a rezoning contingency or multiple) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (exits if a hearing is required.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Rural Arizona paper split: about $400 application fee, a few hundred dollars for new legal descriptions,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (roughly six weeks, each piece over one acre with road access [Jack Bosch - JXUkA5K7RSc @ 00:06:56]. On infill,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (sewer depth and power cost were verified because dewatering pushed a $3,500 connection to about $17,000 [Kent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Cliffe - Ie0jq4Go9is @ 00:06:04].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 160.90 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (Do not move to pricing or marketing until legal access is recorded or the landlocked haircut is applied, the flood zone is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (documented with any elevation exposure priced, and every proposed lot passes the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (frontage-divided-by-minimum-width test with confirmed road access.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: If a survey suggests the parcel sits above base flood elevation but was mapped into a high-risk zone, estimate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (the cost of a letter of map amendment, the yearly premium savings, and what the amendment will not change.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Survey shows the pad above BFE despite a high-risk mapping. Budget $1,500 to $5,000 for engineering and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (survey; a successful LOMA can cut premiums by $1,000 or more per year [PushLeads - fXtOfFlKqmc @ 00:04:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Buyer disclosure note: a LOMA does not change flood risk, and the property may still flood even after removal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ([Compass Land USA - bPbMFP-bGyU @ 00:03:48].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: subdivide_lot_yield) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Calculate how many lots the parcel can legally yield. Enter total road frontage, the county minimum lot width,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (the minimum lot size, and the result rounded down, then confirm physical road access and public frontage for every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (proposed lot.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Total frontage is 1,300 feet against a 350-foot county minimum width; 1,300 divided by 350 rounds down to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (three lots, not four [Dr. Dirt l Land Investor - 7wJsf4BbLHY @ 00:54:54]. Each of the three lots was checked for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (physical road access and public frontage, because skipping that check is the biggest subdivision mistake [Clay Hepler -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (o_c7zC-iYqE @ 00:03:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: split_profit_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Model the bulk purchase price against the combined resale value of the smaller lots. List acquisition cost,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (survey or perc testing, buy-side and sale-side closing costs, the projected total from all lots, net profit, and the expected) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (timeline.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Eighty Minnesota acres worth about $180,000 whole were split into four lots that sold for $369,000. Costs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (included $2,000 buy-side closing, $5,000 in perc testing, and roughly $22,000 or 6% sale-side closing, for $134,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (total cost and $235,000 net in under six months [Clay Hepler - o_c7zC-iYqE @ 00:01:35]. Twenty-five acres at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ($125,000 split five ways sells for $250,000 [Apke Brothers - 8LneZstpCGY @ 00:01:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: subdivide_approval_risk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Describe the approval path for the split: paper split, exempt plat, minor or major subdivision. Note application) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (fees, expected timeline, utility and sewer checks, and whether the contract carries a rezoning contingency or multiple) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (exits if a hearing is required.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Rural Arizona paper split: about $400 application fee, a few hundred dollars for new legal descriptions,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (roughly six weeks, each piece over one acre with road access [Jack Bosch - JXUkA5K7RSc @ 00:06:56]. On infill,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (sewer depth and power cost were verified because dewatering pushed a $3,500 connection to about $17,000 [Kent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Cliffe - Ie0jq4Go9is @ 00:06:04].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Do not move to pricing or marketing until legal access is recorded or the landlocked haircut is applied, the flood zone is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (documented with any elevation exposure priced, and every proposed lot passes the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (frontage-divided-by-minimum-width test with confirmed road access.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 16 of 82) Tj ET
 endstream
 endobj
@@ -709,23 +700,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
-<< /Length 876 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 17 of 82) Tj ET
 endstream
 endobj
@@ -733,7 +721,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3520 >>
+<< /Length 3802 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -742,35 +730,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Treat the recorded file and the county rulebook as the real product, then structure the offer and closing so the spread) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (survives. Perc contingencies, frontage, restrictions, severed rights, exit choice, earnest money, and title coverage are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (each a place where a profitable contract quietly turns into a loss.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Write every offer contingent on a perc test by a licensed local tester and confirm recorded frontage on a county) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (approved road before signing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Run a title search and pull the county clerk's deed abstract, recorded covenants, and the mineral chain before the buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (plans any change of use.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Present two offers on every lead, a fast cash number and a higher longer-close number, and re-send them in writing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (every 30 days.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Do not double close under a $15,000 spread, and call title companies until one confirms in writing that it will close) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (both sides.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Collect non-refundable buyer earnest money and decide owner's, lender's, or open title coverage before the closing date) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (is set.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: perc_contingency) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Write the perc test contingency for this offer. Name the licensed local tester, the expected test cost, how long) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (results stay valid, and the septic system cost range you would face if the soil demands an alternative system.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: Offer is contingent on a perc test by a licensed local tester, budgeted near the $1,300 average, with a typical) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (range of $750 to $1,900. Results stay valid 2 to 5 years, and if the soil fails a conventional layout, a mound system) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (could run $15,000 to $30,000 [Barndo And Tiny Homes Vision - VIdzLB23cAw @ 00:03:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: road_frontage_and_legal_access) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Treat the recorded file and the county rulebook as the real product, then structure the offer and closing so the spread) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (survives. Perc contingencies, frontage, restrictions, severed rights, exit choice, earnest money, and title coverage are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (each a place where a profitable contract quietly turns into a loss.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Write every offer contingent on a perc test by a licensed local tester and confirm recorded frontage on a county) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (approved road before signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Run a title search and pull the county clerk's deed abstract, recorded covenants, and the mineral chain before the buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (plans any change of use.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Present two offers on every lead, a fast cash number and a higher longer-close number, and re-send them in writing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (every 30 days.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Do not double close under a $15,000 spread, and call title companies until one confirms in writing that it will close) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (both sides.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Collect non-refundable buyer earnest money and decide owner's, lender's, or open title coverage before the closing date) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (is set.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: perc_contingency) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Write the perc test contingency for this offer. Name the licensed local tester, the expected test cost, how long) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (results stay valid, and the septic system cost range you would face if the soil demands an alternative system.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Offer is contingent on a perc test by a licensed local tester, budgeted near the $1,300 average, with a typical) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (range of $750 to $1,900. Results stay valid 2 to 5 years, and if the soil fails a conventional layout, a mound system) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (could run $15,000 to $30,000 [Barndo And Tiny Homes Vision - VIdzLB23cAw @ 00:03:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: road_frontage_and_legal_access) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Identify the road each parcel or proposed lot fronts and whether it is a county approved road. Record the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (recorded easement or frontage document, and estimate upgrade costs if a private drive must be brought to county) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (specifications.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 82) Tj ET
 endstream
 endobj
@@ -778,53 +767,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5525 >>
+<< /Length 5546 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Identify the road each parcel or proposed lot fronts and whether it is a county approved road. Record the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (recorded easement or frontage document, and estimate upgrade costs if a private drive must be brought to county) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (specifications.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Seller says neighbors let everyone use the dirt drive, but physical access is not legal access, and verbal access) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (means nothing to lenders and title companies [Barndo And Tiny Homes Vision - VIdzLB23cAw @ 00:04:05].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Upgrading the drive would require about 20 feet of surface, 6 to 8 inches of base rock, and 40 to 50 feet of right-of-way) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ([Tim Howell - rtRAjfGZ_nY @ 00:01:20].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: deed_restriction_search) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: List every deed restriction, covenant, or CC&R found in the title search and county clerk's deed abstract. For) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (each, note what it prohibits, who can lift it, and whether actual neighborhood compliance suggests it is still enforced.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Deed abstract pulled before the buyer plans changes [US Realty Training - B_XnC97BYF8 @ 00:03:38]. A) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (recorded covenant bars livestock even with no HOA. Only the original grantor or heirs can lift it, and one holdout heir) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (makes removal challenging if not impossible [The Real Estate Lawyer - gP3fDaUu5Iw @ 00:03:13]. A neighborhood) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (drive shows no horses, so no horses planned.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: hoa_covenant_pull) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Find the governing HOA's exact legal name and pull the recorded covenants. Record the search tools used, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (recording reference, and any covenant that would block the buyer's intended use, such as RVs, livestock, or detached) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (garages.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Ran the Secretary of State corporations search to confirm the HOA's exact name, then pulled the recorded) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (covenants from the gsccca.org index using 'view image,' with the broker covering printing [Real Estate Made Crystal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Clear - okIP6dYiTD4 @ 00:08:27]. Covenants restrict RV parking on lots, so the RV-owner buyer pool is struck from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (the marketing plan.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: mineral_and_surface_rights) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Trace the mineral, timber, and grazing rights through the deed chain. Record any reservations, assignments, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (releases, plus any conservation easement terms, and explain how each severed right changes what the end buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (actually receives at closing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Mineral chain followed through deeds, reservations, assignments, and releases; HOA ownership of common) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (property does not automatically mean ownership of minerals under lots [HOA LAND WARS - CnlqGcAGqOo @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (00:05:01]. A wetland reserve easement covers the back forty: crops cannot be pulled off it, and hunting leases are the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (number one income generator on such land [MissStateExtension - UkiDG5GpG_Y @ 00:02:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: two_offer_structure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Draft the two offers you will present on this lead: a fast cash number and a higher number closing in 90 to 120) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (days. Record each price, its percentage of market value, and the follow-up date for re-sending in writing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Cash offer at $85,000 now; longer-close offer at $117,000 in 90 days, mirroring the Apke example in which) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (about 50% of the hosts' deals were not the highest offer [Apke Brothers - lWYFLEd7PA0 @ 00:19:10]. Both offers are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (mailed in writing and re-sent every 30 days within a five sellers a day conversation routine [Flipping Mastery TV -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (YPqUHvSAZrU @ 00:02:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: exit_structure_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Seller says neighbors let everyone use the dirt drive, but physical access is not legal access, and verbal access) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (means nothing to lenders and title companies [Barndo And Tiny Homes Vision - VIdzLB23cAw @ 00:04:05].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Upgrading the drive would require about 20 feet of surface, 6 to 8 inches of base rock, and 40 to 50 feet of right-of-way) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ([Tim Howell - rtRAjfGZ_nY @ 00:01:20].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: deed_restriction_search) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: List every deed restriction, covenant, or CC&R found in the title search and county clerk's deed abstract. For) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (each, note what it prohibits, who can lift it, and whether actual neighborhood compliance suggests it is still enforced.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Deed abstract pulled before the buyer plans changes [US Realty Training - B_XnC97BYF8 @ 00:03:38]. A) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (recorded covenant bars livestock even with no HOA. Only the original grantor or heirs can lift it, and one holdout heir) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (makes removal challenging if not impossible [The Real Estate Lawyer - gP3fDaUu5Iw @ 00:03:13]. A neighborhood) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (drive shows no horses, so no horses planned.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: hoa_covenant_pull) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Find the governing HOA's exact legal name and pull the recorded covenants. Record the search tools used, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (recording reference, and any covenant that would block the buyer's intended use, such as RVs, livestock, or detached) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (garages.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Ran the Secretary of State corporations search to confirm the HOA's exact name, then pulled the recorded) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (covenants from the gsccca.org index using 'view image,' with the broker covering printing [Real Estate Made Crystal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Clear - okIP6dYiTD4 @ 00:08:27]. Covenants restrict RV parking on lots, so the RV-owner buyer pool is struck from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the marketing plan.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: mineral_and_surface_rights) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Trace the mineral, timber, and grazing rights through the deed chain. Record any reservations, assignments, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (releases, plus any conservation easement terms, and explain how each severed right changes what the end buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (actually receives at closing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Mineral chain followed through deeds, reservations, assignments, and releases; HOA ownership of common) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (property does not automatically mean ownership of minerals under lots [HOA LAND WARS - CnlqGcAGqOo @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:05:01]. A wetland reserve easement covers the back forty: crops cannot be pulled off it, and hunting leases are the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (number one income generator on such land [MissStateExtension - UkiDG5GpG_Y @ 00:02:46].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: two_offer_structure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Draft the two offers you will present on this lead: a fast cash number and a higher number closing in 90 to 120) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (days. Record each price, its percentage of market value, and the follow-up date for re-sending in writing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Cash offer at $85,000 now; longer-close offer at $117,000 in 90 days, mirroring the Apke example in which) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (about 50% of the hosts' deals were not the highest offer [Apke Brothers - lWYFLEd7PA0 @ 00:19:10]. Both offers are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (mailed in writing and re-sent every 30 days within a five sellers a day conversation routine [Flipping Mastery TV -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (YPqUHvSAZrU @ 00:02:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: exit_structure_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Choose between cash close, assignment, and double close for this deal. Record the purchase price as a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (percentage of market value, the projected spread, doubled closing costs, and the specific question mark on the deal or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (market justifying a double close.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 82) Tj ET
 endstream
 endobj
@@ -832,49 +821,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4977 >>
+<< /Length 4650 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Choose between cash close, assignment, and double close for this deal. Record the purchase price as a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (percentage of market value, the projected spread, doubled closing costs, and the specific question mark on the deal or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (market justifying a double close.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Contract sits at 48% of market value, under Michael Bull's 50% cash-close threshold, so the plan is to buy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (outright [Michael Bull - V4qnHYV6EVo @ 00:11:38]. A second lead with a $10,000 spread would net about $4,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (after $5,000 to $6,000 in doubled closing costs, so it gets assigned instead of double closed [Flip With Rick -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (4Ueirfxr5Ww @ 00:05:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: title_company_confirmation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Before signing the purchase contract, list the title companies you called, which ones confirmed they will close) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (both sides, any state cooling-off rule involved, and whether blind or split settlement statements are available and at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (what added fee.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Following Hepler's approach on a Georgia deal, where the seven-day cooling-off period blocked the back) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (close, kept dialing until the ninth of eleven title companies agreed to close both sides, saving a $28,000 spread on 38) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (acres [Clay Hepler - IRJeZQijnxU @ 00:08:08]. Also asked which offices provide blind or split HUDs, sometimes for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (an added fee [Flip With Rick - 4Ueirfxr5Ww @ 00:13:39].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: buyer_earnest_money) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Record the end buyer's name, the non-refundable earnest money amount collected, the date it was received,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (and the spread on the deal. Explain how you will respond if the buyer resists the deposit or demands a different closing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (structure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Buyer deposit set at $1,000 non-refundable, above the $500 floor, because legitimate buyers will pay it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([Sumner Advanced - zyoO3FxrTDQ @ 00:02:25]. Spread is $22,000, clearing the $15,000 double-close minimum. If) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (the buyer pushes to restructure the closing, the deal is not switched to satisfy a difficult buyer; the buyer is replaced) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (instead [Flip With Rick - 4Ueirfxr5Ww @ 00:13:39].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: title_insurance_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Specify the title insurance coverage for both your purchase and the resale. Note whether an owner's policy is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (being purchased on a cash or vacant land buy, and whether an open policy can avoid paying for two new policies.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Cash purchase, so there is no lender's policy at all [House Cashers LLC - Up2OF5KmfcU @ 00:00:31]; an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (owner's policy is ordered because a lender policy gives the buyer zero direct legal protection. Resale expected within) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (about a year, so an open title insurance policy is purchased to avoid paying for two new policies [Sumner Advanced -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (zyoO3FxrTDQ @ 00:01:06].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Do not sign or assign until the perc contingency is written, county approved frontage or a recorded easement is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (confirmed, every restriction and severed right is listed, the exit clears its spread floor, a title company has confirmed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (both sides, and buyer earnest money is in hand.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Contract sits at 48% of market value, under Michael Bull's 50% cash-close threshold, so the plan is to buy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (outright [Michael Bull - V4qnHYV6EVo @ 00:11:38]. A second lead with a $10,000 spread would net about $4,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (after $5,000 to $6,000 in doubled closing costs, so it gets assigned instead of double closed [Flip With Rick -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (4Ueirfxr5Ww @ 00:05:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: title_company_confirmation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Before signing the purchase contract, list the title companies you called, which ones confirmed they will close) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (both sides, any state cooling-off rule involved, and whether blind or split settlement statements are available and at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (what added fee.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Following Hepler's approach on a Georgia deal, where the seven-day cooling-off period blocked the back) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (close, kept dialing until the ninth of eleven title companies agreed to close both sides, saving a $28,000 spread on 38) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (acres [Clay Hepler - IRJeZQijnxU @ 00:08:08]. Also asked which offices provide blind or split HUDs, sometimes for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (an added fee [Flip With Rick - 4Ueirfxr5Ww @ 00:13:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: buyer_earnest_money) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Record the end buyer's name, the non-refundable earnest money amount collected, the date it was received,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (and the spread on the deal. Explain how you will respond if the buyer resists the deposit or demands a different closing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (structure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Buyer deposit set at $1,000 non-refundable, above the $500 floor, because legitimate buyers will pay it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([Sumner Advanced - zyoO3FxrTDQ @ 00:02:25]. Spread is $22,000, clearing the $15,000 double-close minimum. If) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the buyer pushes to restructure the closing, the deal is not switched to satisfy a difficult buyer; the buyer is replaced) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (instead [Flip With Rick - 4Ueirfxr5Ww @ 00:13:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: title_insurance_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Specify the title insurance coverage for both your purchase and the resale. Note whether an owner's policy is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (being purchased on a cash or vacant land buy, and whether an open policy can avoid paying for two new policies.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Cash purchase, so there is no lender's policy at all [House Cashers LLC - Up2OF5KmfcU @ 00:00:31]; an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (owner's policy is ordered because a lender policy gives the buyer zero direct legal protection. Resale expected within) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (about a year, so an open title insurance policy is purchased to avoid paying for two new policies [Sumner Advanced -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (zyoO3FxrTDQ @ 00:01:06].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Do not sign or assign until the perc contingency is written, county approved frontage or a recorded easement is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (confirmed, every restriction and severed right is listed, the exit clears its spread floor, a title company has confirmed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (both sides, and buyer earnest money is in hand.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 82) Tj ET
 endstream
 endobj
@@ -882,21 +869,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
-<< /Length 742 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 21 of 82) Tj ET
 endstream
 endobj
@@ -904,7 +889,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3388 >>
+<< /Length 3642 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -914,33 +899,35 @@ q 0 0 0 RG 54.00 655.70 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 659.70 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 637.48 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 529.73 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 498.08 Tm (Turn the inventory into cash flow by pricing on terms, staying inside the vacant land exemptions and originator) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 482.85 Tm (thresholds, treating buyers as the real asset, and shooting media that sells acreage. Then test whether repositioning the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (land into RV, solar, or battery storage use earns more than a straight resale.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 391.52 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 359.88 Tm (Set a cash price and a terms price for every parcel, multiply the terms price out, and compare both against acquisition) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 344.65 Tm (cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 329.42 Tm (Keep each seller-financed sale vacant with a no-build-before-payoff clause and count owner-occupant deals per person,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 314.20 Tm (not per LLC, against state thresholds.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 298.97 Tm (Run the high-cost test on APR rather than the note rate, and schedule early-payoff reminders before each cashback) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 283.75 Tm (window closes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 268.52 Tm (Research parcel lines, FAA restrictions, and the survey before any drone flight, and qualify every buyer by zip code,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 253.30 Tm (county, and subdivision.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (Before pursuing RV, solar, or battery storage use, model site conversion, underwrite only contracted payments, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (clear zoning and permitting first.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 200.62 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 168.97 Tm (Name: terms_vs_cash_pricing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 153.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 138.52 Tm (Prompt: Set both a cash price and a seller-financed terms price for the parcel. Record the down payment, monthly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 123.30 Tm (payment, term length, and total terms price multiplied out, and compare the result against your acquisition cost and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 108.07 Tm (target sales mix.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 92.85 Tm (Example: Bought near $10,000, priced to sell near $20,000 on terms with 10% down and about $500 a month,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 77.62 Tm (following Abhi's model of roughly 80% terms and 20% cash [REtipster - HpkNhY7WclQ @ 00:09:39]. Terms price) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Turn the inventory into cash flow by pricing on terms, staying inside the vacant land exemptions and originator) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (thresholds, treating buyers as the real asset, and shooting media that sells acreage. Then test whether repositioning the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (land into RV, solar, or battery storage use earns more than a straight resale.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Set a cash price and a terms price for every parcel, multiply the terms price out, and compare both against acquisition) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (cost.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Keep each seller-financed sale vacant with a no-build-before-payoff clause and count owner-occupant deals per person,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (not per LLC, against state thresholds.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Run the high-cost test on APR rather than the note rate, and schedule early-payoff reminders before each cashback) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (window closes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (Research parcel lines, FAA restrictions, and the survey before any drone flight, and qualify every buyer by zip code,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (county, and subdivision.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (Before pursuing RV, solar, or battery storage use, model site conversion, underwrite only contracted payments, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 276.72 Tm (clear zoning and permitting first.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 254.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Name: terms_vs_cash_pricing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (Prompt: Set both a cash price and a seller-financed terms price for the parcel. Record the down payment, monthly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (payment, term length, and total terms price multiplied out, and compare the result against your acquisition cost and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (target sales mix.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (Example: Bought near $10,000, priced to sell near $20,000 on terms with 10% down and about $500 a month,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (following Abhi's model of roughly 80% terms and 20% cash [REtipster - HpkNhY7WclQ @ 00:09:39]. Terms price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (multiplied out the way Jeff does it: 297 down plus 97 a month for 48 months totals 4,953 [Jeff - mM0tCRujCDM @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (00:01:52].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Name: dodd_frank_vacant_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 82) Tj ET
 endstream
 endobj
@@ -948,53 +935,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5566 >>
+<< /Length 5549 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (multiplied out the way Jeff does it: 297 down plus 97 a month for 48 months totals 4,953 [Jeff - mM0tCRujCDM @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (00:01:52].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: dodd_frank_vacant_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Confirm the sale qualifies as vacant land sold to a non-occupant. Record the no-build-before-payoff clause) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (wording, whether any structure or manufactured home could go on within two years, and how you protect the land) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (exemption for this note.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Buyer plans recreational use only. A no-build-before-payoff clause is added because RESPA's land) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (exemption fails if a structure or manufactured home goes on within 2 years using loan proceeds [REtipster -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (m1GoTr9J5TM @ 00:17:36]. Vacant land seems excluded from the special rules in subpart E [REtipster -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (m1GoTr9J5TM @ 00:09:01], so the clause keeps the note inside that exclusion.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: rmlo_threshold_tracker) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Count owner-occupant seller-financed deals you have personally written this year against your state's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (residential mortgage loan originator threshold. Record the threshold, deals already closed, whether entity stacking is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (relied upon, and when a licensed originator must be brought in.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Texas operator holding four owner-occupant notes this year, counted per person rather than per LLC, against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (thresholds of Texas 5, Colorado 3, and California 0 [William Bronchick - ZGvGq-_10yA @ 00:08:25]. One more) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (owner-occupant note fits before a licensed originator is needed. Entity stacking is skipped, since critics call it a blatant) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (attempt to evade [Seller Finance Consultants, Inc. - SB_vfxPYuF8 @ 00:00:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: high_cost_and_rate_structure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Record the note rate, the calculated APR including fees, and the high-cost threshold you are testing against. If) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (balloons are barred, describe any escalating-rate structure you plan to use to encourage the buyer to refinance early.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: High-cost test run on APR, not the note rate, and the note stays under it, following Bronchick's rule: just don't) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (have a high-cost mortgage [William Bronchick - MNznbFmtOwI @ 00:28:44]. Because balloons are barred, rates) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (escalate from 6 to 8 to 10 to 12%, making buyers cry uncle and refinance, which mimics a balloon [William Bronchick) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (- ZGvGq-_10yA @ 00:23:53].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: early_payoff_cashback) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Design the early-payoff incentive for this note. Record the cashback percentage for each payoff window, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (months when reminders go out, and the expected share of borrowers who accept, compared with selling the note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (outright to an investor.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Four-year land note offers 5% back on payoff within 6 months and 2.5% within 12 months; about 10% of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (borrowers take it [REtipster - HpkNhY7WclQ @ 00:11:17]. Reminders are scheduled in months 4 to 5 and 9 to 11 so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (buyers act before each window closes [REtipster - HpkNhY7WclQ @ 00:20:04]. The cash pulled forward replaces) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (selling notes or borrowing from funders.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: buyer_list_asset) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Describe how you will build and qualify your buyer list for this parcel. Record your current cost per buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (lead, the channels used, and the zip codes, counties, and subdivisions each buyer has confirmed interest in.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Buyers are treated as the real asset because acquisition cost climbed from about $5 per Facebook lead to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm ($800 to $1,200 per lead [REtipster - HpkNhY7WclQ @ 00:42:14]. Sellers get texts, but every buyer gets a call and is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Confirm the sale qualifies as vacant land sold to a non-occupant. Record the no-build-before-payoff clause) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (wording, whether any structure or manufactured home could go on within two years, and how you protect the land) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (exemption for this note.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Buyer plans recreational use only. A no-build-before-payoff clause is added because RESPA's land) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (exemption fails if a structure or manufactured home goes on within 2 years using loan proceeds [REtipster -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (m1GoTr9J5TM @ 00:17:36]. Vacant land seems excluded from the special rules in subpart E [REtipster -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (m1GoTr9J5TM @ 00:09:01], so the clause keeps the note inside that exclusion.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: rmlo_threshold_tracker) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Count owner-occupant seller-financed deals you have personally written this year against your state's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (residential mortgage loan originator threshold. Record the threshold, deals already closed, whether entity stacking is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (relied upon, and when a licensed originator must be brought in.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Texas operator holding four owner-occupant notes this year, counted per person rather than per LLC, against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (thresholds of Texas 5, Colorado 3, and California 0 [William Bronchick - ZGvGq-_10yA @ 00:08:25]. One more) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (owner-occupant note fits before a licensed originator is needed. Entity stacking is skipped, since critics call it a blatant) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (attempt to evade [Seller Finance Consultants, Inc. - SB_vfxPYuF8 @ 00:00:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: high_cost_and_rate_structure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Record the note rate, the calculated APR including fees, and the high-cost threshold you are testing against. If) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (balloons are barred, describe any escalating-rate structure you plan to use to encourage the buyer to refinance early.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: High-cost test run on APR, not the note rate, and the note stays under it, following Bronchick's rule: just don't) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (have a high-cost mortgage [William Bronchick - MNznbFmtOwI @ 00:28:44]. Because balloons are barred, rates) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (escalate from 6 to 8 to 10 to 12%, making buyers cry uncle and refinance, which mimics a balloon [William Bronchick) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (- ZGvGq-_10yA @ 00:23:53].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: early_payoff_cashback) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Design the early-payoff incentive for this note. Record the cashback percentage for each payoff window, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (months when reminders go out, and the expected share of borrowers who accept, compared with selling the note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (outright to an investor.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Four-year land note offers 5% back on payoff within 6 months and 2.5% within 12 months; about 10% of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (borrowers take it [REtipster - HpkNhY7WclQ @ 00:11:17]. Reminders are scheduled in months 4 to 5 and 9 to 11 so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (buyers act before each window closes [REtipster - HpkNhY7WclQ @ 00:20:04]. The cash pulled forward replaces) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (selling notes or borrowing from funders.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: buyer_list_asset) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Describe how you will build and qualify your buyer list for this parcel. Record your current cost per buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (lead, the channels used, and the zip codes, counties, and subdivisions each buyer has confirmed interest in.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Buyers are treated as the real asset because acquisition cost climbed from about $5 per Facebook lead to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm ($800 to $1,200 per lead [REtipster - HpkNhY7WclQ @ 00:42:14]. Sellers get texts, but every buyer gets a call and is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (qualified by zip code, city, county, and subdivision in the Flip Force CRM [DGB Media - 4KWC7a6vLcY @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (00:39:07].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: drone_shot_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 82) Tj ET
 endstream
 endobj
@@ -1002,49 +989,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 5069 >>
+<< /Length 4877 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (qualified by zip code, city, county, and subdivision in the Flip Force CRM [DGB Media - 4KWC7a6vLcY @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (00:39:07].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: drone_shot_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Plan the aerial media for this listing. Record the pilot's certification, the FAA airspace check, how the survey) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (lines will be shown, the lens and distance used to avoid neighbors, and the shots that sell acreage and surroundings.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Before flight, the parcel is researched with Google Earth, FAA restrictions, and the survey so the lot lines and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (airspace are known [Matt Wood - ZU1aoe6pwQI @ 00:02:26]. The pilot holds Part 107 certification and delivers an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (add-on package at $125 for five photos or $225 for ten, about five minutes of shooting time [Wyman Gentry -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (ItWPpkhNHto @ 00:03:51].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: rv_use_underwriting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: If the parcel could become an RV park or RV storage lot, record the usable site conversion percentage, number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (of spaces, entry cap rate, projected NOI, and the zoning and permitting status required before any units are built.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Five-acre, $2M RV storage build modeled two ways: 240 spaces returns about 12% cash-on-cash, while 160) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (spaces returns roughly 1%, because poor layout drops conversion to 40% and NOI from about $190k to $115k [The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Owner's Math - xjNh4eemKCs @ 00:18:13]. Zoning cleared first, since one glamping student was shut down for 6-plus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (months [Heather Blankenship - FY9TF9ZkLwk @ 00:32:00].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: solar_lease_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: If a solar developer approaches the landowner, record the option period length, annual rent per acre, escalator,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (lease term, and whether leased acreage matches optioned acreage. Note your plan for selling the lease stream once) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (construction starts.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Offer reviewed: 4-5 year option, then a 30-year lease at $300 to $2,000 per acre per year with a 2% escalator) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm ([LandApp by LandGate - Uaymin1wo40 @ 00:03:33]. Underwrite only lease payments and match lease acreage to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (optioned acreage, since the developer can terminate during the option. Once construction starts, investors pay huge) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (premiums for the stream [LandApp by LandGate - Uaymin1wo40 @ 00:05:18].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: battery_storage_site) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: For a battery storage inquiry, record parcel acreage, distance to the substation, the offered purchase price per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (acre, and the zoning or planning approvals needed. Explain why this use is typically sold rather than leased by the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (landowner.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Fifteen-acre parcel near a substation drew an offer at $30,000 per acre, or $450,000 total. Storage sites of 5 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (15 acres are bought outright rather than leased because the substation is deeded to the utility [LandApp by LandGate -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Uaymin1wo40 @ 00:09:18]. Counterpoint noted for the file: Texas batteries reportedly eat their own lunch.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 176.12 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (Do not list or close a terms sale until the terms price is multiplied out, the no-build clause is in the note,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (owner-occupant deals are counted per person against the state threshold, APR clears the high-cost test, and any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (alternative use has zoning cleared and only contracted payments underwritten.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Plan the aerial media for this listing. Record the pilot's certification, the FAA airspace check, how the survey) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (lines will be shown, the lens and distance used to avoid neighbors, and the shots that sell acreage and surroundings.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Before flight, the parcel is researched with Google Earth, FAA restrictions, and the survey so the lot lines and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (airspace are known [Matt Wood - ZU1aoe6pwQI @ 00:02:26]. The pilot holds Part 107 certification and delivers an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (add-on package at $125 for five photos or $225 for ten, about five minutes of shooting time [Wyman Gentry -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (ItWPpkhNHto @ 00:03:51].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: rv_use_underwriting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: If the parcel could become an RV park or RV storage lot, record the usable site conversion percentage, number) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (of spaces, entry cap rate, projected NOI, and the zoning and permitting status required before any units are built.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Five-acre, $2M RV storage build modeled two ways: 240 spaces returns about 12% cash-on-cash, while 160) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (spaces returns roughly 1%, because poor layout drops conversion to 40% and NOI from about $190k to $115k [The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Owner's Math - xjNh4eemKCs @ 00:18:13]. Zoning cleared first, since one glamping student was shut down for 6-plus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (months [Heather Blankenship - FY9TF9ZkLwk @ 00:32:00].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: solar_lease_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: If a solar developer approaches the landowner, record the option period length, annual rent per acre, escalator,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (lease term, and whether leased acreage matches optioned acreage. Note your plan for selling the lease stream once) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (construction starts.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Offer reviewed: 4-5 year option, then a 30-year lease at $300 to $2,000 per acre per year with a 2% escalator) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ([LandApp by LandGate - Uaymin1wo40 @ 00:03:33]. Underwrite only lease payments and match lease acreage to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (optioned acreage, since the developer can terminate during the option. Once construction starts, investors pay huge) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (premiums for the stream [LandApp by LandGate - Uaymin1wo40 @ 00:05:18].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: battery_storage_site) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: For a battery storage inquiry, record parcel acreage, distance to the substation, the offered purchase price per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (acre, and the zoning or planning approvals needed. Explain why this use is typically sold rather than leased by the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (landowner.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Fifteen-acre parcel near a substation drew an offer at $30,000 per acre, or $450,000 total. Storage sites of 5 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (15 acres are bought outright rather than leased because the substation is deeded to the utility [LandApp by LandGate -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Uaymin1wo40 @ 00:09:18]. Counterpoint noted for the file: Texas batteries reportedly eat their own lunch.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Do not list or close a terms sale until the terms price is multiplied out, the no-build clause is in the note,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (owner-occupant deals are counted per person against the state threshold, APR clears the high-cost test, and any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (alternative use has zoning cleared and only contracted payments underwritten.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 82) Tj ET
 endstream
 endobj
@@ -1052,23 +1037,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 876 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 82) Tj ET
 endstream
 endobj
@@ -5930,584 +5912,584 @@ xref
 0000001179 00000 n 
 0000001956 00000 n 
 0000002102 00000 n 
-0000005630 00000 n 
-0000005778 00000 n 
-0000011400 00000 n 
-0000011548 00000 n 
-0000016272 00000 n 
-0000016420 00000 n 
-0000017143 00000 n 
-0000017291 00000 n 
-0000020968 00000 n 
-0000021116 00000 n 
-0000026497 00000 n 
-0000026645 00000 n 
-0000031650 00000 n 
-0000031798 00000 n 
-0000032591 00000 n 
-0000032739 00000 n 
-0000036298 00000 n 
-0000036446 00000 n 
-0000041999 00000 n 
-0000042147 00000 n 
-0000046753 00000 n 
-0000046901 00000 n 
-0000047561 00000 n 
-0000047709 00000 n 
-0000051358 00000 n 
-0000051506 00000 n 
-0000057021 00000 n 
-0000057169 00000 n 
-0000062280 00000 n 
-0000062428 00000 n 
-0000063356 00000 n 
-0000063504 00000 n 
-0000067077 00000 n 
-0000067225 00000 n 
-0000072803 00000 n 
-0000072951 00000 n 
-0000077981 00000 n 
-0000078129 00000 n 
-0000078923 00000 n 
-0000079071 00000 n 
-0000082512 00000 n 
-0000082660 00000 n 
-0000088279 00000 n 
-0000088427 00000 n 
-0000093549 00000 n 
-0000093697 00000 n 
-0000094625 00000 n 
-0000094801 00000 n 
-0000094978 00000 n 
-0000095154 00000 n 
-0000095331 00000 n 
-0000095507 00000 n 
-0000095684 00000 n 
-0000095884 00000 n 
-0000100819 00000 n 
-0000100995 00000 n 
-0000101172 00000 n 
-0000101350 00000 n 
-0000101529 00000 n 
-0000101707 00000 n 
-0000101886 00000 n 
-0000102062 00000 n 
-0000102239 00000 n 
-0000102453 00000 n 
-0000107433 00000 n 
-0000107609 00000 n 
-0000107786 00000 n 
-0000107963 00000 n 
-0000108141 00000 n 
-0000108317 00000 n 
-0000108494 00000 n 
-0000108669 00000 n 
-0000108844 00000 n 
-0000109058 00000 n 
-0000114206 00000 n 
-0000114383 00000 n 
-0000114561 00000 n 
-0000114738 00000 n 
-0000114916 00000 n 
-0000115092 00000 n 
-0000115269 00000 n 
-0000115469 00000 n 
-0000120383 00000 n 
-0000120558 00000 n 
-0000120734 00000 n 
-0000120910 00000 n 
-0000121087 00000 n 
-0000121263 00000 n 
-0000121440 00000 n 
-0000121617 00000 n 
-0000121795 00000 n 
-0000122011 00000 n 
-0000127121 00000 n 
-0000127298 00000 n 
-0000127476 00000 n 
-0000127651 00000 n 
-0000127827 00000 n 
-0000128005 00000 n 
-0000128184 00000 n 
-0000128360 00000 n 
-0000128537 00000 n 
-0000128761 00000 n 
-0000133702 00000 n 
-0000133879 00000 n 
-0000134057 00000 n 
-0000134233 00000 n 
-0000134410 00000 n 
-0000134587 00000 n 
-0000134765 00000 n 
-0000134940 00000 n 
-0000135115 00000 n 
-0000135339 00000 n 
-0000140488 00000 n 
-0000140665 00000 n 
-0000140843 00000 n 
-0000141020 00000 n 
-0000141198 00000 n 
-0000141375 00000 n 
-0000141553 00000 n 
-0000141761 00000 n 
-0000146532 00000 n 
-0000146710 00000 n 
-0000146889 00000 n 
-0000147066 00000 n 
-0000147244 00000 n 
-0000147421 00000 n 
-0000147599 00000 n 
-0000147775 00000 n 
-0000147952 00000 n 
-0000148176 00000 n 
-0000153387 00000 n 
-0000153563 00000 n 
-0000153740 00000 n 
-0000153917 00000 n 
-0000154095 00000 n 
-0000154272 00000 n 
-0000154450 00000 n 
-0000154628 00000 n 
-0000154807 00000 n 
-0000155031 00000 n 
-0000159914 00000 n 
-0000160091 00000 n 
-0000160269 00000 n 
-0000160446 00000 n 
-0000160624 00000 n 
-0000160801 00000 n 
-0000160979 00000 n 
-0000161155 00000 n 
-0000161331 00000 n 
-0000161555 00000 n 
-0000166634 00000 n 
-0000166811 00000 n 
-0000166989 00000 n 
-0000167167 00000 n 
-0000167346 00000 n 
-0000167523 00000 n 
-0000167701 00000 n 
-0000167909 00000 n 
-0000172912 00000 n 
-0000173089 00000 n 
-0000173267 00000 n 
-0000173445 00000 n 
-0000173624 00000 n 
-0000173802 00000 n 
-0000173981 00000 n 
-0000174159 00000 n 
-0000174338 00000 n 
-0000174562 00000 n 
-0000179420 00000 n 
-0000179597 00000 n 
-0000179775 00000 n 
-0000179953 00000 n 
-0000180132 00000 n 
-0000180309 00000 n 
-0000180487 00000 n 
-0000180664 00000 n 
-0000180842 00000 n 
-0000181066 00000 n 
-0000185952 00000 n 
-0000186129 00000 n 
-0000186307 00000 n 
-0000186484 00000 n 
-0000186662 00000 n 
-0000186840 00000 n 
-0000187019 00000 n 
-0000187194 00000 n 
-0000187410 00000 n 
-0000192438 00000 n 
-0000192616 00000 n 
-0000192793 00000 n 
-0000192971 00000 n 
-0000193148 00000 n 
-0000193326 00000 n 
-0000193503 00000 n 
-0000193681 00000 n 
-0000193897 00000 n 
-0000199235 00000 n 
-0000199412 00000 n 
-0000199590 00000 n 
-0000199766 00000 n 
-0000199943 00000 n 
-0000200119 00000 n 
-0000200296 00000 n 
-0000200473 00000 n 
-0000200651 00000 n 
-0000200875 00000 n 
-0000205846 00000 n 
-0000206024 00000 n 
-0000206203 00000 n 
-0000206379 00000 n 
-0000206556 00000 n 
-0000206733 00000 n 
-0000206911 00000 n 
-0000207088 00000 n 
-0000207266 00000 n 
-0000207490 00000 n 
-0000212440 00000 n 
-0000212617 00000 n 
-0000212795 00000 n 
-0000212972 00000 n 
-0000213150 00000 n 
-0000213327 00000 n 
-0000213505 00000 n 
-0000213681 00000 n 
-0000213857 00000 n 
-0000214081 00000 n 
-0000219193 00000 n 
-0000219369 00000 n 
-0000219546 00000 n 
-0000219722 00000 n 
-0000219899 00000 n 
-0000220076 00000 n 
-0000220254 00000 n 
-0000220462 00000 n 
-0000225531 00000 n 
-0000225708 00000 n 
-0000225886 00000 n 
-0000226063 00000 n 
-0000226241 00000 n 
-0000226418 00000 n 
-0000226596 00000 n 
-0000226773 00000 n 
-0000226951 00000 n 
-0000227175 00000 n 
-0000232505 00000 n 
-0000232682 00000 n 
-0000232860 00000 n 
-0000233037 00000 n 
-0000233215 00000 n 
-0000233392 00000 n 
-0000233570 00000 n 
-0000233747 00000 n 
-0000233924 00000 n 
-0000234148 00000 n 
-0000239587 00000 n 
-0000239764 00000 n 
-0000239942 00000 n 
-0000240119 00000 n 
-0000240297 00000 n 
-0000240474 00000 n 
-0000240652 00000 n 
-0000240860 00000 n 
-0000246113 00000 n 
-0000246291 00000 n 
-0000246470 00000 n 
-0000246646 00000 n 
-0000246823 00000 n 
-0000247000 00000 n 
-0000247178 00000 n 
-0000247355 00000 n 
-0000247533 00000 n 
-0000247757 00000 n 
-0000252977 00000 n 
-0000253155 00000 n 
-0000253334 00000 n 
-0000253511 00000 n 
-0000253689 00000 n 
-0000253865 00000 n 
-0000254042 00000 n 
-0000254218 00000 n 
-0000254394 00000 n 
-0000254618 00000 n 
-0000260181 00000 n 
-0000260358 00000 n 
-0000260536 00000 n 
-0000260713 00000 n 
-0000260891 00000 n 
-0000261067 00000 n 
-0000261244 00000 n 
-0000261452 00000 n 
-0000266624 00000 n 
-0000266801 00000 n 
-0000266979 00000 n 
-0000267156 00000 n 
-0000267334 00000 n 
-0000267511 00000 n 
-0000267689 00000 n 
-0000267864 00000 n 
-0000268040 00000 n 
-0000268264 00000 n 
-0000273659 00000 n 
-0000273836 00000 n 
-0000274014 00000 n 
-0000274191 00000 n 
-0000274369 00000 n 
-0000274546 00000 n 
-0000274724 00000 n 
-0000274932 00000 n 
-0000280332 00000 n 
-0000280509 00000 n 
-0000280687 00000 n 
-0000280865 00000 n 
-0000281044 00000 n 
-0000281221 00000 n 
-0000281399 00000 n 
-0000281575 00000 n 
-0000281752 00000 n 
-0000281976 00000 n 
-0000287261 00000 n 
-0000287438 00000 n 
-0000287616 00000 n 
-0000287793 00000 n 
-0000287971 00000 n 
-0000288148 00000 n 
-0000288326 00000 n 
-0000288534 00000 n 
-0000293953 00000 n 
-0000294129 00000 n 
-0000294306 00000 n 
-0000294482 00000 n 
-0000294659 00000 n 
-0000294836 00000 n 
-0000295014 00000 n 
-0000295222 00000 n 
-0000300630 00000 n 
-0000300807 00000 n 
-0000300985 00000 n 
-0000301161 00000 n 
-0000301338 00000 n 
-0000301515 00000 n 
-0000301693 00000 n 
-0000301870 00000 n 
-0000302048 00000 n 
-0000302272 00000 n 
-0000307773 00000 n 
-0000307950 00000 n 
-0000308128 00000 n 
-0000308305 00000 n 
-0000308483 00000 n 
-0000308659 00000 n 
-0000308836 00000 n 
-0000309011 00000 n 
-0000309227 00000 n 
-0000314489 00000 n 
-0000314667 00000 n 
-0000314844 00000 n 
-0000315022 00000 n 
-0000315199 00000 n 
-0000315377 00000 n 
-0000315554 00000 n 
-0000315732 00000 n 
-0000315948 00000 n 
-0000320990 00000 n 
-0000321167 00000 n 
-0000321345 00000 n 
-0000321521 00000 n 
-0000321698 00000 n 
-0000321875 00000 n 
-0000322053 00000 n 
-0000322229 00000 n 
-0000322406 00000 n 
-0000322630 00000 n 
-0000327793 00000 n 
-0000327970 00000 n 
-0000328148 00000 n 
-0000328325 00000 n 
-0000328503 00000 n 
-0000328680 00000 n 
-0000328858 00000 n 
-0000329033 00000 n 
-0000329209 00000 n 
-0000329433 00000 n 
-0000334721 00000 n 
-0000334898 00000 n 
-0000335076 00000 n 
-0000335253 00000 n 
-0000335431 00000 n 
-0000335608 00000 n 
-0000335786 00000 n 
-0000335994 00000 n 
-0000341019 00000 n 
-0000341196 00000 n 
-0000341374 00000 n 
-0000341551 00000 n 
-0000341729 00000 n 
-0000341907 00000 n 
-0000342086 00000 n 
-0000342264 00000 n 
-0000342443 00000 n 
-0000342667 00000 n 
-0000347813 00000 n 
-0000347990 00000 n 
-0000348168 00000 n 
-0000348345 00000 n 
-0000348523 00000 n 
-0000348699 00000 n 
-0000348876 00000 n 
-0000349053 00000 n 
-0000349231 00000 n 
-0000349455 00000 n 
-0000354339 00000 n 
-0000354516 00000 n 
-0000354694 00000 n 
-0000354871 00000 n 
-0000355049 00000 n 
-0000355227 00000 n 
-0000355406 00000 n 
-0000355581 00000 n 
-0000355757 00000 n 
-0000355981 00000 n 
-0000361029 00000 n 
-0000361206 00000 n 
-0000361384 00000 n 
-0000361561 00000 n 
-0000361739 00000 n 
-0000361916 00000 n 
-0000362094 00000 n 
-0000362302 00000 n 
-0000367369 00000 n 
-0000367546 00000 n 
-0000367724 00000 n 
-0000367900 00000 n 
-0000368077 00000 n 
-0000368255 00000 n 
-0000368434 00000 n 
-0000368612 00000 n 
-0000368791 00000 n 
-0000369015 00000 n 
-0000374225 00000 n 
-0000374402 00000 n 
-0000374580 00000 n 
-0000374757 00000 n 
-0000374935 00000 n 
-0000375112 00000 n 
-0000375290 00000 n 
-0000375467 00000 n 
-0000375645 00000 n 
-0000375869 00000 n 
-0000381039 00000 n 
-0000381216 00000 n 
-0000381394 00000 n 
-0000381571 00000 n 
-0000381749 00000 n 
-0000381926 00000 n 
-0000382104 00000 n 
-0000382279 00000 n 
-0000382455 00000 n 
-0000382679 00000 n 
-0000387764 00000 n 
-0000387941 00000 n 
-0000388119 00000 n 
-0000388296 00000 n 
-0000388474 00000 n 
-0000388650 00000 n 
-0000388827 00000 n 
-0000389035 00000 n 
-0000394284 00000 n 
-0000394461 00000 n 
-0000394639 00000 n 
-0000394816 00000 n 
-0000394994 00000 n 
-0000395171 00000 n 
-0000395349 00000 n 
-0000395526 00000 n 
-0000395704 00000 n 
-0000395928 00000 n 
-0000401001 00000 n 
-0000401178 00000 n 
-0000401356 00000 n 
-0000401533 00000 n 
-0000401711 00000 n 
-0000401888 00000 n 
-0000402066 00000 n 
-0000402244 00000 n 
-0000402423 00000 n 
-0000402647 00000 n 
-0000407906 00000 n 
-0000408082 00000 n 
-0000408259 00000 n 
-0000408436 00000 n 
-0000408614 00000 n 
-0000408790 00000 n 
-0000408967 00000 n 
-0000409143 00000 n 
-0000409320 00000 n 
-0000409544 00000 n 
-0000414499 00000 n 
-0000414676 00000 n 
-0000414854 00000 n 
-0000415032 00000 n 
-0000415211 00000 n 
-0000415387 00000 n 
-0000415564 00000 n 
-0000415772 00000 n 
-0000420857 00000 n 
-0000421035 00000 n 
-0000421214 00000 n 
-0000421391 00000 n 
-0000421569 00000 n 
-0000421746 00000 n 
-0000421924 00000 n 
-0000422102 00000 n 
-0000422281 00000 n 
-0000422505 00000 n 
-0000427869 00000 n 
-0000428046 00000 n 
-0000428224 00000 n 
-0000428400 00000 n 
-0000428577 00000 n 
-0000428754 00000 n 
-0000428932 00000 n 
-0000429109 00000 n 
-0000429287 00000 n 
-0000429511 00000 n 
-0000434320 00000 n 
-0000434497 00000 n 
-0000434675 00000 n 
-0000434852 00000 n 
-0000435030 00000 n 
-0000435206 00000 n 
-0000435383 00000 n 
-0000435560 00000 n 
-0000435737 00000 n 
-0000435961 00000 n 
-0000441082 00000 n 
-0000441259 00000 n 
-0000441437 00000 n 
-0000441614 00000 n 
-0000441792 00000 n 
-0000441967 00000 n 
-0000442143 00000 n 
-0000442351 00000 n 
-0000447496 00000 n 
-0000447673 00000 n 
-0000447851 00000 n 
-0000448029 00000 n 
-0000448208 00000 n 
-0000448385 00000 n 
-0000448563 00000 n 
-0000448740 00000 n 
-0000448918 00000 n 
-0000449142 00000 n 
-0000454480 00000 n 
-0000454657 00000 n 
-0000454835 00000 n 
-0000455012 00000 n 
-0000455190 00000 n 
-0000455367 00000 n 
-0000455545 00000 n 
-0000455722 00000 n 
-0000455900 00000 n 
-0000456124 00000 n 
-0000461130 00000 n 
-0000461308 00000 n 
-0000461487 00000 n 
-0000461663 00000 n 
-0000461840 00000 n 
-0000462018 00000 n 
-0000462197 00000 n 
-0000462373 00000 n 
-0000462550 00000 n 
-0000462774 00000 n 
-0000468018 00000 n 
-0000468195 00000 n 
-0000468373 00000 n 
-0000468549 00000 n 
+0000005928 00000 n 
+0000006076 00000 n 
+0000011786 00000 n 
+0000011934 00000 n 
+0000016177 00000 n 
+0000016325 00000 n 
+0000016984 00000 n 
+0000017132 00000 n 
+0000021089 00000 n 
+0000021237 00000 n 
+0000026622 00000 n 
+0000026770 00000 n 
+0000031403 00000 n 
+0000031551 00000 n 
+0000032274 00000 n 
+0000032422 00000 n 
+0000036268 00000 n 
+0000036416 00000 n 
+0000042057 00000 n 
+0000042205 00000 n 
+0000046277 00000 n 
+0000046425 00000 n 
+0000047085 00000 n 
+0000047233 00000 n 
+0000051082 00000 n 
+0000051230 00000 n 
+0000056658 00000 n 
+0000056806 00000 n 
+0000061849 00000 n 
+0000061997 00000 n 
+0000062721 00000 n 
+0000062869 00000 n 
+0000066724 00000 n 
+0000066872 00000 n 
+0000072471 00000 n 
+0000072619 00000 n 
+0000077322 00000 n 
+0000077470 00000 n 
+0000078130 00000 n 
+0000078278 00000 n 
+0000081973 00000 n 
+0000082121 00000 n 
+0000087723 00000 n 
+0000087871 00000 n 
+0000092801 00000 n 
+0000092949 00000 n 
+0000093673 00000 n 
+0000093849 00000 n 
+0000094026 00000 n 
+0000094202 00000 n 
+0000094379 00000 n 
+0000094555 00000 n 
+0000094732 00000 n 
+0000094932 00000 n 
+0000099867 00000 n 
+0000100043 00000 n 
+0000100220 00000 n 
+0000100398 00000 n 
+0000100577 00000 n 
+0000100755 00000 n 
+0000100934 00000 n 
+0000101110 00000 n 
+0000101287 00000 n 
+0000101501 00000 n 
+0000106481 00000 n 
+0000106657 00000 n 
+0000106834 00000 n 
+0000107011 00000 n 
+0000107189 00000 n 
+0000107365 00000 n 
+0000107542 00000 n 
+0000107717 00000 n 
+0000107892 00000 n 
+0000108106 00000 n 
+0000113254 00000 n 
+0000113431 00000 n 
+0000113609 00000 n 
+0000113786 00000 n 
+0000113964 00000 n 
+0000114140 00000 n 
+0000114317 00000 n 
+0000114517 00000 n 
+0000119431 00000 n 
+0000119606 00000 n 
+0000119782 00000 n 
+0000119958 00000 n 
+0000120135 00000 n 
+0000120311 00000 n 
+0000120488 00000 n 
+0000120665 00000 n 
+0000120843 00000 n 
+0000121059 00000 n 
+0000126169 00000 n 
+0000126346 00000 n 
+0000126524 00000 n 
+0000126699 00000 n 
+0000126875 00000 n 
+0000127053 00000 n 
+0000127232 00000 n 
+0000127408 00000 n 
+0000127585 00000 n 
+0000127809 00000 n 
+0000132750 00000 n 
+0000132927 00000 n 
+0000133105 00000 n 
+0000133281 00000 n 
+0000133458 00000 n 
+0000133635 00000 n 
+0000133813 00000 n 
+0000133988 00000 n 
+0000134163 00000 n 
+0000134387 00000 n 
+0000139536 00000 n 
+0000139713 00000 n 
+0000139891 00000 n 
+0000140068 00000 n 
+0000140246 00000 n 
+0000140423 00000 n 
+0000140601 00000 n 
+0000140809 00000 n 
+0000145580 00000 n 
+0000145758 00000 n 
+0000145937 00000 n 
+0000146114 00000 n 
+0000146292 00000 n 
+0000146469 00000 n 
+0000146647 00000 n 
+0000146823 00000 n 
+0000147000 00000 n 
+0000147224 00000 n 
+0000152435 00000 n 
+0000152611 00000 n 
+0000152788 00000 n 
+0000152965 00000 n 
+0000153143 00000 n 
+0000153320 00000 n 
+0000153498 00000 n 
+0000153676 00000 n 
+0000153855 00000 n 
+0000154079 00000 n 
+0000158962 00000 n 
+0000159139 00000 n 
+0000159317 00000 n 
+0000159494 00000 n 
+0000159672 00000 n 
+0000159849 00000 n 
+0000160027 00000 n 
+0000160203 00000 n 
+0000160379 00000 n 
+0000160603 00000 n 
+0000165682 00000 n 
+0000165859 00000 n 
+0000166037 00000 n 
+0000166215 00000 n 
+0000166394 00000 n 
+0000166571 00000 n 
+0000166749 00000 n 
+0000166957 00000 n 
+0000171960 00000 n 
+0000172137 00000 n 
+0000172315 00000 n 
+0000172493 00000 n 
+0000172672 00000 n 
+0000172850 00000 n 
+0000173029 00000 n 
+0000173207 00000 n 
+0000173386 00000 n 
+0000173610 00000 n 
+0000178468 00000 n 
+0000178645 00000 n 
+0000178823 00000 n 
+0000179001 00000 n 
+0000179180 00000 n 
+0000179357 00000 n 
+0000179535 00000 n 
+0000179712 00000 n 
+0000179890 00000 n 
+0000180114 00000 n 
+0000185000 00000 n 
+0000185177 00000 n 
+0000185355 00000 n 
+0000185532 00000 n 
+0000185710 00000 n 
+0000185888 00000 n 
+0000186067 00000 n 
+0000186242 00000 n 
+0000186458 00000 n 
+0000191486 00000 n 
+0000191664 00000 n 
+0000191841 00000 n 
+0000192019 00000 n 
+0000192196 00000 n 
+0000192374 00000 n 
+0000192551 00000 n 
+0000192729 00000 n 
+0000192945 00000 n 
+0000198283 00000 n 
+0000198460 00000 n 
+0000198638 00000 n 
+0000198814 00000 n 
+0000198991 00000 n 
+0000199167 00000 n 
+0000199344 00000 n 
+0000199521 00000 n 
+0000199699 00000 n 
+0000199923 00000 n 
+0000204894 00000 n 
+0000205072 00000 n 
+0000205251 00000 n 
+0000205427 00000 n 
+0000205604 00000 n 
+0000205781 00000 n 
+0000205959 00000 n 
+0000206136 00000 n 
+0000206314 00000 n 
+0000206538 00000 n 
+0000211488 00000 n 
+0000211665 00000 n 
+0000211843 00000 n 
+0000212020 00000 n 
+0000212198 00000 n 
+0000212375 00000 n 
+0000212553 00000 n 
+0000212729 00000 n 
+0000212905 00000 n 
+0000213129 00000 n 
+0000218241 00000 n 
+0000218417 00000 n 
+0000218594 00000 n 
+0000218770 00000 n 
+0000218947 00000 n 
+0000219124 00000 n 
+0000219302 00000 n 
+0000219510 00000 n 
+0000224579 00000 n 
+0000224756 00000 n 
+0000224934 00000 n 
+0000225111 00000 n 
+0000225289 00000 n 
+0000225466 00000 n 
+0000225644 00000 n 
+0000225821 00000 n 
+0000225999 00000 n 
+0000226223 00000 n 
+0000231553 00000 n 
+0000231730 00000 n 
+0000231908 00000 n 
+0000232085 00000 n 
+0000232263 00000 n 
+0000232440 00000 n 
+0000232618 00000 n 
+0000232795 00000 n 
+0000232972 00000 n 
+0000233196 00000 n 
+0000238635 00000 n 
+0000238812 00000 n 
+0000238990 00000 n 
+0000239167 00000 n 
+0000239345 00000 n 
+0000239522 00000 n 
+0000239700 00000 n 
+0000239908 00000 n 
+0000245161 00000 n 
+0000245339 00000 n 
+0000245518 00000 n 
+0000245694 00000 n 
+0000245871 00000 n 
+0000246048 00000 n 
+0000246226 00000 n 
+0000246403 00000 n 
+0000246581 00000 n 
+0000246805 00000 n 
+0000252025 00000 n 
+0000252203 00000 n 
+0000252382 00000 n 
+0000252559 00000 n 
+0000252737 00000 n 
+0000252913 00000 n 
+0000253090 00000 n 
+0000253266 00000 n 
+0000253442 00000 n 
+0000253666 00000 n 
+0000259229 00000 n 
+0000259406 00000 n 
+0000259584 00000 n 
+0000259761 00000 n 
+0000259939 00000 n 
+0000260115 00000 n 
+0000260292 00000 n 
+0000260500 00000 n 
+0000265672 00000 n 
+0000265849 00000 n 
+0000266027 00000 n 
+0000266204 00000 n 
+0000266382 00000 n 
+0000266559 00000 n 
+0000266737 00000 n 
+0000266912 00000 n 
+0000267088 00000 n 
+0000267312 00000 n 
+0000272707 00000 n 
+0000272884 00000 n 
+0000273062 00000 n 
+0000273239 00000 n 
+0000273417 00000 n 
+0000273594 00000 n 
+0000273772 00000 n 
+0000273980 00000 n 
+0000279380 00000 n 
+0000279557 00000 n 
+0000279735 00000 n 
+0000279913 00000 n 
+0000280092 00000 n 
+0000280269 00000 n 
+0000280447 00000 n 
+0000280623 00000 n 
+0000280800 00000 n 
+0000281024 00000 n 
+0000286309 00000 n 
+0000286486 00000 n 
+0000286664 00000 n 
+0000286841 00000 n 
+0000287019 00000 n 
+0000287196 00000 n 
+0000287374 00000 n 
+0000287582 00000 n 
+0000293001 00000 n 
+0000293177 00000 n 
+0000293354 00000 n 
+0000293530 00000 n 
+0000293707 00000 n 
+0000293884 00000 n 
+0000294062 00000 n 
+0000294270 00000 n 
+0000299678 00000 n 
+0000299855 00000 n 
+0000300033 00000 n 
+0000300209 00000 n 
+0000300386 00000 n 
+0000300563 00000 n 
+0000300741 00000 n 
+0000300918 00000 n 
+0000301096 00000 n 
+0000301320 00000 n 
+0000306821 00000 n 
+0000306998 00000 n 
+0000307176 00000 n 
+0000307353 00000 n 
+0000307531 00000 n 
+0000307707 00000 n 
+0000307884 00000 n 
+0000308059 00000 n 
+0000308275 00000 n 
+0000313537 00000 n 
+0000313715 00000 n 
+0000313892 00000 n 
+0000314070 00000 n 
+0000314247 00000 n 
+0000314425 00000 n 
+0000314602 00000 n 
+0000314780 00000 n 
+0000314996 00000 n 
+0000320038 00000 n 
+0000320215 00000 n 
+0000320393 00000 n 
+0000320569 00000 n 
+0000320746 00000 n 
+0000320923 00000 n 
+0000321101 00000 n 
+0000321277 00000 n 
+0000321454 00000 n 
+0000321678 00000 n 
+0000326841 00000 n 
+0000327018 00000 n 
+0000327196 00000 n 
+0000327373 00000 n 
+0000327551 00000 n 
+0000327728 00000 n 
+0000327906 00000 n 
+0000328081 00000 n 
+0000328257 00000 n 
+0000328481 00000 n 
+0000333769 00000 n 
+0000333946 00000 n 
+0000334124 00000 n 
+0000334301 00000 n 
+0000334479 00000 n 
+0000334656 00000 n 
+0000334834 00000 n 
+0000335042 00000 n 
+0000340067 00000 n 
+0000340244 00000 n 
+0000340422 00000 n 
+0000340599 00000 n 
+0000340777 00000 n 
+0000340955 00000 n 
+0000341134 00000 n 
+0000341312 00000 n 
+0000341491 00000 n 
+0000341715 00000 n 
+0000346861 00000 n 
+0000347038 00000 n 
+0000347216 00000 n 
+0000347393 00000 n 
+0000347571 00000 n 
+0000347747 00000 n 
+0000347924 00000 n 
+0000348101 00000 n 
+0000348279 00000 n 
+0000348503 00000 n 
+0000353387 00000 n 
+0000353564 00000 n 
+0000353742 00000 n 
+0000353919 00000 n 
+0000354097 00000 n 
+0000354275 00000 n 
+0000354454 00000 n 
+0000354629 00000 n 
+0000354805 00000 n 
+0000355029 00000 n 
+0000360077 00000 n 
+0000360254 00000 n 
+0000360432 00000 n 
+0000360609 00000 n 
+0000360787 00000 n 
+0000360964 00000 n 
+0000361142 00000 n 
+0000361350 00000 n 
+0000366417 00000 n 
+0000366594 00000 n 
+0000366772 00000 n 
+0000366948 00000 n 
+0000367125 00000 n 
+0000367303 00000 n 
+0000367482 00000 n 
+0000367660 00000 n 
+0000367839 00000 n 
+0000368063 00000 n 
+0000373273 00000 n 
+0000373450 00000 n 
+0000373628 00000 n 
+0000373805 00000 n 
+0000373983 00000 n 
+0000374160 00000 n 
+0000374338 00000 n 
+0000374515 00000 n 
+0000374693 00000 n 
+0000374917 00000 n 
+0000380087 00000 n 
+0000380264 00000 n 
+0000380442 00000 n 
+0000380619 00000 n 
+0000380797 00000 n 
+0000380974 00000 n 
+0000381152 00000 n 
+0000381327 00000 n 
+0000381503 00000 n 
+0000381727 00000 n 
+0000386812 00000 n 
+0000386989 00000 n 
+0000387167 00000 n 
+0000387344 00000 n 
+0000387522 00000 n 
+0000387698 00000 n 
+0000387875 00000 n 
+0000388083 00000 n 
+0000393332 00000 n 
+0000393509 00000 n 
+0000393687 00000 n 
+0000393864 00000 n 
+0000394042 00000 n 
+0000394219 00000 n 
+0000394397 00000 n 
+0000394574 00000 n 
+0000394752 00000 n 
+0000394976 00000 n 
+0000400049 00000 n 
+0000400226 00000 n 
+0000400404 00000 n 
+0000400581 00000 n 
+0000400759 00000 n 
+0000400936 00000 n 
+0000401114 00000 n 
+0000401292 00000 n 
+0000401471 00000 n 
+0000401695 00000 n 
+0000406954 00000 n 
+0000407130 00000 n 
+0000407307 00000 n 
+0000407484 00000 n 
+0000407662 00000 n 
+0000407838 00000 n 
+0000408015 00000 n 
+0000408191 00000 n 
+0000408368 00000 n 
+0000408592 00000 n 
+0000413547 00000 n 
+0000413724 00000 n 
+0000413902 00000 n 
+0000414080 00000 n 
+0000414259 00000 n 
+0000414435 00000 n 
+0000414612 00000 n 
+0000414820 00000 n 
+0000419905 00000 n 
+0000420083 00000 n 
+0000420262 00000 n 
+0000420439 00000 n 
+0000420617 00000 n 
+0000420794 00000 n 
+0000420972 00000 n 
+0000421150 00000 n 
+0000421329 00000 n 
+0000421553 00000 n 
+0000426917 00000 n 
+0000427094 00000 n 
+0000427272 00000 n 
+0000427448 00000 n 
+0000427625 00000 n 
+0000427802 00000 n 
+0000427980 00000 n 
+0000428157 00000 n 
+0000428335 00000 n 
+0000428559 00000 n 
+0000433368 00000 n 
+0000433545 00000 n 
+0000433723 00000 n 
+0000433900 00000 n 
+0000434078 00000 n 
+0000434254 00000 n 
+0000434431 00000 n 
+0000434608 00000 n 
+0000434785 00000 n 
+0000435009 00000 n 
+0000440130 00000 n 
+0000440307 00000 n 
+0000440485 00000 n 
+0000440662 00000 n 
+0000440840 00000 n 
+0000441015 00000 n 
+0000441191 00000 n 
+0000441399 00000 n 
+0000446544 00000 n 
+0000446721 00000 n 
+0000446899 00000 n 
+0000447077 00000 n 
+0000447256 00000 n 
+0000447433 00000 n 
+0000447611 00000 n 
+0000447788 00000 n 
+0000447966 00000 n 
+0000448190 00000 n 
+0000453528 00000 n 
+0000453705 00000 n 
+0000453883 00000 n 
+0000454060 00000 n 
+0000454238 00000 n 
+0000454415 00000 n 
+0000454593 00000 n 
+0000454770 00000 n 
+0000454948 00000 n 
+0000455172 00000 n 
+0000460178 00000 n 
+0000460356 00000 n 
+0000460535 00000 n 
+0000460711 00000 n 
+0000460888 00000 n 
+0000461066 00000 n 
+0000461245 00000 n 
+0000461421 00000 n 
+0000461598 00000 n 
+0000461822 00000 n 
+0000467066 00000 n 
+0000467243 00000 n 
+0000467421 00000 n 
+0000467597 00000 n 
 trailer
 << /Size 586 /Root 1 0 R >>
 startxref
-470275
+469323
 %%EOF

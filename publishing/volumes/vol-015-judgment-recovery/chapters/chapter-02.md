@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Judgment buyers and collectors agree the deal starts with paper: Lance, a California private investigator collecting since 2001, converts a client's $10,000 judgment into a notarized assignment plus an agreement to purchase judgment, files it with the court, then collects on a 50/50 split or charges an assignment fee to cover court, writ and sheriff costs. Cynthia Schmidt, with 90 satisfied judgments, buys for cash or future pay at 15 to 20 percent to the original creditor and pitches $500 buys of $5,000 judgments settled at $1,500. Greg of Ford Judgment Recovery leans on 25 percent wage garnishment, liens and till taps. Lawyers and paralegal trainers draw hard UPL lines, Florida counsel fought over whether an unapproved settlement order is void, and Lee Aitken warns that first written notice to the debtor wins priority.
+Judgment buyers and collectors agree the deal starts with paper: Lance, a California private investigator collecting since 2001, converts a client's $10,000 judgment into a notarized assignment plus an agreement to purchase judgment, files it with the court, then collects on a 50/50 split or charges an assignment fee to cover court, writ and sheriff costs. Cynthia Schmidt, with 90 satisfied judgments, buys for cash or future pay at 15 to 20 percent to the original creditor and pitches $500 buys of $5,000 judgments settled at $1,500. Greg of Ford Judgment Recovery leans on 25 percent wage garnishment, liens and till taps. Lawyers and paralegal trainers draw hard UPL lines, Florida counsel fought over whether an unapproved settlement order is void, and Lee Aitken warns that first written notice to the debtor wins priority. [cynthia schmidt — t_Wf5tSZn4s @ 00:02:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Contingency Assignment Split | 50/50 split with no fees charged to the judgment creditor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Judgment Recovery Training Online ([L2dopNFjS6s @ 00:03:19]) |
-| Future-Pay Purchase Share | 15 to 20 percent of collections paid back to the original creditor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | cynthia schmidt ([t_Wf5tSZn4s @ 00:01:25]) |
-| Wage Garnishment Ceiling | Up to 25 percent of gross pay per paycheck | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | InfoUSA1 ([OjrZdehs8Xk @ 00:03:51]) |
-| Contingency Settlement Waterfall | $10,000 settlement at 33.33 percent yields a $6,066.67 client disbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LeanLaw - Your Legal Revenue Operations Partner ([pmUaXhIL3eA @ 00:10:41]) |
+| Contingency Assignment Split | 50/50 split with no fees charged to the judgment creditor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Judgment Recovery Training Online — L2dopNFjS6s @ 00:03:19] |
+| Future-Pay Purchase Share | 15 to 20 percent of collections paid back to the original creditor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [cynthia schmidt — t_Wf5tSZn4s @ 00:01:25] |
+| Wage Garnishment Ceiling | Up to 25 percent of gross pay per paycheck | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [InfoUSA1 — OjrZdehs8Xk @ 00:03:51] |
+| Contingency Settlement Waterfall | $10,000 settlement at 33.33 percent yields a $6,066.67 client disbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:10:41] |
 
 ## The Practitioner Consensus
 

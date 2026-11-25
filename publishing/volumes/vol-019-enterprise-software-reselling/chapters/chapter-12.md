@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Virtualization Options, SAMexpert TV, Innovia Consulting, ISM New Jersey, and The SaaS CFO converge on one rule: enterprise software leverage exists before signature, and vendor audits are commercial weapons aimed at new deals. The street mechanics are numeric. Microsoft audits penalize non-compliance of 5% or more with licenses at 125% of your discounted price list plus $27k to $40k in audit fees, under 30-day respond and settle deadlines. Contract defenses include a hard 3% escalator cap, 3-5% multi-year price locks, 50% ROI realization haircuts, and costed exit pilots. Resellers face SPLA prices rising about 10% a year, with inbound cost cuts lifting margin from roughly 5% to 35%. The split: Innovia calls Microsoft “very fair” in compliance dealings, while SAMexpert insists audit mistakes “are always in favor of microsoft” and settlements feed upsells.
+Practitioners from Virtualization Options, SAMexpert TV, Innovia Consulting, ISM New Jersey, and The SaaS CFO converge on one rule: enterprise software leverage exists before signature, and vendor audits are commercial weapons aimed at new deals. The street mechanics are numeric. Microsoft audits penalize non-compliance of 5% or more with licenses at 125% of your discounted price list plus $27k to $40k in audit fees, under 30-day respond and settle deadlines. Contract defenses include a hard 3% escalator cap, 3-5% multi-year price locks, 50% ROI realization haircuts, and costed exit pilots. Resellers face SPLA prices rising about 10% a year, with inbound cost cuts lifting margin from roughly 5% to 35%. The split: Innovia calls Microsoft “very fair” in compliance dealings, while SAMexpert insists audit mistakes “are always in favor of microsoft” and settlements feed upsells. [Virtualization Options LLC Free Learning Portal — fTqBORy9ePo @ 00:03:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Microsoft audit penalty license price | 125% of your discounted price list once non-compliance hits 5% or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SAMexpert TV – Microsoft Licensing and Cloud ([7shzxv1SUFc @ 00:10:22]) |
-| Audit fee reimbursement exposure | $27-28k up to about $40k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SAMexpert TV – Microsoft Licensing and Cloud ([7shzxv1SUFc @ 00:18:31]) |
-| Uncapped escalator compounding over three years | 15-25% over a three-year term | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Virtualization Options LLC Free Learning Portal ([xP4R2F8hbBw @ 00:06:54]) |
-| SPLA margin after inbound cost cuts | Roughly 5% to 35% after a 30% inbound cost reduction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SAMexpert TV – Microsoft Licensing and Cloud ([S-D4c7b8-94 @ 00:10:53]) |
+| Microsoft audit penalty license price | 125% of your discounted price list once non-compliance hits 5% or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SAMexpert TV – [Microsoft Licensing and Cloud — 7shzxv1SUFc @ 00:10:22] |
+| Audit fee reimbursement exposure | $27-28k up to about $40k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SAMexpert TV – [Microsoft Licensing and Cloud — 7shzxv1SUFc @ 00:18:31] |
+| Uncapped escalator compounding over three years | 15-25% over a three-year term | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Virtualization Options LLC Free Learning Portal — xP4R2F8hbBw @ 00:06:54] |
+| SPLA margin after inbound cost cuts | Roughly 5% to 35% after a 30% inbound cost reduction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SAMexpert TV – [Microsoft Licensing and Cloud — S-D4c7b8-94 @ 00:10:53] |
 
 ## The Practitioner Consensus: Leverage Lives Before the Signature, and Audits Are a Sales Weapon
 

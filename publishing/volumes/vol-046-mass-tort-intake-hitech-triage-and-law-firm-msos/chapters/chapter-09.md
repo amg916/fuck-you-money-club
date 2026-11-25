@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Records lawyers, retrieval vendors, AI founders and settlement administrators converge on one thesis: mass tort is a volume game won by whoever controls medical records and structured data. The New York Injury & Malpractice Law Firm demands digital copies under HITECH, citing a $6.50 federal cap against $0.75-per-page paper billing, and targets 24-hour turnaround through records custodians. Pattern Data's Matt Francis reports 7 to 10x review throughput from litigation-specific AI lenses, while Tor Herman Law runs Supio across a 43,000-page NICU chart and 86 depositions. Archer's Gary Goldberg reports 90% of funds cleared in 10 to 14 months, with VA liens as the long poles, and LitPros claims 99% average lien reductions. The fault lines: who may sign a HITECH request, how far to trust OCR and AI, and whether open AI tools leak client health data.
+Records lawyers, retrieval vendors, AI founders and settlement administrators converge on one thesis: mass tort is a volume game won by whoever controls medical records and structured data. The New York Injury & Malpractice Law Firm demands digital copies under HITECH, citing a $6.50 federal cap against $0.75-per-page paper billing, and targets 24-hour turnaround through records custodians. Pattern Data's Matt Francis reports 7 to 10x review throughput from litigation-specific AI lenses, while Tor Herman Law runs Supio across a 43,000-page NICU chart and 86 depositions. Archer's Gary Goldberg reports 90% of funds cleared in 10 to 14 months, with VA liens as the long poles, and LitPros claims 99% average lien reductions. The fault lines: who may sign a HITECH request, how far to trust OCR and AI, and whether open AI tools leak client health data. [Jon and Marc — 8CBO3CgHLvA @ 00:22:02]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| HITECH Digital Copy Fee Cap | $6.50 regardless of page volume | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The New York Injury & Malpractice Law Firm, P.C. ([uJITvDxd4jA @ 00:00:39]) |
-| AI Case Review Throughput | 7 to 10x better throughput | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The LegalTech Fund ([_HuCGlH6Wyw @ 00:13:03]) |
-| Settlement Fund Clearance Window | 90% of funds within 10 to 14 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jon and Marc ([8CBO3CgHLvA @ 00:22:02]) |
-| Commingled Patient Records Rate | At least 2% of every project file | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CERIS Health ([Coka2u38__k @ 00:25:57]) |
+| HITECH Digital Copy Fee Cap | $6.50 regardless of page volume | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The New York Injury & Malpractice Law Firm, P.C. — uJITvDxd4jA @ 00:00:39] |
+| AI Case Review Throughput | 7 to 10x better throughput | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The LegalTech Fund — _HuCGlH6Wyw @ 00:13:03] |
+| Settlement Fund Clearance Window | 90% of funds within 10 to 14 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jon and Marc — 8CBO3CgHLvA @ 00:22:02] |
+| Commingled Patient Records Rate | At least 2% of every project file | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CERIS Health — Coka2u38__k @ 00:25:57] |
 
 ## The Practitioner Consensus
 

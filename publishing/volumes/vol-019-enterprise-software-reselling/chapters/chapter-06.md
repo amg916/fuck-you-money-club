@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators at Pax8, Stratos Cloud Alliance, Manage Protect, Leader and the m365 Show agree on the core CSP play: the partner owns billing, provisioning and first-line support, the license throws off thin margin, and the money sits in services stacked on top. The street split is direct versus indirect. Direct bill now demands $1 million in trailing CSP revenue, up from $300,000, plus a solutions partner designation, a paid support plan and a billing marketplace Stratos prices upwards of $100,000, so Pax8 expects upwards of two-thirds of direct partners to move indirect. Indirect resellers need only $1,000 USD a year to stay authorized and $25,000 to chase rebates, and Stratos insists they earn identical back-end incentives. Friction remains over whether the security score binds indirect resellers, and where enterprise agreements undercut CSP at scale.
+Operators at Pax8, Stratos Cloud Alliance, Manage Protect, Leader and the m365 Show agree on the core CSP play: the partner owns billing, provisioning and first-line support, the license throws off thin margin, and the money sits in services stacked on top. The street split is direct versus indirect. Direct bill now demands $1 million in trailing CSP revenue, up from $300,000, plus a solutions partner designation, a paid support plan and a billing marketplace Stratos prices upwards of $100,000, so Pax8 expects upwards of two-thirds of direct partners to move indirect. Indirect resellers need only $1,000 USD a year to stay authorized and $25,000 to chase rebates, and Stratos insists they earn identical back-end incentives. Friction remains over whether the security score binds indirect resellers, and where enterprise agreements undercut CSP at scale. [Demystifying Microsoft SMB Office Mix Series — wzXR-g6_lxo @ 00:01:53]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Direct-bill CSP revenue threshold | $1,000,000 per year in CSP revenue (up from $300,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:03:12]) |
-| Indirect reseller authorization floor | $1,000 USD (about $1,500 AUD) per rolling 12 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Manage Protect ([Je2jbg9tm0Q @ 00:09:37]) |
-| Direct-bill billing marketplace build cost | Upwards of $100,000 initial investment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stratos Cloud Alliance ([rV-Q2IVur6I @ 00:08:45]) |
-| NCE monthly-term premium | 20% over annual list price ($100 becomes $120) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | m365 Show ([LGgw20GtaDQ @ 00:05:11]) |
+| Direct-bill CSP revenue threshold | $1,000,000 per year in CSP revenue (up from $300,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:03:12] |
+| Indirect reseller authorization floor | $1,000 USD (about $1,500 AUD) per rolling 12 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Manage Protect — Je2jbg9tm0Q @ 00:09:37] |
+| Direct-bill billing marketplace build cost | Upwards of $100,000 initial investment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stratos Cloud Alliance — rV-Q2IVur6I @ 00:08:45] |
+| NCE monthly-term premium | 20% over annual list price ($100 becomes $120) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [m365 Show — LGgw20GtaDQ @ 00:05:11] |
 
 ## The Practitioner Consensus
 

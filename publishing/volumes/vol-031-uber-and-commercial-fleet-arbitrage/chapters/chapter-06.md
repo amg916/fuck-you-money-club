@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators running weekly gig-driver rentals converge on one formula: buy a paid-off $3,000 to $6,000 economy car (Camry, Corolla, Civic, Prius, Fusion), rent it at $350 to $450 per week paid upfront, and protect it with a hardwired tracker plus kill switch. Alex Auto, Kel King, and Yanni pitch a three-to-four-month payback on $1,600 monthly gross, while King of Rentals scaled to 300+ Teslas at a $425 average after Turo delisted its fleet. Etienne Elsaesser strips the influencer math down to about $700 net per car after $300 insurance, $200 maintenance, and a $200 total-loss reserve. The sharpest splits: RevHostHQ warns Uber demands approved-partner rentals or deactivation while private operators sell multi-platform access, Kel King's Marketplace offer skips deposits while Elsaesser requires them, and self-insuring collision leaves every total loss on the owner.
+Operators running weekly gig-driver rentals converge on one formula: buy a paid-off $3,000 to $6,000 economy car (Camry, Corolla, Civic, Prius, Fusion), rent it at $350 to $450 per week paid upfront, and protect it with a hardwired tracker plus kill switch. Alex Auto, Kel King, and Yanni pitch a three-to-four-month payback on $1,600 monthly gross, while King of Rentals scaled to 300+ Teslas at a $425 average after Turo delisted its fleet. Etienne Elsaesser strips the influencer math down to about $700 net per car after $300 insurance, $200 maintenance, and a $200 total-loss reserve. The sharpest splits: RevHostHQ warns Uber demands approved-partner rentals or deactivation while private operators sell multi-platform access, Kel King's Marketplace offer skips deposits while Elsaesser requires them, and self-insuring collision leaves every total loss on the owner. [Etienne Elsaesser — APhEXHTB4uU @ 00:05:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Weekly Gig Rental Rate | $350 to $450 per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Etienne Elsaesser ([l8b3Oi2g48I @ 00:00:00]) |
-| Real Net Per Car Per Month | About $700 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Etienne Elsaesser ([amfsF8yd5hg @ 00:06:15]) |
-| Rideshare Fleet Utilization | 93% busy season, 78% summer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | King of Rentals ([qwQ8yQbhunw @ 00:11:27]) |
-| Average Rental Duration | 3.5 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex Auto ([Sukdr8-ecMM @ 00:05:14]) |
+| Weekly Gig Rental Rate | $350 to $450 per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Etienne Elsaesser — l8b3Oi2g48I @ 00:00:00] |
+| Real Net Per Car Per Month | About $700 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Etienne Elsaesser — amfsF8yd5hg @ 00:06:15] |
+| Rideshare Fleet Utilization | 93% busy season, 78% summer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — qwQ8yQbhunw @ 00:11:27] |
+| Average Rental Duration | 3.5 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Auto — Sukdr8-ecMM @ 00:05:14] |
 
 ## The Practitioner Consensus
 

@@ -61,7 +61,7 @@
   "title": "AI-POWERED MICRO SAAS",
   "subtitle": "Find Paid Pain, Build Narrow AI Tools, Secure Access, Meter Usage, and Keep Customers",
   "chapter_count": 12,
-  "total_word_count": 68323,
+  "total_word_count": 68403,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T15:53:32Z"
+  "updated_at": "2026-11-25T14:39:55Z",
+  "provenance_verification": {
+    "volume_id": "vol-004-ai-powered-micro-saas",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "0daef358335918f8564bd31d34368ee5869489db640c1128e88a1a49398d8b9b",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Start where people already spend money or repeatedly do work by hand. Rob Walling reports that 48% of surveyed founders ",
+        "references": [
+          {
+            "channel": "Starter Story",
+            "video_id": "LRX8TWC2hTM",
+            "cited_sec": 138,
+            "ceil_bound": 727,
+            "lexical_overlap": 45
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Day-job problem discovery 48% Rob Walling attributes this share to founders finding a problem at their day job in a surv",
+        "references": [
+          {
+            "channel": "Rob Walling",
+            "video_id": "6sgCo6fMSGY",
+            "cited_sec": 58,
+            "ceil_bound": 2202,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Subscribr pre-build sales $20,000 Gil reports selling 50 lifetime licenses before building, with delivery promised in 60",
+        "references": [
+          {
+            "channel": "Starter Story",
+            "video_id": "7KqlwjBM_tM",
+            "cited_sec": 334,
+            "ceil_bound": 993,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Screenshot One operating margins 40% to 60% The founder reports these profit margins alongside approximately two million",
+        "references": [
+          {
+            "channel": "Starter Story",
+            "video_id": "TCGXT7ySco8",
+            "cited_sec": 642,
+            "ceil_bound": 932,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Google Sheets builder milestone $300 MRR after roughly one year AI Tomorrow Desk describes a no-code Google Sheets websi",
+        "references": [
+          {
+            "channel": "AI Tomorrow Desk",
+            "video_id": "TzwPPvJaXCI",
+            "cited_sec": 16,
+            "ceil_bound": 125,
+            "lexical_overlap": 13
+          }
+        ]
+      }
+    ]
+  }
 }

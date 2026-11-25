@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across sync, art, publishing and knowledge licensing converge on one rule: rent permission, keep the asset, and stack time-limited licenses into a compounding catalog. Michael Elsner reports 3,000-plus placements and a modeled climb from roughly $2,000 in year one to $75,000-$100,000 by year five as 20 songs a year multiply into stems, instrumentals and edits. Dr. Lauryn B turns a $2,000 course into a $20,000 term license by letting a business deploy it to every client. The street spec is exact: 48 kHz/24-bit WAVs, clean 8- or 16-bar edit points, sting outros, no samples, deep metadata. The money depends on the route: agencies take 25-50% of the fee, most libraries keep the fee and publishing, and major sub-publishers skim about 25% off the top. Operators split on exclusivity and direct-to-supervisor pitching.
+Practitioners across sync, art, publishing and knowledge licensing converge on one rule: rent permission, keep the asset, and stack time-limited licenses into a compounding catalog. Michael Elsner reports 3,000-plus placements and a modeled climb from roughly $2,000 in year one to $75,000-$100,000 by year five as 20 songs a year multiply into stems, instrumentals and edits. Dr. Lauryn B turns a $2,000 course into a $20,000 term license by letting a business deploy it to every client. The street spec is exact: 48 kHz/24-bit WAVs, clean 8- or 16-bar edit points, sting outros, no samples, deep metadata. The money depends on the route: agencies take 25-50% of the fee, most libraries keep the fee and publishing, and major sub-publishers skim about 25% off the top. Operators split on exclusivity and direct-to-supervisor pitching. [Majeston — 7t871xx-ysc @ 00:03:23]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Knowledge License vs Course Price | $2,000 one-off course sale vs $20,000 term license of the same material | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dr. Lauryn B ([QRv3A_DETg4 @ 00:05:53]) |
-| Year-Five Sync Catalog Income | $75,000 to $100,000 annually from 400 licensable assets | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Elite Music Coaching ([D6XhETdysBM @ 00:09:44]) |
-| Placements From One Library Track | 57 placements from a single track | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ClintMusic ([2DYtoU6JVRA @ 00:05:58]) |
-| Major Sub-Publisher Sync Fee Cut | About 25% off the top; $375 each to library and composer on a $1,000 placement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Randy McGravey Music ([iF_Z6ikfzMo @ 00:11:11]) |
+| Knowledge License vs Course Price | $2,000 one-off course sale vs $20,000 term license of the same material | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dr. Lauryn B — QRv3A_DETg4 @ 00:05:53] |
+| Year-Five Sync Catalog Income | $75,000 to $100,000 annually from 400 licensable assets | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Elite Music Coaching — D6XhETdysBM @ 00:09:44] |
+| Placements From One Library Track | 57 placements from a single track | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ClintMusic — 2DYtoU6JVRA @ 00:05:58] |
+| Major Sub-Publisher Sync Fee Cut | About 25% off the top; $375 each to library and composer on a $1,000 placement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Randy McGravey Music — iF_Z6ikfzMo @ 00:11:11] |
 
 ## Section 1: The Practitioner Consensus
 

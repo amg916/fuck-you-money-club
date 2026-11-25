@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Regrid’s demonstrators, REtipster’s Seth, and the heir hunters make identification, record coverage, and verification central to their work. Regrid supplies parcel search, filtering, imports, and mapping delivery; Seth shows nationwide owner searches, document retrieval, and tax checks. Amy Moyes pursues Eileen Holmes’s roughly £140,000 estate while certificates are outstanding, ultimately reporting 18 signed maternal heirs. Execution has separate clocks and costs: Regrid’s sandbox token lasts at most 30 days, while Seth reports 24–48 hours for abstractor retrieval. The alternatives matter: static exports versus feature services, convenient reports versus direct tax inquiries, and Amy’s competitive gamble versus Gareth Langford’s search for a quick, modest-value case. Vanessa Bland’s failed first business adds the commercial lesson: research skill alone did not supply marketing, adequate pricing, or staying power.
+Regrid’s demonstrators, REtipster’s Seth, and the heir hunters make identification, record coverage, and verification central to their work. Regrid supplies parcel search, filtering, imports, and mapping delivery; Seth shows nationwide owner searches, document retrieval, and tax checks. Amy Moyes pursues Eileen Holmes’s roughly £140,000 estate while certificates are outstanding, ultimately reporting 18 signed maternal heirs. Execution has separate clocks and costs: Regrid’s sandbox token lasts at most 30 days, while Seth reports 24–48 hours for abstractor retrieval. The alternatives matter: static exports versus feature services, convenient reports versus direct tax inquiries, and Amy’s competitive gamble versus Gareth Langford’s search for a quick, modest-value case. Vanessa Bland’s failed first business adds the commercial lesson: research skill alone did not supply marketing, adequate pricing, or staying power. [REtipster — 2ThZ61aal9k @ 00:04:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Sandbox token lifespan | Maximum 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Regrid ([RVakKAvFa_M @ 00:01:41]) |
-| Portfolio-filter viewing surcharge | $0.25 per record | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REtipster ([9RvXCiHUzlo @ 00:03:16]) |
-| Eileen Holmes signed beneficiaries | 18 signed maternal heirs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ancestry ([ClFseOLAURA @ 00:33:40]) |
-| Accepted import match rate | 97% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Regrid ([VAtPDJ1KDjw @ 00:10:20]) |
+| Sandbox token lifespan | Maximum 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Regrid — RVakKAvFa_M @ 00:01:41] |
+| Portfolio-filter viewing surcharge | $0.25 per record | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — 9RvXCiHUzlo @ 00:03:16] |
+| Eileen Holmes signed beneficiaries | 18 signed maternal heirs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ancestry — ClFseOLAURA @ 00:33:40] |
+| Accepted import match rate | 97% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Regrid — VAtPDJ1KDjw @ 00:10:20] |
 
 ## The Practitioner Consensus
 

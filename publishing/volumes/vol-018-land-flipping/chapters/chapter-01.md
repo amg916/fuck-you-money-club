@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land flippers agree on the core trade: buy vacant parcels from apathetic, free-and-clear owners, often inherited or absentee, at a deep discount and resell to builders, investors, or retail buyers. REtipster's Seth Williams teaches buying at 5% to 30% of value, while Clayton Hepler offers 50% to 55% and Ron Apke now buys near 80% and manufactures margin by subdividing. The street mechanics are numeric: counties with at least 200 land sales a year, days on market under 90 to 120, parcels scrubbed of the 40% to 50% with wetlands, flood, slope, or bad access, and offers built from median price per acre minus agent, closing, and lender costs. Texting beats mail for Landon Bleau, roughly 9x versus 3x return on ad spend. Disagreements remain over mail versus texting and over assigning contracts versus taking title.
+Land flippers agree on the core trade: buy vacant parcels from apathetic, free-and-clear owners, often inherited or absentee, at a deep discount and resell to builders, investors, or retail buyers. REtipster's Seth Williams teaches buying at 5% to 30% of value, while Clayton Hepler offers 50% to 55% and Ron Apke now buys near 80% and manufactures margin by subdividing. The street mechanics are numeric: counties with at least 200 land sales a year, days on market under 90 to 120, parcels scrubbed of the 40% to 50% with wetlands, flood, slope, or bad access, and offers built from median price per acre minus agent, closing, and lender costs. Texting beats mail for Landon Bleau, roughly 9x versus 3x return on ad spend. Disagreements remain over mail versus texting and over assigning contracts versus taking title. [Hidden Money — hWcjM0400as @ 00:05:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| First-Year Land Flipping Profit | About $700K profit in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Real Estate Pros Show ([Z_ZynszdCFo @ 00:02:02]) |
-| Texting vs Mail Return on Ad Spend | About 9x for texting, about 3x for mail | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REtipster ([Uaqe67xWZN0 @ 00:38:55]) |
-| Marketing Volume Per Deal | 6,000 to 8,000 mailers or 30,000 to 40,000 texts per deal, about $25K average profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | DealMachine Podcast ([HE45qWS8txg @ 00:09:38]) |
-| Minimum County Land Sales | At least 200 land sales per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Thomas \| Land Flipping ([ZfyoS572Kbk @ 00:52:56]) |
+| First-Year Land Flipping Profit | About $700K profit in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Real Estate Pros Show — Z_ZynszdCFo @ 00:02:02] |
+| Texting vs Mail Return on Ad Spend | About 9x for texting, about 3x for mail | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — Uaqe67xWZN0 @ 00:38:55] |
+| Marketing Volume Per Deal | 6,000 to 8,000 mailers or 30,000 to 40,000 texts per deal, about $25K average profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [DealMachine Podcast — HE45qWS8txg @ 00:09:38] |
+| Minimum County Land Sales | At least 200 land sales per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Thomas \| [Land Flipping — ZfyoS572Kbk @ 00:52:56] |
 
 ## The Practitioner Consensus
 

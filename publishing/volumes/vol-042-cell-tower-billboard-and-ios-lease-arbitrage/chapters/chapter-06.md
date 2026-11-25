@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators, analysts and the state DOT staff who police the roadside agree: billboards are a permit business with a sign on top. The 1965 Highway Beautification Act made new construction nearly impossible within 660 feet of federal highways, grandfathered existing boards and forced governments to pay just compensation for lawful removals, while a 10% federal-funding penalty keeps states enforcing hard. Operators mostly lease the dirt at roughly $400 a month per site. One static board nets about $7,000 a year and trades at eight to ten times cash flow; digital screens average about $115,000 a year versus roughly $9,000 static. The split is over fragility: a storm can permanently kill a nonconforming permit, yet only about half of 1% of such structures get removed yearly, and Austin blocked Lamar's digital upgrade through 2023.
+Operators, analysts and the state DOT staff who police the roadside agree: billboards are a permit business with a sign on top. The 1965 Highway Beautification Act made new construction nearly impossible within 660 feet of federal highways, grandfathered existing boards and forced governments to pay just compensation for lawful removals, while a 10% federal-funding penalty keeps states enforcing hard. Operators mostly lease the dirt at roughly $400 a month per site. One static board nets about $7,000 a year and trades at eight to ten times cash flow; digital screens average about $115,000 a year versus roughly $9,000 static. The split is over fragility: a storm can permanently kill a nonconforming permit, yet only about half of 1% of such structures get removed yearly, and Austin blocked Lamar's digital upgrade through 2023. [Acquisition Insider — 4PyMov-VjoE @ 00:03:55]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Single Static Board Cash Flow and Price | About $7,000 per year of true cash flow; trades at 8 to 10 times cash flow, or $55,000 to $70,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Acquisition Insider ([4PyMov-VjoE @ 00:02:07]) |
-| Lamar Site Lease Load | About 71,500 leased sites, about $348.1 million per year, roughly $400 per site per month, about 17% of 2024 billboard revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Plain Sight ([Nuf8IbOuL70 @ 00:12:54]) |
-| Digital vs Static Revenue Per Unit | About $115,000 per digital screen per year versus about $9,000 per static sign, roughly 13 times | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Wealth Script ([lMUn7vCR_iQ @ 00:02:39]) |
-| Federal Funding Penalty for Weak Billboard Control | 10% of federal highway funding, about $361 million for Texas | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TxDOT ([lQ0yYTXku1c @ 00:01:30]) |
+| Single Static Board Cash Flow and Price | About $7,000 per year of true cash flow; trades at 8 to 10 times cash flow, or $55,000 to $70,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acquisition Insider — 4PyMov-VjoE @ 00:02:07] |
+| Lamar Site Lease Load | About 71,500 leased sites, about $348.1 million per year, roughly $400 per site per month, about 17% of 2024 billboard revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Plain Sight — Nuf8IbOuL70 @ 00:12:54] |
+| Digital vs Static Revenue Per Unit | About $115,000 per digital screen per year versus about $9,000 per static sign, roughly 13 times | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Wealth Script — lMUn7vCR_iQ @ 00:02:39] |
+| Federal Funding Penalty for Weak Billboard Control | 10% of federal highway funding, about $361 million for Texas | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TxDOT — lQ0yYTXku1c @ 00:01:30] |
 
 ## 1. The Practitioner Consensus: The Permit Is the Asset, the Dirt Is Rented
 

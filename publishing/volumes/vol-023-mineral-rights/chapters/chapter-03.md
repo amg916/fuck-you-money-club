@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: the lease is negotiated before signing or not at all. No standard form exists, leases run for decades, and royalty terms outweigh the bonus. Matt Sands prices a fair bonus at mineral value divided by 2 or 3 and calls trading royalty rate for bonus short-sighted, while the Energy Law Professor treats a zero or low bonus as a sign the operator is not serious about drilling. Leverage scales with acreage: Steven Hatcher's 5,000-acre owners command 1/4 cost-free royalties, while 5-acre owners in 1,280-acre units get pooled or excluded. Street mechanics cover tract participation math, 300% force-pool penalties, $300-per-acre deemed leases and Pugh audits. The sharpest split: holding out for better terms versus Hatcher's Haynesville holdouts who lost multi-million-dollar offers.
+Practitioners converge on one rule: the lease is negotiated before signing or not at all. No standard form exists, leases run for decades, and royalty terms outweigh the bonus. Matt Sands prices a fair bonus at mineral value divided by 2 or 3 and calls trading royalty rate for bonus short-sighted, while the Energy Law Professor treats a zero or low bonus as a sign the operator is not serious about drilling. Leverage scales with acreage: Steven Hatcher's 5,000-acre owners command 1/4 cost-free royalties, while 5-acre owners in 1,280-acre units get pooled or excluded. Street mechanics cover tract participation math, 300% force-pool penalties, $300-per-acre deemed leases and Pugh audits. The sharpest split: holding out for better terms versus Hatcher's Haynesville holdouts who lost multi-million-dollar offers. [Steven Hatcher | Minerals Guy — hZZNvuvGfkc @ 00:02:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Fair Lease Bonus Rule of Thumb | Mineral value divided by 2 or 3 ($3,000/NMA minerals supports about $1,000/acre bonus) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([xiP5PiaaYKE @ 00:06:17]) |
-| Force-Pooling Risk Penalty | 300% ($18M of production on a $6M well before payout) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | behoge13 ([le24nqd0H0M @ 00:35:49]) |
-| Small-Tract Pooled Royalty Dilution | 3/16 x 5/40 = .0234375 ('really 2% rather than 18%') | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | behoge13 ([le24nqd0H0M @ 00:13:55]) |
-| Haynesville Peak Lease Bonus | $20,000 per acre across six parishes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| Minerals Guy ([hZZNvuvGfkc @ 00:02:04]) |
+| Fair Lease Bonus Rule of Thumb | Mineral value divided by 2 or 3 ($3,000/NMA minerals supports about $1,000/acre bonus) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — xiP5PiaaYKE @ 00:06:17] |
+| Force-Pooling Risk Penalty | 300% ($18M of production on a $6M well before payout) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [behoge13 — le24nqd0H0M @ 00:35:49] |
+| Small-Tract Pooled Royalty Dilution | 3/16 x 5/40 = .0234375 ('really 2% rather than 18%') | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [behoge13 — le24nqd0H0M @ 00:13:55] |
+| Haynesville Peak Lease Bonus | $20,000 per acre across six parishes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| [Minerals Guy — hZZNvuvGfkc @ 00:02:04] |
 
 ## Section 1: The Practitioner Consensus
 

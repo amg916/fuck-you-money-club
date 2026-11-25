@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators, regulators, and opponents appearing before New Mexico's Oil Conservation Commission, the Texas Railroad Commission, New York's DEC, and Michigan's DEQ keep landing on the same point: the permit and the docket clock control the money. Operator witnesses McGowan and Sporich both reject 30-day windows and want roughly 90 days. Both attack bonding triggers that McGowan says can push a 100-well operator to $15 million overnight. The street mechanics run through W-1 permits, API numbers, the RRC GIS viewer, and the RRC CASES portal. They also cover tiered blanket bonds from $150,000 to $1 million and area-of-review fights ranging from a half mile to 10 miles. The disagreement is sharp. Public commenters put average plugging at $163,000 and want transfers frozen until cleanup. Small operators say cash bonds and transfer approvals will run independents out of the state.
+Operators, regulators, and opponents appearing before New Mexico's Oil Conservation Commission, the Texas Railroad Commission, New York's DEC, and Michigan's DEQ keep landing on the same point: the permit and the docket clock control the money. Operator witnesses McGowan and Sporich both reject 30-day windows and want roughly 90 days. Both attack bonding triggers that McGowan says can push a 100-well operator to $15 million overnight. The street mechanics run through W-1 permits, API numbers, the RRC GIS viewer, and the RRC CASES portal. They also cover tiered blanket bonds from $150,000 to $1 million and area-of-review fights ranging from a half mile to 10 miles. The disagreement is sharp. Public commenters put average plugging at $163,000 and want transfers frozen until cleanup. Small operators say cash bonds and transfer approvals will run independents out of the state. [UBCFA - University at Buffalo Center for the Arts — _C039ie8UHw @ 00:21:35]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Blanket Bond Jump From 15% Marginal Trigger | $15 million overnight (100 wells, 15 marginal or inactive) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | New Mexico Oil Conservation Commission ([gfqoliQ78bk @ 00:54:15]) |
-| Average Plugging Cost Per Well (LFC Figure) | $163,000 average, some over $700,000; up to $1.6 billion unfunded | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | New Mexico Oil Conservation Commission ([-7pNwWErBfk @ 00:01:06]) |
-| Class 6 Construction Permits Approved Nationally | 47 as of May 1, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | New Mexico Oil Conservation Commission ([_pyC_AisrQA @ 00:32:49]) |
-| Savings From Drilling Onto Existing Facilities | About $350,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alpha Seven Energy ([gjm7ZmMazmc @ 00:07:02]) |
+| Blanket Bond Jump From 15% Marginal Trigger | $15 million overnight (100 wells, 15 marginal or inactive) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [New Mexico Oil Conservation Commission — gfqoliQ78bk @ 00:54:15] |
+| Average Plugging Cost Per Well (LFC Figure) | $163,000 average, some over $700,000; up to $1.6 billion unfunded | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [New Mexico Oil Conservation Commission — -7pNwWErBfk @ 00:01:06] |
+| Class 6 Construction Permits Approved Nationally | 47 as of May 1, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [New Mexico Oil Conservation Commission — _pyC_AisrQA @ 00:32:49] |
+| Savings From Drilling Onto Existing Facilities | About $350,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alpha Seven Energy — gjm7ZmMazmc @ 00:07:02] |
 
 ## 1. The Practitioner Consensus: Regulatory Clocks, Bond Exposure, and the Permit as the Real Lever
 

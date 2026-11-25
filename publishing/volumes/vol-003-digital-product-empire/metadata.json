@@ -61,7 +61,7 @@
   "title": "DIGITAL PRODUCT EMPIRE",
   "subtitle": "Solve One Buyer Problem, Build AI-Assisted Products, and Sell Through Templates, Offer Stacks, Newsletters, Communities, and Faceless Content",
   "chapter_count": 12,
-  "total_word_count": 67048,
+  "total_word_count": 67124,
   "expert_youtube_link_count": 192,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T15:53:32Z"
+  "updated_at": "2026-11-25T14:39:53Z",
+  "provenance_verification": {
+    "volume_id": "vol-003-digital-product-empire",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "e5c1973901a5eeb60047baadebaaac880722f89879179e6ac8c2ccf3df94b635",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Choose the buyer and the problem before choosing the file format. Tatyana Savage builds around organic demand; Hamza Ehs",
+        "references": [
+          {
+            "channel": "Richard Yu",
+            "video_id": "cv0y7oCllek",
+            "cited_sec": 228,
+            "ceil_bound": 1489,
+            "lexical_overlap": 41
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Rebranded product sales milestone $5,000 week Ceostacks says their first $5,000 week followed listing low-ticket product",
+        "references": [
+          {
+            "channel": "Ceostacks",
+            "video_id": "UE0ReGj5sjU",
+            "cited_sec": 399,
+            "ceil_bound": 704,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Etsy maintenance workload About 30 minutes a week Tatyana Savage reports checking customer messages despite having poste",
+        "references": [
+          {
+            "channel": "Tatyana Savage",
+            "video_id": "TGNTFquVxZU",
+            "cited_sec": 741,
+            "ceil_bound": 947,
+            "lexical_overlap": 25
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Digital product membership ladder $19–$29 product; $47 challenge; $27/month membership Your Content Empire describes the",
+        "references": [
+          {
+            "channel": "Your Content Empire",
+            "video_id": "JTj-M2M-XOU",
+            "cited_sec": 821,
+            "ceil_bound": 1311,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Webinar registration conversion 3.6 sales per 100 registrations Neil Patel clarifies that 1.8 sales came from the webina",
+        "references": [
+          {
+            "channel": "Neil Patel",
+            "video_id": "dU4rWLHAcoo",
+            "cited_sec": 2224,
+            "ceil_bound": 3007,
+            "lexical_overlap": 11
+          }
+        ]
+      }
+    ]
+  }
 }

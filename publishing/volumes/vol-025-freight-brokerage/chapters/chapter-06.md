@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Phone-built freight brokers agree on the fundamentals: dial daily (Dennis Brown sets 50 calls as the floor), sell reliability and trust instead of the lowest rate, listen far more than you talk, stand up, and rehearse by recording yourself. The street mechanics are precise. Brown opens with "you're most likely going to hate me, I'm a freight broker," while Matt Krause asks for help and cites Gong data showing "did I catch you at a bad time" books under 1%. Objections get scripted answers, pauses, and diagnostic questions; one "we don't use brokers" prospect became a $150 test load and roughly $20,000 a year in profit. Practitioners split on the close: Krause asks only for a saved backup number, Freight 360 asks for the business on call one, and Sales Scripter books a second meeting.
+Phone-built freight brokers agree on the fundamentals: dial daily (Dennis Brown sets 50 calls as the floor), sell reliability and trust instead of the lowest rate, listen far more than you talk, stand up, and rehearse by recording yourself. The street mechanics are precise. Brown opens with "you're most likely going to hate me, I'm a freight broker," while Matt Krause asks for help and cites Gong data showing "did I catch you at a bad time" books under 1%. Objections get scripted answers, pauses, and diagnostic questions; one "we don't use brokers" prospect became a $150 test load and roughly $20,000 a year in profit. Practitioners split on the close: Krause asks only for a saved backup number, Freight 360 asks for the business on call one, and Sales Scripter books a second meeting. [Sales Scripter — 6W1ym-1hlkc @ 00:03:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Minimum daily prospecting calls | 50 calls per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FreightBrokers ([BCLv7SfCxIo @ 00:33:36]) |
-| Booking rate of the 'bad time' opener | Under 1%, 40% worse than average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Krause ([r0gf3CDabxw @ 00:09:19]) |
-| Test load to lifetime account value | $150 first-load gross profit; about $20,000/year and over $100,000 across 5+ years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FreightBrokers ([knW5LzcUJIw @ 00:04:45]) |
-| Mentee Fortune 500 win | 10 shipments a week at a 20% margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Krause ([LNT0OaH1J8s @ 00:25:59]) |
+| Minimum daily prospecting calls | 50 calls per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FreightBrokers — BCLv7SfCxIo @ 00:33:36] |
+| Booking rate of the 'bad time' opener | Under 1%, 40% worse than average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Krause — r0gf3CDabxw @ 00:09:19] |
+| Test load to lifetime account value | $150 first-load gross profit; about $20,000/year and over $100,000 across 5+ years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FreightBrokers — knW5LzcUJIw @ 00:04:45] |
+| Mentee Fortune 500 win | 10 shipments a week at a 20% margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Krause — LNT0OaH1J8s @ 00:25:59] |
 
 ## The Practitioner Consensus
 

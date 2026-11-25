@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-AWS Marketplace practitioners agree the private offer is the enterprise closing tool: a custom contract pinned to a buyer's AWS account ID, with AWS invoicing, collecting, and disbursing the money. Setup is free and requires an eligible jurisdiction for paid listings, a paid listing, management portal access, and ideally a dedicated seller of record account. Mechanics: a five-step offer wizard, up to 23 buyers per SaaS contract offer, durations up to five years, installment schedules, and a worked example where an $80 discounted price nets the ISV $72 after a 10 percent listing fee. Renewals run through agreement-based offers that replace the live subscription. Speakers diverge on pace and packaging: AWS staff push standard contracts, CRM API integration, and future dated agreements, while PartnerCloud argues against bucketing everything under one company-name listing.
+AWS Marketplace practitioners agree the private offer is the enterprise closing tool: a custom contract pinned to a buyer's AWS account ID, with AWS invoicing, collecting, and disbursing the money. Setup is free and requires an eligible jurisdiction for paid listings, a paid listing, management portal access, and ideally a dedicated seller of record account. Mechanics: a five-step offer wizard, up to 23 buyers per SaaS contract offer, durations up to five years, installment schedules, and a worked example where an $80 discounted price nets the ISV $72 after a 10 percent listing fee. Renewals run through agreement-based offers that replace the live subscription. Speakers diverge on pace and packaging: AWS staff push standard contracts, CRM API integration, and future dated agreements, while PartnerCloud argues against bucketing everything under one company-name listing. [Amazon Web Services — qWl-wamuA-Q @ 00:01:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| ISV Net Revenue After Listing Fee | $72 net on an $80 private offer price (10 percent listing fee) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amazon Web Services ([qWl-wamuA-Q @ 00:10:25]) |
-| Reported Vendor Deal Outcomes | 80% bigger deals, 81% ROI, 27% higher win rates, 40% higher deal sizes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AWS Events ([K-GonrtXvKA @ 00:02:05]) |
-| Maximum Buyers Per SaaS Contract Private Offer | Up to 23 buyer AWS account IDs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amazon Web Services ([2qDBJ9lxIdQ @ 00:03:53]) |
-| Agreement-Based Offer Generation Time | Up to 45 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amazon Web Services ([KzcE0ZWyjzk @ 00:02:52]) |
+| ISV Net Revenue After Listing Fee | $72 net on an $80 private offer price (10 percent listing fee) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amazon Web Services — qWl-wamuA-Q @ 00:10:25] |
+| Reported Vendor Deal Outcomes | 80% bigger deals, 81% ROI, 27% higher win rates, 40% higher deal sizes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AWS Events — K-GonrtXvKA @ 00:02:05] |
+| Maximum Buyers Per SaaS Contract Private Offer | Up to 23 buyer AWS account IDs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amazon Web Services — 2qDBJ9lxIdQ @ 00:03:53] |
+| Agreement-Based Offer Generation Time | Up to 45 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amazon Web Services — KzcE0ZWyjzk @ 00:02:52] |
 
 ## Section 1: The Practitioner Consensus
 

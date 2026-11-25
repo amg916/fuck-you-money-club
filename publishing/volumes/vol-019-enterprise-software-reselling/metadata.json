@@ -61,7 +61,7 @@
   "title": "ENTERPRISE SOFTWARE RESELLING",
   "subtitle": "Thin License Margins, Fat Services Stacks: Tiered Partner Margins, Marketplace Private Offers, CSP Thresholds, Renewal Deadlines and Audit Defense from Working Resellers",
   "chapter_count": 12,
-  "total_word_count": 74514,
+  "total_word_count": 74635,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T20:46:13Z"
+  "updated_at": "2026-11-25T14:40:33Z",
+  "provenance_verification": {
+    "volume_id": "vol-019-enterprise-software-reselling",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "07d1364abd17b138268a8884ea726dc67f571d3d9bc104eb3066bc3a65ee029c",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "VAR operators agree the license is a thin-margin entry ticket and the money sits in implementation, training, customizat",
+        "references": [
+          {
+            "channel": "Steve Preda",
+            "video_id": "5n6g3xVFV88",
+            "cited_sec": 258,
+            "ceil_bound": 540,
+            "lexical_overlap": 26
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Share of software sales routed through VARs Over 80 percent Positive Results states most software providers do over 80 p",
+        "references": [
+          {
+            "channel": "Positive Results",
+            "video_id": "z6rVTIy-FOg",
+            "cited_sec": 179,
+            "ceil_bound": 251,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "XAPT pre-tax margin as a niche Microsoft ERP VAR $14 million pre-tax profit on $24 million revenue (almost 60 percent), ",
+        "references": [
+          {
+            "channel": "Steve Preda",
+            "video_id": "5n6g3xVFV88",
+            "cited_sec": 258,
+            "ceil_bound": 540,
+            "lexical_overlap": 26
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Price lift from verticalized Salesforce customization 25 per seat generic versus 250 per month customized (10x) Preda, s",
+        "references": [
+          {
+            "channel": "Steve Preda",
+            "video_id": "5n6g3xVFV88",
+            "cited_sec": 329,
+            "ceil_bound": 540,
+            "lexical_overlap": 30
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "OEM discount shaved as the VAR markup 60 percent OEM discount passed through as 58 percent Ben Fox of TC2 explains that ",
+        "references": [
+          {
+            "channel": "Staying Connected",
+            "video_id": "BJPNVL1CIiM",
+            "cited_sec": 250,
+            "ceil_bound": 600,
+            "lexical_overlap": 18
+          }
+        ]
+      }
+    ]
+  }
 }

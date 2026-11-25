@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners running Clay at agency scale agree that single-database lists leak coverage. AJ Cassata sees Apollo 'valids' verify at only 40%, and traditional databases supply emails for 40-50% of a list, while a stacked waterfall lifts that to 60-80%. The street mechanics are consistent: import from Apollo, AI Ark, LinkedIn or Google Maps, exclude a DNC table, run a cheapest-first email waterfall capped around four steps, validate, classify with forced yes/no AI outputs, gate every column with run conditions, test on 10 rows, then push to Smartlead or Instantly. Using your own API keys avoids Clay's markup. The disagreements center on waterfall depth (Cassata cuts at four, Matt Lucero runs 11 providers, Romain Osman skips the waterfall for Prospeo alone) and on whether Clay replaces ZoomInfo or only complements it.
+Practitioners running Clay at agency scale agree that single-database lists leak coverage. AJ Cassata sees Apollo 'valids' verify at only 40%, and traditional databases supply emails for 40-50% of a list, while a stacked waterfall lifts that to 60-80%. The street mechanics are consistent: import from Apollo, AI Ark, LinkedIn or Google Maps, exclude a DNC table, run a cheapest-first email waterfall capped around four steps, validate, classify with forced yes/no AI outputs, gate every column with run conditions, test on 10 rows, then push to Smartlead or Instantly. Using your own API keys avoids Clay's markup. The disagreements center on waterfall depth (Cassata cuts at four, Matt Lucero runs 11 providers, Romain Osman skips the waterfall for Prospeo alone) and on whether Clay replaces ZoomInfo or only complements it. [AJ Cassata — 6l8CThrSJEY @ 00:13:30]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Apollo 'Valid' Email Verification Rate | Only 40% of 'valid' emails verify | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AJ Cassata ([6l8CThrSJEY @ 00:03:00]) |
-| Waterfall Email Coverage vs Single Database | 60-80% with a waterfall vs 40-50% from traditional databases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AJ Cassata ([12s-u4y1VF0 @ 00:04:38]) |
-| 11-Provider Work-Email Waterfall Hit Rate | 9 of 10 valid emails found | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Lucero ([jEkDgA8hPmo @ 00:25:01]) |
-| Clay Credit Cost per Action | 1-3 credits per email lookup; 5-10 credits per AI research run | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Xavier Caffrey GTM ([kY5E4wl8wlA @ 00:06:54]) |
+| Apollo 'Valid' Email Verification Rate | Only 40% of 'valid' emails verify | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AJ Cassata — 6l8CThrSJEY @ 00:03:00] |
+| Waterfall Email Coverage vs Single Database | 60-80% with a waterfall vs 40-50% from traditional databases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AJ Cassata — 12s-u4y1VF0 @ 00:04:38] |
+| 11-Provider Work-Email Waterfall Hit Rate | 9 of 10 valid emails found | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Lucero — jEkDgA8hPmo @ 00:25:01] |
+| Clay Credit Cost per Action | 1-3 credits per email lookup; 5-10 credits per AI research run | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Xavier Caffrey GTM — kY5E4wl8wlA @ 00:06:54] |
 
 ## The Practitioner Consensus
 

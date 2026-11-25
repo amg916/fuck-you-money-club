@@ -40,7 +40,7 @@
       ],
       "caption": "The launch order practitioners converge on: contract, credentials, insurance, cash reserves, then the first hire.",
       "assumptions_note": "Sequence reflects the operator gates as stated; Sarah Davis notes that at levels one and two a name, SSN and 1099 status were enough to get hired before any LLC or EIN.",
-      "note": "Sources - Medical Courier Connection (o1VRiVMJTpY @ 00:24:07, 00:14:00); Diamond Hunter Enterprises (zQaL3OdQ2D8 @ 00:04:29); Giganomic Era (2w9s8G4Gx9Q @ 00:00:41)."
+      "note": "Sources - Medical Courier Connection (o1VRiVMJTpY @ 00:24:07, 00:14:00); Diamond Hunter Enterprises (zQaL3OdQ2D8 @ 00:04:29); Giganomic Era (2w9s8G4Gx9Q @ 00:00:41). [Giganomic Era — 2w9s8G4Gx9Q @ 00:00:41]"
     },
     {
       "diagram_id": "diag-02-nemt-foundation-dollar-stakes",
@@ -87,7 +87,7 @@
       ],
       "caption": "The LLC, EIN, Type 2 NPI, Medicaid enrollment and broker credentialing sequence, ranked by the dollars at stake at each gate.",
       "assumptions_note": "Stage values use the upper bound of each quoted range; the $45,000 figure is a single operator's reported loss, not an average.",
-      "note": "Sources - Geoff Cole (dLgmDQavyEU @ 00:05:52); Nemiton (qijT2a0o9VE @ 00:05:15); Medical Courier Connection (0eV-OzFHmX8 @ 00:05:40); Motivational Charles (pFLQ24hu-Ac @ 00:00:35)."
+      "note": "Sources - Geoff Cole (dLgmDQavyEU @ 00:05:52); Nemiton (qijT2a0o9VE @ 00:05:15); Medical Courier Connection (0eV-OzFHmX8 @ 00:05:40); Motivational Charles (pFLQ24hu-Ac @ 00:00:35). [Geoff Cole — dLgmDQavyEU @ 00:05:01]"
     },
     {
       "diagram_id": "diag-03-carrier-weekly-settlement",
@@ -135,7 +135,7 @@
       ],
       "caption": "A top-of-band car week shrinks before the first mile once carrier settlement deductions come out.",
       "assumptions_note": "Pairs the American Expediting car cap read by Eann with the weekly deduction schedule Dean Medical Courier Academy reported on a different carrier contract ($6.30 admin, $5 tech data, $15.85, $4.65, $25); fuel, oil changes and repairs are not yet deducted.",
-      "note": "Sources - Eann (tidUl8-lql8 @ 00:02:10); Dean Medical Courier Academy (q25UyvVRKew @ 00:03:50); Sarah Davis | The D&G Way (XX29XpCCZO4 @ 00:23:09)."
+      "note": "Sources - Eann (tidUl8-lql8 @ 00:02:10); Dean Medical Courier Academy (q25UyvVRKew @ 00:03:50); Sarah Davis | The D&G Way (XX29XpCCZO4 @ 00:23:09). [Eann — tidUl8-lql8 @ 00:01:53]"
     },
     {
       "diagram_id": "diag-04-weekly-revenue-bands",
@@ -183,7 +183,7 @@
       ],
       "caption": "Direct contracts set the floor; vehicle capacity widens the ceiling of what can be bid.",
       "assumptions_note": "Typical values are midpoints of each quoted range; the oxygen route weekly figure multiplies the quoted $131 per day by the 5 service days stated.",
-      "note": "Sources - Giganomic Era (YV5-h4wgh4Q @ 00:05:08); Giganomic Era retainer playbook; JT Automations (gpeFpvbyWg4 @ 00:04:02, 00:29:09)."
+      "note": "Sources - Giganomic Era (YV5-h4wgh4Q @ 00:05:08); Giganomic Era retainer playbook; JT Automations (gpeFpvbyWg4 @ 00:04:02, 00:29:09). [Practitioner — gpeFpvbyWg4 @ 00:28:10]"
     },
     {
       "diagram_id": "diag-05-route-profitability-gates",
@@ -219,7 +219,7 @@
       ],
       "caption": "Four checks separate a paying route from a $20 job that costs $20 to handle.",
       "assumptions_note": "The $175 daily rate is Giganomic Era's build for a 2.5-hour, 45-mile morning lab route; other routes need their own build.",
-      "note": "Sources - Sarah Davis | The D&G Way (hxoZsGym9DU @ 00:08:18); Samuel B. (X99grw6uMuY @ 00:03:30); Dean Medical Courier Academy (q25UyvVRKew @ 00:03:50); Giganomic Era (EgbN0cCrzpk @ 00:01:40, 00:06:19); Dj Mo (twmmoYWAs5Y @ 00:08:07)."
+      "note": "Sources - Sarah Davis | The D&G Way (hxoZsGym9DU @ 00:08:18); Samuel B. (X99grw6uMuY @ 00:03:30); Dean Medical Courier Academy (q25UyvVRKew @ 00:03:50); Giganomic Era (EgbN0cCrzpk @ 00:01:40, 00:06:19); Dj Mo (twmmoYWAs5Y @ 00:08:07). [Samuel B. — X99grw6uMuY @ 00:03:30]"
     },
     {
       "diagram_id": "diag-06-single-van-unit-economics",
@@ -256,7 +256,7 @@
       ],
       "caption": "One van becomes a business when every spoke is measured against the owner's trip selectivity.",
       "assumptions_note": "The $125,000 result came from a one-year test inside a five-vehicle fleet; the $500 weekly floor is Shantasia_RN's stated minimum, not disclosed earnings.",
-      "note": "Sources - ThatNEMTGirl (govQRXzu6Rg @ 00:01:22, 00:04:44); Shantasia_RN (3tRytphhdUU @ 00:01:00; Dr_9wzpyoaE @ 00:00:15); Nemt University (DoH4BLPOrvI @ 00:05:12)."
+      "note": "Sources - ThatNEMTGirl (govQRXzu6Rg @ 00:01:22, 00:04:44); Shantasia_RN (3tRytphhdUU @ 00:01:00; Dr_9wzpyoaE @ 00:00:15); Nemt University (DoH4BLPOrvI @ 00:05:12). [RouteGenie — FBWU2kTGLwI @ 00:00:00]"
     },
     {
       "diagram_id": "diag-07-specialized-courier-pay-lanes",
@@ -293,7 +293,7 @@
       ],
       "caption": "Same cooler, same specimens; the payer relationship decides which lane the hour lands in.",
       "assumptions_note": "Direct facility pay is quoted as $28 to $65 an hour or more; STAT stacks only pay when the detour stays short, since a $50 STAT is not necessarily a $50 opportunity.",
-      "note": "Sources - MONEY CENTRAL (GN6voRihdrc @ 00:03:18, 00:03:34); Boss up with Kae (rwv6d5iSQQY @ 00:06:04); Ello Hunny Bun (QxvapgKdXHI @ 00:08:14); Medical Courier Connection (qLWRmpKkEP0 @ 00:02:15)."
+      "note": "Sources - MONEY CENTRAL (GN6voRihdrc @ 00:03:18, 00:03:34); Boss up with Kae (rwv6d5iSQQY @ 00:06:04); Ello Hunny Bun (QxvapgKdXHI @ 00:08:14); Medical Courier Connection (qLWRmpKkEP0 @ 00:02:15). [MONEY CENTRAL — GN6voRihdrc @ 00:03:18]"
     },
     {
       "diagram_id": "diag-08-dispatch-verification-roadmap",
@@ -329,7 +329,7 @@
       ],
       "caption": "Software, multi-load, verification and audit packets in sequence, as enforcement tightens around GPS-spoofed rides.",
       "assumptions_note": "Week labels sequence the work and are not practitioner-quoted durations; the denial and dispatch benchmarks are vendor and operator reports.",
-      "note": "Sources - Bambi (CbCgWxHPCxU @ 00:09:38; dxaejS8Bpis @ 00:00:15); RouteGenie (_mEgB7bAsFE @ 00:01:00; 382JPpV04Tg @ 00:01:09); SwiftAid Transport (YGC_f04Hg3g @ 00:08:34, 00:37:06); ZeitRide NEMT Software (ajqkD-2jPd8 @ 00:22:43)."
+      "note": "Sources - Bambi (CbCgWxHPCxU @ 00:09:38; dxaejS8Bpis @ 00:00:15); RouteGenie (_mEgB7bAsFE @ 00:01:00; 382JPpV04Tg @ 00:01:09); SwiftAid Transport (YGC_f04Hg3g @ 00:08:34, 00:37:06); ZeitRide NEMT Software (ajqkD-2jPd8 @ 00:22:43). [RouteGenie — GWBpqyUYyjE @ 00:02:34]"
     }
   ]
 }

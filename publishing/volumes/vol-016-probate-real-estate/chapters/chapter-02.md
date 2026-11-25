@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-California probate practitioners agree that limited authority sales, roughly 5 to 10 percent of estates, must survive a court confirmation hearing that doubles as a live auction. Full authority sales close like regular listings unless an heir objects. The opening overbid is the accepted price plus 10 percent of the first $10,000 and 5 percent of the balance, so a $500,000 contract opens at $525,500. Bidders need cashier's checks for 10 percent and lose every contingency once the judge signs. Bill Gross tracked 1 in 6 Los Angeles confirmations getting overbid at a $47,500 median. The Brendan Mohr team counters that properly marketed homes rarely draw bidders. Gross also teaches three moves: 3 percent deposits raised to 10 percent at contingency waiver, escrow-payable checks, and an uncut overbid commission for the overbidder's agent.
+California probate practitioners agree that limited authority sales, roughly 5 to 10 percent of estates, must survive a court confirmation hearing that doubles as a live auction. Full authority sales close like regular listings unless an heir objects. The opening overbid is the accepted price plus 10 percent of the first $10,000 and 5 percent of the balance, so a $500,000 contract opens at $525,500. Bidders need cashier's checks for 10 percent and lose every contingency once the judge signs. Bill Gross tracked 1 in 6 Los Angeles confirmations getting overbid at a $47,500 median. The Brendan Mohr team counters that properly marketed homes rarely draw bidders. Gross also teaches three moves: 3 percent deposits raised to 10 percent at contingency waiver, escrow-payable checks, and an uncut overbid commission for the overbidder's agent. [Win-Win Realtors TV — nenCgIcDQpw @ 00:01:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Los Angeles Court Confirmation Overbid Rate | 1 in 6 (43 of 275 verified sales closed above the court-confirmed contract amount) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bill Gross, the LA Probate Expert ([ih5FQvZZVck @ 00:03:52]) |
-| Median Overbid Amount | $47,500, or 6.7% over the accepted offer (median $322,000 on properties over $1 million) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bill Gross, the LA Probate Expert ([ih5FQvZZVck @ 00:04:10]) |
-| Share of Probates With Full Authority | 90 to 95 percent; full authority escrows commonly run 18 to 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sell a House in Probate California \| Brendan Mohr ([G-_4Dz5R2z8 @ 00:01:33]) |
-| Las Vegas February 10 Confirmation Calendar | 8 of 10 confirmed without overbids; 2 overbid by about $15,000 and $19,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mario Joyner- Las Vegas RE - Probate & Commercial ([Eysvzbieyro @ 00:01:24]) |
+| Los Angeles Court Confirmation Overbid Rate | 1 in 6 (43 of 275 verified sales closed above the court-confirmed contract amount) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:03:52] |
+| Median Overbid Amount | $47,500, or 6.7% over the accepted offer (median $322,000 on properties over $1 million) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:04:10] |
+| Share of Probates With Full Authority | 90 to 95 percent; full authority escrows commonly run 18 to 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sell a House in Probate California \| [Brendan Mohr — G-_4Dz5R2z8 @ 00:01:33] |
+| Las Vegas February 10 Confirmation Calendar | 8 of 10 confirmed without overbids; 2 overbid by about $15,000 and $19,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mario Joyner- Las Vegas RE - Probate & Commercial — Eysvzbieyro @ 00:01:24] |
 
 ## 1. The Practitioner Consensus
 

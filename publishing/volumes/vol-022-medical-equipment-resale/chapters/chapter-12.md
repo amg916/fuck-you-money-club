@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Device sales veterans agree the job is won through referrals, not online applications. Valente says almost all roles come from referrals and fewer than 1% of applicants break in, and Jacob got a call four weeks before a posting went live. Once inside, the consensus is to educate rather than pitch, accept roughly six months of thin selling, and treat capital as a one-to-five-year campaign run through champions, VAC members and CFO ROI models. The street mechanics are precise: no-note LinkedIn requests, sub-100-word messages, 70/30 listening ratios, and Licata's funnel of 30 accounts for one or two purchase orders. On the economics side, practitioners treat the machine as the opening move, with service contracts, consumables and utilization driving recurring revenue. They split on pay structures, entry paths, paid coaching programs and whether capital is reachable for beginners.
+Device sales veterans agree the job is won through referrals, not online applications. Valente says almost all roles come from referrals and fewer than 1% of applicants break in, and Jacob got a call four weeks before a posting went live. Once inside, the consensus is to educate rather than pitch, accept roughly six months of thin selling, and treat capital as a one-to-five-year campaign run through champions, VAC members and CFO ROI models. The street mechanics are precise: no-note LinkedIn requests, sub-100-word messages, 70/30 listening ratios, and Licata's funnel of 30 accounts for one or two purchase orders. On the economics side, practitioners treat the machine as the opening move, with service contracts, consumables and utilization driving recurring revenue. They split on pay structures, entry paths, paid coaching programs and whether capital is reachable for beginners. [Break Into Medical Device Sales — -KxAlnmN4IY @ 00:18:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Entry-Level Device Sales Base Salary | $70K to $110K base | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Break Into Medical Device Sales ([-KxAlnmN4IY @ 00:08:54]) |
-| Capital Pipeline Conversion Rate | 30 accounts yield 1 to 2 purchase orders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Licata \| Medical Sales Coach ([KsMhJhbA73k @ 00:37:42]) |
-| Hiring Process Intensity | 4 to 8 interviews against 200 to 400 applicants per position | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Break Into Medical Device Sales ([-KxAlnmN4IY @ 00:17:43]) |
-| Disposables Commission Upside | $10,000 to $20,000 a month in commissions on a 40 to 70k base | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Break Into Medical Device Sales ([IaALQ3iuJp8 @ 00:07:36]) |
+| Entry-Level Device Sales Base Salary | $70K to $110K base | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Break Into Medical Device Sales — -KxAlnmN4IY @ 00:08:54] |
+| Capital Pipeline Conversion Rate | 30 accounts yield 1 to 2 purchase orders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Licata \| [Medical Sales Coach — KsMhJhbA73k @ 00:37:42] |
+| Hiring Process Intensity | 4 to 8 interviews against 200 to 400 applicants per position | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Break Into Medical Device Sales — -KxAlnmN4IY @ 00:17:43] |
+| Disposables Commission Upside | $10,000 to $20,000 a month in commissions on a 40 to 70k base | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Break Into Medical Device Sales — IaALQ3iuJp8 @ 00:07:36] |
 
 ## 1. The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-IOS operators agree that the land, the zoning, and the tenants are the asset. Buildings cover under 10 to 25 percent of the site and barely need underwriting. Zoning is the dominant risk; Alterra's Leo Addimando ranks it number one through five, and grandfathered non-conforming uses are the classic trap. National IOS vacancy sits at 2.5 percent versus 6.7 percent for traditional industrial, and market rent runs 29.8 percent above in-place rent. On the street, users want 1 to 3 acres, site work runs $75,000 to $300,000 per acre, and a 2-acre site can shrink to 1.5 usable acres. Ned of 9606 Capital buys Atlanta at 8.5 percent against 7 percent stabilized trades, and lenders want a 10 percent debt yield and 1.25x DSCR. The split is demand depth: Industrial Advisors calls it overstated for 5 to 7 acre sites, while institutional players report leasing has never been busier.
+IOS operators agree that the land, the zoning, and the tenants are the asset. Buildings cover under 10 to 25 percent of the site and barely need underwriting. Zoning is the dominant risk; Alterra's Leo Addimando ranks it number one through five, and grandfathered non-conforming uses are the classic trap. National IOS vacancy sits at 2.5 percent versus 6.7 percent for traditional industrial, and market rent runs 29.8 percent above in-place rent. On the street, users want 1 to 3 acres, site work runs $75,000 to $300,000 per acre, and a 2-acre site can shrink to 1.5 usable acres. Ned of 9606 Capital buys Atlanta at 8.5 percent against 7 percent stabilized trades, and lenders want a 10 percent debt yield and 1.25x DSCR. The split is demand depth: Industrial Advisors calls it overstated for 5 to 7 acre sites, while institutional players report leasing has never been busier. [eXp Commercial - Viking Enterprise Team — RVeLx4O8-As @ 00:02:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| National IOS Vacancy vs Traditional Industrial | 2.5% IOS vs 6.7% traditional industrial (Q4 2025) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Real Estate Now ([dKQj8cpiqeE @ 00:01:53]) |
-| Site-Work Cost per Acre | $75K-$125K light work; $175K-$300K heavy work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Industrial Real Estate Show ([LftC_mcL69E @ 00:29:59]) |
-| Atlanta Acquisition Cap vs Stabilized Cap | Buys at 8.5% vs 7% stabilized (150 bps discount) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Industrial Real Estate Show ([LftC_mcL69E @ 00:14:54]) |
-| Lender Underwriting Standard | 10% debt yield and 1.25x DSCR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Industrial Real Estate Show ([yb3YiKWxoFg @ 00:21:12]) |
+| National IOS Vacancy vs Traditional Industrial | 2.5% IOS vs 6.7% traditional industrial (Q4 2025) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Real Estate Now — dKQj8cpiqeE @ 00:01:53] |
+| Site-Work Cost per Acre | $75K-$125K light work; $175K-$300K heavy work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Industrial Real Estate Show — LftC_mcL69E @ 00:29:59] |
+| Atlanta Acquisition Cap vs Stabilized Cap | Buys at 8.5% vs 7% stabilized (150 bps discount) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Industrial Real Estate Show — LftC_mcL69E @ 00:14:54] |
+| Lender Underwriting Standard | 10% debt yield and 1.25x DSCR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Industrial Real Estate Show — yb3YiKWxoFg @ 00:21:12] |
 
 ## Section 1: The Practitioner Consensus
 

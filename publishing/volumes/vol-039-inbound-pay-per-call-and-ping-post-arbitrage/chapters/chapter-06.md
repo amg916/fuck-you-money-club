@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Pay-per-call and ping-post operators agree the 'our partners' blanket is dead. Consent must name one business per unchecked box, match the ad's context, list every regulated technology, and live in a timestamped record that both buyer and seller can produce. The buyer carries the burden of proof. Street mechanics range from Calldrive's token-plus-IP-plus-video capture, 50,000-transaction AI scoring and $20 to $1,000 RTB call bids, to LeadCaptureIO's dynamic buyer insertion, Gravity Forms-to-Airtable consent logs, $150-a-month DNC scrubbing, and SMS kept under 320 characters. Eric Troutman estimates only two of 10 circulating one-to-one forms pass. The disagreements are sharp. Quoted fines run from $100 to $2,000 per violation. Eli Rivera treats B2B as exposed while Mike Fitzpatrick says it is not covered. Agent CRM reports the rule thrown out entirely, while Troutman treats January 27 as live.
+Pay-per-call and ping-post operators agree the 'our partners' blanket is dead. Consent must name one business per unchecked box, match the ad's context, list every regulated technology, and live in a timestamped record that both buyer and seller can produce. The buyer carries the burden of proof. Street mechanics range from Calldrive's token-plus-IP-plus-video capture, 50,000-transaction AI scoring and $20 to $1,000 RTB call bids, to LeadCaptureIO's dynamic buyer insertion, Gravity Forms-to-Airtable consent logs, $150-a-month DNC scrubbing, and SMS kept under 320 characters. Eric Troutman estimates only two of 10 circulating one-to-one forms pass. The disagreements are sharp. Quoted fines run from $100 to $2,000 per violation. Eli Rivera treats B2B as exposed while Mike Fitzpatrick says it is not covered. Agent CRM reports the rule thrown out entirely, while Troutman treats January 27 as live. [Eli Rivera | The AI Growth Operator — OwaZv3PLkqg @ 00:07:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Per-Violation Fine Exposure | $500 to $2,000 per text or call violation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Seasalt AI ([KBFaRW7QmVQ @ 00:14:15]) |
-| Circulating One-to-One Forms That Pass | Probably only 2 of 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Seasalt AI ([KBFaRW7QmVQ @ 00:33:10]) |
-| RTB Pay-Per-Call Bid Range | $20 to $1,000 per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Calldrive ([jHMaZ1k0rpY @ 00:06:16]) |
-| Industry Readiness Poll | 20% ready, 50% testing, 22% have an idea, 7% not started | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ActiveProspect, Inc. ([uXTg2yB_ZTM @ 00:08:03]) |
+| Per-Violation Fine Exposure | $500 to $2,000 per text or call violation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Seasalt AI — KBFaRW7QmVQ @ 00:14:15] |
+| Circulating One-to-One Forms That Pass | Probably only 2 of 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Seasalt AI — KBFaRW7QmVQ @ 00:33:10] |
+| RTB Pay-Per-Call Bid Range | $20 to $1,000 per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Calldrive — jHMaZ1k0rpY @ 00:06:16] |
+| Industry Readiness Poll | 20% ready, 50% testing, 22% have an idea, 7% not started | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ActiveProspect, Inc. — uXTg2yB_ZTM @ 00:08:03] |
 
 ## The Practitioner Consensus: One Seller, One Checkbox, One Record
 

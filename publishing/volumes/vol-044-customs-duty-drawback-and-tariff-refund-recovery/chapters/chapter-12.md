@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that antitrust and class action money moves only to people who file. Chris Roberts calls an unfiled claim forfeited money, Horty Springer calls the Blue Cross pot found money, and News4JAX cites a Federal Trade Commission figure that just 4% of eligible consumers file. The street mechanics are simple: use the official settlement site, enter the unique ID and PIN, give honest estimates signed under penalty of perjury, and upload proof to climb from base payouts toward caps like the $7,500 AT&T ceiling. Fees come off the top first. In the $2.8 billion Blue Cross deal, roughly 24% goes to plaintiffs' lawyers and about $200 million goes to costs. The split is over middlemen. CardsSettlement.org pitches a 25% contingency fee for merchant interchange claims. NBC4 reports that the D.C. Attorney General forced Claim claim to disclose that free filing methods exist.
+Practitioners agree that antitrust and class action money moves only to people who file. Chris Roberts calls an unfiled claim forfeited money, Horty Springer calls the Blue Cross pot found money, and News4JAX cites a Federal Trade Commission figure that just 4% of eligible consumers file. The street mechanics are simple: use the official settlement site, enter the unique ID and PIN, give honest estimates signed under penalty of perjury, and upload proof to climb from base payouts toward caps like the $7,500 AT&T ceiling. Fees come off the top first. In the $2.8 billion Blue Cross deal, roughly 24% goes to plaintiffs' lawyers and about $200 million goes to costs. The split is over middlemen. CardsSettlement.org pitches a 25% contingency fee for merchant interchange claims. NBC4 reports that the D.C. Attorney General forced Claim claim to disclose that free filing methods exist. [Receipts — UvphNI0Wxog @ 00:06:33]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Eligible Consumers Who Actually File | 4% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | News4JAX The Local Station ([kOG09tYsDhM @ 00:00:13]) |
-| Plaintiffs' Attorney Share of Blue Cross Pot | About 24% of $2.8 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Horty Springer & Mattern, P.C. ([jgkO88qEcMs @ 00:03:38]) |
-| Gas-Station ATM Fee Settlement Fund | $167.5 million (Visa about $88.8M, Mastercard about $78.7M) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Receipts ([UvphNI0Wxog @ 00:04:53]) |
-| AT&T Data Breach Maximum Claim | Up to $7,500 ($5,000 for 2019 breach plus $2,500 for 2024 breach) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Crazy Deals and Steals ([IP9zniHMMKM @ 00:00:55]) |
+| Eligible Consumers Who Actually File | 4% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [News4JAX The Local Station — kOG09tYsDhM @ 00:00:13] |
+| Plaintiffs' Attorney Share of Blue Cross Pot | About 24% of $2.8 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Horty Springer & Mattern, P.C. — jgkO88qEcMs @ 00:03:38] |
+| Gas-Station ATM Fee Settlement Fund | $167.5 million (Visa about $88.8M, Mastercard about $78.7M) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Receipts — UvphNI0Wxog @ 00:04:53] |
+| AT&T Data Breach Maximum Claim | Up to $7,500 ($5,000 for 2019 breach plus $2,500 for 2024 breach) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Crazy Deals and Steals — IP9zniHMMKM @ 00:00:55] |
 
 ## Section 1: The Practitioner Consensus
 

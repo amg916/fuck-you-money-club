@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-SIP trunk and CPaaS practitioners agree the trunk is a concurrent talk path priced against minutes, the carrier is a margin decision, and an exposed trunk becomes a fraud bill. Sangoma sells stackable 3,000-minute trunks from around $25 a month at roughly 2.4 cents per minute, while its VoIP Innovations wholesale arm demands a $250 monthly minimum. On CPaaS, Plivo undercuts Twilio by about 30% on SMS, and Tim of Voice AI with Tim argues Telnyx's private backbone can shave 100-plus milliseconds off voice-agent turn gaps at roughly half Twilio's cost. Builders wire Vapi, ElevenLabs, Retell, and LiveKit through BYO trunks, IP whitelists, FQDN connections, and dispatch rules. The splits: Twilio's ecosystem and 180-country reach versus Plivo's price and simpler setup, and Telnyx's latency claims, which Tim flags as vendor marketing to verify with 100 test calls.
+SIP trunk and CPaaS practitioners agree the trunk is a concurrent talk path priced against minutes, the carrier is a margin decision, and an exposed trunk becomes a fraud bill. Sangoma sells stackable 3,000-minute trunks from around $25 a month at roughly 2.4 cents per minute, while its VoIP Innovations wholesale arm demands a $250 monthly minimum. On CPaaS, Plivo undercuts Twilio by about 30% on SMS, and Tim of Voice AI with Tim argues Telnyx's private backbone can shave 100-plus milliseconds off voice-agent turn gaps at roughly half Twilio's cost. Builders wire Vapi, ElevenLabs, Retell, and LiveKit through BYO trunks, IP whitelists, FQDN connections, and dispatch rules. The splits: Twilio's ecosystem and 180-country reach versus Plivo's price and simpler setup, and Telnyx's latency claims, which Tim flags as vendor marketing to verify with 100 test calls. [VoiceBuy | Cloud Telecom & VoIP — elbBH6g2MU8 @ 00:05:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| SIPStation Minutes Per Trunk | 3,000 minutes per trunk; one bi-directional concurrent call; stackable (5 trunks = 15,000 minutes) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sangoma ([dTsrqOzzrOk @ 00:02:13]) |
-| Plivo Per-Unit API Pricing | $0.007 per SMS; $0.01 per voice minute | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amir Tutorial ([_2POs6qxMdo @ 00:01:48]) |
-| Telnyx Marketed Audio Round Trip | Sub-200 milliseconds round trip; possible 100+ ms shaved off the turn gap versus Twilio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Voice AI with Tim ([kYOdE4uxQXQ @ 00:05:42]) |
-| VoIP Innovations Wholesale Minimum | $250 per month minimum service commitment, plus volume-based rate plans | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sangoma ([dTsrqOzzrOk @ 00:25:51]) |
+| SIPStation Minutes Per Trunk | 3,000 minutes per trunk; one bi-directional concurrent call; stackable (5 trunks = 15,000 minutes) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sangoma — dTsrqOzzrOk @ 00:02:13] |
+| Plivo Per-Unit API Pricing | $0.007 per SMS; $0.01 per voice minute | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amir Tutorial — _2POs6qxMdo @ 00:01:48] |
+| Telnyx Marketed Audio Round Trip | Sub-200 milliseconds round trip; possible 100+ ms shaved off the turn gap versus Twilio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Voice AI with Tim — kYOdE4uxQXQ @ 00:05:42] |
+| VoIP Innovations Wholesale Minimum | $250 per month minimum service commitment, plus volume-based rate plans | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sangoma — dTsrqOzzrOk @ 00:25:51] |
 
 ## 1. The Practitioner Consensus
 

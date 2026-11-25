@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-State unclaimed property portals across Texas, New York, Pennsylvania, Massachusetts, Indiana, Iowa, Montana, Colorado, Kansas, Maryland and Georgia run on the same engine: holders remit dormant money after losing contact, the state holds it, and you pull it back with a last-name search plus ID and address proof. Practitioners agree the search is free, name variations and old addresses unlock hidden records, and paid finders run the identical database. Street numbers: Texas averages 37 business days, New York pays most simple claims within 30 days, Colorado's average claim is $918, and utility deposits escheat after one year in Iowa, Montana and Kansas. They split on finder fee ceilings (15% in New York and Kansas, 10% to 30% in Georgia, 10% to 40% in Montana), on whether amounts are shown, and on how long states hold funds.
+State unclaimed property portals across Texas, New York, Pennsylvania, Massachusetts, Indiana, Iowa, Montana, Colorado, Kansas, Maryland and Georgia run on the same engine: holders remit dormant money after losing contact, the state holds it, and you pull it back with a last-name search plus ID and address proof. Practitioners agree the search is free, name variations and old addresses unlock hidden records, and paid finders run the identical database. Street numbers: Texas averages 37 business days, New York pays most simple claims within 30 days, Colorado's average claim is $918, and utility deposits escheat after one year in Iowa, Montana and Kansas. They split on finder fee ceilings (15% in New York and Kansas, 10% to 30% in Georgia, 10% to 40% in Montana), on whether amounts are shown, and on how long states hold funds. [GardenShop.Pro — GWa4tWyuEoA @ 00:01:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Texas Average Claim Turnaround | 37 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | WFAA ([0UUN2j2_dFU @ 00:01:42]) |
-| New York Finder Fee Cap | 15% of recovered funds, written notarized contract required | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Как се прави ([9BVp_yhswZY @ 00:05:25]) |
-| Colorado Average Claim Payout | $918 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GardenShop.Pro ([GWa4tWyuEoA @ 00:00:46]) |
-| Montana Automatic Payout Ceiling | Up to $1,000 without a formal claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GardenShop.Pro ([3iluxKs2wP8 @ 00:02:43]) |
+| Texas Average Claim Turnaround | 37 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [WFAA — 0UUN2j2_dFU @ 00:01:42] |
+| New York Finder Fee Cap | 15% of recovered funds, written notarized contract required | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Как се прави ([Practitioner — 9BVp_yhswZY @ 00:05:25]) |
+| Colorado Average Claim Payout | $918 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GardenShop.Pro — GWa4tWyuEoA @ 00:00:46] |
+| Montana Automatic Payout Ceiling | Up to $1,000 without a formal claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GardenShop.Pro — 3iluxKs2wP8 @ 00:02:43] |
 
 ## Section 1: The Practitioner Consensus
 

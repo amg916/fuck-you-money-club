@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the roughly $166 billion in IEEPA duties flows only to the importer of record, through CBP's CAPE module inside ACE, with refunds paid by ACH plus interest. Downstream buyers and shoppers hold no government claim. Their only roads back are carrier-collected duties and contract leverage over the importer. The street mechanics come down to data discipline: pull the ES003 report, map every entry's liquidation status against the 80-day cutoff, and file clean declarations. Only about 70% passed initial validation, and an accepted filing cannot be amended. As of October 2, about $126 billion was certified to Treasury. Practitioners disagree on three points. The first is speed, which ranges from one week to 90 days against a quoted 2 to 5 years. The second is whether to file protective Court of International Trade suits. The third is claim-buyout pricing, which moved from about 20 cents to 55-75 cents on the dollar.
+Practitioners agree the roughly $166 billion in IEEPA duties flows only to the importer of record, through CBP's CAPE module inside ACE, with refunds paid by ACH plus interest. Downstream buyers and shoppers hold no government claim. Their only roads back are carrier-collected duties and contract leverage over the importer. The street mechanics come down to data discipline: pull the ES003 report, map every entry's liquidation status against the 80-day cutoff, and file clean declarations. Only about 70% passed initial validation, and an accepted filing cannot be amended. As of October 2, about $126 billion was certified to Treasury. Practitioners disagree on three points. The first is speed, which ranges from one week to 90 days against a quoted 2 to 5 years. The second is whether to file protective Court of International Trade suits. The third is claim-buyout pricing, which moved from about 20 cents to 55-75 cents on the dollar. [Tariffs Lawsuit — DOHCXtY_zI0 @ 00:02:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| IEEPA refund pool, importers and entries | About $166 billion paid by more than 330,000 importers across 53 million entries | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tariffs Lawsuit ([DOHCXtY_zI0 @ 00:01:16]) |
-| CAPE initial validation pass rate | Only about 70% of declarations passed initial validation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tariffs Lawsuit ([DOHCXtY_zI0 @ 00:01:53]) |
-| Refunds certified to Treasury as of October 2 | About $136.6 billion accepted, about $126 billion certified including interest, roughly $29 billion not yet in the pipeline | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PolitiClash ([uhEb06Zt2cw @ 00:03:20]) |
-| Refund claim buyout pricing | About 22 cents on the dollar before key court decisions, now 55% to 75% of claim value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Funding Marketplace ([LaWXf8aLv1o @ 00:03:29]) |
+| IEEPA refund pool, importers and entries | About $166 billion paid by more than 330,000 importers across 53 million entries | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tariffs Lawsuit — DOHCXtY_zI0 @ 00:01:16] |
+| CAPE initial validation pass rate | Only about 70% of declarations passed initial validation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tariffs Lawsuit — DOHCXtY_zI0 @ 00:01:53] |
+| Refunds certified to Treasury as of October 2 | About $136.6 billion accepted, about $126 billion certified including interest, roughly $29 billion not yet in the pipeline | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PolitiClash — uhEb06Zt2cw @ 00:03:20] |
+| Refund claim buyout pricing | About 22 cents on the dollar before key court decisions, now 55% to 75% of claim value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Funding Marketplace — LaWXf8aLv1o @ 00:03:29] |
 
 ## The Practitioner Consensus: The Name on the Entry Gets Paid
 

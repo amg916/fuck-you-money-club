@@ -53,7 +53,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3514 >>
+<< /Length 3801 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -62,35 +62,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn the pay-per-call model into hard numbers before any spend: choose a starting lane, prove the spread survives a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (weak paid ratio, own the tracking layer, and wire an RTB ring tree with revenue floors, timeouts, latency buffers,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (paused buyers, and tested failover.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Fill every field with numbers from a real offer you are evaluating, never placeholder figures or averages you cannot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (defend.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Complete the spread model and paid-ratio stress test before touching platform settings, because the margin decides) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (every routing choice downstream.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Read the full offer page and copy its rules verbatim, including minimum call length, buyer hours, hold period, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (buyer ownership.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Build the ring tree, timeouts, and buffers inside your own tracking account, keeping every new buyer paused until each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (is ready.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Place live test calls and log every result; any failed check sends you back to the matching field before spend.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: lane_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: State the starting lane you will run first: pay-per-call through a network, pay-per-lead, a hybrid funnel, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (direct local clients. Explain why that lane fits your current budget, approval odds, and tolerance for slow-paying) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (businesses right now.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: Starting on network pay-per-call for easy approval, accepting thinner checks. Matt Wacek warns that nine) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (times out of 10 an affiliate network pays its bill while a business sometimes does not [Matt Wacek - uxYMcIUwpLA) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (@ 00:06:30]. A hybrid lead-form backup stays ready, pushing urgency on the thank-you page where some Leadbase) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Pro members reach a 40% call rate [Leadbase - ewNftdwX784 @ 00:12:52].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: spread_model) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn the pay-per-call model into hard numbers before any spend: choose a starting lane, prove the spread survives a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (weak paid ratio, own the tracking layer, and wire an RTB ring tree with revenue floors, timeouts, latency buffers,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (paused buyers, and tested failover.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Fill every field with numbers from a real offer you are evaluating, never placeholder figures or averages you cannot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (defend.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Complete the spread model and paid-ratio stress test before touching platform settings, because the margin decides) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (every routing choice downstream.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Read the full offer page and copy its rules verbatim, including minimum call length, buyer hours, hold period, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (buyer ownership.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Build the ring tree, timeouts, and buffers inside your own tracking account, keeping every new buyer paused until each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (is ready.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Place live test calls and log every result; any failed check sends you back to the matching field before spend.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: lane_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: State the starting lane you will run first: pay-per-call through a network, pay-per-lead, a hybrid funnel, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (direct local clients. Explain why that lane fits your current budget, approval odds, and tolerance for slow-paying) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (businesses right now.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Starting on network pay-per-call for easy approval, accepting thinner checks. Matt Wacek warns that nine) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (times out of 10 an affiliate network pays its bill while a business sometimes does not [Matt Wacek - uxYMcIUwpLA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (@ 00:06:30]. A hybrid lead-form backup stays ready, pushing urgency on the thank-you page where some Leadbase) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Pro members reach a 40% call rate [Leadbase - ewNftdwX784 @ 00:12:52].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: spread_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Write the per-call revenue, publisher payout, and margin for your first offer. Show the arithmetic line by line,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (name who keeps the spread, and note whether a direct buyer-seller deal would leave any margin to split at all.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 84) Tj ET
 endstream
 endobj
@@ -98,53 +99,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5377 >>
+<< /Length 5472 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Write the per-call revenue, publisher payout, and margin for your first offer. Show the arithmetic line by line,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (name who keeps the spread, and note whether a direct buyer-seller deal would leave any margin to split at all.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Revenue $50, publisher payout $35, network margin $15 per qualified call, mirroring the TrackDrive split) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ([TrackDrive - V1FTIO7peWA @ 00:02:27]. If selling direct, there is no middle margin, so the full $50 lands with the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (publisher. Brokered roofing calls follow ceohec's 40% minimum markup, buying at $150 and reselling at $210 [ceohec) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (- Rcc1hu6P28g @ 00:04:34].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: paid_ratio_stress_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Model the worst-case paid ratio for your offer. Assume the buyer pays for only a fraction of delivered calls,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (then recalculate your true cost per paid call and decide the lowest ratio at which the campaign still clears profit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Leadbase saw debt buyers receive 10 calls and agree to pay for three [Leadbase - ewNftdwX784 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (00:06:44]. At a $50 generation cost, paying on three of ten pushes true cost to $150 per paid call [Leadbase -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (ewNftdwX784 @ 00:06:55]. Floor set at five of ten paid; below that, traffic pauses and the buyer gets renegotiated or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (replaced.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: offer_page_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Copy every rule from the offer page before you build anything: minimum call length, buyer hours, hold period,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (geography, and who owns the buyer relationship. Flag any rule that conflicts with your traffic source or planned call) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (hours.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Offer page read line by line per WordsAtScale: minimum call length, buyer hours, hold period, and buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (ownership all logged [WordsAtScale - DJFaYJ3O7aU @ 00:01:59]. A call that meets those rules is qualified and gets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (paid; one that misses is not [TrackDrive - _h1_mcKPGjY @ 00:08:23]. Conflict flagged: buyer closes at 6 p.m. while) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (ads run until 9 p.m.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: own_tracking_layer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Name the tracking number you will place in front of the network's number and the platform that issues it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Describe how you will verify every call, catch skimming, and compare your counts against the network's reported) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (qualified calls.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: A Ringba number sits in front of the network number on every placement, so each call is logged before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (handoff [Ringba - 4kaOQgGnpJo @ 00:13:58]. Ringba stresses using your own call tracking [Ringba - 4kaOQgGnpJo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (@ 00:07:21]. Weekly, own counts get compared against network-reported qualified calls, and any gap over a few calls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (triggers a dispute.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: compliance_creative_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: List every ad, sign, or page that will generate calls and mark any claim that could mislead a caller. Record how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (consent will be captured and stored, given that a litigator suing your client can pull you in too.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Three ad creatives reviewed; one promising a guaranteed settlement was dropped as misleading, following) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (John Casto's warning that a litigator suing the client puts the publisher on the hook too [John Casto - XQvPekJ-K8M @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (00:03:23]. Consent records are captured on the landing page with timestamp and stored per caller. Casto would rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (sell 100 calls than 1,000 leads.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: rtb_buyer_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Revenue $50, publisher payout $35, network margin $15 per qualified call, mirroring the TrackDrive split) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ([TrackDrive - V1FTIO7peWA @ 00:02:27]. If selling direct, there is no middle margin, so the full $50 lands with the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (publisher. Brokered roofing calls follow ceohec's 40% minimum markup, buying at $150 and reselling at $210 [ceohec) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (- Rcc1hu6P28g @ 00:04:34].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: paid_ratio_stress_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Model the worst-case paid ratio for your offer. Assume the buyer pays for only a fraction of delivered calls,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (then recalculate your true cost per paid call and decide the lowest ratio at which the campaign still clears profit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Leadbase saw debt buyers receive 10 calls and agree to pay for three [Leadbase - ewNftdwX784 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:06:44]. At a $50 generation cost, paying on three of ten pushes true cost to $150 per paid call [Leadbase -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (ewNftdwX784 @ 00:06:55]. Floor set at five of ten paid; below that, traffic pauses and the buyer gets renegotiated or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (replaced.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: offer_page_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Copy every rule from the offer page before you build anything: minimum call length, buyer hours, hold period,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (geography, and who owns the buyer relationship. Flag any rule that conflicts with your traffic source or planned call) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (hours.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Offer page read line by line per WordsAtScale: minimum call length, buyer hours, hold period, and buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (ownership all logged [WordsAtScale - DJFaYJ3O7aU @ 00:01:59]. A call that meets those rules is qualified and gets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (paid; one that misses is not [TrackDrive - _h1_mcKPGjY @ 00:08:23]. Conflict flagged: buyer closes at 6 p.m. while) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (ads run until 9 p.m.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: own_tracking_layer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Name the tracking number you will place in front of the network's number and the platform that issues it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Describe how you will verify every call, catch skimming, and compare your counts against the network's reported) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (qualified calls.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: A Ringba number sits in front of the network number on every placement, so each call is logged before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (handoff [Ringba - 4kaOQgGnpJo @ 00:13:58]. Ringba stresses using your own call tracking [Ringba - 4kaOQgGnpJo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (@ 00:07:21]. Weekly, own counts get compared against network-reported qualified calls, and any gap over a few calls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (triggers a dispute.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: compliance_creative_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: List every ad, sign, or page that will generate calls and mark any claim that could mislead a caller. Record how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (consent will be captured and stored, given that a litigator suing your client can pull you in too.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Three ad creatives reviewed; one promising a guaranteed settlement was dropped as misleading, following) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (John Casto's warning that a litigator suing the client puts the publisher on the hook too [John Casto - XQvPekJ-K8M @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (00:03:23]. Consent records are captured on the landing page with timestamp and stored per caller. Casto would rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (sell 100 calls than 1,000 leads.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: rtb_buyer_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Map your routing plan for one campaign: which buyers sit in the ring tree as dynamic RTB targets, which sit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (underneath as static fallbacks, the minimum revenue floor, and what happens when no bid clears that floor.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Ring tree with three dynamic targets and a $29.01 minimum revenue floor; if no bid beats 29, routing falls to) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 84) Tj ET
 endstream
 endobj
@@ -152,49 +153,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4945 >>
+<< /Length 4539 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Map your routing plan for one campaign: which buyers sit in the ring tree as dynamic RTB targets, which sit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (underneath as static fallbacks, the minimum revenue floor, and what happens when no bid clears that floor.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Ring tree with three dynamic targets and a $29.01 minimum revenue floor; if no bid beats 29, routing falls to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (the next static target or another ring tree [Ringba - WOqDYpchQOo @ 00:04:11]. Ringba estimates earnings per call) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (from past buyer behavior to pick the winner [Ringba - yat7hRHHsKY @ 00:08:04]. Two static buyers sit underneath as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (catch-all failover.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: timeout_and_buffer_settings) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Record the exact dial timeout, ping timeout, buyer billable buffer, and publisher billable duration for this) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (campaign. Show the latency pad you added so connect and ring time never leave you paying for a call your buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (rejected.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Dial timeout 10 seconds and ping timeout 3,000 milliseconds, matching the RingbaX seller ring tree recipe) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ([Ringba - uDzWrD17wqg @ 00:02:04]. Buyer buffer 120 seconds; publisher pitched at 128 seconds using ceohec's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (8-second latency pad [ceohec - RWVdTqjVYE8 @ 00:09:59]. Conversion propagation switched on for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Retreaver-to-Retreaver routes so both sides agree [ceohec - RWVdTqjVYE8 @ 00:06:05].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: buyer_onboarding_controls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Describe how each new buyer enters a live campaign without receiving calls early. Note whether the buyer is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (paused on entry, which fields hide publisher names and IDs, and whether the buyer accepts SIP delivery for faster) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (connections.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: New buyer added with pause buyer hit first, since buyers go live immediately on entry [ceohec -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (RWVdTqjVYE8 @ 00:15:37]. Publisher names and IDs stay out of collaborator-visible fields [ceohec -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (RWVdTqjVYE8 @ 00:07:05]. Buyer accepts SIP, so routing uses it for faster connection, better voice quality, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (header data [Ringba - BOFMLupLrSM @ 00:03:59].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: end_to_end_test_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Log the real test calls you placed before sending paid traffic. For each, confirm tracking fired, the correct) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (buyer received it, someone answered, the duration timed correctly, and the recording saved, then note any failure and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (its fix.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Five test calls placed before any paid spend, checking tracking, buyer routing, answer, timing, and recording) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (end to end [TrackDrive - ncatAE6wf_0 @ 00:02:38]. Call three hit voicemail because buyer hours were wrong; fixed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (and retested. Every call recorded, echoing the case where Ringba recordings captured every call a business received) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm ([Ringba - RVobRCTpSEg @ 00:03:51].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Do not send paid traffic until the spread math survives a three-of-ten paid ratio, your own tracking number sits in front) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (of every network number, the ring tree carries a revenue floor with static fallbacks underneath, publisher durations) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (include the 8-second pad, and five live test calls pass end to end.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (the next static target or another ring tree [Ringba - WOqDYpchQOo @ 00:04:11]. Ringba estimates earnings per call) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (from past buyer behavior to pick the winner [Ringba - yat7hRHHsKY @ 00:08:04]. Two static buyers sit underneath as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (catch-all failover.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: timeout_and_buffer_settings) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Record the exact dial timeout, ping timeout, buyer billable buffer, and publisher billable duration for this) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (campaign. Show the latency pad you added so connect and ring time never leave you paying for a call your buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (rejected.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Dial timeout 10 seconds and ping timeout 3,000 milliseconds, matching the RingbaX seller ring tree recipe) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ([Ringba - uDzWrD17wqg @ 00:02:04]. Buyer buffer 120 seconds; publisher pitched at 128 seconds using ceohec's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (8-second latency pad [ceohec - RWVdTqjVYE8 @ 00:09:59]. Conversion propagation switched on for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Retreaver-to-Retreaver routes so both sides agree [ceohec - RWVdTqjVYE8 @ 00:06:05].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: buyer_onboarding_controls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Describe how each new buyer enters a live campaign without receiving calls early. Note whether the buyer is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (paused on entry, which fields hide publisher names and IDs, and whether the buyer accepts SIP delivery for faster) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (connections.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: New buyer added with pause buyer hit first, since buyers go live immediately on entry [ceohec -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (RWVdTqjVYE8 @ 00:15:37]. Publisher names and IDs stay out of collaborator-visible fields [ceohec -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (RWVdTqjVYE8 @ 00:07:05]. Buyer accepts SIP, so routing uses it for faster connection, better voice quality, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (header data [Ringba - BOFMLupLrSM @ 00:03:59].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: end_to_end_test_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Log the real test calls you placed before sending paid traffic. For each, confirm tracking fired, the correct) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (buyer received it, someone answered, the duration timed correctly, and the recording saved, then note any failure and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (its fix.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Five test calls placed before any paid spend, checking tracking, buyer routing, answer, timing, and recording) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (end to end [TrackDrive - ncatAE6wf_0 @ 00:02:38]. Call three hit voicemail because buyer hours were wrong; fixed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (and retested. Every call recorded, echoing the case where Ringba recordings captured every call a business received) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm ([Ringba - RVobRCTpSEg @ 00:03:51].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Do not send paid traffic until the spread math survives a three-of-ten paid ratio, your own tracking number sits in front) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (of every network number, the ring tree carries a revenue floor with static fallbacks underneath, publisher durations) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (include the 8-second pad, and five live test calls pass end to end.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 84) Tj ET
 endstream
 endobj
@@ -202,21 +201,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 15 0 R >>
 endobj
 15 0 obj
-<< /Length 741 >>
+<< /Length 607 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 5 of 84) Tj ET
 endstream
 endobj
@@ -224,7 +221,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3691 >>
+<< /Length 4080 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -233,35 +230,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Design IVR gates that sort callers on the attribute that decides payout, then control everything after qualification:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (number pools, tag filters fed by URL parameters, priority and weight tiers, dollar caps, duplicate remonetization,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (zip-level geo routing, and recording reviews that expose weak buyers.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Start with the single attribute your buyer pays on, then build every menu and filter around protecting it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Script each IVR prompt word for word, keeping menus short and placing a hang-up node on every failure path.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Map every quiz answer to a URL parameter and a matching tag filter before connecting any target.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Set priority, weight, concurrency, dollar caps, and hours for each buyer, treating unverified capacity claims as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (warnings.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Listen to a sample of recordings weekly and rewrite routing whenever agents, buyer IVRs, or hours burn revenue.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: payout_attribute) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Name the single caller attribute that decides payout on this campaign, such as debt level, insurance status, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (homeownership. Write the exact IVR question, the key that qualifies, and the key that disqualifies the caller before any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (buyer phone rings.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Attribute: unsecured credit card debt. Prompt asks whether the caller has more than $10,000; press 1 means) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (qualified and forwarded, press 2 means not qualified [Ringba - 4dnXkZ7u6zw @ 00:00:51]. Only the press-1 caller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (reaches the buyer and earns affiliate credit. A press-key robocall check sits in front, terminating callers who cannot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (complete it [Ringba - Ua5XxaPrhRs @ 00:04:54].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: reask_and_failure_path) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Design the path for callers who answer wrong, time out, or press an unknown key. State how many retries they) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (get, what audio cue loops them back, and where the hang-up node sits on the failed-connection branch.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Design IVR gates that sort callers on the attribute that decides payout, then control everything after qualification:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (number pools, tag filters fed by URL parameters, priority and weight tiers, dollar caps, duplicate remonetization,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (zip-level geo routing, and recording reviews that expose weak buyers.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start with the single attribute your buyer pays on, then build every menu and filter around protecting it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Script each IVR prompt word for word, keeping menus short and placing a hang-up node on every failure path.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Map every quiz answer to a URL parameter and a matching tag filter before connecting any target.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Set priority, weight, concurrency, dollar caps, and hours for each buyer, treating unverified capacity claims as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (warnings.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Listen to a sample of recordings weekly and rewrite routing whenever agents, buyer IVRs, or hours burn revenue.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: payout_attribute) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Name the single caller attribute that decides payout on this campaign, such as debt level, insurance status, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (homeownership. Write the exact IVR question, the key that qualifies, and the key that disqualifies the caller before any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (buyer phone rings.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Attribute: unsecured credit card debt. Prompt asks whether the caller has more than $10,000; press 1 means) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (qualified and forwarded, press 2 means not qualified [Ringba - 4dnXkZ7u6zw @ 00:00:51]. Only the press-1 caller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (reaches the buyer and earns affiliate credit. A press-key robocall check sits in front, terminating callers who cannot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (complete it [Ringba - Ua5XxaPrhRs @ 00:04:54].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: reask_and_failure_path) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Design the path for callers who answer wrong, time out, or press an unknown key. State how many retries they) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (get, what audio cue loops them back, and where the hang-up node sits on the failed-connection branch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Callers claiming coverage on the ACA flow get re-asked, because many press the wrong key the first time,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (per Carlos Corona. An attempt variable increments on each gather failure; after two failed attempts the call disconnects) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm ([SignalWire - VByuomL6T0s @ 00:04:54]. A hang-up node closes the failed-connection path so the tree validates and) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 84) Tj ET
 endstream
 endobj
@@ -269,53 +267,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5713 >>
+<< /Length 5433 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Callers claiming coverage on the ACA flow get re-asked, because many press the wrong key the first time,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (per Carlos Corona. An attempt variable increments on each gather failure; after two failed attempts the call disconnects) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm ([SignalWire - VByuomL6T0s @ 00:04:54]. A hang-up node closes the failed-connection path so the tree validates and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (saves [Ringba - Vd_ZoE2BRqQ @ 00:02:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: non_qualified_monetization) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Decide what happens to callers who fail the screen. Choose between hanging up, routing to an adjacent buyer,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (or converting them into an SMS opt-in, and list the data fields your opt-in webhook will carry downstream.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Failed-screen Medicare callers from an ACA ad are not dumped on Medicare buyers; Corona says that works) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (for days or weeks before complaints arrive [Carlos Corona - tf4AieS7Mhc @ 00:03:55]. Instead they convert into an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (IVR SMS opt-in, with the webhook carrying call UUID, E.164 number, campaign, and state for later follow-up.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: menu_and_voice_design) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Write your menu options in order and count them. Note which options are most common and listed first,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (whether prompts switch voices to hold attention, and whether any step should run silently in the background instead.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Four options, most common first, staying under the five-option ceiling [GetVoIP - Simplify your search -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (7vsOEhARsdU @ 00:02:23]. Prompts alternate between two voices because Corona found callers pay more attention) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (when the voice changes [Carlos Corona - tf4AieS7Mhc @ 00:07:06]. Buyer menus are skipped with Dial IVR sending) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (DTMF tones in the background [Ringba - VQKxVnPn5zE @ 00:00:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: quiz_parameter_passing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: List each quiz or landing-page answer you will pass into the call platform as a URL parameter or tag. For each,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (name the router filter it feeds and the buyer condition it enforces, such as carrier or homeowner status.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Auto insurance quiz passes carrier and homeowner answers into Ringba URL parameters, so two exclusive) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (buyers are filtered on whether the visitor owns a home [Landerlab - DMS29IlU8pE @ 00:16:17]. Each answer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (becomes a tag routing filter at the target level, making a target eligible only when the call meets its conditions [Ringba -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (4MDNmxviCKk @ 00:00:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: number_pool_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Describe how you confirmed the dynamic number pool is working on the live landing page. Record the base) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (number, the swapped number you saw, the mobile test call you placed, and the tag that appeared in the call log.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Preview showed the base number replaced, confirming the Ringba number pool script loaded; a live mobile) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (test then showed the carrier tag in the call log [Landerlab - DMS29IlU8pE @ 00:10:33]. The pool locks one number to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (each browser session until the visitor goes idle, closes the browser, or leaves the page [Ringba - pNWCpdBjuPA @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (00:00:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: ai_webhook_fallback) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: If an AI voice agent answers any inbound calls, document the webhook router's response time, retry behavior,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (and default fallback agent. Confirm each dynamic variable name matches exactly between the webhook response and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (the agent prompt.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Retell inbound webhook must answer inside 10 seconds; it retries up to three times, then falls back to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (default agent on the number [Henryk Brzozowski - p7WavoW_6to @ 00:04:24]. The caller_name variable is spelled) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (identically in the make.com response and the agent prompt, otherwise the name will not populate [Henryk Brzozowski) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (saves [Ringba - Vd_ZoE2BRqQ @ 00:02:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: non_qualified_monetization) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Decide what happens to callers who fail the screen. Choose between hanging up, routing to an adjacent buyer,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (or converting them into an SMS opt-in, and list the data fields your opt-in webhook will carry downstream.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Failed-screen Medicare callers from an ACA ad are not dumped on Medicare buyers; Corona says that works) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (for days or weeks before complaints arrive [Carlos Corona - tf4AieS7Mhc @ 00:03:55]. Instead they convert into an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (IVR SMS opt-in, with the webhook carrying call UUID, E.164 number, campaign, and state for later follow-up.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: menu_and_voice_design) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Write your menu options in order and count them. Note which options are most common and listed first,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (whether prompts switch voices to hold attention, and whether any step should run silently in the background instead.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Four options, most common first, staying under the five-option ceiling [GetVoIP - Simplify your search -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (7vsOEhARsdU @ 00:02:23]. Prompts alternate between two voices because Corona found callers pay more attention) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (when the voice changes [Carlos Corona - tf4AieS7Mhc @ 00:07:06]. Buyer menus are skipped with Dial IVR sending) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (DTMF tones in the background [Ringba - VQKxVnPn5zE @ 00:00:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: quiz_parameter_passing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: List each quiz or landing-page answer you will pass into the call platform as a URL parameter or tag. For each,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (name the router filter it feeds and the buyer condition it enforces, such as carrier or homeowner status.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Auto insurance quiz passes carrier and homeowner answers into Ringba URL parameters, so two exclusive) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (buyers are filtered on whether the visitor owns a home [Landerlab - DMS29IlU8pE @ 00:16:17]. Each answer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (becomes a tag routing filter at the target level, making a target eligible only when the call meets its conditions [Ringba -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (4MDNmxviCKk @ 00:00:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: number_pool_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Describe how you confirmed the dynamic number pool is working on the live landing page. Record the base) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (number, the swapped number you saw, the mobile test call you placed, and the tag that appeared in the call log.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Preview showed the base number replaced, confirming the Ringba number pool script loaded; a live mobile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (test then showed the carrier tag in the call log [Landerlab - DMS29IlU8pE @ 00:10:33]. The pool locks one number to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (each browser session until the visitor goes idle, closes the browser, or leaves the page [Ringba - pNWCpdBjuPA @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (00:00:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: ai_webhook_fallback) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: If an AI voice agent answers any inbound calls, document the webhook router's response time, retry behavior,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (and default fallback agent. Confirm each dynamic variable name matches exactly between the webhook response and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (the agent prompt.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Retell inbound webhook must answer inside 10 seconds; it retries up to three times, then falls back to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (default agent on the number [Henryk Brzozowski - p7WavoW_6to @ 00:04:24]. The caller_name variable is spelled) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (identically in the make.com response and the agent prompt, otherwise the name will not populate [Henryk Brzozowski) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (- p7WavoW_6to @ 00:07:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: priority_weight_caps) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 84) Tj ET
 endstream
 endobj
@@ -323,46 +321,42 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4377 >>
+<< /Length 4109 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (- p7WavoW_6to @ 00:07:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: priority_weight_caps) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Lay out every target's priority tier, weight, concurrency cap, dollar cap, and hours of operation including lunch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (breaks. Mark which buyers are new, the hard dollar exposure each carries until their first payment clears, and any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (quoted hours not yet verified.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Priority one holds two direct buyers split by weight; if neither is available, priority two takes the call [Ringba) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (- 0eCCbtHmCJE @ 00:02:15]. The new buyer is capped at $2,000 for the first two weeks until payment lands [Ringba) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (- yFkULiyenzk @ 00:01:44]. One network quotes 8 a.m. to 6 p.m.; recordings get checked for later answering [Ringba) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (- ojcbZuG798w @ 00:50:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: duplicate_and_geo_routing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Explain how duplicate callers and geography will be handled. State your duplicate rule, where repeat callers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (route for remonetization, and whether geo routing uses area code or a more precise location signal such as zip, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (duplicate share you expect.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Budgeting duplicates at 5% to 25% of call flow, per Ringba platform statistics [Ringba - ojcbZuG798w @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (00:14:05]. Repeat callers route to a second network instead of being dropped. Geo routing uses zip, not area code, since) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (roughly 35% of people live outside their area code [Ringba - ojcbZuG798w @ 00:22:10]. Zip-level routing lifted one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (mortgage client from $10 to $250 per call.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: concurrency_and_recording_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Record each buyer's stated concurrency and how you verified it. Then summarize what your call recordings) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (revealed about back-end agents, buyer IVRs, and greetings, and list the buyers you will pause, renegotiate, or replace as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (a result.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Network claimed unlimited concurrency; flagged, since ten extra CC is reasonable while 500 into one giant) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (buyer is fishy [Ringba - ojcbZuG798w @ 00:55:36]. Recordings exposed a back-end buyer with weak agents and a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (long IVR burning return on investment [Ringba - ojcbZuG798w @ 00:48:43]. That buyer now gets auto-dialed IVR) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (selections or gets replaced [Ringba - ojcbZuG798w @ 00:47:46].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Do not route live traffic until the IVR validates with a hang-up node on every failure path, non-qualified callers have a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (defined destination other than a mismatched buyer, the number pool swap and carrier tag are confirmed on a mobile) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (test, every new buyer carries a hard dollar cap, and duplicates route to a second buyer.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.50 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.27 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Lay out every target's priority tier, weight, concurrency cap, dollar cap, and hours of operation including lunch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (breaks. Mark which buyers are new, the hard dollar exposure each carries until their first payment clears, and any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (quoted hours not yet verified.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Priority one holds two direct buyers split by weight; if neither is available, priority two takes the call [Ringba) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (- 0eCCbtHmCJE @ 00:02:15]. The new buyer is capped at $2,000 for the first two weeks until payment lands [Ringba) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (- yFkULiyenzk @ 00:01:44]. One network quotes 8 a.m. to 6 p.m.; recordings get checked for later answering [Ringba) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (- ojcbZuG798w @ 00:50:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: duplicate_and_geo_routing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Explain how duplicate callers and geography will be handled. State your duplicate rule, where repeat callers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (route for remonetization, and whether geo routing uses area code or a more precise location signal such as zip, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (duplicate share you expect.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Budgeting duplicates at 5% to 25% of call flow, per Ringba platform statistics [Ringba - ojcbZuG798w @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (00:14:05]. Repeat callers route to a second network instead of being dropped. Geo routing uses zip, not area code, since) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (roughly 35% of people live outside their area code [Ringba - ojcbZuG798w @ 00:22:10]. Zip-level routing lifted one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (mortgage client from $10 to $250 per call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: concurrency_and_recording_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Record each buyer's stated concurrency and how you verified it. Then summarize what your call recordings) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (revealed about back-end agents, buyer IVRs, and greetings, and list the buyers you will pause, renegotiate, or replace as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (a result.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Network claimed unlimited concurrency; flagged, since ten extra CC is reasonable while 500 into one giant) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (buyer is fishy [Ringba - ojcbZuG798w @ 00:55:36]. Recordings exposed a back-end buyer with weak agents and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (long IVR burning return on investment [Ringba - ojcbZuG798w @ 00:48:43]. That buyer now gets auto-dialed IVR) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (selections or gets replaced [Ringba - ojcbZuG798w @ 00:47:46].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (Do not route live traffic until the IVR validates with a hang-up node on every failure path, non-qualified callers have a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (defined destination other than a mismatched buyer, the number pool swap and carrier tag are confirmed on a mobile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (test, every new buyer carries a hard dollar cap, and duplicates route to a second buyer.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 190.17 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 84) Tj ET
 endstream
 endobj
@@ -390,7 +384,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3747 >>
+<< /Length 4008 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -399,35 +393,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Run ping-post lead and call auctions on defensible rules, then prove every contact rests on one-to-one consent: margin) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (carves, timeout windows, refund caps, fallback scenarios, call campaign safeguards, earnings-per-call checks, consent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (wording, consent records, and source rejection criteria.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Write the auction rules before onboarding any buyer, including margin, timeouts, refund cap, and matching priority.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Start every dynamic source on plain Yes and change fallback settings only after the math proves a gain.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Enter call durations in the unit the platform expects and launch on one small geo with a low cap.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Copy consent language exactly as consumers see it, and attach a sample consent record to each buyer file.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Reject any source that cannot produce documented, company-specific consent, regardless of volume or price offered.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 301.40 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Name: ping_post_flow) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Prompt: Describe your ping-post sequence from first ping to final post. Identify which buyers receive the non-contact) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (ping, which filters exclude them, when PII is released, and what the seller sees if no buyer responds inside the timeout) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (window.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Example: Non-contact ping fires simultaneously to every buyer with an active account, funds, and a matching filter set;) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (the PII post lands only after the buyer returns success. Extra fields often trigger exclusion [boberdoo.com -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (vNu0tV99Lnw @ 00:07:35]. If no response returns in 20 seconds, the seller gets a generic unmatched [boberdoo.com -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (YLw0lKsOayk @ 00:09:51].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: margin_carve) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: Write the margin you carve off each buyer bid before the offer returns to the seller. State whether it is a fixed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (dollar amount or a percentage tier, and show the resulting offer for at least two sample bids.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Example: Fixed $2 margin: a $10 bid returns an $8 offer to the seller, and a $3 margin drops it to $7 [boberdoo.com -) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Run ping-post lead and call auctions on defensible rules, then prove every contact rests on one-to-one consent: margin) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (carves, timeout windows, refund caps, fallback scenarios, call campaign safeguards, earnings-per-call checks, consent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (wording, consent records, and source rejection criteria.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Write the auction rules before onboarding any buyer, including margin, timeouts, refund cap, and matching priority.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Start every dynamic source on plain Yes and change fallback settings only after the math proves a gain.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Enter call durations in the unit the platform expects and launch on one small geo with a low cap.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Copy consent language exactly as consumers see it, and attach a sample consent record to each buyer file.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Reject any source that cannot produce documented, company-specific consent, regardless of volume or price offered.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: ping_post_flow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Describe your ping-post sequence from first ping to final post. Identify which buyers receive the non-contact) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (ping, which filters exclude them, when PII is released, and what the seller sees if no buyer responds inside the timeout) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (window.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: Non-contact ping fires simultaneously to every buyer with an active account, funds, and a matching filter set;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (the PII post lands only after the buyer returns success. Extra fields often trigger exclusion [boberdoo.com -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (vNu0tV99Lnw @ 00:07:35]. If no response returns in 20 seconds, the seller gets a generic unmatched [boberdoo.com -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (YLw0lKsOayk @ 00:09:51].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: margin_carve) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Write the margin you carve off each buyer bid before the offer returns to the seller. State whether it is a fixed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (dollar amount or a percentage tier, and show the resulting offer for at least two sample bids.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: Fixed $2 margin: a $10 bid returns an $8 offer to the seller, and a $3 margin drops it to $7 [boberdoo.com -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (yCAVYNpSdZI @ 00:28:04]. The vendor then decides whether to accept the $8 offer and send the post [boberdoo.com) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (- lpWTQpnduYo @ 00:05:43]. Larger accounts move to variable tiers between 10% and 50%.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Name: timeout_windows) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 10 of 84) Tj ET
 endstream
 endobj
@@ -435,53 +430,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5540 >>
+<< /Length 5472 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (yCAVYNpSdZI @ 00:28:04]. The vendor then decides whether to accept the $8 offer and send the post [boberdoo.com) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (- lpWTQpnduYo @ 00:05:43]. Larger accounts move to variable tiers between 10% and 50%.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: timeout_windows) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Set the ping timeout and post timeout for every source, and explain how lagging buyers will be excluded so the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (seller always receives a bid back. Note any source that requires longer windows and the reason it was granted.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Standard sources run 15 seconds on the ping and 30 on the post, with lagging buyers excluded so the seller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (always gets a bid back [boberdoo.com - yCAVYNpSdZI @ 00:15:39]. One aggregator source runs 20 seconds on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (ping and 60 on the post because its buyer API returns slowly during peak hours.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: refund_and_priority_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Record the refund cap on every buyer account, the window it covers, and each buyer's matching priority.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Explain how buyers sharing a priority are rotated and how you will stop any single buyer from refunding most of what) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (they receive.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Refund cap set at 15% of leads over 30 days on every buyer, installed before onboarding, so no buyer can) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (refund 90 of 100 [boberdoo.com - yCAVYNpSdZI @ 00:22:50]. All buyers default to matching priority five and rotate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (round robin [boberdoo.com - I3MdV-IDLRk @ 00:24:08]. The highest-paying direct buyer moves up one priority) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (level.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: fallback_and_scenarios) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: State whether each dynamic source starts on plain Yes or on yes but sold non-exclusively, and whether you run) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (exclusive or shared scenarios. Show the math proving any non-exclusive or shared sale beats selling the lead once.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Every dynamic source starts on Yes; the non-exclusive fallback stays off because it can sell a lead at a loss) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ([boberdoo.com - EKrBDZYFq2A @ 00:23:24]. Scenarios compare one exclusive $20 sale against two shared sales:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (selling it twice at $12 makes 24 compared to 20 [boberdoo.com - W03nRhCi63A @ 00:31:46]. Shared wins only when) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (two buyers clear $10.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: call_campaign_setup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Document your ping-post call campaign settings: number type ordered, duration field units, starting geo, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (daily cap. Explain how many days you will hold the campaign small and how you will hide the number when no buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (is available.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Local numbers ordered for lower monthly and per-minute cost [boberdoo.com - CSGuZ-Sping @ 00:06:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Duration entered as 2 minutes, not 120, after clients created 120-minute durations [boberdoo.com - CSGuZ-Sping @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (00:17:10]. One metro, low daily cap, held for several days. JavaScript number display hides the phone at 1 a.m. when) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (no buyer is open [boberdoo.com - I3MdV-IDLRk @ 00:12:24].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: epc_vs_bid_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Compare your highest-bidding call buyer against your best earnings-per-call buyer. Record each buyer's bid,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (duration requirement, and actual paid rate, then decide which buyer should win routing priority on earnings rather than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (headline price for the next test cycle.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Buyer A bids $50 with a duration gate; Buyer B bids $30 with no duration requirement. The call desk warns) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (the $50 buyer can lose on earnings per call to the $30 buyer. Calldrive routes to the highest earnings per call, and lower) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (bids simply mean fewer calls [Calldrive - jHMaZ1k0rpY @ 00:06:16]. Buyer B wins priority this cycle.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Set the ping timeout and post timeout for every source, and explain how lagging buyers will be excluded so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (seller always receives a bid back. Note any source that requires longer windows and the reason it was granted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Standard sources run 15 seconds on the ping and 30 on the post, with lagging buyers excluded so the seller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (always gets a bid back [boberdoo.com - yCAVYNpSdZI @ 00:15:39]. One aggregator source runs 20 seconds on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (ping and 60 on the post because its buyer API returns slowly during peak hours.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: refund_and_priority_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Record the refund cap on every buyer account, the window it covers, and each buyer's matching priority.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Explain how buyers sharing a priority are rotated and how you will stop any single buyer from refunding most of what) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (they receive.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Refund cap set at 15% of leads over 30 days on every buyer, installed before onboarding, so no buyer can) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (refund 90 of 100 [boberdoo.com - yCAVYNpSdZI @ 00:22:50]. All buyers default to matching priority five and rotate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (round robin [boberdoo.com - I3MdV-IDLRk @ 00:24:08]. The highest-paying direct buyer moves up one priority) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (level.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: fallback_and_scenarios) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: State whether each dynamic source starts on plain Yes or on yes but sold non-exclusively, and whether you run) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (exclusive or shared scenarios. Show the math proving any non-exclusive or shared sale beats selling the lead once.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Every dynamic source starts on Yes; the non-exclusive fallback stays off because it can sell a lead at a loss) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ([boberdoo.com - EKrBDZYFq2A @ 00:23:24]. Scenarios compare one exclusive $20 sale against two shared sales:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (selling it twice at $12 makes 24 compared to 20 [boberdoo.com - W03nRhCi63A @ 00:31:46]. Shared wins only when) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (two buyers clear $10.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: call_campaign_setup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Document your ping-post call campaign settings: number type ordered, duration field units, starting geo, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (daily cap. Explain how many days you will hold the campaign small and how you will hide the number when no buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (is available.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Local numbers ordered for lower monthly and per-minute cost [boberdoo.com - CSGuZ-Sping @ 00:06:49].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Duration entered as 2 minutes, not 120, after clients created 120-minute durations [boberdoo.com - CSGuZ-Sping @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (00:17:10]. One metro, low daily cap, held for several days. JavaScript number display hides the phone at 1 a.m. when) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (no buyer is open [boberdoo.com - I3MdV-IDLRk @ 00:12:24].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: epc_vs_bid_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Compare your highest-bidding call buyer against your best earnings-per-call buyer. Record each buyer's bid,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (duration requirement, and actual paid rate, then decide which buyer should win routing priority on earnings rather than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (headline price for the next test cycle.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Buyer A bids $50 with a duration gate; Buyer B bids $30 with no duration requirement. The call desk warns) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (the $50 buyer can lose on earnings per call to the $30 buyer. Calldrive routes to the highest earnings per call, and lower) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (bids simply mean fewer calls [Calldrive - jHMaZ1k0rpY @ 00:06:16]. Buyer B wins priority this cycle.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: consent_language) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Paste the consent language from your form exactly as a consumer sees it. Confirm it names one business per) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 11 of 84) Tj ET
 endstream
 endobj
@@ -489,45 +484,41 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4197 >>
+<< /Length 3845 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: consent_language) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Paste the consent language from your form exactly as a consumer sees it. Confirm it names one business per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (unchecked box, has no select-all or pre-check, matches the ad's context, and lists every regulated technology you might) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (use.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Form shows 15 checkboxes for 15 buyers under an individual bid scenario [ActiveProspect, Inc. -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (uXTg2yB_ZTM @ 00:44:12]. Single select for each item, no select all, and no pre-check [TechMarketer -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (B9lfPgUUls0 @ 00:00:43]. The call to action changed from select the best to compare after single picks dominated) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ([ActiveProspect, Inc. - uXTg2yB_ZTM @ 00:22:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: consent_record_proof) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Describe the consent record each buyer receives before any outbound contact. List the token, IP address,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (session video, timestamp, and checked company name it contains, and confirm the buyer physically holds that record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (before dialing or texting.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Each record carries a consent token, the IP address, and a video of the form fill, mirroring Calldrive's capture) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ([Calldrive - jHMaZ1k0rpY @ 00:02:28]. The buyer takes physical possession of the record before calling, with the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (consumer having checked a box naming that exact company [Evocalize - h8PlsMHs16k @ 00:01:27]. Buyers need) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (one-to-one consent as well [ActiveProspect, Inc. - uXTg2yB_ZTM @ 00:47:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: source_rejection_and_exposure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: List every lead or call source under review and the reason each passes or fails. Note vague or blanket consent,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (missing documentation, or high volume with thin verification, and write the per-violation fine range you are budgeting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (against.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Source two rejected for blanket our-partners consent and no documentation [Pitchit - k6g6hxICGH4 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:07:03]. Troutman estimates only two of 10 circulating one-to-one forms pass [Seasalt AI - KBFaRW7QmVQ @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:33:10]. Exposure budgeted at $500 to $2,000 per text or call [Seasalt AI - KBFaRW7QmVQ @ 00:14:15]. Rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (status is contested, so the form stays compliant regardless.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Do not accept a ping or dial a lead until the margin carve, timeout windows, and 15% refund cap are configured, every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (dynamic source starts on plain Yes, call durations are verified in minutes, and every buyer holds a consent record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (naming their exact company.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.72 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.50 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (unchecked box, has no select-all or pre-check, matches the ad's context, and lists every regulated technology you might) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (use.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Form shows 15 checkboxes for 15 buyers under an individual bid scenario [ActiveProspect, Inc. -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (uXTg2yB_ZTM @ 00:44:12]. Single select for each item, no select all, and no pre-check [TechMarketer -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (B9lfPgUUls0 @ 00:00:43]. The call to action changed from select the best to compare after single picks dominated) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ([ActiveProspect, Inc. - uXTg2yB_ZTM @ 00:22:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: consent_record_proof) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Describe the consent record each buyer receives before any outbound contact. List the token, IP address,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (session video, timestamp, and checked company name it contains, and confirm the buyer physically holds that record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (before dialing or texting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Each record carries a consent token, the IP address, and a video of the form fill, mirroring Calldrive's capture) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ([Calldrive - jHMaZ1k0rpY @ 00:02:28]. The buyer takes physical possession of the record before calling, with the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (consumer having checked a box naming that exact company [Evocalize - h8PlsMHs16k @ 00:01:27]. Buyers need) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (one-to-one consent as well [ActiveProspect, Inc. - uXTg2yB_ZTM @ 00:47:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: source_rejection_and_exposure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: List every lead or call source under review and the reason each passes or fails. Note vague or blanket consent,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (missing documentation, or high volume with thin verification, and write the per-violation fine range you are budgeting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (against.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Source two rejected for blanket our-partners consent and no documentation [Pitchit - k6g6hxICGH4 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:07:03]. Troutman estimates only two of 10 circulating one-to-one forms pass [Seasalt AI - KBFaRW7QmVQ @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (00:33:10]. Exposure budgeted at $500 to $2,000 per text or call [Seasalt AI - KBFaRW7QmVQ @ 00:14:15]. Rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (status is contested, so the form stays compliant regardless.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 343.60 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Do not accept a ping or dial a lead until the margin carve, timeout windows, and 15% refund cap are configured, every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (dynamic source starts on plain Yes, call durations are verified in minutes, and every buyer holds a consent record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (naming their exact company.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 259.27 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 227.62 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 205.40 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 12 of 84) Tj ET
 endstream
 endobj
@@ -555,7 +546,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3572 >>
+<< /Length 3859 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -564,35 +555,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Build a paid traffic plan that treats the billable call as the only scoreboard, pairing search intent on Google and cheaper) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (volume on Meta with an emergency home-services vertical whose payouts, buffers, and seasonality leave a real spread) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (after ad cost.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Write down the payout and billable buffer of your chosen offer before you estimate any channel cost, so every number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (below is measured against what a call actually earns.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Plan Google builds around Search campaigns with call assets, since new call-only ads are blocked from February 2026,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (and keep Performance Max and Smart out of the account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Treat Meta as cheaper but riskier volume, and record the billable rate you need rather than celebrating a low cost per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (raw call.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Pull payout data by zip, day, and hour before choosing geography, and read every network's fine print before writing a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (single line of ad copy.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Do not move to the next worksheet until a controlled spend has proven billable percentage, revenue per call, and return) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (on spend with more than one buyer lined up.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: channel_cost_benchmark) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: List each traffic channel you plan to test and write the cost per call you expect from it, then state the payout) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (your offer pays so you can see whether the spread survives before a single dollar of media is spent.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: Ventura's ranges set the plan: Google at $50-150 per call, Facebook and Instagram at $15-40, and YouTube,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (TikTok and Outbrain at $25-60, with Meta creative refreshed every 2-3 weeks to hold the low end [John Ventura -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (GV0ML_xytX8 @ 00:04:04]. Against a $42 pest payout, only the Meta range leaves room for profit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: google_campaign_structure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build a paid traffic plan that treats the billable call as the only scoreboard, pairing search intent on Google and cheaper) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (volume on Meta with an emergency home-services vertical whose payouts, buffers, and seasonality leave a real spread) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (after ad cost.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Write down the payout and billable buffer of your chosen offer before you estimate any channel cost, so every number) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (below is measured against what a call actually earns.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Plan Google builds around Search campaigns with call assets, since new call-only ads are blocked from February 2026,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (and keep Performance Max and Smart out of the account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Treat Meta as cheaper but riskier volume, and record the billable rate you need rather than celebrating a low cost per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (raw call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Pull payout data by zip, day, and hour before choosing geography, and read every network's fine print before writing a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (single line of ad copy.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Do not move to the next worksheet until a controlled spend has proven billable percentage, revenue per call, and return) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (on spend with more than one buyer lined up.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: channel_cost_benchmark) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: List each traffic channel you plan to test and write the cost per call you expect from it, then state the payout) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (your offer pays so you can see whether the spread survives before a single dollar of media is spent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Ventura's ranges set the plan: Google at $50-150 per call, Facebook and Instagram at $15-40, and YouTube,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (TikTok and Outbrain at $25-60, with Meta creative refreshed every 2-3 weeks to hold the low end [John Ventura -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (GV0ML_xytX8 @ 00:04:04]. Against a $42 pest payout, only the Meta range leaves room for profit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: google_campaign_structure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Describe how your Google build will work now that new call-only ads are blocked: campaign type, ad format,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (device bid adjustments, landing page behavior, and the call length you will count as a conversion inside the account) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (before launch.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 14 of 84) Tj ET
 endstream
 endobj
@@ -600,53 +592,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5417 >>
+<< /Length 5518 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Describe how your Google build will work now that new call-only ads are blocked: campaign type, ad format,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (device bid adjustments, landing page behavior, and the call length you will count as a conversion inside the account) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (before launch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Downey Marketing flagged new call-only ads disappear in February 2026 [Downey Marketing -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (4jiwxMObZvQ @ 00:01:07], so the build is a plain Search campaign with responsive search ads plus call assets,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (desktop and tablet bids at minus 100 percent, a tap-to-call mobile page, and any call over 15 seconds counted as a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (conversion [Hasib Ashad - Google Ads - Y4oieZQ07T8 @ 00:03:55].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: negative_keyword_loop) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Explain the routine you will run to keep irrelevant searches from producing paid calls, including where your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (starting negative list comes from, how often you review call recordings, and who adds new terms to the account each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (week.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Day one starts with the network's own negative list instead of a blank sheet [Dollar_Earn_with_us -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (e4KqhdonStw @ 00:34:52]. Every morning the team listens to yesterday's recordings and pushes each irrelevant) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (request into negatives [Ringba - YhBQnt2AHbI @ 00:00:59]. Caller wording that does convert gets fed back into ad) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (copy [Sabri Suby - u57s5wmdl5s @ 00:16:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: meta_call_flow) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Choose the Meta format you will run for calls, whether call-now buttons, Reach campaigns, or a lead-to-call) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (flow, and write the cost per call, cost per billable call, and billable rate you must hit to stay profitable on that platform.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Health insurance on Facebook is benchmarked at $8-15 per call, $20-25 per billable call and a 40-70 percent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (billable rate, with CPM near $10 and CTR at 1-1.5 percent [Marketcall - 9msaK2zlGMI @ 00:29:13]. The campaign) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (caps bids at five to eight dollars per call click with a one-day conversion window [Marketcall - 9msaK2zlGMI @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (00:22:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: answer_speed_failover) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Write down the maximum seconds a caller may ring before a human answers, the failover that fires when) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (nobody picks up, and the follow-up step that rescues callers who refuse to leave a voicemail on your line during buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (hours.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Answer inside 30 seconds, because pickup in that window converts at 31 percent while answering after five) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (minutes drops to 4 percent and 80 percent of callers will not leave a voicemail [John Ventura - GV0ML_xytX8 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (00:07:43]. If nobody answers in 10-15 seconds, an auto-SMS fires and a five-minute callback is scheduled for the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (caller.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: vertical_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Name the home-services vertical you will enter first and justify it with emergency intent, payout range, billable) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (buffer, and seasonality, then list the single urgent service you will sell as the foot in the door with local buyers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Pest control first: offer 11558 pays $20-$65 per call on a 90-125 second buffer, set by zip [Marketcall -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (g3sxn6A6bDc @ 00:03:56]. Testing begins in early April so campaigns are dialed in before the May-September peak,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (when volume rises 40-60 percent [Marketcall - g3sxn6A6bDc @ 00:06:09]. Google autocomplete 'emergency' searches) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (confirm urgency [Ryan Moran - yB7cDGVlP0k @ 00:00:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: geo_bid_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Downey Marketing flagged new call-only ads disappear in February 2026 [Downey Marketing -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (4jiwxMObZvQ @ 00:01:07], so the build is a plain Search campaign with responsive search ads plus call assets,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (desktop and tablet bids at minus 100 percent, a tap-to-call mobile page, and any call over 15 seconds counted as a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (conversion [Hasib Ashad - Google Ads - Y4oieZQ07T8 @ 00:03:55].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: negative_keyword_loop) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Explain the routine you will run to keep irrelevant searches from producing paid calls, including where your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (starting negative list comes from, how often you review call recordings, and who adds new terms to the account each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (week.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Day one starts with the network's own negative list instead of a blank sheet [Dollar_Earn_with_us -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (e4KqhdonStw @ 00:34:52]. Every morning the team listens to yesterday's recordings and pushes each irrelevant) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (request into negatives [Ringba - YhBQnt2AHbI @ 00:00:59]. Caller wording that does convert gets fed back into ad) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (copy [Sabri Suby - u57s5wmdl5s @ 00:16:49].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: meta_call_flow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Choose the Meta format you will run for calls, whether call-now buttons, Reach campaigns, or a lead-to-call) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (flow, and write the cost per call, cost per billable call, and billable rate you must hit to stay profitable on that platform.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Health insurance on Facebook is benchmarked at $8-15 per call, $20-25 per billable call and a 40-70 percent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (billable rate, with CPM near $10 and CTR at 1-1.5 percent [Marketcall - 9msaK2zlGMI @ 00:29:13]. The campaign) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (caps bids at five to eight dollars per call click with a one-day conversion window [Marketcall - 9msaK2zlGMI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (00:22:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: answer_speed_failover) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Write down the maximum seconds a caller may ring before a human answers, the failover that fires when) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (nobody picks up, and the follow-up step that rescues callers who refuse to leave a voicemail on your line during buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (hours.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Answer inside 30 seconds, because pickup in that window converts at 31 percent while answering after five) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (minutes drops to 4 percent and 80 percent of callers will not leave a voicemail [John Ventura - GV0ML_xytX8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:07:43]. If nobody answers in 10-15 seconds, an auto-SMS fires and a five-minute callback is scheduled for the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (caller.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: vertical_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Name the home-services vertical you will enter first and justify it with emergency intent, payout range, billable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (buffer, and seasonality, then list the single urgent service you will sell as the foot in the door with local buyers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Pest control first: offer 11558 pays $20-$65 per call on a 90-125 second buffer, set by zip [Marketcall -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (g3sxn6A6bDc @ 00:03:56]. Testing begins in early April so campaigns are dialed in before the May-September peak,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (when volume rises 40-60 percent [Marketcall - g3sxn6A6bDc @ 00:06:09]. Google autocomplete 'emergency' searches) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (confirm urgency [Ryan Moran - yB7cDGVlP0k @ 00:00:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: geo_bid_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Record the payout threshold you will use to build your geographic target list, the tool or export you will pull it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (from, and how you will check whether payouts shift by day of week or hour of the day before setting bids.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Filter the Bid Map for zips paying over $50, check payouts by day and by hour, and export the result to Excel) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 15 of 84) Tj ET
 endstream
 endobj
@@ -654,48 +646,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 4918 >>
+<< /Length 4436 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Record the payout threshold you will use to build your geographic target list, the tool or export you will pull it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (from, and how you will check whether payouts shift by day of week or hour of the day before setting bids.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Filter the Bid Map for zips paying over $50, check payouts by day and by hour, and export the result to Excel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (as the geo-target list [Marketcall - g3sxn6A6bDc @ 00:04:36]. Against a $42 average payout and $20-$28 average ad) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (cost, profit lands near $10-$20 per call [Marketcall - g3sxn6A6bDc @ 00:06:41], so low-paying zips stay excluded.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: low_cost_source_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Describe one low-cost call source you will test outside of paid search, such as classifieds or physical signage,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (including the cost per placement, the payout trigger, the tracking method, and the return you need to keep it running) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (each month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: A Craigslist-only plumbing offer pays $16 on any call over 90 seconds; each Hennepin County small) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (business post costs $5, so one qualified lead returns 4x [Matt Wacek - S1xXLvaXSvU @ 00:05:02]. Posts run plain) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (text, no images, with the phone number repeated several times [Matt Wacek - S1xXLvaXSvU @ 00:07:11], each on its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (own tracked number.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: network_fine_print) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: List the creative rules and restrictions from each network's offer page that will shape your ad copy, including) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (banned phrases, required phrases, and naming rules, and note how your business name will match your ad domain) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (before writing a headline.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Network A bans the phrase 'free estimate' while Network B requires it, so copy is written only after both) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (fine-print pages are read line by line [Matt Wacek - S1xXLvaXSvU @ 00:01:14]. The Google business name is set to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (match the domain the ads point to [Marketcall - 9msaK2zlGMI @ 01:04:47], and a dedicated vertical page replaces any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (general landing page.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: controlled_spend_gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Set the controlled test budget, the billable percentage, revenue per call, and return on spend you must prove) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (before scaling, and name the backup buyers you have lined up so one account never becomes a single point of failure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Billable percentage, revenue per call and ROI are proven on a controlled spend before pushing toward) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ($10,000, never judged on raw call count [ExclusiveLiveCall - grygjesM2j8 @ 00:09:30]. Brokering starts at a $3-5) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (margin, where 50 calls a day at $10 margin yields $500 daily [Nate Ancelet - q4tpqSo7KCE @ 00:10:09], with more) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (than one buyer ready [Nate Ancelet - q4tpqSo7KCE @ 00:10:40].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Worksheet 4 is complete only when a controlled spend has proven billable percentage, revenue per call, and return on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (spend against your offer payout, an answer path under 30 seconds with a 10-15 second failover is live, network fine) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (print has been checked against your copy, and more than one buyer is confirmed for every geography you target.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.82 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (as the geo-target list [Marketcall - g3sxn6A6bDc @ 00:04:36]. Against a $42 average payout and $20-$28 average ad) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (cost, profit lands near $10-$20 per call [Marketcall - g3sxn6A6bDc @ 00:06:41], so low-paying zips stay excluded.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: low_cost_source_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Describe one low-cost call source you will test outside of paid search, such as classifieds or physical signage,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (including the cost per placement, the payout trigger, the tracking method, and the return you need to keep it running) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (each month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: A Craigslist-only plumbing offer pays $16 on any call over 90 seconds; each Hennepin County small) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (business post costs $5, so one qualified lead returns 4x [Matt Wacek - S1xXLvaXSvU @ 00:05:02]. Posts run plain) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (text, no images, with the phone number repeated several times [Matt Wacek - S1xXLvaXSvU @ 00:07:11], each on its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (own tracked number.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: network_fine_print) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: List the creative rules and restrictions from each network's offer page that will shape your ad copy, including) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (banned phrases, required phrases, and naming rules, and note how your business name will match your ad domain) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (before writing a headline.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Network A bans the phrase 'free estimate' while Network B requires it, so copy is written only after both) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (fine-print pages are read line by line [Matt Wacek - S1xXLvaXSvU @ 00:01:14]. The Google business name is set to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (match the domain the ads point to [Marketcall - 9msaK2zlGMI @ 01:04:47], and a dedicated vertical page replaces any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (general landing page.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: controlled_spend_gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Set the controlled test budget, the billable percentage, revenue per call, and return on spend you must prove) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (before scaling, and name the backup buyers you have lined up so one account never becomes a single point of failure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Billable percentage, revenue per call and ROI are proven on a controlled spend before pushing toward) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm ($10,000, never judged on raw call count [ExclusiveLiveCall - grygjesM2j8 @ 00:09:30]. Brokering starts at a $3-5) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (margin, where 50 calls a day at $10 margin yields $500 daily [Nate Ancelet - q4tpqSo7KCE @ 00:10:09], with more) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (than one buyer ready [Nate Ancelet - q4tpqSo7KCE @ 00:10:40].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Worksheet 4 is complete only when a controlled spend has proven billable percentage, revenue per call, and return on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (spend against your offer payout, an answer path under 30 seconds with a 10-15 second failover is live, network fine) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (print has been checked against your copy, and more than one buyer is confirmed for every geography you target.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 144.50 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 16 of 84) Tj ET
 endstream
 endobj
@@ -703,6 +692,174 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
+<< /Length 608 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 17 of 84) Tj ET
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
+endobj
+41 0 obj
+<< /Length 3724 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (05 / Buyer-Side Discipline: Insurance Inbounds, Live Transfers, and) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 691.35 Tm (Litigation Exposure) Tj ET
+q 0 0 0 RG 54.00 655.70 504.00 15.22 re S Q
+BT /F1 10.5 Tf 1 0 0 1 62.00 659.70 Tm (Executive summary not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 637.48 Tm (Worksheet Id) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-05) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Protect revenue per call on the buyer side by mapping billable buffers, scripting agents to hold price until qualification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (clears, covering every hour with enough buyers, and quantifying the TCPA and mass tort exposure that a single bad) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (lead source can create.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Start with the billable buffer for every campaign, because a price quoted inside the buffer makes the call billable and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (disputes past the buffer are usually denied.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Write agent scripts that open with a question, hold price for at least 90 seconds, and qualify area, health, bank account,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (and age early.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Audit routing and buyer coverage before raising spend, since poor routing rather than creative is the most expensive) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (mistake on inbound programs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (Run every purchased lead or transfer feed through consent, DNC, and reassigned-number checks before anyone dials it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (Model worst-case litigation exposure in dollars per call so the cost of one bad vendor is visible before you sign with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (them.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 269.72 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (Name: billable_buffer_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Prompt: List every campaign you will buy or sell into, with the exact billable buffer in seconds for each, and explain) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (how your agents will know which buffer applies the moment a call connects to their line, and what happens if they) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (guess wrong.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (Example: The buffer sheet mirrors PRiMe Calls training: 20 seconds on FE raw inbound, 180 seconds on FE inbound) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (transfer, 90 seconds on FE Spanish and FEX, and 60 seconds on CTV [PRiMeCalls - B5upgjqvbi4 @ 00:00:36]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (campaign name appears on the agent screen at connect, and quoting price inside a buffer makes the call billable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm ([PRiMeCalls - B5upgjqvbi4 @ 00:02:34].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Name: rpc_floor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Prompt: State the revenue-per-call floor your agents must hold, the running call count you will measure it over, and the) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 18 of 84) Tj ET
+endstream
+endobj
+42 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
+endobj
+43 0 obj
+<< /Length 5565 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (share of calls each agent must carry past ninety seconds to avoid being paused or removed from the inbound program.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: RPC is tracked on a 50-call running total, and agents stay above the $5 to $8 floor by taking at least three of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (every ten calls past 90 seconds [FFL Success Zone | Integrity Connect Inbounds - N3imbfBa8rI @ 00:26:38]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (target is Adeline's $18 RPC at about 40 percent of calls [FFL Success Zone | Integrity Connect Inbounds -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (-YRrdoKG1xs @ 00:07:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: inbound_script_opener) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Write the first three lines your agent will say on an inbound call, the question that opens the conversation, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (four qualifiers asked before any price, and the closing question that replaces a passive check-in like how does that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (sound.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Open with a question, never quote price inside 90 seconds, and qualify area, health, bank account and age) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (early. The close swaps 'how does that sound' for 'have you heard enough to be able to make a decision today', then asks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Visa, Mastercard or American Express, the sequence Derek finished in 4.5 minutes [Cody Askins - lRuXMEO6hbI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (00:19:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: live_transfer_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Design a short live transfer test: the number of transfers you will buy, the price per transfer, the test length, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (the cost per sale that would justify continuing, then name who will personally close during the test.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Mirror Willie Goldberg's two-week run: 49 transfers at $25 each produced 5 sales, about 1 in 10, for roughly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ($250-300 per sale, with Willie closing 3 of the 5 personally [Willie Goldberg - A4zDgHX2VWI @ 00:01:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Continue only if cost per sale stays comfortably under that band and issued premium covers it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: buyer_coverage_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Map how many buyers cover each state and hour you sell into, what catches calls when every buyer is busy or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (closed, and how those unanswered callers are monetized later without ever being resold as leads to other buyers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Corona's incomplete Google setup produced hundreds of missed calls, and poor routing, not creative, was the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (biggest mistake [Ryan Clogg - 7Q7WzSONnX4 @ 00:11:35]. High volume needs quite a few buyers, so Retell AI or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Synthflow catches unanswered calls, captures consent, and monetizes later via call-back, SMS, email, or resale as a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (click [Ryan Clogg - 7Q7WzSONnX4 @ 00:13:10].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: recording_retention) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Specify the call recording system you will use, whether every inbound call is recorded in full, how long audio) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (and records are stored, and who on your team can pull a recording when a buyer disputes a call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Every call is recorded in full and kept for six years, as audio for at least the first three [JustCall -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (DOcBtaUIjpE @ 00:00:15]. Consent records, including scanned wet-signature forms, stay on file four to five years to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (cover the four-year TCPA statute of limitations [Channel Automation - NlU2OB8OEBI @ 00:26:21]. The compliance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (lead pulls disputed recordings.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: purchased_lead_consent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Describe the checks every purchased lead or transfer feed must pass before your team dials it, covering whose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (company the consent names, whether it matches the product, lead age, and whether the vendor can pay an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (indemnification claim.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Reject any form that does not name the company, since generic consent like agreeing to calls about solar) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 19 of 84) Tj ET
+endstream
+endobj
+44 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
+endobj
+45 0 obj
+<< /Length 4659 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (cannot be relied on [Channel Automation - NlU2OB8OEBI @ 00:15:13]. Never buy aged leads, which carry fraud and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (untracked opt-outs [Channel Automation - NlU2OB8OEBI @ 00:34:59], and confirm the vendor can actually pay) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (indemnification [Henson Legal - 8-P7UvS--tE @ 00:29:51].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: dnc_reassigned_scrub) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Explain the scrub sequence each record runs through before outbound contact, including your internal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (do-not-call list, the reassigned number database, and how a revocation travels back out to every downstream) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (sub-vendor you rely on within the revocation window.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Each purchased lead hits the internal DNC first, because an opted-out consumer resurfacing through a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (third-party form does not reopen permission [Channel Automation - NlU2OB8OEBI @ 00:39:49]. Aged records then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (run against the reassigned number database, since 100,000 wrong-number messages at $500 each is $50 million) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ([Channel Automation - NlU2OB8OEBI @ 00:34:45]. Sub-vendors are mapped [Troutman Amin, LLP - RtsC_jp9Y_U) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (@ 00:14:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: tort_intake_horizon) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: If you generate mass tort or motor vehicle accident calls, describe the intake criteria your law firm buyers use,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (the payout horizon they face, and how shrinking criteria could change the value of calls you already sold.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Mass tort buyers wait three to seven years to get paid, if ever, and intake criteria can shrink midstream [The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Lovely Law Firm - Uh9pQb_1l_I @ 00:00:32]. MVA leads command three and sometimes four figures against 18,720) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (average daily accidents [Peak ROI - MR5_DoylzPY @ 00:04:04], and car-wreck intakes also screen for other health) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (issues.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: litigation_exposure_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Calculate your worst-case exposure if one bad lead source slips through, using the per-call statutory floor,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (regulator penalties, and the number of calls you place monthly, and note which regulatory reading of one-to-one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (consent you follow and why.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Each invalid call carries a $500 floor and up to $166,000 in regulator penalties [Channel Automation -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (NlU2OB8OEBI @ 00:16:53], and one bad lead put a Federal Savings Bank in a $17 billion certified class [Troutman) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Amin, LLP - AyhsduniOPA @ 00:05:46]. Revenx reports one-to-one consent vacated in 2025, but other TCPA rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (still apply [Revenx - iqEAeq8xyfY @ 00:00:00].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Worksheet 5 is complete only when every campaign has a documented billable buffer, agents hold an RPC floor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (measured on a 50-call running total, buyer coverage and a catch-all for unanswered calls exist for every hour you sell,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (and each purchased lead source has passed consent, DNC, reassigned-number, and indemnification checks with a dollar) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (exposure model on file.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 20 of 84) Tj ET
+endstream
+endobj
+46 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
+endobj
+47 0 obj
 << /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
@@ -717,178 +874,6 @@ q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
 0.6 w 62.00 564.35 m 550.00 564.35 l S
 BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
 BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 17 of 84) Tj ET
-endstream
-endobj
-40 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
-endobj
-41 0 obj
-<< /Length 3450 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (05 / Buyer-Side Discipline: Insurance Inbounds, Live Transfers, and) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 691.35 Tm (Litigation Exposure) Tj ET
-q 0 0 0 RG 54.00 655.70 504.00 15.22 re S Q
-BT /F1 10.5 Tf 1 0 0 1 62.00 659.70 Tm (Executive summary not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 637.48 Tm (Worksheet Id) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 529.73 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 498.08 Tm (Protect revenue per call on the buyer side by mapping billable buffers, scripting agents to hold price until qualification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 482.85 Tm (clears, covering every hour with enough buyers, and quantifying the TCPA and mass tort exposure that a single bad) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (lead source can create.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 391.52 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 359.88 Tm (Start with the billable buffer for every campaign, because a price quoted inside the buffer makes the call billable and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 344.65 Tm (disputes past the buffer are usually denied.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 329.42 Tm (Write agent scripts that open with a question, hold price for at least 90 seconds, and qualify area, health, bank account,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 314.20 Tm (and age early.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 298.97 Tm (Audit routing and buyer coverage before raising spend, since poor routing rather than creative is the most expensive) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 283.75 Tm (mistake on inbound programs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 268.52 Tm (Run every purchased lead or transfer feed through consent, DNC, and reassigned-number checks before anyone dials it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 253.30 Tm (Model worst-case litigation exposure in dollars per call so the cost of one bad vendor is visible before you sign with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (them.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 215.85 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 184.20 Tm (Name: billable_buffer_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 168.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 153.75 Tm (Prompt: List every campaign you will buy or sell into, with the exact billable buffer in seconds for each, and explain) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 138.52 Tm (how your agents will know which buffer applies the moment a call connects to their line, and what happens if they) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 123.30 Tm (guess wrong.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 108.07 Tm (Example: The buffer sheet mirrors PRiMe Calls training: 20 seconds on FE raw inbound, 180 seconds on FE inbound) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 92.85 Tm (transfer, 90 seconds on FE Spanish and FEX, and 60 seconds on CTV [PRiMeCalls - B5upgjqvbi4 @ 00:00:36]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 77.62 Tm (campaign name appears on the agent screen at connect, and quoting price inside a buffer makes the call billable) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 18 of 84) Tj ET
-endstream
-endobj
-42 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
-endobj
-43 0 obj
-<< /Length 5394 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([PRiMeCalls - B5upgjqvbi4 @ 00:02:34].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: rpc_floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: State the revenue-per-call floor your agents must hold, the running call count you will measure it over, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (share of calls each agent must carry past ninety seconds to avoid being paused or removed from the inbound program.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: RPC is tracked on a 50-call running total, and agents stay above the $5 to $8 floor by taking at least three of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (every ten calls past 90 seconds [FFL Success Zone | Integrity Connect Inbounds - N3imbfBa8rI @ 00:26:38]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (target is Adeline's $18 RPC at about 40 percent of calls [FFL Success Zone | Integrity Connect Inbounds -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (-YRrdoKG1xs @ 00:07:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: inbound_script_opener) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Write the first three lines your agent will say on an inbound call, the question that opens the conversation, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (four qualifiers asked before any price, and the closing question that replaces a passive check-in like how does that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (sound.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Open with a question, never quote price inside 90 seconds, and qualify area, health, bank account and age) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (early. The close swaps 'how does that sound' for 'have you heard enough to be able to make a decision today', then asks) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Visa, Mastercard or American Express, the sequence Derek finished in 4.5 minutes [Cody Askins - lRuXMEO6hbI @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (00:19:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: live_transfer_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Design a short live transfer test: the number of transfers you will buy, the price per transfer, the test length, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the cost per sale that would justify continuing, then name who will personally close during the test.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Mirror Willie Goldberg's two-week run: 49 transfers at $25 each produced 5 sales, about 1 in 10, for roughly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ($250-300 per sale, with Willie closing 3 of the 5 personally [Willie Goldberg - A4zDgHX2VWI @ 00:01:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Continue only if cost per sale stays comfortably under that band and issued premium covers it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: buyer_coverage_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Map how many buyers cover each state and hour you sell into, what catches calls when every buyer is busy or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (closed, and how those unanswered callers are monetized later without ever being resold as leads to other buyers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Corona's incomplete Google setup produced hundreds of missed calls, and poor routing, not creative, was the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (biggest mistake [Ryan Clogg - 7Q7WzSONnX4 @ 00:11:35]. High volume needs quite a few buyers, so Retell AI or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Synthflow catches unanswered calls, captures consent, and monetizes later via call-back, SMS, email, or resale as a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (click [Ryan Clogg - 7Q7WzSONnX4 @ 00:13:10].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: recording_retention) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Specify the call recording system you will use, whether every inbound call is recorded in full, how long audio) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (and records are stored, and who on your team can pull a recording when a buyer disputes a call.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Every call is recorded in full and kept for six years, as audio for at least the first three [JustCall -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (DOcBtaUIjpE @ 00:00:15]. Consent records, including scanned wet-signature forms, stay on file four to five years to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (cover the four-year TCPA statute of limitations [Channel Automation - NlU2OB8OEBI @ 00:26:21]. The compliance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (lead pulls disputed recordings.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: purchased_lead_consent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 19 of 84) Tj ET
-endstream
-endobj
-44 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
-endobj
-45 0 obj
-<< /Length 5059 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Describe the checks every purchased lead or transfer feed must pass before your team dials it, covering whose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (company the consent names, whether it matches the product, lead age, and whether the vendor can pay an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (indemnification claim.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Reject any form that does not name the company, since generic consent like agreeing to calls about solar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (cannot be relied on [Channel Automation - NlU2OB8OEBI @ 00:15:13]. Never buy aged leads, which carry fraud and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (untracked opt-outs [Channel Automation - NlU2OB8OEBI @ 00:34:59], and confirm the vendor can actually pay) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (indemnification [Henson Legal - 8-P7UvS--tE @ 00:29:51].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: dnc_reassigned_scrub) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Explain the scrub sequence each record runs through before outbound contact, including your internal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (do-not-call list, the reassigned number database, and how a revocation travels back out to every downstream) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (sub-vendor you rely on within the revocation window.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Each purchased lead hits the internal DNC first, because an opted-out consumer resurfacing through a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (third-party form does not reopen permission [Channel Automation - NlU2OB8OEBI @ 00:39:49]. Aged records then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (run against the reassigned number database, since 100,000 wrong-number messages at $500 each is $50 million) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ([Channel Automation - NlU2OB8OEBI @ 00:34:45]. Sub-vendors are mapped [Troutman Amin, LLP - RtsC_jp9Y_U) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (@ 00:14:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: tort_intake_horizon) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: If you generate mass tort or motor vehicle accident calls, describe the intake criteria your law firm buyers use,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the payout horizon they face, and how shrinking criteria could change the value of calls you already sold.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Mass tort buyers wait three to seven years to get paid, if ever, and intake criteria can shrink midstream [The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Lovely Law Firm - Uh9pQb_1l_I @ 00:00:32]. MVA leads command three and sometimes four figures against 18,720) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (average daily accidents [Peak ROI - MR5_DoylzPY @ 00:04:04], and car-wreck intakes also screen for other health) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (issues.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: litigation_exposure_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Calculate your worst-case exposure if one bad lead source slips through, using the per-call statutory floor,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (regulator penalties, and the number of calls you place monthly, and note which regulatory reading of one-to-one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (consent you follow and why.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Each invalid call carries a $500 floor and up to $166,000 in regulator penalties [Channel Automation -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (NlU2OB8OEBI @ 00:16:53], and one bad lead put a Federal Savings Bank in a $17 billion certified class [Troutman) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Amin, LLP - AyhsduniOPA @ 00:05:46]. Revenx reports one-to-one consent vacated in 2025, but other TCPA rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (still apply [Revenx - iqEAeq8xyfY @ 00:00:00].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (Worksheet 5 is complete only when every campaign has a documented billable buffer, agents hold an RPC floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (measured on a 50-call running total, buyer coverage and a catch-all for unanswered calls exist for every hour you sell,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (and each purchased lead source has passed consent, DNC, reassigned-number, and indemnification checks with a dollar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (exposure model on file.) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 20 of 84) Tj ET
-endstream
-endobj
-46 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
-endobj
-47 0 obj
-<< /Length 876 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 21 of 84) Tj ET
 endstream
 endobj
@@ -896,7 +881,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3396 >>
+<< /Length 3759 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -906,33 +891,35 @@ q 0 0 0 RG 54.00 655.70 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 659.70 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 637.48 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 529.73 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 498.08 Tm (Turn a single affiliate relationship into a load-balanced network that moves toward direct buyers, then lock the unit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 482.85 Tm (economics, payment terms, QA process, and scale thresholds that keep the spread intact as publishers and volume) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (grow.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 391.52 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 359.88 Tm (Apply to several networks at once and let side-by-side routing tests, not stated payouts, decide which buyers earn your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 344.65 Tm (traffic.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 329.42 Tm (Collect conversion and capacity data in writing before negotiating, and never threaten a takeaway unless the backup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 314.20 Tm (route is already configured.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 298.97 Tm (Write the full unit economics of one call, including rejects, duplicates, telecom cost, and buyer credit risk, before you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 283.75 Tm (quote any publisher a payout.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 268.52 Tm (Collect buyer deposits upfront and align net terms so buyer money clears before publishers are paid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 253.30 Tm (Scale only when billable rate, post-reconciliation margin, and QA all clear the bar, and add affiliates in small steps) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (rather than ten at once.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 215.85 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 184.20 Tm (Name: network_application_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 168.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 153.75 Tm (Prompt: List the pay-per-call networks you will apply to this month, the number of acceptances you expect, and the test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 138.52 Tm (that will reveal which network actually pays best once real calls start flowing through each one of them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 123.30 Tm (Example: Apply to 8-12 networks and expect 4-6 acceptances [Ryan Moran - NC4s18S7p00 @ 00:04:32]. One) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 108.07 Tm (network may pay more but have an inaccurate zip list, so testing reveals the truth [Ryan Moran - NC4s18S7p00 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 92.85 Tm (00:04:00]. In Ringba's capacity test, 50 calls each saw Network A pay 8 and Network B pay 19 [Ringba -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 77.62 Tm (20s5iGyl_MY @ 00:52:19].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Turn a single affiliate relationship into a load-balanced network that moves toward direct buyers, then lock the unit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (economics, payment terms, QA process, and scale thresholds that keep the spread intact as publishers and volume) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (grow.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Apply to several networks at once and let side-by-side routing tests, not stated payouts, decide which buyers earn your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (traffic.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Collect conversion and capacity data in writing before negotiating, and never threaten a takeaway unless the backup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (route is already configured.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Write the full unit economics of one call, including rejects, duplicates, telecom cost, and buyer credit risk, before you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (quote any publisher a payout.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (Collect buyer deposits upfront and align net terms so buyer money clears before publishers are paid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (Scale only when billable rate, post-reconciliation margin, and QA all clear the bar, and add affiliates in small steps) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (rather than ten at once.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 269.72 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (Name: network_application_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Prompt: List the pay-per-call networks you will apply to this month, the number of acceptances you expect, and the test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (that will reveal which network actually pays best once real calls start flowing through each one of them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (Example: Apply to 8-12 networks and expect 4-6 acceptances [Ryan Moran - NC4s18S7p00 @ 00:04:32]. One) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (network may pay more but have an inaccurate zip list, so testing reveals the truth [Ryan Moran - NC4s18S7p00 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (00:04:00]. In Ringba's capacity test, 50 calls each saw Network A pay 8 and Network B pay 19 [Ringba -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (20s5iGyl_MY @ 00:52:19].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (Name: concurrency_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (Prompt: Record the guaranteed concurrency figure each network or buyer has confirmed in writing, how you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (verify it against real traffic, and what your routing does with overflow calls that exceed that stated capacity during peak) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 84) Tj ET
 endstream
 endobj
@@ -940,53 +927,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5370 >>
+<< /Length 5362 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: concurrency_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Record the guaranteed concurrency figure each network or buyer has confirmed in writing, how you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (verify it against real traffic, and what your routing does with overflow calls that exceed that stated capacity during peak) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (hours.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Network B states a 100-per-day cap while Network A claims unlimited capacity, which is treated as a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (warning sign because dropped overflow is never refunded [Ringba - 20s5iGyl_MY @ 00:46:47]. Networks will not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (reimburse advertising costs when they lack capacity [Ringba - 20s5iGyl_MY @ 00:36:19], so overflow routes to a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (second network already configured.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: direct_buyer_path) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Describe how you will move from network buyers to direct buyers, including how you identify the real end) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (buyer behind a network, how you reach them, and the price uplift you expect once the middle layer is removed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Call greetings reveal the real end buyer, who is then pitched directly [John Ventura - x3UYaJjRdx0 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (00:05:57]. Competitors' ads get cold-called to reach their buyers, and outbound call centers get a pitch deck and an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (in-person visit [Ringba - AMwEMCOuhA0 @ 01:00:15]. Going direct is worth 100 to 300 points, turning a $10 call) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (into $30-$80 [Ringba - RhODbxB4ylU @ 00:01:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: negotiation_leverage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Write the data you will collect before asking a network for a payout bump, the exact comparison you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (present, how the bump gets locked in writing, and the backup route that makes any takeaway threat real.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Get the network's average conversion in chat before negotiating; a 20 versus 30 percent gap is pitched as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ('33% higher quality' and doubles as the case for going direct [Ringba - Jvd7AeYwbns @ 00:34:08]. The takeaway is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (threatened only with the backup route already configured, because a bluff kills future movement [Ringba -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Jvd7AeYwbns @ 00:30:12].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: buyer_density) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Name the city or suburban market you will build in, count the buyers already active there, and explain how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (you will stack enough accounts so the whole business never hinges on one or two buyer relationships.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: A market qualifies only with at least 10 or 20 buyers, because with two the business is hinged on those two) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm ([Ringba - RhODbxB4ylU @ 00:25:51]. Payout alone does not decide placement: Network A pays $200 but monetizes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (10 percent of traffic, while Network B pays $150 with broader coverage [ExclusiveLiveCall - Cu3vdN7Cn84 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (00:03:45].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: duplicate_monetization) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Estimate the share of your call flow that arrives as duplicate callers, describe how your routing sends those) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (repeat callers to a different network, and calculate the monthly revenue that recovery adds against your tracking) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (platform cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Duplicates run at least 5 percent and sometimes up to 25 percent of call flow across hundreds of verticals) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm ([Ringba - ojcbZuG798w @ 00:14:05]. Routing every duplicate to a different network gets paid twice for the same) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (caller, and duplicate routing alone pays for the tracking platform [Ringba - AMwEMCOuhA0 @ 00:56:56]. At 1,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (monthly calls, that is 50-250 extra sellable calls.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: margin_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (hours.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Network B states a 100-per-day cap while Network A claims unlimited capacity, which is treated as a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (warning sign because dropped overflow is never refunded [Ringba - 20s5iGyl_MY @ 00:46:47]. Networks will not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (reimburse advertising costs when they lack capacity [Ringba - 20s5iGyl_MY @ 00:36:19], so overflow routes to a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (second network already configured.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: direct_buyer_path) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Describe how you will move from network buyers to direct buyers, including how you identify the real end) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (buyer behind a network, how you reach them, and the price uplift you expect once the middle layer is removed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Call greetings reveal the real end buyer, who is then pitched directly [John Ventura - x3UYaJjRdx0 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (00:05:57]. Competitors' ads get cold-called to reach their buyers, and outbound call centers get a pitch deck and an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (in-person visit [Ringba - AMwEMCOuhA0 @ 01:00:15]. Going direct is worth 100 to 300 points, turning a $10 call) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (into $30-$80 [Ringba - RhODbxB4ylU @ 00:01:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: negotiation_leverage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Write the data you will collect before asking a network for a payout bump, the exact comparison you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (present, how the bump gets locked in writing, and the backup route that makes any takeaway threat real.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Get the network's average conversion in chat before negotiating; a 20 versus 30 percent gap is pitched as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ('33% higher quality' and doubles as the case for going direct [Ringba - Jvd7AeYwbns @ 00:34:08]. The takeaway is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (threatened only with the backup route already configured, because a bluff kills future movement [Ringba -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Jvd7AeYwbns @ 00:30:12].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: buyer_density) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Name the city or suburban market you will build in, count the buyers already active there, and explain how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (you will stack enough accounts so the whole business never hinges on one or two buyer relationships.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: A market qualifies only with at least 10 or 20 buyers, because with two the business is hinged on those two) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm ([Ringba - RhODbxB4ylU @ 00:25:51]. Payout alone does not decide placement: Network A pays $200 but monetizes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (10 percent of traffic, while Network B pays $150 with broader coverage [ExclusiveLiveCall - Cu3vdN7Cn84 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:03:45].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: duplicate_monetization) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Estimate the share of your call flow that arrives as duplicate callers, describe how your routing sends those) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (repeat callers to a different network, and calculate the monthly revenue that recovery adds against your tracking) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (platform cost.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Duplicates run at least 5 percent and sometimes up to 25 percent of call flow across hundreds of verticals) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm ([Ringba - ojcbZuG798w @ 00:14:05]. Routing every duplicate to a different network gets paid twice for the same) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (caller, and duplicate routing alone pays for the tracking platform [Ringba - AMwEMCOuhA0 @ 00:56:56]. At 1,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (monthly calls, that is 50-250 extra sellable calls.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: margin_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Write out the full unit economics of one call: buyer price, publisher payout, spread, rejected and duplicate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (calls, telecom cost, and buyer credit risk, then show how margin changes if you pay publishers on every call instead of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (qualified ones.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 84) Tj ET
 endstream
 endobj
@@ -994,49 +981,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 5037 >>
+<< /Length 4727 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Write out the full unit economics of one call: buyer price, publisher payout, spread, rejected and duplicate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (calls, telecom cost, and buyer credit risk, then show how margin changes if you pay publishers on every call instead of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (qualified ones.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: A $35 affiliate payout against a $50-plus buyer price leaves a $15 spread, and 500 calls a day yields $7,500) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (daily [John Ventura - KeC4mKXnzs4 @ 00:03:05]. In TrackDrive's 100-call example, paying the publisher on all 100) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (instead of the 80 that qualify drops a 30 percent margin of $1,200 to 12.5 percent, or $500 [TrackDrive - yYZ5s6jFzQs) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (@ 00:02:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: payment_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Define the payment terms you will require from buyers and offer to publishers, including minimum deposits,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (prepayment versus credit, net terms alignment, and the review period before a new affiliate's calls become eligible for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (any payout at all.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Buyers pay upfront with a $500 to $1,000 minimum deposit, and invoice insurance is reserved for massive) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (deals [ceohec - SkS03nygdoY @ 00:08:10]. Net terms are aligned so buyer wires clear before publishers are paid, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (new affiliates wait until their calls are reviewed, because paying too quickly invites fraud [Ringba - AMwEMCOuhA0) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (@ 01:13:11].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: qa_dispute_protocol) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Describe your quality assurance and dispute process, including the signed documents affiliates must return, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (penalty for callback fraud, how disputes are written with dated specifics, and how you separate invalid calls from buyer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (closing problems.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Affiliates sign a QA addendum carrying a 50 percent penalty per CPA for callback fraud [Ringba -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (JxU9bgFTUUs @ 00:20:34]. Disputes cite dates: 'between the third and the seventh' [TrackDrive - y8V08rKKNWY @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:04:31]. When 15 of 100 calls are disputed, the cause is investigated, since a buyer failing to close is not an invalid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (call [ExclusiveLiveCall - b7P50zcQzTs @ 00:07:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: scale_gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Set the exact thresholds that must be met before you add publishers or raise caps, including billable rate,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (post-reconciliation margin, and QA results, and state how many new affiliates you will onboard in any single step.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Scale only at a billable rate of 50 percent or higher, positive post-reconciliation margin and clean QA, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (never add 10 affiliates at once [John Ventura - KeC4mKXnzs4 @ 00:09:37]. Marketcall's debt funnel saw 25-35) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (percent of calls go billable past 90 seconds [Marketcall - Dq9KUpYUWsE @ 00:09:49], and exit pages add 5-10) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (percent revenue [Marketcall - Dq9KUpYUWsE @ 00:14:48].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (Worksheet 6 is complete only when at least two networks are routing side by side with written concurrency figures, a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (direct-buyer pitch path is underway, the full unit economics of one call show a positive spread after rejects and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (duplicates, buyer deposits and aligned net terms are in place, a signed QA addendum covers every affiliate, and billable) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (rate sits at or above 50 percent before any new publisher is added.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: A $35 affiliate payout against a $50-plus buyer price leaves a $15 spread, and 500 calls a day yields $7,500) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (daily [John Ventura - KeC4mKXnzs4 @ 00:03:05]. In TrackDrive's 100-call example, paying the publisher on all 100) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (instead of the 80 that qualify drops a 30 percent margin of $1,200 to 12.5 percent, or $500 [TrackDrive - yYZ5s6jFzQs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (@ 00:02:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: payment_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Define the payment terms you will require from buyers and offer to publishers, including minimum deposits,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (prepayment versus credit, net terms alignment, and the review period before a new affiliate's calls become eligible for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (any payout at all.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Buyers pay upfront with a $500 to $1,000 minimum deposit, and invoice insurance is reserved for massive) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (deals [ceohec - SkS03nygdoY @ 00:08:10]. Net terms are aligned so buyer wires clear before publishers are paid, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (new affiliates wait until their calls are reviewed, because paying too quickly invites fraud [Ringba - AMwEMCOuhA0) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (@ 01:13:11].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: qa_dispute_protocol) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Describe your quality assurance and dispute process, including the signed documents affiliates must return, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (penalty for callback fraud, how disputes are written with dated specifics, and how you separate invalid calls from buyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (closing problems.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Affiliates sign a QA addendum carrying a 50 percent penalty per CPA for callback fraud [Ringba -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (JxU9bgFTUUs @ 00:20:34]. Disputes cite dates: 'between the third and the seventh' [TrackDrive - y8V08rKKNWY @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (00:04:31]. When 15 of 100 calls are disputed, the cause is investigated, since a buyer failing to close is not an invalid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (call [ExclusiveLiveCall - b7P50zcQzTs @ 00:07:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: scale_gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Set the exact thresholds that must be met before you add publishers or raise caps, including billable rate,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (post-reconciliation margin, and QA results, and state how many new affiliates you will onboard in any single step.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Scale only at a billable rate of 50 percent or higher, positive post-reconciliation margin and clean QA, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (never add 10 affiliates at once [John Ventura - KeC4mKXnzs4 @ 00:09:37]. Marketcall's debt funnel saw 25-35) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (percent of calls go billable past 90 seconds [Marketcall - Dq9KUpYUWsE @ 00:09:49], and exit pages add 5-10) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (percent revenue [Marketcall - Dq9KUpYUWsE @ 00:14:48].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Worksheet 6 is complete only when at least two networks are routing side by side with written concurrency figures, a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (direct-buyer pitch path is underway, the full unit economics of one call show a positive spread after rejects and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (duplicates, buyer deposits and aligned net terms are in place, a signed QA addendum covers every affiliate, and billable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (rate sits at or above 50 percent before any new publisher is added.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 84) Tj ET
 endstream
 endobj
@@ -1044,23 +1029,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 876 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 84) Tj ET
 endstream
 endobj
@@ -6063,594 +6045,594 @@ xref
 0000001194 00000 n 
 0000002049 00000 n 
 0000002195 00000 n 
-0000005761 00000 n 
-0000005909 00000 n 
-0000011339 00000 n 
-0000011487 00000 n 
-0000016485 00000 n 
-0000016633 00000 n 
-0000017426 00000 n 
-0000017574 00000 n 
-0000021318 00000 n 
-0000021466 00000 n 
-0000027232 00000 n 
-0000027380 00000 n 
-0000031810 00000 n 
-0000031958 00000 n 
-0000032617 00000 n 
-0000032765 00000 n 
-0000036565 00000 n 
-0000036713 00000 n 
-0000042306 00000 n 
-0000042454 00000 n 
-0000046704 00000 n 
-0000046852 00000 n 
-0000047512 00000 n 
-0000047660 00000 n 
-0000051285 00000 n 
-0000051433 00000 n 
-0000056903 00000 n 
-0000057051 00000 n 
-0000062022 00000 n 
-0000062170 00000 n 
-0000062894 00000 n 
-0000063042 00000 n 
-0000066545 00000 n 
-0000066693 00000 n 
-0000072140 00000 n 
-0000072288 00000 n 
-0000077400 00000 n 
-0000077548 00000 n 
-0000078476 00000 n 
-0000078624 00000 n 
-0000082073 00000 n 
-0000082221 00000 n 
-0000087644 00000 n 
-0000087792 00000 n 
-0000092882 00000 n 
-0000093030 00000 n 
-0000093958 00000 n 
-0000094134 00000 n 
-0000094311 00000 n 
-0000094487 00000 n 
-0000094664 00000 n 
-0000094840 00000 n 
-0000095017 00000 n 
-0000095217 00000 n 
-0000100479 00000 n 
-0000100654 00000 n 
-0000100830 00000 n 
-0000101006 00000 n 
-0000101183 00000 n 
-0000101359 00000 n 
-0000101536 00000 n 
-0000101736 00000 n 
-0000107214 00000 n 
-0000107390 00000 n 
-0000107567 00000 n 
-0000107743 00000 n 
-0000107920 00000 n 
-0000108096 00000 n 
-0000108273 00000 n 
-0000108448 00000 n 
-0000108624 00000 n 
-0000108838 00000 n 
-0000113989 00000 n 
-0000114165 00000 n 
-0000114342 00000 n 
-0000114518 00000 n 
-0000114695 00000 n 
-0000114871 00000 n 
-0000115048 00000 n 
-0000115224 00000 n 
-0000115400 00000 n 
-0000115614 00000 n 
-0000121049 00000 n 
-0000121224 00000 n 
-0000121400 00000 n 
-0000121576 00000 n 
-0000121753 00000 n 
-0000121929 00000 n 
-0000122106 00000 n 
-0000122306 00000 n 
-0000127471 00000 n 
-0000127648 00000 n 
-0000127826 00000 n 
-0000128002 00000 n 
-0000128179 00000 n 
-0000128356 00000 n 
-0000128534 00000 n 
-0000128710 00000 n 
-0000128886 00000 n 
-0000129110 00000 n 
-0000134443 00000 n 
-0000134619 00000 n 
-0000134796 00000 n 
-0000134973 00000 n 
-0000135151 00000 n 
-0000135328 00000 n 
-0000135506 00000 n 
-0000135714 00000 n 
-0000141163 00000 n 
-0000141340 00000 n 
-0000141518 00000 n 
-0000141695 00000 n 
-0000141873 00000 n 
-0000142050 00000 n 
-0000142228 00000 n 
-0000142405 00000 n 
-0000142583 00000 n 
-0000142807 00000 n 
-0000147862 00000 n 
-0000148039 00000 n 
-0000148217 00000 n 
-0000148394 00000 n 
-0000148572 00000 n 
-0000148748 00000 n 
-0000148925 00000 n 
-0000149100 00000 n 
-0000149316 00000 n 
-0000154596 00000 n 
-0000154774 00000 n 
-0000154951 00000 n 
-0000155129 00000 n 
-0000155306 00000 n 
-0000155484 00000 n 
-0000155661 00000 n 
-0000155839 00000 n 
-0000156055 00000 n 
-0000161314 00000 n 
-0000161489 00000 n 
-0000161665 00000 n 
-0000161842 00000 n 
-0000162020 00000 n 
-0000162197 00000 n 
-0000162375 00000 n 
-0000162583 00000 n 
-0000167922 00000 n 
-0000168099 00000 n 
-0000168277 00000 n 
-0000168453 00000 n 
-0000168630 00000 n 
-0000168806 00000 n 
-0000168983 00000 n 
-0000169159 00000 n 
-0000169335 00000 n 
-0000169559 00000 n 
-0000174855 00000 n 
-0000175031 00000 n 
-0000175208 00000 n 
-0000175385 00000 n 
-0000175563 00000 n 
-0000175740 00000 n 
-0000175918 00000 n 
-0000176126 00000 n 
-0000181646 00000 n 
-0000181823 00000 n 
-0000182001 00000 n 
-0000182178 00000 n 
-0000182356 00000 n 
-0000182533 00000 n 
-0000182711 00000 n 
-0000182887 00000 n 
-0000183064 00000 n 
-0000183288 00000 n 
-0000188508 00000 n 
-0000188685 00000 n 
-0000188863 00000 n 
-0000189039 00000 n 
-0000189216 00000 n 
-0000189393 00000 n 
-0000189571 00000 n 
-0000189779 00000 n 
-0000195189 00000 n 
-0000195367 00000 n 
-0000195546 00000 n 
-0000195724 00000 n 
-0000195903 00000 n 
-0000196079 00000 n 
-0000196256 00000 n 
-0000196433 00000 n 
-0000196610 00000 n 
-0000196834 00000 n 
-0000202174 00000 n 
-0000202350 00000 n 
-0000202527 00000 n 
-0000202703 00000 n 
-0000202880 00000 n 
-0000203057 00000 n 
-0000203235 00000 n 
-0000203443 00000 n 
-0000208676 00000 n 
-0000208853 00000 n 
-0000209031 00000 n 
-0000209207 00000 n 
-0000209384 00000 n 
-0000209560 00000 n 
-0000209737 00000 n 
-0000209913 00000 n 
-0000210089 00000 n 
-0000210313 00000 n 
-0000215584 00000 n 
-0000215761 00000 n 
-0000215939 00000 n 
-0000216115 00000 n 
-0000216292 00000 n 
-0000216468 00000 n 
-0000216645 00000 n 
-0000216853 00000 n 
-0000221966 00000 n 
-0000222142 00000 n 
-0000222319 00000 n 
-0000222496 00000 n 
-0000222674 00000 n 
-0000222851 00000 n 
-0000223029 00000 n 
-0000223205 00000 n 
-0000223382 00000 n 
-0000223606 00000 n 
-0000228798 00000 n 
-0000228975 00000 n 
-0000229153 00000 n 
-0000229331 00000 n 
-0000229510 00000 n 
-0000229686 00000 n 
-0000229863 00000 n 
-0000230071 00000 n 
-0000235296 00000 n 
-0000235474 00000 n 
-0000235653 00000 n 
-0000235830 00000 n 
-0000236008 00000 n 
-0000236185 00000 n 
-0000236363 00000 n 
-0000236541 00000 n 
-0000236720 00000 n 
-0000236944 00000 n 
-0000241872 00000 n 
-0000242050 00000 n 
-0000242229 00000 n 
-0000242406 00000 n 
-0000242584 00000 n 
-0000242760 00000 n 
-0000242937 00000 n 
-0000243113 00000 n 
-0000243290 00000 n 
-0000243514 00000 n 
-0000248432 00000 n 
-0000248610 00000 n 
-0000248789 00000 n 
-0000248965 00000 n 
-0000249142 00000 n 
-0000249318 00000 n 
-0000249495 00000 n 
-0000249671 00000 n 
-0000249848 00000 n 
-0000250072 00000 n 
-0000255353 00000 n 
-0000255531 00000 n 
-0000255710 00000 n 
-0000255886 00000 n 
-0000256063 00000 n 
-0000256240 00000 n 
-0000256418 00000 n 
-0000256626 00000 n 
-0000261834 00000 n 
-0000262011 00000 n 
-0000262189 00000 n 
-0000262366 00000 n 
-0000262544 00000 n 
-0000262721 00000 n 
-0000262899 00000 n 
-0000263075 00000 n 
-0000263251 00000 n 
-0000263475 00000 n 
-0000268562 00000 n 
-0000268740 00000 n 
-0000268919 00000 n 
-0000269097 00000 n 
-0000269276 00000 n 
-0000269453 00000 n 
-0000269631 00000 n 
-0000269806 00000 n 
-0000270022 00000 n 
-0000275008 00000 n 
-0000275186 00000 n 
-0000275364 00000 n 
-0000275543 00000 n 
-0000275721 00000 n 
-0000275900 00000 n 
-0000276077 00000 n 
-0000276255 00000 n 
-0000276471 00000 n 
-0000281786 00000 n 
-0000281962 00000 n 
-0000282139 00000 n 
-0000282316 00000 n 
-0000282494 00000 n 
-0000282671 00000 n 
-0000282849 00000 n 
-0000283027 00000 n 
-0000283206 00000 n 
-0000283430 00000 n 
-0000288669 00000 n 
-0000288846 00000 n 
-0000289024 00000 n 
-0000289201 00000 n 
-0000289379 00000 n 
-0000289556 00000 n 
-0000289734 00000 n 
-0000289911 00000 n 
-0000290088 00000 n 
-0000290312 00000 n 
-0000295302 00000 n 
-0000295479 00000 n 
-0000295657 00000 n 
-0000295834 00000 n 
-0000296012 00000 n 
-0000296188 00000 n 
-0000296365 00000 n 
-0000296573 00000 n 
-0000301704 00000 n 
-0000301880 00000 n 
-0000302057 00000 n 
-0000302234 00000 n 
-0000302412 00000 n 
-0000302588 00000 n 
-0000302765 00000 n 
-0000302942 00000 n 
-0000303120 00000 n 
-0000303344 00000 n 
-0000308836 00000 n 
-0000309013 00000 n 
-0000309191 00000 n 
-0000309368 00000 n 
-0000309546 00000 n 
-0000309723 00000 n 
-0000309901 00000 n 
-0000310077 00000 n 
-0000310254 00000 n 
-0000310478 00000 n 
-0000315589 00000 n 
-0000315766 00000 n 
-0000315944 00000 n 
-0000316120 00000 n 
-0000316297 00000 n 
-0000316474 00000 n 
-0000316652 00000 n 
-0000316828 00000 n 
-0000317005 00000 n 
-0000317229 00000 n 
-0000322225 00000 n 
-0000322402 00000 n 
-0000322580 00000 n 
-0000322757 00000 n 
-0000322935 00000 n 
-0000323112 00000 n 
-0000323290 00000 n 
-0000323498 00000 n 
-0000328271 00000 n 
-0000328447 00000 n 
-0000328624 00000 n 
-0000328800 00000 n 
-0000328977 00000 n 
-0000329154 00000 n 
-0000329332 00000 n 
-0000329510 00000 n 
-0000329689 00000 n 
-0000329913 00000 n 
-0000334997 00000 n 
-0000335175 00000 n 
-0000335354 00000 n 
-0000335531 00000 n 
-0000335709 00000 n 
-0000335886 00000 n 
-0000336064 00000 n 
-0000336242 00000 n 
-0000336421 00000 n 
-0000336645 00000 n 
-0000341558 00000 n 
-0000341736 00000 n 
-0000341915 00000 n 
-0000342092 00000 n 
-0000342270 00000 n 
-0000342447 00000 n 
-0000342625 00000 n 
-0000342802 00000 n 
-0000342979 00000 n 
-0000343203 00000 n 
-0000348345 00000 n 
-0000348521 00000 n 
-0000348698 00000 n 
-0000348875 00000 n 
-0000349053 00000 n 
-0000349230 00000 n 
-0000349408 00000 n 
-0000349616 00000 n 
-0000354632 00000 n 
-0000354810 00000 n 
-0000354989 00000 n 
-0000355167 00000 n 
-0000355346 00000 n 
-0000355523 00000 n 
-0000355701 00000 n 
-0000355877 00000 n 
-0000356054 00000 n 
-0000356278 00000 n 
-0000361095 00000 n 
-0000361271 00000 n 
-0000361448 00000 n 
-0000361626 00000 n 
-0000361805 00000 n 
-0000361981 00000 n 
-0000362158 00000 n 
-0000362334 00000 n 
-0000362511 00000 n 
-0000362735 00000 n 
-0000367883 00000 n 
-0000368060 00000 n 
-0000368238 00000 n 
-0000368415 00000 n 
-0000368593 00000 n 
-0000368771 00000 n 
-0000368950 00000 n 
-0000369124 00000 n 
-0000369299 00000 n 
-0000369523 00000 n 
-0000374646 00000 n 
-0000374823 00000 n 
-0000375001 00000 n 
-0000375179 00000 n 
-0000375358 00000 n 
-0000375535 00000 n 
-0000375713 00000 n 
-0000375921 00000 n 
-0000381157 00000 n 
-0000381335 00000 n 
-0000381514 00000 n 
-0000381691 00000 n 
-0000381869 00000 n 
-0000382047 00000 n 
-0000382226 00000 n 
-0000382401 00000 n 
-0000382576 00000 n 
-0000382800 00000 n 
-0000388225 00000 n 
-0000388401 00000 n 
-0000388578 00000 n 
-0000388755 00000 n 
-0000388933 00000 n 
-0000389110 00000 n 
-0000389288 00000 n 
-0000389496 00000 n 
-0000394910 00000 n 
-0000395087 00000 n 
-0000395265 00000 n 
-0000395441 00000 n 
-0000395618 00000 n 
-0000395794 00000 n 
-0000395971 00000 n 
-0000396146 00000 n 
-0000396322 00000 n 
-0000396546 00000 n 
-0000401755 00000 n 
-0000401932 00000 n 
-0000402110 00000 n 
-0000402287 00000 n 
-0000402465 00000 n 
-0000402642 00000 n 
-0000402820 00000 n 
-0000403028 00000 n 
-0000408627 00000 n 
-0000408805 00000 n 
-0000408984 00000 n 
-0000409161 00000 n 
-0000409339 00000 n 
-0000409515 00000 n 
-0000409692 00000 n 
-0000409868 00000 n 
-0000410045 00000 n 
-0000410269 00000 n 
-0000415513 00000 n 
-0000415690 00000 n 
-0000415868 00000 n 
-0000416046 00000 n 
-0000416225 00000 n 
-0000416401 00000 n 
-0000416578 00000 n 
-0000416786 00000 n 
-0000422237 00000 n 
-0000422415 00000 n 
-0000422594 00000 n 
-0000422772 00000 n 
-0000422951 00000 n 
-0000423129 00000 n 
-0000423308 00000 n 
-0000423486 00000 n 
-0000423665 00000 n 
-0000423889 00000 n 
-0000429042 00000 n 
-0000429220 00000 n 
-0000429399 00000 n 
-0000429576 00000 n 
-0000429754 00000 n 
-0000429931 00000 n 
-0000430109 00000 n 
-0000430284 00000 n 
-0000430500 00000 n 
-0000435672 00000 n 
-0000435850 00000 n 
-0000436027 00000 n 
-0000436205 00000 n 
-0000436382 00000 n 
-0000436560 00000 n 
-0000436737 00000 n 
-0000436915 00000 n 
-0000437131 00000 n 
-0000442125 00000 n 
-0000442302 00000 n 
-0000442480 00000 n 
-0000442658 00000 n 
-0000442837 00000 n 
-0000443015 00000 n 
-0000443194 00000 n 
-0000443371 00000 n 
-0000443549 00000 n 
-0000443773 00000 n 
-0000448762 00000 n 
-0000448939 00000 n 
-0000449117 00000 n 
-0000449294 00000 n 
-0000449472 00000 n 
-0000449649 00000 n 
-0000449827 00000 n 
-0000450003 00000 n 
-0000450179 00000 n 
-0000450403 00000 n 
-0000455246 00000 n 
-0000455423 00000 n 
-0000455601 00000 n 
-0000455777 00000 n 
-0000455954 00000 n 
-0000456131 00000 n 
-0000456309 00000 n 
-0000456483 00000 n 
-0000456699 00000 n 
-0000461734 00000 n 
-0000461911 00000 n 
-0000462088 00000 n 
-0000462266 00000 n 
-0000462442 00000 n 
-0000462619 00000 n 
-0000462796 00000 n 
-0000462974 00000 n 
-0000463190 00000 n 
-0000468083 00000 n 
-0000468259 00000 n 
-0000468436 00000 n 
-0000468614 00000 n 
-0000468793 00000 n 
-0000468970 00000 n 
-0000469148 00000 n 
-0000469325 00000 n 
-0000469503 00000 n 
-0000469727 00000 n 
-0000474757 00000 n 
-0000474933 00000 n 
-0000475110 00000 n 
-0000475286 00000 n 
-0000475463 00000 n 
-0000475640 00000 n 
-0000475818 00000 n 
-0000475995 00000 n 
-0000476173 00000 n 
-0000476397 00000 n 
-0000481305 00000 n 
-0000481481 00000 n 
-0000481658 00000 n 
-0000481834 00000 n 
+0000006048 00000 n 
+0000006196 00000 n 
+0000011721 00000 n 
+0000011869 00000 n 
+0000016461 00000 n 
+0000016609 00000 n 
+0000017268 00000 n 
+0000017416 00000 n 
+0000021549 00000 n 
+0000021697 00000 n 
+0000027183 00000 n 
+0000027331 00000 n 
+0000031493 00000 n 
+0000031641 00000 n 
+0000032300 00000 n 
+0000032448 00000 n 
+0000036509 00000 n 
+0000036657 00000 n 
+0000042182 00000 n 
+0000042330 00000 n 
+0000046228 00000 n 
+0000046376 00000 n 
+0000047036 00000 n 
+0000047184 00000 n 
+0000051096 00000 n 
+0000051244 00000 n 
+0000056815 00000 n 
+0000056963 00000 n 
+0000061452 00000 n 
+0000061600 00000 n 
+0000062260 00000 n 
+0000062408 00000 n 
+0000066185 00000 n 
+0000066333 00000 n 
+0000071951 00000 n 
+0000072099 00000 n 
+0000076811 00000 n 
+0000076959 00000 n 
+0000077683 00000 n 
+0000077831 00000 n 
+0000081643 00000 n 
+0000081791 00000 n 
+0000087206 00000 n 
+0000087354 00000 n 
+0000092134 00000 n 
+0000092282 00000 n 
+0000093006 00000 n 
+0000093182 00000 n 
+0000093359 00000 n 
+0000093535 00000 n 
+0000093712 00000 n 
+0000093888 00000 n 
+0000094065 00000 n 
+0000094265 00000 n 
+0000099527 00000 n 
+0000099702 00000 n 
+0000099878 00000 n 
+0000100054 00000 n 
+0000100231 00000 n 
+0000100407 00000 n 
+0000100584 00000 n 
+0000100784 00000 n 
+0000106262 00000 n 
+0000106438 00000 n 
+0000106615 00000 n 
+0000106791 00000 n 
+0000106968 00000 n 
+0000107144 00000 n 
+0000107321 00000 n 
+0000107496 00000 n 
+0000107672 00000 n 
+0000107886 00000 n 
+0000113037 00000 n 
+0000113213 00000 n 
+0000113390 00000 n 
+0000113566 00000 n 
+0000113743 00000 n 
+0000113919 00000 n 
+0000114096 00000 n 
+0000114272 00000 n 
+0000114448 00000 n 
+0000114662 00000 n 
+0000120097 00000 n 
+0000120272 00000 n 
+0000120448 00000 n 
+0000120624 00000 n 
+0000120801 00000 n 
+0000120977 00000 n 
+0000121154 00000 n 
+0000121354 00000 n 
+0000126519 00000 n 
+0000126696 00000 n 
+0000126874 00000 n 
+0000127050 00000 n 
+0000127227 00000 n 
+0000127404 00000 n 
+0000127582 00000 n 
+0000127758 00000 n 
+0000127934 00000 n 
+0000128158 00000 n 
+0000133491 00000 n 
+0000133667 00000 n 
+0000133844 00000 n 
+0000134021 00000 n 
+0000134199 00000 n 
+0000134376 00000 n 
+0000134554 00000 n 
+0000134762 00000 n 
+0000140211 00000 n 
+0000140388 00000 n 
+0000140566 00000 n 
+0000140743 00000 n 
+0000140921 00000 n 
+0000141098 00000 n 
+0000141276 00000 n 
+0000141453 00000 n 
+0000141631 00000 n 
+0000141855 00000 n 
+0000146910 00000 n 
+0000147087 00000 n 
+0000147265 00000 n 
+0000147442 00000 n 
+0000147620 00000 n 
+0000147796 00000 n 
+0000147973 00000 n 
+0000148148 00000 n 
+0000148364 00000 n 
+0000153644 00000 n 
+0000153822 00000 n 
+0000153999 00000 n 
+0000154177 00000 n 
+0000154354 00000 n 
+0000154532 00000 n 
+0000154709 00000 n 
+0000154887 00000 n 
+0000155103 00000 n 
+0000160362 00000 n 
+0000160537 00000 n 
+0000160713 00000 n 
+0000160890 00000 n 
+0000161068 00000 n 
+0000161245 00000 n 
+0000161423 00000 n 
+0000161631 00000 n 
+0000166970 00000 n 
+0000167147 00000 n 
+0000167325 00000 n 
+0000167501 00000 n 
+0000167678 00000 n 
+0000167854 00000 n 
+0000168031 00000 n 
+0000168207 00000 n 
+0000168383 00000 n 
+0000168607 00000 n 
+0000173903 00000 n 
+0000174079 00000 n 
+0000174256 00000 n 
+0000174433 00000 n 
+0000174611 00000 n 
+0000174788 00000 n 
+0000174966 00000 n 
+0000175174 00000 n 
+0000180694 00000 n 
+0000180871 00000 n 
+0000181049 00000 n 
+0000181226 00000 n 
+0000181404 00000 n 
+0000181581 00000 n 
+0000181759 00000 n 
+0000181935 00000 n 
+0000182112 00000 n 
+0000182336 00000 n 
+0000187556 00000 n 
+0000187733 00000 n 
+0000187911 00000 n 
+0000188087 00000 n 
+0000188264 00000 n 
+0000188441 00000 n 
+0000188619 00000 n 
+0000188827 00000 n 
+0000194237 00000 n 
+0000194415 00000 n 
+0000194594 00000 n 
+0000194772 00000 n 
+0000194951 00000 n 
+0000195127 00000 n 
+0000195304 00000 n 
+0000195481 00000 n 
+0000195658 00000 n 
+0000195882 00000 n 
+0000201222 00000 n 
+0000201398 00000 n 
+0000201575 00000 n 
+0000201751 00000 n 
+0000201928 00000 n 
+0000202105 00000 n 
+0000202283 00000 n 
+0000202491 00000 n 
+0000207724 00000 n 
+0000207901 00000 n 
+0000208079 00000 n 
+0000208255 00000 n 
+0000208432 00000 n 
+0000208608 00000 n 
+0000208785 00000 n 
+0000208961 00000 n 
+0000209137 00000 n 
+0000209361 00000 n 
+0000214632 00000 n 
+0000214809 00000 n 
+0000214987 00000 n 
+0000215163 00000 n 
+0000215340 00000 n 
+0000215516 00000 n 
+0000215693 00000 n 
+0000215901 00000 n 
+0000221014 00000 n 
+0000221190 00000 n 
+0000221367 00000 n 
+0000221544 00000 n 
+0000221722 00000 n 
+0000221899 00000 n 
+0000222077 00000 n 
+0000222253 00000 n 
+0000222430 00000 n 
+0000222654 00000 n 
+0000227846 00000 n 
+0000228023 00000 n 
+0000228201 00000 n 
+0000228379 00000 n 
+0000228558 00000 n 
+0000228734 00000 n 
+0000228911 00000 n 
+0000229119 00000 n 
+0000234344 00000 n 
+0000234522 00000 n 
+0000234701 00000 n 
+0000234878 00000 n 
+0000235056 00000 n 
+0000235233 00000 n 
+0000235411 00000 n 
+0000235589 00000 n 
+0000235768 00000 n 
+0000235992 00000 n 
+0000240920 00000 n 
+0000241098 00000 n 
+0000241277 00000 n 
+0000241454 00000 n 
+0000241632 00000 n 
+0000241808 00000 n 
+0000241985 00000 n 
+0000242161 00000 n 
+0000242338 00000 n 
+0000242562 00000 n 
+0000247480 00000 n 
+0000247658 00000 n 
+0000247837 00000 n 
+0000248013 00000 n 
+0000248190 00000 n 
+0000248366 00000 n 
+0000248543 00000 n 
+0000248719 00000 n 
+0000248896 00000 n 
+0000249120 00000 n 
+0000254401 00000 n 
+0000254579 00000 n 
+0000254758 00000 n 
+0000254934 00000 n 
+0000255111 00000 n 
+0000255288 00000 n 
+0000255466 00000 n 
+0000255674 00000 n 
+0000260882 00000 n 
+0000261059 00000 n 
+0000261237 00000 n 
+0000261414 00000 n 
+0000261592 00000 n 
+0000261769 00000 n 
+0000261947 00000 n 
+0000262123 00000 n 
+0000262299 00000 n 
+0000262523 00000 n 
+0000267610 00000 n 
+0000267788 00000 n 
+0000267967 00000 n 
+0000268145 00000 n 
+0000268324 00000 n 
+0000268501 00000 n 
+0000268679 00000 n 
+0000268854 00000 n 
+0000269070 00000 n 
+0000274056 00000 n 
+0000274234 00000 n 
+0000274412 00000 n 
+0000274591 00000 n 
+0000274769 00000 n 
+0000274948 00000 n 
+0000275125 00000 n 
+0000275303 00000 n 
+0000275519 00000 n 
+0000280834 00000 n 
+0000281010 00000 n 
+0000281187 00000 n 
+0000281364 00000 n 
+0000281542 00000 n 
+0000281719 00000 n 
+0000281897 00000 n 
+0000282075 00000 n 
+0000282254 00000 n 
+0000282478 00000 n 
+0000287717 00000 n 
+0000287894 00000 n 
+0000288072 00000 n 
+0000288249 00000 n 
+0000288427 00000 n 
+0000288604 00000 n 
+0000288782 00000 n 
+0000288959 00000 n 
+0000289136 00000 n 
+0000289360 00000 n 
+0000294350 00000 n 
+0000294527 00000 n 
+0000294705 00000 n 
+0000294882 00000 n 
+0000295060 00000 n 
+0000295236 00000 n 
+0000295413 00000 n 
+0000295621 00000 n 
+0000300752 00000 n 
+0000300928 00000 n 
+0000301105 00000 n 
+0000301282 00000 n 
+0000301460 00000 n 
+0000301636 00000 n 
+0000301813 00000 n 
+0000301990 00000 n 
+0000302168 00000 n 
+0000302392 00000 n 
+0000307884 00000 n 
+0000308061 00000 n 
+0000308239 00000 n 
+0000308416 00000 n 
+0000308594 00000 n 
+0000308771 00000 n 
+0000308949 00000 n 
+0000309125 00000 n 
+0000309302 00000 n 
+0000309526 00000 n 
+0000314637 00000 n 
+0000314814 00000 n 
+0000314992 00000 n 
+0000315168 00000 n 
+0000315345 00000 n 
+0000315522 00000 n 
+0000315700 00000 n 
+0000315876 00000 n 
+0000316053 00000 n 
+0000316277 00000 n 
+0000321273 00000 n 
+0000321450 00000 n 
+0000321628 00000 n 
+0000321805 00000 n 
+0000321983 00000 n 
+0000322160 00000 n 
+0000322338 00000 n 
+0000322546 00000 n 
+0000327319 00000 n 
+0000327495 00000 n 
+0000327672 00000 n 
+0000327848 00000 n 
+0000328025 00000 n 
+0000328202 00000 n 
+0000328380 00000 n 
+0000328558 00000 n 
+0000328737 00000 n 
+0000328961 00000 n 
+0000334045 00000 n 
+0000334223 00000 n 
+0000334402 00000 n 
+0000334579 00000 n 
+0000334757 00000 n 
+0000334934 00000 n 
+0000335112 00000 n 
+0000335290 00000 n 
+0000335469 00000 n 
+0000335693 00000 n 
+0000340606 00000 n 
+0000340784 00000 n 
+0000340963 00000 n 
+0000341140 00000 n 
+0000341318 00000 n 
+0000341495 00000 n 
+0000341673 00000 n 
+0000341850 00000 n 
+0000342027 00000 n 
+0000342251 00000 n 
+0000347393 00000 n 
+0000347569 00000 n 
+0000347746 00000 n 
+0000347923 00000 n 
+0000348101 00000 n 
+0000348278 00000 n 
+0000348456 00000 n 
+0000348664 00000 n 
+0000353680 00000 n 
+0000353858 00000 n 
+0000354037 00000 n 
+0000354215 00000 n 
+0000354394 00000 n 
+0000354571 00000 n 
+0000354749 00000 n 
+0000354925 00000 n 
+0000355102 00000 n 
+0000355326 00000 n 
+0000360143 00000 n 
+0000360319 00000 n 
+0000360496 00000 n 
+0000360674 00000 n 
+0000360853 00000 n 
+0000361029 00000 n 
+0000361206 00000 n 
+0000361382 00000 n 
+0000361559 00000 n 
+0000361783 00000 n 
+0000366931 00000 n 
+0000367108 00000 n 
+0000367286 00000 n 
+0000367463 00000 n 
+0000367641 00000 n 
+0000367819 00000 n 
+0000367998 00000 n 
+0000368172 00000 n 
+0000368347 00000 n 
+0000368571 00000 n 
+0000373694 00000 n 
+0000373871 00000 n 
+0000374049 00000 n 
+0000374227 00000 n 
+0000374406 00000 n 
+0000374583 00000 n 
+0000374761 00000 n 
+0000374969 00000 n 
+0000380205 00000 n 
+0000380383 00000 n 
+0000380562 00000 n 
+0000380739 00000 n 
+0000380917 00000 n 
+0000381095 00000 n 
+0000381274 00000 n 
+0000381449 00000 n 
+0000381624 00000 n 
+0000381848 00000 n 
+0000387273 00000 n 
+0000387449 00000 n 
+0000387626 00000 n 
+0000387803 00000 n 
+0000387981 00000 n 
+0000388158 00000 n 
+0000388336 00000 n 
+0000388544 00000 n 
+0000393958 00000 n 
+0000394135 00000 n 
+0000394313 00000 n 
+0000394489 00000 n 
+0000394666 00000 n 
+0000394842 00000 n 
+0000395019 00000 n 
+0000395194 00000 n 
+0000395370 00000 n 
+0000395594 00000 n 
+0000400803 00000 n 
+0000400980 00000 n 
+0000401158 00000 n 
+0000401335 00000 n 
+0000401513 00000 n 
+0000401690 00000 n 
+0000401868 00000 n 
+0000402076 00000 n 
+0000407675 00000 n 
+0000407853 00000 n 
+0000408032 00000 n 
+0000408209 00000 n 
+0000408387 00000 n 
+0000408563 00000 n 
+0000408740 00000 n 
+0000408916 00000 n 
+0000409093 00000 n 
+0000409317 00000 n 
+0000414561 00000 n 
+0000414738 00000 n 
+0000414916 00000 n 
+0000415094 00000 n 
+0000415273 00000 n 
+0000415449 00000 n 
+0000415626 00000 n 
+0000415834 00000 n 
+0000421285 00000 n 
+0000421463 00000 n 
+0000421642 00000 n 
+0000421820 00000 n 
+0000421999 00000 n 
+0000422177 00000 n 
+0000422356 00000 n 
+0000422534 00000 n 
+0000422713 00000 n 
+0000422937 00000 n 
+0000428090 00000 n 
+0000428268 00000 n 
+0000428447 00000 n 
+0000428624 00000 n 
+0000428802 00000 n 
+0000428979 00000 n 
+0000429157 00000 n 
+0000429332 00000 n 
+0000429548 00000 n 
+0000434720 00000 n 
+0000434898 00000 n 
+0000435075 00000 n 
+0000435253 00000 n 
+0000435430 00000 n 
+0000435608 00000 n 
+0000435785 00000 n 
+0000435963 00000 n 
+0000436179 00000 n 
+0000441173 00000 n 
+0000441350 00000 n 
+0000441528 00000 n 
+0000441706 00000 n 
+0000441885 00000 n 
+0000442063 00000 n 
+0000442242 00000 n 
+0000442419 00000 n 
+0000442597 00000 n 
+0000442821 00000 n 
+0000447810 00000 n 
+0000447987 00000 n 
+0000448165 00000 n 
+0000448342 00000 n 
+0000448520 00000 n 
+0000448697 00000 n 
+0000448875 00000 n 
+0000449051 00000 n 
+0000449227 00000 n 
+0000449451 00000 n 
+0000454294 00000 n 
+0000454471 00000 n 
+0000454649 00000 n 
+0000454825 00000 n 
+0000455002 00000 n 
+0000455179 00000 n 
+0000455357 00000 n 
+0000455531 00000 n 
+0000455747 00000 n 
+0000460782 00000 n 
+0000460959 00000 n 
+0000461136 00000 n 
+0000461314 00000 n 
+0000461490 00000 n 
+0000461667 00000 n 
+0000461844 00000 n 
+0000462022 00000 n 
+0000462238 00000 n 
+0000467131 00000 n 
+0000467307 00000 n 
+0000467484 00000 n 
+0000467662 00000 n 
+0000467841 00000 n 
+0000468018 00000 n 
+0000468196 00000 n 
+0000468373 00000 n 
+0000468551 00000 n 
+0000468775 00000 n 
+0000473805 00000 n 
+0000473981 00000 n 
+0000474158 00000 n 
+0000474334 00000 n 
+0000474511 00000 n 
+0000474688 00000 n 
+0000474866 00000 n 
+0000475043 00000 n 
+0000475221 00000 n 
+0000475445 00000 n 
+0000480353 00000 n 
+0000480529 00000 n 
+0000480706 00000 n 
+0000480882 00000 n 
 trailer
 << /Size 596 /Root 1 0 R >>
 startxref
-483220
+482268
 %%EOF

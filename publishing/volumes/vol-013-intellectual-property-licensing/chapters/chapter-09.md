@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Photographers, IP litigators and patent analysts converge on one rule: without written permission or a license there is no right to use, and only the claims define a patent. Matthew Anderson says photographers keep copyright in '90 some percent' of client jobs. freeCodeCamp and DesignLab route users to CC0, Pixabay, Unsplash and CCSearch. Barbara Aboagye's ScienceDirect 'get rights and content' flow cleared a journal figure at a zero-fee quote. The ASMP speaker at B&H registers about 1,500 images for $35 with roughly six-week turnaround, because registering before infringement unlocks statutory damages of $750 to $150,000 per work, a range Visme repeats. Torys LLP warns that platforms remove listings but rarely do more, which turns cross-border enforcement into whack-a-mole. LawShelf puts willful patent infringement at up to 3x damages. Speakers split on how far fair use can be trusted versus simply creating original content.
+Photographers, IP litigators and patent analysts converge on one rule: without written permission or a license there is no right to use, and only the claims define a patent. Matthew Anderson says photographers keep copyright in '90 some percent' of client jobs. freeCodeCamp and DesignLab route users to CC0, Pixabay, Unsplash and CCSearch. Barbara Aboagye's ScienceDirect 'get rights and content' flow cleared a journal figure at a zero-fee quote. The ASMP speaker at B&H registers about 1,500 images for $35 with roughly six-week turnaround, because registering before infringement unlocks statutory damages of $750 to $150,000 per work, a range Visme repeats. Torys LLP warns that platforms remove listings but rarely do more, which turns cross-border enforcement into whack-a-mole. LawShelf puts willful patent infringement at up to 3x damages. Speakers split on how far fair use can be trusted versus simply creating original content. [Visme — ShCyD9TYhLY @ 00:06:10]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Statutory damages per registered work | $750 minimum, up to $150,000 per work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Visme ([ShCyD9TYhLY @ 00:00:18]) |
-| Batch copyright registration cost and turnaround | About 1,500 images for $35; about 6 weeks, or about $700 to expedite | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | B&H Photo Video Pro Audio ([74bQUodJbWY @ 01:16:43]) |
-| Share of client jobs where photographer keeps copyright | '90 some percent' of cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matthew Anderson ([manKMR61ho0 @ 00:02:57]) |
-| Willful patent infringement multiplier | Up to 3x damages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LawShelf ([WtxlYb996kI @ 00:14:33]) |
+| Statutory damages per registered work | $750 minimum, up to $150,000 per work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Visme — ShCyD9TYhLY @ 00:00:18] |
+| Batch copyright registration cost and turnaround | About 1,500 images for $35; about 6 weeks, or about $700 to expedite | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [B&H Photo Video Pro Audio — 74bQUodJbWY @ 01:16:43] |
+| Share of client jobs where photographer keeps copyright | '90 some percent' of cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matthew Anderson — manKMR61ho0 @ 00:02:57] |
+| Willful patent infringement multiplier | Up to 3x damages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LawShelf — WtxlYb996kI @ 00:14:33] |
 
 ## Section 1: The Practitioner Consensus
 

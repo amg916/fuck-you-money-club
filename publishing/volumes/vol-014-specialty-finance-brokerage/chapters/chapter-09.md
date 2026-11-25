@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-MCA brokers, restructuring attorneys, a CRO and ISO trainers all describe the same trap. The UCC-1 filed at funding blocks better credit, so owners stack second, third and up to seventh positions. Combined pulls then reach thirty to forty percent of daily receipts. The shared playbook starts with two moves: stop stacking, and build a debt schedule from the actual funder contracts. From there the owner climbs a takeout ladder. Conventional or SBA refinance comes first if credit and DSCR allow. Asset-backed takeouts come next. Everyone else goes to attorney-led restructures that promise 50 to 80 percent monthly payment relief. Factor rates run 1.14 to 1.45, and settlement shops charge 15 to 30 percent. The practitioners split on SBA. The Approved Guy reports that new SBA rules shut 7(a) MCA refinances. ProjectionHub says SBA permits them but lenders walk away from payoffs that move every day. Nearly everyone rejects reverse consolidation.
+MCA brokers, restructuring attorneys, a CRO and ISO trainers all describe the same trap. The UCC-1 filed at funding blocks better credit, so owners stack second, third and up to seventh positions. Combined pulls then reach thirty to forty percent of daily receipts. The shared playbook starts with two moves: stop stacking, and build a debt schedule from the actual funder contracts. From there the owner climbs a takeout ladder. Conventional or SBA refinance comes first if credit and DSCR allow. Asset-backed takeouts come next. Everyone else goes to attorney-led restructures that promise 50 to 80 percent monthly payment relief. Factor rates run 1.14 to 1.45, and settlement shops charge 15 to 30 percent. The practitioners split on SBA. The Approved Guy reports that new SBA rules shut 7(a) MCA refinances. ProjectionHub says SBA permits them but lenders walk away from payoffs that move every day. Nearly everyone rejects reverse consolidation. [Zach Siegel — w-ETPb-Trek @ 00:03:16]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Attorney-Led Restructure Monthly Payment Reduction | 50 to 80 percent savings on monthly MCA payments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Approved Guy ([dDwHOnFlzaA @ 00:01:28]) |
-| Stacking Collapse Threshold | 30 to 40 percent of daily card receipts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gap Funding \| 100% Real Estate Financing ([OWlnOeMGBkg @ 00:01:35]) |
-| Debt Settlement Company Fees and Payoff Range | 15 to 30 percent fees; 40 to 65 percent payoff outcomes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gap Funding \| 100% Real Estate Financing ([OWlnOeMGBkg @ 00:05:18]) |
-| SBA Refinance Cash Flow Test | 10 percent improvement in monthly cash flow | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ProjectionHub ([_V39MGbzjw0 @ 00:00:21]) |
+| Attorney-Led Restructure Monthly Payment Reduction | 50 to 80 percent savings on monthly MCA payments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Approved Guy — dDwHOnFlzaA @ 00:01:28] |
+| Stacking Collapse Threshold | 30 to 40 percent of daily card receipts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gap Funding \| 100% [Real Estate Financing — OWlnOeMGBkg @ 00:01:35] |
+| Debt Settlement Company Fees and Payoff Range | 15 to 30 percent fees; 40 to 65 percent payoff outcomes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gap Funding \| 100% [Real Estate Financing — OWlnOeMGBkg @ 00:05:18] |
+| SBA Refinance Cash Flow Test | 10 percent improvement in monthly cash flow | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ProjectionHub — _V39MGbzjw0 @ 00:00:21] |
 
 ## The Practitioner Consensus: The UCC Trap, the Stacking Spiral and the Exit Ladder
 

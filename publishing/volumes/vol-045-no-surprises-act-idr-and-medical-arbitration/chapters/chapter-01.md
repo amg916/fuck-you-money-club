@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Across sixteen practitioner sessions, the consensus is tight. The No Surprises Act bans balance billing in three lanes: emergency care, air ambulance, and non-emergency care at in-network facilities. It holds the patient to in-network cost sharing and reaches self-funded plans. Hospital-based ancillary specialties such as anesthesiology, radiology, pathology, emergency medicine, and neonatology can never waive protections. Payment flows through a 30-business-day open negotiation and baseball-style IDR anchored to the QPA, the 2019 median contracted rate indexed for inflation. Street numbers include a $42,000 anesthesia bill cut to just over $21,000 against an $18,000 QPA, and an MRI billed at $4,800 against a $1,200 QPA. Disagreements center on QPA weight after the Texas Medical Association litigation, whether Medicare rates belong anywhere in the math, and how slow and risky IDR really is.
+Across sixteen practitioner sessions, the consensus is tight. The No Surprises Act bans balance billing in three lanes: emergency care, air ambulance, and non-emergency care at in-network facilities. It holds the patient to in-network cost sharing and reaches self-funded plans. Hospital-based ancillary specialties such as anesthesiology, radiology, pathology, emergency medicine, and neonatology can never waive protections. Payment flows through a 30-business-day open negotiation and baseball-style IDR anchored to the QPA, the 2019 median contracted rate indexed for inflation. Street numbers include a $42,000 anesthesia bill cut to just over $21,000 against an $18,000 QPA, and an MRI billed at $4,800 against a $1,200 QPA. Disagreements center on QPA weight after the Texas Medical Association litigation, whether Medicare rates belong anywhere in the math, and how slow and risky IDR really is. [Welcome to The Patient Blueprint. — tNSTH4Y29D8 @ 00:01:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Self-Funded Anesthesia IDR Outcome | $42,000 billed; QPA about $18,000; final allowed just over $21,000; about $20,000 saved | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jentry Harris ([LNSPlo2_U3c @ 00:02:13]) |
-| Out-of-Network MRI Billed vs QPA | $4,800 billed vs. QPA of about $1,200 (CPT 72148) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([NFJaCM_6M_Y @ 00:07:28]) |
-| Federal IDR Dispute Volume | 46,000 disputes filed; 3 of 11 IDR entities near closure | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PYA, PC ([j1DGgPw1__E @ 00:43:14]) |
-| Surprise Bill Frequency Before the Ban | 39% of in-network ER visits and 37% of inpatient admissions produced an out-of-network bill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | First Healthcare Compliance ([uQSw1Ucy6L4 @ 00:53:10]) |
+| Self-Funded Anesthesia IDR Outcome | $42,000 billed; QPA about $18,000; final allowed just over $21,000; about $20,000 saved | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jentry Harris — LNSPlo2_U3c @ 00:02:13] |
+| Out-of-Network MRI Billed vs QPA | $4,800 billed vs. QPA of about $1,200 (CPT 72148) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — NFJaCM_6M_Y @ 00:07:28] |
+| Federal IDR Dispute Volume | 46,000 disputes filed; 3 of 11 IDR entities near closure | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PYA, PC — j1DGgPw1__E @ 00:43:14] |
+| Surprise Bill Frequency Before the Ban | 39% of in-network ER visits and 37% of inpatient admissions produced an out-of-network bill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [First Healthcare Compliance — uQSw1Ucy6L4 @ 00:53:10] |
 
 ## Section 1: The Practitioner Consensus
 

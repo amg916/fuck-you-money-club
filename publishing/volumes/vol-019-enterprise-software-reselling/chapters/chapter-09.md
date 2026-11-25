@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators from MetrixData 360, Zylo, Venduris, Vektorindex, Vistack, and SPK and Associates agree that SaaS renewals are lost on data and dates, not discounts. MetrixData 360 shows a 15% discount masking $1.3 million in overpayment on 3,200 inactive Microsoft seats. It also reports that buyers enter renewals at 50 to 60% data confidence while vendors sit at 95%. The working mechanics: track the notice deadline (renewal date minus notice period), start 120 days out, pull usage at 90, benchmark at 60, and send notice or sign at 30. Reported levers include multi-year price locks, a Salesforce 9% price cap cut to 3%, 24-to-36-month terms for another 5 to 10%, and roughly 20% for reference programs. The main split is over auto-renewal. One Zylo speaker lets well-priced, fully used apps roll, while Vistack and Zylo's negotiator strip the clauses out entirely.
+Operators from MetrixData 360, Zylo, Venduris, Vektorindex, Vistack, and SPK and Associates agree that SaaS renewals are lost on data and dates, not discounts. MetrixData 360 shows a 15% discount masking $1.3 million in overpayment on 3,200 inactive Microsoft seats. It also reports that buyers enter renewals at 50 to 60% data confidence while vendors sit at 95%. The working mechanics: track the notice deadline (renewal date minus notice period), start 120 days out, pull usage at 90, benchmark at 60, and send notice or sign at 30. Reported levers include multi-year price locks, a Salesforce 9% price cap cut to 3%, 24-to-36-month terms for another 5 to 10%, and roughly 20% for reference programs. The main split is over auto-renewal. One Zylo speaker lets well-priced, fully used apps roll, while Vistack and Zylo's negotiator strip the clauses out entirely. [Venduris — saQOnMvtxrQ @ 00:01:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Buyer vs Vendor Data Confidence at Renewal | 50-60% buyer data confidence vs 95% vendor confidence | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MetrixData 360 ([ViSmcebdPlM @ 00:14:17]) |
-| Overpayment Hidden Behind a 15% Discount | $1.3 million per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MetrixData 360 ([ViSmcebdPlM @ 00:13:36]) |
-| Average SaaS Renewals per Organization per Year | 204 renewals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zylo ([Os3h9DFeKBU @ 00:00:58]) |
-| Salesforce Annual Price Cap Negotiated Down | 9% cap cut to 3% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zylo ([8wZiGBXdOBo @ 00:23:30]) |
+| Buyer vs Vendor Data Confidence at Renewal | 50-60% buyer data confidence vs 95% vendor confidence | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MetrixData 360 — ViSmcebdPlM @ 00:14:17] |
+| Overpayment Hidden Behind a 15% Discount | $1.3 million per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MetrixData 360 — ViSmcebdPlM @ 00:13:36] |
+| Average SaaS Renewals per Organization per Year | 204 renewals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Zylo — Os3h9DFeKBU @ 00:00:58] |
+| Salesforce Annual Price Cap Negotiated Down | 9% cap cut to 3% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Zylo — 8wZiGBXdOBo @ 00:23:30] |
 
 ## Section 1: The Practitioner Consensus - Renewals Are Won on Data, Dates, and Owners
 

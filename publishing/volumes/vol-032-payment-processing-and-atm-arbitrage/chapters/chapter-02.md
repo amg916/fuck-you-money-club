@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across BancardSales, CCSalesPro, Merchant Maverick, Helcim and MerchantAccounts.ca agree that interchange is the fixed wholesale floor under every pricing model, identical across processors and non-negotiable, so the only lever is the processor markup and the card-acceptance habits that keep transactions in cheaper categories. The street mechanics are statement math: total interchange divided by volume should land near 1.7 percent, total fees minus interchange exposes markup, and tier statements are judged by card mix before rates, with 60 to 70 percent qualified expected for storefronts. Agents price from Schedule A costs, using per-item fees to survive small-ticket debit. The split comes on tiered pricing: Merchant Maverick and Joe Wagner call it a buried-markup red flag, while Bryan Manning and Paygent AI argue the right model is situational, with Manning naming the effective rate as the only undisputed yardstick.
+Practitioners across BancardSales, CCSalesPro, Merchant Maverick, Helcim and MerchantAccounts.ca agree that interchange is the fixed wholesale floor under every pricing model, identical across processors and non-negotiable, so the only lever is the processor markup and the card-acceptance habits that keep transactions in cheaper categories. The street mechanics are statement math: total interchange divided by volume should land near 1.7 percent, total fees minus interchange exposes markup, and tier statements are judged by card mix before rates, with 60 to 70 percent qualified expected for storefronts. Agents price from Schedule A costs, using per-item fees to survive small-ticket debit. The split comes on tiered pricing: Merchant Maverick and Joe Wagner call it a buried-markup red flag, while Bryan Manning and Paygent AI argue the right model is situational, with Manning naming the effective rate as the only undisputed yardstick. [Merchant Maverick — h72ua8pD9cU @ 00:16:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average US Interchange Effective Rate | 1.7 percent (1.6 to 1.8 percent is about right) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([2Sn4XMqpW4I @ 00:01:46]) |
-| Interchange Share of Total Processing Cost | Roughly 70 to 90 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Merchant Maverick ([dUz90pAXTm0 @ 00:02:30]) |
-| Uncompetitive Markup Threshold at Mid Volume | More than about 0.7 percent markup at 20,000 to 40,000 dollars monthly volume | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([2Sn4XMqpW4I @ 00:06:40]) |
-| Small-Ticket Flat Rate Loss Trap | About 33 cents of per-item cost on a 2 dollar ticket, roughly 15 percent cost against a 3.5 percent flat rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([fb0PHmE8aCc @ 00:04:55]) |
+| Average US Interchange Effective Rate | 1.7 percent (1.6 to 1.8 percent is about right) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — 2Sn4XMqpW4I @ 00:01:46] |
+| Interchange Share of Total Processing Cost | Roughly 70 to 90 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Merchant Maverick — dUz90pAXTm0 @ 00:02:30] |
+| Uncompetitive Markup Threshold at Mid Volume | More than about 0.7 percent markup at 20,000 to 40,000 dollars monthly volume | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — 2Sn4XMqpW4I @ 00:06:40] |
+| Small-Ticket Flat Rate Loss Trap | About 33 cents of per-item cost on a 2 dollar ticket, roughly 15 percent cost against a 3.5 percent flat rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — fb0PHmE8aCc @ 00:04:55] |
 
 ## The Practitioner Consensus
 

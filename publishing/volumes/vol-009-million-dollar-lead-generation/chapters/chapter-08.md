@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Solar lead operators agree the pipeline lives on exclusive, pre-qualified lead flow and that buying shared leads or cold calling is a margin leak: David Sugrue pegs traditional acquisition at $1,000 to $2,000 per customer, and Phaibion Royal quotes a 1% call-to-appointment rate. Street mechanics split by market. Residential operators run Meta lead forms: Nazir Yakubu warms pages with video for five to seven days, holds cost per lead under $20, uses AI agents for instant callbacks and retargets booked prospects to reach up to 60% show rates, while Leadbase reports $10 to $20 leads at $25 a day. Commercial operators lean on cold email and LinkedIn, or on TNW-style paid appointments at about £400 each. Disagreements center on build-versus-buy, cold calling's viability and how much qualification a commercial lead needs before a site visit.
+Solar lead operators agree the pipeline lives on exclusive, pre-qualified lead flow and that buying shared leads or cold calling is a margin leak: David Sugrue pegs traditional acquisition at $1,000 to $2,000 per customer, and Phaibion Royal quotes a 1% call-to-appointment rate. Street mechanics split by market. Residential operators run Meta lead forms: Nazir Yakubu warms pages with video for five to seven days, holds cost per lead under $20, uses AI agents for instant callbacks and retargets booked prospects to reach up to 60% show rates, while Leadbase reports $10 to $20 leads at $25 a day. Commercial operators lean on cold email and LinkedIn, or on TNW-style paid appointments at about £400 each. Disagreements center on build-versus-buy, cold calling's viability and how much qualification a commercial lead needs before a site visit. [Nazir Yakubu — FGU8xAz-R1U @ 00:07:09]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Meta Cost Per Lead Ceiling | Below $20 per lead on $28,000 monthly spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nazir Yakubu ([FGU8xAz-R1U @ 00:00:00]) |
-| Appointment Show Rate With Retargeting | Up to 60% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nazir Yakubu ([FGU8xAz-R1U @ 00:07:22]) |
-| Traditional Solar Customer Acquisition Cost | $1,000 to $2,000 per customer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | David Sugrue ([vmJD-cz6rdc @ 00:00:54]) |
-| Cold Call To Appointment Conversion | 1% (about one appointment per 100 calls) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Phaibion Royal ([rhgUISy29oc @ 00:01:20]) |
+| Meta Cost Per Lead Ceiling | Below $20 per lead on $28,000 monthly spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nazir Yakubu — FGU8xAz-R1U @ 00:00:00] |
+| Appointment Show Rate With Retargeting | Up to 60% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nazir Yakubu — FGU8xAz-R1U @ 00:07:22] |
+| Traditional Solar Customer Acquisition Cost | $1,000 to $2,000 per customer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Sugrue — vmJD-cz6rdc @ 00:00:54] |
+| Cold Call To Appointment Conversion | 1% (about one appointment per 100 calls) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Phaibion Royal — rhgUISy29oc @ 00:01:20] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners working the resale lane agree that the money sits in the gap between OEM pricing and the secondary market. A Dutch refurbisher exhibiting with ARABLAB resells five-to-six-year-old pharma lab systems at more than 50% below new, and a hospital biomed documents eBay buys of $200-$300 replacing $1,200-$2,200 OEM parts and repairs, plus a camera-head trade-in loop that saved $10,000-plus. The shared prerequisites are ISO-certified refurbishing, documented HIPAA data removal, internal decontamination, and air-ride, climate-controlled freight with insurance matched to cargo value. Across borders, Latin American buyers want to see and touch equipment, reject tier-3 gear and cluster in major cities, so Global Health Intelligence filters for private hospitals above 100 beds. Disagreements center on entering Canada or the US first, free-zone versus mainland setup in Dubai, and whether hospital purchasing will ever approve used units bought for parts.
+Practitioners working the resale lane agree that the money sits in the gap between OEM pricing and the secondary market. A Dutch refurbisher exhibiting with ARABLAB resells five-to-six-year-old pharma lab systems at more than 50% below new, and a hospital biomed documents eBay buys of $200-$300 replacing $1,200-$2,200 OEM parts and repairs, plus a camera-head trade-in loop that saved $10,000-plus. The shared prerequisites are ISO-certified refurbishing, documented HIPAA data removal, internal decontamination, and air-ride, climate-controlled freight with insurance matched to cargo value. Across borders, Latin American buyers want to see and touch equipment, reject tier-3 gear and cluster in major cities, so Global Health Intelligence filters for private hospitals above 100 beds. Disagreements center on entering Canada or the US first, free-zone versus mainland setup in Dubai, and whether hospital purchasing will ever approve used units bought for parts. [Better Biomed Channel — sgJKIx288kY @ 00:15:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Refurbished Lab System Discount vs New | More than 50% less than buying new | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | EXPO NEWS ([U-LBQwafIo8 @ 00:01:38]) |
-| Camera-Head Trade-In Savings | $10,000-plus saved from an ~$800 eBay box against $2,500 credit per head | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Better Biomed Channel ([sgJKIx288kY @ 00:15:38]) |
-| Average Latin American Hospital Size | 44 beds vs more than 160 in the US and Europe | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Global Health Intelligence ([8l8Q1Q45u1s @ 00:06:17]) |
-| Brazil Private Hospital Prospect Filter | 195 targets from 1,800-plus private institutions at 100-plus beds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Global Health Intelligence ([FzWeG7sw7qk @ 00:01:46]) |
+| Refurbished Lab System Discount vs New | More than 50% less than buying new | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [EXPO NEWS — U-LBQwafIo8 @ 00:01:38] |
+| Camera-Head Trade-In Savings | $10,000-plus saved from an ~$800 eBay box against $2,500 credit per head | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Better Biomed Channel — sgJKIx288kY @ 00:15:38] |
+| Average Latin American Hospital Size | 44 beds vs more than 160 in the US and Europe | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Global Health Intelligence — 8l8Q1Q45u1s @ 00:06:17] |
+| Brazil Private Hospital Prospect Filter | 195 targets from 1,800-plus private institutions at 100-plus beds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Global Health Intelligence — FzWeG7sw7qk @ 00:01:46] |
 
 ## 1. The Practitioner Consensus
 

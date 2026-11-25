@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Eric Richardson, Spencer Vann, and Unclaimed CEO put repeatable execution ahead of random list hunting: choose a market, verify the opportunity, prepare the conversation, and follow up. Surplus Funds List demonstrates a CRM connecting outreach, documents, tasks, and claimant updates; Surplus Systems adds checklists and recurring support. Jordan Tejeda Marketing shows Surplus Rocket screening 2,165 leads down to 254 viable opportunities and routing signed cases into attorney processing. Payout timing remains separate from signing: Richardson describes waiting periods, trustee variation, and a pipeline cushion before leaving employment. The disagreements are operationally substantial. Sean Bougie rejects texting while Richardson uses automated follow-up; Unclaimed CEO avoids attorneys while other operators build around them. Full Circle reports AI mistakes and attorney delays despite extensive automation.
+Eric Richardson, Spencer Vann, and Unclaimed CEO put repeatable execution ahead of random list hunting: choose a market, verify the opportunity, prepare the conversation, and follow up. Surplus Funds List demonstrates a CRM connecting outreach, documents, tasks, and claimant updates; Surplus Systems adds checklists and recurring support. Jordan Tejeda Marketing shows Surplus Rocket screening 2,165 leads down to 254 viable opportunities and routing signed cases into attorney processing. Payout timing remains separate from signing: Richardson describes waiting periods, trustee variation, and a pipeline cushion before leaving employment. The disagreements are operationally substantial. Sean Bougie rejects texting while Richardson uses automated follow-up; Unclaimed CEO avoids attorneys while other operators build around them. Full Circle reports AI mistakes and attorney delays despite extensive automation. [Money Making Juggernaut — pZt-fAltsNk @ 00:02:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Surplus Rocket lead screening | 2,165 processed; 254 viable; $20,000 threshold | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jordan Tejeda Marketing ([-bhX4mtOKPs @ 00:01:09]) |
-| Florida payout timing | 30 to 45 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([9Tua3eW94Og @ 00:02:29]) |
-| Living-case JV example remainder | $5,250 from a $10,000 fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jordan Tejeda Marketing ([-bhX4mtOKPs @ 00:26:24]) |
-| Surplus Systems live support | Four live Q&A calls every week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Systems ([fsPM6ribYtI @ 00:02:03]) |
+| Surplus Rocket lead screening | 2,165 processed; 254 viable; $20,000 threshold | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jordan Tejeda Marketing — -bhX4mtOKPs @ 00:01:09] |
+| Florida payout timing | 30 to 45 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — 9Tua3eW94Og @ 00:02:29] |
+| Living-case JV example remainder | $5,250 from a $10,000 fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jordan Tejeda Marketing — -bhX4mtOKPs @ 00:26:24] |
+| Surplus Systems live support | Four live Q&A calls every week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Systems — fsPM6ribYtI @ 00:02:03] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Walker Deibel, Alex Hormozi, Neil Rice and Jonathan Jay all treat buying an existing, cash-flowing company as the play. Deibel pegs acquisition-entrepreneur success at 98% against roughly 10% for startups. SBA acquisition loans default under 1.7%, while 75% of VC-backed startups go to zero. Boomers retiring at 11,000 a day, with about $10T in business value changing hands, supply the deals. The mechanics are specific: target $1-5M revenue, pay 2.5-4.5x earnings, and finance up to 90% with SBA debt capped at $5M plus a personal guarantee. Run diligence legal first, then financial, then operational, and change processes in months 3-7. Deibel sends buyers to brokers to save two years; Jay sends beginners off-market. Rice leans on seller financing; Deibel has never used it. Hormozi and Deibel attack no-money-down; Jay sells training on it.
+Walker Deibel, Alex Hormozi, Neil Rice and Jonathan Jay all treat buying an existing, cash-flowing company as the play. Deibel pegs acquisition-entrepreneur success at 98% against roughly 10% for startups. SBA acquisition loans default under 1.7%, while 75% of VC-backed startups go to zero. Boomers retiring at 11,000 a day, with about $10T in business value changing hands, supply the deals. The mechanics are specific: target $1-5M revenue, pay 2.5-4.5x earnings, and finance up to 90% with SBA debt capped at $5M plus a personal guarantee. Run diligence legal first, then financial, then operational, and change processes in months 3-7. Deibel sends buyers to brokers to save two years; Jay sends beginners off-market. Rice leans on seller financing; Deibel has never used it. Hormozi and Deibel attack no-money-down; Jay sells training on it. [Making Billions with Ryan Miller — iYE-lc1tFUI @ 00:42:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Acquisition Entrepreneur Success Rate | 98% (vs. about 10% for startups and 25% for VC-backed companies) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jake & Gino ([xpFa8hcRy_k @ 00:04:53]) |
-| SBA Acquisition Financing Ceiling | Up to $5M for up to 90% of purchase price, personal guarantee required | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Making Billions with Ryan Miller ([iYE-lc1tFUI @ 00:41:01]) |
-| Searchers Who Never Close | 90% of people who start looking for a business never buy one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | DigitalTriggers ([u2bZWIf9b5k @ 00:58:38]) |
-| Small Business Valuation Multiple | 2.5-4.5x earnings (vs. 19-28x for public companies) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jake & Gino ([xpFa8hcRy_k @ 00:17:02]) |
+| Acquisition Entrepreneur Success Rate | 98% (vs. about 10% for startups and 25% for VC-backed companies) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jake & Gino — xpFa8hcRy_k @ 00:04:53] |
+| SBA Acquisition Financing Ceiling | Up to $5M for up to 90% of purchase price, personal guarantee required | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Making Billions with Ryan Miller — iYE-lc1tFUI @ 00:41:01] |
+| Searchers Who Never Close | 90% of people who start looking for a business never buy one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [DigitalTriggers — u2bZWIf9b5k @ 00:58:38] |
+| Small Business Valuation Multiple | 2.5-4.5x earnings (vs. 19-28x for public companies) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jake & Gino — xpFa8hcRy_k @ 00:17:02] |
 
 ## The Practitioner Consensus
 

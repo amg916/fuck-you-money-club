@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-NEMT operators agree on four things. Brokers set most payouts. The broker-to-provider spread is where broker profit lives. The operator's own margin comes from trip selectivity, paid deadhead, priced wait time and a deliberate private pay book. ThatNEMTGirl grossed $125,000 in 2024 on one multi-load wheelchair van with one broker by refusing $35 filler trips. Shantasia_RN puts $10,000 of monthly revenue at roughly 200 trips averaging $50, with a floor of $500 per vehicle per week. The street mechanics are a base or load fee plus $2 to $5 per mile, $15 to $30 per 30 minutes of wait, radius-based deadhead charges and a monthly cost-per-mile check. Practitioners split on uniform versus tiered pricing, on whether to hand out rate sheets freely, and on how hard to chase broker volume versus private pay.
+NEMT operators agree on four things. Brokers set most payouts. The broker-to-provider spread is where broker profit lives. The operator's own margin comes from trip selectivity, paid deadhead, priced wait time and a deliberate private pay book. ThatNEMTGirl grossed $125,000 in 2024 on one multi-load wheelchair van with one broker by refusing $35 filler trips. Shantasia_RN puts $10,000 of monthly revenue at roughly 200 trips averaging $50, with a floor of $500 per vehicle per week. The street mechanics are a base or load fee plus $2 to $5 per mile, $15 to $30 per 30 minutes of wait, radius-based deadhead charges and a monthly cost-per-mile check. Practitioners split on uniform versus tiered pricing, on whether to hand out rate sheets freely, and on how hard to chase broker volume versus private pay. [Nemt University — DoH4BLPOrvI @ 00:05:12]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Single-van, single-broker annual gross | $125,000 in 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ThatNEMTGirl ([govQRXzu6Rg @ 00:01:22]) |
-| Trips required for $10,000 monthly revenue | About 200 completed trips at a $50 average reimbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shantasia_RN ([3tRytphhdUU @ 00:01:00]) |
-| Minimum weekly revenue per vehicle | $500 per week per vehicle; $2,500 per week across five vehicles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shantasia_RN ([Dr_9wzpyoaE @ 00:00:15]) |
-| Weekday mileage charge range | $3 to $5 per mile on weekdays; $5 to $7 off hours and weekends; $5 to $10 on holidays | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RouteGenie ([qceSg9X8F0E @ 00:05:09]) |
+| Single-van, single-broker annual gross | $125,000 in 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ThatNEMTGirl — govQRXzu6Rg @ 00:01:22] |
+| Trips required for $10,000 monthly revenue | About 200 completed trips at a $50 average reimbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shantasia_[RN — 3tRytphhdUU @ 00:01:00] |
+| Minimum weekly revenue per vehicle | $500 per week per vehicle; $2,500 per week across five vehicles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shantasia_[RN — Dr_9wzpyoaE @ 00:00:15] |
+| Weekday mileage charge range | $3 to $5 per mile on weekdays; $5 to $7 off hours and weekends; $5 to $10 on holidays | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RouteGenie — qceSg9X8F0E @ 00:05:09] |
 
 ## Section 1: The Practitioner Consensus - Brokers Set the Floor, Operators Build the Margin
 
@@ -134,12 +134,12 @@ The last set of traps are operational leaks. RouteGenie cites a study where 46 p
 
 ## Action Checklist
 
-- [ ] Set a service radius around your base and charge deadhead miles beyond it; a 25-mile radius on a 40-mile pickup means billing 15 deadhead miles each way (RouteGenie, 9j6I5bSKP24 @ 00:02:19).
-- [ ] Build the rate structure from load fee, per-mile rate, no-show fee, minimum charge, flat rate fee, and weekend and holiday fees (RouteGenie, BuyVTPmpWAQ @ 00:02:30).
-- [ ] Charge the base fee per leg with no free miles so a caller can do quick mental math on the total (NEMT Growth Machine, wens2SHO0_A @ 00:04:46).
-- [ ] After every quote call, send the caller a text message and an email so the price is in writing when they finish shopping around (NEMT Growth Machine, wens2SHO0_A @ 00:06:17).
-- [ ] Publish a branded rate sheet that clearly states wait time and its cost, and carry it on facility marketing visits (MJ Business Academy, aA7hgZoPF_Q @ 00:06:05).
-- [ ] Match operating hours to when brokers request trips, such as 6:00 a.m. to 6:00 p.m. weekdays and 6:00 a.m. to 4:00 p.m. Saturdays (ThatNEMTGirl, govQRXzu6Rg @ 00:04:12).
+- [ ] Set a service radius around your base and charge deadhead miles beyond it; a 25-mile radius on a 40-mile pickup means billing 15 deadhead miles each way (RouteGenie, 9j6I5bSKP24 @ 00:02:19). [RouteGenie — 9j6I5bSKP24 @ 00:02:19]
+- [ ] Build the rate structure from load fee, per-mile rate, no-show fee, minimum charge, flat rate fee, and weekend and holiday fees (RouteGenie, BuyVTPmpWAQ @ 00:02:30). [RouteGenie — BuyVTPmpWAQ @ 00:01:52]
+- [ ] Charge the base fee per leg with no free miles so a caller can do quick mental math on the total (NEMT Growth Machine, wens2SHO0_A @ 00:04:46). [NEMT Growth Machine — wens2SHO0_A @ 00:05:27]
+- [ ] After every quote call, send the caller a text message and an email so the price is in writing when they finish shopping around (NEMT Growth Machine, wens2SHO0_A @ 00:06:17). [NEMT Growth Machine — wens2SHO0_A @ 00:05:27]
+- [ ] Publish a branded rate sheet that clearly states wait time and its cost, and carry it on facility marketing visits (MJ Business Academy, aA7hgZoPF_Q @ 00:06:05). [MJ Business Academy — aA7hgZoPF_Q @ 00:10:21]
+- [ ] Match operating hours to when brokers request trips, such as 6:00 a.m. to 6:00 p.m. weekdays and 6:00 a.m. to 4:00 p.m. Saturdays (ThatNEMTGirl, govQRXzu6Rg @ 00:04:12). [ThatNEMTGirl — govQRXzu6Rg @ 00:03:33]
 
 ## Statutory & Primary Authorities
 

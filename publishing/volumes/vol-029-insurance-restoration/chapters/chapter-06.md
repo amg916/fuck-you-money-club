@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Restoration operators agree that third-party administrators now sit between contractors and carriers. Jon Schoen says very few adjusters still work for insurers, and The DYOJO host puts the TPA share at upwards of 80% of claims. Programs such as Contractor Connection bundle 30 to 40 carriers, each requiring separate approval. They charge contractors a 5 to 10% fee and impose a preset, discounted price list with no markup. The street mechanics are dictated: a day-stamped report sets dehu and air-mover counts, a 3-day drying cap applies, Xactimate is mandatory and documentation is uploaded twice. David Smith says he never lost a documented dispute and that a program can hand over a $250,000 fire nobody chased. Brian Close counters that guaranteed work is not always profitable, and public adjusters attack preferred vendors as volume shops that shortchange policyholders.
+Restoration operators agree that third-party administrators now sit between contractors and carriers. Jon Schoen says very few adjusters still work for insurers, and The DYOJO host puts the TPA share at upwards of 80% of claims. Programs such as Contractor Connection bundle 30 to 40 carriers, each requiring separate approval. They charge contractors a 5 to 10% fee and impose a preset, discounted price list with no markup. The street mechanics are dictated: a day-stamped report sets dehu and air-mover counts, a 3-day drying cap applies, Xactimate is mandatory and documentation is uploaded twice. David Smith says he never lost a documented dispute and that a program can hand over a $250,000 fire nobody chased. Brian Close counters that guaranteed work is not always profitable, and public adjusters attack preferred vendors as volume shops that shortchange policyholders. [Chris Zimmerman — esg8I0BJFLM @ 00:02:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| TPA program fee charged to contractors | 5% to 10% of the work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Water Damage Restoration Coach - Jon Schoen ([-0hAYhkhJaw @ 00:02:35]) |
-| Markup lost when entering a program | 20% over the standard price list | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Water Damage Restoration Coach - Jon Schoen ([-0hAYhkhJaw @ 00:07:43]) |
-| Contractor Connection drying cap and claimed savings | 3-day drying cap; $20M claimed savings | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Water Damage Restoration Coach - Jon Schoen ([-0hAYhkhJaw @ 00:03:50]) |
-| Single unchased program assignment | $250,000 fire loss | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The DYOJO (The DYOJO) ([onSDIprTeAU @ 00:11:17]) |
+| TPA program fee charged to contractors | 5% to 10% of the work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:02:35] |
+| Markup lost when entering a program | 20% over the standard price list | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:07:43] |
+| Contractor Connection drying cap and claimed savings | 3-day drying cap; $20M claimed savings | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:03:50] |
+| Single unchased program assignment | $250,000 fire loss | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The DYOJO (The DYOJO) ([Practitioner — onSDIprTeAU @ 00:11:17]) |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Creditor-side attorneys, collectors, and skip tracers converge on one point: the debtor examination or citation to discover assets forces the debtor under oath, and a no-show escalates to contempt and a warrant that is not an arrest for the debt itself. Street mechanics are specific: Sacramento's AT-138/EJ-125 order costs $60, reaches 150 miles, and needs a good-reason affidavit if repeated within 120 days; Cook County runs SEC 1803 forms plus Attachments A and E with mandatory personal service. Skip tracers script nine asset categories with 2-, 3-, and 4-year lookbacks, while Mr. Grey subpoenas anyone holding $250 or more for the debtor. Disagreements are sharp: Mr. Grey openly intimidates, Santiago Cueto rejects threats, and HELPS Law Group calls exams wasted against debtors whose income is protected.
+Creditor-side attorneys, collectors, and skip tracers converge on one point: the debtor examination or citation to discover assets forces the debtor under oath, and a no-show escalates to contempt and a warrant that is not an arrest for the debt itself. Street mechanics are specific: Sacramento's AT-138/EJ-125 order costs $60, reaches 150 miles, and needs a good-reason affidavit if repeated within 120 days; Cook County runs SEC 1803 forms plus Attachments A and E with mandatory personal service. Skip tracers script nine asset categories with 2-, 3-, and 4-year lookbacks, while Mr. Grey subpoenas anyone holding $250 or more for the debtor. Disagreements are sharp: Mr. Grey openly intimidates, Santiago Cueto rejects threats, and HELPS Law Group calls exams wasted against debtors whose income is protected. [HELPS Law Group — m3ELQTLjg20 @ 00:03:55]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Sacramento Examination Order Filing Cost | $60, with a writ of execution issued at the same time for free | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sacramento County Public Law Library ([HrhPbWDRBVU @ 00:06:37]) |
-| Examination Reach Radius | 150 miles from the courthouse | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sacramento County Public Law Library ([HrhPbWDRBVU @ 00:07:31]) |
-| Third-Party Subpoena Threshold | $250 or more of assets held on the debtor's behalf | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mr. Grey Judgment Enforcement ([09e6Gzw3S0U @ 00:01:21]) |
-| Exam Script Lookback Windows | 2 years for accounts, 4 years for real estate transfers, 90 days for pre-bankruptcy payments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | People Locator Skip Tracing ([6mK0uU9RBO8 @ 00:01:36]) |
+| Sacramento Examination Order Filing Cost | $60, with a writ of execution issued at the same time for free | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sacramento County Public Law Library — HrhPbWDRBVU @ 00:06:37] |
+| Examination Reach Radius | 150 miles from the courthouse | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sacramento County Public Law Library — HrhPbWDRBVU @ 00:07:31] |
+| Third-Party Subpoena Threshold | $250 or more of assets held on the debtor's behalf | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mr. Grey Judgment Enforcement — 09e6Gzw3S0U @ 00:01:21] |
+| Exam Script Lookback Windows | 2 years for accounts, 4 years for real estate transfers, 90 days for pre-bankruptcy payments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [People Locator Skip Tracing — 6mK0uU9RBO8 @ 00:01:36] |
 
 ## The Practitioner Consensus: Under Oath, Personally Served, Backed by Contempt
 

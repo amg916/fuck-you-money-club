@@ -61,7 +61,7 @@
   "title": "SAAS DISCOUNT BROKERAGE & GPO ARBITRAGE",
   "subtitle": "From Partner Center to Pooled Buying - Indirect CSP Incentive Stacking, Distributor Margin Wraps, VIPMP Migrations, Brokered UCaaS, GPO Admin Fees, Contingency Telecom Audits, SaaS Rightsizing and Renewal Defense",
   "chapter_count": 12,
-  "total_word_count": 71925,
+  "total_word_count": 72004,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T23:07:52Z"
+  "updated_at": "2026-11-25T14:41:05Z",
+  "provenance_verification": {
+    "volume_id": "vol-037-saas-discount-and-gpo-arbitrage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "6d5a27bc44d9ff1175d5f847ca20e238ee82c0a8fb4477899e30b9c91d5c9387",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Operators entering the Microsoft channel converge on one route: register a Partner Center account under a domain email a",
+        "references": [
+          {
+            "channel": "m365 Show | M365, Azure Cloud, Power Platform & AI",
+            "video_id": "rD2YxxfsOa4",
+            "cited_sec": 203,
+            "ceil_bound": 858,
+            "lexical_overlap": 40
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Direct Bill Revenue Threshold $1,000,000 per year (up from roughly $300,000) Microsoft raised the direct bill bar effect",
+        "references": [
+          {
+            "channel": "Pax8 APAC",
+            "video_id": "Xywyds1IfvM",
+            "cited_sec": 271,
+            "ceil_bound": 1001,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "CSP License Margin 8-15% on the license Margin earned on resold Microsoft licenses before any service bundling, which is",
+        "references": [
+          {
+            "channel": "M365, Azure Cloud, Power Platform & AI",
+            "video_id": "LGgw20GtaDQ",
+            "cited_sec": 227,
+            "ceil_bound": 855,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Stacked M365 Incentive Ceiling Up to 25.75% stacked Core 3.75% plus Tier 1 5%, Tier 2 7%, PSTN 20% and customer-add 15% ",
+        "references": [
+          {
+            "channel": "Inside Microsoft AI Cloud Partner Program",
+            "video_id": "jz1cE7UYBO4",
+            "cited_sec": 948,
+            "ceil_bound": 2535,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "NCE Monthly-Term Premium 20% ($100 seat becomes $120) Premium for monthly NCE terms versus annual; annual paid monthly a",
+        "references": [
+          {
+            "channel": "M365, Azure Cloud, Power Platform & AI",
+            "video_id": "LGgw20GtaDQ",
+            "cited_sec": 285,
+            "ceil_bound": 855,
+            "lexical_overlap": 14
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land flippers who survive approvals treat the recorded file and the county rulebook as the real product. Restriction specialists agree that deed restrictions and CC&Rs run with the land, that 'no HOA' still leaves recorded covenants able to bar livestock, RVs, or garages, and that only the original grantor or their heirs can lift a deed restriction. Subdivision operators agree every parcel needs real road frontage and a recorded plat before lots sell. The street numbers are hard: perc tests near $1,300, septic $5,000 to $30,000, utilities $9,000 to $34,500 or $40,000 to $80,000 with site work, Nashville plats at $1,375, and county roads demanding 20 feet of surface and 40 to 50 feet of right-of-way. Disagreement centers on scale: Cody Bjugan says partition paydays are not comparable to his 250-lot projects yet still backs them for beginners.
+Land flippers who survive approvals treat the recorded file and the county rulebook as the real product. Restriction specialists agree that deed restrictions and CC&Rs run with the land, that 'no HOA' still leaves recorded covenants able to bar livestock, RVs, or garages, and that only the original grantor or their heirs can lift a deed restriction. Subdivision operators agree every parcel needs real road frontage and a recorded plat before lots sell. The street numbers are hard: perc tests near $1,300, septic $5,000 to $30,000, utilities $9,000 to $34,500 or $40,000 to $80,000 with site work, Nashville plats at $1,375, and county roads demanding 20 feet of surface and 40 to 50 feet of right-of-way. Disagreement centers on scale: Cody Bjugan says partition paydays are not comparable to his 250-lot projects yet still backs them for beginners. [Liberty Acres — qSoWEXftiCQ @ 00:01:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average Perc Test Cost | About $1,300 (typical $750-$1,900; full range $250 to over $3,500) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Barndo And Tiny Homes Vision ([VIdzLB23cAw @ 00:02:13]) |
-| County Approved Road Upgrade Spec | About 20 ft surface, 6-8 in base rock, 40-50 ft right-of-way, max 15% grade (more likely 12%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tim Howell ([rtRAjfGZ_nY @ 00:01:20]) |
-| Nashville Final Plat Fee | $1,375 final plat; $3,000 major concept plan | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Liberty Acres ([qSoWEXftiCQ @ 00:01:00]) |
-| Backyard Split Access Width | About 4 m clear width, not 3 m | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Peter Kelly Property ([KmCwZ5I6BYU @ 00:03:49]) |
+| Average Perc Test Cost | About $1,300 (typical $750-$1,900; full range $250 to over $3,500) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Barndo And Tiny Homes Vision — VIdzLB23cAw @ 00:02:13] |
+| County Approved Road Upgrade Spec | About 20 ft surface, 6-8 in base rock, 40-50 ft right-of-way, max 15% grade (more likely 12%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tim Howell — rtRAjfGZ_nY @ 00:01:20] |
+| Nashville Final Plat Fee | $1,375 final plat; $3,000 major concept plan | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Liberty Acres — qSoWEXftiCQ @ 00:01:00] |
+| Backyard Split Access Width | About 4 m clear width, not 3 m | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Peter Kelly Property — KmCwZ5I6BYU @ 00:03:49] |
 
 ## The Practitioner Consensus
 

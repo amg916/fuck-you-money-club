@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Yacht and aircraft brokers agree the trade runs on trust, referrals, and relationships, not credentials: aircraft sales carry no FAA license and no training path, while only Florida and California license yacht brokers. Entry means living in a yacht hub, taking any yachting job, and farming captains and managers for leads. On yachts, the street schedule pays 10% on the first $10M, 5% on the next $10M, and 2.5% per $10M after, split 60/40 toward the buyer's broker; a junior on a 20% house split nets $80K off a $1M commission. Aircraft commissions slide from about 10% on $50K planes to 0.5-1% on a $40M G550. Practitioners clash on whether 10% is fixed or negotiable, on going solo versus joining a big house, and on chasing mega-deals versus building volume pipelines.
+Yacht and aircraft brokers agree the trade runs on trust, referrals, and relationships, not credentials: aircraft sales carry no FAA license and no training path, while only Florida and California license yacht brokers. Entry means living in a yacht hub, taking any yachting job, and farming captains and managers for leads. On yachts, the street schedule pays 10% on the first $10M, 5% on the next $10M, and 2.5% per $10M after, split 60/40 toward the buyer's broker; a junior on a 20% house split nets $80K off a $1M commission. Aircraft commissions slide from about 10% on $50K planes to 0.5-1% on a $40M G550. Practitioners clash on whether 10% is fixed or negotiable, on going solo versus joining a big house, and on chasing mega-deals versus building volume pipelines. [The Art of Yacht Sales — elBm9ZOqdsA @ 00:02:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tiered yacht brokerage commission schedule | 10% on first $10M, 5% on next $10M, 2.5% per $10M after | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Yachts For Sale ([FpmvbD9-7yc @ 00:05:18]) |
-| Co-broker commission split | 60% buyer's broker / 40% seller's broker | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Yacht Broker Masterclass ([_Shd1I2mefI @ 00:06:24]) |
-| Share of aircraft deals with a broker on both sides | Over 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Own The Jet ([i36Xg_tsVAY @ 00:23:44]) |
-| Sales volume needed for EUR 1M in commission | EUR 20M in sales at 5% kept commission | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Art of Yacht Sales ([elBm9ZOqdsA @ 00:06:09]) |
+| Tiered yacht brokerage commission schedule | 10% on first $10M, 5% on next $10M, 2.5% per $10M after | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Yachts For Sale — FpmvbD9-7yc @ 00:05:18] |
+| Co-broker commission split | 60% buyer's broker / 40% seller's broker | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Yacht Broker Masterclass — _Shd1I2mefI @ 00:06:24] |
+| Share of aircraft deals with a broker on both sides | Over 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Own The Jet — i36Xg_tsVAY @ 00:23:44] |
+| Sales volume needed for EUR 1M in commission | EUR 20M in sales at 5% kept commission | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Art of Yacht Sales — elBm9ZOqdsA @ 00:06:09] |
 
 ## The Practitioner Consensus
 

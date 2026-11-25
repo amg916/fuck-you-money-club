@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across utility, fire-code, EPC and simulation work converge on one read: AI training loads that jump 30-60% in milliseconds and mass-trip on voltage dips make a grid-forming BESS the price of interconnection, not an add-on. ABB sizes genset-delay systems at 1-2 h and targets breaker-limited islanding under half a second behind a 20 ms battery pickup. Lyten reports its mobile system flattening up to 99.5% of load-step volatility in controlled tests. Keentel insists compliance lives in TDD at the PCC, with validated models before the purchase order and EMT studies on weak grids. On safety, UL's 9540A 6th edition forces fully populated installation-level burns, while Orange County fire officials refuse approval to unlisted systems. The splits: software smoothing versus hardware, supplementing versus replacing diesel, and 'let it burn' fire marshals versus active suppression.
+Practitioners across utility, fire-code, EPC and simulation work converge on one read: AI training loads that jump 30-60% in milliseconds and mass-trip on voltage dips make a grid-forming BESS the price of interconnection, not an add-on. ABB sizes genset-delay systems at 1-2 h and targets breaker-limited islanding under half a second behind a 20 ms battery pickup. Lyten reports its mobile system flattening up to 99.5% of load-step volatility in controlled tests. Keentel insists compliance lives in TDD at the PCC, with validated models before the purchase order and EMT studies on weak grids. On safety, UL's 9540A 6th edition forces fully populated installation-level burns, while Orange County fire officials refuse approval to unlisted systems. The splits: software smoothing versus hardware, supplementing versus replacing diesel, and 'let it burn' fire marshals versus active suppression. [Keentel Engineering — BTkszCEW7nY @ 00:02:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| BESS Islanding Pickup Time | 20 ms at full load; system target under 0.5 s including upstream breaker opening | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Digital Infrastructure Network ([U2apRbTTZuE @ 00:08:45]) |
-| Load-Step Volatility Flattened | Up to 99.5% of load-step volatility; grid-side variation cut up to 94.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Volta Foundation ([7h6DABJ_xgs @ 00:18:08]) |
-| Large-Scale Fire Test Trigger | Baseline 50 kWh at 3 ft; 100 kWh at 2 ft triggers the NFPA 855 Chapter 9 test | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UL Solutions ([TtbHyJ6xzNg @ 00:15:29]) |
-| Exhaust Reingestion Runaway Loop | 45C intake to 55C exhaust; at 50% reingestion, 50C intake and 60C exhaust | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rand Simulation ([LBt7MoTnFFQ @ 00:21:35]) |
+| BESS Islanding Pickup Time | 20 ms at full load; system target under 0.5 s including upstream breaker opening | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Digital Infrastructure Network — U2apRbTTZuE @ 00:08:45] |
+| Load-Step Volatility Flattened | Up to 99.5% of load-step volatility; grid-side variation cut up to 94.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Volta Foundation — 7h6DABJ_xgs @ 00:18:08] |
+| Large-Scale Fire Test Trigger | Baseline 50 kWh at 3 ft; 100 kWh at 2 ft triggers the NFPA 855 Chapter 9 test | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UL Solutions — TtbHyJ6xzNg @ 00:15:29] |
+| Exhaust Reingestion Runaway Loop | 45C intake to 55C exhaust; at 50% reingestion, 50C intake and 60C exhaust | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rand Simulation — LBt7MoTnFFQ @ 00:21:35] |
 
 ## Section 1: The Practitioner Consensus
 

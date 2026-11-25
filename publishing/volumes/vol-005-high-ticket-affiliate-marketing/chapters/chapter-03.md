@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Build around the next buyer action, not a collection of pages. Smart Capital, Kenneth Fong, and Joshua Gill put capture, personal credibility, and product education between traffic and an affiliate offer. Ryan Mathews, Roland Bernath, and Jamie McAdam use video, qualification, booking, and confirmation to move prospects into calls. Alex Cattoni reports 79% opt-ins; Mathews reports 10–20% more applications after adding a scroll-to-survey button. Ecommerce Paradise builds quote requests with Claude and GemPages, while Jay Neyer turns paid showroom experiences into leads. The disagreements matter: Jon McNeil moves branding into email to preserve immediate offer exposure; Atomic Funnels deliberately varies friction; Sell Your Service pushes immediate offers. McAdam's low-ticket experience adds another constraint: profitable entry purchases can still take months to become high-ticket demand.
+Build around the next buyer action, not a collection of pages. Smart Capital, Kenneth Fong, and Joshua Gill put capture, personal credibility, and product education between traffic and an affiliate offer. Ryan Mathews, Roland Bernath, and Jamie McAdam use video, qualification, booking, and confirmation to move prospects into calls. Alex Cattoni reports 79% opt-ins; Mathews reports 10–20% more applications after adding a scroll-to-survey button. Ecommerce Paradise builds quote requests with Claude and GemPages, while Jay Neyer turns paid showroom experiences into leads. The disagreements matter: Jon McNeil moves branding into email to preserve immediate offer exposure; Atomic Funnels deliberately varies friction; Sell Your Service pushes immediate offers. McAdam's low-ticket experience adds another constraint: profitable entry purchases can still take months to become high-ticket demand. [Kenneth Fong — AOmfHMEGAsc @ 00:02:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Subject-line report opt-in conversion | 79%; 4,483 unique visitors and 3,528 signups | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex Cattoni ([vC_LEc8pGp8 @ 00:07:48]) |
-| Scroll-to-survey application lift | 10–20% more applications | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ryan Mathews ([mhUqtWNsZ8A @ 00:06:10]) |
-| Paid-experience entry revenue | Over $211,000 over 365 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jay Neyer ([sDHZObLqdzI @ 00:05:31]) |
-| Low-ticket test spend and sales | About $37 daily ad spend; $150–$200 daily sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jamie McAdam ([Ck6CfmXv244 @ 00:07:31]) |
+| Subject-line report opt-in conversion | 79%; 4,483 unique visitors and 3,528 signups | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Cattoni — vC_LEc8pGp8 @ 00:07:48] |
+| Scroll-to-survey application lift | 10–20% more applications | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ryan Mathews — mhUqtWNsZ8A @ 00:06:10] |
+| Paid-experience entry revenue | Over $211,000 over 365 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jay Neyer — sDHZObLqdzI @ 00:05:31] |
+| Low-ticket test spend and sales | About $37 daily ad spend; $150–$200 daily sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jamie McAdam — Ck6CfmXv244 @ 00:07:31] |
 
 ## The Practitioner Consensus
 

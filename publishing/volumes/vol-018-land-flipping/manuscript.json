@@ -63,7 +63,8 @@
           "detection_metric": "Survey and title exceptions per shortlisted parcel",
           "fallback": "Exercise diligence contingencies and offer survey-backed voluntary access services instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[Barndo And Tiny Homes Vision — VIdzLB23cAw @ 00:04:05]"
     },
     {
       "id": "forced_pooling_mineral_lease_curve_jumping",
@@ -94,7 +95,8 @@
           "detection_metric": "Unverified order changes and days remaining to election",
           "fallback": "Stop acquisitions pending counsel review and choose only timely, fully understood permitted elections"
         }
-      ]
+      ],
+      "practitioner_reference": "[HOA LAND WARS — CnlqGcAGqOo @ 00:18:31]"
     },
     {
       "id": "fractional_heir_share_partition_forcing",
@@ -125,7 +127,8 @@
           "detection_metric": "Unresolved heirs and statutory buyout conditions per property",
           "fallback": "Renegotiate voluntary exits or retain the interest without threatening unavailable remedies"
         }
-      ]
+      ],
+      "practitioner_reference": "[HOA Insanity — KuFkYy1kf7s @ 00:07:15]"
     },
     {
       "id": "cell_tower_billboard_easement_strip_out",
@@ -156,7 +159,8 @@
           "detection_metric": "Unresolved consent conditions and residual appraisal discount",
           "fallback": "Retain the lease or negotiate a narrower term-limited assignment with all required approvals"
         }
-      ]
+      ],
+      "practitioner_reference": "[Simple Explain — e7VCFv7koQE @ 00:02:22]"
     },
     {
       "id": "ferc_grid_interconnection_queue_land_speculation",
@@ -187,7 +191,8 @@
           "detection_metric": "Study cost revisions and unresolved interconnection milestones",
           "fallback": "Let contingent options lapse or reposition land for independently viable uses without claiming secured power"
         }
-      ]
+      ],
+      "practitioner_reference": "[Sumner Healey — GsUpcKZrJAQ @ 00:03:52]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -218,7 +223,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Clay Hepler — c8ekY72VGy0 @ 00:09:17]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -284,7 +290,7 @@
       "subtitle": "Buying below value and reselling near market, the land flipping life cycle and 7-step process, first-year profit breakdowns, full A-to-Z blueprints, why land is not passive, practitioner lessons from Seth Williams and Alex Reese, replacing a W-2, land acquisition fundamentals, and where the industry is heading",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Land flippers agree on the core trade: buy vacant parcels from apathetic, free-and-clear owners, often inherited or absentee, at a deep discount and resell to builders, investors, or retail buyers. REtipster's Seth Williams teaches buying at 5% to 30% of value, while Clayton Hepler offers 50% to 55% and Ron Apke now buys near 80% and manufactures margin by subdividing. The street mechanics are numeric: counties with at least 200 land sales a year, days on market under 90 to 120, parcels scrubbed of the 40% to 50% with wetlands, flood, slope, or bad access, and offers built from median price per acre minus agent, closing, and lender costs. Texting beats mail for Landon Bleau, roughly 9x versus 3x return on ad spend. Disagreements remain over mail versus texting and over assigning contracts versus taking title.",
+      "executive_summary": "Land flippers agree on the core trade: buy vacant parcels from apathetic, free-and-clear owners, often inherited or absentee, at a deep discount and resell to builders, investors, or retail buyers. REtipster's Seth Williams teaches buying at 5% to 30% of value, while Clayton Hepler offers 50% to 55% and Ron Apke now buys near 80% and manufactures margin by subdividing. The street mechanics are numeric: counties with at least 200 land sales a year, days on market under 90 to 120, parcels scrubbed of the 40% to 50% with wetlands, flood, slope, or bad access, and offers built from median price per acre minus agent, closing, and lender costs. Texting beats mail for Landon Bleau, roughly 9x versus 3x return on ad spend. Disagreements remain over mail versus texting and over assigning contracts versus taking title. [Hidden Money — hWcjM0400as @ 00:05:43]",
       "key_metrics": [
         {
           "label": "First-Year Land Flipping Profit",
@@ -292,7 +298,7 @@
           "value": "About $700K profit in year one",
           "confidence": "attributed_practitioner_claim",
           "context": "Ron Apke and their brother started the land company in 2020, cleared about $700K in year one, then scaled to 50, 75, or 100 deals per year.",
-          "source": "Real Estate Pros Show ([Z_ZynszdCFo @ 00:02:02])"
+          "source": "[Real Estate Pros Show — Z_ZynszdCFo @ 00:02:02]"
         },
         {
           "label": "Texting vs Mail Return on Ad Spend",
@@ -300,7 +306,7 @@
           "value": "About 9x for texting, about 3x for mail",
           "confidence": "attributed_practitioner_claim",
           "context": "Landon Bleau runs about 50K texts a week plus 10K to 20K handwritten mailers a month; texting produces 60% to 70% of deals.",
-          "source": "REtipster ([Uaqe67xWZN0 @ 00:38:55])"
+          "source": "[REtipster — Uaqe67xWZN0 @ 00:38:55]"
         },
         {
           "label": "Marketing Volume Per Deal",
@@ -308,7 +314,7 @@
           "value": "6,000 to 8,000 mailers or 30,000 to 40,000 texts per deal, about $25K average profit",
           "confidence": "attributed_practitioner_claim",
           "context": "Clayton Hepler's benchmarks per closed deal, with cold calls at about 6 weeks per deal and a 5 to 10x return on ad spend.",
-          "source": "DealMachine Podcast ([HE45qWS8txg @ 00:09:38])"
+          "source": "[DealMachine Podcast — HE45qWS8txg @ 00:09:38]"
         },
         {
           "label": "Minimum County Land Sales",
@@ -316,7 +322,7 @@
           "value": "At least 200 land sales per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Thomas only pulls lists in counties with at least 200 land sales a year and fewer active listings than sold listings.",
-          "source": "Thomas | Land Flipping ([ZfyoS572Kbk @ 00:52:56])"
+          "source": "Thomas | [Land Flipping — ZfyoS572Kbk @ 00:52:56]"
         }
       ],
       "sections": [
@@ -937,7 +943,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "ac2e32eaa700c21b"
+      "revision": "493a5eb25e100e3a"
     },
     {
       "id": "Q2",
@@ -951,7 +957,7 @@
       "subtitle": "Blind offers vs. neutral letters, direct mail ROI and deal numbers, pricing offers inside mailers, response rates and angry replies, a 1,000-letter test, direct mail vs. other channels, and RocketPrint & Mail investor case studies",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Land flippers running mail at scale converge on one engine: priced offers sent to scrubbed county lists, mailed consistently at roughly 58 to 69 cents a piece. Apke Brothers model one deal per 2,500 mailers and $1,500 of marketing per deal against roughly $18,500 net, while Sumner Healey reports members earning $30K to $50K per deal at 8x to 23x return on ad spend. The street mechanics center on filter stacking for landlocked, flood, wetland, and HOA parcels, hand-comped acreage anchors, acreage-band pricing, and hard mailing deadlines. The live disagreements are offer depth, from 20-30% of value up to 40-70%, blind versus neutral versus range letters, and whether automated pricing tools like Prycd gut yields. Consistency through slow early drops is the recurring survival rule.",
+      "executive_summary": "Land flippers running mail at scale converge on one engine: priced offers sent to scrubbed county lists, mailed consistently at roughly 58 to 69 cents a piece. Apke Brothers model one deal per 2,500 mailers and $1,500 of marketing per deal against roughly $18,500 net, while Sumner Healey reports members earning $30K to $50K per deal at 8x to 23x return on ad spend. The street mechanics center on filter stacking for landlocked, flood, wetland, and HOA parcels, hand-comped acreage anchors, acreage-band pricing, and hard mailing deadlines. The live disagreements are offer depth, from 20-30% of value up to 40-70%, blind versus neutral versus range letters, and whether automated pricing tools like Prycd gut yields. Consistency through slow early drops is the recurring survival rule. [Apke Brothers — JRIbKp3FaEs @ 00:04:01]",
       "key_metrics": [
         {
           "label": "Mailers and Marketing Spend Per Deal",
@@ -959,7 +965,7 @@
           "value": "1 deal per 2,500 mailers; about $1,500 marketing per deal; about $18,500 net per deal",
           "confidence": "attributed_practitioner_claim",
           "context": "Apke Brothers unit-economics breakdown using mail at about 60 cents a piece and 2022 average gross profit just over $20,000.",
-          "source": "Apke Brothers ([U4C3AVYK9M4 @ 00:01:03])"
+          "source": "[Apke Brothers — U4C3AVYK9M4 @ 00:01:03]"
         },
         {
           "label": "Return on Ad Spend for Blind-Offer Mailers",
@@ -967,7 +973,7 @@
           "value": "About 23x (14,000 letters, over $200K netted); new members 8-10x, seasoned members 10-20x",
           "confidence": "attributed_practitioner_claim",
           "context": "Sumner Healey reporting results from member Anthony and typical ROAS bands across new and seasoned members.",
-          "source": "Sumner Healey ([R4icAmTE4WI @ 00:04:49])"
+          "source": "[Sumner Healey — R4icAmTE4WI @ 00:04:49]"
         },
         {
           "label": "All-In Cost Per Mail Piece",
@@ -975,7 +981,7 @@
           "value": "$0.69 all-in, no minimum, same price for 1 or 10,000 pieces",
           "confidence": "attributed_practitioner_claim",
           "context": "Apke Brothers quoting pay-as-you-go pricing on the mailing platform they demo, with data free when mailing.",
-          "source": "Apke Brothers ([cFfiZJm0txo @ 00:30:07])"
+          "source": "[Apke Brothers — cFfiZJm0txo @ 00:30:07]"
         },
         {
           "label": "Weekly Volume to Deal Output",
@@ -983,7 +989,7 @@
           "value": "2,000 letters/week for about $1,200; 10-20 responses; about 5 deals at $20,000 profit each",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Mesela of Enchanted Farms LLC describing a steady weekly mailing cadence after starting land in June 2022.",
-          "source": "RocketPrint and Mail ([xY-aEaO4M98 @ 00:01:06])"
+          "source": "[RocketPrint and Mail — xY-aEaO4M98 @ 00:01:06]"
         }
       ],
       "sections": [
@@ -1602,7 +1608,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "79a25526d1b2f4a1"
+      "revision": "977533b3abf9a13a"
     },
     {
       "id": "Q3",
@@ -1616,7 +1622,7 @@
       "subtitle": "Live cold calling sessions on vacant land, tax-delinquent, and code-violation lists, texting systems that produce contracts, DNC and TCPA legal rules and lawsuit risk, getting landowners to say yes, the 4-channel marketing and 4-part acquisition systems, and why old direct-response tactics are failing",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Land operators agree that outbound volume plus fast offers drives contracts: Michael Bull says calling, texting and mail all profit and reach different sellers on one list, while Dylan Applegate's students hit 6 contracts in 7 days by pushing 20 offers a day. The street math varies widely. The Apke Brothers clock one deal per 5,000 texts for a skilled texter versus one per 20,000 for beginners; Bull says 10,000 to 40,000 texts per contract; Clay Hepler logs 30,000 to 250,000. Ajay Sharma prices callers at $4 to $8 an hour, and Maximilian Dier says stacked government lists convert roughly 10x better. The split is sharp: Land Academy and Bull favor mail, Applegate and the Apke Brothers start with SMS, and TCPA demand letters, honey-pot sellers and million-dollar settlements haunt every texting playbook.",
+      "executive_summary": "Land operators agree that outbound volume plus fast offers drives contracts: Michael Bull says calling, texting and mail all profit and reach different sellers on one list, while Dylan Applegate's students hit 6 contracts in 7 days by pushing 20 offers a day. The street math varies widely. The Apke Brothers clock one deal per 5,000 texts for a skilled texter versus one per 20,000 for beginners; Bull says 10,000 to 40,000 texts per contract; Clay Hepler logs 30,000 to 250,000. Ajay Sharma prices callers at $4 to $8 an hour, and Maximilian Dier says stacked government lists convert roughly 10x better. The split is sharp: Land Academy and Bull favor mail, Applegate and the Apke Brothers start with SMS, and TCPA demand letters, honey-pot sellers and million-dollar settlements haunt every texting playbook. [Dylan Applegate — Hyk7GilIJ8g @ 00:13:37]",
       "key_metrics": [
         {
           "label": "Texts Required Per Contract",
@@ -1624,7 +1630,7 @@
           "value": "About 10,000 texts per contract if skilled; 30,000 to 40,000 if not",
           "confidence": "attributed_practitioner_claim",
           "context": "Bull's benchmark after running a dedicated texting team; at 100,000 texts a month that is only three contracts",
-          "source": "Michael Bull ([PMSn1EaZ42Y @ 00:06:01])"
+          "source": "[Michael Bull — PMSn1EaZ42Y @ 00:06:01]"
         },
         {
           "label": "Hand-Dial Deal Benchmark",
@@ -1632,7 +1638,7 @@
           "value": "About 1,000 hand dials for at least one deal",
           "confidence": "attributed_practitioner_claim",
           "context": "At 40 calls a day that is roughly 25 days, or about one deal a month for a solo caller",
-          "source": "Apke Brothers ([lWYFLEd7PA0 @ 00:03:42])"
+          "source": "[Apke Brothers — lWYFLEd7PA0 @ 00:03:42]"
         },
         {
           "label": "SMS Cost Per Contract",
@@ -1640,7 +1646,7 @@
           "value": "$1,300 to $1,500 per contract",
           "confidence": "attributed_practitioner_claim",
           "context": "Applegate's current cost per contract running the SMS system with A/B-tested openers and automated follow-ups",
-          "source": "Dylan Applegate ([Hyk7GilIJ8g @ 00:13:37])"
+          "source": "[Dylan Applegate — Hyk7GilIJ8g @ 00:13:37]"
         },
         {
           "label": "Government List Records Per Deal",
@@ -1648,7 +1654,7 @@
           "value": "About 1,000 records per deal versus 12,000 on regular data",
           "confidence": "attributed_practitioner_claim",
           "context": "Dier's comparison of stacked government lists such as code violations against standard purchased data, roughly 10x more effective",
-          "source": "Maximilian Dier ([xPy40xTlt64 @ 00:22:01])"
+          "source": "[Maximilian Dier — xPy40xTlt64 @ 00:22:01]"
         }
       ],
       "sections": [
@@ -2267,7 +2273,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "477ca86f037e1173"
+      "revision": "090b06588d2f60e9"
     },
     {
       "id": "Q4",
@@ -2281,7 +2287,7 @@
       "subtitle": "DataTree, TitlePro, and RealQuest Pro compared, parcel tagging, PRYCD process flow, list upload, and out-of-county owner maps, PropStream for land, county GIS and parcel viewers, public-record data basics, SiteFact reports, and pulling tax-delinquent and off-market lists",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Land and wholesale operators converge on one rule: build the list by stacking cheap public-record filters until only unlisted, long-held, absentee owners remain, then price and verify every parcel before a dollar goes to mail. DataTree, PropStream, RealQuest, TitlePro, PRYCD and free county GIS all draw on the same county tax-roll backbone keyed to the APN. The street mechanics are numeric. Setting improvement value to zero isolates raw land. DataTree records run 10 cents each, and PRYCD priced 300 records for $24. PropStream cut 82,328 Lehigh Acres lots to 1,250, and vacant-land mail pulls 2-5% response at $0.79 a piece. Operators split on equity filters (none to 99%), hold periods (2 to 10-plus years), RealQuest versus DataTree, texting versus mail, and whether niche lists are too small to work.",
+      "executive_summary": "Land and wholesale operators converge on one rule: build the list by stacking cheap public-record filters until only unlisted, long-held, absentee owners remain, then price and verify every parcel before a dollar goes to mail. DataTree, PropStream, RealQuest, TitlePro, PRYCD and free county GIS all draw on the same county tax-roll backbone keyed to the APN. The street mechanics are numeric. Setting improvement value to zero isolates raw land. DataTree records run 10 cents each, and PRYCD priced 300 records for $24. PropStream cut 82,328 Lehigh Acres lots to 1,250, and vacant-land mail pulls 2-5% response at $0.79 a piece. Operators split on equity filters (none to 99%), hold periods (2 to 10-plus years), RealQuest versus DataTree, texting versus mail, and whether niche lists are too small to work. [Maximilian Dier — KmEcpx-t8YM @ 00:01:55]",
       "key_metrics": [
         {
           "label": "Vacant Land Direct Mail Response Rate",
@@ -2289,7 +2295,7 @@
           "value": "2-5% for vacant land versus 0.5-1% for residential, commercial and multifamily",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt reports these response rates from hundreds of deals sourced through direct mail alone, so 2,000 letters at 1% equals 20 owners.",
-          "source": "MS Partners LLC ([hemWETr8VGg @ 00:00:34])"
+          "source": "[MS Partners LLC — hemWETr8VGg @ 00:00:34]"
         },
         {
           "label": "DataTree Per-Record Export Cost",
@@ -2297,7 +2303,7 @@
           "value": "$0.10 per record with membership",
           "confidence": "attributed_practitioner_claim",
           "context": "Ron pays this rate for Boulder County raw-land exports, and removing duplicate owners lowers the charge.",
-          "source": "Apke Brothers ([tZnXE47jWp4 @ 00:06:34])"
+          "source": "[Apke Brothers — tZnXE47jWp4 @ 00:06:34]"
         },
         {
           "label": "PRYCD Priced-List Cost",
@@ -2305,7 +2311,7 @@
           "value": "300 records for $24",
           "confidence": "attributed_practitioner_claim",
           "context": "Max Edson's analysis-page purchase includes the offer price at a 25% default slider, with counter-offer increments from 5-95%.",
-          "source": "PRYCD ([7jGQIvwqBwc @ 00:20:36])"
+          "source": "[PRYCD — 7jGQIvwqBwc @ 00:20:36]"
         },
         {
           "label": "Cold Call Lead-to-Deal KPI",
@@ -2313,7 +2319,7 @@
           "value": "1,000 calls = about 1 lead; 30 leads = about 1 deal",
           "confidence": "attributed_practitioner_claim",
           "context": "Dier uses this ratio to justify pulling 10,000 records and calling each three times on a 14-line dialer.",
-          "source": "Maximilian Dier ([KmEcpx-t8YM @ 00:01:55])"
+          "source": "[Maximilian Dier — KmEcpx-t8YM @ 00:01:55]"
         }
       ],
       "sections": [
@@ -2934,7 +2940,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "d63053cf7e98fc3d"
+      "revision": "d4c4916ffe9b3f66"
     },
     {
       "id": "Q5",
@@ -2948,7 +2954,7 @@
       "subtitle": "Zillow, Redfin, and LandWatch comps, acreage price-per-acre adjustments, scraping LandWatch listings, pricing in non-disclosure states, why Zillow misleads on land values, avoiding overpaying, picking counties with Zillow data, and comping a subdivide",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Land operators converge on one rule: value vacant land off sold, land-only comps in a tight size band and a six-to-twelve-month window, then adjust for wetlands, septic, and frontage. Seth of REtipster turns Redfin or LandWatch exports into a price-per-acre average, and Price Boss and PRYCD automate the pull. Offer math is blunt: Cool Wholesaling pegs Fairmont retail at $5,000 to $6,000 an acre and caps an 8-acre buy at $35,000; Brent Bowers aims under 50 cents on the dollar. Acrewell's Alex Reese says asking prices run two to four times market value. In non-disclosure states, Sumner Advanced haircuts last list price by days on market, while the Apke Brothers leaned on a realtor's opinion to justify a seven-parcel subdivide. They split on tooling: Bowers calls PRYCD his easy button, while Seth says Zillow often omits acreage.",
+      "executive_summary": "Land operators converge on one rule: value vacant land off sold, land-only comps in a tight size band and a six-to-twelve-month window, then adjust for wetlands, septic, and frontage. Seth of REtipster turns Redfin or LandWatch exports into a price-per-acre average, and Price Boss and PRYCD automate the pull. Offer math is blunt: Cool Wholesaling pegs Fairmont retail at $5,000 to $6,000 an acre and caps an 8-acre buy at $35,000; Brent Bowers aims under 50 cents on the dollar. Acrewell's Alex Reese says asking prices run two to four times market value. In non-disclosure states, Sumner Advanced haircuts last list price by days on market, while the Apke Brothers leaned on a realtor's opinion to justify a seven-parcel subdivide. They split on tooling: Bowers calls PRYCD his easy button, while Seth says Zillow often omits acreage. [Brent Bowers — JNufnuENoDM @ 00:09:15]",
       "key_metrics": [
         {
           "label": "Fairmont NC Retail Land Value and Max Buy",
@@ -2956,7 +2962,7 @@
           "value": "$5,000-$6,000 per acre retail; 8 acres = $40,000 retail; target buy $30,000, $35,000 max",
           "confidence": "attributed_practitioner_claim",
           "context": "Zillow sold land comps (5 acres for $30,000, 9 acres for $50,000) used to set wholesale offer on an 8-acre Lake View lot without viewing the parcel",
-          "source": "Cool Wholesaling+ Land Deals-Real Estate Investing ([3x8J7AdyCEw @ 00:03:12])"
+          "source": "[Cool Wholesaling+ Land Deals-Real Estate Investing — 3x8J7AdyCEw @ 00:03:12]"
         },
         {
           "label": "Days-on-Market Discount to Last List Price",
@@ -2964,7 +2970,7 @@
           "value": "0-15% at 1-90 days; about 20-30% at 3-6 months; 35% and up to 50% at 6-12 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Haircut applied to last list price of sold comps and active listings in non-disclosure states; listings older than one year excluded",
-          "source": "Sumner Advanced ([8pB5HoHJ4Bk @ 00:04:05])"
+          "source": "[Sumner Advanced — 8pB5HoHJ4Bk @ 00:04:05]"
         },
         {
           "label": "Asking Price Versus Market Value on Vacant Land",
@@ -2972,7 +2978,7 @@
           "value": "Asking prices run 200-400% of market value; sellers accept offers 50-80%+ below ask",
           "confidence": "attributed_practitioner_claim",
           "context": "Alex Reese's read across hundreds of land tracts; a Middleburg FL lot fell from $85,000 to a $20,000 sale after 2.5 years",
-          "source": "Acrewell Land Company ([TbH_4hSsYHU @ 00:03:07])"
+          "source": "[Acrewell Land Company — TbH_4hSsYHU @ 00:03:07]"
         },
         {
           "label": "Tate County MS Subdivide Comp Outcome",
@@ -2980,7 +2986,7 @@
           "value": "70 acres bought for $135,000 plus ~$5,000 survey; 4 of 7 ten-acre parcels sold at ~$62,000 average (~$240,000 back)",
           "confidence": "attributed_practitioner_claim",
           "context": "Comps were thin in a non-disclosure state, so a trusted realtor's $50,000-$70,000 per-parcel opinion set the $60,000 conservative model",
-          "source": "Apke Brothers ([bIqgihxHoo8 @ 00:06:07])"
+          "source": "[Apke Brothers — bIqgihxHoo8 @ 00:06:07]"
         }
       ],
       "sections": [
@@ -3583,7 +3589,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "73d05e20af984b71"
+      "revision": "7e0c40713a2c8934"
     },
     {
       "id": "Q6",
@@ -3597,7 +3603,7 @@
       "subtitle": "Perc test walkthroughs and Title 5 measurements, what a failed perc test means and alternative septic options, health department soil review, slope and water-table concerns, Florida wetlands and deal-killing checks, and 15-point due diligence checklists",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Land operators and septic pros agree that on any parcel without sewer, the soil decides whether a house can go there, so the perc or site evaluation has to run inside the due diligence window, never after closing. Apke Brothers screen overlays for slope, access, wetlands and flood in five to ten minutes, buy at 40 to 45% of market value, and cap standard diligence at 48 hours. The tests are timed water drops or soil-morphology reads, and the money spread is wide: $150 to $1,500 for a county perc, roughly $5,000 to $20,000 for conventional systems, and $15,000 to $60,000 for mounds, treatment units and drip. Practitioners split on risk: REtipster's Seth has skipped perc on sub-$1,000 lots and has never been burnt, while Mason Dixon Acres skipped it and hit car-sized rock.",
+      "executive_summary": "Land operators and septic pros agree that on any parcel without sewer, the soil decides whether a house can go there, so the perc or site evaluation has to run inside the due diligence window, never after closing. Apke Brothers screen overlays for slope, access, wetlands and flood in five to ten minutes, buy at 40 to 45% of market value, and cap standard diligence at 48 hours. The tests are timed water drops or soil-morphology reads, and the money spread is wide: $150 to $1,500 for a county perc, roughly $5,000 to $20,000 for conventional systems, and $15,000 to $60,000 for mounds, treatment units and drip. Practitioners split on risk: REtipster's Seth has skipped perc on sub-$1,000 lots and has never been burnt, while Mason Dixon Acres skipped it and hit car-sized rock. [Florida Land Facts — zWTn3NY8wqc @ 00:02:14]",
       "key_metrics": [
         {
           "label": "Standard land due diligence window",
@@ -3605,7 +3611,7 @@
           "value": "48 hours max",
           "confidence": "attributed_practitioner_claim",
           "context": "Apke Brothers say standard post-contract diligence on cash land buys at about 40% of market value should take 48 hours max, because slow diligence lets sellers back out.",
-          "source": "Apke Brothers ([j3-xqUjgb7k @ 00:29:06])"
+          "source": "[Apke Brothers — j3-xqUjgb7k @ 00:29:06]"
         },
         {
           "label": "County perc test cost range",
@@ -3613,7 +3619,7 @@
           "value": "$150 to $1,500",
           "confidence": "attributed_practitioner_claim",
           "context": "Seth at REtipster reports the county health department typically charges $150 to $1,500, depending on what the county charges and how many people and machines are involved.",
-          "source": "REtipster ([yp6qPMTkjgE @ 00:02:04])"
+          "source": "[REtipster — yp6qPMTkjgE @ 00:02:04]"
         },
         {
           "label": "Florida conventional septic install",
@@ -3621,7 +3627,7 @@
           "value": "$10,000 to $15,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Florida Land Facts says conventional systems run $3,600 to $12,500 nationally but Florida installs usually land at $10,000 to $15,000, often more than an $8,000 lot.",
-          "source": "Florida Land Facts ([zWTn3NY8wqc @ 00:02:34])"
+          "source": "[Florida Land Facts — zWTn3NY8wqc @ 00:02:34]"
         },
         {
           "label": "Survey boundary mismatch rate",
@@ -3629,7 +3635,7 @@
           "value": "25 to 30% of the time",
           "confidence": "attributed_practitioner_claim",
           "context": "Neil Clements reports surveys come back with boundaries different from GIS and mapping programs roughly 25 to 30% of the time, which is why the team orders a survey on every purchase.",
-          "source": "REtipster ([w08yc3MEaGE @ 00:10:54])"
+          "source": "[REtipster — w08yc3MEaGE @ 00:10:54]"
         }
       ],
       "sections": [
@@ -4232,7 +4238,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "2c48f0cdbd14db6d"
+      "revision": "b33c9f10f0aea0f7"
     },
     {
       "id": "Q7",
@@ -4246,7 +4252,7 @@
       "subtitle": "What landlocked means, easements by necessity and case law, Texas and Florida access options, knocking on neighbors' doors for access, appraising access easements, turning landlocked land into profit, easements vs. encroachments, reading FEMA flood maps, and changing flood determinations with a LOMA",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Land operators agree that a parcel is only truly landlocked when it lacks both legal and physical access, that lenders and title insurers will not touch it until access is recorded, and that a negotiated express easement beats litigation on cost and speed. Jack Bosch cuts landlocked value at least in half, offers around $4,000 on a $40,000-access parcel, and either flips as-is at $12,000 to $15,000 or pays a neighbor about $500 for an easement to capture the $20,000 spread. The Apke Brothers will pay 70 to 80 percent of retail for the road-fronting tract. On flood, PushLeads prices elevation certificates at $400 to $800 and LOMAs at $1,500 to $5,000. They split on whether access is automatic: LandGate and Holmes say neighbors cannot deny it, while Lashmet says Texas grants no automatic right.",
+      "executive_summary": "Land operators agree that a parcel is only truly landlocked when it lacks both legal and physical access, that lenders and title insurers will not touch it until access is recorded, and that a negotiated express easement beats litigation on cost and speed. Jack Bosch cuts landlocked value at least in half, offers around $4,000 on a $40,000-access parcel, and either flips as-is at $12,000 to $15,000 or pays a neighbor about $500 for an easement to capture the $20,000 spread. The Apke Brothers will pay 70 to 80 percent of retail for the road-fronting tract. On flood, PushLeads prices elevation certificates at $400 to $800 and LOMAs at $1,500 to $5,000. They split on whether access is automatic: LandGate and Holmes say neighbors cannot deny it, while Lashmet says Texas grants no automatic right. [Land Profit Generator with Jack & Michelle Bosch — tfERI-RnheU @ 00:05:31]",
       "key_metrics": [
         {
           "label": "Landlocked Value Haircut",
@@ -4254,7 +4260,7 @@
           "value": "At least 50% cut ($40,000 with access drops to $15,000-$20,000)",
           "confidence": "attributed_practitioner_claim",
           "context": "Bosch's personal rule for repricing a 10-acre rural parcel once it proves to have neither legal nor physical road access, before making any offer.",
-          "source": "Land Profit Generator with Jack & Michelle Bosch ([tfERI-RnheU @ 00:05:47])"
+          "source": "[Land Profit Generator with Jack & Michelle Bosch — tfERI-RnheU @ 00:05:47]"
         },
         {
           "label": "Neighbor Easement Payment",
@@ -4262,7 +4268,7 @@
           "value": "$500",
           "confidence": "attributed_practitioner_claim",
           "context": "Price a reasonable adjoining owner might ask for an access strip, unlocking the spread between a $20,000 landlocked value and a $40,000 accessible value.",
-          "source": "Land Profit Generator with Jack & Michelle Bosch ([tfERI-RnheU @ 00:09:36])"
+          "source": "[Land Profit Generator with Jack & Michelle Bosch — tfERI-RnheU @ 00:09:36]"
         },
         {
           "label": "Frontage Parcel Purchase Price",
@@ -4270,7 +4276,7 @@
           "value": "70-80% of retail",
           "confidence": "attributed_practitioner_claim",
           "context": "What the Apke Brothers would pay for a 10-acre road-fronting neighbor parcel to unlock a discounted 60-acre landlocked Oklahoma tract and still double their money.",
-          "source": "Apke Brothers ([5p6zCt25Tyw @ 00:01:08])"
+          "source": "[Apke Brothers — 5p6zCt25Tyw @ 00:01:08]"
         },
         {
           "label": "LOMA Engineering and Survey Cost",
@@ -4278,7 +4284,7 @@
           "value": "$1,500-$5,000; can cut premiums $1,000+ per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Cost to file a letter of map amendment when a survey shows the property sits above base flood elevation but was mapped into a high-risk zone; payback cited within months.",
-          "source": "PushLeads ([fXtOfFlKqmc @ 00:04:43])"
+          "source": "[PushLeads — fXtOfFlKqmc @ 00:04:43]"
         }
       ],
       "sections": [
@@ -4871,7 +4877,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "0394b2ab2f049f3b"
+      "revision": "8838e7249d92bd4f"
     },
     {
       "id": "Q8",
@@ -4885,7 +4891,7 @@
       "subtitle": "Step-by-step subdivides in Land Portal, minor vs. major subdivides, types of subdivisions, rural acreage splits, the 80-acre Minnesota and $192K case studies, $500K from a minor subdivide, surveying projects, and Australian plan-of-subdivision processes",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Land operators converge on one engine: buy acreage at the bulk per-acre price and resell smaller pieces at the higher small-lot per-acre price, with road frontage, minimum lot size, utilities and access deciding how many lots a parcel can yield. Rural paper splits and exempt plats run cheap and fast: Jack Bosch cites a roughly $400 application and six weeks in Arizona, Clay Hepler netted $235K on 80 Minnesota acres in under six months, and Jon Jasniak turned 79 Texas acres into $818K of seller-financed notes. Urban and suburban operators like Jerome Maldonado and David Reitz split half-acre to two-acre infill lots for builders. Disagreements center on deal size, seller financing versus cash exits, infill versus rural recreational land, and how much engineering, hearings and timeline risk to absorb.",
+      "executive_summary": "Land operators converge on one engine: buy acreage at the bulk per-acre price and resell smaller pieces at the higher small-lot per-acre price, with road frontage, minimum lot size, utilities and access deciding how many lots a parcel can yield. Rural paper splits and exempt plats run cheap and fast: Jack Bosch cites a roughly $400 application and six weeks in Arizona, Clay Hepler netted $235K on 80 Minnesota acres in under six months, and Jon Jasniak turned 79 Texas acres into $818K of seller-financed notes. Urban and suburban operators like Jerome Maldonado and David Reitz split half-acre to two-acre infill lots for builders. Disagreements center on deal size, seller financing versus cash exits, infill versus rural recreational land, and how much engineering, hearings and timeline risk to absorb. [Clay Hepler — o_c7zC-iYqE @ 00:03:26]",
       "key_metrics": [
         {
           "label": "Minnesota 80-Acre Four-Lot Split Net Profit",
@@ -4893,7 +4899,7 @@
           "value": "$235K net on $134K total cost, under 6 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Four lots sold for $369K versus about $180K whole; costs included $2K buy-side closing, $5K perc testing and about 6% (~$22K) sale-side closing.",
-          "source": "Clay Hepler ([o_c7zC-iYqE @ 00:01:35])"
+          "source": "[Clay Hepler — o_c7zC-iYqE @ 00:01:35]"
         },
         {
           "label": "Texas Exempt-Plat Seller-Financed Notes Created",
@@ -4901,7 +4907,7 @@
           "value": "$818K notes receivable; ~$538K after debt and down payment",
           "confidence": "attributed_practitioner_claim",
           "context": "79 acres near Stanton, Martin County, cut into six 10-acre lots and one 19-acre lot on 120-month terms; all lots sold within 3 days and the notes were sold to investors before the balloon.",
-          "source": "Jon Jasniak ([N5LpbcKdDVE @ 00:04:19])"
+          "source": "[Jon Jasniak — N5LpbcKdDVE @ 00:04:19]"
         },
         {
           "label": "Arizona Five Split Application Cost And Timeline",
@@ -4909,7 +4915,7 @@
           "value": "~$400 application fee, a few hundred dollars for descriptions, ~6 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Rural paper split with no survey or corner markers: pieces over 1 acre, road access to each, new legal description for each.",
-          "source": "Jack Bosch ([JXUkA5K7RSc @ 00:06:56])"
+          "source": "[Jack Bosch — JXUkA5K7RSc @ 00:06:56]"
         },
         {
           "label": "Infill Land Cost Ceiling Versus Home Value",
@@ -4917,7 +4923,7 @@
           "value": "Land at 20% or less of total home value",
           "confidence": "attributed_practitioner_claim",
           "context": "Rule applied to a 1.2-acre Depew parcel in a $400-500K home market, split into four $50-60K paper lots.",
-          "source": "David Reitz ([WHUzvXvl_18 @ 00:02:40])"
+          "source": "[David Reitz — WHUzvXvl_18 @ 00:02:40]"
         }
       ],
       "sections": [
@@ -5520,7 +5526,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "2163bfece1b020cb"
+      "revision": "100d0abac04c1450"
     },
     {
       "id": "Q9",
@@ -5534,7 +5540,7 @@
       "subtitle": "Minor partitions, subdivision approval steps and costs, road frontage requirements, backyard subdivision mistakes, raw land traps on access and utility costs, wetland reserve easements, coastal storm flowage zones, deed restrictions and how to remove them, HOA CC&Rs, and mineral, timber, and grazing rights",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Land flippers who survive approvals treat the recorded file and the county rulebook as the real product. Restriction specialists agree that deed restrictions and CC&Rs run with the land, that 'no HOA' still leaves recorded covenants able to bar livestock, RVs, or garages, and that only the original grantor or their heirs can lift a deed restriction. Subdivision operators agree every parcel needs real road frontage and a recorded plat before lots sell. The street numbers are hard: perc tests near $1,300, septic $5,000 to $30,000, utilities $9,000 to $34,500 or $40,000 to $80,000 with site work, Nashville plats at $1,375, and county roads demanding 20 feet of surface and 40 to 50 feet of right-of-way. Disagreement centers on scale: Cody Bjugan says partition paydays are not comparable to his 250-lot projects yet still backs them for beginners.",
+      "executive_summary": "Land flippers who survive approvals treat the recorded file and the county rulebook as the real product. Restriction specialists agree that deed restrictions and CC&Rs run with the land, that 'no HOA' still leaves recorded covenants able to bar livestock, RVs, or garages, and that only the original grantor or their heirs can lift a deed restriction. Subdivision operators agree every parcel needs real road frontage and a recorded plat before lots sell. The street numbers are hard: perc tests near $1,300, septic $5,000 to $30,000, utilities $9,000 to $34,500 or $40,000 to $80,000 with site work, Nashville plats at $1,375, and county roads demanding 20 feet of surface and 40 to 50 feet of right-of-way. Disagreement centers on scale: Cody Bjugan says partition paydays are not comparable to his 250-lot projects yet still backs them for beginners. [Liberty Acres — qSoWEXftiCQ @ 00:01:22]",
       "key_metrics": [
         {
           "label": "Average Perc Test Cost",
@@ -5542,7 +5548,7 @@
           "value": "About $1,300 (typical $750-$1,900; full range $250 to over $3,500)",
           "confidence": "attributed_practitioner_claim",
           "context": "Raw-land buyers should make offers contingent on the perc test and use a licensed local tester; results stay valid 2-5 years.",
-          "source": "Barndo And Tiny Homes Vision ([VIdzLB23cAw @ 00:02:13])"
+          "source": "[Barndo And Tiny Homes Vision — VIdzLB23cAw @ 00:02:13]"
         },
         {
           "label": "County Approved Road Upgrade Spec",
@@ -5550,7 +5556,7 @@
           "value": "About 20 ft surface, 6-8 in base rock, 40-50 ft right-of-way, max 15% grade (more likely 12%)",
           "confidence": "attributed_practitioner_claim",
           "context": "What a driveway must be upgraded to so split parcels have frontage on a county approved road; described as very costly.",
-          "source": "Tim Howell ([rtRAjfGZ_nY @ 00:01:20])"
+          "source": "[Tim Howell — rtRAjfGZ_nY @ 00:01:20]"
         },
         {
           "label": "Nashville Final Plat Fee",
@@ -5558,7 +5564,7 @@
           "value": "$1,375 final plat; $3,000 major concept plan",
           "confidence": "attributed_practitioner_claim",
           "context": "Compared with Huntsville at $50 plus $1 per lot and Toledo at $150 per split; the government fee is often the smallest line.",
-          "source": "Liberty Acres ([qSoWEXftiCQ @ 00:01:00])"
+          "source": "[Liberty Acres — qSoWEXftiCQ @ 00:01:00]"
         },
         {
           "label": "Backyard Split Access Width",
@@ -5566,7 +5572,7 @@
           "value": "About 4 m clear width, not 3 m",
           "confidence": "attributed_practitioner_claim",
           "context": "Minimum practical access to a rear lot, with 1 parking space for 2-bed and 2 for 3+ bed homes on both titles.",
-          "source": "Peter Kelly Property ([KmCwZ5I6BYU @ 00:03:49])"
+          "source": "[Peter Kelly Property — KmCwZ5I6BYU @ 00:03:49]"
         }
       ],
       "sections": [
@@ -6187,7 +6193,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "ce9b910a9b60acbc"
+      "revision": "23116edbad1b2536"
     },
     {
       "id": "Q10",
@@ -6201,7 +6207,7 @@
       "subtitle": "Making offers to landowners, double closing vs. assignment vs. novation, pitching double closes to sellers, why double closes fail and workarounds in restricted states, transactional funding, the regulatory squeeze on land investors, and owner's vs. lender's title insurance",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Land operators converge on a volume-driven offer engine and a narrow lane for double closing. Joe McCall's baseline is five seller conversations a day, with mailed offers re-sent every 30 days. Sumner Healey and Clay Hepler pitch two offers on every lead: a fast cash number and a higher 90-to-120-day number. They reserve double closes for questionable property, questionable markets, or compressed margins. Michael Bull cash-closes anything at 50% of market value or under. The street numbers are a $15,000 minimum spread and $500 to $1,000 in non-refundable buyer earnest money. Doubled closing costs of $5K-6K shrink a $10K spread to about $4K. Land Academy calls the double-close pattern 'tainted and bad and slimy' and buys outright instead. Seth Williams and Hepler report state restrictions tightening. Title practitioners push owner's policies on cash and vacant purchases.",
+      "executive_summary": "Land operators converge on a volume-driven offer engine and a narrow lane for double closing. Joe McCall's baseline is five seller conversations a day, with mailed offers re-sent every 30 days. Sumner Healey and Clay Hepler pitch two offers on every lead: a fast cash number and a higher 90-to-120-day number. They reserve double closes for questionable property, questionable markets, or compressed margins. Michael Bull cash-closes anything at 50% of market value or under. The street numbers are a $15,000 minimum spread and $500 to $1,000 in non-refundable buyer earnest money. Doubled closing costs of $5K-6K shrink a $10K spread to about $4K. Land Academy calls the double-close pattern 'tainted and bad and slimy' and buys outright instead. Seth Williams and Hepler report state restrictions tightening. Title practitioners push owner's policies on cash and vacant purchases. [Sumner Advanced — zyoO3FxrTDQ @ 00:02:25]",
       "key_metrics": [
         {
           "label": "Daily Seller Conversations",
@@ -6209,7 +6215,7 @@
           "value": "5 sellers a day (or 3 sellers plus 2 Realtors)",
           "confidence": "attributed_practitioner_claim",
           "context": "Joe McCall says five offers a day nearly guarantees a deal within a month, with every offer mailed in writing and re-sent every 30 days.",
-          "source": "Flipping Mastery TV ([YPqUHvSAZrU @ 00:02:26])"
+          "source": "[Flipping Mastery TV — YPqUHvSAZrU @ 00:02:26]"
         },
         {
           "label": "Minimum Double-Close Spread",
@@ -6217,7 +6223,7 @@
           "value": "$15,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Sumner Advanced's floor for taking a land deal through a double close without killing profit.",
-          "source": "Sumner Advanced ([zyoO3FxrTDQ @ 00:00:49])"
+          "source": "[Sumner Advanced — zyoO3FxrTDQ @ 00:00:49]"
         },
         {
           "label": "Double-Close Cost Drag",
@@ -6225,7 +6231,7 @@
           "value": "$5K-6K in doubled closing costs; a $10K spread nets about $4K",
           "confidence": "attributed_practitioner_claim",
           "context": "Flip With Rick prices the cost of paying closing costs twice and tells operators to assign any deal under $10K instead.",
-          "source": "Flip With Rick ([4Ueirfxr5Ww @ 00:05:40])"
+          "source": "[Flip With Rick — 4Ueirfxr5Ww @ 00:05:40]"
         },
         {
           "label": "Cash-Close Threshold",
@@ -6233,7 +6239,7 @@
           "value": "50% of market value or under; wholesale at 60%-80%",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Bull's decision rule for choosing between buying outright and double closing or assigning, with 95% of the business done as cash closes.",
-          "source": "Michael Bull ([V4qnHYV6EVo @ 00:11:38])"
+          "source": "[Michael Bull — V4qnHYV6EVo @ 00:11:38]"
         }
       ],
       "sections": [
@@ -6854,7 +6860,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "10df63dfb47dd3e7"
+      "revision": "a95823fd3764c0da"
     },
     {
       "id": "Q11",
@@ -6868,7 +6874,7 @@
       "subtitle": "Why buyers are the real asset, seller financing under Dodd-Frank and the SAFE Act, MLO requirements and exemptions, selling notes, shooting acreage with drones, top drone shots, and scaling a real estate media business",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Land operators report that terms, not cash, drive the business. REtipster's Seth Williams and Gokce Capital's Abhi both sell on seller financing for higher prices, interest, and fees. Abhi runs roughly 80% of sales on terms, buying around $10K and selling around $20K, with buyers putting 10% down and paying about $500 a month. Abhi treats buyers as the real asset because acquisition costs climbed from $5 to $800-$1,200 per lead, and pulls cash forward with 5% and 2.5% early-payoff cashbacks instead of selling notes. On Dodd-Frank, Seth, William Bronchick, and Seller Finance Consultants agree that vacant land sold to non-occupants sits outside the dwelling rules. They split on entity stacking, licensed originators, and Joe Crump's 'don't worry' stance. Drone shooters Matt Wood, Rob, and Wyman Gentry sell acreage, surroundings, and lot lines, pricing aerials from $125 for five photos.",
+      "executive_summary": "Land operators report that terms, not cash, drive the business. REtipster's Seth Williams and Gokce Capital's Abhi both sell on seller financing for higher prices, interest, and fees. Abhi runs roughly 80% of sales on terms, buying around $10K and selling around $20K, with buyers putting 10% down and paying about $500 a month. Abhi treats buyers as the real asset because acquisition costs climbed from $5 to $800-$1,200 per lead, and pulls cash forward with 5% and 2.5% early-payoff cashbacks instead of selling notes. On Dodd-Frank, Seth, William Bronchick, and Seller Finance Consultants agree that vacant land sold to non-occupants sits outside the dwelling rules. They split on entity stacking, licensed originators, and Joe Crump's 'don't worry' stance. Drone shooters Matt Wood, Rob, and Wyman Gentry sell acreage, surroundings, and lot lines, pricing aerials from $125 for five photos. [REtipster — HpkNhY7WclQ @ 00:49:44]",
       "key_metrics": [
         {
           "label": "Terms-to-Cash Sales Split",
@@ -6876,7 +6882,7 @@
           "value": "80% terms / 20% cash",
           "confidence": "attributed_practitioner_claim",
           "context": "Abhi's sales mix across nearly 800 land deals since 2018, with 2023-24 called out as exceptions to the split.",
-          "source": "REtipster ([HpkNhY7WclQ @ 00:09:39])"
+          "source": "[REtipster — HpkNhY7WclQ @ 00:09:39]"
         },
         {
           "label": "Customer Acquisition Cost Per Lead",
@@ -6884,7 +6890,7 @@
           "value": "About $5 per Facebook lead then vs. $800-$1,200 now",
           "confidence": "attributed_practitioner_claim",
           "context": "Abhi's then-vs-now comparison of buyer acquisition cost, with direct mail costs also rising.",
-          "source": "REtipster ([HpkNhY7WclQ @ 00:42:14])"
+          "source": "[REtipster — HpkNhY7WclQ @ 00:42:14]"
         },
         {
           "label": "Early-Payoff Cashback Uptake",
@@ -6892,7 +6898,7 @@
           "value": "5% back within 6 months, 2.5% within 12 months; about 10% of borrowers take it",
           "confidence": "attributed_practitioner_claim",
           "context": "Cashback offered on 4-year land loans to pull cash forward instead of selling notes or borrowing from funders.",
-          "source": "REtipster ([HpkNhY7WclQ @ 00:11:17])"
+          "source": "[REtipster — HpkNhY7WclQ @ 00:11:17]"
         },
         {
           "label": "Aerial Photo Add-On Pricing",
@@ -6900,7 +6906,7 @@
           "value": "$125 for 5 photos, $225 for 10",
           "confidence": "attributed_practitioner_claim",
           "context": "Wyman Gentry's add-on drone package, about 5 minutes of shooting time, with Part 107 certification required.",
-          "source": "Wyman Gentry ([ItWPpkhNHto @ 00:03:51])"
+          "source": "[Wyman Gentry — ItWPpkhNHto @ 00:03:51]"
         }
       ],
       "sections": [
@@ -7505,7 +7511,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "4202a7d7957c0226"
+      "revision": "da8b6bf4cfb660ee"
     },
     {
       "id": "Q12",
@@ -7519,7 +7525,7 @@
       "subtitle": "RV park vs. mobile home park investing, RV storage lot economics, buying a first RV park, RV lot ownership vs. renting, rising RV park costs, the solar and energy storage lease process, solar farm construction, BESS components and sizing, and planning and zoning for battery storage",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators across RV hospitality and energy leasing converge on one thesis: land earns most when it is repositioned into a use that zoning and capital keep scarce. Heather Blankenship and Dr. Jeff Anzalone hunt mom-and-pop RV parks, stack propane, golf carts, cabins and dynamic pricing, and Anzalone buys at 9-11+ caps to sell at a lower cap. The Owner's Math shows RV storage swinging from roughly 12% cash-on-cash to about 1% purely on site layout. On the energy side, LandGate's Dan prices solar leases at $300-$2,000 per acre per year with a 2% escalator and storage sites bought outright at $30,000 per acre. The fights: American Fault Lines frames corporate RV repricing as a squeeze on fixed-income residents, and the Financial Times hears that Texas batteries 'eat their own lunch.'",
+      "executive_summary": "Operators across RV hospitality and energy leasing converge on one thesis: land earns most when it is repositioned into a use that zoning and capital keep scarce. Heather Blankenship and Dr. Jeff Anzalone hunt mom-and-pop RV parks, stack propane, golf carts, cabins and dynamic pricing, and Anzalone buys at 9-11+ caps to sell at a lower cap. The Owner's Math shows RV storage swinging from roughly 12% cash-on-cash to about 1% purely on site layout. On the energy side, LandGate's Dan prices solar leases at $300-$2,000 per acre per year with a 2% escalator and storage sites bought outright at $30,000 per acre. The fights: American Fault Lines frames corporate RV repricing as a squeeze on fixed-income residents, and the Financial Times hears that Texas batteries 'eat their own lunch.' [Heather Blankenship — FY9TF9ZkLwk @ 00:17:25]",
       "key_metrics": [
         {
           "label": "RV Park Entry Cap Rate",
@@ -7527,7 +7533,7 @@
           "value": "9-11+ cap rate versus 3-4 cap on apartments",
           "confidence": "attributed_practitioner_claim",
           "context": "Anzalone buys RV parks at a high cap, raises NOI, and sells at a lower cap.",
-          "source": "Debt Free Doctor - Dr. Jeff Anzalone ([tZwHEMuaXiQ @ 00:03:05])"
+          "source": "[Debt Free Doctor - Dr. Jeff Anzalone — tZwHEMuaXiQ @ 00:03:05]"
         },
         {
           "label": "Solar Lease Rent Per Acre",
@@ -7535,7 +7541,7 @@
           "value": "$300-$2,000 per acre per year with a 2% escalator",
           "confidence": "attributed_practitioner_claim",
           "context": "Typical 30-year solar lease payment range quoted to landowners, following a 4-5 year option period.",
-          "source": "LandApp by LandGate ([Uaymin1wo40 @ 00:03:33])"
+          "source": "[LandApp by LandGate — Uaymin1wo40 @ 00:03:33]"
         },
         {
           "label": "Battery Storage Site Purchase Price",
@@ -7543,7 +7549,7 @@
           "value": "$30,000 per acre ($450,000 total)",
           "confidence": "attributed_practitioner_claim",
           "context": "Storage sites of 5-15 acres are bought, not leased, because the substation is deeded to the utility.",
-          "source": "LandApp by LandGate ([Uaymin1wo40 @ 00:09:18])"
+          "source": "[LandApp by LandGate — Uaymin1wo40 @ 00:09:18]"
         },
         {
           "label": "RV Storage Cash-on-Cash Swing",
@@ -7551,7 +7557,7 @@
           "value": "About 12% at 240 spaces versus roughly 1% at 160 spaces",
           "confidence": "attributed_practitioner_claim",
           "context": "Same 5-acre, $2M RV storage build; dropping to 40% site conversion cuts NOI from about $190k to about $115k.",
-          "source": "The Owner's Math ([xjNh4eemKCs @ 00:18:13])"
+          "source": "[The Owner's Math — xjNh4eemKCs @ 00:18:13]"
         }
       ],
       "sections": [
@@ -8138,11 +8144,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "0a58971b5d5940c8"
+      "revision": "4d2068e5c1868a75"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72342,
+  "total_word_count": 72419,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol018_land_flipping_corpus.json.",
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:30Z"
 }

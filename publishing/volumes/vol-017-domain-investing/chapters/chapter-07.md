@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokers and outbound sellers converge on one rule: name the buyer before you buy or pitch. Zuiker, Conkle and Saw.com's Jeff Gabriel all screen for obvious end users, while Harbin and Rosener push quality over volume, citing 1–5% passive sell-through and $15K yearly renewals per 1,000 names. Street mechanics are precise: Yogi Solanki mines Google pages 1–20, withholds price in the first email, follows up every third day up to three times, and closes $300–700 deals through Dan at about 9% versus GoDaddy's 20%. Alex Verdea imports how-much replies as Dan leads, offers installments and caps discounts at 10%. Disagreements are sharp: Chris Zuiker gives a price when asked while Eisler and Yogi make buyers raise it first, and Chandler Bolt tells buyers never to hire the brokers that GoDaddy's Joe recommends.
+Brokers and outbound sellers converge on one rule: name the buyer before you buy or pitch. Zuiker, Conkle and Saw.com's Jeff Gabriel all screen for obvious end users, while Harbin and Rosener push quality over volume, citing 1–5% passive sell-through and $15K yearly renewals per 1,000 names. Street mechanics are precise: Yogi Solanki mines Google pages 1–20, withholds price in the first email, follows up every third day up to three times, and closes $300–700 deals through Dan at about 9% versus GoDaddy's 20%. Alex Verdea imports how-much replies as Dan leads, offers installments and caps discounts at 10%. Disagreements are sharp: Chris Zuiker gives a price when asked while Eisler and Yogi make buyers raise it first, and Chandler Bolt tells buyers never to hire the brokers that GoDaddy's Joe recommends. [Chandler Bolt — NheyTdmBlH0 @ 00:04:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Passive Sell-Through Rate | 1–5% of names per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brooks Conkle // Build Income Streams ([uIsWkqUglS4 @ 00:10:09]) |
-| Marketplace Commission Spread | GoDaddy 20% vs. Dan about 9% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | kickstartcommerce ([yMsNlST-y9M @ 00:43:04]) |
-| Follow-Up Cadence | Every third day, no more than 3 follow-ups | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | kickstartcommerce ([gQJxEyrhqec @ 00:38:36]) |
-| Share of Replies Asking Price | About 80% of replies are 'how much' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | kickstartcommerce ([gQJxEyrhqec @ 01:06:01]) |
+| Passive Sell-Through Rate | 1–5% of names per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brooks Conkle // Build Income Streams — uIsWkqUglS4 @ 00:10:09] |
+| Marketplace Commission Spread | GoDaddy 20% vs. Dan about 9% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [kickstartcommerce — yMsNlST-y9M @ 00:43:04] |
+| Follow-Up Cadence | Every third day, no more than 3 follow-ups | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [kickstartcommerce — gQJxEyrhqec @ 00:38:36] |
+| Share of Replies Asking Price | About 80% of replies are 'how much' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [kickstartcommerce — gQJxEyrhqec @ 01:06:01] |
 
 ## The Practitioner Consensus
 

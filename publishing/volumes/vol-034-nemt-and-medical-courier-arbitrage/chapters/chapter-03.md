@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The operators converge on one move: get off the food-delivery treadmill and onto contracted medical routes, where the same pickup runs at the same time every week and HIPAA training, clean MVRs and 100/300 insurance limits act as the moat. Vehicle size sets the pay ceiling. Diamond Hunter Enterprises quotes a $200 daily minimum for a sedan versus $800 to $1,200 for a box truck, while American Expediting caps cars at $1,200 a week. Street mechanics center on applying completely, checking every availability day, calling dispatch by name every five to seven days, asking about unposted stat runs worth $80 to $100, and negotiating fuel surcharges. Disagreement runs through app strategy: Lavish Life refuses apps entirely, while Giganomic Era reports $1,000 to $1,500 weeks on Dispatch and rates Roadie a high-odds gap filler. Brokers like Medical Couriers Inc. match fleets to work instead of contracting drivers directly.
+The operators converge on one move: get off the food-delivery treadmill and onto contracted medical routes, where the same pickup runs at the same time every week and HIPAA training, clean MVRs and 100/300 insurance limits act as the moat. Vehicle size sets the pay ceiling. Diamond Hunter Enterprises quotes a $200 daily minimum for a sedan versus $800 to $1,200 for a box truck, while American Expediting caps cars at $1,200 a week. Street mechanics center on applying completely, checking every availability day, calling dispatch by name every five to seven days, asking about unposted stat runs worth $80 to $100, and negotiating fuel surcharges. Disagreement runs through app strategy: Lavish Life refuses apps entirely, while Giganomic Era reports $1,000 to $1,500 weeks on Dispatch and rates Roadie a high-odds gap filler. Brokers like Medical Couriers Inc. match fleets to work instead of contracting drivers directly. [Giganomic Era — VOBDHU3FYtA @ 00:05:53]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Daily Pay Floor by Vehicle Class | Sedan $200/day minimum; cargo van or sprinter $400-$500/day; box truck $800-$1,200/day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Diamond Hunter Enterprises ([kDbf0ylOUNw @ 00:01:00]) |
-| American Expediting Weekly Caps | Up to $1,200/week car; $1,500/week van; about $2,000/week box truck | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Eann ([tidUl8-lql8 @ 00:02:10]) |
-| Lab Express Boston Vendor Package | 22 routes averaging $8,000 per week; vendor must provide and oversee 7-10 drivers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daeron Myers ([DMJuDqVtjtU @ 00:04:59]) |
-| Unposted Stat Order Payout | $80 to $100 per single stat delivery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Boss up with Kae ([rwv6d5iSQQY @ 00:06:04]) |
+| Daily Pay Floor by Vehicle Class | Sedan $200/day minimum; cargo van or sprinter $400-$500/day; box truck $800-$1,200/day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Diamond Hunter Enterprises — kDbf0ylOUNw @ 00:01:00] |
+| American Expediting Weekly Caps | Up to $1,200/week car; $1,500/week van; about $2,000/week box truck | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Eann — tidUl8-lql8 @ 00:02:10] |
+| Lab Express Boston Vendor Package | 22 routes averaging $8,000 per week; vendor must provide and oversee 7-10 drivers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daeron Myers — DMJuDqVtjtU @ 00:04:59] |
+| Unposted Stat Order Payout | $80 to $100 per single stat delivery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Boss up with Kae — rwv6d5iSQQY @ 00:06:04] |
 
 ## 1. The Practitioner Consensus: Contracted Routes, Clean Paperwork, Relentless Follow-Up
 

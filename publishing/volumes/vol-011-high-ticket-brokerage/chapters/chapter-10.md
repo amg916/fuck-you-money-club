@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokers, lower-middle-market advisors, SaaS specialists and a valuation professor converge on one formula: normalized earnings times a risk-adjusted multiple. Under roughly $500K-$1M of earnings, buyers price Seller's Discretionary Earnings (SDE) at about 2-4x; above that, adjusted EBITDA takes over and multiples climb with size, from 3-5x at $500K-$1M EBITDA to 6-10x at $5-10M and 12x-plus above $10M. Owner dependence, customer concentration, trend, recurring revenue and clean books move the multiple. Lenders cap price through SBA 7(a) rules: tax returns as source of truth, 10% buyer injection, DSCR floors of 1.25 versus a stated 1.5 lender appetite. Sharp splits remain on personal add-backs such as vehicles and phones, on juicing trailing earnings before a sale, and on whether headline price or cash at closing defines the real deal.
+Brokers, lower-middle-market advisors, SaaS specialists and a valuation professor converge on one formula: normalized earnings times a risk-adjusted multiple. Under roughly $500K-$1M of earnings, buyers price Seller's Discretionary Earnings (SDE) at about 2-4x; above that, adjusted EBITDA takes over and multiples climb with size, from 3-5x at $500K-$1M EBITDA to 6-10x at $5-10M and 12x-plus above $10M. Owner dependence, customer concentration, trend, recurring revenue and clean books move the multiple. Lenders cap price through SBA 7(a) rules: tax returns as source of truth, 10% buyer injection, DSCR floors of 1.25 versus a stated 1.5 lender appetite. Sharp splits remain on personal add-backs such as vehicles and phones, on juicing trailing earnings before a sale, and on whether headline price or cash at closing defines the real deal. [Ryan C. Winter, Business Broker — tPnDBaB9oPU @ 00:03:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Main Street SDE Multiple Range | 2-3.5x SDE | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Deal Street - Small to Lower Middle Market M&A ([ggUaT-lHV0A @ 00:04:13]) |
-| Lower-Middle-Market EBITDA Multiple at $1-3M EBITDA | Historically 4-7x, lately 5-8x, revised to 5-9x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Arthur Petropoulos ([D58oCe_7BBM @ 00:04:36]) |
-| SBA 7(a) Minimum DSCR | 1.25 (previously 1.2), effective Oct 1, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Deal Street - Small to Lower Middle Market M&A ([a5Z--B3Uhrg @ 00:03:08]) |
-| Add-Back Leverage at a 4x Multiple | $50K add-back = $200K of price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Quiet Light Brokerage ([oJsHo5vaDus @ 00:12:36]) |
+| Main Street SDE Multiple Range | 2-3.5x SDE | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Deal Street - Small to Lower Middle Market M&A — ggUaT-lHV0A @ 00:04:13] |
+| Lower-Middle-Market EBITDA Multiple at $1-3M EBITDA | Historically 4-7x, lately 5-8x, revised to 5-9x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Arthur Petropoulos — D58oCe_7BBM @ 00:04:36] |
+| SBA 7(a) Minimum DSCR | 1.25 (previously 1.2), effective Oct 1, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Deal Street - Small to Lower Middle Market M&A — a5Z--B3Uhrg @ 00:03:08] |
+| Add-Back Leverage at a 4x Multiple | $50K add-back = $200K of price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Quiet Light Brokerage — oJsHo5vaDus @ 00:12:36] |
 
 ## Section 1: The Practitioner Consensus
 

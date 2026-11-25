@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Every practitioner agrees on the core trade: buying groups exist because retailers cap units per household, so members buy capped items on their own cards, ship to a group warehouse, get reimbursed by ACH or check, and keep the rewards. Profit on the spread usually runs 2-5 percent and rarely 10, so the real prize is points, minimum spend and status on near-break-even volume. BFMR is the consensus beginner pick for fast, simple payouts. Order survival is its own discipline: $500-$1,000 checkouts, split orders, PayPal to mask billing, jigged addresses, warm-up purchases and multiple household accounts. The split comes on risk tolerance and ethics: Eunice drifts toward gift-card groups with fixed payout dates, Mitch distrusts BFMR's secrecy, and the Frequent Miler hosts argue over concert tickets and scarce items after watching The Plastic Merchant vanish owing members.
+Every practitioner agrees on the core trade: buying groups exist because retailers cap units per household, so members buy capped items on their own cards, ship to a group warehouse, get reimbursed by ACH or check, and keep the rewards. Profit on the spread usually runs 2-5 percent and rarely 10, so the real prize is points, minimum spend and status on near-break-even volume. BFMR is the consensus beginner pick for fast, simple payouts. Order survival is its own discipline: $500-$1,000 checkouts, split orders, PayPal to mask billing, jigged addresses, warm-up purchases and multiple household accounts. The split comes on risk tolerance and ethics: Eunice drifts toward gift-card groups with fixed payout dates, Mitch distrusts BFMR's secrecy, and the Frequent Miler hosts argue over concert tickets and scarce items after watching The Plastic Merchant vanish owing members. [Pack Your Bag With Points — bUKjFvG2KfM @ 00:04:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Typical buying-group profit margin | 2-5% per deal, rarely 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Frequent Miler ([nMlQUH3s8qY @ 00:38:29]) |
-| BFMR first-month earnings | $1,800 in July on about $70,000 processed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Czech It Out: Money Hacks ([HNO_8rnhPeE @ 00:07:57]) |
-| Cancellation-safe order size | $500 to $1,000 per order | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Muscarello ([ThO9ard-k8E @ 00:03:24]) |
-| Annual spend-to-points yield | About $250,000 per year at 4x is roughly 1M points | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Frequent Miler ([nMlQUH3s8qY @ 00:37:23]) |
+| Typical buying-group profit margin | 2-5% per deal, rarely 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Frequent Miler — nMlQUH3s8qY @ 00:38:29] |
+| BFMR first-month earnings | $1,800 in July on about $70,000 processed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Czech It Out: Money Hacks — HNO_8rnhPeE @ 00:07:57] |
+| Cancellation-safe order size | $500 to $1,000 per order | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [John Muscarello — ThO9ard-k8E @ 00:03:24] |
+| Annual spend-to-points yield | About $250,000 per year at 4x is roughly 1M points | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Frequent Miler — nMlQUH3s8qY @ 00:37:23] |
 
 ## Section 1: The Practitioner Consensus
 

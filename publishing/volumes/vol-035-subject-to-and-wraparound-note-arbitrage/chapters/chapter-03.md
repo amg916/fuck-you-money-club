@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Wrap arbitrage practitioners agree the money is in the spread: buy or hold a low-rate underlying loan, then sell to a non-bankable buyer at a higher price and rate. Dom Inglese wraps a 2.75% Tampa sub-to at 7% for $400,000, banking $10,000 at entry on a $50,000 down payment; Grant Kemp turns $20,000 of equity into $142,377 of total collections; Nick Disney carries notes around 10.9% on private money. Operators structure the payment first, sell the monthly number instead of the rate, and prefer principal over interest. They split on servicing, with Horne Real Estate Law always using a servicer while Nick Disney pays lenders directly, and on exit, with Creative Finance Playbook declining to sell on wraps at all and preferring lease options for depreciation.
+Wrap arbitrage practitioners agree the money is in the spread: buy or hold a low-rate underlying loan, then sell to a non-bankable buyer at a higher price and rate. Dom Inglese wraps a 2.75% Tampa sub-to at 7% for $400,000, banking $10,000 at entry on a $50,000 down payment; Grant Kemp turns $20,000 of equity into $142,377 of total collections; Nick Disney carries notes around 10.9% on private money. Operators structure the payment first, sell the monthly number instead of the rate, and prefer principal over interest. They split on servicing, with Horne Real Estate Law always using a servicer while Nick Disney pays lenders directly, and on exit, with Creative Finance Playbook declining to sell on wraps at all and preferring lease options for depreciation. [Make Your Money Multiply — upiVxcM_yIM @ 00:01:40]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Entry Profit Before Cash Flow | $10,000 (buyer's $50,000 down vs. $40,000 of operator cash in) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dom Inglese ([Lv34MZLHg1I @ 00:03:24]) |
-| Total Collections on a $90,000 Wrap Note | $142,377 on $20,000 of equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Propelio TV ([pCK7ihJF_-Q @ 00:16:10]) |
-| Typical Wrap Note Terms | $150,000 at 10.9%, about $1,400/month, amortized over 30 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([DAhcIhHIoI0 @ 00:21:30]) |
-| Due-on-Sale Calls Observed | 13 cases in 10,000 deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Horne Real Estate Law ([00RujvVfDRc @ 00:19:04]) |
+| Entry Profit Before Cash Flow | $10,000 (buyer's $50,000 down vs. $40,000 of operator cash in) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dom Inglese — Lv34MZLHg1I @ 00:03:24] |
+| Total Collections on a $90,000 Wrap Note | $142,377 on $20,000 of equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Propelio TV — pCK7ihJF_-Q @ 00:16:10] |
+| Typical Wrap Note Terms | $150,000 at 10.9%, about $1,400/month, amortized over 30 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — DAhcIhHIoI0 @ 00:21:30] |
+| Due-on-Sale Calls Observed | 13 cases in 10,000 deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Horne Real Estate Law — 00RujvVfDRc @ 00:19:04] |
 
 ## Section 1: The Practitioner Consensus — Spread, Non-Bankable Buyers, and Seller Security
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Read the estate, not just the will. James Tanner, Mike O’Neill, Melissa Finley, Sherry Hudson Passi, Judy Russell, and Laurie Bradshaw follow petitions, bonds, inventories, guardianships, receipts, and distributions to reconstruct families and property transfers. Their examples stretch decades beyond death, including Russell’s 42-year reopening. Al Nicoletti starts Florida transactions with the vesting deed and quotes ordinary 4–8-week proceedings; Nancy Perry Eden and Jeremy Krit inspect Texas appointment letters and administration restrictions. Bruce turns that document literacy into practical estate service. The sharp differences concern executor authority, homestead signatures, affidavit acceptance, bond payments, and inventory value. Nicoletti’s failed wetlands deal and Bruce’s restricted closing show why a promising family tree does not finish the transaction.
+Read the estate, not just the will. James Tanner, Mike O’Neill, Melissa Finley, Sherry Hudson Passi, Judy Russell, and Laurie Bradshaw follow petitions, bonds, inventories, guardianships, receipts, and distributions to reconstruct families and property transfers. Their examples stretch decades beyond death, including Russell’s 42-year reopening. Al Nicoletti starts Florida transactions with the vesting deed and quotes ordinary 4–8-week proceedings; Nancy Perry Eden and Jeremy Krit inspect Texas appointment letters and administration restrictions. Bruce turns that document literacy into practical estate service. The sharp differences concern executor authority, homestead signatures, affidavit acceptance, bond payments, and inventory value. Nicoletti’s failed wetlands deal and Bruce’s restricted closing show why a promising family tree does not finish the transaction. [Five-minute genealogy — pGyFJ46jwTE @ 00:01:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Illustrated probate packet | 62 pages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BYU Library Family History Center ([07zaZ3sQwi8 @ 00:01:27]) |
-| Delayed estate reopening | 42 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Genealogy TV ([jydLZrDuzCM @ 00:13:57]) |
-| Nicoletti’s preferred timeline | 4–8 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Courtney Fricke ([Dutmzc9gb30 @ 00:57:30]) |
-| Nicoletti’s single-probate cost example | Approximately $4,000–$4,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Courtney Fricke ([Dutmzc9gb30 @ 00:57:30]) |
+| Illustrated probate packet | 62 pages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BYU Library Family History Center — 07zaZ3sQwi8 @ 00:01:27] |
+| Delayed estate reopening | 42 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Genealogy TV — jydLZrDuzCM @ 00:13:57] |
+| Nicoletti’s preferred timeline | 4–8 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Courtney Fricke — Dutmzc9gb30 @ 00:57:30] |
+| Nicoletti’s single-probate cost example | Approximately $4,000–$4,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Courtney Fricke — Dutmzc9gb30 @ 00:57:30] |
 
 ## The Practitioner Consensus
 

@@ -52,7 +52,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3678 >>
+<< /Length 3965 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -61,35 +61,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Select a $1,000-plus evergreen niche, prove demand and competitor depth, screen brands for MAP discipline and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (big-box conflict, and open enough vetted supplier accounts that no single brand controls the store's revenue.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Work the fields in order; the niche and demand checks must pass before any supplier outreach begins.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Use real search tools such as WordStream, Semrush, Similarweb, and Shop Hunter, and paste the actual figures rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (than guesses.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Treat every brand sold by Best Buy, Home Depot, Lowe's, or Walmart, or lacking strict MAP, as rejected unless) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (written evidence overturns it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Run income math at both 0.5% and 1% conversion and apply a 15-20% net margin, never the gross margin quoted by) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (the supplier.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Log every supplier contact by name, date, and touch number so the day-8 call and later follow-ups happen on schedule.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 270.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Name: niche_price_floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Prompt: List three candidate niches and, for each, the typical retail price of the core product. Mark any niche that is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (seasonal or whose core items fall under $1,000, and state whether you will drop it or keep it with written justification.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Saunas and massage chairs both sit inside the $3,000-$6,000 AOV band, while a third candidate sells mostly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (in winter. The winter niche is dropped under 'Drop anything that is seasonal or under $1,000' [built with ali -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Mf4bZiQ2-Fc @ 00:16:02]. Saunas stay, mirroring Brook Hiddink's sauna and massage chair store that reached about) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm ($4.7M in 16 months [Theo Clarke Podcast - 8V2vAoy6GNA @ 00:03:41].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: demand_validation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: For your lead niche, record the search volume and keyword difficulty you pulled from WordStream or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Semrush, whether the trend line is evergreen, and the exact bottom-of-funnel search phrases you would bid on first in) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Select a $1,000-plus evergreen niche, prove demand and competitor depth, screen brands for MAP discipline and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (big-box conflict, and open enough vetted supplier accounts that no single brand controls the store's revenue.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Work the fields in order; the niche and demand checks must pass before any supplier outreach begins.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Use real search tools such as WordStream, Semrush, Similarweb, and Shop Hunter, and paste the actual figures rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (than guesses.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Treat every brand sold by Best Buy, Home Depot, Lowe's, or Walmart, or lacking strict MAP, as rejected unless) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (written evidence overturns it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Run income math at both 0.5% and 1% conversion and apply a 15-20% net margin, never the gross margin quoted by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (the supplier.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Log every supplier contact by name, date, and touch number so the day-8 call and later follow-ups happen on schedule.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 324.82 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Name: niche_price_floor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prompt: List three candidate niches and, for each, the typical retail price of the core product. Mark any niche that is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (seasonal or whose core items fall under $1,000, and state whether you will drop it or keep it with written justification.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Saunas and massage chairs both sit inside the $3,000-$6,000 AOV band, while a third candidate sells mostly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (in winter. The winter niche is dropped under 'Drop anything that is seasonal or under $1,000' [built with ali -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Mf4bZiQ2-Fc @ 00:16:02]. Saunas stay, mirroring Brook Hiddink's sauna and massage chair store that reached about) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm ($4.7M in 16 months [Theo Clarke Podcast - 8V2vAoy6GNA @ 00:03:41].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: demand_validation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: For your lead niche, record the search volume and keyword difficulty you pulled from WordStream or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Semrush, whether the trend line is evergreen, and the exact bottom-of-funnel search phrases you would bid on first in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Google Shopping.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: Semrush shows strong volume and low difficulty, matching the rule 'You need high search volume plus low) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (keyword difficulty' [Joe Verschoor - uxvzRhKmdXU @ 00:04:18]. The trend line holds flat year-round, so it passes the) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 2 of 83) Tj ET
 endstream
 endobj
@@ -97,53 +98,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5456 >>
+<< /Length 5548 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Google Shopping.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Semrush shows strong volume and low difficulty, matching the rule 'You need high search volume plus low) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (keyword difficulty' [Joe Verschoor - uxvzRhKmdXU @ 00:04:18]. The trend line holds flat year-round, so it passes the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (evergreen check. First bids go to model-plus-size phrases, because 'Samsung TV 36 in' converts before 'living room) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (TV' ever will [Peak Flow Media - YmrOjrklnxM @ 00:10:02].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: competitor_benchmark) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Search 'buy [brand] [product]' in the Shopping tab and list every dealer you find. Strike out anyone with a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (physical showroom or 'appointment required', then name the online-only stores left and estimate their traffic using) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Similarweb and Shop Hunter.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Seven dealers appear; three show 'appointment required' and are struck. The four left include names ending) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (in 'Heaven' and 'Supplies', the real benchmarks [built with ali - pbk_t9e4Xpo @ 00:11:56]. Two are untracked in Shop) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Hunter, a strong signal because many high-ticket shops run on WordPress sites that spy tools cannot read) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ([WatchMeDropship - xJp0s6G8Hew @ 00:04:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: big_box_and_map_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: For each brand on your shortlist, record whether Best Buy, Home Depot, Lowe's, or Walmart sells it, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (compare the identical model and size across five sellers to confirm the brand enforces strict MAP pricing in practice.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Brand A appears at Home Depot, so it is cut, since big-box retailers undercut dealers and outbid them on ads) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([Asonjf - r79NEO4JF2M @ 00:05:34]. Brand B shows the same model and size at one price across five sellers, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (MAP holds, with about 90% compliance at best [built with ali - pbk_t9e4Xpo @ 00:21:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: income_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Write your realistic monthly income math: target revenue, assumed average order value, conversion rate, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (resulting net profit. Run the numbers at both 0.5% and 1% conversion, and apply a net margin you can defend after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (every operating cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: At a $1,200 AOV like Kenny's store, 9,000 sessions at 2% produced 199 orders and about $207,953 on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm ($4,376.72 of ads [Asonjf - 91zki-xXArY @ 00:37:42]. The plan models 0.5% and 1% instead, then applies 15-20% net,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (since 'it's realistic to aim for 15 to 20% net margins' [Joe Verschoor - 5jY7d_1m1t0 @ 00:06:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: dispute_exposure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: For each brand, estimate the dollars you would lose to one chargeback, a restocking fee, return shipping, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (labor-warranty claims on a single order. Subtract that exposure from the brand's margin before deciding whether the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (listing still earns its place.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: A massage chair brand with a 20% margin carries return freight and labor-warranty claims the dealer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (absorbs. After pricing one chargeback and one restocking event per batch of sales, the effective margin shrinks,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (because 'high ticket disputes can really eat away at your margins and your cash flow' [Ecommerce Paradise | High) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Ticket Dropshipping - EaAeDMJIPLQ @ 00:02:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: supplier_vetting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Before applying or paying any supplier, verify it exists: check the address on Google Maps, the About Us) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (page, social accounts, Trustpilot, and BBB. Then record minimum orders, drop-ship fees per order, other online) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (retailers carried, and dealer margin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (evergreen check. First bids go to model-plus-size phrases, because 'Samsung TV 36 in' converts before 'living room) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (TV' ever will [Peak Flow Media - YmrOjrklnxM @ 00:10:02].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: competitor_benchmark) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Search 'buy [brand] [product]' in the Shopping tab and list every dealer you find. Strike out anyone with a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (physical showroom or 'appointment required', then name the online-only stores left and estimate their traffic using) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Similarweb and Shop Hunter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Seven dealers appear; three show 'appointment required' and are struck. The four left include names ending) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (in 'Heaven' and 'Supplies', the real benchmarks [built with ali - pbk_t9e4Xpo @ 00:11:56]. Two are untracked in Shop) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Hunter, a strong signal because many high-ticket shops run on WordPress sites that spy tools cannot read) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ([WatchMeDropship - xJp0s6G8Hew @ 00:04:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: big_box_and_map_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: For each brand on your shortlist, record whether Best Buy, Home Depot, Lowe's, or Walmart sells it, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (compare the identical model and size across five sellers to confirm the brand enforces strict MAP pricing in practice.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Brand A appears at Home Depot, so it is cut, since big-box retailers undercut dealers and outbid them on ads) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ([Asonjf - r79NEO4JF2M @ 00:05:34]. Brand B shows the same model and size at one price across five sellers, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (MAP holds, with about 90% compliance at best [built with ali - pbk_t9e4Xpo @ 00:21:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: income_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Write your realistic monthly income math: target revenue, assumed average order value, conversion rate, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (resulting net profit. Run the numbers at both 0.5% and 1% conversion, and apply a net margin you can defend after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (every operating cost.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: At a $1,200 AOV like Kenny's store, 9,000 sessions at 2% produced 199 orders and about $207,953 on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm ($4,376.72 of ads [Asonjf - 91zki-xXArY @ 00:37:42]. The plan models 0.5% and 1% instead, then applies 15-20% net,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (since 'it's realistic to aim for 15 to 20% net margins' [Joe Verschoor - 5jY7d_1m1t0 @ 00:06:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: dispute_exposure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: For each brand, estimate the dollars you would lose to one chargeback, a restocking fee, return shipping, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (labor-warranty claims on a single order. Subtract that exposure from the brand's margin before deciding whether the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (listing still earns its place.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: A massage chair brand with a 20% margin carries return freight and labor-warranty claims the dealer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (absorbs. After pricing one chargeback and one restocking event per batch of sales, the effective margin shrinks,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (because 'high ticket disputes can really eat away at your margins and your cash flow' [Ecommerce Paradise | High) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Ticket Dropshipping - EaAeDMJIPLQ @ 00:02:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: supplier_vetting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Before applying or paying any supplier, verify it exists: check the address on Google Maps, the About Us) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (page, social accounts, Trustpilot, and BBB. Then record minimum orders, drop-ship fees per order, other online) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (retailers carried, and dealer margin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: One 'distributor' used a gym photo and an unfinished building as its address, so it was rejected [Marvin -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (fHLUiiiopmw @ 00:12:24]. A second supplier passed the checks but required a $5,000 minimum and a $20 drop-ship) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (fee per order, which fails the $5,000-plus and over-$15 limits [Ecommerce Paradise | High Ticket Dropshipping -) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 3 of 83) Tj ET
 endstream
 endobj
@@ -151,45 +152,41 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4336 >>
+<< /Length 3798 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: One 'distributor' used a gym photo and an unfinished building as its address, so it was rejected [Marvin -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (fHLUiiiopmw @ 00:12:24]. A second supplier passed the checks but required a $5,000 minimum and a $20 drop-ship) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (fee per order, which fails the $5,000-plus and over-$15 limits [Ecommerce Paradise | High Ticket Dropshipping -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (hHXf1_WdANY @ 00:09:24].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: outreach_cadence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Plan your batch outreach to 10-20 brands at once. Name the contact for each, ideally the owner or sales) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (director rather than info@, and lay out the follow-up sequence by day, including where the phone call lands.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Fifteen brands get applications in one week, expecting 30-50% acceptance [Ecommerce Paradise | High) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Ticket Dropshipping - hHXf1_WdANY @ 00:17:39]. The GMass cadence runs email day 1, email day 4, phone call) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (day 8, LinkedIn day 12, final email day 18, because the day-8 call converts at 3x a second email [Ecommerce Paradise |) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (High Ticket Dropshipping - hHXf1_WdANY @ 00:12:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: profit_floor_and_price_list) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Once a brand approves you, request its Excel sheet with MAP, dealer cost, and market price. Calculate profit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (per order for the top three to five sellers, and flag any SKU earning less than your minimum profit per sale.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: The supplier's sheet lists MAP, dealer cost and market price [Marcus Lam | High Ticket Dropshipping \(AI\) -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (ic0HLQbBhQA @ 00:11:13]. Against a $100-200 cost to get each sale, any SKU earning under $500 profit per order is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (flagged [Marcus Lam | High Ticket Dropshipping \(AI\) - g_OL9gG7q_I @ 00:01:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: supplier_concentration) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: List every approved brand and its expected share of store revenue. Identify whether any single supplier would) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (exceed roughly half of sales, and name the next two brands you will add under your broad store name to dilute that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (dependence.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: One sauna brand projects 55% of revenue, the same trap Brook Hiddink hit when a top supplier at about half) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (of sales closed its dealer program in June 2023 [Theo Clarke Podcast - 8V2vAoy6GNA @ 00:27:19]. Two massage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (chair brands are added under the broad store name, pulling the lead brand below half.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Complete when at least one evergreen niche above $1,000 passes the demand and competitor checks, three or more) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (vetted brands with strict MAP and at least $500 profit per sale are approved, and no single supplier exceeds half of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (projected revenue.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.72 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.50 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (hHXf1_WdANY @ 00:09:24].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: outreach_cadence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Plan your batch outreach to 10-20 brands at once. Name the contact for each, ideally the owner or sales) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (director rather than info@, and lay out the follow-up sequence by day, including where the phone call lands.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Fifteen brands get applications in one week, expecting 30-50% acceptance [Ecommerce Paradise | High) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Ticket Dropshipping - hHXf1_WdANY @ 00:17:39]. The GMass cadence runs email day 1, email day 4, phone call) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (day 8, LinkedIn day 12, final email day 18, because the day-8 call converts at 3x a second email [Ecommerce Paradise |) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (High Ticket Dropshipping - hHXf1_WdANY @ 00:12:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: profit_floor_and_price_list) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Once a brand approves you, request its Excel sheet with MAP, dealer cost, and market price. Calculate profit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (per order for the top three to five sellers, and flag any SKU earning less than your minimum profit per sale.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: The supplier's sheet lists MAP, dealer cost and market price [Marcus Lam | High Ticket Dropshipping \(AI\) -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (ic0HLQbBhQA @ 00:11:13]. Against a $100-200 cost to get each sale, any SKU earning under $500 profit per order is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (flagged [Marcus Lam | High Ticket Dropshipping \(AI\) - g_OL9gG7q_I @ 00:01:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: supplier_concentration) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: List every approved brand and its expected share of store revenue. Identify whether any single supplier would) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (exceed roughly half of sales, and name the next two brands you will add under your broad store name to dilute that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (dependence.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: One sauna brand projects 55% of revenue, the same trap Brook Hiddink hit when a top supplier at about half) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (of sales closed its dealer program in June 2023 [Theo Clarke Podcast - 8V2vAoy6GNA @ 00:27:19]. Two massage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (chair brands are added under the broad store name, pulling the lead brand below half.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 343.60 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Complete when at least one evergreen niche above $1,000 passes the demand and competitor checks, three or more) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (vetted brands with strict MAP and at least $500 profit per sale are approved, and no single supplier exceeds half of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (projected revenue.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 259.27 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 227.62 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 205.40 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 4 of 83) Tj ET
 endstream
 endobj
@@ -217,7 +214,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3538 >>
+<< /Length 3916 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -226,35 +223,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Replace the supplier invoice with a true landed cost per unit, then carry that figure into a full contribution margin, a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (target CAC, a break-even point, and a promotion model that cannot quietly lose money.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Start from units actually received, not units ordered, and spread freight, duty, insurance, and fees across that count.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Insist that invoices list goods value separately from freight and insurance, and record whether the destination values) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (imports on FOB or CIF terms.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Book estimated duty at receipt and correct it against the broker's bill; never leave margin reports running on factory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Keep ad spend alone for ROAS, but load full marketing costs, processing fees, and hidden per-order charges into) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (contribution margin.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Model each promotion as percent-off and as two-for-one, and pause any SKU whose first-order contribution margin to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (CAC ratio sits below one.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 255.72 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Name: landed_cost_per_unit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Prompt: Build the landed cost for one purchase order: goods value, freight, insurance, duty, taxes, broker and port fees,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (and final delivery. Divide the total by units actually received, and record the gap between landed cost and the supplier's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (quoted unit price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: $10,000 of product plus $1,200 freight, $500 duty and $300 fees totals $12,000 across 1,000 units, so 'the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (true cost becomes $12 per unit instead of the $10 supplier price' [Intel by CandiMentor - CvHvBnjwlJg @ 00:05:57].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (That $2 gap, a 20% jump, goes into every margin calculation instead of the invoice figure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: duty_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: For each imported SKU, list every duty layer that applies: the normal rate plus any Section 301 or other added) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Replace the supplier invoice with a true landed cost per unit, then carry that figure into a full contribution margin, a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (target CAC, a break-even point, and a promotion model that cannot quietly lose money.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Start from units actually received, not units ordered, and spread freight, duty, insurance, and fees across that count.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Insist that invoices list goods value separately from freight and insurance, and record whether the destination values) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (imports on FOB or CIF terms.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Book estimated duty at receipt and correct it against the broker's bill; never leave margin reports running on factory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (cost.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Keep ad spend alone for ROAS, but load full marketing costs, processing fees, and hidden per-order charges into) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (contribution margin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Model each promotion as percent-off and as two-for-one, and pause any SKU whose first-order contribution margin to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (CAC ratio sits below one.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 309.60 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Name: landed_cost_per_unit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Prompt: Build the landed cost for one purchase order: goods value, freight, insurance, duty, taxes, broker and port fees,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (and final delivery. Divide the total by units actually received, and record the gap between landed cost and the supplier's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (quoted unit price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: $10,000 of product plus $1,200 freight, $500 duty and $300 fees totals $12,000 across 1,000 units, so 'the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (true cost becomes $12 per unit instead of the $10 supplier price' [Intel by CandiMentor - CvHvBnjwlJg @ 00:05:57].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (That $2 gap, a 20% jump, goes into every margin calculation instead of the invoice figure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: duty_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: For each imported SKU, list every duty layer that applies: the normal rate plus any Section 301 or other added) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (tariffs. Note whether the duty is charged on goods value only, and flag any SKU containing steel, aluminum or copper.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: Chinese plastic bins stack a 3.4% normal rate, 7.5% original Section 301 and 12.5% newer Section 301 into) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (23.4%, or $2,340 on $10,000 of goods [Trade Counsel - -WXoF_u08g0 @ 00:01:56]. A shelving SKU with steel) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 6 of 83) Tj ET
 endstream
 endobj
@@ -262,53 +260,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5563 >>
+<< /Length 5491 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (tariffs. Note whether the duty is charged on goods value only, and flag any SKU containing steel, aluminum or copper.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Chinese plastic bins stack a 3.4% normal rate, 7.5% original Section 301 and 12.5% newer Section 301 into) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (23.4%, or $2,340 on $10,000 of goods [Trade Counsel - -WXoF_u08g0 @ 00:01:56]. A shelving SKU with steel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (brackets is flagged and its duty rechecked on full customs value, not just metal share [CFOmarketIQ - nUu4s78pX8E) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (@ 00:03:32].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: invoice_and_valuation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Record how your supplier invoice and bill of lading separate goods price from freight and insurance, whether) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (your destination values imports on FOB or CIF terms, and whether any quote you received is DDP or export pricing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: The factory first sent one bundled figure, which risks freight landing in dutiable value for a US import, so the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (invoice was reissued with goods listed separately [New York SBDC - LBisYGOUrx0 @ 00:50:28]. For a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (CIF-valuation destination, import VAT runs on CIF value plus duty, not the invoice price alone [Witners Shipping -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (8I51jDAoe-E @ 00:02:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: duty_capitalization) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Explain how estimated duty enters your stock cost at receipt and how you correct it when the customs broker's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (bill arrives. Record the open entries your broker lists and any protest deadlines on entries already final.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Jewelry pieces enter stock with estimated duty at receipt, then get corrected when the broker's bill lands) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (weeks later; otherwise 'every margin report looks better than the truth' [SKUio - DFZ8XDRkuCE @ 00:00:20]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (broker confirms which entries remain open after the Supreme Court ruling; final entries carry roughly six months to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (protest [CFOmarketIQ - nUu4s78pX8E @ 00:02:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: contribution_margin_build) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Calculate contribution margin per order: net revenue minus product, fulfillment, payment processing, and full) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (marketing costs. Give marketing its own line, including agency fees, influencer and affiliate payouts, and email and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (SMS tools, separate from the ad spend used for ROAS.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: ROAS uses ad spend alone, while contribution margin carries influencer payouts, agency fees and email and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (SMS tools [Bloom Analytics - mWL3C_COYk8 @ 00:01:53]. Processing is audited too: running another merchant on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (top of Shopify means paying both sets of fees, up to 5 or 6 percent for smaller retailers [Matt Byrne - sR1NjOCbwOA) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (@ 00:11:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: hidden_costs) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: List every hidden cost that belongs in your daily contribution calculation, sorted into three buckets: percentage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (of sales such as royalties or revenue shares, dollars per order such as pick fees, and monthly fixed amounts such as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (agency retainers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: A royalty enters as a percentage of sales, the $2 pick fee as a dollar figure per order, and the agency and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (influencer fees as monthly costs [Common Thread Collective - b4ddPmPdQcY @ 00:04:08]. Each line is negotiated,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (since knocking 'a couple dollars out' of one expense 'might be the difference between an extra five dollars per order') Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm ([Eric Andrews - 8xfPvprL5qE @ 00:12:53].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: target_cac) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Derive your target customer acquisition cost from first-order contribution profit minus the net profit you want) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (to keep. Then state your contribution-margin-to-CAC ratio and confirm whether the first order breaks even or better) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (brackets is flagged and its duty rechecked on full customs value, not just metal share [CFOmarketIQ - nUu4s78pX8E) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (@ 00:03:32].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: invoice_and_valuation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Record how your supplier invoice and bill of lading separate goods price from freight and insurance, whether) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (your destination values imports on FOB or CIF terms, and whether any quote you received is DDP or export pricing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: The factory first sent one bundled figure, which risks freight landing in dutiable value for a US import, so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (invoice was reissued with goods listed separately [New York SBDC - LBisYGOUrx0 @ 00:50:28]. For a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (CIF-valuation destination, import VAT runs on CIF value plus duty, not the invoice price alone [Witners Shipping -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (8I51jDAoe-E @ 00:02:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: duty_capitalization) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Explain how estimated duty enters your stock cost at receipt and how you correct it when the customs broker's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (bill arrives. Record the open entries your broker lists and any protest deadlines on entries already final.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Jewelry pieces enter stock with estimated duty at receipt, then get corrected when the broker's bill lands) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (weeks later; otherwise 'every margin report looks better than the truth' [SKUio - DFZ8XDRkuCE @ 00:00:20]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (broker confirms which entries remain open after the Supreme Court ruling; final entries carry roughly six months to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (protest [CFOmarketIQ - nUu4s78pX8E @ 00:02:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: contribution_margin_build) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Calculate contribution margin per order: net revenue minus product, fulfillment, payment processing, and full) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (marketing costs. Give marketing its own line, including agency fees, influencer and affiliate payouts, and email and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (SMS tools, separate from the ad spend used for ROAS.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: ROAS uses ad spend alone, while contribution margin carries influencer payouts, agency fees and email and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (SMS tools [Bloom Analytics - mWL3C_COYk8 @ 00:01:53]. Processing is audited too: running another merchant on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (top of Shopify means paying both sets of fees, up to 5 or 6 percent for smaller retailers [Matt Byrne - sR1NjOCbwOA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (@ 00:11:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: hidden_costs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: List every hidden cost that belongs in your daily contribution calculation, sorted into three buckets: percentage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (of sales such as royalties or revenue shares, dollars per order such as pick fees, and monthly fixed amounts such as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (agency retainers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: A royalty enters as a percentage of sales, the $2 pick fee as a dollar figure per order, and the agency and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (influencer fees as monthly costs [Common Thread Collective - b4ddPmPdQcY @ 00:04:08]. Each line is negotiated,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (since knocking 'a couple dollars out' of one expense 'might be the difference between an extra five dollars per order') Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm ([Eric Andrews - 8xfPvprL5qE @ 00:12:53].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: target_cac) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Derive your target customer acquisition cost from first-order contribution profit minus the net profit you want) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (to keep. Then state your contribution-margin-to-CAC ratio and confirm whether the first order breaks even or better) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (before any lifetime value is counted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: First-order contribution of $53 minus a $20 net target leaves a $33 target CAC, a ratio near 1.6. Eric) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Andrews plans 1.5 at the idea phase and better than 1.0 on the first order [Eric Andrews - gG33a-ErNRQ @ 00:13:30],) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 7 of 83) Tj ET
 endstream
 endobj
@@ -316,47 +314,44 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4531 >>
+<< /Length 4130 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (before any lifetime value is counted.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: First-order contribution of $53 minus a $20 net target leaves a $33 target CAC, a ratio near 1.6. Eric) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Andrews plans 1.5 at the idea phase and better than 1.0 on the first order [Eric Andrews - gG33a-ErNRQ @ 00:13:30],) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (because then 'all of the subsequent orders... will be pure profit' [Eric Andrews Clips - LKEn47f67vQ @ 00:01:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: break_even) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Divide your fixed costs by your contribution margin ratio to find break-even revenue. Record your gross) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (margin against a 60% target and your break-even ROAS, and note whether contribution margin is above zero at all.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: $300,000 of fixed costs divided by a 30% contribution margin ratio puts break-even at $1,000,000 in revenue) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ([LedgerGurus: Ecommerce Accounting Experts - e5r7-KT6mQ0 @ 00:02:28]. Gross margin is checked against a 60%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (KPI, and break-even ROAS against a 1.3 target, with 1.84 called tough to scale [Mark Builds Brands Highlights -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (eTADhJ3N_oo @ 00:03:21].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: promo_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Model your biggest planned promotion twice, once as a straight percentage discount and once as a two-for-one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (offer. For each version, record contribution margin per order, subtract CAC, and kill any version whose result goes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (negative before launch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: A brand lost $500,000 running 50% off sitewide one Black Friday [Eric Andrews - t2H3gJHuw6k @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (00:00:00]. Re-run as two-for-one, contribution margin rises from $29 to $69 per order, leaving $36 after CAC [Eric) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Andrews - t2H3gJHuw6k @ 00:08:56], because 'an extra unit only costs you $21' [Eric Andrews - t2H3gJHuw6k @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (00:07:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: margin_waterfall_decision) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Draw your per-unit waterfall from sale price down to profit after freight, duty, fees, fulfillment and acquisition.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name every step where money disappears, then decide whether this SKU should be scaled, repriced, re-sourced, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (paused until unit economics are fixed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: A 250 sale ending at 50 means tracing every rectangle until the missing 200 is found [John Galt Finance -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (8RBtd8u_F-I @ 00:09:01]. With a first-order ratio below one on a single-purchase product, 'this business should not be) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (scaling until it can fix its unit economics' [Eric Andrews - gG33a-ErNRQ @ 00:15:10], so the SKU pauses for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (repricing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Complete when every active SKU has a reconciled landed cost, a contribution margin above zero after full marketing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (costs, a first-order contribution-margin-to-CAC ratio of at least 1.0, and a promotion version whose contribution) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (margin minus CAC stays positive.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (because then 'all of the subsequent orders... will be pure profit' [Eric Andrews Clips - LKEn47f67vQ @ 00:01:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: break_even) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Divide your fixed costs by your contribution margin ratio to find break-even revenue. Record your gross) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (margin against a 60% target and your break-even ROAS, and note whether contribution margin is above zero at all.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: $300,000 of fixed costs divided by a 30% contribution margin ratio puts break-even at $1,000,000 in revenue) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ([LedgerGurus: Ecommerce Accounting Experts - e5r7-KT6mQ0 @ 00:02:28]. Gross margin is checked against a 60%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (KPI, and break-even ROAS against a 1.3 target, with 1.84 called tough to scale [Mark Builds Brands Highlights -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (eTADhJ3N_oo @ 00:03:21].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: promo_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Model your biggest planned promotion twice, once as a straight percentage discount and once as a two-for-one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (offer. For each version, record contribution margin per order, subtract CAC, and kill any version whose result goes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (negative before launch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: A brand lost $500,000 running 50% off sitewide one Black Friday [Eric Andrews - t2H3gJHuw6k @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (00:00:00]. Re-run as two-for-one, contribution margin rises from $29 to $69 per order, leaving $36 after CAC [Eric) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Andrews - t2H3gJHuw6k @ 00:08:56], because 'an extra unit only costs you $21' [Eric Andrews - t2H3gJHuw6k @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (00:07:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: margin_waterfall_decision) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Draw your per-unit waterfall from sale price down to profit after freight, duty, fees, fulfillment and acquisition.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name every step where money disappears, then decide whether this SKU should be scaled, repriced, re-sourced, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (paused until unit economics are fixed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: A 250 sale ending at 50 means tracing every rectangle until the missing 200 is found [John Galt Finance -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (8RBtd8u_F-I @ 00:09:01]. With a first-order ratio below one on a single-purchase product, 'this business should not be) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (scaling until it can fix its unit economics' [Eric Andrews - gG33a-ErNRQ @ 00:15:10], so the SKU pauses for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (repricing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Complete when every active SKU has a reconciled landed cost, a contribution margin above zero after full marketing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (costs, a first-order contribution-margin-to-CAC ratio of at least 1.0, and a promotion version whose contribution) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (margin minus CAC stays positive.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 159.72 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 8 of 83) Tj ET
 endstream
 endobj
@@ -364,20 +359,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 671 >>
+<< /Length 607 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 9 of 83) Tj ET
 endstream
 endobj
@@ -385,7 +379,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3498 >>
+<< /Length 3773 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -394,35 +388,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Measure how many days and dollars stay locked between paying suppliers and collecting from customers, shorten that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (cycle through better terms, and map every state where economic or physical nexus requires registration, collection, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (filing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Compute inventory, sales, and payable days from actual period-end dates, and base payable days on purchases rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (than cost of goods sold when inventory is growing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Translate cycle days into working capital dollars and annual interest so every terms negotiation carries a price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Confirm cash covers the full cycle before any overseas order with zero payable days, and never let an early-payment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (discount lapse.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Map nexus from both sales thresholds and physical presence, including FBA, 3PL, employees, 1099 workers, reps, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (offices.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Keep collection switched off in every state until its permit is issued, and set reminders ahead of each platform's filing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (cutoff.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: ccc_calculation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Calculate your cash conversion cycle as inventory days plus sales days minus payable days. Show each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (component, the exact period-end dates you used, and whether your payables figure is based on purchases or on cost of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (goods sold.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: Day counts come from subtracting period-end dates in Excel with anchored cells, not hard-coded values) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm ([Mergers & Inquisitions / Breaking Into Wall Street - rNjMWAOJHwM @ 00:05:07]. Payables use purchases, because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (a cost-of-goods-sold proxy produced 29.65 days, overstating payment days and shortening the cycle when inventory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (rose [Understanding Accounting - GtIbksKcl3Q @ 01:06:52].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: cycle_benchmark) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Measure how many days and dollars stay locked between paying suppliers and collecting from customers, shorten that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (cycle through better terms, and map every state where economic or physical nexus requires registration, collection, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (filing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Compute inventory, sales, and payable days from actual period-end dates, and base payable days on purchases rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (than cost of goods sold when inventory is growing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Translate cycle days into working capital dollars and annual interest so every terms negotiation carries a price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Confirm cash covers the full cycle before any overseas order with zero payable days, and never let an early-payment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (discount lapse.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Map nexus from both sales thresholds and physical presence, including FBA, 3PL, employees, 1099 workers, reps, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (offices.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Keep collection switched off in every state until its permit is issued, and set reminders ahead of each platform's filing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (cutoff.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: ccc_calculation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Calculate your cash conversion cycle as inventory days plus sales days minus payable days. Show each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (component, the exact period-end dates you used, and whether your payables figure is based on purchases or on cost of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (goods sold.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Day counts come from subtracting period-end dates in Excel with anchored cells, not hard-coded values) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm ([Mergers & Inquisitions / Breaking Into Wall Street - rNjMWAOJHwM @ 00:05:07]. Payables use purchases, because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (a cost-of-goods-sold proxy produced 29.65 days, overstating payment days and shortening the cycle when inventory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (rose [Understanding Accounting - GtIbksKcl3Q @ 01:06:52].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: cycle_benchmark) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Compare your cycle against what e-commerce brands typically carry and against negative-cycle operators such) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (as Amazon. Write down how many days of inventory you hold today and whether slow supply chains or wholesale) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 10 of 83) Tj ET
 endstream
 endobj
@@ -430,53 +425,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5397 >>
+<< /Length 5417 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Compare your cycle against what e-commerce brands typically carry and against negative-cycle operators such) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (as Amazon. Write down how many days of inventory you hold today and whether slow supply chains or wholesale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (terms are stretching your cycle.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: E-commerce cycles typically run at least 90 days, with some brands carrying 180 to 240 days of inventory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ([LedgerGurus: Ecommerce Accounting Experts - F-Y1cubdesE @ 00:04:57]. This store holds about 150 inventory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (days because overseas shipping is slow, far from the near-zero or negative cycles that Dell, Costco, Procter & Gamble,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (and Amazon run.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: working_capital_dollars) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Convert your cycle days into dollars: multiply average daily cost of goods sold by cycle days to find working) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (capital tied up, then multiply by your cost of debt to price the annual interest that cycle costs you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: A 65-day cycle times average daily cost of goods sold locks up $59 million of working capital, and at 7%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (that is 'four million dollars a year just to pay the interest' [InstructorTom - Ju1MGgf9RUw @ 00:03:50]. The same) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (math at store scale shows why 'businesses... definitely fail because they don't have enough cash' [LedgerGurus:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Ecommerce Accounting Experts - F-Y1cubdesE @ 00:07:52].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: supplier_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: List each supplier's payment trigger and terms. Note whether you pay on order, on shipment, or on arrival, any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (early-payment discount offered, and whether you would accept a slightly higher unit price in exchange for longer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (terms.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Kurtis Hanni's client moved to a supplier that billed only once goods reached the warehouse and were) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (sellable, handing back 15 days of credit [Kurtis Hanni - 0WBeNhRVKHY @ 00:11:08]. A 2/10 net 30 discount is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (always taken, because letting it lapse to hold cash 20 extra days costs 37.2% annualized [One Minute Finance -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (7yuWFm95LDw @ 00:07:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: cash_before_order) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Before placing your next overseas order, total the cash that must go out before the first dollar returns. Include) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (deposits, freight, duty, and the full days until customers pay, and confirm cash on hand covers the entire cycle.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: The 230-day client with zero payable days needed $235,000 out before a dollar returned [Kurtis Hanni -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (0WBeNhRVKHY @ 00:09:32]. Cutting shipping from 185 to 15 days and billing on arrival brought the cycle to 45) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (days, required cash to $67,000, and cash positive into month two [Kurtis Hanni - 0WBeNhRVKHY @ 00:11:29].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: wholesale_terms_and_exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: If you are considering net 60 wholesale terms or a future sale of the business, model the receivables jump, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (extra inventory build, and your 12- to 24-month average working capital, noting any excess capital to withdraw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (beforehand.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: A new big-wholesaler deal on net 60 lets days sales outstanding 'grow tremendously', showing revenue) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (without the cash [LedgerGurus: Ecommerce Accounting Experts - F-Y1cubdesE @ 00:06:05]. Ahead of any sale, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (12- to 24-month average working capital is computed and excess pulled out, or the buyer negotiates to keep it [Brent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Freeman - The CBB Group - KSfESWIcDGI @ 00:09:41].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: nexus_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (terms are stretching your cycle.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: E-commerce cycles typically run at least 90 days, with some brands carrying 180 to 240 days of inventory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm ([LedgerGurus: Ecommerce Accounting Experts - F-Y1cubdesE @ 00:04:57]. This store holds about 150 inventory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (days because overseas shipping is slow, far from the near-zero or negative cycles that Dell, Costco, Procter & Gamble,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (and Amazon run.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: working_capital_dollars) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Convert your cycle days into dollars: multiply average daily cost of goods sold by cycle days to find working) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (capital tied up, then multiply by your cost of debt to price the annual interest that cycle costs you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: A 65-day cycle times average daily cost of goods sold locks up $59 million of working capital, and at 7%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (that is 'four million dollars a year just to pay the interest' [InstructorTom - Ju1MGgf9RUw @ 00:03:50]. The same) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (math at store scale shows why 'businesses... definitely fail because they don't have enough cash' [LedgerGurus:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Ecommerce Accounting Experts - F-Y1cubdesE @ 00:07:52].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: supplier_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: List each supplier's payment trigger and terms. Note whether you pay on order, on shipment, or on arrival, any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (early-payment discount offered, and whether you would accept a slightly higher unit price in exchange for longer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (terms.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Kurtis Hanni's client moved to a supplier that billed only once goods reached the warehouse and were) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (sellable, handing back 15 days of credit [Kurtis Hanni - 0WBeNhRVKHY @ 00:11:08]. A 2/10 net 30 discount is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (always taken, because letting it lapse to hold cash 20 extra days costs 37.2% annualized [One Minute Finance -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (7yuWFm95LDw @ 00:07:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: cash_before_order) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Before placing your next overseas order, total the cash that must go out before the first dollar returns. Include) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (deposits, freight, duty, and the full days until customers pay, and confirm cash on hand covers the entire cycle.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: The 230-day client with zero payable days needed $235,000 out before a dollar returned [Kurtis Hanni -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (0WBeNhRVKHY @ 00:09:32]. Cutting shipping from 185 to 15 days and billing on arrival brought the cycle to 45) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (days, required cash to $67,000, and cash positive into month two [Kurtis Hanni - 0WBeNhRVKHY @ 00:11:29].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: wholesale_terms_and_exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: If you are considering net 60 wholesale terms or a future sale of the business, model the receivables jump, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (extra inventory build, and your 12- to 24-month average working capital, noting any excess capital to withdraw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (beforehand.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: A new big-wholesaler deal on net 60 lets days sales outstanding 'grow tremendously', showing revenue) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (without the cash [LedgerGurus: Ecommerce Accounting Experts - F-Y1cubdesE @ 00:06:05]. Ahead of any sale, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (12- to 24-month average working capital is computed and excess pulled out, or the buyer negotiates to keep it [Brent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Freeman - The CBB Group - KSfESWIcDGI @ 00:09:41].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: nexus_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: List every state where you exceed $100,000 in sales or 200 transactions, then add every state with an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (employee, 1099 worker, rep, office, or Amazon or 3PL inventory location. Note states like California, New York and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Texas with higher thresholds.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 11 of 83) Tj ET
 endstream
 endobj
@@ -484,49 +479,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4920 >>
+<< /Length 4531 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: List every state where you exceed $100,000 in sales or 200 transactions, then add every state with an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (employee, 1099 worker, rep, office, or Amazon or 3PL inventory location. Note states like California, New York and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Texas with higher thresholds.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Since June 2018, most states use '$100,000 in sales or 200 transactions,' while California, New York and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Texas set higher bars [Cherry Bekaert - rUvJ4UwGqiA @ 00:01:00]. The map adds two states holding FBA inventory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (and one where a 1099 sales rep lives, since each creates physical nexus [Cherry Bekaert - rUvJ4UwGqiA @ 00:00:24].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: marketplace_vs_direct) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Split your sales by channel, including your own Shopify storefront. Mark which channels collect tax for you as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (marketplace facilitators and which leave the obligation with you, and confirm no state has collection switched on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (before its permit is issued.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Amazon, Walmart and Etsy sales are marketplace-collected, since 'a major marketplace like Amazon is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (already taking care of sales tax for you', but Shopify is not a facilitator [Avalara - QiT660QtcXA @ 00:01:18].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Collection stays off in each new state until the permit arrives, because collecting unregistered creates personal officer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (liability [Avalara - EtT3YoVfP0c @ 00:19:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: tax_engine_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Choose your calculation and filing stack for the next year. Record the monthly subscription, per-filing or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (per-return cost, whether one tool handles both engine and filing, and which questions you will ask in negotiation, such) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (as SST CSP enrollment.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: TaxJar starts near $20 a month with AutoFile at about $30 to $35 per filing [Arthur Glinkin - 1Cr_iHc8p4s) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (@ 00:07:44], and runs as both engine and filer since its returns cannot be adjusted [LedgerGurus: Ecommerce) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Accounting Experts - 1L7s6llWlRo @ 00:14:42]. Avalara's $10k to $30k engine waits until revenue passes $5M.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: filing_calendar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Build your monthly filing calendar. Note each platform's return-approval cutoff, which report serves as your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (source of truth when ledgers disagree, any prepayment discount you can take, and whether your provider offers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (hands-on audit defense.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Returns are approved before TaxJar's 5th-of-month deadline, while Avalara auto-files after the 11th at 5 PM) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (ET [LedgerGurus: Ecommerce Accounting Experts - -DhtTN5_Rh4 @ 00:12:28]. The Detailed Sales Tax Analysis) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (report beats QuickBooks Online when they disagree [Arthur Glinkin - 1Cr_iHc8p4s @ 00:09:04], and Texas) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (prepayments earn a 1.25% discount [Avalara - EtT3YoVfP0c @ 00:49:10].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Complete when the cycle is calculated in both days and dollars, cash on hand covers the next order's full cycle, every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (nexus state is registered before collection begins, and a filing calendar naming the tool, cutoff, and source-of-truth) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (report is in place.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.60 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Since June 2018, most states use '$100,000 in sales or 200 transactions,' while California, New York and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Texas set higher bars [Cherry Bekaert - rUvJ4UwGqiA @ 00:01:00]. The map adds two states holding FBA inventory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (and one where a 1099 sales rep lives, since each creates physical nexus [Cherry Bekaert - rUvJ4UwGqiA @ 00:00:24].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: marketplace_vs_direct) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Split your sales by channel, including your own Shopify storefront. Mark which channels collect tax for you as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (marketplace facilitators and which leave the obligation with you, and confirm no state has collection switched on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (before its permit is issued.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Amazon, Walmart and Etsy sales are marketplace-collected, since 'a major marketplace like Amazon is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (already taking care of sales tax for you', but Shopify is not a facilitator [Avalara - QiT660QtcXA @ 00:01:18].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Collection stays off in each new state until the permit arrives, because collecting unregistered creates personal officer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (liability [Avalara - EtT3YoVfP0c @ 00:19:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: tax_engine_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Choose your calculation and filing stack for the next year. Record the monthly subscription, per-filing or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (per-return cost, whether one tool handles both engine and filing, and which questions you will ask in negotiation, such) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (as SST CSP enrollment.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: TaxJar starts near $20 a month with AutoFile at about $30 to $35 per filing [Arthur Glinkin - 1Cr_iHc8p4s) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (@ 00:07:44], and runs as both engine and filer since its returns cannot be adjusted [LedgerGurus: Ecommerce) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Accounting Experts - 1L7s6llWlRo @ 00:14:42]. Avalara's $10k to $30k engine waits until revenue passes $5M.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: filing_calendar) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Build your monthly filing calendar. Note each platform's return-approval cutoff, which report serves as your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (source of truth when ledgers disagree, any prepayment discount you can take, and whether your provider offers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (hands-on audit defense.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Returns are approved before TaxJar's 5th-of-month deadline, while Avalara auto-files after the 11th at 5 PM) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (ET [LedgerGurus: Ecommerce Accounting Experts - -DhtTN5_Rh4 @ 00:12:28]. The Detailed Sales Tax Analysis) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (report beats QuickBooks Online when they disagree [Arthur Glinkin - 1Cr_iHc8p4s @ 00:09:04], and Texas) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (prepayments earn a 1.25% discount [Avalara - EtT3YoVfP0c @ 00:49:10].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Complete when the cycle is calculated in both days and dollars, cash on hand covers the next order's full cycle, every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (nexus state is registered before collection begins, and a filing calendar naming the tool, cutoff, and source-of-truth) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (report is in place.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 129.27 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 12 of 83) Tj ET
 endstream
 endobj
@@ -534,20 +526,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 31 0 R >>
 endobj
 31 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 13 of 83) Tj ET
 endstream
 endobj
@@ -555,7 +546,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3518 >>
+<< /Length 3814 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -564,35 +555,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Decide whether and when to hand fulfillment to a 3PL, price the true invoice rather than the headline pick rate, prove) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (inventory sync before volume flows, and chain the post-order back office together without falling for done-for-you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (automation schemes or leaving product liability gaps.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Pull the last 90 days of order data, including items per order, weekly packing hours, and shipping cost per order, before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (filling in any field.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Request written quotes from at least three 3PLs and itemize every fee line, not just the advertised pick and pack rate.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Run the timed test orders, the five-order sync trace, and the phased transfer before moving full inventory or full order) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (volume.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Document every automation step with its tool, trigger, and duplicate-prevention test, so a re-run never creates duplicate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (customers, invoices, or stock changes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Screen every automation seller and insurance policy with the checks listed below, and sign nothing until the completion) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (gate is met.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: self_fulfillment_ceiling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Record your current monthly order count and weekly hours spent packing. Compare both numbers against the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (self-fulfillment ceiling of roughly 100 to 500 orders a month or 15 to 20 weekly packing hours, and state whether you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (have crossed it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: We ship about 320 orders a month and spend roughly 18 hours a week packing in the garage, which puts us) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (inside the ceiling band on both measures. Smart Capital prices pick and pack at $2 to $5 plus about $1 per extra item,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (so we are now requesting quotes [Smart Capital - 8R8um_CLrWI @ 00:33:10].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: per_order_cost_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Decide whether and when to hand fulfillment to a 3PL, price the true invoice rather than the headline pick rate, prove) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (inventory sync before volume flows, and chain the post-order back office together without falling for done-for-you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (automation schemes or leaving product liability gaps.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Pull the last 90 days of order data, including items per order, weekly packing hours, and shipping cost per order, before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (filling in any field.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Request written quotes from at least three 3PLs and itemize every fee line, not just the advertised pick and pack rate.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Run the timed test orders, the five-order sync trace, and the phased transfer before moving full inventory or full order) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (volume.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Document every automation step with its tool, trigger, and duplicate-prevention test, so a re-run never creates duplicate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (customers, invoices, or stock changes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Screen every automation seller and insurance policy with the checks listed below, and sign nothing until the completion) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (gate is met.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: self_fulfillment_ceiling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Record your current monthly order count and weekly hours spent packing. Compare both numbers against the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (self-fulfillment ceiling of roughly 100 to 500 orders a month or 15 to 20 weekly packing hours, and state whether you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (have crossed it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: We ship about 320 orders a month and spend roughly 18 hours a week packing in the garage, which puts us) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (inside the ceiling band on both measures. Smart Capital prices pick and pack at $2 to $5 plus about $1 per extra item,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (so we are now requesting quotes [Smart Capital - 8R8um_CLrWI @ 00:33:10].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: per_order_cost_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Build a side-by-side per-order cost model comparing self-fulfillment against a 3PL quote. Include your own) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (time valued at an hourly rate, packaging, postage, pick and pack fees, and per-item charges, then state the per-order) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (difference in dollars.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 14 of 83) Tj ET
 endstream
 endobj
@@ -600,53 +592,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5461 >>
+<< /Length 5458 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Build a side-by-side per-order cost model comparing self-fulfillment against a 3PL quote. Include your own) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (time valued at an hourly rate, packaging, postage, pick and pack fees, and per-item charges, then state the per-order) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (difference in dollars.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Using Olivia's spreadsheet logic for 300 one-item orders a month at a $40 average price, self-fulfillment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (lands near $15.50 per order once about $6 of owner time at $20 an hour is included, against about $12 through a 3PL.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (That gap of roughly $3.50 per order funds the switch [Smart Capital - 8R8um_CLrWI @ 00:33:10].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: true_invoice_profile) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: List every fee line a candidate 3PL could bill against your real order profile: multi-line orders, bundles, inserts,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (returns, bin and pallet storage, receiving, account minimums, and manual edits. Note which fees the headline pick rate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (hides.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Our average basket holds three items, bundles ship with a printed insert, and about one order in ten needs a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (manual edit. Quote B beat everyone on pick and pack by a dollar, but its storage, receiving and returns fees recovered) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (that dollar and more. We priced the whole invoice, not the headline rate [SHIPHYPE Fulfillment - CB8e30IUILU @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (00:00:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: multi_item_fit_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Calculate your average items per order and the per-item pick fee each 3PL charges. Decide whether multi-item) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (baskets make outsourced fulfillment cost prohibitive for your store, the way one merino apparel brand concluded, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (record the decision.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Unbound Merino co-founder Dan rejected 3PLs because the average order carries three or more items, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (paying for every item picked made outsourcing too expensive. Our basket averages 1.2 items, so at $2 to $5 plus about) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ($1 per extra item the math still favors the 3PL. Decision: outsource, recheck quarterly [Learn With Shopify -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (088tKYu7kKY @ 00:08:16].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: delivery_speed_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Describe the delivery speed test you ran before signing. Record the dates and arrival times of a $10 test order) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (to your own address and one to a friend in another region, and confirm the coverage map and cutoff time are written) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (into the agreement.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Two $10 orders went out on a Monday: one to our office, one to a friend three time zones away. The local) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (parcel arrived Wednesday and the distant one Friday, slower than the sales call promised. We asked for the coverage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (map and the 2 p.m. cutoff in the service agreement, not just an email [Smart Capital - 8R8um_CLrWI @ 00:15:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: phased_inventory_transfer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Plan your phased inventory transfer to the new 3PL. State what share of stock moves first, how many weeks) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (you will run it, which delivery-time and error-rate figures you will measure, and what result releases the remaining) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (inventory.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: We will ship about a third of our 1,800 units in the first inbound, roughly 600, and run live orders against it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (for three weeks. We will track average delivery days by region and the mis-pick rate. If both hold to quoted levels, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (remaining 1,200 units move in week four [Smart Capital - 8R8um_CLrWI @ 00:19:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: sku_sync_trace) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Document your SKU sync test between the store and the warehouse system. Place five test orders with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Using Olivia's spreadsheet logic for 300 one-item orders a month at a $40 average price, self-fulfillment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (lands near $15.50 per order once about $6 of owner time at $20 an hour is included, against about $12 through a 3PL.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (That gap of roughly $3.50 per order funds the switch [Smart Capital - 8R8um_CLrWI @ 00:33:10].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: true_invoice_profile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: List every fee line a candidate 3PL could bill against your real order profile: multi-line orders, bundles, inserts,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (returns, bin and pallet storage, receiving, account minimums, and manual edits. Note which fees the headline pick rate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (hides.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Our average basket holds three items, bundles ship with a printed insert, and about one order in ten needs a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (manual edit. Quote B beat everyone on pick and pack by a dollar, but its storage, receiving and returns fees recovered) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (that dollar and more. We priced the whole invoice, not the headline rate [SHIPHYPE Fulfillment - CB8e30IUILU @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (00:00:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: multi_item_fit_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Calculate your average items per order and the per-item pick fee each 3PL charges. Decide whether multi-item) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (baskets make outsourced fulfillment cost prohibitive for your store, the way one merino apparel brand concluded, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (record the decision.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Unbound Merino co-founder Dan rejected 3PLs because the average order carries three or more items, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (paying for every item picked made outsourcing too expensive. Our basket averages 1.2 items, so at $2 to $5 plus about) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ($1 per extra item the math still favors the 3PL. Decision: outsource, recheck quarterly [Learn With Shopify -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (088tKYu7kKY @ 00:08:16].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: delivery_speed_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Describe the delivery speed test you ran before signing. Record the dates and arrival times of a $10 test order) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (to your own address and one to a friend in another region, and confirm the coverage map and cutoff time are written) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (into the agreement.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Two $10 orders went out on a Monday: one to our office, one to a friend three time zones away. The local) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (parcel arrived Wednesday and the distant one Friday, slower than the sales call promised. We asked for the coverage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (map and the 2 p.m. cutoff in the service agreement, not just an email [Smart Capital - 8R8um_CLrWI @ 00:15:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: phased_inventory_transfer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Plan your phased inventory transfer to the new 3PL. State what share of stock moves first, how many weeks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (you will run it, which delivery-time and error-rate figures you will measure, and what result releases the remaining) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (inventory.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: We will ship about a third of our 1,800 units in the first inbound, roughly 600, and run live orders against it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (for three weeks. We will track average delivery days by region and the mis-pick rate. If both hold to quoted levels, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (remaining 1,200 units move in week four [Smart Capital - 8R8um_CLrWI @ 00:19:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: sku_sync_trace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Document your SKU sync test between the store and the warehouse system. Place five test orders with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (different products, quantities and one out-of-region address, trace each from store to doorstep, and list every SKU) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (mismatch you found and fixed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Five test orders surfaced two silent failures. Our store listed 'Navy-M' while the warehouse used) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 15 of 83) Tj ET
 endstream
 endobj
@@ -654,49 +646,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 4897 >>
+<< /Length 4510 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (different products, quantities and one out-of-region address, trace each from store to doorstep, and list every SKU) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (mismatch you found and fixed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Five test orders surfaced two silent failures. Our store listed 'Navy-M' while the warehouse used) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ('NVY-MED', and a gift bundle sat as one SKU in Shopify but two SKUs in the warehouse. Neither threw an error; both) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (simply never released to pick. We renamed the size code and split the bundle mapping [Smart Capital - 8R8um_CLrWI) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (@ 00:22:52].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: order_to_ledger_chain) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Map the automation chain that runs after a paid order. List each step from the Shopify order to customer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (record, sales order, invoice, task card and team alert, name the tool handling it, and describe your duplicate-prevention) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (acceptance test.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: A scheduled Claude prompt reads each paid Shopify order, creates the customer and sales order in Zoho) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Books, raises the invoice, opens a Trello card and pings Slack. Because Zoho Books updates both ledger and stock, we) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (skip a separate inventory link. Acceptance test: re-run an already-processed order and confirm zero duplicate customers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (or invoices [Fazil Automates - 4OmfNbuCmDQ @ 00:04:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: inventory_forecast_inputs) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: For each top SKU, record the forecasting inputs your planning tool needs: supplier, lead time, days of cover,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (safety stock, and ABC grade. Note how you removed stockout days from the base period before projecting growth from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (past sales.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: SKU A-101 is an A-grade item from our main vendor with a 45-day lead time, 60 days of cover and 14 days) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (of safety stock. It sold out for 11 days in March, so we cut those days from the base period before projecting growth,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (otherwise the forecast would understate true demand [Davie Fogarty - 313GvO3pScc @ 00:47:48].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: automation_vendor_and_liability_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Screen every automation seller and insurance policy before committing money. Record the result of searching) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (each seller's name plus 'FTC', any upfront fees or income claims, and whether your product liability policy, not just) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (general liability, excludes any states.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: A done-for-you Walmart pitch asked $50K upfront against a projected $100K a year, plus inventory and a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (70/30 split. Searching the company name plus 'FTC' was our walk-away trigger. Separately, the cheapest product) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (liability quote excluded New York and Colorado, two highly litigious states, so we paid more for full coverage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm ([Coffeezilla - fPLMdewUMQw @ 00:02:25].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Worksheet 4 is complete when the per-order cost comparison, full-invoice fee list, two timed test orders, five traced) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (sync orders, phased transfer plan, duplicate-safe automation chain, and written product liability coverage are all) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (recorded, and no automation seller under consideration has failed the FTC search.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.60 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ('NVY-MED', and a gift bundle sat as one SKU in Shopify but two SKUs in the warehouse. Neither threw an error; both) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (simply never released to pick. We renamed the size code and split the bundle mapping [Smart Capital - 8R8um_CLrWI) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (@ 00:22:52].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: order_to_ledger_chain) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Map the automation chain that runs after a paid order. List each step from the Shopify order to customer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (record, sales order, invoice, task card and team alert, name the tool handling it, and describe your duplicate-prevention) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (acceptance test.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: A scheduled Claude prompt reads each paid Shopify order, creates the customer and sales order in Zoho) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Books, raises the invoice, opens a Trello card and pings Slack. Because Zoho Books updates both ledger and stock, we) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (skip a separate inventory link. Acceptance test: re-run an already-processed order and confirm zero duplicate customers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (or invoices [Fazil Automates - 4OmfNbuCmDQ @ 00:04:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: inventory_forecast_inputs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: For each top SKU, record the forecasting inputs your planning tool needs: supplier, lead time, days of cover,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (safety stock, and ABC grade. Note how you removed stockout days from the base period before projecting growth from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (past sales.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: SKU A-101 is an A-grade item from our main vendor with a 45-day lead time, 60 days of cover and 14 days) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (of safety stock. It sold out for 11 days in March, so we cut those days from the base period before projecting growth,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (otherwise the forecast would understate true demand [Davie Fogarty - 313GvO3pScc @ 00:47:48].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: automation_vendor_and_liability_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Screen every automation seller and insurance policy before committing money. Record the result of searching) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (each seller's name plus 'FTC', any upfront fees or income claims, and whether your product liability policy, not just) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (general liability, excludes any states.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: A done-for-you Walmart pitch asked $50K upfront against a projected $100K a year, plus inventory and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (70/30 split. Searching the company name plus 'FTC' was our walk-away trigger. Separately, the cheapest product) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (liability quote excluded New York and Colorado, two highly litigious states, so we paid more for full coverage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([Coffeezilla - fPLMdewUMQw @ 00:02:25].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Worksheet 4 is complete when the per-order cost comparison, full-invoice fee list, two timed test orders, five traced) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (sync orders, phased transfer plan, duplicate-safe automation chain, and written product liability coverage are all) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (recorded, and no automation seller under consideration has failed the FTC search.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 129.27 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 16 of 83) Tj ET
 endstream
 endobj
@@ -704,20 +693,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 17 of 83) Tj ET
 endstream
 endobj
@@ -725,7 +713,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3731 >>
+<< /Length 4029 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -734,35 +722,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn returns and chargebacks into a budgeted, documented line item, route support tickets between AI and humans) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (with hard rules, price AI support honestly, and build post-purchase and subscription flows that chase the profitable) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (second order.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Publish the return policy before the first sale and keep a dated copy of every version that goes live.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Size the returns reserve from your real 90-day data where available, and fund it weekly into a separate account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Build the chargeback evidence pack as a reusable template so every dispute is filed inside the evidence window.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Write AI routing rules as hard rules, not suggestions, and test them against past tickets before launch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Build post-purchase flows in Klaviyo with cancel and refund filters in place before turning any flow live.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 301.40 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Name: return_policy_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Prompt: Write the plain-language return policy you will publish before the first sale. State the return window in days,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (who pays return shipping, which items qualify, and the refund forms you accept, such as store credit, exchange, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (original payment.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Example: Our policy offers a 30-day window from delivery, buyer-paid return shipping on change-of-mind returns, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (free exchanges on wrong sizes. Refunds go to store credit first, then the original payment method on request, because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (store credit is usually much faster to settle. The policy is live on the footer page before launch day [Tutorial Stack -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (YnEcCYA-UDs @ 00:02:51].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: returns_reserve_sizing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: Size your weekly per-order returns reserve. Use 90 days of real return data if you have it, or the planning) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (benchmark for your category, then show the reserve per order in dollars and the weekly amount you will set aside.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Example: We sell apparel online, so we plan on 20% returns rather than the 19.3% all-category average. At a $60) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn returns and chargebacks into a budgeted, documented line item, route support tickets between AI and humans) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (with hard rules, price AI support honestly, and build post-purchase and subscription flows that chase the profitable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (second order.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Publish the return policy before the first sale and keep a dated copy of every version that goes live.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Size the returns reserve from your real 90-day data where available, and fund it weekly into a separate account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Build the chargeback evidence pack as a reusable template so every dispute is filed inside the evidence window.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Write AI routing rules as hard rules, not suggestions, and test them against past tickets before launch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Build post-purchase flows in Klaviyo with cancel and refund filters in place before turning any flow live.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: return_policy_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Write the plain-language return policy you will publish before the first sale. State the return window in days,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (who pays return shipping, which items qualify, and the refund forms you accept, such as store credit, exchange, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (original payment.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: Our policy offers a 30-day window from delivery, buyer-paid return shipping on change-of-mind returns, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (free exchanges on wrong sizes. Refunds go to store credit first, then the original payment method on request, because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (store credit is usually much faster to settle. The policy is live on the footer page before launch day [Tutorial Stack -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (YnEcCYA-UDs @ 00:02:51].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: returns_reserve_sizing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Size your weekly per-order returns reserve. Use 90 days of real return data if you have it, or the planning) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (benchmark for your category, then show the reserve per order in dollars and the weekly amount you will set aside.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: We sell apparel online, so we plan on 20% returns rather than the 19.3% all-category average. At a $60) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (average order and an estimated $15 net loss per returned order, the reserve is $3 per order. At 250 orders a week, we) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (move $750 into a separate returns account every Monday [Dropshipping Deep Dive - 1L4TNDjsICQ @ 00:27:46].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Name: refund_without_return_rules) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 18 of 83) Tj ET
 endstream
 endobj
@@ -770,53 +759,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5664 >>
+<< /Length 5566 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (average order and an estimated $15 net loss per returned order, the reserve is $3 per order. At 250 orders a week, we) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (move $750 into a separate returns account every Monday [Dropshipping Deep Dive - 1L4TNDjsICQ @ 00:27:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: refund_without_return_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Set your refund-without-return rules by item value. Define the dollar threshold below which you refund and let) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (the customer keep the item, and the partial-refund offer you make on higher-value items the supplier will not take back.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Items under $20 get an immediate refund with no return, because reverse shipping costs more than the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (product and return friction is not justified. Above $20, where the supplier refuses returns, we offer 50% back with no) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (shipping required, since most customers prefer some money now over packaging and a post office trip [Shopify) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Mastery - EjZsqaOIDsc @ 00:07:07].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: supplier_damage_window) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Record each supplier's damage-dispute window and photo requirements. Note how many days after customer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (receipt you have to file, any longer window for electronics, and the internal alert that ensures a damaged-item claim is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (filed before the window closes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: CJ allows 3 days from customer receipt to dispute damage, or 7 days for electronics. Miss it and we carry the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (entire cost instead of sharing it with the supplier. Our help desk tags any 'damaged' ticket urgent and requests customer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (photos the same day, so the claim reaches CJ inside 48 hours [Dropshipping Deep Dive - 1L4TNDjsICQ @ 00:13:07].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: chargeback_evidence_pack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Assemble your standard chargeback evidence pack. List every document you will attach to a dispute, where) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (each one is pulled from, how long the pack takes to build, and how you confirm tracking was visible to buyer and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (payment provider.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Each dispute pack holds the Shopify order export, supplier tracking, a carrier delivery screenshot, the Stripe) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (or PayPal transaction record, and copies of every customer email, which takes about 10 to 15 minutes. Shopify) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Payments charges $15 per chargeback and pulls the disputed amount from the next payout, so we file inside the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (evidence window [Flying Start Online - rhATJAycfEU @ 00:13:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: ai_ticket_routing_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Define which ticket types your AI agent may resolve alone and which must hard-route to a human. Include) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (order-status questions, damaged or wrong items, address changes, refunds above your dollar limit, angry customers,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (and chargeback threats, with one routing reason for each.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: The AI answers 'where is my order' tickets by sending the tracking link, never a promised delivery date,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (because Shopify holds the tracking number rather than the latest carrier scan. Delivered-not-received, damaged or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (wrong items, address changes, cancellations, anger and chargebacks all route to a human, and refunds over $75 enter a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (manager approval queue [Macha - VsY0GsB1UI0 @ 00:05:00].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: ai_pricing_breakeven) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Model the monthly cost of AI support under per-resolution pricing and flat pricing. Use your real ticket) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (volume and an honest resolution-rate estimate, then state the resolution rate at which each pricing model becomes the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (cheaper option.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: We receive about 750 tickets a month. Gorgias AI Agent bills $1 per automated interaction on monthly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (billing, or $0.90 annual, so the AI part of the bill grows with every resolution. Macha starts at $299 for 750 tickets and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Set your refund-without-return rules by item value. Define the dollar threshold below which you refund and let) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (the customer keep the item, and the partial-refund offer you make on higher-value items the supplier will not take back.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Items under $20 get an immediate refund with no return, because reverse shipping costs more than the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (product and return friction is not justified. Above $20, where the supplier refuses returns, we offer 50% back with no) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (shipping required, since most customers prefer some money now over packaging and a post office trip [Shopify) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Mastery - EjZsqaOIDsc @ 00:07:07].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: supplier_damage_window) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Record each supplier's damage-dispute window and photo requirements. Note how many days after customer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (receipt you have to file, any longer window for electronics, and the internal alert that ensures a damaged-item claim is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (filed before the window closes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: CJ allows 3 days from customer receipt to dispute damage, or 7 days for electronics. Miss it and we carry the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (entire cost instead of sharing it with the supplier. Our help desk tags any 'damaged' ticket urgent and requests customer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (photos the same day, so the claim reaches CJ inside 48 hours [Dropshipping Deep Dive - 1L4TNDjsICQ @ 00:13:07].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: chargeback_evidence_pack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Assemble your standard chargeback evidence pack. List every document you will attach to a dispute, where) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (each one is pulled from, how long the pack takes to build, and how you confirm tracking was visible to buyer and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (payment provider.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Each dispute pack holds the Shopify order export, supplier tracking, a carrier delivery screenshot, the Stripe) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (or PayPal transaction record, and copies of every customer email, which takes about 10 to 15 minutes. Shopify) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Payments charges $15 per chargeback and pulls the disputed amount from the next payout, so we file inside the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (evidence window [Flying Start Online - rhATJAycfEU @ 00:13:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: ai_ticket_routing_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Define which ticket types your AI agent may resolve alone and which must hard-route to a human. Include) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (order-status questions, damaged or wrong items, address changes, refunds above your dollar limit, angry customers,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (and chargeback threats, with one routing reason for each.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: The AI answers 'where is my order' tickets by sending the tracking link, never a promised delivery date,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (because Shopify holds the tracking number rather than the latest carrier scan. Delivered-not-received, damaged or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (wrong items, address changes, cancellations, anger and chargebacks all route to a human, and refunds over $75 enter a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (manager approval queue [Macha - VsY0GsB1UI0 @ 00:05:00].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: ai_pricing_breakeven) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Model the monthly cost of AI support under per-resolution pricing and flat pricing. Use your real ticket) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (volume and an honest resolution-rate estimate, then state the resolution rate at which each pricing model becomes the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (cheaper option.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: We receive about 750 tickets a month. Gorgias AI Agent bills $1 per automated interaction on monthly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (billing, or $0.90 annual, so the AI part of the bill grows with every resolution. Macha starts at $299 for 750 tickets and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (breaks even against Gorgias only near 50% resolution, so our pilot must prove that rate first [Macha - iqOjQraqwcM @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (00:05:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: post_purchase_flow_design) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 19 of 83) Tj ET
 endstream
 endobj
@@ -824,44 +813,40 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4286 >>
+<< /Length 3927 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (breaks even against Gorgias only near 50% resolution, so our pilot must prove that rate first [Macha - iqOjQraqwcM @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (00:05:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: post_purchase_flow_design) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Design your Klaviyo post-purchase flow step by step. Give the delay before each email, its purpose, any offer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (and its expiry, when the review request fires, and the filters that keep cancelled or refunded buyers out of the sequence.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Email one is a thank-you after order. Email two carries a cross-sell offer that lasts three days, followed by a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (24-hour last chance. The review request waits until the product has been in hand about 7 to 10 days after delivery. Flow) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (filters require canceled zero and refunded zero since starting [Tarun Brar - eCom Email Marketing - coevagBV6wU @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:15:48].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: second_order_window) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Set the target window for each customer's second purchase and the touchpoints that drive it. State the number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (of days, the profit difference between first and second orders in your store, and the share of revenue email should carry.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Loyalty runs much higher when a buyer purchases again within 30 to 60 days, so our replenishment and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (cross-sell emails all land inside day 45. At a 3x ROAS our first order leaves about $26, while the second order earns) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (about $60. We target email at 35 to 50 percent of attributed revenue [Derek Stroh - cerX0RFHJ0c @ 00:09:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: subscription_retention_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: If you sell replenishable products, outline your subscription retention plan. Describe the subscription platform,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the flows that fire around renewal and cancellation, and the three-month milestone you will track, since early tenure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (strongly predicts longer customer life.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: We pair Recharge with Klaviyo, modeled on the Scooch result where churn fell 33%, subscriber LTV tripled) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (and ad spend dropped 48% while revenue slipped 5%. Our flows remind subscribers before renewal and offer a skip) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (before cancellation. We track the share reaching month three, because customers kept three months tend to stay longer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm ([Milan Raviji?Klaviyo & Email Marketing - 6xiaPZPDBCQ @ 00:06:42].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Worksheet 5 is complete when the return policy is live, the weekly returns reserve is funded, every supplier damage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (window is logged, the chargeback evidence template exists, AI routing rules and the pricing break-even are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (documented, and every post-purchase flow excludes canceled and refunded buyers.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.95 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.72 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Design your Klaviyo post-purchase flow step by step. Give the delay before each email, its purpose, any offer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (and its expiry, when the review request fires, and the filters that keep cancelled or refunded buyers out of the sequence.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Email one is a thank-you after order. Email two carries a cross-sell offer that lasts three days, followed by a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (24-hour last chance. The review request waits until the product has been in hand about 7 to 10 days after delivery. Flow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (filters require canceled zero and refunded zero since starting [Tarun Brar - eCom Email Marketing - coevagBV6wU @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (00:15:48].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: second_order_window) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Set the target window for each customer's second purchase and the touchpoints that drive it. State the number) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (of days, the profit difference between first and second orders in your store, and the share of revenue email should carry.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Loyalty runs much higher when a buyer purchases again within 30 to 60 days, so our replenishment and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (cross-sell emails all land inside day 45. At a 3x ROAS our first order leaves about $26, while the second order earns) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (about $60. We target email at 35 to 50 percent of attributed revenue [Derek Stroh - cerX0RFHJ0c @ 00:09:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: subscription_retention_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: If you sell replenishable products, outline your subscription retention plan. Describe the subscription platform,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (the flows that fire around renewal and cancellation, and the three-month milestone you will track, since early tenure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (strongly predicts longer customer life.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: We pair Recharge with Klaviyo, modeled on the Scooch result where churn fell 33%, subscriber LTV tripled) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (and ad spend dropped 48% while revenue slipped 5%. Our flows remind subscribers before renewal and offer a skip) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (before cancellation. We track the share reaching month three, because customers kept three months tend to stay longer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([Milan Raviji?Klaviyo & Email Marketing - 6xiaPZPDBCQ @ 00:06:42].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 358.82 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (Worksheet 5 is complete when the return policy is live, the weekly returns reserve is funded, every supplier damage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (window is logged, the chargeback evidence template exists, AI routing rules and the pricing break-even are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (documented, and every post-purchase flow excludes canceled and refunded buyers.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 274.50 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 242.85 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 220.62 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 20 of 83) Tj ET
 endstream
 endobj
@@ -889,7 +874,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3647 >>
+<< /Length 3920 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -898,35 +883,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Treat the product feed as the targeting layer for Shopping and Performance Max, protect the account from suspensions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (and lost product history, then lift conversion and scale spend only when breakeven ROAS, CAC payback, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (fulfillment capacity say the math works.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Export your Merchant Center feed and search terms report before editing any title, price, or identifier.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Make one change per SKU at a time and give each test one to two weeks with enough budget to read the result.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Lock product IDs and confirm sale prices match the live site before every sync or app migration.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Measure conversion rate and page load speed before running any other conversion experiment.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Do not raise ad budgets until breakeven ROAS, CAC payback, and fulfillment surge capacity are written down and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (pass.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: title_rewrite_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Rewrite the Shopping titles for your top five products. For each, record the current title, the converting search) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (term pulled from your search terms report, and the new title that front-loads that term while using most of the 150) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (characters.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Home Reserve retitled its 'Alley sofa' listing to a kid and pet friendly washable sectional sofa and saw a 10x) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (jump in clicks and impressions, with sales rising. Our 'Nordic Parka' becomes 'Men's Waterproof Insulated Winter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Jacket - Nordic Parka', matching the search term that already converts, with size and color filling the remaining) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (characters [Grow My Ads - hY8ZBC3A4uQ @ 00:10:45].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: feed_attribute_integrity) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Audit the feed attributes that must match your live site exactly: price, sale price, and availability. Record how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (often you check them, which tool syncs the catalog, and where edits must be made so the next sync does not overwrite) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Treat the product feed as the targeting layer for Shopping and Performance Max, protect the account from suspensions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (and lost product history, then lift conversion and scale spend only when breakeven ROAS, CAC payback, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (fulfillment capacity say the math works.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Export your Merchant Center feed and search terms report before editing any title, price, or identifier.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Make one change per SKU at a time and give each test one to two weeks with enough budget to read the result.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Lock product IDs and confirm sale prices match the live site before every sync or app migration.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Measure conversion rate and page load speed before running any other conversion experiment.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Do not raise ad budgets until breakeven ROAS, CAC payback, and fulfillment surge capacity are written down and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (pass.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: title_rewrite_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Rewrite the Shopping titles for your top five products. For each, record the current title, the converting search) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (term pulled from your search terms report, and the new title that front-loads that term while using most of the 150) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (characters.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Home Reserve retitled its 'Alley sofa' listing to a kid and pet friendly washable sectional sofa and saw a 10x) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (jump in clicks and impressions, with sales rising. Our 'Nordic Parka' becomes 'Men's Waterproof Insulated Winter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Jacket - Nordic Parka', matching the search term that already converts, with size and color filling the remaining) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (characters [Grow My Ads - hY8ZBC3A4uQ @ 00:10:45].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: feed_attribute_integrity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Audit the feed attributes that must match your live site exactly: price, sale price, and availability. Record how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (often you check them, which tool syncs the catalog, and where edits must be made so the next sync does not overwrite) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: We add a sale price to every product because the green sale price boosts clicks, but a mismatch with the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (website gets the product suspended. DataFeedWatch runs our catalog, so edits happen inside the app, since manual) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 22 of 83) Tj ET
 endstream
 endobj
@@ -934,53 +920,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5414 >>
+<< /Length 5523 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: We add a sale price to every product because the green sale price boosts clicks, but a mismatch with the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (website gets the product suspended. DataFeedWatch runs our catalog, so edits happen inside the app, since manual) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Merchant Center changes get overridden on the next sync. Prices are checked against the live site every Monday [Max) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Crakanthorp - H4yH9xs030Q @ 00:13:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: product_id_and_identifier_lock) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: List the product IDs you have locked before any feed cleanup or app migration, and record the identifier plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (for products without a GTIN, including the unique MPN format you will assign so Google keeps learning about each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (product.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Before moving from the native channel to a feed app, we exported every product ID and mapped the app to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (reuse them, because a changed ID creates a new product for Google and performance drops. Our house-made) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (accessories have no GTIN, so each gets a unique MPN in the format BRAND-CATEGORY-0001 rather than a blank) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (identifier [KeyCommerce - S1NhYxaPnic @ 00:06:21].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: custom_label_segments) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Define the custom labels you will apply to segment the catalog for bidding. Specify each label's values for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (margin tier, price bucket, and season, the tool that writes them, and any bucket that deserves its own target ROAS.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Custom label 0 holds margin tier: high above 30%, mid at 15 to 30%, low below 15%. Label 1 holds price) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (buckets from 100 to 10,000, with a 2,000-plus bucket carrying its own tROAS. Label 2 marks winter, summer or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (evergreen. A Google Sheets supplemental feed writes all three [Tim Sutton | Google Ads | Launchpresso -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (APb0cOGKROE @ 00:05:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: merchant_center_approval_checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Confirm every store page and business detail Merchant Center reviews before approval. Record the live URL) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (for contact, refund, shipping, privacy and terms pages, where business details appear, and any promotion end times set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (to avoid early cutoffs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Contact, refund, shipping, privacy and terms pages are all linked in the footer, and our business address and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (phone number show on the contact page, because a perfect feed alone does not guarantee approval. Our Black Friday) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (promotion ends at 11:59 p.m., since Google ends promotions at midnight the day before [Wixpa Google Shopping Feed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (- RHJvGN_6sf0 @ 00:04:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: title_test_discipline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Plan a controlled title test. Name the SKU, the single change you will make, the test length in weeks, the daily) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (budget behind it, and the metrics you will read, including CTR, CPC, conversion rate, and ROAS, before calling a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (winner.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: We will change only the title on our best-selling jacket SKU and hold everything else steady for two weeks.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Because $40 to $50 a day is not enough data, the test runs at $150 a day. We compare CTR, CPC, conversion rate and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (ROAS against the prior two weeks before deciding [Ecom Chris - d9kULGtUBD4 @ 00:28:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: conversion_baseline_and_speed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Record your current store conversion rate against the 1 to 3% average and the 6 to 8% top tier. Then log your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (mobile page load time, the largest speed drag found, and the estimated conversion loss from each second of delay.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Merchant Center changes get overridden on the next sync. Prices are checked against the live site every Monday [Max) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Crakanthorp - H4yH9xs030Q @ 00:13:46].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: product_id_and_identifier_lock) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: List the product IDs you have locked before any feed cleanup or app migration, and record the identifier plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (for products without a GTIN, including the unique MPN format you will assign so Google keeps learning about each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (product.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Before moving from the native channel to a feed app, we exported every product ID and mapped the app to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (reuse them, because a changed ID creates a new product for Google and performance drops. Our house-made) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (accessories have no GTIN, so each gets a unique MPN in the format BRAND-CATEGORY-0001 rather than a blank) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (identifier [KeyCommerce - S1NhYxaPnic @ 00:06:21].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: custom_label_segments) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Define the custom labels you will apply to segment the catalog for bidding. Specify each label's values for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (margin tier, price bucket, and season, the tool that writes them, and any bucket that deserves its own target ROAS.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Custom label 0 holds margin tier: high above 30%, mid at 15 to 30%, low below 15%. Label 1 holds price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (buckets from 100 to 10,000, with a 2,000-plus bucket carrying its own tROAS. Label 2 marks winter, summer or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (evergreen. A Google Sheets supplemental feed writes all three [Tim Sutton | Google Ads | Launchpresso -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (APb0cOGKROE @ 00:05:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: merchant_center_approval_checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Confirm every store page and business detail Merchant Center reviews before approval. Record the live URL) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (for contact, refund, shipping, privacy and terms pages, where business details appear, and any promotion end times set) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (to avoid early cutoffs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Contact, refund, shipping, privacy and terms pages are all linked in the footer, and our business address and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (phone number show on the contact page, because a perfect feed alone does not guarantee approval. Our Black Friday) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (promotion ends at 11:59 p.m., since Google ends promotions at midnight the day before [Wixpa Google Shopping Feed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (- RHJvGN_6sf0 @ 00:04:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: title_test_discipline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Plan a controlled title test. Name the SKU, the single change you will make, the test length in weeks, the daily) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (budget behind it, and the metrics you will read, including CTR, CPC, conversion rate, and ROAS, before calling a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (winner.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: We will change only the title on our best-selling jacket SKU and hold everything else steady for two weeks.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Because $40 to $50 a day is not enough data, the test runs at $150 a day. We compare CTR, CPC, conversion rate and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (ROAS against the prior two weeks before deciding [Ecom Chris - d9kULGtUBD4 @ 00:28:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: conversion_baseline_and_speed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Record your current store conversion rate against the 1 to 3% average and the 6 to 8% top tier. Then log your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (mobile page load time, the largest speed drag found, and the estimated conversion loss from each second of delay.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Our store converts at 1.4%, inside the 1 to 3% band but far from the 6 to 8% top tier. Product pages load in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (4.2 seconds, mostly from oversized high-resolution images. At a 7% conversion loss per second of delay, compressing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (images with Tiny Image Optimizer comes before any other CRO test [Chase Chappell - daDsoHXE52A @ 00:01:49].) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 23 of 83) Tj ET
 endstream
 endobj
@@ -988,47 +974,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4611 >>
+<< /Length 4070 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Our store converts at 1.4%, inside the 1 to 3% band but far from the 6 to 8% top tier. Product pages load in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (4.2 seconds, mostly from oversized high-resolution images. At a 7% conversion loss per second of delay, compressing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (images with Tiny Image Optimizer comes before any other CRO test [Chase Chappell - daDsoHXE52A @ 00:01:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: breakeven_roas_by_budget) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Calculate breakeven ROAS for three planned monthly ad budgets using your fixed costs and variable margin.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Show the arithmetic for each level, then state which budget you will fund and the MER you will watch instead of pixel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (attribution.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: In Callinan's model, breakeven ROAS runs 22 at $10k of spend, 6 at $50k and 4 at $100k, because fixed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (costs spread across more contribution as spend rises. Our version uses $40k of fixed costs and a 40% variable margin.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (We will fund the middle budget and judge it on blended MER, not pixel-reported ROAS [Adam Callinan -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (VCXWZQgbKXw @ 00:25:39].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: cac_payback_gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Calculate CAC payback in days for your current acquisition channels. State whether it falls inside the 30 to 60) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (day window, and if it runs six months or longer, name the working capital source that will finance growth.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Our blended CAC is $48 and each first order contributes $30 before acquisition cost, so $18 remains) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (unrecovered until the second order, which typically lands around day 50. That places payback at roughly 50 days,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (inside the 30 to 60 day window, so we can scale without lining up outside working capital first [Leading Social -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (KpmUvCBEKK4 @ 00:01:48].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: scaling_readiness_gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Before increasing spend, record your scaling readiness: months of flat revenue, MER trend, fulfillment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (capacity for surge volume including separate picking and packing checks, and whether you will scale in-house or bring) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (in an agency, with your reasoning.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Revenue has sat near $80k a month for three months while MER keeps rising, the signal to bring in an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (agency instead of forcing more self-run spend. Our 3PL has confirmed a separate picker and packer for the holiday) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (surge, giving two points of verification. We will pull back 5% of marketing spend in cyber [Growth Manifesto Podcast) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (- 7v_KO8bj_G0 @ 00:29:01].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Worksheet 6 is complete when the top five titles are rewritten around converting search terms, price and product ID) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (integrity checks are scheduled, custom labels are live, approval pages are confirmed, a controlled title test is planned,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (and breakeven ROAS, CAC payback, and surge fulfillment capacity all pass before any budget increase.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.27 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: breakeven_roas_by_budget) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Calculate breakeven ROAS for three planned monthly ad budgets using your fixed costs and variable margin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Show the arithmetic for each level, then state which budget you will fund and the MER you will watch instead of pixel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (attribution.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: In Callinan's model, breakeven ROAS runs 22 at $10k of spend, 6 at $50k and 4 at $100k, because fixed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (costs spread across more contribution as spend rises. Our version uses $40k of fixed costs and a 40% variable margin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (We will fund the middle budget and judge it on blended MER, not pixel-reported ROAS [Adam Callinan -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (VCXWZQgbKXw @ 00:25:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: cac_payback_gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Calculate CAC payback in days for your current acquisition channels. State whether it falls inside the 30 to 60) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (day window, and if it runs six months or longer, name the working capital source that will finance growth.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Our blended CAC is $48 and each first order contributes $30 before acquisition cost, so $18 remains) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (unrecovered until the second order, which typically lands around day 50. That places payback at roughly 50 days,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (inside the 30 to 60 day window, so we can scale without lining up outside working capital first [Leading Social -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (KpmUvCBEKK4 @ 00:01:48].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: scaling_readiness_gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Before increasing spend, record your scaling readiness: months of flat revenue, MER trend, fulfillment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (capacity for surge volume including separate picking and packing checks, and whether you will scale in-house or bring) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (in an agency, with your reasoning.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Revenue has sat near $80k a month for three months while MER keeps rising, the signal to bring in an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (agency instead of forcing more self-run spend. Our 3PL has confirmed a separate picker and packer for the holiday) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (surge, giving two points of verification. We will pull back 5% of marketing spend in cyber [Growth Manifesto Podcast) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (- 7v_KO8bj_G0 @ 00:29:01].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Worksheet 6 is complete when the top five titles are rewritten around converting search terms, price and product ID) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (integrity checks are scheduled, custom labels are live, approval pages are confirmed, a controlled title test is planned,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (and breakeven ROAS, CAC payback, and surge fulfillment capacity all pass before any budget increase.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 24 of 83) Tj ET
 endstream
 endobj
@@ -5962,584 +5944,584 @@ xref
 0000001189 00000 n 
 0000001973 00000 n 
 0000002119 00000 n 
-0000005849 00000 n 
-0000005997 00000 n 
-0000011506 00000 n 
-0000011654 00000 n 
-0000016043 00000 n 
-0000016191 00000 n 
-0000016850 00000 n 
-0000016998 00000 n 
-0000020589 00000 n 
-0000020737 00000 n 
-0000026353 00000 n 
-0000026501 00000 n 
-0000031085 00000 n 
-0000031233 00000 n 
-0000031956 00000 n 
-0000032104 00000 n 
-0000035655 00000 n 
-0000035803 00000 n 
-0000041253 00000 n 
-0000041401 00000 n 
-0000046374 00000 n 
-0000046522 00000 n 
-0000047246 00000 n 
-0000047394 00000 n 
-0000050965 00000 n 
-0000051113 00000 n 
-0000056627 00000 n 
-0000056775 00000 n 
-0000061725 00000 n 
-0000061873 00000 n 
-0000062597 00000 n 
-0000062745 00000 n 
-0000066529 00000 n 
-0000066677 00000 n 
-0000072394 00000 n 
-0000072542 00000 n 
-0000076881 00000 n 
-0000077029 00000 n 
-0000077689 00000 n 
-0000077837 00000 n 
-0000081537 00000 n 
-0000081685 00000 n 
-0000087152 00000 n 
-0000087300 00000 n 
-0000091964 00000 n 
-0000092112 00000 n 
-0000092772 00000 n 
-0000092948 00000 n 
-0000093125 00000 n 
-0000093301 00000 n 
-0000093478 00000 n 
-0000093654 00000 n 
-0000093831 00000 n 
-0000094031 00000 n 
-0000099096 00000 n 
-0000099272 00000 n 
-0000099449 00000 n 
-0000099625 00000 n 
-0000099802 00000 n 
-0000099978 00000 n 
-0000100155 00000 n 
-0000100332 00000 n 
-0000100510 00000 n 
-0000100724 00000 n 
-0000105809 00000 n 
-0000105985 00000 n 
-0000106162 00000 n 
-0000106338 00000 n 
-0000106515 00000 n 
-0000106691 00000 n 
-0000106868 00000 n 
-0000107043 00000 n 
-0000107218 00000 n 
-0000107432 00000 n 
-0000112820 00000 n 
-0000112997 00000 n 
-0000113175 00000 n 
-0000113351 00000 n 
-0000113528 00000 n 
-0000113705 00000 n 
-0000113883 00000 n 
-0000114083 00000 n 
-0000119391 00000 n 
-0000119567 00000 n 
-0000119744 00000 n 
-0000119920 00000 n 
-0000120097 00000 n 
-0000120274 00000 n 
-0000120452 00000 n 
-0000120628 00000 n 
-0000120805 00000 n 
-0000121021 00000 n 
-0000126061 00000 n 
-0000126238 00000 n 
-0000126416 00000 n 
-0000126593 00000 n 
-0000126771 00000 n 
-0000126948 00000 n 
-0000127126 00000 n 
-0000127301 00000 n 
-0000127477 00000 n 
-0000127701 00000 n 
-0000133208 00000 n 
-0000133385 00000 n 
-0000133563 00000 n 
-0000133739 00000 n 
-0000133916 00000 n 
-0000134093 00000 n 
-0000134271 00000 n 
-0000134479 00000 n 
-0000139406 00000 n 
-0000139583 00000 n 
-0000139761 00000 n 
-0000139937 00000 n 
-0000140114 00000 n 
-0000140292 00000 n 
-0000140471 00000 n 
-0000140647 00000 n 
-0000140824 00000 n 
-0000141048 00000 n 
-0000146232 00000 n 
-0000146409 00000 n 
-0000146587 00000 n 
-0000146764 00000 n 
-0000146942 00000 n 
-0000147118 00000 n 
-0000147295 00000 n 
-0000147472 00000 n 
-0000147650 00000 n 
-0000147874 00000 n 
-0000153131 00000 n 
-0000153308 00000 n 
-0000153486 00000 n 
-0000153662 00000 n 
-0000153839 00000 n 
-0000154016 00000 n 
-0000154194 00000 n 
-0000154402 00000 n 
-0000160040 00000 n 
-0000160216 00000 n 
-0000160393 00000 n 
-0000160570 00000 n 
-0000160748 00000 n 
-0000160925 00000 n 
-0000161103 00000 n 
-0000161278 00000 n 
-0000161453 00000 n 
-0000161677 00000 n 
-0000167054 00000 n 
-0000167231 00000 n 
-0000167409 00000 n 
-0000167586 00000 n 
-0000167764 00000 n 
-0000167940 00000 n 
-0000168117 00000 n 
-0000168325 00000 n 
-0000173688 00000 n 
-0000173865 00000 n 
-0000174043 00000 n 
-0000174218 00000 n 
-0000174394 00000 n 
-0000174572 00000 n 
-0000174751 00000 n 
-0000174959 00000 n 
-0000180508 00000 n 
-0000180685 00000 n 
-0000180863 00000 n 
-0000181040 00000 n 
-0000181218 00000 n 
-0000181395 00000 n 
-0000181573 00000 n 
-0000181750 00000 n 
-0000181928 00000 n 
-0000182152 00000 n 
-0000187642 00000 n 
-0000187819 00000 n 
-0000187997 00000 n 
-0000188174 00000 n 
-0000188352 00000 n 
-0000188528 00000 n 
-0000188705 00000 n 
-0000188913 00000 n 
-0000194093 00000 n 
-0000194270 00000 n 
-0000194448 00000 n 
-0000194625 00000 n 
-0000194803 00000 n 
-0000194980 00000 n 
-0000195158 00000 n 
-0000195334 00000 n 
-0000195511 00000 n 
-0000195735 00000 n 
-0000201116 00000 n 
-0000201292 00000 n 
-0000201469 00000 n 
-0000201647 00000 n 
-0000201826 00000 n 
-0000202004 00000 n 
-0000202183 00000 n 
-0000202357 00000 n 
-0000202573 00000 n 
-0000208057 00000 n 
-0000208234 00000 n 
-0000208411 00000 n 
-0000208589 00000 n 
-0000208766 00000 n 
-0000208944 00000 n 
-0000209121 00000 n 
-0000209299 00000 n 
-0000209515 00000 n 
-0000214805 00000 n 
-0000214981 00000 n 
-0000215158 00000 n 
-0000215335 00000 n 
-0000215513 00000 n 
-0000215690 00000 n 
-0000215868 00000 n 
-0000216044 00000 n 
-0000216220 00000 n 
-0000216444 00000 n 
-0000221826 00000 n 
-0000222003 00000 n 
-0000222181 00000 n 
-0000222359 00000 n 
-0000222538 00000 n 
-0000222715 00000 n 
-0000222893 00000 n 
-0000223101 00000 n 
-0000228574 00000 n 
-0000228752 00000 n 
-0000228931 00000 n 
-0000229108 00000 n 
-0000229286 00000 n 
-0000229463 00000 n 
-0000229641 00000 n 
-0000229816 00000 n 
-0000230032 00000 n 
-0000235940 00000 n 
-0000236118 00000 n 
-0000236295 00000 n 
-0000236473 00000 n 
-0000236650 00000 n 
-0000236828 00000 n 
-0000237005 00000 n 
-0000237183 00000 n 
-0000237399 00000 n 
-0000242817 00000 n 
-0000242994 00000 n 
-0000243172 00000 n 
-0000243349 00000 n 
-0000243527 00000 n 
-0000243704 00000 n 
-0000243882 00000 n 
-0000244090 00000 n 
-0000250001 00000 n 
-0000250178 00000 n 
-0000250356 00000 n 
-0000250533 00000 n 
-0000250711 00000 n 
-0000250888 00000 n 
-0000251066 00000 n 
-0000251240 00000 n 
-0000251415 00000 n 
-0000251639 00000 n 
-0000257091 00000 n 
-0000257269 00000 n 
-0000257448 00000 n 
-0000257625 00000 n 
-0000257803 00000 n 
-0000257980 00000 n 
-0000258158 00000 n 
-0000258366 00000 n 
-0000263308 00000 n 
-0000263485 00000 n 
-0000263663 00000 n 
-0000263841 00000 n 
-0000264020 00000 n 
-0000264196 00000 n 
-0000264373 00000 n 
-0000264549 00000 n 
-0000264726 00000 n 
-0000264950 00000 n 
-0000270096 00000 n 
-0000270273 00000 n 
-0000270451 00000 n 
-0000270628 00000 n 
-0000270806 00000 n 
-0000270983 00000 n 
-0000271161 00000 n 
-0000271338 00000 n 
-0000271516 00000 n 
-0000271740 00000 n 
-0000276865 00000 n 
-0000277041 00000 n 
-0000277218 00000 n 
-0000277396 00000 n 
-0000277575 00000 n 
-0000277751 00000 n 
-0000277928 00000 n 
-0000278136 00000 n 
-0000283290 00000 n 
-0000283467 00000 n 
-0000283645 00000 n 
-0000283823 00000 n 
-0000284002 00000 n 
-0000284179 00000 n 
-0000284357 00000 n 
-0000284533 00000 n 
-0000284710 00000 n 
-0000284934 00000 n 
-0000290017 00000 n 
-0000290195 00000 n 
-0000290374 00000 n 
-0000290552 00000 n 
-0000290731 00000 n 
-0000290907 00000 n 
-0000291084 00000 n 
-0000291258 00000 n 
-0000291433 00000 n 
-0000291657 00000 n 
-0000297167 00000 n 
-0000297344 00000 n 
-0000297522 00000 n 
-0000297699 00000 n 
-0000297877 00000 n 
-0000298054 00000 n 
-0000298232 00000 n 
-0000298440 00000 n 
-0000303796 00000 n 
-0000303972 00000 n 
-0000304149 00000 n 
-0000304326 00000 n 
-0000304504 00000 n 
-0000304681 00000 n 
-0000304859 00000 n 
-0000305067 00000 n 
-0000310432 00000 n 
-0000310608 00000 n 
-0000310785 00000 n 
-0000310960 00000 n 
-0000311136 00000 n 
-0000311313 00000 n 
-0000311491 00000 n 
-0000311667 00000 n 
-0000311844 00000 n 
-0000312068 00000 n 
-0000317257 00000 n 
-0000317433 00000 n 
-0000317610 00000 n 
-0000317788 00000 n 
-0000317967 00000 n 
-0000318144 00000 n 
-0000318322 00000 n 
-0000318497 00000 n 
-0000318673 00000 n 
-0000318897 00000 n 
-0000323741 00000 n 
-0000323918 00000 n 
-0000324096 00000 n 
-0000324273 00000 n 
-0000324451 00000 n 
-0000324628 00000 n 
-0000324806 00000 n 
-0000325014 00000 n 
-0000329981 00000 n 
-0000330158 00000 n 
-0000330336 00000 n 
-0000330514 00000 n 
-0000330693 00000 n 
-0000330871 00000 n 
-0000331050 00000 n 
-0000331226 00000 n 
-0000331403 00000 n 
-0000331627 00000 n 
-0000336497 00000 n 
-0000336673 00000 n 
-0000336850 00000 n 
-0000337027 00000 n 
-0000337205 00000 n 
-0000337382 00000 n 
-0000337560 00000 n 
-0000337737 00000 n 
-0000337915 00000 n 
-0000338139 00000 n 
-0000343350 00000 n 
-0000343527 00000 n 
-0000343705 00000 n 
-0000343882 00000 n 
-0000344060 00000 n 
-0000344238 00000 n 
-0000344417 00000 n 
-0000344625 00000 n 
-0000349718 00000 n 
-0000349894 00000 n 
-0000350071 00000 n 
-0000350247 00000 n 
-0000350424 00000 n 
-0000350600 00000 n 
-0000350777 00000 n 
-0000350954 00000 n 
-0000351132 00000 n 
-0000351356 00000 n 
-0000356893 00000 n 
-0000357069 00000 n 
-0000357246 00000 n 
-0000357423 00000 n 
-0000357601 00000 n 
-0000357778 00000 n 
-0000357956 00000 n 
-0000358133 00000 n 
-0000358310 00000 n 
-0000358534 00000 n 
-0000363783 00000 n 
-0000363960 00000 n 
-0000364138 00000 n 
-0000364315 00000 n 
-0000364493 00000 n 
-0000364670 00000 n 
-0000364848 00000 n 
-0000365056 00000 n 
-0000370308 00000 n 
-0000370485 00000 n 
-0000370663 00000 n 
-0000370841 00000 n 
-0000371020 00000 n 
-0000371197 00000 n 
-0000371375 00000 n 
-0000371551 00000 n 
-0000371728 00000 n 
-0000371952 00000 n 
-0000377397 00000 n 
-0000377574 00000 n 
-0000377752 00000 n 
-0000377928 00000 n 
-0000378105 00000 n 
-0000378282 00000 n 
-0000378460 00000 n 
-0000378635 00000 n 
-0000378851 00000 n 
-0000384097 00000 n 
-0000384275 00000 n 
-0000384452 00000 n 
-0000384630 00000 n 
-0000384807 00000 n 
-0000384985 00000 n 
-0000385162 00000 n 
-0000385340 00000 n 
-0000385556 00000 n 
-0000390480 00000 n 
-0000390657 00000 n 
-0000390835 00000 n 
-0000391012 00000 n 
-0000391190 00000 n 
-0000391367 00000 n 
-0000391545 00000 n 
-0000391722 00000 n 
-0000391900 00000 n 
-0000392124 00000 n 
-0000397287 00000 n 
-0000397464 00000 n 
-0000397642 00000 n 
-0000397818 00000 n 
-0000397995 00000 n 
-0000398172 00000 n 
-0000398350 00000 n 
-0000398527 00000 n 
-0000398704 00000 n 
-0000398928 00000 n 
-0000404175 00000 n 
-0000404352 00000 n 
-0000404530 00000 n 
-0000404706 00000 n 
-0000404883 00000 n 
-0000405060 00000 n 
-0000405238 00000 n 
-0000405446 00000 n 
-0000410409 00000 n 
-0000410586 00000 n 
-0000410764 00000 n 
-0000410942 00000 n 
-0000411121 00000 n 
-0000411299 00000 n 
-0000411478 00000 n 
-0000411655 00000 n 
-0000411833 00000 n 
-0000412057 00000 n 
-0000417347 00000 n 
-0000417524 00000 n 
-0000417702 00000 n 
-0000417878 00000 n 
-0000418055 00000 n 
-0000418232 00000 n 
-0000418410 00000 n 
-0000418586 00000 n 
-0000418763 00000 n 
-0000418987 00000 n 
-0000424043 00000 n 
-0000424220 00000 n 
-0000424398 00000 n 
-0000424574 00000 n 
-0000424751 00000 n 
-0000424928 00000 n 
-0000425106 00000 n 
-0000425281 00000 n 
-0000425457 00000 n 
-0000425681 00000 n 
-0000430817 00000 n 
-0000430992 00000 n 
-0000431168 00000 n 
-0000431345 00000 n 
-0000431523 00000 n 
-0000431700 00000 n 
-0000431878 00000 n 
-0000432086 00000 n 
-0000437144 00000 n 
-0000437321 00000 n 
-0000437499 00000 n 
-0000437676 00000 n 
-0000437854 00000 n 
-0000438032 00000 n 
-0000438211 00000 n 
-0000438387 00000 n 
-0000438564 00000 n 
-0000438788 00000 n 
-0000443894 00000 n 
-0000444071 00000 n 
-0000444249 00000 n 
-0000444425 00000 n 
-0000444602 00000 n 
-0000444778 00000 n 
-0000444955 00000 n 
-0000445132 00000 n 
-0000445310 00000 n 
-0000445534 00000 n 
-0000450556 00000 n 
-0000450733 00000 n 
-0000450911 00000 n 
-0000451089 00000 n 
-0000451268 00000 n 
-0000451446 00000 n 
-0000451625 00000 n 
-0000451801 00000 n 
-0000451978 00000 n 
-0000452202 00000 n 
-0000457339 00000 n 
-0000457517 00000 n 
-0000457696 00000 n 
-0000457873 00000 n 
-0000458051 00000 n 
-0000458228 00000 n 
-0000458406 00000 n 
-0000458614 00000 n 
-0000463464 00000 n 
-0000463641 00000 n 
-0000463819 00000 n 
-0000463997 00000 n 
-0000464176 00000 n 
-0000464353 00000 n 
-0000464531 00000 n 
-0000464708 00000 n 
-0000464886 00000 n 
-0000465110 00000 n 
-0000470145 00000 n 
-0000470322 00000 n 
-0000470500 00000 n 
-0000470677 00000 n 
-0000470855 00000 n 
-0000471032 00000 n 
-0000471210 00000 n 
-0000471388 00000 n 
-0000471567 00000 n 
-0000471791 00000 n 
-0000477038 00000 n 
-0000477215 00000 n 
-0000477393 00000 n 
-0000477569 00000 n 
+0000006136 00000 n 
+0000006284 00000 n 
+0000011885 00000 n 
+0000012033 00000 n 
+0000015884 00000 n 
+0000016032 00000 n 
+0000016691 00000 n 
+0000016839 00000 n 
+0000020808 00000 n 
+0000020956 00000 n 
+0000026500 00000 n 
+0000026648 00000 n 
+0000030831 00000 n 
+0000030979 00000 n 
+0000031638 00000 n 
+0000031786 00000 n 
+0000035612 00000 n 
+0000035760 00000 n 
+0000041230 00000 n 
+0000041378 00000 n 
+0000045962 00000 n 
+0000046110 00000 n 
+0000046770 00000 n 
+0000046918 00000 n 
+0000050785 00000 n 
+0000050933 00000 n 
+0000056444 00000 n 
+0000056592 00000 n 
+0000061155 00000 n 
+0000061303 00000 n 
+0000061963 00000 n 
+0000062111 00000 n 
+0000066193 00000 n 
+0000066341 00000 n 
+0000071960 00000 n 
+0000072108 00000 n 
+0000076088 00000 n 
+0000076236 00000 n 
+0000076896 00000 n 
+0000077044 00000 n 
+0000081017 00000 n 
+0000081165 00000 n 
+0000086741 00000 n 
+0000086889 00000 n 
+0000091012 00000 n 
+0000091160 00000 n 
+0000091820 00000 n 
+0000091996 00000 n 
+0000092173 00000 n 
+0000092349 00000 n 
+0000092526 00000 n 
+0000092702 00000 n 
+0000092879 00000 n 
+0000093079 00000 n 
+0000098144 00000 n 
+0000098320 00000 n 
+0000098497 00000 n 
+0000098673 00000 n 
+0000098850 00000 n 
+0000099026 00000 n 
+0000099203 00000 n 
+0000099380 00000 n 
+0000099558 00000 n 
+0000099772 00000 n 
+0000104857 00000 n 
+0000105033 00000 n 
+0000105210 00000 n 
+0000105386 00000 n 
+0000105563 00000 n 
+0000105739 00000 n 
+0000105916 00000 n 
+0000106091 00000 n 
+0000106266 00000 n 
+0000106480 00000 n 
+0000111868 00000 n 
+0000112045 00000 n 
+0000112223 00000 n 
+0000112399 00000 n 
+0000112576 00000 n 
+0000112753 00000 n 
+0000112931 00000 n 
+0000113131 00000 n 
+0000118439 00000 n 
+0000118615 00000 n 
+0000118792 00000 n 
+0000118968 00000 n 
+0000119145 00000 n 
+0000119322 00000 n 
+0000119500 00000 n 
+0000119676 00000 n 
+0000119853 00000 n 
+0000120069 00000 n 
+0000125109 00000 n 
+0000125286 00000 n 
+0000125464 00000 n 
+0000125641 00000 n 
+0000125819 00000 n 
+0000125996 00000 n 
+0000126174 00000 n 
+0000126349 00000 n 
+0000126525 00000 n 
+0000126749 00000 n 
+0000132256 00000 n 
+0000132433 00000 n 
+0000132611 00000 n 
+0000132787 00000 n 
+0000132964 00000 n 
+0000133141 00000 n 
+0000133319 00000 n 
+0000133527 00000 n 
+0000138454 00000 n 
+0000138631 00000 n 
+0000138809 00000 n 
+0000138985 00000 n 
+0000139162 00000 n 
+0000139340 00000 n 
+0000139519 00000 n 
+0000139695 00000 n 
+0000139872 00000 n 
+0000140096 00000 n 
+0000145280 00000 n 
+0000145457 00000 n 
+0000145635 00000 n 
+0000145812 00000 n 
+0000145990 00000 n 
+0000146166 00000 n 
+0000146343 00000 n 
+0000146520 00000 n 
+0000146698 00000 n 
+0000146922 00000 n 
+0000152179 00000 n 
+0000152356 00000 n 
+0000152534 00000 n 
+0000152710 00000 n 
+0000152887 00000 n 
+0000153064 00000 n 
+0000153242 00000 n 
+0000153450 00000 n 
+0000159088 00000 n 
+0000159264 00000 n 
+0000159441 00000 n 
+0000159618 00000 n 
+0000159796 00000 n 
+0000159973 00000 n 
+0000160151 00000 n 
+0000160326 00000 n 
+0000160501 00000 n 
+0000160725 00000 n 
+0000166102 00000 n 
+0000166279 00000 n 
+0000166457 00000 n 
+0000166634 00000 n 
+0000166812 00000 n 
+0000166988 00000 n 
+0000167165 00000 n 
+0000167373 00000 n 
+0000172736 00000 n 
+0000172913 00000 n 
+0000173091 00000 n 
+0000173266 00000 n 
+0000173442 00000 n 
+0000173620 00000 n 
+0000173799 00000 n 
+0000174007 00000 n 
+0000179556 00000 n 
+0000179733 00000 n 
+0000179911 00000 n 
+0000180088 00000 n 
+0000180266 00000 n 
+0000180443 00000 n 
+0000180621 00000 n 
+0000180798 00000 n 
+0000180976 00000 n 
+0000181200 00000 n 
+0000186690 00000 n 
+0000186867 00000 n 
+0000187045 00000 n 
+0000187222 00000 n 
+0000187400 00000 n 
+0000187576 00000 n 
+0000187753 00000 n 
+0000187961 00000 n 
+0000193141 00000 n 
+0000193318 00000 n 
+0000193496 00000 n 
+0000193673 00000 n 
+0000193851 00000 n 
+0000194028 00000 n 
+0000194206 00000 n 
+0000194382 00000 n 
+0000194559 00000 n 
+0000194783 00000 n 
+0000200164 00000 n 
+0000200340 00000 n 
+0000200517 00000 n 
+0000200695 00000 n 
+0000200874 00000 n 
+0000201052 00000 n 
+0000201231 00000 n 
+0000201405 00000 n 
+0000201621 00000 n 
+0000207105 00000 n 
+0000207282 00000 n 
+0000207459 00000 n 
+0000207637 00000 n 
+0000207814 00000 n 
+0000207992 00000 n 
+0000208169 00000 n 
+0000208347 00000 n 
+0000208563 00000 n 
+0000213853 00000 n 
+0000214029 00000 n 
+0000214206 00000 n 
+0000214383 00000 n 
+0000214561 00000 n 
+0000214738 00000 n 
+0000214916 00000 n 
+0000215092 00000 n 
+0000215268 00000 n 
+0000215492 00000 n 
+0000220874 00000 n 
+0000221051 00000 n 
+0000221229 00000 n 
+0000221407 00000 n 
+0000221586 00000 n 
+0000221763 00000 n 
+0000221941 00000 n 
+0000222149 00000 n 
+0000227622 00000 n 
+0000227800 00000 n 
+0000227979 00000 n 
+0000228156 00000 n 
+0000228334 00000 n 
+0000228511 00000 n 
+0000228689 00000 n 
+0000228864 00000 n 
+0000229080 00000 n 
+0000234988 00000 n 
+0000235166 00000 n 
+0000235343 00000 n 
+0000235521 00000 n 
+0000235698 00000 n 
+0000235876 00000 n 
+0000236053 00000 n 
+0000236231 00000 n 
+0000236447 00000 n 
+0000241865 00000 n 
+0000242042 00000 n 
+0000242220 00000 n 
+0000242397 00000 n 
+0000242575 00000 n 
+0000242752 00000 n 
+0000242930 00000 n 
+0000243138 00000 n 
+0000249049 00000 n 
+0000249226 00000 n 
+0000249404 00000 n 
+0000249581 00000 n 
+0000249759 00000 n 
+0000249936 00000 n 
+0000250114 00000 n 
+0000250288 00000 n 
+0000250463 00000 n 
+0000250687 00000 n 
+0000256139 00000 n 
+0000256317 00000 n 
+0000256496 00000 n 
+0000256673 00000 n 
+0000256851 00000 n 
+0000257028 00000 n 
+0000257206 00000 n 
+0000257414 00000 n 
+0000262356 00000 n 
+0000262533 00000 n 
+0000262711 00000 n 
+0000262889 00000 n 
+0000263068 00000 n 
+0000263244 00000 n 
+0000263421 00000 n 
+0000263597 00000 n 
+0000263774 00000 n 
+0000263998 00000 n 
+0000269144 00000 n 
+0000269321 00000 n 
+0000269499 00000 n 
+0000269676 00000 n 
+0000269854 00000 n 
+0000270031 00000 n 
+0000270209 00000 n 
+0000270386 00000 n 
+0000270564 00000 n 
+0000270788 00000 n 
+0000275913 00000 n 
+0000276089 00000 n 
+0000276266 00000 n 
+0000276444 00000 n 
+0000276623 00000 n 
+0000276799 00000 n 
+0000276976 00000 n 
+0000277184 00000 n 
+0000282338 00000 n 
+0000282515 00000 n 
+0000282693 00000 n 
+0000282871 00000 n 
+0000283050 00000 n 
+0000283227 00000 n 
+0000283405 00000 n 
+0000283581 00000 n 
+0000283758 00000 n 
+0000283982 00000 n 
+0000289065 00000 n 
+0000289243 00000 n 
+0000289422 00000 n 
+0000289600 00000 n 
+0000289779 00000 n 
+0000289955 00000 n 
+0000290132 00000 n 
+0000290306 00000 n 
+0000290481 00000 n 
+0000290705 00000 n 
+0000296215 00000 n 
+0000296392 00000 n 
+0000296570 00000 n 
+0000296747 00000 n 
+0000296925 00000 n 
+0000297102 00000 n 
+0000297280 00000 n 
+0000297488 00000 n 
+0000302844 00000 n 
+0000303020 00000 n 
+0000303197 00000 n 
+0000303374 00000 n 
+0000303552 00000 n 
+0000303729 00000 n 
+0000303907 00000 n 
+0000304115 00000 n 
+0000309480 00000 n 
+0000309656 00000 n 
+0000309833 00000 n 
+0000310008 00000 n 
+0000310184 00000 n 
+0000310361 00000 n 
+0000310539 00000 n 
+0000310715 00000 n 
+0000310892 00000 n 
+0000311116 00000 n 
+0000316305 00000 n 
+0000316481 00000 n 
+0000316658 00000 n 
+0000316836 00000 n 
+0000317015 00000 n 
+0000317192 00000 n 
+0000317370 00000 n 
+0000317545 00000 n 
+0000317721 00000 n 
+0000317945 00000 n 
+0000322789 00000 n 
+0000322966 00000 n 
+0000323144 00000 n 
+0000323321 00000 n 
+0000323499 00000 n 
+0000323676 00000 n 
+0000323854 00000 n 
+0000324062 00000 n 
+0000329029 00000 n 
+0000329206 00000 n 
+0000329384 00000 n 
+0000329562 00000 n 
+0000329741 00000 n 
+0000329919 00000 n 
+0000330098 00000 n 
+0000330274 00000 n 
+0000330451 00000 n 
+0000330675 00000 n 
+0000335545 00000 n 
+0000335721 00000 n 
+0000335898 00000 n 
+0000336075 00000 n 
+0000336253 00000 n 
+0000336430 00000 n 
+0000336608 00000 n 
+0000336785 00000 n 
+0000336963 00000 n 
+0000337187 00000 n 
+0000342398 00000 n 
+0000342575 00000 n 
+0000342753 00000 n 
+0000342930 00000 n 
+0000343108 00000 n 
+0000343286 00000 n 
+0000343465 00000 n 
+0000343673 00000 n 
+0000348766 00000 n 
+0000348942 00000 n 
+0000349119 00000 n 
+0000349295 00000 n 
+0000349472 00000 n 
+0000349648 00000 n 
+0000349825 00000 n 
+0000350002 00000 n 
+0000350180 00000 n 
+0000350404 00000 n 
+0000355941 00000 n 
+0000356117 00000 n 
+0000356294 00000 n 
+0000356471 00000 n 
+0000356649 00000 n 
+0000356826 00000 n 
+0000357004 00000 n 
+0000357181 00000 n 
+0000357358 00000 n 
+0000357582 00000 n 
+0000362831 00000 n 
+0000363008 00000 n 
+0000363186 00000 n 
+0000363363 00000 n 
+0000363541 00000 n 
+0000363718 00000 n 
+0000363896 00000 n 
+0000364104 00000 n 
+0000369356 00000 n 
+0000369533 00000 n 
+0000369711 00000 n 
+0000369889 00000 n 
+0000370068 00000 n 
+0000370245 00000 n 
+0000370423 00000 n 
+0000370599 00000 n 
+0000370776 00000 n 
+0000371000 00000 n 
+0000376445 00000 n 
+0000376622 00000 n 
+0000376800 00000 n 
+0000376976 00000 n 
+0000377153 00000 n 
+0000377330 00000 n 
+0000377508 00000 n 
+0000377683 00000 n 
+0000377899 00000 n 
+0000383145 00000 n 
+0000383323 00000 n 
+0000383500 00000 n 
+0000383678 00000 n 
+0000383855 00000 n 
+0000384033 00000 n 
+0000384210 00000 n 
+0000384388 00000 n 
+0000384604 00000 n 
+0000389528 00000 n 
+0000389705 00000 n 
+0000389883 00000 n 
+0000390060 00000 n 
+0000390238 00000 n 
+0000390415 00000 n 
+0000390593 00000 n 
+0000390770 00000 n 
+0000390948 00000 n 
+0000391172 00000 n 
+0000396335 00000 n 
+0000396512 00000 n 
+0000396690 00000 n 
+0000396866 00000 n 
+0000397043 00000 n 
+0000397220 00000 n 
+0000397398 00000 n 
+0000397575 00000 n 
+0000397752 00000 n 
+0000397976 00000 n 
+0000403223 00000 n 
+0000403400 00000 n 
+0000403578 00000 n 
+0000403754 00000 n 
+0000403931 00000 n 
+0000404108 00000 n 
+0000404286 00000 n 
+0000404494 00000 n 
+0000409457 00000 n 
+0000409634 00000 n 
+0000409812 00000 n 
+0000409990 00000 n 
+0000410169 00000 n 
+0000410347 00000 n 
+0000410526 00000 n 
+0000410703 00000 n 
+0000410881 00000 n 
+0000411105 00000 n 
+0000416395 00000 n 
+0000416572 00000 n 
+0000416750 00000 n 
+0000416926 00000 n 
+0000417103 00000 n 
+0000417280 00000 n 
+0000417458 00000 n 
+0000417634 00000 n 
+0000417811 00000 n 
+0000418035 00000 n 
+0000423091 00000 n 
+0000423268 00000 n 
+0000423446 00000 n 
+0000423622 00000 n 
+0000423799 00000 n 
+0000423976 00000 n 
+0000424154 00000 n 
+0000424329 00000 n 
+0000424505 00000 n 
+0000424729 00000 n 
+0000429865 00000 n 
+0000430040 00000 n 
+0000430216 00000 n 
+0000430393 00000 n 
+0000430571 00000 n 
+0000430748 00000 n 
+0000430926 00000 n 
+0000431134 00000 n 
+0000436192 00000 n 
+0000436369 00000 n 
+0000436547 00000 n 
+0000436724 00000 n 
+0000436902 00000 n 
+0000437080 00000 n 
+0000437259 00000 n 
+0000437435 00000 n 
+0000437612 00000 n 
+0000437836 00000 n 
+0000442942 00000 n 
+0000443119 00000 n 
+0000443297 00000 n 
+0000443473 00000 n 
+0000443650 00000 n 
+0000443826 00000 n 
+0000444003 00000 n 
+0000444180 00000 n 
+0000444358 00000 n 
+0000444582 00000 n 
+0000449604 00000 n 
+0000449781 00000 n 
+0000449959 00000 n 
+0000450137 00000 n 
+0000450316 00000 n 
+0000450494 00000 n 
+0000450673 00000 n 
+0000450849 00000 n 
+0000451026 00000 n 
+0000451250 00000 n 
+0000456387 00000 n 
+0000456565 00000 n 
+0000456744 00000 n 
+0000456921 00000 n 
+0000457099 00000 n 
+0000457276 00000 n 
+0000457454 00000 n 
+0000457662 00000 n 
+0000462512 00000 n 
+0000462689 00000 n 
+0000462867 00000 n 
+0000463045 00000 n 
+0000463224 00000 n 
+0000463401 00000 n 
+0000463579 00000 n 
+0000463756 00000 n 
+0000463934 00000 n 
+0000464158 00000 n 
+0000469193 00000 n 
+0000469370 00000 n 
+0000469548 00000 n 
+0000469725 00000 n 
+0000469903 00000 n 
+0000470080 00000 n 
+0000470258 00000 n 
+0000470436 00000 n 
+0000470615 00000 n 
+0000470839 00000 n 
+0000476086 00000 n 
+0000476263 00000 n 
+0000476441 00000 n 
+0000476617 00000 n 
 trailer
 << /Size 586 /Root 1 0 R >>
 startxref
-478740
+477788
 %%EOF

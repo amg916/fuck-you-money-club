@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who build reseller channels agree on two things: sequence and selectivity. Fix direct sales first. Recruit a narrow set of partners rather than 200 or 300 idle logos. Make the partner's money obvious with free training, no joining fees and tiered margins. Ted Finch's template runs authorized, gold and platinum tiers at 10/20/30% margins, with a $250K platinum quota and bonuses for deal registration. Payouts range from TAP's $2,500 a month for 12 months per sale to Ooma's majority-upfront model. Willingness to Pay prices partner payouts against a $21,500 direct CAC. MDF is chronically wasted: ZINFI cites up to 60% unused each quarter, and The Crancer Group recovered $5-7K and, in other cases, $20-50K of missed Microsoft co-op. The sharpest split is margin size. Luasai says resellers take 5-10%, while Viktor's guest says 20-30% usually is not going to be enough.
+Operators who build reseller channels agree on two things: sequence and selectivity. Fix direct sales first. Recruit a narrow set of partners rather than 200 or 300 idle logos. Make the partner's money obvious with free training, no joining fees and tiered margins. Ted Finch's template runs authorized, gold and platinum tiers at 10/20/30% margins, with a $250K platinum quota and bonuses for deal registration. Payouts range from TAP's $2,500 a month for 12 months per sale to Ooma's majority-upfront model. Willingness to Pay prices partner payouts against a $21,500 direct CAC. MDF is chronically wasted: ZINFI cites up to 60% unused each quarter, and The Crancer Group recovered $5-7K and, in other cases, $20-50K of missed Microsoft co-op. The sharpest split is margin size. Luasai says resellers take 5-10%, while Viktor's guest says 20-30% usually is not going to be enough. [chanimalvideos — hdz5UsJS-qY @ 00:27:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Unused Market Development Funds Per Quarter | As much as 60% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ZINFI Technologies, Inc. ([lET3Wc2a74o @ 00:00:35]) |
-| TAP Reseller Commission Per Sale | $2,500 per month for 12 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TAP Innovations ([6_xruMdmmjM @ 00:02:23]) |
-| Direct Customer Acquisition Cost Benchmark | $21,500 CAC | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Willingness to Pay ([_pp2kmBgn7s @ 00:13:06]) |
-| Combined Distributor Plus VAR Take | 5%, maximum 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Luasai ([9ijiF4Aas8o @ 00:14:38]) |
+| Unused Market Development Funds Per Quarter | As much as 60% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ZINFI Technologies, Inc. — lET3Wc2a74o @ 00:00:35] |
+| TAP Reseller Commission Per Sale | $2,500 per month for 12 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TAP Innovations — 6_xruMdmmjM @ 00:02:23] |
+| Direct Customer Acquisition Cost Benchmark | $21,500 CAC | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Willingness to Pay — _pp2kmBgn7s @ 00:13:06] |
+| Combined Distributor Plus VAR Take | 5%, maximum 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Luasai — 9ijiF4Aas8o @ 00:14:38] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one thesis: power, not chips or buildings, is the scarce input. AI racks have jumped from about 10 kW to 120-140 kW, single campuses draw 1-2 GW, and buildings that go up in 18 months to 3 years wait 4-5 years for grid connection while large transformers sit at 3-4 year lead times. The street mechanics follow: buy grid-connected or behind-the-meter sites, order long-lead electrical gear immediately, price capacity per megawatt at $100-150/kW/month, budget $7-12M/MW for the build before roughly $25M/MW of AI fit-out, and lock take-or-pay leases of 10-15 years. Disagreements are sharp: queue sizes in Texas range from 232 GW to over 400 GW, turbine waits from 2-3 years to more than 5, and Economy Media reports over half of projects canceled or delayed while Hyper sees years, if not decades, of pent-up demand.
+Practitioners converge on one thesis: power, not chips or buildings, is the scarce input. AI racks have jumped from about 10 kW to 120-140 kW, single campuses draw 1-2 GW, and buildings that go up in 18 months to 3 years wait 4-5 years for grid connection while large transformers sit at 3-4 year lead times. The street mechanics follow: buy grid-connected or behind-the-meter sites, order long-lead electrical gear immediately, price capacity per megawatt at $100-150/kW/month, budget $7-12M/MW for the build before roughly $25M/MW of AI fit-out, and lock take-or-pay leases of 10-15 years. Disagreements are sharp: queue sizes in Texas range from 232 GW to over 400 GW, turbine waits from 2-3 years to more than 5, and Economy Media reports over half of projects canceled or delayed while Hyper sees years, if not decades, of pent-up demand. [Break Even — gMNnJebMwzw @ 00:06:05]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| AI rack power density | 120-140 kW per AI rack versus about 10 kW a decade ago (more than 10x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Power Engineer ([BWtk0CSPH6g @ 00:00:18]) |
-| Data center build cost per megawatt | $7-12M per MW; 10 MW over $100M; 100+ MW campus over $1B | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Your Finance Uncle ([BXuRdYxfF2k @ 00:03:08]) |
-| Break-even utilization | 60-65% utilization at about $150/kW/month plus 15% ancillary revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Your Finance Uncle ([BXuRdYxfF2k @ 00:09:33]) |
-| Annual cost of a 30 MW PUE gap | About $26M per year at $0.10/kWh (PUE 1.5 versus PUE 1.2 on 100 MW of IT) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BESS Engineer ([MnGAkKrZF_I @ 00:01:01]) |
+| AI rack power density | 120-140 kW per AI rack versus about 10 kW a decade ago (more than 10x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Power Engineer — BWtk0CSPH6g @ 00:00:18] |
+| Data center build cost per megawatt | $7-12M per MW; 10 MW over $100M; 100+ MW campus over $1B | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Your Finance Uncle — BXuRdYxfF2k @ 00:03:08] |
+| Break-even utilization | 60-65% utilization at about $150/kW/month plus 15% ancillary revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Your Finance Uncle — BXuRdYxfF2k @ 00:09:33] |
+| Annual cost of a 30 MW PUE gap | About $26M per year at $0.10/kWh (PUE 1.5 versus PUE 1.2 on 100 MW of IT) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BESS Engineer — MnGAkKrZF_I @ 00:01:01] |
 
 ## 1. The Practitioner Consensus: Power Is the Product
 

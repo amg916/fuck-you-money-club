@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree a battery storage lease is a grid-proximity play: LandGate wants 2 to 15 acres next to a substation or under half a mile away, Land Owl screens for 5 to 20 acres, power next door, a flat pad and access, and Gore Street Capital weighs land, planning, grid cost and lease length before buying ready-to-build projects. Leases run 20 to 30 years with upgrade rights. Street tools are cheap: Doxy's free site check allows 10 screenings a day and a $9.99 map, while Land Owl's map work exposes a listing asking 7.7 times its 2020 sale price. Modelers plan for 1.5 to 3.5% annual battery fade and a 20% reserve. On the tower side, SpaceX's reported push for 80,000 cell sites collides with a BNP Paribas $100 billion build estimate and critics dismissing rooftop microcells.
+Practitioners agree a battery storage lease is a grid-proximity play: LandGate wants 2 to 15 acres next to a substation or under half a mile away, Land Owl screens for 5 to 20 acres, power next door, a flat pad and access, and Gore Street Capital weighs land, planning, grid cost and lease length before buying ready-to-build projects. Leases run 20 to 30 years with upgrade rights. Street tools are cheap: Doxy's free site check allows 10 screenings a day and a $9.99 map, while Land Owl's map work exposes a listing asking 7.7 times its 2020 sale price. Modelers plan for 1.5 to 3.5% annual battery fade and a 20% reserve. On the tower side, SpaceX's reported push for 80,000 cell sites collides with a BNP Paribas $100 billion build estimate and critics dismissing rooftop microcells. [The Space Flight — 0P3b6pUkElk @ 00:14:16]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Battery Storage Parcel Size | 2 to 15 acres | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LandApp by LandGate ([Yes7DTfUfJs @ 00:00:17]) |
-| Maximum Distance to Substation | Next to a substation or less than half a mile away | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LandApp by LandGate ([Yes7DTfUfJs @ 00:00:33]) |
-| Battery Storage Lease Term | 20 to 30 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LandApp by LandGate ([Yes7DTfUfJs @ 00:01:44]) |
-| SpaceX Cell-Site Access Target | At least 80,000 cell sites | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Space Flight ([0P3b6pUkElk @ 00:06:48]) |
+| Battery Storage Parcel Size | 2 to 15 acres | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LandApp by LandGate — Yes7DTfUfJs @ 00:00:17] |
+| Maximum Distance to Substation | Next to a substation or less than half a mile away | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LandApp by LandGate — Yes7DTfUfJs @ 00:00:33] |
+| Battery Storage Lease Term | 20 to 30 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LandApp by LandGate — Yes7DTfUfJs @ 00:01:44] |
+| SpaceX Cell-Site Access Target | At least 80,000 cell sites | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Space Flight — 0P3b6pUkElk @ 00:06:48] |
 
 ## Section 1: The Practitioner Consensus
 

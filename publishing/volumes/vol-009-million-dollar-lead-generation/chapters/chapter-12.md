@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators selling lead generation and services into finance converge on recurring, risk-shared revenue: $200-a-month maintenance plans over one-off builds, hybrid deals pairing a small retainer with per-lead bonuses, and 80 percent-plus yearly retention before any buyer pays a real multiple. Rafael Hernandez cuts the retainer from roughly $5K to $2K, resells unqualified leads on a fifty/fifty split, and hands the client's half back as lead credits. Daniel Fazio takes performance pay when clients allow it, while Max pushes flat fees. Introductions get locked with non-circumvention clauses, while placement agents insist trust, not returns, moves capital. On the regulatory side, practitioners map hard trip-wires: more than 25 retail recipients in 30 days, Form D within 15 days of close, and Reg BI's ban on sales contests and quotas.
+Operators selling lead generation and services into finance converge on recurring, risk-shared revenue: $200-a-month maintenance plans over one-off builds, hybrid deals pairing a small retainer with per-lead bonuses, and 80 percent-plus yearly retention before any buyer pays a real multiple. Rafael Hernandez cuts the retainer from roughly $5K to $2K, resells unqualified leads on a fifty/fifty split, and hands the client's half back as lead credits. Daniel Fazio takes performance pay when clients allow it, while Max pushes flat fees. Introductions get locked with non-circumvention clauses, while placement agents insist trust, not returns, moves capital. On the regulatory side, practitioners map hard trip-wires: more than 25 retail recipients in 30 days, Form D within 15 days of close, and Reg BI's ban on sales contests and quotas. [Rafael Hernandez ⚡️ — XPcFTfp7i8E @ 00:03:37]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Hybrid Retainer Versus Full Retainer | $2K per month hybrid retainer versus $5K per month full retainer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafael Hernandez ⚡️ ([XPcFTfp7i8E @ 00:05:05]) |
-| Form D Filing Window | Within 15 days of the SPV close | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | All Things SPVs ([F1OsgcF_bhg @ 00:09:25]) |
-| Retail Communication Threshold | More than 25 retail investors within any 30-calendar-day period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Financial Regulation Courses ([CmOezPFI5ew @ 00:00:28]) |
-| Retention Required For A Real Exit Multiple | 80 percent plus yearly retention for a six-plus exit multiple | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex Hormozi ([O1As2zxy0es @ 00:10:50]) |
+| Hybrid Retainer Versus Full Retainer | $2K per month hybrid retainer versus $5K per month full retainer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafael Hernandez ⚡️ ([Practitioner — XPcFTfp7i8E @ 00:05:05]) |
+| Form D Filing Window | Within 15 days of the SPV close | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [All Things SPVs — F1OsgcF_bhg @ 00:09:25] |
+| Retail Communication Threshold | More than 25 retail investors within any 30-calendar-day period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Financial Regulation Courses — CmOezPFI5ew @ 00:00:28] |
+| Retention Required For A Real Exit Multiple | 80 percent plus yearly retention for a six-plus exit multiple | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Hormozi — O1As2zxy0es @ 00:10:50] |
 
 ## Section 1: The Practitioner Consensus - Recurring Revenue, Protected Relationships, and Trust-Gated Capital
 

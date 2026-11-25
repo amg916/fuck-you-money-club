@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners running transactional desks agree the product is simple: front the full A-to-B purchase price, release it only after the B-to-C buyer's money sits in escrow, and collect the wire back the same day. Pricing clusters at 1 to 2 points on double closes, with Oroton laddering from 2 points down to 1.25 on volume and EZ Real Estate Platform's Pete charging 1% or less, while EMD funders charge 20 to 50% of a refundable deposit. Ryan Schrope reports $3.7M funded in 30 days for about $83K profit and $149K in a single December using other people's capital split 50/50. Disagreements: Clicks Geek runs no underwriting while Mandy Cartahenna underwrites acquisition only; time windows range from under 24 hours to three business days; and Greg pushes '$0' funding baked into a buyer premium against a race to the bottom.
+Practitioners running transactional desks agree the product is simple: front the full A-to-B purchase price, release it only after the B-to-C buyer's money sits in escrow, and collect the wire back the same day. Pricing clusters at 1 to 2 points on double closes, with Oroton laddering from 2 points down to 1.25 on volume and EZ Real Estate Platform's Pete charging 1% or less, while EMD funders charge 20 to 50% of a refundable deposit. Ryan Schrope reports $3.7M funded in 30 days for about $83K profit and $149K in a single December using other people's capital split 50/50. Disagreements: Clicks Geek runs no underwriting while Mandy Cartahenna underwrites acquisition only; time windows range from under 24 hours to three business days; and Greg pushes '$0' funding baked into a buyer premium against a race to the bottom. [Ryan Schrope — N4o948Y1Q-U @ 00:08:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Double-Close Fee on a $500K Purchase | 1.5% = $7,500; split about $3,750 each with a capital partner | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ryan Schrope ([wpikXXbAYnE @ 00:24:45]) |
-| 30-Day Funded Volume and Profit | $3.7M funded, about $83K profit, 15 deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ryan Schrope ([xdTSPoFABEY @ 00:00:30]) |
-| Oroton STF Volume Pricing Ladder | 2 points standard; 1.75 at 3+ deals; 1.5 at 6+; 1.25 at 9+ | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OrotonEquities ([vtoojcHUwHU @ 00:02:29]) |
-| EMD Funding Fee | 40% of the deposit ($2K on $5K); market range 20 to 50% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ryan Schrope ([wpikXXbAYnE @ 00:12:02]) |
+| Double-Close Fee on a $500K Purchase | 1.5% = $7,500; split about $3,750 each with a capital partner | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ryan Schrope — wpikXXbAYnE @ 00:24:45] |
+| 30-Day Funded Volume and Profit | $3.7M funded, about $83K profit, 15 deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ryan Schrope — xdTSPoFABEY @ 00:00:30] |
+| Oroton STF Volume Pricing Ladder | 2 points standard; 1.75 at 3+ deals; 1.5 at 6+; 1.25 at 9+ | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OrotonEquities — vtoojcHUwHU @ 00:02:29] |
+| EMD Funding Fee | 40% of the deposit ($2K on $5K); market range 20 to 50% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ryan Schrope — wpikXXbAYnE @ 00:12:02] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Broughton Partners, King Law, Napoli Shkolnik and Tort Talk converge on one operating truth: toxic-exposure dockets pay only after defendants can count their liability, so filing deadlines, plaintiff fact sheets and deficiency rounds are the real gatekeepers. The AFFF MDL ballooned to 131,000 filings, was scrubbed toward 80,000 to 90,000, and resolved for about $7.35 billion covering 115,000 to 120,000 claims across six injuries, with Michael Stanisci forecasting first funds around the second half of 2028. Steve Smith pegs the Roundup class average near $70,000 and Depo-Provera at $150,000 to $200,000, and sells a $10,000-a-month Consortium that spreads capital across underwritten torts. Disagreements are sharp: Smith avoids MDLs for state-court premiums while Tort Talk works MDL enrollment mechanics, and Miller & Zois forecasts mid-six-figure AFFF payouts.
+Practitioners from Broughton Partners, King Law, Napoli Shkolnik and Tort Talk converge on one operating truth: toxic-exposure dockets pay only after defendants can count their liability, so filing deadlines, plaintiff fact sheets and deficiency rounds are the real gatekeepers. The AFFF MDL ballooned to 131,000 filings, was scrubbed toward 80,000 to 90,000, and resolved for about $7.35 billion covering 115,000 to 120,000 claims across six injuries, with Michael Stanisci forecasting first funds around the second half of 2028. Steve Smith pegs the Roundup class average near $70,000 and Depo-Provera at $150,000 to $200,000, and sells a $10,000-a-month Consortium that spreads capital across underwritten torts. Disagreements are sharp: Smith avoids MDLs for state-court premiums while Tort Talk works MDL enrollment mechanics, and Miller & Zois forecasts mid-six-figure AFFF payouts. [Jon and Marc — 08ES8nUZRYk @ 00:01:19]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| AFFF Personal Injury Global Settlement | About $7.35 billion resolving 115,000 to 120,000 personal injury claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jon and Marc ([08ES8nUZRYk @ 00:00:39]) |
-| AFFF Docket Inflation and Scrub | 131,000 filed vs. 60,000-70,000 expected; roughly 80,000-90,000 still qualified | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cut to the Chase Network ([-H3O5pPP-XA @ 00:07:28]) |
-| Roundup Class Average Case Value | About $70,000 average; about $40,000 residential; 10 tiers from $165,000 to $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cut to the Chase Network ([IHvCfh-WJ6E @ 00:01:34]) |
-| Settlement-to-Funds Lag | At least 1.5 years; AFFF funds expected second half of 2028 on a rolling basis | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Michael Stanisci ([_qBek9AFPiI @ 00:00:17]) |
+| AFFF Personal Injury Global Settlement | About $7.35 billion resolving 115,000 to 120,000 personal injury claims | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jon and Marc — 08ES8nUZRYk @ 00:00:39] |
+| AFFF Docket Inflation and Scrub | 131,000 filed vs. 60,000-70,000 expected; roughly 80,000-90,000 still qualified | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cut to the Chase Network — -H3O5pPP-XA @ 00:07:28] |
+| Roundup Class Average Case Value | About $70,000 average; about $40,000 residential; 10 tiers from $165,000 to $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cut to the Chase Network — IHvCfh-WJ6E @ 00:01:34] |
+| Settlement-to-Funds Lag | At least 1.5 years; AFFF funds expected second half of 2028 on a rolling basis | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Michael Stanisci — _qBek9AFPiI @ 00:00:17] |
 
 ## The Practitioner Consensus: Countable Liability, Documented Claims, Trusted Jockeys
 

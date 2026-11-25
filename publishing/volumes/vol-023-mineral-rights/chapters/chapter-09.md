@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Mineral buyers and sell-side advisors converge on one rule: follow the drill bit. Steven Hatcher, Troy Eckard and Matt Sands all buy proven, multi-zone acreage near active permits, chain title from patent to present because no title company insures minerals, and treat a sale as a liquidity trade where the seller hands price and volume risk to the buyer. The mechanics are numeric: Sands discounts producing minerals at about 10%, rig-on-site acreage at 15-20% and five-year-plan acreage at 20-30%, and pays 36-60x monthly royalty for old flat wells; Hatcher reports a $95,000 PDP buy recouping 40% in nine months and a $30,000-plus contract flip with no capital. Disagreements center on never-sell advice, dry gas, auction quality, and whether flipping minerals is a legitimate play or something to avoid.
+Mineral buyers and sell-side advisors converge on one rule: follow the drill bit. Steven Hatcher, Troy Eckard and Matt Sands all buy proven, multi-zone acreage near active permits, chain title from patent to present because no title company insures minerals, and treat a sale as a liquidity trade where the seller hands price and volume risk to the buyer. The mechanics are numeric: Sands discounts producing minerals at about 10%, rig-on-site acreage at 15-20% and five-year-plan acreage at 20-30%, and pays 36-60x monthly royalty for old flat wells; Hatcher reports a $95,000 PDP buy recouping 40% in nine months and a $30,000-plus contract flip with no capital. Disagreements center on never-sell advice, dry gas, auction quality, and whether flipping minerals is a legitimate play or something to avoid. [Steven Hatcher | Minerals Guy — zV7XrUzBPJQ @ 00:05:07]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Producing Minerals Discount Rate | About 10% (vs. 15-20% rig on site, 20-30% inside an SEC five-year plan) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Modern Land Investor ([1c2UBDuXhrk @ 00:33:41]) |
-| Older-Well Purchase Multiple | 36x to 60x monthly royalty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Modern Land Investor ([1c2UBDuXhrk @ 00:37:52]) |
-| PDP Deal Payback | $95,000 paid; 40% recouped in 9 months; ~$155,000 projected (1.63 MOIC, 20% IRR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| Minerals Guy ([zV7XrUzBPJQ @ 00:01:54]) |
-| Royalty Rate Impact on Sale Value | A 25% royalty yields twice the sale value of a 12.5% royalty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([RR2BlQf14H8 @ 00:05:59]) |
+| Producing Minerals Discount Rate | About 10% (vs. 15-20% rig on site, 20-30% inside an SEC five-year plan) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Modern Land Investor — 1c2UBDuXhrk @ 00:33:41] |
+| Older-Well Purchase Multiple | 36x to 60x monthly royalty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Modern Land Investor — 1c2UBDuXhrk @ 00:37:52] |
+| PDP Deal Payback | $95,000 paid; 40% recouped in 9 months; ~$155,000 projected (1.63 MOIC, 20% IRR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| [Minerals Guy — zV7XrUzBPJQ @ 00:01:54] |
+| Royalty Rate Impact on Sale Value | A 25% royalty yields twice the sale value of a 12.5% royalty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — RR2BlQf14H8 @ 00:05:59] |
 
 ## Section 1: The Practitioner Consensus
 

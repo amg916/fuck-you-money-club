@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Sixteen practitioners agree on the core trade: a county sells unpaid property taxes as a certificate, the occupant stays put, and the county pays the buyer back plus a state-set rate when the owner redeems. Speakers peg redemption at 95 percent of the time, and Lien Ledger's D.C. data shows just 1 percent ending in foreclosure. The lien sits in first position above mortgages and, per Saen Higgins, even the IRS. Street mechanics center on statutory ceilings of 12 to 36 percent, bid-down versus premium auctions, Florida's 5 percent redemption floor, Dustin Hahn's county phone script, and over-the-counter leftovers bought without competition. The split: Ted Thomas, Dustin Hahn and The Economic Ninja sell the pennies-on-the-dollar house, while Lien Ledger, Julia M. Spencer and Real Estate Ninja frame liens as interest income where houses are rare.
+Sixteen practitioners agree on the core trade: a county sells unpaid property taxes as a certificate, the occupant stays put, and the county pays the buyer back plus a state-set rate when the owner redeems. Speakers peg redemption at 95 percent of the time, and Lien Ledger's D.C. data shows just 1 percent ending in foreclosure. The lien sits in first position above mortgages and, per Saen Higgins, even the IRS. Street mechanics center on statutory ceilings of 12 to 36 percent, bid-down versus premium auctions, Florida's 5 percent redemption floor, Dustin Hahn's county phone script, and over-the-counter leftovers bought without competition. The split: Ted Thomas, Dustin Hahn and The Economic Ninja sell the pennies-on-the-dollar house, while Lien Ledger, Julia M. Spencer and Real Estate Ninja frame liens as interest income where houses are rare. [Lien Ledger — H9fPhqUYPfc @ 00:05:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Florida Minimum Return on Redemption | 5% of face value; a $1,000 lien bid at 0.25% and redeemed in 3 months pays $50 (roughly 20% annualized) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lien Ledger ([H9fPhqUYPfc @ 00:04:40]) |
-| Ten-Year Redemption Outcomes in Washington, D.C. | 9,395 properties: 70% redeemed, 16% canceled, 13% in progress, 1% foreclosure | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lien Ledger ([H9fPhqUYPfc @ 00:03:33]) |
-| Statutory Interest Ceilings by State | Florida 18%, Arizona 16%, Iowa 24%, Illinois 36% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gerald Harris ([nMj50Itu21Q @ 00:03:13]) |
-| Auction Competition Ratio Test | Avoid 30 liens with 50 attendees; target 200 to 500 liens with 20 attendees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dustin Hahn ([eNKIUQC6io0 @ 00:05:44]) |
+| Florida Minimum Return on Redemption | 5% of face value; a $1,000 lien bid at 0.25% and redeemed in 3 months pays $50 (roughly 20% annualized) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lien Ledger — H9fPhqUYPfc @ 00:04:40] |
+| Ten-Year Redemption Outcomes in Washington, D.C. | 9,395 properties: 70% redeemed, 16% canceled, 13% in progress, 1% foreclosure | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lien Ledger — H9fPhqUYPfc @ 00:03:33] |
+| Statutory Interest Ceilings by State | Florida 18%, Arizona 16%, Iowa 24%, Illinois 36% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Gerald Harris — nMj50Itu21Q @ 00:03:13] |
+| Auction Competition Ratio Test | Avoid 30 liens with 50 attendees; target 200 to 500 liens with 20 attendees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dustin Hahn — eNKIUQC6io0 @ 00:05:44] |
 
 ## The Practitioner Consensus
 

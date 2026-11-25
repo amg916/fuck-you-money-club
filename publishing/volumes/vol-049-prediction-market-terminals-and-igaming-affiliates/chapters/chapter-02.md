@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the cross-venue trade is simple: buy YES on one prediction market and NO on another for a combined cost under $1, favoring Kalshi and Polymarket because peer-to-peer, fee-funded exchanges do not limit arbers the way sportsbooks do. On mechanics, Predictify runs $48.88 a month across 15-plus venues, arbs.xyz $997 a year, and Chen Trading's $100 Mark Kelly pair showed an estimated $7.75 net after roughly 94 cents in fees once book depth was walked. Latency is the hard ceiling: Part Time Larry's ESPN-fed Kalshi bot scratched at break-even as Kalshi moved before the free signal, pro feeds run near $5,000 a month, and Whale Slots puts consumer streams 7 to 30 seconds behind. The live disagreement is whether scanner gaps are real: OngPredicts traced every top gap they rechecked to a dead or already-moved venue price.
+Practitioners agree the cross-venue trade is simple: buy YES on one prediction market and NO on another for a combined cost under $1, favoring Kalshi and Polymarket because peer-to-peer, fee-funded exchanges do not limit arbers the way sportsbooks do. On mechanics, Predictify runs $48.88 a month across 15-plus venues, arbs.xyz $997 a year, and Chen Trading's $100 Mark Kelly pair showed an estimated $7.75 net after roughly 94 cents in fees once book depth was walked. Latency is the hard ceiling: Part Time Larry's ESPN-fed Kalshi bot scratched at break-even as Kalshi moved before the free signal, pro feeds run near $5,000 a month, and Whale Slots puts consumer streams 7 to 30 seconds behind. The live disagreement is whether scanner gaps are real: OngPredicts traced every top gap they rechecked to a dead or already-moved venue price. [OngPredicts — T6thRudYjsg @ 00:02:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| ESPN Gamecast Lead Over TV Broadcast | 5 to 15 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Part Time Larry ([bA_NUrMJuw4 @ 00:03:10]) |
-| Pro-Grade Sports Data Feed Cost | $5,000 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Part Time Larry ([bA_NUrMJuw4 @ 00:16:52]) |
-| Consumer Live Stream Delay | 7, 10, or up to 30 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Whale Slots ([QpjzafRRmjQ @ 00:00:51]) |
-| Net Profit on a $100 Two-Leg Pair | $7.75 (about 7.8%) after roughly 94 cents in fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chen Trading ([lYFPEQllQOw @ 00:02:35]) |
+| ESPN Gamecast Lead Over TV Broadcast | 5 to 15 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Part Time Larry — bA_NUrMJuw4 @ 00:03:10] |
+| Pro-Grade Sports Data Feed Cost | $5,000 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Part Time Larry — bA_NUrMJuw4 @ 00:16:52] |
+| Consumer Live Stream Delay | 7, 10, or up to 30 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Whale Slots — QpjzafRRmjQ @ 00:00:51] |
+| Net Profit on a $100 Two-Leg Pair | $7.75 (about 7.8%) after roughly 94 cents in fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chen Trading — lYFPEQllQOw @ 00:02:35] |
 
 ## Section 1: The Practitioner Consensus
 

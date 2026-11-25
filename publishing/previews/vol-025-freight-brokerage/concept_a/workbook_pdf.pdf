@@ -52,7 +52,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3520 >>
+<< /Length 3815 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -61,35 +61,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn the spread-trade model into hard numbers before spending a dollar. Pick a niche, total the startup and monthly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (burn, set margin and break-even targets, line up float funding, and map every step from the MOTIS application to an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (active MC number.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Work the fields in order, because each number feeds the next: niche drives margin, margin drives break-even, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (break-even drives how much float funding you need.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Write real dollar figures, not ranges, wherever you can, and keep training costs in a separate column from authority) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (startup costs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Price every tool and fee yourself before relying on the reference numbers, then note where your quote differs and why.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Treat the authority fields as a checklist: do not file until the process agent, prior DOT disclosure and fee confirmation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (are all written down.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Revisit the break-even and float fields every month for the first year and update them against actual loads and actual) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (collections.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: niche_target) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Name the single freight niche your brokerage will chase first, the commodities inside it, and why that freight) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (pays the same money for a fraction of the work. List three shipper types and the equipment each one needs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: Niche: steel, lumber and machinery. Krause chases it because it is 1/4 of the work for the same amount of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (money [Matt Krause - bP4Dnpd58PE @ 00:06:30]. Targets: a lumber yard showing white rectangles, a coil processor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (showing gray cylinders, and a machinery dealer showing yellow shapes, each confirmed with flatbeds on Street View) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm ([Matt Krause - bP4Dnpd58PE @ 00:07:11].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: startup_cost_budget) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn the spread-trade model into hard numbers before spending a dollar. Pick a niche, total the startup and monthly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (burn, set margin and break-even targets, line up float funding, and map every step from the MOTIS application to an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (active MC number.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Work the fields in order, because each number feeds the next: niche drives margin, margin drives break-even, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (break-even drives how much float funding you need.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Write real dollar figures, not ranges, wherever you can, and keep training costs in a separate column from authority) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (startup costs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Price every tool and fee yourself before relying on the reference numbers, then note where your quote differs and why.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Treat the authority fields as a checklist: do not file until the process agent, prior DOT disclosure and fee confirmation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (are all written down.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Revisit the break-even and float fields every month for the first year and update them against actual loads and actual) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (collections.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: niche_target) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Name the single freight niche your brokerage will chase first, the commodities inside it, and why that freight) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (pays the same money for a fraction of the work. List three shipper types and the equipment each one needs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: Niche: steel, lumber and machinery. Krause chases it because it is 1/4 of the work for the same amount of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (money [Matt Krause - bP4Dnpd58PE @ 00:06:30]. Targets: a lumber yard showing white rectangles, a coil processor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (showing gray cylinders, and a machinery dealer showing yellow shapes, each confirmed with flatbeds on Street View) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm ([Matt Krause - bP4Dnpd58PE @ 00:07:11].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: startup_cost_budget) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Itemize every authority startup cost you will pay before your first load: FMCSA filing fee, BMC-84 premium,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (BOC-3, UCR, LLC formation and contingent cargo. Total the line items, note your credit tier, and keep training costs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (in a separate column.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 83) Tj ET
 endstream
 endobj
@@ -97,53 +98,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5558 >>
+<< /Length 5531 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Itemize every authority startup cost you will pay before your first load: FMCSA filing fee, BMC-84 premium,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (BOC-3, UCR, LLC formation and contingent cargo. Total the line items, note your credit tier, and keep training costs) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (in a separate column.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: FMCSA fee $300, UCR $46, BOC-3 process agent, plus LLC, BMC-84 premium and contingent cargo.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Krause puts the all-in at $2,500 to $3,500, rising to $3,500 to $4,500 with weaker credit, with training kept separate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ([Matt Krause - afV63okbAMs @ 00:07:50]. My credit is fair, so I am budgeting $4,000 and holding training money in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (a separate account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: monthly_tech_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: List each monthly tool in your stack with its price: load board, carrier vetting tool, TMS and phone line. Add) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (the total, then calculate how many loads at your expected margin cover that burn every single month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Load board $150, vetting tool $50 to $100, TMS about $25 or free, phone $30, for roughly $300 a month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Krause notes about two loads, or one $400-margin load, covers it [Matt Krause - bP4Dnpd58PE @ 00:11:44]. A TMS) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (plan stays $0 with an active shipper and a shipment every 30 days, otherwise $149 a month [Freight Broker 911 -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (edDHTJiH5HM @ 00:00:34].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: margin_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: State the margin you will plan around for your chosen freight type, then convert it into dollars on a typical) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (load. Compare dry van, blended and specialized ranges, and explain why gross revenue is not the size of your business.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Planning margin: 20% on specialized flatbed, against 8 to 12% for dry van and 12 to 18% blended. A $50M) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (gross operation equals a $7.5M business, because only the spread is mine [MillionsExplained - An8HIad4rIg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:00:46]. Unit economics run $100 to $600 per load at 10 to 20%, so a $2,000 shipper rate at 15% yields $300.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: owner_income_formula) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Write your owner income formula as loads per week times margin per load times weeks per year. Run it for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (one shipper and for five, then note what still comes out before any of that margin becomes a personal paycheck.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: One shipper at 5 loads a week x $200 = $50,000 a year in margin; five shippers produce $250K of margin,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (which is not a paycheck [Matt Krause - VD-td9ERDAU @ 00:02:03]. Even one shipment a week at $200 is over) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ($10,000 a year recurring [FreightBrokers - 9Yk3-F4z_xs @ 00:01:27]. Drew Taylor's target: five great clients [Drew) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Taylor - xahcxGx0b30 @ 00:06:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: break_even_loads) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Calculate your monthly break-even in loads by dividing total monthly overhead by your average margin per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (load. Include software, phones, insurance, bond premium and any salaries, and state the load count you must clear) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (before you earn anything.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Overhead $10,000 a month divided by $200 per load means 50 loads a month before the owner earns) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (anything [The Finance Pro - 29d2gRCN8Ng @ 00:04:04]. My lean year-one overhead is $2,000, so at $200 margin I) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (break even at 10 loads monthly. A $300 gross still nets about $225 after roughly $75 of expenses [FreightBrokers -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Lpq9AHrz7nQ @ 00:05:20].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: float_funding_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Map the cash gap between paying carriers and collecting from shippers. Estimate weekly load count, average) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (carrier pay and shipper terms, then name the funding source, whether cash, credit line or factoring, that covers the float) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: FMCSA fee $300, UCR $46, BOC-3 process agent, plus LLC, BMC-84 premium and contingent cargo.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Krause puts the all-in at $2,500 to $3,500, rising to $3,500 to $4,500 with weaker credit, with training kept separate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm ([Matt Krause - afV63okbAMs @ 00:07:50]. My credit is fair, so I am budgeting $4,000 and holding training money in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (a separate account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: monthly_tech_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: List each monthly tool in your stack with its price: load board, carrier vetting tool, TMS and phone line. Add) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (the total, then calculate how many loads at your expected margin cover that burn every single month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Load board $150, vetting tool $50 to $100, TMS about $25 or free, phone $30, for roughly $300 a month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Krause notes about two loads, or one $400-margin load, covers it [Matt Krause - bP4Dnpd58PE @ 00:11:44]. A TMS) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (plan stays $0 with an active shipper and a shipment every 30 days, otherwise $149 a month [Freight Broker 911 -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (edDHTJiH5HM @ 00:00:34].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: margin_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: State the margin you will plan around for your chosen freight type, then convert it into dollars on a typical) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (load. Compare dry van, blended and specialized ranges, and explain why gross revenue is not the size of your business.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Planning margin: 20% on specialized flatbed, against 8 to 12% for dry van and 12 to 18% blended. A $50M) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (gross operation equals a $7.5M business, because only the spread is mine [MillionsExplained - An8HIad4rIg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (00:00:46]. Unit economics run $100 to $600 per load at 10 to 20%, so a $2,000 shipper rate at 15% yields $300.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: owner_income_formula) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Write your owner income formula as loads per week times margin per load times weeks per year. Run it for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (one shipper and for five, then note what still comes out before any of that margin becomes a personal paycheck.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: One shipper at 5 loads a week x $200 = $50,000 a year in margin; five shippers produce $250K of margin,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (which is not a paycheck [Matt Krause - VD-td9ERDAU @ 00:02:03]. Even one shipment a week at $200 is over) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm ($10,000 a year recurring [FreightBrokers - 9Yk3-F4z_xs @ 00:01:27]. Drew Taylor's target: five great clients [Drew) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Taylor - xahcxGx0b30 @ 00:06:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: break_even_loads) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Calculate your monthly break-even in loads by dividing total monthly overhead by your average margin per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (load. Include software, phones, insurance, bond premium and any salaries, and state the load count you must clear) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (before you earn anything.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Overhead $10,000 a month divided by $200 per load means 50 loads a month before the owner earns) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (anything [The Finance Pro - 29d2gRCN8Ng @ 00:04:04]. My lean year-one overhead is $2,000, so at $200 margin I) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (break even at 10 loads monthly. A $300 gross still nets about $225 after roughly $75 of expenses [FreightBrokers -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Lpq9AHrz7nQ @ 00:05:20].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: float_funding_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Map the cash gap between paying carriers and collecting from shippers. Estimate weekly load count, average) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (carrier pay and shipper terms, then name the funding source, whether cash, credit line or factoring, that covers the float) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (by week four.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: At 10 loads a week a new desk is $40,000 out of pocket by week four [Matt Krause - bP4Dnpd58PE @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (00:31:39]. A brokerage can double its volume, book record margins, and run out of money in the same quarter) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 83) Tj ET
 endstream
 endobj
@@ -151,46 +152,42 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4515 >>
+<< /Length 4088 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (by week four.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: At 10 loads a week a new desk is $40,000 out of pocket by week four [Matt Krause - bP4Dnpd58PE @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:31:39]. A brokerage can double its volume, book record margins, and run out of money in the same quarter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ([MillionsExplained - An8HIad4rIg @ 00:04:47]. My plan: factoring at 1.5 to 5 percent until reserves cover thirty days.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: motis_application_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Document your authority application path: the login.gov email you will keep long term, each authority type) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (you are applying for, the fee paid per type, and the date you will check SAFER for an active MC number afterward.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Signed into MOTIS through login.gov with a long-lived business email; applying is not the same as being) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (approved [The Broker Intellect - 5TtQ4-VoZuI @ 00:02:25]. Paid $300 for broker authority, because paying $0 means) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (only a DOT number was issued. SAFER check under Licensing & Insurance set for roughly 24 hours later [Truckers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Authority - jyVHYDl8PgQ @ 00:27:37].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: process_agent_and_separation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Confirm your BOC-3 process agent covers every state you operate in, and list any DOT number tied to you in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (the past three years. If you also run trucks, describe how you keep the brokerage separate on paper.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Process agent confirmed for all operating states before filing, since omitting one causes delays or rejection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ([FMCSA REGISTRATION dot com - XvoPUTkM1io @ 00:01:04]. Prior DOT from 2024 disclosed, because FMCSA) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (links applicants by email, phone and tax ID. Brokerage uses a different address, phone, email and owner than the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (trucking company [Truckers Authority - jyVHYDl8PgQ @ 00:17:57].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: records_and_carrier_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Write your stance on 49 CFR 371.3 transaction records and how you will respond when a carrier requests) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (them. Then list the SAFER checks every carrier must pass before you tender a load, including the red flags you screen.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Records requests get answered, because each party has the right to review the record [CDL Shorty -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (_uTvz6Ay4oQ @ 00:01:47]; the 48-hour electronic proposal is not a final rule. Carriers must show authorized status,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (matching phone, more than zero trucks and a known grant date [Matt Krause - afV63okbAMs @ 00:29:48]. A $4,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (post on a $2,700 lane gets screened out.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Complete when the niche is named, startup and monthly costs are totaled in dollars, break-even is stated as a load) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (count, float funding is secured for week four, the $300 authority fee and process agent coverage are confirmed, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (carrier SAFER screen is written.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.50 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.27 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([MillionsExplained - An8HIad4rIg @ 00:04:47]. My plan: factoring at 1.5 to 5 percent until reserves cover thirty days.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: motis_application_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Document your authority application path: the login.gov email you will keep long term, each authority type) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (you are applying for, the fee paid per type, and the date you will check SAFER for an active MC number afterward.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Signed into MOTIS through login.gov with a long-lived business email; applying is not the same as being) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (approved [The Broker Intellect - 5TtQ4-VoZuI @ 00:02:25]. Paid $300 for broker authority, because paying $0 means) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (only a DOT number was issued. SAFER check under Licensing & Insurance set for roughly 24 hours later [Truckers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Authority - jyVHYDl8PgQ @ 00:27:37].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: process_agent_and_separation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Confirm your BOC-3 process agent covers every state you operate in, and list any DOT number tied to you in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (the past three years. If you also run trucks, describe how you keep the brokerage separate on paper.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Process agent confirmed for all operating states before filing, since omitting one causes delays or rejection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ([FMCSA REGISTRATION dot com - XvoPUTkM1io @ 00:01:04]. Prior DOT from 2024 disclosed, because FMCSA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (links applicants by email, phone and tax ID. Brokerage uses a different address, phone, email and owner than the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (trucking company [Truckers Authority - jyVHYDl8PgQ @ 00:17:57].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: records_and_carrier_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Write your stance on 49 CFR 371.3 transaction records and how you will respond when a carrier requests) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (them. Then list the SAFER checks every carrier must pass before you tender a load, including the red flags you screen.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Records requests get answered, because each party has the right to review the record [CDL Shorty -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (_uTvz6Ay4oQ @ 00:01:47]; the 48-hour electronic proposal is not a final rule. Carriers must show authorized status,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (matching phone, more than zero trucks and a known grant date [Matt Krause - afV63okbAMs @ 00:29:48]. A $4,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (post on a $2,700 lane gets screened out.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (Complete when the niche is named, startup and monthly costs are totaled in dollars, break-even is stated as a load) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (count, float funding is secured for week four, the $300 authority fee and process agent coverage are confirmed, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (carrier SAFER screen is written.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 190.17 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 83) Tj ET
 endstream
 endobj
@@ -218,7 +215,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3644 >>
+<< /Length 4016 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -227,35 +224,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Price and secure the $75,000 financial security on the best terms your credit allows, build a reserve for the seven-day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (replenishment rule, and decide with real split math whether to launch as a freight agent or an owner-broker.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Get at least one BMC-84 quote in hand before filing authority, and record the rate as a percentage of $75,000 as well as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (a dollar premium.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Remember the bond protects carriers, not you: the surety pays valid claims and claws every dollar back, so plan for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (repayment.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Never accept the first premium; log every quote, its source and the date so the renewal negotiation has evidence behind) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (For the agent fields, run one real load through the split and demand every deduction in writing before comparing offers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Finish with a written path decision and the specific trigger, in loads or shippers, that would move you to the other path.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 270.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Name: bond_quote_before_filing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Prompt: Before filing authority, request a BMC-84 surety bond quote and record the premium, the rate percentage and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (the surety's name. State whether that premium is realistic for your current credit and what you will do if it is not.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Quoted the BMC-84 first, because the quote may prove the bond is not realistic for your credit [Freight) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Broker TV - wSNSmdThc6A @ 00:06:18]. My quote came back at 4.6%, or $3,450 a year, the poor-credit tier Surety) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Bonds Direct describes. If a quote hits $8,000 to $10,000, Manney's play is a loan [Brandon Manney The Mentor -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (BKciSMvLpD8 @ 00:03:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: premium_rate_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Convert your bond premium into a percentage of the $75,000 bond amount and compare it with the best) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (market rate. Note your credit score band and explain why the bond is not a $75,000 check you write upfront.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Price and secure the $75,000 financial security on the best terms your credit allows, build a reserve for the seven-day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (replenishment rule, and decide with real split math whether to launch as a freight agent or an owner-broker.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Get at least one BMC-84 quote in hand before filing authority, and record the rate as a percentage of $75,000 as well as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (a dollar premium.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Remember the bond protects carriers, not you: the surety pays valid claims and claws every dollar back, so plan for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (repayment.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Never accept the first premium; log every quote, its source and the date so the renewal negotiation has evidence behind) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (For the agent fields, run one real load through the split and demand every deduction in writing before comparing offers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Finish with a written path decision and the specific trigger, in loads or shippers, that would move you to the other path.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 324.82 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Name: bond_quote_before_filing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prompt: Before filing authority, request a BMC-84 surety bond quote and record the premium, the rate percentage and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (the surety's name. State whether that premium is realistic for your current credit and what you will do if it is not.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Quoted the BMC-84 first, because the quote may prove the bond is not realistic for your credit [Freight) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Broker TV - wSNSmdThc6A @ 00:06:18]. My quote came back at 4.6%, or $3,450 a year, the poor-credit tier Surety) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Bonds Direct describes. If a quote hits $8,000 to $10,000, Manney's play is a loan [Brandon Manney The Mentor -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (BKciSMvLpD8 @ 00:03:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: premium_rate_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Convert your bond premium into a percentage of the $75,000 bond amount and compare it with the best) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (market rate. Note your credit score band and explain why the bond is not a $75,000 check you write upfront.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: A 1.3% rate on $75,000 is $975 a year, currently the best rate on the market, while 4.6% for limited credit is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm ($3,450 [Surety Bonds Direct - tkM7CbVBoC0 @ 00:01:35]. The biggest beginner mistake is thinking you must write a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm ($75,000 check [FreightBrokers - yiDO9s6ArZU @ 00:01:01]. Sub-600 scores can see $8,000 to $10,000.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 83) Tj ET
 endstream
 endobj
@@ -263,53 +261,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5555 >>
+<< /Length 5363 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: A 1.3% rate on $75,000 is $975 a year, currently the best rate on the market, while 4.6% for limited credit is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ($3,450 [Surety Bonds Direct - tkM7CbVBoC0 @ 00:01:35]. The biggest beginner mistake is thinking you must write a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm ($75,000 check [FreightBrokers - yiDO9s6ArZU @ 00:01:01]. Sub-600 scores can see $8,000 to $10,000.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: surety_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: List at least three surety sources you will approach, including a specialty agent with access to multiple A-rated) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (sureties. For each, confirm whether they write brand-new brokers before applying, and record the date and outcome of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (every application.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Source one: a specialty surety agent working multiple A-rated sureties, since each surety applies its own) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (assessment to the same credit file [Surety Bonds Direct - tkM7CbVBoC0 @ 00:02:07]. Source two: skipped JW Surety) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Bonds after learning they turned away new brokers in 2025 [Thee Freight Broker Report - O1ZmR8X3CRg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (00:05:19]. Source three: a direct surety quote.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: renewal_negotiation_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Set the calendar date your bond term ends and write the renegotiation plan you will run before renewal. Note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (your payment history with carriers, the premium you will ask for, and how many competing quotes you will collect) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Brandon Scott had great credit, accepted a $3,000 quote without negotiating, paid $750 a quarter, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (reapplied at term end and cut it to $1,500 [Brandon Scott - lzC0i5OReRU @ 00:05:47]. My term ends in month twelve;) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (I will bring a record of carriers paid on time and collect two competing quotes before signing anything.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: bmc84_vs_bmc85) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Compare the BMC-84 surety bond with the BMC-85 trust for your situation. Record the cash each option ties) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (up, how shippers view each one, and which you will choose and why, given your credit and liquid capital.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: The BMC-85 trust ties up the full $75,000, while the BMC-84 costs only a credit-driven annual premium.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Certain shippers don't like trusts and would rather have surety bonds, but trusts are sometimes easier to obtain) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm ([StillHawginTV - eEOluDo3mZM @ 00:03:51]. Choice: BMC-84, because I cannot park $75,000 and still fund carrier) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (payables.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: replenishment_reserve) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Size the cash reserve you will hold to restore your $75,000 security if a claim is paid against it. Write the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (step-by-step response for the seven-day replenishment window, including who is called first and where the money) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (comes from.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: If security falls below $75,000 and is not replenished within seven calendar days, FMCSA suspends the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (authority [Truckadium - 1YErjMy4aFQ @ 00:02:02]. The surety pays valid claims and claws every dollar back. Fraud) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (moves fast: $75,000 a day can empty the whole bond in one day [ShipLeague - bOzO119lSlI @ 00:01:09]. Reserve:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm ($10,000 plus a standby credit line.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: package_unbundling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: If a training outfit offers to file everything for you, list each line item in their package and price it separately.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Compare their total against filing your own authority, and note what the bond portion actually costs on its own.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Package offered: $6,000 to file authority, bond and process agent. Mike warns that $5,000 to $7,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (packages may be billing for a bond that costs under $1,000, and a couple of phone calls can get your own authority for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: surety_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: List at least three surety sources you will approach, including a specialty agent with access to multiple A-rated) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (sureties. For each, confirm whether they write brand-new brokers before applying, and record the date and outcome of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (every application.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Source one: a specialty surety agent working multiple A-rated sureties, since each surety applies its own) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (assessment to the same credit file [Surety Bonds Direct - tkM7CbVBoC0 @ 00:02:07]. Source two: skipped JW Surety) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Bonds after learning they turned away new brokers in 2025 [Thee Freight Broker Report - O1ZmR8X3CRg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (00:05:19]. Source three: a direct surety quote.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: renewal_negotiation_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Set the calendar date your bond term ends and write the renegotiation plan you will run before renewal. Note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (your payment history with carriers, the premium you will ask for, and how many competing quotes you will collect) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Brandon Scott had great credit, accepted a $3,000 quote without negotiating, paid $750 a quarter, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (reapplied at term end and cut it to $1,500 [Brandon Scott - lzC0i5OReRU @ 00:05:47]. My term ends in month twelve;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (I will bring a record of carriers paid on time and collect two competing quotes before signing anything.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: bmc84_vs_bmc85) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Compare the BMC-84 surety bond with the BMC-85 trust for your situation. Record the cash each option ties) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (up, how shippers view each one, and which you will choose and why, given your credit and liquid capital.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: The BMC-85 trust ties up the full $75,000, while the BMC-84 costs only a credit-driven annual premium.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Certain shippers don't like trusts and would rather have surety bonds, but trusts are sometimes easier to obtain) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ([StillHawginTV - eEOluDo3mZM @ 00:03:51]. Choice: BMC-84, because I cannot park $75,000 and still fund carrier) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (payables.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: replenishment_reserve) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Size the cash reserve you will hold to restore your $75,000 security if a claim is paid against it. Write the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (step-by-step response for the seven-day replenishment window, including who is called first and where the money) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (comes from.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: If security falls below $75,000 and is not replenished within seven calendar days, FMCSA suspends the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (authority [Truckadium - 1YErjMy4aFQ @ 00:02:02]. The surety pays valid claims and claws every dollar back. Fraud) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (moves fast: $75,000 a day can empty the whole bond in one day [ShipLeague - bOzO119lSlI @ 00:01:09]. Reserve:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm ($10,000 plus a standby credit line.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: package_unbundling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: If a training outfit offers to file everything for you, list each line item in their package and price it separately.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Compare their total against filing your own authority, and note what the bond portion actually costs on its own.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Package offered: $6,000 to file authority, bond and process agent. Mike warns that $5,000 to $7,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (packages may be billing for a bond that costs under $1,000, and a couple of phone calls can get your own authority for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (less than $2,000 [Freight Broker TV - wSNSmdThc6A @ 00:11:07]. Decision: unbundle and file it myself.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: agent_split_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 83) Tj ET
 endstream
 endobj
@@ -317,44 +315,40 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4143 >>
+<< /Length 3804 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (less than $2,000 [Freight Broker TV - wSNSmdThc6A @ 00:11:07]. Decision: unbundle and file it myself.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: agent_split_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Run one sample load through an agent split. Enter the shipper rate, carrier rate, margin and split percentage,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (then show the agent's take and the brokerage's take. Confirm the split comes off margin, never off gross revenue.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Shipper pays $2,000, carrier gets $1,700, margin $300. At a 60% split the agent takes $180 and the brokerage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (keeps $120, and it's always a percent of the margin [Matt Krause - hhT4X32MspU @ 00:01:29]. New agents start near) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (50%; veteran ALG agent Connor Harutyunyan earns about 67% [FreightBrokers - jgNUpO0VPws @ 01:04:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: agent_contract_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Before signing any agent agreement, list every deduction taken before and after the split, who owns the shipper) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (relationships, and the length of any non-compete. Then run the walk-away test and record what you would keep if you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (left.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Deductions asked in writing: load board, software and insurance, before and after the split [Matt Krause -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (hhT4X32MspU @ 00:04:54]. Shipper ownership confirmed in writing; the contract's 2-year non-compete was flagged) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (before the walk-away test [Matt Krause - hhT4X32MspU @ 00:06:43]. Eagle Express advertises 100% commission but) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (charges a 5% admin fee on gross [Eagle Express - 952lbvkEVvM @ 00:01:19].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: path_decision) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Choose your first path, freight agent or owner-broker, and defend it with numbers. Compare startup cost,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (weekly income on five shippers, receivables exposure and risk, then state what would trigger a switch to the other path) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Owner startup runs $2,500 to $3,500 against roughly $0 for an agent [Matt Krause - hhT4X32MspU @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (00:08:29]. Five shippers pay an agent $4,500 a week versus $7,500 for an owner carrying factoring, insurance and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (65-day receivables. The broker is building a business and the agent is building a job [Matt Krause - xe6QTceV_JE @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:02:46]. Choice: agent first.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Complete when a written BMC-84 quote is on file, three surety sources are logged, a renewal date and negotiation plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (are set, a seven-day replenishment reserve is funded, and the agent-or-broker decision is backed by split math and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (signed contract terms.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.95 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.72 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Run one sample load through an agent split. Enter the shipper rate, carrier rate, margin and split percentage,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (then show the agent's take and the brokerage's take. Confirm the split comes off margin, never off gross revenue.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Shipper pays $2,000, carrier gets $1,700, margin $300. At a 60% split the agent takes $180 and the brokerage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (keeps $120, and it's always a percent of the margin [Matt Krause - hhT4X32MspU @ 00:01:29]. New agents start near) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (50%; veteran ALG agent Connor Harutyunyan earns about 67% [FreightBrokers - jgNUpO0VPws @ 01:04:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: agent_contract_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Before signing any agent agreement, list every deduction taken before and after the split, who owns the shipper) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (relationships, and the length of any non-compete. Then run the walk-away test and record what you would keep if you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (left.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Deductions asked in writing: load board, software and insurance, before and after the split [Matt Krause -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (hhT4X32MspU @ 00:04:54]. Shipper ownership confirmed in writing; the contract's 2-year non-compete was flagged) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (before the walk-away test [Matt Krause - hhT4X32MspU @ 00:06:43]. Eagle Express advertises 100% commission but) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (charges a 5% admin fee on gross [Eagle Express - 952lbvkEVvM @ 00:01:19].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: path_decision) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Choose your first path, freight agent or owner-broker, and defend it with numbers. Compare startup cost,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (weekly income on five shippers, receivables exposure and risk, then state what would trigger a switch to the other path) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Owner startup runs $2,500 to $3,500 against roughly $0 for an agent [Matt Krause - hhT4X32MspU @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (00:08:29]. Five shippers pay an agent $4,500 a week versus $7,500 for an owner carrying factoring, insurance and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (65-day receivables. The broker is building a business and the agent is building a job [Matt Krause - xe6QTceV_JE @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (00:02:46]. Choice: agent first.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 358.82 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (Complete when a written BMC-84 quote is on file, three surety sources are logged, a renewal date and negotiation plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (are set, a seven-day replenishment reserve is funded, and the agent-or-broker decision is backed by split math and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (signed contract terms.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 274.50 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 242.85 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 220.62 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 83) Tj ET
 endstream
 endobj
@@ -382,7 +376,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3592 >>
+<< /Length 3969 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -391,35 +385,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Build a qualified prospect list, set the shipper count and touch cadence that produce a six-figure book, and script every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (part of the call, from opener and objections to the close, terms and the handover after the first load.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Build the prospect list before writing any script, because the opener and pitch must match the freight those facilities) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (actually ship.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Write every script line word for word, then read it aloud standing up and record yourself until it sounds relevant rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (than rehearsed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Track touches across phone, email, LinkedIn and face-to-face, and expect 8 to 12 touches before a shipper says yes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Set terms, margin floor and collection triggers before the first quote so nothing gets negotiated away in the excitement) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (of a win.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Keep 90 percent or more of your time on prospecting even after loads arrive, and review these fields weekly against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (your call log.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 255.72 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Name: prospect_list_build) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Prompt: Build your first prospect list of 50 shippers inside your niche. Name the free tools you will use to find) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (companies and contacts, the job title you are hunting, and the physical clues that qualify each facility before you dial.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Example: Fifty rows built from free Apollo, Keychain.com, LinkedIn People tabs and Lusha for emails. Each facility) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (shows multiple docks on Google Maps satellite view; a food processor suggests reefer and tight windows, plastics) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (suggest flatbed or oversize [Matt Krause - AWq6iXM53f8 @ 00:14:06]. Shelf-stable labels photographed at Walmart) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (point to van freight [FreightBrokers - BCLv7SfCxIo @ 00:22:16].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: shipper_count_goal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: Set the number of active shippers you need for a six-figure book and the loads per week each must deliver.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build a qualified prospect list, set the shipper count and touch cadence that produce a six-figure book, and script every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (part of the call, from opener and objections to the close, terms and the handover after the first load.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Build the prospect list before writing any script, because the opener and pitch must match the freight those facilities) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (actually ship.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Write every script line word for word, then read it aloud standing up and record yourself until it sounds relevant rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (than rehearsed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Track touches across phone, email, LinkedIn and face-to-face, and expect 8 to 12 touches before a shipper says yes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Set terms, margin floor and collection triggers before the first quote so nothing gets negotiated away in the excitement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (of a win.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Keep 90 percent or more of your time on prospecting even after loads arrive, and review these fields weekly against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (your call log.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 309.60 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Name: prospect_list_build) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Prompt: Build your first prospect list of 50 shippers inside your niche. Name the free tools you will use to find) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (companies and contacts, the job title you are hunting, and the physical clues that qualify each facility before you dial.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Example: Fifty rows built from free Apollo, Keychain.com, LinkedIn People tabs and Lusha for emails. Each facility) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (shows multiple docks on Google Maps satellite view; a food processor suggests reefer and tight windows, plastics) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (suggest flatbed or oversize [Matt Krause - AWq6iXM53f8 @ 00:14:06]. Shelf-stable labels photographed at Walmart) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (point to van freight [FreightBrokers - BCLv7SfCxIo @ 00:22:16].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: shipper_count_goal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: Set the number of active shippers you need for a six-figure book and the loads per week each must deliver.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Show the weekly margin math, then estimate how many monthly touches it will take to earn each shipper's first yes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: Target: 5 to 10 small-to-midsize shippers, the handful Brown says produces six figures in profit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm ([FreightBrokers - kc6-g1EZ0Fk @ 00:07:05]. One shipper at 5 loads a week x $200 is $1,000 a week, five shippers are) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 10 of 83) Tj ET
 endstream
 endobj
@@ -427,53 +422,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5721 >>
+<< /Length 5571 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Show the weekly margin math, then estimate how many monthly touches it will take to earn each shipper's first yes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Target: 5 to 10 small-to-midsize shippers, the handful Brown says produces six figures in profit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm ([FreightBrokers - kc6-g1EZ0Fk @ 00:07:05]. One shipper at 5 loads a week x $200 is $1,000 a week, five shippers are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ($5,000, and each yes costs about 300 touches a month [Matt Krause - NF0itNMuQvY @ 00:02:21].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: daily_touch_cadence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Write your daily prospecting cadence: the number of touches, the channels used, the hours blocked, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (share of your week reserved for prospecting. Decide where you sit between high-volume dialing and a sustainable) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (nightly routine, and explain why.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Brown pushes 50 to 75 quality touches daily and says a startup should spend 90 plus percent of its time) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (prospecting [FreightBrokers - j9lUdJynzFA @ 00:49:18]. Krause runs 10 to 20 nightly touches after burning out at 100) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (a day. My cadence: 40 touches across phone, email and LinkedIn, Monday through Friday, since skipping Mondays) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (and Fridays cuts 40% of prospecting time.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: hard_freight_pitch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Describe the hardest freight you will ask prospects for and why it carries more margin than easy freight. Write) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (the one-sentence pitch you will use, keeping it relevant rather than clever, and name who at the shipper hears it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Ask: step-deck machinery and last-minute loads the incumbent rejects. Challenging freight is not cheap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (freight; less capacity and more complexity make it more expensive [FreightBrokers - 57bmm_ipBSY @ 00:05:11].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Complexity creates opportunity and complexity creates margin [FreightBrokers - j9lUdJynzFA @ 00:28:47]. Pitch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (goes to whoever gets the call when a truck is late [Matt Krause - NF0itNMuQvY @ 00:06:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: opener_script) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Write your first ten seconds on a cold call word for word, including the opener, the pause and the small yes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (you are asking for. Note which opener you are retiring and the posture and recording habits you will practice.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Retired: did I catch you at a bad time, which Gong data shows books under 1%, about 40% worse than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (average [Matt Krause - r0gf3CDabxw @ 00:09:19]. New opener asks for help, then pauses for a small yes. Brown's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (alternative: you're most likely going to hate me, I'm a freight broker. I stand, record calls, and replay them nightly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: brokers_objection_script) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Script your answers to two common phone brush-offs: we don't use brokers and we're customer-routed. Write) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (the diagnostic questions you will ask, the test-load offer you will make, and the point at which you politely move on.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: A pet food shipper who said we don't use brokers took one $150 test load and became about $20,000 a year,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (over $100,000 across 5+ years [FreightBrokers - knW5LzcUJIw @ 00:04:45]. For customer-routed, ask about inbound) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (freight, returns and stalled customer pickups, give it 30 to 60 seconds, then move on [FreightBrokers - UhCy0ncTrTI) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (@ 00:41:32].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: send_me_rates_reframe) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Write how you will answer when a prospect says send me your rates. Avoid quoting a number on the spot, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (list the operational questions about lead time, appointments and late penalties you will ask to uncover their biggest) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (challenge.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Answering send me your rates with a number starts a bidding war, so I reframe around lead time,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (appointments and late penalties and ask for their biggest operational challenge [Matt Krause - ZG3bMHTCx1Y @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ($5,000, and each yes costs about 300 touches a month [Matt Krause - NF0itNMuQvY @ 00:02:21].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: daily_touch_cadence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Write your daily prospecting cadence: the number of touches, the channels used, the hours blocked, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (share of your week reserved for prospecting. Decide where you sit between high-volume dialing and a sustainable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (nightly routine, and explain why.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Brown pushes 50 to 75 quality touches daily and says a startup should spend 90 plus percent of its time) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (prospecting [FreightBrokers - j9lUdJynzFA @ 00:49:18]. Krause runs 10 to 20 nightly touches after burning out at 100) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (a day. My cadence: 40 touches across phone, email and LinkedIn, Monday through Friday, since skipping Mondays) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (and Fridays cuts 40% of prospecting time.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: hard_freight_pitch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Describe the hardest freight you will ask prospects for and why it carries more margin than easy freight. Write) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (the one-sentence pitch you will use, keeping it relevant rather than clever, and name who at the shipper hears it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Ask: step-deck machinery and last-minute loads the incumbent rejects. Challenging freight is not cheap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (freight; less capacity and more complexity make it more expensive [FreightBrokers - 57bmm_ipBSY @ 00:05:11].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Complexity creates opportunity and complexity creates margin [FreightBrokers - j9lUdJynzFA @ 00:28:47]. Pitch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (goes to whoever gets the call when a truck is late [Matt Krause - NF0itNMuQvY @ 00:06:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: opener_script) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Write your first ten seconds on a cold call word for word, including the opener, the pause and the small yes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (you are asking for. Note which opener you are retiring and the posture and recording habits you will practice.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Retired: did I catch you at a bad time, which Gong data shows books under 1%, about 40% worse than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (average [Matt Krause - r0gf3CDabxw @ 00:09:19]. New opener asks for help, then pauses for a small yes. Brown's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (alternative: you're most likely going to hate me, I'm a freight broker. I stand, record calls, and replay them nightly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: brokers_objection_script) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Script your answers to two common phone brush-offs: we don't use brokers and we're customer-routed. Write) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (the diagnostic questions you will ask, the test-load offer you will make, and the point at which you politely move on.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: A pet food shipper who said we don't use brokers took one $150 test load and became about $20,000 a year,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (over $100,000 across 5+ years [FreightBrokers - knW5LzcUJIw @ 00:04:45]. For customer-routed, ask about inbound) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (freight, returns and stalled customer pickups, give it 30 to 60 seconds, then move on [FreightBrokers - UhCy0ncTrTI) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (@ 00:41:32].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: send_me_rates_reframe) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Write how you will answer when a prospect says send me your rates. Avoid quoting a number on the spot, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (list the operational questions about lead time, appointments and late penalties you will ask to uncover their biggest) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (challenge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Answering send me your rates with a number starts a bidding war, so I reframe around lead time,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (appointments and late penalties and ask for their biggest operational challenge [Matt Krause - ZG3bMHTCx1Y @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (00:05:13]. Price is not the number one objection [FreightBrokers - 90xG4lQaA6Q @ 00:32:15]; fear of the unknown is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm ([FreightBrokers - BCLv7SfCxIo @ 00:32:50].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: terms_and_margin_floor) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 11 of 83) Tj ET
 endstream
 endobj
@@ -481,44 +476,40 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4128 >>
+<< /Length 3742 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (00:05:13]. Price is not the number one objection [FreightBrokers - 90xG4lQaA6Q @ 00:32:15]; fear of the unknown is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ([FreightBrokers - BCLv7SfCxIo @ 00:32:50].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: terms_and_margin_floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Set the credit terms, margin floor and collection triggers you will state before the first load moves. Include) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (payment days, the accounts-payable call, the unpaid-days credit hold, your minimum per-load margin, and when a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (shipper gets dropped.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Terms: 30 days stated upfront, the shipper's accounts-payable contact called after load one, credit hold at 60) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (days unpaid [FreightBrokers - dciVQpw-BWM @ 00:50:30]. Floor: after a deliberate break-even first load, every load) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (clears $100 gross with a 10 to 15% target; shippers below $100 get dropped [FreightBrokers - j9lUdJynzFA @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (00:27:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: close_ask) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Decide what you will ask for at the end of the first conversation: a saved backup number, the business itself, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (a second meeting. Write the exact closing line and explain why it fits your niche and your prospect.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Close: save my number as your backup for the next time a truck falls off. Krause asks only for a saved) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (backup number and offers to be the backup rather than the replacement [Matt Krause - NF0itNMuQvY @ 00:06:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (The less you need any single deal, the more deals you will close [Matt Krause - LNT0OaH1J8s @ 00:11:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: first_load_handover) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Plan what happens the moment your first load is won. State how many offered loads you can truly cover, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (draft the carrier handover email subject line plus the follow-up you will send the day after delivery.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Offered five loads, accepted three, because taking three of five beats committing to five and covering three) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ([FreightBrokers - BCLv7SfCxIo @ 00:36:01]. Handover email sent the moment the carrier confirmed, subject line:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (project name, carrier, pickup time, driver and driver's direct number, so I never become the ghost broker [Matt Krause -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Bdydc4rCcVs @ 00:02:22].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Complete when 50 qualified prospects are listed, the shipper count and daily touch cadence are set, the opener,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (objection and rate-request scripts are written word for word, terms and a $100 margin floor are fixed, and the handover) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (email template is ready to send.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.95 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.72 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Set the credit terms, margin floor and collection triggers you will state before the first load moves. Include) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (payment days, the accounts-payable call, the unpaid-days credit hold, your minimum per-load margin, and when a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (shipper gets dropped.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Terms: 30 days stated upfront, the shipper's accounts-payable contact called after load one, credit hold at 60) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (days unpaid [FreightBrokers - dciVQpw-BWM @ 00:50:30]. Floor: after a deliberate break-even first load, every load) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (clears $100 gross with a 10 to 15% target; shippers below $100 get dropped [FreightBrokers - j9lUdJynzFA @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (00:27:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: close_ask) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Decide what you will ask for at the end of the first conversation: a saved backup number, the business itself, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (a second meeting. Write the exact closing line and explain why it fits your niche and your prospect.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Close: save my number as your backup for the next time a truck falls off. Krause asks only for a saved) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (backup number and offers to be the backup rather than the replacement [Matt Krause - NF0itNMuQvY @ 00:06:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (The less you need any single deal, the more deals you will close [Matt Krause - LNT0OaH1J8s @ 00:11:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: first_load_handover) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Plan what happens the moment your first load is won. State how many offered loads you can truly cover, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (draft the carrier handover email subject line plus the follow-up you will send the day after delivery.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Offered five loads, accepted three, because taking three of five beats committing to five and covering three) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ([FreightBrokers - BCLv7SfCxIo @ 00:36:01]. Handover email sent the moment the carrier confirmed, subject line:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (project name, carrier, pickup time, driver and driver's direct number, so I never become the ghost broker [Matt Krause -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Bdydc4rCcVs @ 00:02:22].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 358.82 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (Complete when 50 qualified prospects are listed, the shipper count and daily touch cadence are set, the opener,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (objection and rate-request scripts are written word for word, terms and a $100 margin floor are fixed, and the handover) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (email template is ready to send.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 274.50 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 242.85 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 220.62 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 12 of 83) Tj ET
 endstream
 endobj
@@ -546,7 +537,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3576 >>
+<< /Length 3867 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -555,35 +546,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn every quote into a defensible number and every booked load into collected cash. This worksheet builds your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (four-number pricing method, separates gross margin from net profit, funds the payables gap before volume grows, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (sets the weekly market-reading loop that keeps your rates anchored to real freight instead of map colors.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Work one real or practice lane from start to finish before filling in any policy field, so every number on this page traces) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (back to an actual load.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Pull at least two rate sources and compare the 7-, 15- and 30-day reads before you write down your expected buy rate.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Show the arithmetic behind every dollar figure, including gross margin, per-load expenses, and the net profit you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (actually keep.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Complete the cash float and funding fields before you raise your weekly load count, never after the payables gap has) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (already opened.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Revisit the market-reading field every week and adjust your targets whenever tender rejections, contract rates, or diesel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (prices shift.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: lane_detail_capture) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Record every load detail you collect before pricing a lane: origin, destination, miles, equipment, weight,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (commodity, pickup and delivery windows, and any special notes. Explain which details change the truck price and how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (you confirm them with the shipper before quoting.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: Lane: Atlanta, GA to Vineland, NJ, 766 miles, dry van. ShipLeague prices this lane off DAT RateView) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (30-day and 7-day data and expects about $1,700 to the truck [ShipLeague - rMpa5pbBWtI @ 00:04:10]. Before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (quoting, I read load notes for team requirements, 1-pick-3-drop, oversize or $350K cargo [Bobby Loads -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Gz22R2KL_e4 @ 00:03:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: four_key_numbers) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn every quote into a defensible number and every booked load into collected cash. This worksheet builds your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (four-number pricing method, separates gross margin from net profit, funds the payables gap before volume grows, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (sets the weekly market-reading loop that keeps your rates anchored to real freight instead of map colors.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Work one real or practice lane from start to finish before filling in any policy field, so every number on this page traces) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (back to an actual load.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Pull at least two rate sources and compare the 7-, 15- and 30-day reads before you write down your expected buy rate.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Show the arithmetic behind every dollar figure, including gross margin, per-load expenses, and the net profit you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (actually keep.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Complete the cash float and funding fields before you raise your weekly load count, never after the payables gap has) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (already opened.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Revisit the market-reading field every week and adjust your targets whenever tender rejections, contract rates, or diesel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (prices shift.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: lane_detail_capture) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Record every load detail you collect before pricing a lane: origin, destination, miles, equipment, weight,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (commodity, pickup and delivery windows, and any special notes. Explain which details change the truck price and how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (you confirm them with the shipper before quoting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Lane: Atlanta, GA to Vineland, NJ, 766 miles, dry van. ShipLeague prices this lane off DAT RateView) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (30-day and 7-day data and expects about $1,700 to the truck [ShipLeague - rMpa5pbBWtI @ 00:04:10]. Before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (quoting, I read load notes for team requirements, 1-pick-3-drop, oversize or $350K cargo [Bobby Loads -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Gz22R2KL_e4 @ 00:03:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: four_key_numbers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Write your four key numbers for one real or practice load: expected buy rate, target margin, sell rate quoted to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (the shipper, and maximum carrier rate ceiling. Show the arithmetic so anyone on your desk could check it line by line.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 14 of 83) Tj ET
 endstream
 endobj
@@ -595,49 +587,49 @@ endobj
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Write your four key numbers for one real or practice load: expected buy rate, target margin, sell rate quoted to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (the shipper, and maximum carrier rate ceiling. Show the arithmetic so anyone on your desk could check it line by line.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Buy rate $1,300, target margin $250, sell rate $1,550, maximum carrier rate $1,350. The truck books at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ($1,325, leaving $225 of spread on the load [FreightBrokers - HTQaqqy_CPs @ 00:04:26]. If every carrier calling in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (wants more than $1,350, I stop, re-check the numbers, or go back to the shipper instead of booking above my ceiling.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: rate_data_triangulation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: List the rate sources you will pull for each lane, such as DAT RateView and FreightWaves data, and the time) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (windows you compare. Describe your rule for handling a short-term dip so a three-day read never drags your quote) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (below the market.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: On Atlanta to Vineland, the 7-, 15- and 30-day figures sat within $8 of each other, so I price to the higher) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (read, about $1,678, and ignore the 3-day dip [ShipLeague - rMpa5pbBWtI @ 00:02:17]. Cole Fairbrook found DAT's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (number extremely accurate while screening Birmingham posts [Cole Fairbrook - bEWh0t-c_5o @ 00:10:37], so DAT) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (stays my anchor source.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: margin_target) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: State your standard margin percentage and your minimum dollar margin per load. Explain when you would) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (accept less, when you would push higher for complex freight, and how you will stop a thin load from quietly becoming) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (your normal pricing habit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Standard margin is 15%: expect about $1,700 to the truck and quote about $1,850 [ShipLeague -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (rMpa5pbBWtI @ 00:04:10]. My floor is $100 per load, with a 10-15% target while I am new [FreightBrokers -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (dciVQpw-BWM @ 00:25:57]. Complex freight gets priced higher, because complexity creates margin [FreightBrokers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (- j9lUdJynzFA @ 00:28:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: gross_vs_net) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Convert one load's gross margin into net profit by listing every expense that eats into it: load board, TMS,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (insurance, bond, phones, accounting, and factoring costs. Write the per-load net figure you will use when you judge) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (whether a lane is worth keeping.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Shipper pays $2,100, carrier gets $1,800, so gross margin is $300. After about $75 of load board, TMS,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (insurance, bond, phones, accounting and factoring expenses, I keep $225 net [FreightBrokers - Lpq9AHrz7nQ @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (00:05:20]. I track lanes in the KPI summary of revenue, expenses, profit, per-mile figures and gross margin percentage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm ([AscendTMS - The Free \(and Best\) TMS Software - ICIyOtMiEqY @ 00:21:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: cash_float_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Calculate how much cash you must float to pay carriers before shippers pay you at your planned weekly load) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (count. Name where that money comes from, and set the load ceiling you will not exceed until the payables gap is fully) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (funded.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Ten carriers at $1,800 each puts $18,000 out before a single shipper pays [FreightBrokers - Lpq9AHrz7nQ @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (00:03:21]. A load can be profitable on paper and still create a cash flow problem [FreightBrokers - Lpq9AHrz7nQ @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (00:03:47]. My ceiling is six loads a week until a factoring line or reserve covers the full float.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: quick_pay_vs_factoring) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Buy rate $1,300, target margin $250, sell rate $1,550, maximum carrier rate $1,350. The truck books at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ($1,325, leaving $225 of spread on the load [FreightBrokers - HTQaqqy_CPs @ 00:04:26]. If every carrier calling in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (wants more than $1,350, I stop, re-check the numbers, or go back to the shipper instead of booking above my ceiling.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: rate_data_triangulation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: List the rate sources you will pull for each lane, such as DAT RateView and FreightWaves data, and the time) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (windows you compare. Describe your rule for handling a short-term dip so a three-day read never drags your quote) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (below the market.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: On Atlanta to Vineland, the 7-, 15- and 30-day figures sat within $8 of each other, so I price to the higher) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (read, about $1,678, and ignore the 3-day dip [ShipLeague - rMpa5pbBWtI @ 00:02:17]. Cole Fairbrook found DAT's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (number extremely accurate while screening Birmingham posts [Cole Fairbrook - bEWh0t-c_5o @ 00:10:37], so DAT) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (stays my anchor source.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: margin_target) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: State your standard margin percentage and your minimum dollar margin per load. Explain when you would) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (accept less, when you would push higher for complex freight, and how you will stop a thin load from quietly becoming) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (your normal pricing habit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Standard margin is 15%: expect about $1,700 to the truck and quote about $1,850 [ShipLeague -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (rMpa5pbBWtI @ 00:04:10]. My floor is $100 per load, with a 10-15% target while I am new [FreightBrokers -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (dciVQpw-BWM @ 00:25:57]. Complex freight gets priced higher, because complexity creates margin [FreightBrokers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (- j9lUdJynzFA @ 00:28:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: gross_vs_net) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Convert one load's gross margin into net profit by listing every expense that eats into it: load board, TMS,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (insurance, bond, phones, accounting, and factoring costs. Write the per-load net figure you will use when you judge) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (whether a lane is worth keeping.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Shipper pays $2,100, carrier gets $1,800, so gross margin is $300. After about $75 of load board, TMS,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (insurance, bond, phones, accounting and factoring expenses, I keep $225 net [FreightBrokers - Lpq9AHrz7nQ @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:05:20]. I track lanes in the KPI summary of revenue, expenses, profit, per-mile figures and gross margin percentage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm ([AscendTMS - The Free \(and Best\) TMS Software - ICIyOtMiEqY @ 00:21:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: cash_float_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Calculate how much cash you must float to pay carriers before shippers pay you at your planned weekly load) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (count. Name where that money comes from, and set the load ceiling you will not exceed until the payables gap is fully) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (funded.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Ten carriers at $1,800 each puts $18,000 out before a single shipper pays [FreightBrokers - Lpq9AHrz7nQ @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (00:03:21]. A load can be profitable on paper and still create a cash flow problem [FreightBrokers - Lpq9AHrz7nQ @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (00:03:47]. My ceiling is six loads a week until a factoring line or reserve covers the full float.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: quick_pay_vs_factoring) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Compare quick pay and factoring for your brokerage using fee percentage, advance rate, funding speed, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (which loads each option covers. Decide which you will use first, and write the condition that would make you switch to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (the other option.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 15 of 83) Tj ET
 endstream
 endobj
@@ -645,50 +637,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 5047 >>
+<< /Length 4668 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Compare quick pay and factoring for your brokerage using fee percentage, advance rate, funding speed, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (which loads each option covers. Decide which you will use first, and write the condition that would make you switch to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (the other option.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Quick pay costs 1-5% for payment in 2-7 days but only covers that one broker's loads [Porter Capital -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (iJE2rZFL57E @ 00:00:13]. Factoring advances about 80-90%, usually within 24 hours [Porter Capital - R4i90VgyHqk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (@ 00:00:00]. I choose factoring because the standardized process can be delegated to an admin hire [Trucking From) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Scratch - K9UPJJr_uzQ @ 00:02:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: notice_of_assignment_rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Write your payment-routing rule for carriers who factor their invoices. Explain how you will handle a notice of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (assignment, how you will review the scope of any UCC filing, and who on your team may approve changing remit-to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (details.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Once a notice of assignment arrives, payment goes only to the named factor and is never redirected, and I) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (learn the scope of any UCC filing and how it gets released before signing [BLACK BEAR FREIGHT & LOGISTICS -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (ZYkg1UepLL4 @ 00:05:26]. Remit-to changes require owner approval plus a callback to the carrier's number on file) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (before any payment moves.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: tender_rejection_read) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Describe your weekly market-reading loop: national averages, tender rejection rates, and load-to-truck ratios.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Explain how you will use rejected contract freight as a short-range forecast, and how you verify a hot map by searching) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (real loads before you act on its color.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Rejected contract tenders reach the spot market in three to five days, so the SONAR rejection map is my) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (short-range forecast [Trucking Made Successful - ZlWGSiCM45c @ 00:08:43]. During the Q4 2026 squeeze,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (rejections ran about 14% with contract rates up 18% [Logistics Today - 5cyp2cCCUiA @ 00:02:10]. Red is not hot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (until real loads check out [Bobby Loads - MDlMmII7ZrY @ 00:17:50].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: board_selection_and_coverage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Choose which load boards and rate tools you will pay for, with monthly cost, and explain why. Note how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (quickly you must cover freight once a shipper tenders, and how you keep your postings fresh enough to keep carriers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (calling.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Brokers have 24 to 36 hours to cover freight, so I carry both DAT and Truckstop memberships [Contract) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Fortune - ocF4fny2uH8 @ 00:09:00]. DAT One Pro runs $135 a month [Tony's Topics - wOpAqd5AALo @ 00:02:58].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (I refresh postings on a schedule because they get stale on the load boards [AscendTMS - The Free \(and Best\) TMS) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Software - idL8PXMlKjQ @ 01:01:31].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (Complete when you can state your buy rate, target margin, sell rate and maximum carrier rate for a real lane, show the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (net profit left after every expense, name the funding source that covers your carrier payables at your planned volume,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (and describe the weekly loop you use to verify hot markets against actual posted loads.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.02 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 75.37 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Quick pay costs 1-5% for payment in 2-7 days but only covers that one broker's loads [Porter Capital -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (iJE2rZFL57E @ 00:00:13]. Factoring advances about 80-90%, usually within 24 hours [Porter Capital - R4i90VgyHqk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (@ 00:00:00]. I choose factoring because the standardized process can be delegated to an admin hire [Trucking From) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Scratch - K9UPJJr_uzQ @ 00:02:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: notice_of_assignment_rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Write your payment-routing rule for carriers who factor their invoices. Explain how you will handle a notice of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (assignment, how you will review the scope of any UCC filing, and who on your team may approve changing remit-to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (details.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Once a notice of assignment arrives, payment goes only to the named factor and is never redirected, and I) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (learn the scope of any UCC filing and how it gets released before signing [BLACK BEAR FREIGHT & LOGISTICS -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (ZYkg1UepLL4 @ 00:05:26]. Remit-to changes require owner approval plus a callback to the carrier's number on file) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (before any payment moves.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: tender_rejection_read) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Describe your weekly market-reading loop: national averages, tender rejection rates, and load-to-truck ratios.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Explain how you will use rejected contract freight as a short-range forecast, and how you verify a hot map by searching) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (real loads before you act on its color.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Rejected contract tenders reach the spot market in three to five days, so the SONAR rejection map is my) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (short-range forecast [Trucking Made Successful - ZlWGSiCM45c @ 00:08:43]. During the Q4 2026 squeeze,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (rejections ran about 14% with contract rates up 18% [Logistics Today - 5cyp2cCCUiA @ 00:02:10]. Red is not hot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (until real loads check out [Bobby Loads - MDlMmII7ZrY @ 00:17:50].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: board_selection_and_coverage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Choose which load boards and rate tools you will pay for, with monthly cost, and explain why. Note how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (quickly you must cover freight once a shipper tenders, and how you keep your postings fresh enough to keep carriers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (calling.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Brokers have 24 to 36 hours to cover freight, so I carry both DAT and Truckstop memberships [Contract) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Fortune - ocF4fny2uH8 @ 00:09:00]. DAT One Pro runs $135 a month [Tony's Topics - wOpAqd5AALo @ 00:02:58].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (I refresh postings on a schedule because they get stale on the load boards [AscendTMS - The Free \(and Best\) TMS) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Software - idL8PXMlKjQ @ 01:01:31].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Complete when you can state your buy rate, target margin, sell rate and maximum carrier rate for a real lane, show the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (net profit left after every expense, name the funding source that covers your carrier payables at your planned volume,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (and describe the weekly loop you use to verify hot markets against actual posted loads.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 16 of 83) Tj ET
 endstream
 endobj
@@ -696,21 +685,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
-<< /Length 742 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 17 of 83) Tj ET
 endstream
 endobj
@@ -718,7 +706,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3634 >>
+<< /Length 3915 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -727,35 +715,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Choose the trailer type and freight niche where your margin lives, then lock down the detention, layover and TONU) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (terms that protect it. This worksheet turns booking checklists, all-miles rate floors, drayage controls and accessorial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (paperwork into written policy that carriers see on the rate confirmation before the truck rolls.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Commit to one primary equipment niche before writing any checklist, because reefer, flatbed, heavy haul and drayage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (each demand different paperwork.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Price at least one niche load on all miles, including deadhead, and compare it against your written rate floor before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (booking.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Skip the drayage fields only if you will never move containers, and note that decision in writing so it is not revisited) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (casually.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Draft every accessorial term exactly as it will appear on the rate confirmation or carrier packet, with dollar amounts and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (clock start times.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Test your documentation trail on your next live load and correct any step that left a gap in timestamps or email records.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: niche_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Pick the equipment niche you will build around first: dry van, reefer, flatbed, heavy haul, or drayage. Explain) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (why that niche fits your skills and capital, and what paperwork or operational burden you are willing to carry to earn its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (margin.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: I build around flatbed and heavy haul, because dry van is the weakest seat and margin sits in equipment most) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (operators avoid. Chief Carriers reports a 15-truck heavy-haul carrier near $8 million in revenue, almost double a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (regular flatbed operation [Chief Carriers - 7kg1eMOTev8 @ 00:06:08]. Securement gets checked often, because falling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (cargo can kill someone [Never Stop Trucking - K5sqFMIL3IQ @ 00:10:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: equipment_booking_checklist) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Choose the trailer type and freight niche where your margin lives, then lock down the detention, layover and TONU) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (terms that protect it. This worksheet turns booking checklists, all-miles rate floors, drayage controls and accessorial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (paperwork into written policy that carriers see on the rate confirmation before the truck rolls.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Commit to one primary equipment niche before writing any checklist, because reefer, flatbed, heavy haul and drayage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (each demand different paperwork.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Price at least one niche load on all miles, including deadhead, and compare it against your written rate floor before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (booking.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Skip the drayage fields only if you will never move containers, and note that decision in writing so it is not revisited) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (casually.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Draft every accessorial term exactly as it will appear on the rate confirmation or carrier packet, with dollar amounts and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (clock start times.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Test your documentation trail on your next live load and correct any step that left a gap in timestamps or email records.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: niche_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Pick the equipment niche you will build around first: dry van, reefer, flatbed, heavy haul, or drayage. Explain) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (why that niche fits your skills and capital, and what paperwork or operational burden you are willing to carry to earn its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (margin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: I build around flatbed and heavy haul, because dry van is the weakest seat and margin sits in equipment most) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (operators avoid. Chief Carriers reports a 15-truck heavy-haul carrier near $8 million in revenue, almost double a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (regular flatbed operation [Chief Carriers - 7kg1eMOTev8 @ 00:06:08]. Securement gets checked often, because falling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (cargo can kill someone [Never Stop Trucking - K5sqFMIL3IQ @ 00:10:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: equipment_booking_checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Write the booking checklist for your chosen equipment type. Include commodity, temperature settings for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (reefer, dimensions and weight for flatbed or oversize, securement and tarp requirements, and any posting comments) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 83) Tj ET
 endstream
 endobj
@@ -763,53 +752,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5536 >>
+<< /Length 5454 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Write the booking checklist for your chosen equipment type. Include commodity, temperature settings for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (reefer, dimensions and weight for flatbed or oversize, securement and tarp requirements, and any posting comments) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (that hide extra costs before you commit a truck.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Checklist: commodity, temperature, dimensions, securement, and tarp needs, since reefer and flatbed are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (priced like van but booked off tighter checklists. I call the newest postings first and read every posting comment,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (because comments hide costs such as tarps, lumpers and appointments [Dispatch Desk USA - w4fpPCLZG_I @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (00:03:35]. Team loads, multi-drops and $350K cargo get flagged [Bobby Loads - Gz22R2KL_e4 @ 00:03:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: all_miles_floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Set your all-miles rate floor, including deadhead, for the equipment you broker. Explain how you will screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (load board posts against true rate over all miles, deadhead distance, and broker pay history before you accept or offer a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (load.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Dry van floor: $2.50 a mile on all miles. Cole Fairbrook calls $2.35 a mile pretty much a loss and treats 263) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (as barely above break-even while screening DAT and Truckstop posts out of Birmingham [Cole Fairbrook -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (bEWh0t-c_5o @ 00:20:05]. On short hauls the deadhead filter drops to 75 miles [Cole Fairbrook - bEWh0t-c_5o @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (00:28:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: rate_negotiation_script) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Script how you handle a rate call with a carrier or dispatcher on a niche load. Note who states a number first,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (how you use silence, what market anchor you cite, and the walk-away point you will hold when the conversation stalls.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Carriers are coached to let the broker quote first, ask for $3.10, then go quiet, because silence is their friend) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (and sometimes 10% sits unoffered [Real Trucking Money - Xi2gMYEX18k @ 00:06:28]. So I open at my buy rate,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (hold silence myself, and remember that the marketplace will correct my price [Brandon Scott - xPxwiwivMXE @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:03:33]. Walk-away stays at my ceiling.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: drayage_controls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: If you move containers, list your drayage controls: SCAC, UIIA, and TWIC status, container release, last free) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (date, holds, fees, empty-return location, and booking number checks. Explain who verifies each item and when, before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (any driver heads to the port.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Before dispatch, I confirm release, the LFD, holds, fees and the empty-return location with the steamship line) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm ([Drayage Academy - fhPReUtDXkI @ 00:04:15]. Before ingate, the booking number must match the reserved vessel,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (since a wrong booking triggers a dray out of $500 to $4,000 [Victor Mason - o2G4zRoNHt4 @ 00:06:02]. On sales) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (calls I say capacity, never empties.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: intermodal_bid_and_demurrage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Work one container or intermodal lane: calculate a market-math bid, compare it with a recent nearby run, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (choose your final number. Then estimate demurrage exposure if the box sits past its free days, using the daily charges) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (you were quoted.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Houston to Wylie, TX: 600 round-trip miles at $2.80 is $1,680, too high, so the bid anchored to a Grapevine) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (run near $1,400 and landed at $1,450 plus accessorials [Dispatching & Intermodal Training - SvfUq9Udy60 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (00:06:30]. A CMA reefer box in NY/NJ ran 3 free days, then $690 to $1,040 daily, about $13,000 over 14 days [Victor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Mason - o2G4zRoNHt4 @ 01:16:57].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (that hide extra costs before you commit a truck.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Checklist: commodity, temperature, dimensions, securement, and tarp needs, since reefer and flatbed are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (priced like van but booked off tighter checklists. I call the newest postings first and read every posting comment,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (because comments hide costs such as tarps, lumpers and appointments [Dispatch Desk USA - w4fpPCLZG_I @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (00:03:35]. Team loads, multi-drops and $350K cargo get flagged [Bobby Loads - Gz22R2KL_e4 @ 00:03:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: all_miles_floor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Set your all-miles rate floor, including deadhead, for the equipment you broker. Explain how you will screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (load board posts against true rate over all miles, deadhead distance, and broker pay history before you accept or offer a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (load.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Dry van floor: $2.50 a mile on all miles. Cole Fairbrook calls $2.35 a mile pretty much a loss and treats 263) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (as barely above break-even while screening DAT and Truckstop posts out of Birmingham [Cole Fairbrook -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (bEWh0t-c_5o @ 00:20:05]. On short hauls the deadhead filter drops to 75 miles [Cole Fairbrook - bEWh0t-c_5o @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (00:28:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: rate_negotiation_script) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Script how you handle a rate call with a carrier or dispatcher on a niche load. Note who states a number first,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (how you use silence, what market anchor you cite, and the walk-away point you will hold when the conversation stalls.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Carriers are coached to let the broker quote first, ask for $3.10, then go quiet, because silence is their friend) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (and sometimes 10% sits unoffered [Real Trucking Money - Xi2gMYEX18k @ 00:06:28]. So I open at my buy rate,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (hold silence myself, and remember that the marketplace will correct my price [Brandon Scott - xPxwiwivMXE @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:03:33]. Walk-away stays at my ceiling.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: drayage_controls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: If you move containers, list your drayage controls: SCAC, UIIA, and TWIC status, container release, last free) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (date, holds, fees, empty-return location, and booking number checks. Explain who verifies each item and when, before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (any driver heads to the port.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Before dispatch, I confirm release, the LFD, holds, fees and the empty-return location with the steamship line) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([Drayage Academy - fhPReUtDXkI @ 00:04:15]. Before ingate, the booking number must match the reserved vessel,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (since a wrong booking triggers a dray out of $500 to $4,000 [Victor Mason - o2G4zRoNHt4 @ 00:06:02]. On sales) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (calls I say capacity, never empties.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: intermodal_bid_and_demurrage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Work one container or intermodal lane: calculate a market-math bid, compare it with a recent nearby run, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (choose your final number. Then estimate demurrage exposure if the box sits past its free days, using the daily charges) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (you were quoted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Houston to Wylie, TX: 600 round-trip miles at $2.80 is $1,680, too high, so the bid anchored to a Grapevine) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (run near $1,400 and landed at $1,450 plus accessorials [Dispatching & Intermodal Training - SvfUq9Udy60 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (00:06:30]. A CMA reefer box in NY/NJ ran 3 free days, then $690 to $1,040 daily, about $13,000 over 14 days [Victor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Mason - o2G4zRoNHt4 @ 01:16:57].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: detention_policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Write your detention policy exactly as it will appear on the rate confirmation: free hours, hourly rate, billing) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 83) Tj ET
 endstream
 endobj
@@ -817,50 +806,49 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 5108 >>
+<< /Length 4954 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: detention_policy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Write your detention policy exactly as it will appear on the rate confirmation: free hours, hourly rate, billing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (increments, and when the clock starts. Explain how you handle appointments moved after the truck is committed and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (early arrivals before appointment time.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Policy: $50 per hour after 2 hours free, the fair standard [ShipLeague - OzmQFxT30NM @ 00:03:56]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (grace period runs from appointment time, not arrival [Think Trucking - uHIZpxSLN-c @ 00:01:10]. If I move an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (appointment after the truck is committed, detention anchors to the original time: an 8 a.m. appointment sitting until 1) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (pays three hours [Freight 360 - xe94bfEYHEU @ 00:09:16].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: tonu_and_layover_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Set your TONU and layover terms, including flat amounts and the triggers that apply. Explain when you would) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (pay above your default, such as a moved pickup or a long deadhead, and how those terms get written into the carrier) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (packet.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: TONU defaults to $150 flat, common practice whether the driver deadheaded two miles or 200 [Never Stop) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Trucking - tvnlRLMXRJ4 @ 00:07:20]. Layover runs $250 per night, inside the $100-to-$500 street range. Dispatchers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (reopen TONU once detention builds or a pickup moves; Pauline Nabacwa turned a $150 default into $540 [Pauline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Nabacwa - fpu1Fhdo9Vs @ 00:09:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: accessorial_documentation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Describe the documentation trail you require for every accessorial claim. Name who sends the arrival notice,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the pre-expiry warning, and the detention-started notice, how in and out times reach the bill of lading, and who chases) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (unpaid invoices until they are paid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: One email chain per load: timestamped arrival notice, pre-expiry warning, detention-started notice, and BOL) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (in and out times before departure, because verbal calls prove nothing [Craig Bliss - WU9uuEFffXU @ 00:02:33]. If) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (anyone goes silent, the same chain gets accounting and operations staff added [Craig Bliss - WU9uuEFffXU @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (00:04:36]. Every carrier receives this protocol inside the setup packet.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: shipper_refusal_and_markup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Decide who absorbs an accessorial when the shipper refuses to pay, and whether you pass accessorials through) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (at cost or add margin. Write the policy you will state to carriers and shippers, and the slow-shipper signals that change) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (your pricing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: A customer not paying is no excuse for a broker not to pay the carrier, so approved detention gets paid when) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (the shipper refuses [ShipLeague - OzmQFxT30NM @ 00:03:10]. Accessorials pass through at cost. Three or four free) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (hours on a rate confirmation flags a slow shipper, so I price the sit in or pass [Never Stop Trucking - tvnlRLMXRJ4 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (00:04:56].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 160.90 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (Complete when your primary niche is named with its booking checklist, your all-miles floor is written in dollars per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (mile, and your detention, layover and TONU terms appear word for word as they will on the rate confirmation, backed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (by an email documentation trail you have tested on at least one live load.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (increments, and when the clock starts. Explain how you handle appointments moved after the truck is committed and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (early arrivals before appointment time.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Policy: $50 per hour after 2 hours free, the fair standard [ShipLeague - OzmQFxT30NM @ 00:03:56]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (grace period runs from appointment time, not arrival [Think Trucking - uHIZpxSLN-c @ 00:01:10]. If I move an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (appointment after the truck is committed, detention anchors to the original time: an 8 a.m. appointment sitting until 1) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (pays three hours [Freight 360 - xe94bfEYHEU @ 00:09:16].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: tonu_and_layover_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Set your TONU and layover terms, including flat amounts and the triggers that apply. Explain when you would) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (pay above your default, such as a moved pickup or a long deadhead, and how those terms get written into the carrier) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (packet.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: TONU defaults to $150 flat, common practice whether the driver deadheaded two miles or 200 [Never Stop) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Trucking - tvnlRLMXRJ4 @ 00:07:20]. Layover runs $250 per night, inside the $100-to-$500 street range. Dispatchers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (reopen TONU once detention builds or a pickup moves; Pauline Nabacwa turned a $150 default into $540 [Pauline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Nabacwa - fpu1Fhdo9Vs @ 00:09:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: accessorial_documentation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Describe the documentation trail you require for every accessorial claim. Name who sends the arrival notice,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (the pre-expiry warning, and the detention-started notice, how in and out times reach the bill of lading, and who chases) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (unpaid invoices until they are paid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: One email chain per load: timestamped arrival notice, pre-expiry warning, detention-started notice, and BOL) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (in and out times before departure, because verbal calls prove nothing [Craig Bliss - WU9uuEFffXU @ 00:02:33]. If) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (anyone goes silent, the same chain gets accounting and operations staff added [Craig Bliss - WU9uuEFffXU @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (00:04:36]. Every carrier receives this protocol inside the setup packet.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: shipper_refusal_and_markup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Decide who absorbs an accessorial when the shipper refuses to pay, and whether you pass accessorials through) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (at cost or add margin. Write the policy you will state to carriers and shippers, and the slow-shipper signals that change) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (your pricing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: A customer not paying is no excuse for a broker not to pay the carrier, so approved detention gets paid when) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (the shipper refuses [ShipLeague - OzmQFxT30NM @ 00:03:10]. Accessorials pass through at cost. Three or four free) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (hours on a rate confirmation flags a slow shipper, so I price the sit in or pass [Never Stop Trucking - tvnlRLMXRJ4 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (00:04:56].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Complete when your primary niche is named with its booking checklist, your all-miles floor is written in dollars per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (mile, and your detention, layover and TONU terms appear word for word as they will on the rate confirmation, backed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (by an email documentation trail you have tested on at least one live load.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 83) Tj ET
 endstream
 endobj
@@ -868,23 +856,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
-<< /Length 876 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 21 of 83) Tj ET
 endstream
 endobj
@@ -892,7 +877,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3591 >>
+<< /Length 3785 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -901,35 +886,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Protect the brokerage from the two events that end young operations: a stolen or double-brokered load and an unpaid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (cargo claim. This worksheet builds your carrier vetting stack, rate and behavior triggers, credential security, pickup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (verification, stolen-load escalation, liability map, coverage confirmation and step-by-step claim protocol before you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (need any of them.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 400.95 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Fill in every vetting and verification field before booking your next new carrier, not after a suspicious load forces the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (question.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Write each red flag as a hard stop with a named person who can override it, so pressure on a busy day cannot erode the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (rule.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Reset any shared or aging credentials while completing the security field, and record the date each one was changed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Build a sample claim file from a recent load, with bill of lading, commercial invoice, photos and carrier emails, to test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (your documentation habits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Review this playbook quarterly and after every incident, adding any new scam pattern or claim lesson your desk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (encountered.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: carrier_vetting_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: List the carrier vetting tools and checks you will run on every new carrier, such as Highway, RMIS, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Truckstop MFA. State which association signals, inspection gaps, or address red flags stop a booking, and who on your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (desk can override them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Highway flags a carrier located within a quarter mile of another carrier with broker authority, claiming 10 or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (more trucks from a residential area [Highway - b-vDBH9GpuA @ 00:01:33]. A carrier self-reporting 16 trucks with no) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (inspections in 24 months is another stop [Highway - sKKld4Wdyqg @ 00:01:17]. Only the owner can override either) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (flag, and never on the same call.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Protect the brokerage from the two events that end young operations: a stolen or double-brokered load and an unpaid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (cargo claim. This worksheet builds your carrier vetting stack, rate and behavior triggers, credential security, pickup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (verification, stolen-load escalation, liability map, coverage confirmation and step-by-step claim protocol before you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 530.92 Tm (need any of them.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 508.70 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 477.05 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 454.82 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Fill in every vetting and verification field before booking your next new carrier, not after a suspicious load forces the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (question.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Write each red flag as a hard stop with a named person who can override it, so pressure on a busy day cannot erode the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (rule.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Reset any shared or aging credentials while completing the security field, and record the date each one was changed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Build a sample claim file from a recent load, with bill of lading, commercial invoice, photos and carrier emails, to test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (your documentation habits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Review this playbook quarterly and after every incident, adding any new scam pattern or claim lesson your desk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (encountered.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: carrier_vetting_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: List the carrier vetting tools and checks you will run on every new carrier, such as Highway, RMIS, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Truckstop MFA. State which association signals, inspection gaps, or address red flags stop a booking, and who on your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (desk can override them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Highway flags a carrier located within a quarter mile of another carrier with broker authority, claiming 10 or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (more trucks from a residential area [Highway - b-vDBH9GpuA @ 00:01:33]. A carrier self-reporting 16 trucks with no) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (inspections in 24 months is another stop [Highway - sKKld4Wdyqg @ 00:01:17]. Only the owner can override either) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (flag, and never on the same call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: off_market_rate_trigger) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Define the off-market rate trigger that makes you investigate a posted load or a carrier offer. Give the) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 83) Tj ET
 endstream
 endobj
@@ -937,53 +923,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5476 >>
+<< /Length 5564 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: off_market_rate_trigger) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Define the off-market rate trigger that makes you investigate a posted load or a carrier offer. Give the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (percentage above or below market that starts digging, the level you treat as a likely scam, and the steps you take next.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Anything 20% above or below market triggers digging, and 30% above is most likely a scam [Double Broker) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Bounty Hunter - 3dI5z6SHDPc @ 00:14:19]. A $4,000 post on a $2,700 lane, with no setup packet and a sloppy rate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (confirmation, fails on sight [Freight Master Resources - dFv317bclEU @ 00:15:20]. Next step is a corporate-office) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (callback on load number and lane.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: credential_security) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Write your account security rules for load boards, email, and FMCSA credentials. Cover how you handle) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (emailed authentication links, when DOT PINs must be reset, and what you check first if you suspect your brokerage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (identity has been hijacked.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: No load board login gets authenticated from an email link; DAT does not verify accounts by email [Double) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Broker Bounty Hunter - J96nZa6x_Ek @ 00:17:44]. Any DOT PIN issued before March 2023 gets replaced, because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (by the time a hijack is discovered it has run at least 24 hours with 100-plus loads double brokered [Double Broker) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Bounty Hunter - 3dI5z6SHDPc @ 00:17:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: pickup_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Describe how you confirm the truck at pickup is the carrier you booked. Include when you release pickup or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (PO numbers, the photo and geofence checks you request, and whose name must appear on the bill of lading before the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (freight moves.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Pickup numbers stay withheld until the carrier is verified with the equipment it claims [Freight 360 -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (e9-lormMK4w @ 00:08:15]. I stack photo requests and zoom in on every image for doctoring [Freight 360 -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (uGu6NcZkt28 @ 00:02:58]. The authorized carrier's name goes on the bill of lading, because in the copper wire scam it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (never did [Overdrive - jnoJihiGSEA @ 00:25:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: stolen_load_escalation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Write your escalation plan for a carrier that goes dark after booking or a tracking feed that fails. List who gets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (called first, what you treat as confirmation of theft, and how fast each step must happen before the cargo disappears.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: A carrier going dark or a failed tracking feed is treated as a stolen load and escalated at once, because once) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (they go dark the cargo is gone [Double Broker Bounty Hunter - 3dI5z6SHDPc @ 00:18:48]. Victims have about 24 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (48 hours to act before freight heads toward the port and overseas [CargoRex - xQYjaYAvyms @ 00:13:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: paperwork_pressure_flags) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Name the behavioral red flags you watch for after a load is booked, such as pressure to send paperwork) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (immediately or rushed invoicing. Explain how you slow the process down and what verification you complete before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (releasing any payment.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: A party pushing for paperwork immediately is a red flag, because scammers track the load closely to beat the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (money to factoring before the real invoice lands [Truck Driver Nation - 5dP6IV7sJW0 @ 00:05:30]. Paying a double) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (broker who never pays the hauling carrier means paying for the same load twice [Freight 360 - gnxgKnnz6Jw @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (00:01:27]. Payment waits for verified delivery.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: liability_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (percentage above or below market that starts digging, the level you treat as a likely scam, and the steps you take next.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Anything 20% above or below market triggers digging, and 30% above is most likely a scam [Double Broker) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Bounty Hunter - 3dI5z6SHDPc @ 00:14:19]. A $4,000 post on a $2,700 lane, with no setup packet and a sloppy rate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (confirmation, fails on sight [Freight Master Resources - dFv317bclEU @ 00:15:20]. Next step is a corporate-office) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (callback on load number and lane.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: credential_security) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Write your account security rules for load boards, email, and FMCSA credentials. Cover how you handle) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (emailed authentication links, when DOT PINs must be reset, and what you check first if you suspect your brokerage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (identity has been hijacked.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: No load board login gets authenticated from an email link; DAT does not verify accounts by email [Double) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Broker Bounty Hunter - J96nZa6x_Ek @ 00:17:44]. Any DOT PIN issued before March 2023 gets replaced, because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (by the time a hijack is discovered it has run at least 24 hours with 100-plus loads double brokered [Double Broker) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Bounty Hunter - 3dI5z6SHDPc @ 00:17:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: pickup_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Describe how you confirm the truck at pickup is the carrier you booked. Include when you release pickup or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (PO numbers, the photo and geofence checks you request, and whose name must appear on the bill of lading before the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (freight moves.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Pickup numbers stay withheld until the carrier is verified with the equipment it claims [Freight 360 -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (e9-lormMK4w @ 00:08:15]. I stack photo requests and zoom in on every image for doctoring [Freight 360 -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (uGu6NcZkt28 @ 00:02:58]. The authorized carrier's name goes on the bill of lading, because in the copper wire scam it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (never did [Overdrive - jnoJihiGSEA @ 00:25:46].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: stolen_load_escalation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Write your escalation plan for a carrier that goes dark after booking or a tracking feed that fails. List who gets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (called first, what you treat as confirmation of theft, and how fast each step must happen before the cargo disappears.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: A carrier going dark or a failed tracking feed is treated as a stolen load and escalated at once, because once) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (they go dark the cargo is gone [Double Broker Bounty Hunter - 3dI5z6SHDPc @ 00:18:48]. Victims have about 24 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (48 hours to act before freight heads toward the port and overseas [CargoRex - xQYjaYAvyms @ 00:13:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: paperwork_pressure_flags) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Name the behavioral red flags you watch for after a load is booked, such as pressure to send paperwork) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (immediately or rushed invoicing. Explain how you slow the process down and what verification you complete before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (releasing any payment.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: A party pushing for paperwork immediately is a red flag, because scammers track the load closely to beat the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (money to factoring before the real invoice lands [Truck Driver Nation - 5dP6IV7sJW0 @ 00:05:30]. Paying a double) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (broker who never pays the hauling carrier means paying for the same load twice [Freight 360 - gnxgKnnz6Jw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (00:01:27]. Payment waits for verified delivery.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: liability_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Map your liability position on a typical load: what the motor carrier owes under the Carmack Amendment,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (what your broker-carrier and shipper contracts say, and which actions could make you look like more than a freight) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 83) Tj ET
 endstream
 endobj
@@ -991,50 +977,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 5178 >>
+<< /Length 4808 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Map your liability position on a typical load: what the motor carrier owes under the Carmack Amendment,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (what your broker-carrier and shipper contracts say, and which actions could make you look like more than a freight) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (broker in court.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Motor carriers are automatically liable under Carmack, and the shipper or broker has only a few things to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (demonstrate [LOGISTICS RISK EXPERT by Cassandra Gaines - Ig6sI3O1a14 @ 00:11:37]. As a broker I sit outside) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Carmack and live by contract. Once I act as more than a broker, any attorney or insurer will find me harder to defend) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ([B3FinalMile - pRXH47gm66A @ 00:01:12].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: coverage_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Explain how you confirm a carrier's cargo policy actually covers the commodity on each load. Name where) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (certificates come from, how exclusions are confirmed in writing, and how your contingent cargo policy relates to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (carrier's own limits before you tender freight.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Certificates come from Highway, RMIS or AssureAssist as certificate holder, never the dispatcher [Freight) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (360 - qTcDOmwZMjI @ 00:27:38]. On eggs, the carrier's insurance agent emails me confirming eggs are covered,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (because a verbal yes is just taking their word [Freight 360 - qTcDOmwZMjI @ 00:27:57]. My contingent policy only) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (ever matches what the carrier has [Freight 360 - FtL-2SOSFOU @ 00:00:45].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: claim_filing_protocol) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Write your step-by-step cargo claim protocol: the documents you gather before any claim exists, the written) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (format and dollar figure you submit, and the federal acknowledgment and disposition clocks you will enforce when a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (carrier stops responding on an open claim.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: The file starts before a claim exists: bill of lading, commercial invoice, packing list, photos and carrier emails) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ([Cargo Rant - NxIispBOkz8 @ 00:03:18]. Claims go out in writing with a dollar amount and commercial invoice,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (never a phone call [LOGISTICS RISK EXPERT by Cassandra Gaines - Ig6sI3O1a14 @ 00:06:19]. Carriers get 30) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (days to acknowledge and 120 to pay, deny or compromise.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: high_value_and_time_limits) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Set your rules for high-value loads and claim deadlines. Explain how you book expensive freight, which) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (carriers you trust with it, what tracking you require, and how you respond when a carrier says a claim was filed too late.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: High-value loads like $400,000 of copper never touch a load board; they go to relationship carriers whose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (owners' numbers are in my phone, with a covert tracker at about $15 per device [CargoRex - xQYjaYAvyms @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (00:24:46]. When a carrier calls a claim too old, I check contracts for a specific nine-month limit [LOGISTICS RISK) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (EXPERT by Cassandra Gaines - Ig6sI3O1a14 @ 00:07:42].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (Complete when every new carrier passes a written vetting stack with named hard stops, your credentials and DOT PIN) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (have documented reset dates, pickup numbers are tied to verified equipment and a named carrier on the bill of lading,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (and a sample claim file proves you can submit a written, dollar-specific claim within the federal clocks.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.02 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 75.37 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (broker in court.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Motor carriers are automatically liable under Carmack, and the shipper or broker has only a few things to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (demonstrate [LOGISTICS RISK EXPERT by Cassandra Gaines - Ig6sI3O1a14 @ 00:11:37]. As a broker I sit outside) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Carmack and live by contract. Once I act as more than a broker, any attorney or insurer will find me harder to defend) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ([B3FinalMile - pRXH47gm66A @ 00:01:12].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: coverage_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Explain how you confirm a carrier's cargo policy actually covers the commodity on each load. Name where) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (certificates come from, how exclusions are confirmed in writing, and how your contingent cargo policy relates to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (carrier's own limits before you tender freight.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Certificates come from Highway, RMIS or AssureAssist as certificate holder, never the dispatcher [Freight) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (360 - qTcDOmwZMjI @ 00:27:38]. On eggs, the carrier's insurance agent emails me confirming eggs are covered,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (because a verbal yes is just taking their word [Freight 360 - qTcDOmwZMjI @ 00:27:57]. My contingent policy only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (ever matches what the carrier has [Freight 360 - FtL-2SOSFOU @ 00:00:45].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: claim_filing_protocol) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Write your step-by-step cargo claim protocol: the documents you gather before any claim exists, the written) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (format and dollar figure you submit, and the federal acknowledgment and disposition clocks you will enforce when a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (carrier stops responding on an open claim.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: The file starts before a claim exists: bill of lading, commercial invoice, packing list, photos and carrier emails) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ([Cargo Rant - NxIispBOkz8 @ 00:03:18]. Claims go out in writing with a dollar amount and commercial invoice,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (never a phone call [LOGISTICS RISK EXPERT by Cassandra Gaines - Ig6sI3O1a14 @ 00:06:19]. Carriers get 30) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (days to acknowledge and 120 to pay, deny or compromise.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: high_value_and_time_limits) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Set your rules for high-value loads and claim deadlines. Explain how you book expensive freight, which) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (carriers you trust with it, what tracking you require, and how you respond when a carrier says a claim was filed too late.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: High-value loads like $400,000 of copper never touch a load board; they go to relationship carriers whose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (owners' numbers are in my phone, with a covert tracker at about $15 per device [CargoRex - xQYjaYAvyms @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (00:24:46]. When a carrier calls a claim too old, I check contracts for a specific nine-month limit [LOGISTICS RISK) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (EXPERT by Cassandra Gaines - Ig6sI3O1a14 @ 00:07:42].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Complete when every new carrier passes a written vetting stack with named hard stops, your credentials and DOT PIN) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (have documented reset dates, pickup numbers are tied to verified equipment and a named carrier on the bill of lading,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (and a sample claim file proves you can submit a written, dollar-specific claim within the federal clocks.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 83) Tj ET
 endstream
 endobj
@@ -1042,21 +1025,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 742 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 83) Tj ET
 endstream
 endobj
@@ -5983,588 +5965,588 @@ xref
 0000001187 00000 n 
 0000001968 00000 n 
 0000002114 00000 n 
-0000005686 00000 n 
-0000005834 00000 n 
-0000011445 00000 n 
-0000011593 00000 n 
-0000016161 00000 n 
-0000016309 00000 n 
-0000016968 00000 n 
-0000017116 00000 n 
-0000020813 00000 n 
-0000020961 00000 n 
-0000026569 00000 n 
-0000026717 00000 n 
-0000030913 00000 n 
-0000031061 00000 n 
-0000031720 00000 n 
-0000031868 00000 n 
-0000035513 00000 n 
-0000035661 00000 n 
-0000041435 00000 n 
-0000041583 00000 n 
-0000045764 00000 n 
-0000045912 00000 n 
-0000046572 00000 n 
-0000046720 00000 n 
-0000050349 00000 n 
-0000050497 00000 n 
-0000055966 00000 n 
-0000056114 00000 n 
-0000061214 00000 n 
-0000061362 00000 n 
-0000062156 00000 n 
-0000062304 00000 n 
-0000065991 00000 n 
-0000066139 00000 n 
-0000071728 00000 n 
-0000071876 00000 n 
-0000077037 00000 n 
-0000077185 00000 n 
-0000078113 00000 n 
-0000078261 00000 n 
-0000081905 00000 n 
-0000082053 00000 n 
-0000087582 00000 n 
-0000087730 00000 n 
-0000092961 00000 n 
-0000093109 00000 n 
-0000093903 00000 n 
-0000094079 00000 n 
-0000094256 00000 n 
-0000094432 00000 n 
-0000094609 00000 n 
-0000094786 00000 n 
-0000094964 00000 n 
-0000095164 00000 n 
-0000100077 00000 n 
-0000100254 00000 n 
-0000100432 00000 n 
-0000100608 00000 n 
-0000100785 00000 n 
-0000100961 00000 n 
-0000101138 00000 n 
-0000101314 00000 n 
-0000101491 00000 n 
-0000101705 00000 n 
-0000106766 00000 n 
-0000106941 00000 n 
-0000107117 00000 n 
-0000107293 00000 n 
-0000107470 00000 n 
-0000107646 00000 n 
-0000107823 00000 n 
-0000107999 00000 n 
-0000108176 00000 n 
-0000108390 00000 n 
-0000113510 00000 n 
-0000113685 00000 n 
-0000113861 00000 n 
-0000114036 00000 n 
-0000114212 00000 n 
-0000114388 00000 n 
-0000114565 00000 n 
-0000114739 00000 n 
-0000114914 00000 n 
-0000115128 00000 n 
-0000120141 00000 n 
-0000120317 00000 n 
-0000120494 00000 n 
-0000120670 00000 n 
-0000120847 00000 n 
-0000121022 00000 n 
-0000121198 00000 n 
-0000121400 00000 n 
-0000126643 00000 n 
-0000126819 00000 n 
-0000126996 00000 n 
-0000127173 00000 n 
-0000127351 00000 n 
-0000127528 00000 n 
-0000127706 00000 n 
-0000127883 00000 n 
-0000128061 00000 n 
-0000128285 00000 n 
-0000133387 00000 n 
-0000133564 00000 n 
-0000133742 00000 n 
-0000133919 00000 n 
-0000134097 00000 n 
-0000134274 00000 n 
-0000134452 00000 n 
-0000134629 00000 n 
-0000134807 00000 n 
-0000135031 00000 n 
-0000140072 00000 n 
-0000140250 00000 n 
-0000140429 00000 n 
-0000140606 00000 n 
-0000140784 00000 n 
-0000140962 00000 n 
-0000141141 00000 n 
-0000141316 00000 n 
-0000141492 00000 n 
-0000141716 00000 n 
-0000146777 00000 n 
-0000146954 00000 n 
-0000147132 00000 n 
-0000147309 00000 n 
-0000147487 00000 n 
-0000147663 00000 n 
-0000147840 00000 n 
-0000148048 00000 n 
-0000153288 00000 n 
-0000153466 00000 n 
-0000153645 00000 n 
-0000153822 00000 n 
-0000154000 00000 n 
-0000154177 00000 n 
-0000154355 00000 n 
-0000154531 00000 n 
-0000154707 00000 n 
-0000154931 00000 n 
-0000160323 00000 n 
-0000160500 00000 n 
-0000160678 00000 n 
-0000160854 00000 n 
-0000161031 00000 n 
-0000161208 00000 n 
-0000161386 00000 n 
-0000161594 00000 n 
-0000166867 00000 n 
-0000167043 00000 n 
-0000167220 00000 n 
-0000167397 00000 n 
-0000167575 00000 n 
-0000167751 00000 n 
-0000167928 00000 n 
-0000168105 00000 n 
-0000168283 00000 n 
-0000168507 00000 n 
-0000173786 00000 n 
-0000173962 00000 n 
-0000174139 00000 n 
-0000174316 00000 n 
-0000174494 00000 n 
-0000174671 00000 n 
-0000174849 00000 n 
-0000175024 00000 n 
-0000175240 00000 n 
-0000180575 00000 n 
-0000180753 00000 n 
-0000180929 00000 n 
-0000181106 00000 n 
-0000181283 00000 n 
-0000181461 00000 n 
-0000181638 00000 n 
-0000181816 00000 n 
-0000182032 00000 n 
-0000187240 00000 n 
-0000187416 00000 n 
-0000187593 00000 n 
-0000187770 00000 n 
-0000187948 00000 n 
-0000188125 00000 n 
-0000188303 00000 n 
-0000188480 00000 n 
-0000188658 00000 n 
-0000188882 00000 n 
-0000193798 00000 n 
-0000193976 00000 n 
-0000194155 00000 n 
-0000194332 00000 n 
-0000194510 00000 n 
-0000194687 00000 n 
-0000194865 00000 n 
-0000195042 00000 n 
-0000195219 00000 n 
-0000195443 00000 n 
-0000200445 00000 n 
-0000200623 00000 n 
-0000200802 00000 n 
-0000200979 00000 n 
-0000201157 00000 n 
-0000201334 00000 n 
-0000201512 00000 n 
-0000201687 00000 n 
-0000201903 00000 n 
-0000206812 00000 n 
-0000206990 00000 n 
-0000207167 00000 n 
-0000207345 00000 n 
-0000207521 00000 n 
-0000207698 00000 n 
-0000207876 00000 n 
-0000208055 00000 n 
-0000208271 00000 n 
-0000213113 00000 n 
-0000213291 00000 n 
-0000213470 00000 n 
-0000213648 00000 n 
-0000213827 00000 n 
-0000214004 00000 n 
-0000214182 00000 n 
-0000214359 00000 n 
-0000214537 00000 n 
-0000214761 00000 n 
-0000219742 00000 n 
-0000219920 00000 n 
-0000220099 00000 n 
-0000220277 00000 n 
-0000220456 00000 n 
-0000220634 00000 n 
-0000220813 00000 n 
-0000220989 00000 n 
-0000221166 00000 n 
-0000221390 00000 n 
-0000226598 00000 n 
-0000226776 00000 n 
-0000226955 00000 n 
-0000227133 00000 n 
-0000227312 00000 n 
-0000227490 00000 n 
-0000227669 00000 n 
-0000227877 00000 n 
-0000233086 00000 n 
-0000233263 00000 n 
-0000233441 00000 n 
-0000233619 00000 n 
-0000233798 00000 n 
-0000233976 00000 n 
-0000234155 00000 n 
-0000234332 00000 n 
-0000234510 00000 n 
-0000234734 00000 n 
-0000239713 00000 n 
-0000239890 00000 n 
-0000240068 00000 n 
-0000240244 00000 n 
-0000240421 00000 n 
-0000240597 00000 n 
-0000240774 00000 n 
-0000240950 00000 n 
-0000241126 00000 n 
-0000241350 00000 n 
-0000246566 00000 n 
-0000246743 00000 n 
-0000246921 00000 n 
-0000247099 00000 n 
-0000247278 00000 n 
-0000247456 00000 n 
-0000247635 00000 n 
-0000247843 00000 n 
-0000252965 00000 n 
-0000253143 00000 n 
-0000253322 00000 n 
-0000253499 00000 n 
-0000253677 00000 n 
-0000253855 00000 n 
-0000254034 00000 n 
-0000254211 00000 n 
-0000254389 00000 n 
-0000254613 00000 n 
-0000259492 00000 n 
-0000259669 00000 n 
-0000259847 00000 n 
-0000260023 00000 n 
-0000260200 00000 n 
-0000260377 00000 n 
-0000260555 00000 n 
-0000260733 00000 n 
-0000260912 00000 n 
-0000261136 00000 n 
-0000266144 00000 n 
-0000266322 00000 n 
-0000266501 00000 n 
-0000266678 00000 n 
-0000266856 00000 n 
-0000267033 00000 n 
-0000267211 00000 n 
-0000267386 00000 n 
-0000267602 00000 n 
-0000272568 00000 n 
-0000272746 00000 n 
-0000272921 00000 n 
-0000273097 00000 n 
-0000273275 00000 n 
-0000273454 00000 n 
-0000273632 00000 n 
-0000273811 00000 n 
-0000274027 00000 n 
-0000279365 00000 n 
-0000279541 00000 n 
-0000279718 00000 n 
-0000279896 00000 n 
-0000280075 00000 n 
-0000280253 00000 n 
-0000280432 00000 n 
-0000280609 00000 n 
-0000280787 00000 n 
-0000281011 00000 n 
-0000285965 00000 n 
-0000286142 00000 n 
-0000286320 00000 n 
-0000286496 00000 n 
-0000286673 00000 n 
-0000286850 00000 n 
-0000287028 00000 n 
-0000287204 00000 n 
-0000287380 00000 n 
-0000287604 00000 n 
-0000292830 00000 n 
-0000293007 00000 n 
-0000293185 00000 n 
-0000293362 00000 n 
-0000293540 00000 n 
-0000293716 00000 n 
-0000293893 00000 n 
-0000294068 00000 n 
-0000294284 00000 n 
-0000299406 00000 n 
-0000299584 00000 n 
-0000299761 00000 n 
-0000299939 00000 n 
-0000300116 00000 n 
-0000300294 00000 n 
-0000300472 00000 n 
-0000300651 00000 n 
-0000300867 00000 n 
-0000306213 00000 n 
-0000306391 00000 n 
-0000306570 00000 n 
-0000306747 00000 n 
-0000306925 00000 n 
-0000307102 00000 n 
-0000307280 00000 n 
-0000307456 00000 n 
-0000307633 00000 n 
-0000307857 00000 n 
-0000312916 00000 n 
-0000313093 00000 n 
-0000313271 00000 n 
-0000313448 00000 n 
-0000313626 00000 n 
-0000313803 00000 n 
-0000313981 00000 n 
-0000314155 00000 n 
-0000314330 00000 n 
-0000314554 00000 n 
-0000319586 00000 n 
-0000319763 00000 n 
-0000319941 00000 n 
-0000320118 00000 n 
-0000320296 00000 n 
-0000320473 00000 n 
-0000320651 00000 n 
-0000320859 00000 n 
-0000325802 00000 n 
-0000325979 00000 n 
-0000326157 00000 n 
-0000326334 00000 n 
-0000326512 00000 n 
-0000326688 00000 n 
-0000326865 00000 n 
-0000327043 00000 n 
-0000327222 00000 n 
-0000327446 00000 n 
-0000332278 00000 n 
-0000332455 00000 n 
-0000332633 00000 n 
-0000332810 00000 n 
-0000332988 00000 n 
-0000333165 00000 n 
-0000333343 00000 n 
-0000333519 00000 n 
-0000333696 00000 n 
-0000333920 00000 n 
-0000338867 00000 n 
-0000339044 00000 n 
-0000339222 00000 n 
-0000339399 00000 n 
-0000339577 00000 n 
-0000339754 00000 n 
-0000339932 00000 n 
-0000340107 00000 n 
-0000340283 00000 n 
-0000340507 00000 n 
-0000345360 00000 n 
-0000345537 00000 n 
-0000345715 00000 n 
-0000345892 00000 n 
-0000346070 00000 n 
-0000346247 00000 n 
-0000346425 00000 n 
-0000346633 00000 n 
-0000351798 00000 n 
-0000351975 00000 n 
-0000352153 00000 n 
-0000352330 00000 n 
-0000352508 00000 n 
-0000352685 00000 n 
-0000352863 00000 n 
-0000353039 00000 n 
-0000353216 00000 n 
-0000353440 00000 n 
-0000358490 00000 n 
-0000358666 00000 n 
-0000358843 00000 n 
-0000359020 00000 n 
-0000359198 00000 n 
-0000359375 00000 n 
-0000359553 00000 n 
-0000359730 00000 n 
-0000359908 00000 n 
-0000360132 00000 n 
-0000365248 00000 n 
-0000365426 00000 n 
-0000365605 00000 n 
-0000365783 00000 n 
-0000365962 00000 n 
-0000366139 00000 n 
-0000366317 00000 n 
-0000366494 00000 n 
-0000366671 00000 n 
-0000366895 00000 n 
-0000371834 00000 n 
-0000372011 00000 n 
-0000372189 00000 n 
-0000372366 00000 n 
-0000372544 00000 n 
-0000372720 00000 n 
-0000372897 00000 n 
-0000373105 00000 n 
-0000378367 00000 n 
-0000378544 00000 n 
-0000378722 00000 n 
-0000378899 00000 n 
-0000379077 00000 n 
-0000379254 00000 n 
-0000379432 00000 n 
-0000379609 00000 n 
-0000379787 00000 n 
-0000380011 00000 n 
-0000385322 00000 n 
-0000385499 00000 n 
-0000385677 00000 n 
-0000385854 00000 n 
-0000386032 00000 n 
-0000386209 00000 n 
-0000386387 00000 n 
-0000386595 00000 n 
-0000391993 00000 n 
-0000392170 00000 n 
-0000392348 00000 n 
-0000392525 00000 n 
-0000392703 00000 n 
-0000392880 00000 n 
-0000393058 00000 n 
-0000393235 00000 n 
-0000393413 00000 n 
-0000393637 00000 n 
-0000398924 00000 n 
-0000399101 00000 n 
-0000399279 00000 n 
-0000399456 00000 n 
-0000399634 00000 n 
-0000399811 00000 n 
-0000399989 00000 n 
-0000400197 00000 n 
-0000405799 00000 n 
-0000405976 00000 n 
-0000406154 00000 n 
-0000406330 00000 n 
-0000406507 00000 n 
-0000406685 00000 n 
-0000406864 00000 n 
-0000407038 00000 n 
-0000407213 00000 n 
-0000407437 00000 n 
-0000412863 00000 n 
-0000413040 00000 n 
-0000413218 00000 n 
-0000413395 00000 n 
-0000413573 00000 n 
-0000413749 00000 n 
-0000413926 00000 n 
-0000414134 00000 n 
-0000419349 00000 n 
-0000419526 00000 n 
-0000419704 00000 n 
-0000419881 00000 n 
-0000420059 00000 n 
-0000420236 00000 n 
-0000420414 00000 n 
-0000420589 00000 n 
-0000420765 00000 n 
-0000420989 00000 n 
-0000426415 00000 n 
-0000426593 00000 n 
-0000426772 00000 n 
-0000426950 00000 n 
-0000427129 00000 n 
-0000427305 00000 n 
-0000427482 00000 n 
-0000427690 00000 n 
-0000433119 00000 n 
-0000433295 00000 n 
-0000433472 00000 n 
-0000433649 00000 n 
-0000433827 00000 n 
-0000434004 00000 n 
-0000434182 00000 n 
-0000434390 00000 n 
-0000440100 00000 n 
-0000440277 00000 n 
-0000440455 00000 n 
-0000440631 00000 n 
-0000440808 00000 n 
-0000440985 00000 n 
-0000441163 00000 n 
-0000441340 00000 n 
-0000441518 00000 n 
-0000441742 00000 n 
-0000446938 00000 n 
-0000447115 00000 n 
-0000447293 00000 n 
-0000447470 00000 n 
-0000447648 00000 n 
-0000447825 00000 n 
-0000448003 00000 n 
-0000448211 00000 n 
-0000453668 00000 n 
-0000453844 00000 n 
-0000454021 00000 n 
-0000454197 00000 n 
-0000454374 00000 n 
-0000454551 00000 n 
-0000454729 00000 n 
-0000454906 00000 n 
-0000455083 00000 n 
-0000455307 00000 n 
-0000460634 00000 n 
-0000460811 00000 n 
-0000460989 00000 n 
-0000461165 00000 n 
-0000461342 00000 n 
-0000461519 00000 n 
-0000461697 00000 n 
-0000461905 00000 n 
-0000467239 00000 n 
-0000467416 00000 n 
-0000467594 00000 n 
-0000467769 00000 n 
-0000467945 00000 n 
-0000468121 00000 n 
-0000468298 00000 n 
-0000468475 00000 n 
-0000468653 00000 n 
-0000468877 00000 n 
-0000474290 00000 n 
-0000474467 00000 n 
-0000474645 00000 n 
-0000474821 00000 n 
+0000005981 00000 n 
+0000006129 00000 n 
+0000011713 00000 n 
+0000011861 00000 n 
+0000016002 00000 n 
+0000016150 00000 n 
+0000016809 00000 n 
+0000016957 00000 n 
+0000021026 00000 n 
+0000021174 00000 n 
+0000026590 00000 n 
+0000026738 00000 n 
+0000030595 00000 n 
+0000030743 00000 n 
+0000031402 00000 n 
+0000031550 00000 n 
+0000035572 00000 n 
+0000035720 00000 n 
+0000041344 00000 n 
+0000041492 00000 n 
+0000045287 00000 n 
+0000045435 00000 n 
+0000046095 00000 n 
+0000046243 00000 n 
+0000050163 00000 n 
+0000050311 00000 n 
+0000055780 00000 n 
+0000055928 00000 n 
+0000060649 00000 n 
+0000060797 00000 n 
+0000061521 00000 n 
+0000061669 00000 n 
+0000065637 00000 n 
+0000065785 00000 n 
+0000071292 00000 n 
+0000071440 00000 n 
+0000076447 00000 n 
+0000076595 00000 n 
+0000077319 00000 n 
+0000077467 00000 n 
+0000081305 00000 n 
+0000081453 00000 n 
+0000087070 00000 n 
+0000087218 00000 n 
+0000092079 00000 n 
+0000092227 00000 n 
+0000092951 00000 n 
+0000093127 00000 n 
+0000093304 00000 n 
+0000093480 00000 n 
+0000093657 00000 n 
+0000093834 00000 n 
+0000094012 00000 n 
+0000094212 00000 n 
+0000099125 00000 n 
+0000099302 00000 n 
+0000099480 00000 n 
+0000099656 00000 n 
+0000099833 00000 n 
+0000100009 00000 n 
+0000100186 00000 n 
+0000100362 00000 n 
+0000100539 00000 n 
+0000100753 00000 n 
+0000105814 00000 n 
+0000105989 00000 n 
+0000106165 00000 n 
+0000106341 00000 n 
+0000106518 00000 n 
+0000106694 00000 n 
+0000106871 00000 n 
+0000107047 00000 n 
+0000107224 00000 n 
+0000107438 00000 n 
+0000112558 00000 n 
+0000112733 00000 n 
+0000112909 00000 n 
+0000113084 00000 n 
+0000113260 00000 n 
+0000113436 00000 n 
+0000113613 00000 n 
+0000113787 00000 n 
+0000113962 00000 n 
+0000114176 00000 n 
+0000119189 00000 n 
+0000119365 00000 n 
+0000119542 00000 n 
+0000119718 00000 n 
+0000119895 00000 n 
+0000120070 00000 n 
+0000120246 00000 n 
+0000120448 00000 n 
+0000125691 00000 n 
+0000125867 00000 n 
+0000126044 00000 n 
+0000126221 00000 n 
+0000126399 00000 n 
+0000126576 00000 n 
+0000126754 00000 n 
+0000126931 00000 n 
+0000127109 00000 n 
+0000127333 00000 n 
+0000132435 00000 n 
+0000132612 00000 n 
+0000132790 00000 n 
+0000132967 00000 n 
+0000133145 00000 n 
+0000133322 00000 n 
+0000133500 00000 n 
+0000133677 00000 n 
+0000133855 00000 n 
+0000134079 00000 n 
+0000139120 00000 n 
+0000139298 00000 n 
+0000139477 00000 n 
+0000139654 00000 n 
+0000139832 00000 n 
+0000140010 00000 n 
+0000140189 00000 n 
+0000140364 00000 n 
+0000140540 00000 n 
+0000140764 00000 n 
+0000145825 00000 n 
+0000146002 00000 n 
+0000146180 00000 n 
+0000146357 00000 n 
+0000146535 00000 n 
+0000146711 00000 n 
+0000146888 00000 n 
+0000147096 00000 n 
+0000152336 00000 n 
+0000152514 00000 n 
+0000152693 00000 n 
+0000152870 00000 n 
+0000153048 00000 n 
+0000153225 00000 n 
+0000153403 00000 n 
+0000153579 00000 n 
+0000153755 00000 n 
+0000153979 00000 n 
+0000159371 00000 n 
+0000159548 00000 n 
+0000159726 00000 n 
+0000159902 00000 n 
+0000160079 00000 n 
+0000160256 00000 n 
+0000160434 00000 n 
+0000160642 00000 n 
+0000165915 00000 n 
+0000166091 00000 n 
+0000166268 00000 n 
+0000166445 00000 n 
+0000166623 00000 n 
+0000166799 00000 n 
+0000166976 00000 n 
+0000167153 00000 n 
+0000167331 00000 n 
+0000167555 00000 n 
+0000172834 00000 n 
+0000173010 00000 n 
+0000173187 00000 n 
+0000173364 00000 n 
+0000173542 00000 n 
+0000173719 00000 n 
+0000173897 00000 n 
+0000174072 00000 n 
+0000174288 00000 n 
+0000179623 00000 n 
+0000179801 00000 n 
+0000179977 00000 n 
+0000180154 00000 n 
+0000180331 00000 n 
+0000180509 00000 n 
+0000180686 00000 n 
+0000180864 00000 n 
+0000181080 00000 n 
+0000186288 00000 n 
+0000186464 00000 n 
+0000186641 00000 n 
+0000186818 00000 n 
+0000186996 00000 n 
+0000187173 00000 n 
+0000187351 00000 n 
+0000187528 00000 n 
+0000187706 00000 n 
+0000187930 00000 n 
+0000192846 00000 n 
+0000193024 00000 n 
+0000193203 00000 n 
+0000193380 00000 n 
+0000193558 00000 n 
+0000193735 00000 n 
+0000193913 00000 n 
+0000194090 00000 n 
+0000194267 00000 n 
+0000194491 00000 n 
+0000199493 00000 n 
+0000199671 00000 n 
+0000199850 00000 n 
+0000200027 00000 n 
+0000200205 00000 n 
+0000200382 00000 n 
+0000200560 00000 n 
+0000200735 00000 n 
+0000200951 00000 n 
+0000205860 00000 n 
+0000206038 00000 n 
+0000206215 00000 n 
+0000206393 00000 n 
+0000206569 00000 n 
+0000206746 00000 n 
+0000206924 00000 n 
+0000207103 00000 n 
+0000207319 00000 n 
+0000212161 00000 n 
+0000212339 00000 n 
+0000212518 00000 n 
+0000212696 00000 n 
+0000212875 00000 n 
+0000213052 00000 n 
+0000213230 00000 n 
+0000213407 00000 n 
+0000213585 00000 n 
+0000213809 00000 n 
+0000218790 00000 n 
+0000218968 00000 n 
+0000219147 00000 n 
+0000219325 00000 n 
+0000219504 00000 n 
+0000219682 00000 n 
+0000219861 00000 n 
+0000220037 00000 n 
+0000220214 00000 n 
+0000220438 00000 n 
+0000225646 00000 n 
+0000225824 00000 n 
+0000226003 00000 n 
+0000226181 00000 n 
+0000226360 00000 n 
+0000226538 00000 n 
+0000226717 00000 n 
+0000226925 00000 n 
+0000232134 00000 n 
+0000232311 00000 n 
+0000232489 00000 n 
+0000232667 00000 n 
+0000232846 00000 n 
+0000233024 00000 n 
+0000233203 00000 n 
+0000233380 00000 n 
+0000233558 00000 n 
+0000233782 00000 n 
+0000238761 00000 n 
+0000238938 00000 n 
+0000239116 00000 n 
+0000239292 00000 n 
+0000239469 00000 n 
+0000239645 00000 n 
+0000239822 00000 n 
+0000239998 00000 n 
+0000240174 00000 n 
+0000240398 00000 n 
+0000245614 00000 n 
+0000245791 00000 n 
+0000245969 00000 n 
+0000246147 00000 n 
+0000246326 00000 n 
+0000246504 00000 n 
+0000246683 00000 n 
+0000246891 00000 n 
+0000252013 00000 n 
+0000252191 00000 n 
+0000252370 00000 n 
+0000252547 00000 n 
+0000252725 00000 n 
+0000252903 00000 n 
+0000253082 00000 n 
+0000253259 00000 n 
+0000253437 00000 n 
+0000253661 00000 n 
+0000258540 00000 n 
+0000258717 00000 n 
+0000258895 00000 n 
+0000259071 00000 n 
+0000259248 00000 n 
+0000259425 00000 n 
+0000259603 00000 n 
+0000259781 00000 n 
+0000259960 00000 n 
+0000260184 00000 n 
+0000265192 00000 n 
+0000265370 00000 n 
+0000265549 00000 n 
+0000265726 00000 n 
+0000265904 00000 n 
+0000266081 00000 n 
+0000266259 00000 n 
+0000266434 00000 n 
+0000266650 00000 n 
+0000271616 00000 n 
+0000271794 00000 n 
+0000271969 00000 n 
+0000272145 00000 n 
+0000272323 00000 n 
+0000272502 00000 n 
+0000272680 00000 n 
+0000272859 00000 n 
+0000273075 00000 n 
+0000278413 00000 n 
+0000278589 00000 n 
+0000278766 00000 n 
+0000278944 00000 n 
+0000279123 00000 n 
+0000279301 00000 n 
+0000279480 00000 n 
+0000279657 00000 n 
+0000279835 00000 n 
+0000280059 00000 n 
+0000285013 00000 n 
+0000285190 00000 n 
+0000285368 00000 n 
+0000285544 00000 n 
+0000285721 00000 n 
+0000285898 00000 n 
+0000286076 00000 n 
+0000286252 00000 n 
+0000286428 00000 n 
+0000286652 00000 n 
+0000291878 00000 n 
+0000292055 00000 n 
+0000292233 00000 n 
+0000292410 00000 n 
+0000292588 00000 n 
+0000292764 00000 n 
+0000292941 00000 n 
+0000293116 00000 n 
+0000293332 00000 n 
+0000298454 00000 n 
+0000298632 00000 n 
+0000298809 00000 n 
+0000298987 00000 n 
+0000299164 00000 n 
+0000299342 00000 n 
+0000299520 00000 n 
+0000299699 00000 n 
+0000299915 00000 n 
+0000305261 00000 n 
+0000305439 00000 n 
+0000305618 00000 n 
+0000305795 00000 n 
+0000305973 00000 n 
+0000306150 00000 n 
+0000306328 00000 n 
+0000306504 00000 n 
+0000306681 00000 n 
+0000306905 00000 n 
+0000311964 00000 n 
+0000312141 00000 n 
+0000312319 00000 n 
+0000312496 00000 n 
+0000312674 00000 n 
+0000312851 00000 n 
+0000313029 00000 n 
+0000313203 00000 n 
+0000313378 00000 n 
+0000313602 00000 n 
+0000318634 00000 n 
+0000318811 00000 n 
+0000318989 00000 n 
+0000319166 00000 n 
+0000319344 00000 n 
+0000319521 00000 n 
+0000319699 00000 n 
+0000319907 00000 n 
+0000324850 00000 n 
+0000325027 00000 n 
+0000325205 00000 n 
+0000325382 00000 n 
+0000325560 00000 n 
+0000325736 00000 n 
+0000325913 00000 n 
+0000326091 00000 n 
+0000326270 00000 n 
+0000326494 00000 n 
+0000331326 00000 n 
+0000331503 00000 n 
+0000331681 00000 n 
+0000331858 00000 n 
+0000332036 00000 n 
+0000332213 00000 n 
+0000332391 00000 n 
+0000332567 00000 n 
+0000332744 00000 n 
+0000332968 00000 n 
+0000337915 00000 n 
+0000338092 00000 n 
+0000338270 00000 n 
+0000338447 00000 n 
+0000338625 00000 n 
+0000338802 00000 n 
+0000338980 00000 n 
+0000339155 00000 n 
+0000339331 00000 n 
+0000339555 00000 n 
+0000344408 00000 n 
+0000344585 00000 n 
+0000344763 00000 n 
+0000344940 00000 n 
+0000345118 00000 n 
+0000345295 00000 n 
+0000345473 00000 n 
+0000345681 00000 n 
+0000350846 00000 n 
+0000351023 00000 n 
+0000351201 00000 n 
+0000351378 00000 n 
+0000351556 00000 n 
+0000351733 00000 n 
+0000351911 00000 n 
+0000352087 00000 n 
+0000352264 00000 n 
+0000352488 00000 n 
+0000357538 00000 n 
+0000357714 00000 n 
+0000357891 00000 n 
+0000358068 00000 n 
+0000358246 00000 n 
+0000358423 00000 n 
+0000358601 00000 n 
+0000358778 00000 n 
+0000358956 00000 n 
+0000359180 00000 n 
+0000364296 00000 n 
+0000364474 00000 n 
+0000364653 00000 n 
+0000364831 00000 n 
+0000365010 00000 n 
+0000365187 00000 n 
+0000365365 00000 n 
+0000365542 00000 n 
+0000365719 00000 n 
+0000365943 00000 n 
+0000370882 00000 n 
+0000371059 00000 n 
+0000371237 00000 n 
+0000371414 00000 n 
+0000371592 00000 n 
+0000371768 00000 n 
+0000371945 00000 n 
+0000372153 00000 n 
+0000377415 00000 n 
+0000377592 00000 n 
+0000377770 00000 n 
+0000377947 00000 n 
+0000378125 00000 n 
+0000378302 00000 n 
+0000378480 00000 n 
+0000378657 00000 n 
+0000378835 00000 n 
+0000379059 00000 n 
+0000384370 00000 n 
+0000384547 00000 n 
+0000384725 00000 n 
+0000384902 00000 n 
+0000385080 00000 n 
+0000385257 00000 n 
+0000385435 00000 n 
+0000385643 00000 n 
+0000391041 00000 n 
+0000391218 00000 n 
+0000391396 00000 n 
+0000391573 00000 n 
+0000391751 00000 n 
+0000391928 00000 n 
+0000392106 00000 n 
+0000392283 00000 n 
+0000392461 00000 n 
+0000392685 00000 n 
+0000397972 00000 n 
+0000398149 00000 n 
+0000398327 00000 n 
+0000398504 00000 n 
+0000398682 00000 n 
+0000398859 00000 n 
+0000399037 00000 n 
+0000399245 00000 n 
+0000404847 00000 n 
+0000405024 00000 n 
+0000405202 00000 n 
+0000405378 00000 n 
+0000405555 00000 n 
+0000405733 00000 n 
+0000405912 00000 n 
+0000406086 00000 n 
+0000406261 00000 n 
+0000406485 00000 n 
+0000411911 00000 n 
+0000412088 00000 n 
+0000412266 00000 n 
+0000412443 00000 n 
+0000412621 00000 n 
+0000412797 00000 n 
+0000412974 00000 n 
+0000413182 00000 n 
+0000418397 00000 n 
+0000418574 00000 n 
+0000418752 00000 n 
+0000418929 00000 n 
+0000419107 00000 n 
+0000419284 00000 n 
+0000419462 00000 n 
+0000419637 00000 n 
+0000419813 00000 n 
+0000420037 00000 n 
+0000425463 00000 n 
+0000425641 00000 n 
+0000425820 00000 n 
+0000425998 00000 n 
+0000426177 00000 n 
+0000426353 00000 n 
+0000426530 00000 n 
+0000426738 00000 n 
+0000432167 00000 n 
+0000432343 00000 n 
+0000432520 00000 n 
+0000432697 00000 n 
+0000432875 00000 n 
+0000433052 00000 n 
+0000433230 00000 n 
+0000433438 00000 n 
+0000439148 00000 n 
+0000439325 00000 n 
+0000439503 00000 n 
+0000439679 00000 n 
+0000439856 00000 n 
+0000440033 00000 n 
+0000440211 00000 n 
+0000440388 00000 n 
+0000440566 00000 n 
+0000440790 00000 n 
+0000445986 00000 n 
+0000446163 00000 n 
+0000446341 00000 n 
+0000446518 00000 n 
+0000446696 00000 n 
+0000446873 00000 n 
+0000447051 00000 n 
+0000447259 00000 n 
+0000452716 00000 n 
+0000452892 00000 n 
+0000453069 00000 n 
+0000453245 00000 n 
+0000453422 00000 n 
+0000453599 00000 n 
+0000453777 00000 n 
+0000453954 00000 n 
+0000454131 00000 n 
+0000454355 00000 n 
+0000459682 00000 n 
+0000459859 00000 n 
+0000460037 00000 n 
+0000460213 00000 n 
+0000460390 00000 n 
+0000460567 00000 n 
+0000460745 00000 n 
+0000460953 00000 n 
+0000466287 00000 n 
+0000466464 00000 n 
+0000466642 00000 n 
+0000466817 00000 n 
+0000466993 00000 n 
+0000467169 00000 n 
+0000467346 00000 n 
+0000467523 00000 n 
+0000467701 00000 n 
+0000467925 00000 n 
+0000473338 00000 n 
+0000473515 00000 n 
+0000473693 00000 n 
+0000473869 00000 n 
 trailer
 << /Size 590 /Root 1 0 R >>
 startxref
-476098
+475146
 %%EOF

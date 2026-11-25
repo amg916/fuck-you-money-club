@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners broadly agree: Zapier gets simple automations running fastest, Make exposes branching visually, and n8n gives technical operators deeper control and self-hosting. The economics turn on tasks, credits, and complete workflow executions—not just the advertised subscription. ProfitPilot prices a four-action lead workflow at $49 on Zapier, $9 on Make, and €20 on n8n Cloud for 500 monthly leads under stated billing assumptions. Owner's Bot Lab nevertheless ranks n8n first in its responder test, while Paired Recruiting favors Make for remote teams. Jonas runs client workflows on free n8n software but pays for hosting. SaaS Master and Cuebic AI demonstrate AI-assisted workflow creation; the operational catches are credentials, silent failures, duplicate messages, maintenance, and model charges.
+Practitioners broadly agree: Zapier gets simple automations running fastest, Make exposes branching visually, and n8n gives technical operators deeper control and self-hosting. The economics turn on tasks, credits, and complete workflow executions—not just the advertised subscription. ProfitPilot prices a four-action lead workflow at $49 on Zapier, $9 on Make, and €20 on n8n Cloud for 500 monthly leads under stated billing assumptions. Owner's Bot Lab nevertheless ranks n8n first in its responder test, while Paired Recruiting favors Make for remote teams. Jonas runs client workflows on free n8n software but pays for hosting. SaaS Master and Cuebic AI demonstrate AI-assisted workflow creation; the operational catches are credentials, silent failures, duplicate messages, maintenance, and model charges. [LearnAI Today — Pd96DxQ36U8 @ 00:04:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Four-action workflow at 500 monthly leads | Zapier $49; Make $9; n8n Cloud €20 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ProfitPilot ([d8w8FHZJpdY @ 00:03:09]) |
-| Lead-responder stress test | 20 leads; 4 emergencies; zero false alarms; zero prices quoted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Owner's Bot Lab ([EtiRX0GduSI @ 00:04:03]) |
-| Client payment workflow complexity | 67 steps counted as one n8n execution | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jonas \| AI Tools & Automation ([4imOFZeP7nk @ 00:05:15]) |
-| Starter automation pack | $1,500 setup plus $500 monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The AI Blueprint ([1mZ0bWq9y-M @ 00:02:20]) |
+| Four-action workflow at 500 monthly leads | Zapier $49; Make $9; n8n Cloud €20 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ProfitPilot — d8w8FHZJpdY @ 00:03:09] |
+| Lead-responder stress test | 20 leads; 4 emergencies; zero false alarms; zero prices quoted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Owner's Bot Lab — EtiRX0GduSI @ 00:04:03] |
+| Client payment workflow complexity | 67 steps counted as one n8n execution | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jonas \| [AI Tools & Automation — 4imOFZeP7nk @ 00:05:15] |
+| Starter automation pack | $1,500 setup plus $500 monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The AI Blueprint — 1mZ0bWq9y-M @ 00:02:20] |
 
 ## The Practitioner Consensus
 

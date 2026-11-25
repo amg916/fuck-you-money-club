@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokers, platform staff, street sellers and hospitality buyers agree that World Cup pricing is set match by match: Portugal, Argentina, Mexico and Messi fixtures command the premium, while San Francisco and some Kansas City games offer sub-$300 openings. The Houston broker treats the tournament like a Super Bowl, says buy now, and undercuts StubHub-style sites that skim 15 to 20 percent from buyer and seller. In Doha, a reseller flipped 62-to-250-euro Argentina tickets for 700 to 900 euros despite fines of up to ten times face value. Delivery is the failure point, with StubHub and Viagogo buyers stranded outside stadiums. Hospitality runs from $1,400 entry packages to $100,000 seats. Buyers praise the unlimited food and two-hour post-match lounges, but the AwayDays host found an oversold $2,000 Champions Club with guests eating off bins. Senior Travel World frames hospitality as a predictable-cost upgrade.
+Brokers, platform staff, street sellers and hospitality buyers agree that World Cup pricing is set match by match: Portugal, Argentina, Mexico and Messi fixtures command the premium, while San Francisco and some Kansas City games offer sub-$300 openings. The Houston broker treats the tournament like a Super Bowl, says buy now, and undercuts StubHub-style sites that skim 15 to 20 percent from buyer and seller. In Doha, a reseller flipped 62-to-250-euro Argentina tickets for 700 to 900 euros despite fines of up to ten times face value. Delivery is the failure point, with StubHub and Viagogo buyers stranded outside stadiums. Hospitality runs from $1,400 entry packages to $100,000 seats. Buyers praise the unlimited food and two-hour post-match lounges, but the AwayDays host found an oversold $2,000 Champions Club with guests eating off bins. Senior Travel World frames hospitality as a predictable-cost upgrade. [Reuters — 2mMyznWPgpc @ 00:02:10]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Secondary Site Fee Load | About 15 to 20 percent, charged to both buyer and seller | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | KPRC 2 Click2Houston ([UVUOSv2U_BM @ 00:05:31]) |
-| Hospitality Entry Price | Packages start at $1,400 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adventure & Sports ([qSTxMUdp-ro @ 00:00:16]) |
-| Doha Street Flip Spread | Bought at 62 to 250 euros, resold at 700 to 900 euros | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Reuters ([2mMyznWPgpc @ 00:02:10]) |
-| Final Secondary Sale Average | SeatGeek seven-day average final sale price above $11,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lessons Untold ([Je00xGIU3m0 @ 00:00:22]) |
+| Secondary Site Fee Load | About 15 to 20 percent, charged to both buyer and seller | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [KPRC 2 Click2Houston — UVUOSv2U_BM @ 00:05:31] |
+| Hospitality Entry Price | Packages start at $1,400 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adventure & Sports — qSTxMUdp-ro @ 00:00:16] |
+| Doha Street Flip Spread | Bought at 62 to 250 euros, resold at 700 to 900 euros | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Reuters — 2mMyznWPgpc @ 00:02:10] |
+| Final Secondary Sale Average | SeatGeek seven-day average final sale price above $11,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lessons Untold — Je00xGIU3m0 @ 00:00:22] |
 
 ## Section 1: The Practitioner Consensus
 

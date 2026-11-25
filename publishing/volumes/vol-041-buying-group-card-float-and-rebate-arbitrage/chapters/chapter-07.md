@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators treat the Amex Plum as a float instrument, not a rewards card: up to 60 days interest-free on a minimum payment, or an uncapped 1.5% discount for paying within 10 days of statement close, behind a $250 fee waived year one. Stephen Smith stacks the 60-day window on Q4 retail-arbitrage inventory, buying right after statement close to stretch toward roughly 90 days at 0%. Daniel Shepherd and Elliot Explains put breakeven near $16,600 to $17,000 of early-paid spend. Jake Broe counters that skipping the discount to float is equivalent to an 18% APR and that Plum only matches the Blue Business Cash at $150,000 a year. For pure volume, the Chase Ink Business Premier pays 2% flat and 2.5% on $5,000-plus tickets, with cash-only redemption.
+Operators treat the Amex Plum as a float instrument, not a rewards card: up to 60 days interest-free on a minimum payment, or an uncapped 1.5% discount for paying within 10 days of statement close, behind a $250 fee waived year one. Stephen Smith stacks the 60-day window on Q4 retail-arbitrage inventory, buying right after statement close to stretch toward roughly 90 days at 0%. Daniel Shepherd and Elliot Explains put breakeven near $16,600 to $17,000 of early-paid spend. Jake Broe counters that skipping the discount to float is equivalent to an 18% APR and that Plum only matches the Blue Business Cash at $150,000 a year. For pure volume, the Chase Ink Business Premier pays 2% flat and 2.5% on $5,000-plus tickets, with cash-only redemption. [Jake Broe — UdDb_X5YHDI @ 00:06:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Plum Early-Pay Discount | 1.5% back, uncapped, on charges paid within 10 days of statement close | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stephen Smith ([zOrHXaEEgxk @ 00:03:50]) |
-| Plum Annual Fee Break-Even Spend | A little over $16,600 of early-paid spend per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daniel Shepherd ([a0APMJagyzA @ 00:02:54]) |
-| Plum vs Blue Business Cash Crossover | $150,000 annual spend, where both cards return $2,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jake Broe ([UdDb_X5YHDI @ 00:11:55]) |
-| Ink Business Premier Large-Ticket Earn | 2.5% on single purchases of $5,000 or more; 2% on everything else | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Frequent Miler ([WXhl_7UcgL8 @ 00:02:16]) |
+| Plum Early-Pay Discount | 1.5% back, uncapped, on charges paid within 10 days of statement close | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stephen Smith — zOrHXaEEgxk @ 00:03:50] |
+| Plum Annual Fee Break-Even Spend | A little over $16,600 of early-paid spend per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daniel Shepherd — a0APMJagyzA @ 00:02:54] |
+| Plum vs Blue Business Cash Crossover | $150,000 annual spend, where both cards return $2,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jake Broe — UdDb_X5YHDI @ 00:11:55] |
+| Ink Business Premier Large-Ticket Earn | 2.5% on single purchases of $5,000 or more; 2% on everything else | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Frequent Miler — WXhl_7UcgL8 @ 00:02:16] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners repeatedly start with a specific buyer and painful problem, then use AI to accelerate drafting, design, or software construction. Nathan Nazareth puts the offer before the product; Brian Moran narrows ebooks to one problem and person. Claude, ChatGPT, Canva, Typeset, Genspark, Base44, and Eden support different builds, while human editing remains part of the demonstrated work. Pricing diverges: Baddie In Business suggests $9–$27 beginner downloads, Richard Yu argues for $27–$47 PDFs, and app demonstrations introduce recurring billing. Distribution also splits between marketplace catalogs, owned storefronts, organic content, and creator partnerships. The sharpest disagreements concern generic information versus reusable workflows, manual design versus generated layouts, and cheap downloads versus implementation products. Moran's failed broad ebook and Leon's difficult creator outreach expose bottlenecks beyond creation.
+The practitioners repeatedly start with a specific buyer and painful problem, then use AI to accelerate drafting, design, or software construction. Nathan Nazareth puts the offer before the product; Brian Moran narrows ebooks to one problem and person. Claude, ChatGPT, Canva, Typeset, Genspark, Base44, and Eden support different builds, while human editing remains part of the demonstrated work. Pricing diverges: Baddie In Business suggests $9–$27 beginner downloads, Richard Yu argues for $27–$47 PDFs, and app demonstrations introduce recurring billing. Distribution also splits between marketplace catalogs, owned storefronts, organic content, and creator partnerships. The sharpest disagreements concern generic information versus reusable workflows, manual design versus generated layouts, and cheap downloads versus implementation products. Moran's failed broad ebook and Leon's difficult creator outreach expose bottlenecks beyond creation. [Richard Yu — rYUS7ibZhYo @ 00:08:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Beginner PDF price | $27–$47 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Richard Yu ([rYUS7ibZhYo @ 00:06:03]) |
-| One-time resource-app offer | $39 one-time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nathan Nazareth ([6cm2o8zzuNw @ 00:10:44]) |
-| Catalog before optimization | 100 published products | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alek ([T-gfoXzz8k8 @ 00:23:19]) |
-| Workflow-bundle demonstration price | ₦10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Emmanuel Adanu ([_YY-8C1VR9o @ 00:10:31]) |
+| Beginner PDF price | $27–$47 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Richard Yu — rYUS7ibZhYo @ 00:06:03] |
+| One-time resource-app offer | $39 one-time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nathan Nazareth — 6cm2o8zzuNw @ 00:10:44] |
+| Catalog before optimization | 100 published products | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alek — T-gfoXzz8k8 @ 00:23:19] |
+| Workflow-bundle demonstration price | ₦10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Emmanuel Adanu — _YY-8C1VR9o @ 00:10:31] |
 
 ## The Practitioner Consensus
 

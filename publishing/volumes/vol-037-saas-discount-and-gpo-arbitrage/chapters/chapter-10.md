@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Buy-side SaaS operators converge on one rule: renewals are won before the vendor's clock runs out. Tropic starts 60 to 90 days ahead, Marcus Harris sets a 60-day floor, and The Negotiator Guru plans Salesforce six months out with the real negotiation landing three months prior. The usage baseline is the weapon: 8 out of 10 Negotiator Guru clients are over-licensed, and fynk's case shows 40 seats renewed at €19,200 with only 12 actual users. Street mechanics include flat renewal quotes, scenario pricing, low anchors, 3 to 5% uplift caps, 40% benchmark discounts on Oracle ERP cloud, and Microsoft seat-reduction rights traded for new spend. The fights are in the fine print: UpperEdge exposes caps multiplied by term length, Harris dissects volume, spend, and term conditions on caps, and Zylo argues value concessions beat beating vendors up on price.
+Buy-side SaaS operators converge on one rule: renewals are won before the vendor's clock runs out. Tropic starts 60 to 90 days ahead, Marcus Harris sets a 60-day floor, and The Negotiator Guru plans Salesforce six months out with the real negotiation landing three months prior. The usage baseline is the weapon: 8 out of 10 Negotiator Guru clients are over-licensed, and fynk's case shows 40 seats renewed at €19,200 with only 12 actual users. Street mechanics include flat renewal quotes, scenario pricing, low anchors, 3 to 5% uplift caps, 40% benchmark discounts on Oracle ERP cloud, and Microsoft seat-reduction rights traded for new spend. The fights are in the fine print: UpperEdge exposes caps multiplied by term length, Harris dissects volume, spend, and term conditions on caps, and Zylo argues value concessions beat beating vendors up on price. [Tropic — veu6EUBTdBE @ 00:04:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Renewal Kickoff Window | 60 to 90 days before the renewal date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tropic ([veu6EUBTdBE @ 00:00:49]) |
-| Target Renewal Price Cap | 3 to 5% cap versus vendor language allowing 5 up to 25% increases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tropic ([FESALIJcxS0 @ 00:02:00]) |
-| Over-Licensed Customer Rate | 8 out of 10 customers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Negotiator Guru ([dOTg4A37x5g @ 00:00:38]) |
-| Automatic Renewal Share | Roughly 70% of SaaS contracts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | fynk ([QLqtDhk3PoI @ 00:03:07]) |
+| Renewal Kickoff Window | 60 to 90 days before the renewal date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tropic — veu6EUBTdBE @ 00:00:49] |
+| Target Renewal Price Cap | 3 to 5% cap versus vendor language allowing 5 up to 25% increases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tropic — FESALIJcxS0 @ 00:02:00] |
+| Over-Licensed Customer Rate | 8 out of 10 customers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Negotiator Guru — dOTg4A37x5g @ 00:00:38] |
+| Automatic Renewal Share | Roughly 70% of SaaS contracts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [fynk — QLqtDhk3PoI @ 00:03:07] |
 
 ## The Practitioner Consensus
 

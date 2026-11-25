@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that insurance relocation housing pays because displaced families are otherwise stuck in hotels: Jesse Vasquez replaced a roughly $15,000-a-month two-room Holiday Inn Express bill with an $8,100 house, and Jorge Garcia cites pre-approved budgets of $8,000 to $18,000 a month. The consensus property is a pet-friendly, designer-grade three-to-five-bedroom family home in a safe neighborhood, toured by the family before signing and backed by a company guarantor. Street mechanics run through ALE Solutions and THD database forms that often send no confirmation, weekly or biweekly specialist email blasts, BNI networking, and per-night anchor pricing that lets the agency name a number first. Disagreements are sharp: some speakers describe fat preapproved budgets and 4x rents, while others insist agencies negotiate down, ALE pots run out, and the work is not passive.
+Practitioners agree that insurance relocation housing pays because displaced families are otherwise stuck in hotels: Jesse Vasquez replaced a roughly $15,000-a-month two-room Holiday Inn Express bill with an $8,100 house, and Jorge Garcia cites pre-approved budgets of $8,000 to $18,000 a month. The consensus property is a pet-friendly, designer-grade three-to-five-bedroom family home in a safe neighborhood, toured by the family before signing and backed by a company guarantor. Street mechanics run through ALE Solutions and THD database forms that often send no confirmation, weekly or biweekly specialist email blasts, BNI networking, and per-night anchor pricing that lets the agency name a number first. Disagreements are sharp: some speakers describe fat preapproved budgets and 4x rents, while others insist agencies negotiate down, ALE pots run out, and the work is not passive. [Jorge Garcia | Roadmap Lodging — tVKu7I7bzh8 @ 00:02:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| House Quote vs Hotel Bill | $8,100/month quoted vs about $15,000/month in hotel rooms | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jesse Vasquez ([Ncr7TdF1G34 @ 00:04:12]) |
-| Pre-Approved Monthly Housing Budgets | $8,000, $12,000, or up to $18,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jorge Garcia \| Roadmap Lodging ([PJdlrM6k8ks @ 00:03:33]) |
-| Arbitrage Cash Flow Per Property | About $3,000/month on $2,500 rent with $7,500 agency payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jose Luiz Morales ([5tg19JIMU0o @ 00:31:24]) |
-| Insurance Guest Extension Rate | About 90% extend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TurboTenant ([mVLtwRhKCcA @ 00:19:24]) |
+| House Quote vs Hotel Bill | $8,100/month quoted vs about $15,000/month in hotel rooms | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jesse Vasquez — Ncr7TdF1G34 @ 00:04:12] |
+| Pre-Approved Monthly Housing Budgets | $8,000, $12,000, or up to $18,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jorge Garcia \| [Roadmap Lodging — PJdlrM6k8ks @ 00:03:33] |
+| Arbitrage Cash Flow Per Property | About $3,000/month on $2,500 rent with $7,500 agency payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jose Luiz Morales — 5tg19JIMU0o @ 00:31:24] |
+| Insurance Guest Extension Rate | About 90% extend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TurboTenant — mVLtwRhKCcA @ 00:19:24] |
 
 ## The Practitioner Consensus
 

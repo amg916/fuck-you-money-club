@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the Amex Business Gold is a bonus-first card. Any side hustle qualifies, the public 100K offer is ignored, and operators hunt 150K to 200K targeted and no-lifetime-language offers through incognito windows, VPN browsers, the pre-approval tool and Amex Offers. The engine pays 4x on the top two categories each cycle up to $150,000 a year. The $20 monthly credit, harvested with Staples gift cards or Grubhub pickup orders, drops the $375 fee to about $135. Spend is manufactured with Bilt rent and Melio at a 3% fee, tax payments netting 27%, and big repair bills. Practitioners split on keeping the card. Leen on Travel books a $320 gain, Phillip Pak calls it net negative and cancels after a year, and Daniel Shepherd shows it losing to the Blue Business Plus when 4x spend is low.
+Practitioners agree the Amex Business Gold is a bonus-first card. Any side hustle qualifies, the public 100K offer is ignored, and operators hunt 150K to 200K targeted and no-lifetime-language offers through incognito windows, VPN browsers, the pre-approval tool and Amex Offers. The engine pays 4x on the top two categories each cycle up to $150,000 a year. The $20 monthly credit, harvested with Staples gift cards or Grubhub pickup orders, drops the $375 fee to about $135. Spend is manufactured with Bilt rent and Melio at a 3% fee, tax payments netting 27%, and big repair bills. Practitioners split on keeping the card. Leen on Travel books a $320 gain, Phillip Pak calls it net negative and cancels after a year, and Daniel Shepherd shows it losing to the Blue Business Plus when 4x spend is low. [Leen on Travel — TvJBiMpMRhw @ 00:01:33]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| 4x Category Annual Spend Cap | $150,000 per calendar year, including employee cards (600,000 points max) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daniel Shepherd ([9mXtEwhakHo @ 00:01:47]) |
-| Effective Fee After Monthly Credit | $135 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Credit Card BS ([UBo0IdafezQ @ 00:03:48]) |
-| Net Return on Tax Payment Spend | 27% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Spencer Johnson ([Fk75okyk2W4 @ 00:07:28]) |
-| Cathay LAX-Tokyo Round-Trip Redemption | 173,200 points vs $6,000-$7,000 cash | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Phillip Pak ([Ye64oVq2FgU @ 00:02:43]) |
+| 4x Category Annual Spend Cap | $150,000 per calendar year, including employee cards (600,000 points max) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daniel Shepherd — 9mXtEwhakHo @ 00:01:47] |
+| Effective Fee After Monthly Credit | $135 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Credit Card BS — UBo0IdafezQ @ 00:03:48] |
+| Net Return on Tax Payment Spend | 27% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Spencer Johnson — Fk75okyk2W4 @ 00:07:28] |
+| Cathay LAX-Tokyo Round-Trip Redemption | 173,200 points vs $6,000-$7,000 cash | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Phillip Pak — Ye64oVq2FgU @ 00:02:43] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Licensing operators converge on one playbook: lock the commercial skeleton in a short term sheet, then fight over scope, money, and exit triggers in the definitive license. Term sheets are treated as non-binding except for exclusivity/no-shop and confidentiality, with expenses and validity dates sometimes binding too. Grant of rights is negotiated as a matrix of exclusivity, field, territory, and manufacture/use/sell rights, never handing over unvalued rights. Street numbers: royalties typically land at 3 to 7 percent with 5 percent as the anchor, industry bands run 0.1 to 25 percent, university equity runs 2 to 5 percent, and one board game publisher asks for five-year terms. Disagreements surface on exclusive versus non-exclusive economics, distribution reach versus headline rate, and whether rights revert when a licensee company is sold.
+Licensing operators converge on one playbook: lock the commercial skeleton in a short term sheet, then fight over scope, money, and exit triggers in the definitive license. Term sheets are treated as non-binding except for exclusivity/no-shop and confidentiality, with expenses and validity dates sometimes binding too. Grant of rights is negotiated as a matrix of exclusivity, field, territory, and manufacture/use/sell rights, never handing over unvalued rights. Street numbers: royalties typically land at 3 to 7 percent with 5 percent as the anchor, industry bands run 0.1 to 25 percent, university equity runs 2 to 5 percent, and one board game publisher asks for five-year terms. Disagreements surface on exclusive versus non-exclusive economics, distribution reach versus headline rate, and whether rights revert when a licensee company is sold. [Bao Tran, Esq. | Patent Attorney — SkIAUEkenak @ 00:09:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Typical Royalty Rate | About 5% (3% to 7% average band) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Licensing Basics ([uBnJLlSWMLk @ 00:02:31]) |
-| Overall Royalty Range Across Industries | 0.1% to 25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UpCounsel ([cURFfKlt_Ek @ 00:00:15]) |
-| University Equity Stake in Startup Licensees | 2% to 5% of equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bao Tran, Esq. \| Patent Attorney ([SkIAUEkenak @ 00:09:28]) |
-| Average Flat-Fee License Review Cost | $440 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ContractsCounsel ([U51x7R7u71M @ 00:03:45]) |
+| Typical Royalty Rate | About 5% (3% to 7% average band) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Licensing Basics — uBnJLlSWMLk @ 00:02:31] |
+| Overall Royalty Range Across Industries | 0.1% to 25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UpCounsel — cURFfKlt_Ek @ 00:00:15] |
+| University Equity Stake in Startup Licensees | 2% to 5% of equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bao Tran, Esq. \| [Patent Attorney — SkIAUEkenak @ 00:09:28] |
+| Average Flat-Fee License Review Cost | $440 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ContractsCounsel — U51x7R7u71M @ 00:03:45] |
 
 ## 1. The Practitioner Consensus
 

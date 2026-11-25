@@ -61,7 +61,7 @@
   "title": "GOVERNMENT CONTRACT BROKERING",
   "subtitle": "Three Quotes, a 7-25% Markup, and the 50% Line: Middleman Primes, DIBBS Parts Brokering, FPDS Price Intelligence, Set-Aside Outreach, and Funding the 30-Day Payment Gap",
   "chapter_count": 12,
-  "total_word_count": 71995,
+  "total_word_count": 72072,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:34Z",
+  "provenance_verification": {
+    "volume_id": "vol-020-government-contract-brokering",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "d7683f8f7d44f637a533878c52d45a4590e6f5327d8f7a113271700ffeb1c114",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners from boosters to former contracting officers agree on one floor: whoever wins is the prime, carries full p",
+        "references": [
+          {
+            "channel": "GovCon with Humam",
+            "video_id": "NRMYxAAOPYo",
+            "cited_sec": 241,
+            "ceil_bound": 511,
+            "lexical_overlap": 36
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Middleman Win Odds on a VA Dumpster Set-Aside 50% to 55% Parks's estimate for a 58-page VA waste-removal small business ",
+        "references": [
+          {
+            "channel": "Kizzy Parks",
+            "video_id": "kejmg4Gzuuc",
+            "cited_sec": 601,
+            "ceil_bound": 1577,
+            "lexical_overlap": 18
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Out-of-Pocket Float on One Middleman Contract $30,000 Stephanie won four contracts with the model but carried $30,000 of",
+        "references": [
+          {
+            "channel": "GovCon TechLab",
+            "video_id": "uYFWvLCSDgA",
+            "cited_sec": 0,
+            "ceil_bound": 1320,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Simplified Acquisition Threshold for LOS Exemption $350,000 for most acquisitions Former federal contracting attorney St",
+        "references": [
+          {
+            "channel": "Kizzy Parks",
+            "video_id": "R-2hdJLvKUM",
+            "cited_sec": 1250,
+            "ceil_bound": 2002,
+            "lexical_overlap": 25
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Proposals Written per Middleman Award 20 to 50 proposals per win GovClose reports middlemen privately admitted this bid-",
+        "references": [
+          {
+            "channel": "DoD Contract Academy",
+            "video_id": "GSss1UvHnQg",
+            "cited_sec": 13,
+            "ceil_bound": 205,
+            "lexical_overlap": 15
+          }
+        ]
+      }
+    ]
+  }
 }

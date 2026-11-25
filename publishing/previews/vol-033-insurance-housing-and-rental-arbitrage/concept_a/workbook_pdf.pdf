@@ -53,7 +53,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3702 >>
+<< /Length 3889 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -62,35 +62,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Build the property profile, portal presence, specialist outreach, and pricing math that make your home the adjuster's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (first pick for a displaced family, while protecting your cash flow with utility caps, family-friendly fees, a hybrid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (calendar, and reserves sized for unpredictable claim timing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Complete the property profile first, because every later answer about pricing, fees, and outreach depends on the exact) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (home you are offering to displaced families.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Submit to every relocation database you list here, then phone each one within a week to confirm receipt, since forms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (often send no confirmation at all.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Run the hotel comparison and Coverage D math side by side so your quote sits below the insurer's current spend and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (inside the family's loss-of-use budget.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Write utility caps, breakage terms, and fee amounts into the agreement and contract notes before any family signs,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (never after the first bill arrives.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Finish with the reserve and exit plan, and do not arbitrage a home for claims until that cash is set aside in a separate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (account.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: target_family_home_profile) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Describe the exact home you will offer displaced families: bedroom and bathroom count, pet policy,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (neighborhood safety, finish level, and whether the family can tour before signing. Explain why this profile beats a hotel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (stay and how it supports a company guarantor arrangement.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Three-bedroom, two-bath pet-friendly house in a safe neighborhood, designer-grade finishes, open to a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (family walkthrough before any agreement. Bailey Kramer names the standard directly: three bedrooms, two bathrooms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (is best [Bailey Kramer - J-7ks576i8Q @ 00:04:22]. Jesse Vasquez warns that landing the relocator is easy while getting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (the family to choose your home is hard [Jesse Vasquez - O1Wmu9p-zdc @ 00:02:33].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build the property profile, portal presence, specialist outreach, and pricing math that make your home the adjuster's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (first pick for a displaced family, while protecting your cash flow with utility caps, family-friendly fees, a hybrid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (calendar, and reserves sized for unpredictable claim timing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Complete the property profile first, because every later answer about pricing, fees, and outreach depends on the exact) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (home you are offering to displaced families.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Submit to every relocation database you list here, then phone each one within a week to confirm receipt, since forms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (often send no confirmation at all.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Run the hotel comparison and Coverage D math side by side so your quote sits below the insurer's current spend and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (inside the family's loss-of-use budget.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Write utility caps, breakage terms, and fee amounts into the agreement and contract notes before any family signs,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (never after the first bill arrives.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Finish with the reserve and exit plan, and do not arbitrage a home for claims until that cash is set aside in a separate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (account.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: target_family_home_profile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Describe the exact home you will offer displaced families: bedroom and bathroom count, pet policy,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (neighborhood safety, finish level, and whether the family can tour before signing. Explain why this profile beats a hotel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (stay and how it supports a company guarantor arrangement.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Three-bedroom, two-bath pet-friendly house in a safe neighborhood, designer-grade finishes, open to a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (family walkthrough before any agreement. Bailey Kramer names the standard directly: three bedrooms, two bathrooms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (is best [Bailey Kramer - J-7ks576i8Q @ 00:04:22]. Jesse Vasquez warns that landing the relocator is easy while getting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (the family to choose your home is hard [Jesse Vasquez - O1Wmu9p-zdc @ 00:02:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: portal_listing_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: List every relocation database you will submit to, including ALE Solutions, CRS, Sedgwick, and the) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 84) Tj ET
 endstream
 endobj
@@ -98,53 +99,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5567 >>
+<< /Length 5764 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: portal_listing_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: List every relocation database you will submit to, including ALE Solutions, CRS, Sedgwick, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Temporary Housing Directory, with submission date, listed price, and the date you will phone to confirm receipt. Note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (any duplicate entries discovered during follow-up calls.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: ALE Solutions form submitted Monday with a realistic monthly figure, THD form submitted the same day,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (confirmation calls scheduled for the following Friday. The Bougie Baldie notes the form gives no confirmation and can) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (create duplicate entries [The Bougie Baldie - PaAH8z8rPe8 @ 00:03:13]. Bailey Kramer adds that the listed price is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (not the price you charge [Bailey Kramer - DFn2vbuykUY @ 00:01:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: specialist_email_blast) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Draft the weekly or biweekly email you will send to relocation specialists. Include the property headline,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (availability window, pet policy, and the PS and PPS lines that ask for forwards and offer referrals in other cities, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (your contact list compounds each week.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Subject: Pet-friendly 3/2 available now, family-ready. Body lists photos, move-in date, and pet terms. PS:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (please forward this to any specialist on your team. PPS: I can refer trusted homes in other cities. Bailey Kramer uses) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (exactly this pairing so ten contacts become twenty the next week [Bailey Kramer - J-7ks576i8Q @ 00:09:59].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: per_night_anchor_script) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Write the exact words you will use on a placement call to ask for the nightly price range instead of the budget.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Describe how you will stay silent until the agency names a number and how you will respond.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Script: 'What price range per night are you working with for this family?' Then pause and let them answer. Dr) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Chau Ong teaches asking for the range, never the budget, because whoever gives the number first wins [Dr Chau Ong -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Bbit4NDO_Hc @ 00:03:44]. Jorge Garcia cites pre-approved budgets of $8,000 to $18,000 monthly [Jorge Garcia |) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Roadmap Lodging - PJdlrM6k8ks @ 00:03:33].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: hotel_comparison_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Calculate what the displaced family currently costs the insurer in hotel rooms and kennel fees per month. Set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (your monthly quote beside that figure and state the savings you will present to the adjuster as the reason to approve.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: A family of seven in two Holiday Inn Express rooms ran about $15,000 a month; Jesse Vasquez quoted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm ($8,100 for a house and it was accepted [Jesse Vasquez - Ncr7TdF1G34 @ 00:04:12]. Rich Somers frames $180-200 a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (night plus an $80 kennel as roughly $17-18K for 30 days [Rich Somers - g075AOuQIwk @ 00:28:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: coverage_d_budget_calc) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Estimate the Coverage D loss-of-use budget for your target home type. Start with purchase price, strip out land) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (value, apply the 20-30% dwelling percentage, and divide across six and twelve months to find a defensible monthly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (quote.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: On a $480K Smyrna purchase, Ruben Kanya strips roughly 10% land using a cost segregation study, leaving) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm ($432K dwelling. At 20% that is $86,400, or $7,200 a month over 12 months and $14,400 over six [Landlord Diaries -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (The Monthly Rentals Podcast - vbHlGVZKjvg @ 00:45:27]. That range sets the ceiling for the quote.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: utility_cap_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Write the electric and water cap language you will place in the agreement and contract notes before signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Temporary Housing Directory, with submission date, listed price, and the date you will phone to confirm receipt. Note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (any duplicate entries discovered during follow-up calls.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: ALE Solutions form submitted Monday with a realistic monthly figure, THD form submitted the same day,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (confirmation calls scheduled for the following Friday. The Bougie Baldie notes the form gives no confirmation and can) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (create duplicate entries [The Bougie Baldie - PaAH8z8rPe8 @ 00:03:13]. Bailey Kramer adds that the listed price is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (not the price you charge [Bailey Kramer - DFn2vbuykUY @ 00:01:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: specialist_email_blast) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Draft the weekly or biweekly email you will send to relocation specialists. Include the property headline,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (availability window, pet policy, and the PS and PPS lines that ask for forwards and offer referrals in other cities, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (your contact list compounds each week.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Subject: Pet-friendly 3/2 available now, family-ready. Body lists photos, move-in date, and pet terms. PS:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (please forward this to any specialist on your team. PPS: I can refer trusted homes in other cities. Bailey Kramer uses) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (exactly this pairing so ten contacts become twenty the next week [Bailey Kramer - J-7ks576i8Q @ 00:09:59].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: per_night_anchor_script) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Write the exact words you will use on a placement call to ask for the nightly price range instead of the budget.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Describe how you will stay silent until the agency names a number and how you will respond.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Script: 'What price range per night are you working with for this family?' Then pause and let them answer. Dr) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Chau Ong teaches asking for the range, never the budget, because whoever gives the number first wins [Dr Chau Ong -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Bbit4NDO_Hc @ 00:03:44]. Jorge Garcia cites pre-approved budgets of $8,000 to $18,000 monthly [Jorge Garcia |) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Roadmap Lodging - PJdlrM6k8ks @ 00:03:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: hotel_comparison_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Calculate what the displaced family currently costs the insurer in hotel rooms and kennel fees per month. Set) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (your monthly quote beside that figure and state the savings you will present to the adjuster as the reason to approve.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: A family of seven in two Holiday Inn Express rooms ran about $15,000 a month; Jesse Vasquez quoted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm ($8,100 for a house and it was accepted [Jesse Vasquez - Ncr7TdF1G34 @ 00:04:12]. Rich Somers frames $180-200 a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (night plus an $80 kennel as roughly $17-18K for 30 days [Rich Somers - g075AOuQIwk @ 00:28:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: coverage_d_budget_calc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Estimate the Coverage D loss-of-use budget for your target home type. Start with purchase price, strip out land) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (value, apply the 20-30% dwelling percentage, and divide across six and twelve months to find a defensible monthly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (quote.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: On a $480K Smyrna purchase, Ruben Kanya strips roughly 10% land using a cost segregation study, leaving) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm ($432K dwelling. At 20% that is $86,400, or $7,200 a month over 12 months and $14,400 over six [Landlord Diaries -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (The Monthly Rentals Podcast - vbHlGVZKjvg @ 00:45:27]. That range sets the ceiling for the quote.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: utility_cap_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Write the electric and water cap language you will place in the agreement and contract notes before signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (State the monthly threshold, who pays above it, and how you will document readings so overages are billed cleanly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Contract note: guest pays all electric above $500 per month and water above a stated cap, billed from the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (monthly statement. Jesse Vasquez learned this the hard way when uncapped electric ran about $1,000 a month on the) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 84) Tj ET
 endstream
 endobj
@@ -152,45 +153,41 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4459 >>
+<< /Length 3916 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (State the monthly threshold, who pays above it, and how you will document readings so overages are billed cleanly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Contract note: guest pays all electric above $500 per month and water above a stated cap, billed from the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (monthly statement. Jesse Vasquez learned this the hard way when uncapped electric ran about $1,000 a month on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ($8,100 house, and now writes caps in up front [Jesse Vasquez - O1Wmu9p-zdc @ 00:06:27].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: fee_schedule_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: List your cleaning, pet, and deposit fees and compare them with competing homes. Explain how each fee lands) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (on a family paying out of pocket and which fees you will reduce so the total does not cost you the booking.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Cleaning $150, pet $75, deposit $200, total $425 versus a competitor near $1,000. Bailey Kramer reminds) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (operators that the families are the ones who have to pay the fees [Bailey Kramer - J-7ks576i8Q @ 00:19:33], and a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ($1,000 versus $200 gap loses bookings [Bailey Kramer - J-7ks576i8Q @ 00:19:46]. Lower fees keep the family) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (choosing you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: hybrid_calendar_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Define how you will run a duplicate 30-day-minimum Airbnb listing beside your agency listings. State the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (maximum short-stay booking window, which holiday weekends you will refuse in advance, and how long you will hold) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (a unit pending adjuster approval.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: STR window open no more than 30 days out, and no Fourth of July bookings accepted in May [Landlord) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Diaries - The Monthly Rentals Podcast - vbHlGVZKjvg @ 00:35:03]. Treat ASAP as at least a week, and hold the unit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (24 hours pending adjuster approval rather than releasing it [She's Got Assets - 5Py6jcyyUyA @ 01:19:18].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: reserve_and_exit_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Record the cash reserve you will hold before arbitraging a home for claims, the months it covers, and three exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (strategies if claim leads dry up. Name the trigger date for activating each exit and who approves it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Reserve of six months of all-in cost, about $19,800 on a $3,300 monthly run rate. Exits: midterm nurse lease,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (standard furnished monthly, long-term tenant. Jose Luiz Morales requires at least six months of reserves and three exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (strategies before arbitraging a home for claims [Jose Luiz Morales - 5tg19JIMU0o @ 00:35:50].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Do not accept an insurance placement until every portal submission is phone-confirmed, electric and water caps are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (written into the agreement and notes, total family-paid fees sit near the low end of local competitors, and at least six) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (months of reserves plus three exit strategies are documented.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.72 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.50 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ($8,100 house, and now writes caps in up front [Jesse Vasquez - O1Wmu9p-zdc @ 00:06:27].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: fee_schedule_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: List your cleaning, pet, and deposit fees and compare them with competing homes. Explain how each fee lands) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (on a family paying out of pocket and which fees you will reduce so the total does not cost you the booking.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Cleaning $150, pet $75, deposit $200, total $425 versus a competitor near $1,000. Bailey Kramer reminds) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (operators that the families are the ones who have to pay the fees [Bailey Kramer - J-7ks576i8Q @ 00:19:33], and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ($1,000 versus $200 gap loses bookings [Bailey Kramer - J-7ks576i8Q @ 00:19:46]. Lower fees keep the family) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (choosing you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: hybrid_calendar_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Define how you will run a duplicate 30-day-minimum Airbnb listing beside your agency listings. State the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (maximum short-stay booking window, which holiday weekends you will refuse in advance, and how long you will hold) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (a unit pending adjuster approval.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: STR window open no more than 30 days out, and no Fourth of July bookings accepted in May [Landlord) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Diaries - The Monthly Rentals Podcast - vbHlGVZKjvg @ 00:35:03]. Treat ASAP as at least a week, and hold the unit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (24 hours pending adjuster approval rather than releasing it [She's Got Assets - 5Py6jcyyUyA @ 01:19:18].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: reserve_and_exit_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Record the cash reserve you will hold before arbitraging a home for claims, the months it covers, and three exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (strategies if claim leads dry up. Name the trigger date for activating each exit and who approves it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Reserve of six months of all-in cost, about $19,800 on a $3,300 monthly run rate. Exits: midterm nurse lease,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (standard furnished monthly, long-term tenant. Jose Luiz Morales requires at least six months of reserves and three exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (strategies before arbitraging a home for claims [Jose Luiz Morales - 5tg19JIMU0o @ 00:35:50].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 343.60 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Do not accept an insurance placement until every portal submission is phone-confirmed, electric and water caps are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (written into the agreement and notes, total family-paid fees sit near the low end of local competitors, and at least six) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (months of reserves plus three exit strategies are documented.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 259.27 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 227.62 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 205.40 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 84) Tj ET
 endstream
 endobj
@@ -218,7 +215,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3639 >>
+<< /Length 3991 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -227,35 +224,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Learn to read a claim the way the adjuster does, confirming habitability, ALE limits, runway, and comparable pricing,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (then convert that understanding into a corporate housing operation built demand-first, underwritten at conservative) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (occupancy, and protected by direct client relationships and verified guests.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Confirm the uninhabitable finding and the shape of the ALE limit before quoting, because ALE only pays the increase) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (over normal living costs on a covered loss.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Price against comparable local housing the carrier would accept, not against the highest number you hope to collect,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (since agencies negotiate rates down.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Ask about pets, trips, and breakage on the first call so disputes never surface on the back end of the stay.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Lock at least one relocation, adjuster, or HR relationship before you sign, furnish, or list any corporate housing unit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Underwrite at 80% occupancy and verify every employer and occupant before handing over keys.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 270.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Name: habitability_trigger_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Prompt: Record how you will confirm the family's home was deemed uninhabitable by authorities or the adjuster after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (a covered loss. Note which document or phone confirmation you will request before quoting, and who on the claim) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (provides it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Example: Before quoting, ask the relocation specialist to confirm the adjuster has deemed the home uninhabitable and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (opened ALE. Be A Claims Adjuster states the home must be deemed uninhabitable by the authorities or by the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (insurance company's adjuster [Be A Claims Adjuster - _Odm8IhYr80 @ 00:01:46]. No uninhabitable finding, no ALE) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (money, no booking.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: ale_limit_runway) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: Document whether the family's ALE limit is a dollar cap, a time cap, both, or neither, and estimate how much) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Learn to read a claim the way the adjuster does, confirming habitability, ALE limits, runway, and comparable pricing,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (then convert that understanding into a corporate housing operation built demand-first, underwritten at conservative) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (occupancy, and protected by direct client relationships and verified guests.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Confirm the uninhabitable finding and the shape of the ALE limit before quoting, because ALE only pays the increase) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (over normal living costs on a covered loss.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Price against comparable local housing the carrier would accept, not against the highest number you hope to collect,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (since agencies negotiate rates down.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Ask about pets, trips, and breakage on the first call so disputes never surface on the back end of the stay.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Lock at least one relocation, adjuster, or HR relationship before you sign, furnish, or list any corporate housing unit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Underwrite at 80% occupancy and verify every employer and occupant before handing over keys.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 324.82 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Name: habitability_trigger_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prompt: Record how you will confirm the family's home was deemed uninhabitable by authorities or the adjuster after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (a covered loss. Note which document or phone confirmation you will request before quoting, and who on the claim) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (provides it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Example: Before quoting, ask the relocation specialist to confirm the adjuster has deemed the home uninhabitable and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (opened ALE. Be A Claims Adjuster states the home must be deemed uninhabitable by the authorities or by the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (insurance company's adjuster [Be A Claims Adjuster - _Odm8IhYr80 @ 00:01:46]. No uninhabitable finding, no ALE) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (money, no booking.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: ale_limit_runway) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: Document whether the family's ALE limit is a dollar cap, a time cap, both, or neither, and estimate how much) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (runway remains. Explain how that runway sets your contract length and the extension you will offer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: Policy written at 30% of a $300,000 dwelling gives a $90,000 cap [Insurance Savvy - Xnrpk3PKFg4 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (00:02:33]; an Actual Loss Sustained policy usually runs up to 12 months [Crowley Insurance Agency, Inc -) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 84) Tj ET
 endstream
 endobj
@@ -263,53 +261,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5728 >>
+<< /Length 5571 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (runway remains. Explain how that runway sets your contract length and the extension you will offer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Policy written at 30% of a $300,000 dwelling gives a $90,000 cap [Insurance Savvy - Xnrpk3PKFg4 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:02:33]; an Actual Loss Sustained policy usually runs up to 12 months [Crowley Insurance Agency, Inc -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (TkI2Qak3r34 @ 00:01:15]. United Policyholders warns a neighbor's policy can read completely differently [United) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Policyholders - bPQqrGrXfiI @ 00:05:54].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: california_duration_note) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: If the claim falls under California rules, record the 24-month floor, the possible extension to 36 months, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (the construction delays that justify it. Note how you will align your lease term with that longer timeline.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: California sets a 24-month ALE minimum, extendable up to 36 months in 6-month increments for good-faith) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (permit, materials or contractor delays, but the extension is not automatic [United Policyholders - bPQqrGrXfiI @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (00:22:58]. Offer a renewable term with a 30-day check-in tied to the family's rebuild schedule so your calendar is never) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (surprised.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: comparable_pricing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Identify comparable local housing the carrier would consider equivalent to the family's prior home, and set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (your monthly price against it. Explain why a quote far above the comparable will be cut back by the adjuster or agency.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Kela Trishaan prices a San Diego 3bd/2ba at about $5,000 a month and notes the carrier does not owe for a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ($10,000 place [Kela Trishaan - awTD63In04A @ 00:06:59]. Jesse Vasquez adds that agencies negotiate lower rates so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (they don't use up the policyholder's ALE [Jesse Vasquez - 70ZSuGbTIJo @ 00:04:54].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: intake_pets_and_trips) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: List the intake questions you will ask the family or specialist on the first call, covering pets, pre-planned trips,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (household size, and move-in date. Explain why raising each item at the start prevents disputes later in the stay.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Intake script: How many people and pets? Any trips planned during the claim? Target move-in date? Kela) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Trishaan says it is better to have the conversation in the beginning than argue on the back end [Kela Trishaan -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (awTD63In04A @ 00:13:11], citing a pre-planned birthday trip denied mid-claim [Kela Trishaan - awTD63In04A @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (00:13:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: breakage_responsibility) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Write the breakage clause for insurance families: who pays for damaged furniture, appliances, and small items,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (how damage is documented at move-in and move-out, and how you will explain it to the family before they sign.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Clause: normal wear covered by the owner; breakage beyond wear billed to the household with photos from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (the turnover inspection. Driven Saver describes families paying for a refrigerator and even a thrown-away fork [Driven) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Saver - uCQYAZ1ws_w @ 00:04:31], so spell it out up front instead of surprising a family already in crisis.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: demand_first_relationship) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Name at least one relocation manager, adjuster, or HR contact you will lock in before signing any lease.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Record how you met them, what housing they need, and the next date you will follow up with them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Contact: regional HR lead met through BNI, needs two furnished units for crews on 90-day rotations. Jorge) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Garcia locks demand before any lease because demand first eliminates 90% of the risk [Jorge Garcia | Roadmap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Lodging - Ewazlh6zOLM @ 00:01:21]. Jesse Vasquez adds that direct relationships insulate you from industry shifts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm ([Jesse Vasquez - 70ZSuGbTIJo @ 00:09:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (TkI2Qak3r34 @ 00:01:15]. United Policyholders warns a neighbor's policy can read completely differently [United) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Policyholders - bPQqrGrXfiI @ 00:05:54].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: california_duration_note) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: If the claim falls under California rules, record the 24-month floor, the possible extension to 36 months, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (the construction delays that justify it. Note how you will align your lease term with that longer timeline.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: California sets a 24-month ALE minimum, extendable up to 36 months in 6-month increments for good-faith) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (permit, materials or contractor delays, but the extension is not automatic [United Policyholders - bPQqrGrXfiI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (00:22:58]. Offer a renewable term with a 30-day check-in tied to the family's rebuild schedule so your calendar is never) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (surprised.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: comparable_pricing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Identify comparable local housing the carrier would consider equivalent to the family's prior home, and set) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (your monthly price against it. Explain why a quote far above the comparable will be cut back by the adjuster or agency.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Kela Trishaan prices a San Diego 3bd/2ba at about $5,000 a month and notes the carrier does not owe for a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ($10,000 place [Kela Trishaan - awTD63In04A @ 00:06:59]. Jesse Vasquez adds that agencies negotiate lower rates so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (they don't use up the policyholder's ALE [Jesse Vasquez - 70ZSuGbTIJo @ 00:04:54].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: intake_pets_and_trips) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: List the intake questions you will ask the family or specialist on the first call, covering pets, pre-planned trips,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (household size, and move-in date. Explain why raising each item at the start prevents disputes later in the stay.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Intake script: How many people and pets? Any trips planned during the claim? Target move-in date? Kela) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Trishaan says it is better to have the conversation in the beginning than argue on the back end [Kela Trishaan -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (awTD63In04A @ 00:13:11], citing a pre-planned birthday trip denied mid-claim [Kela Trishaan - awTD63In04A @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:13:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: breakage_responsibility) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Write the breakage clause for insurance families: who pays for damaged furniture, appliances, and small items,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (how damage is documented at move-in and move-out, and how you will explain it to the family before they sign.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Clause: normal wear covered by the owner; breakage beyond wear billed to the household with photos from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (the turnover inspection. Driven Saver describes families paying for a refrigerator and even a thrown-away fork [Driven) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Saver - uCQYAZ1ws_w @ 00:04:31], so spell it out up front instead of surprising a family already in crisis.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: demand_first_relationship) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Name at least one relocation manager, adjuster, or HR contact you will lock in before signing any lease.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Record how you met them, what housing they need, and the next date you will follow up with them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Contact: regional HR lead met through BNI, needs two furnished units for crews on 90-day rotations. Jorge) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Garcia locks demand before any lease because demand first eliminates 90% of the risk [Jorge Garcia | Roadmap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Lodging - Ewazlh6zOLM @ 00:01:21]. Jesse Vasquez adds that direct relationships insulate you from industry shifts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm ([Jesse Vasquez - 70ZSuGbTIJo @ 00:09:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: three_edges_location) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Score your target unit against the three-edges location rule of hospitals, highways, and hotels, plus Wi-Fi,) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 84) Tj ET
 endstream
 endobj
@@ -317,42 +315,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 3941 >>
+<< /Length 3863 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: three_edges_location) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Score your target unit against the three-edges location rule of hospitals, highways, and hotels, plus Wi-Fi,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (blackout curtains, a desk, and a full kitchen. Note any gap you must fix before pitching corporate clients and estimate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (what each fix will cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Unit sits near a hospital, two minutes from the highway, and close to a hotel row where work trucks park.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Jesse Vasquez photographs trucks at Extended Stay America and Holiday Inn Express, then pitches those companies on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (savings versus hotel spend [Jesse Vasquez - ypZmx1qTnpY @ 00:02:47]. Gap: add blackout curtains and a desk.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: occupancy_underwriting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Underwrite the unit at 80% occupancy and show monthly revenue, rent, and net at that level. Compare against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (the 95% mature-operator benchmark and state whether the deal still works if occupancy falls short of your target.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Avenue West will not bring a property into its program unless it can rent it more than 80% of the time) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ([RPOAM Real Estate Investor Podcast - f2vS4cnBnoI @ 00:14:33]. Gabriel Wacker runs about 95% occupied [Vivian) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Yip - DNkNK6FNKog @ 00:20:45]. Model both levels before signing the lease.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: guest_verification_and_billing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Describe how you will verify the employer, background-check every occupant for evictions and fraud, and set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (up payment. Note how you will keep the client relationship direct rather than letting an online travel agency control) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (cancellations and fees.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: LaShaun Shanae verifies the employer, background-checks every occupant for evictions and fraud, and has) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the employer pay by credit card [LaShaun Shanae - nZd4KYLOZDw @ 00:14:56]. PBD Living warns that OTAs take) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (a cut and control cancellations, so build direct booking with LinkedIn and Facebook ads to adjusters and HR [PBD) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Living | Furnished Housing - DviX_t2s-0E @ 00:03:58].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 343.60 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Do not sign a corporate or insurance housing lease until the uninhabitable finding and ALE limit type are confirmed,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (your price sits at the local comparable, intake questions on pets and trips are logged, one named demand relationship is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (locked, and the unit pencils at 80% occupancy.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 259.27 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 227.62 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.40 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.17 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (blackout curtains, a desk, and a full kitchen. Note any gap you must fix before pitching corporate clients and estimate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (what each fix will cost.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Unit sits near a hospital, two minutes from the highway, and close to a hotel row where work trucks park.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Jesse Vasquez photographs trucks at Extended Stay America and Holiday Inn Express, then pitches those companies on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (savings versus hotel spend [Jesse Vasquez - ypZmx1qTnpY @ 00:02:47]. Gap: add blackout curtains and a desk.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: occupancy_underwriting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Underwrite the unit at 80% occupancy and show monthly revenue, rent, and net at that level. Compare against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (the 95% mature-operator benchmark and state whether the deal still works if occupancy falls short of your target.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Avenue West will not bring a property into its program unless it can rent it more than 80% of the time) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ([RPOAM Real Estate Investor Podcast - f2vS4cnBnoI @ 00:14:33]. Gabriel Wacker runs about 95% occupied [Vivian) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Yip - DNkNK6FNKog @ 00:20:45]. Model both levels before signing the lease.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: guest_verification_and_billing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Describe how you will verify the employer, background-check every occupant for evictions and fraud, and set) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (up payment. Note how you will keep the client relationship direct rather than letting an online travel agency control) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (cancellations and fees.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: LaShaun Shanae verifies the employer, background-checks every occupant for evictions and fraud, and has) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (the employer pay by credit card [LaShaun Shanae - nZd4KYLOZDw @ 00:14:56]. PBD Living warns that OTAs take) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (a cut and control cancellations, so build direct booking with LinkedIn and Facebook ads to adjusters and HR [PBD) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Living | Furnished Housing - DviX_t2s-0E @ 00:03:58].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 389.27 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 357.62 Tm (Do not sign a corporate or insurance housing lease until the uninhabitable finding and ALE limit type are confirmed,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 342.40 Tm (your price sits at the local comparable, intake questions on pets and trips are logged, one named demand relationship is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (locked, and the unit pencils at 80% occupancy.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 304.95 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 273.30 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 251.07 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 79.42 504.00 140.00 re S Q
+0.6 w 62.00 199.42 m 550.00 199.42 l S
+0.6 w 62.00 179.42 m 550.00 179.42 l S
+0.6 w 62.00 159.42 m 550.00 159.42 l S
+0.6 w 62.00 139.42 m 550.00 139.42 l S
+0.6 w 62.00 119.42 m 550.00 119.42 l S
+0.6 w 62.00 99.42 m 550.00 99.42 l S
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 84) Tj ET
 endstream
 endobj
@@ -360,19 +361,12 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 607 >>
+<< /Length 328 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
-0.6 w 62.00 696.00 m 550.00 696.00 l S
-0.6 w 62.00 676.00 m 550.00 676.00 l S
-0.6 w 62.00 656.00 m 550.00 656.00 l S
-0.6 w 62.00 636.00 m 550.00 636.00 l S
-0.6 w 62.00 616.00 m 550.00 616.00 l S
-0.6 w 62.00 596.00 m 550.00 596.00 l S
-BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 10 Tf 1 0 0 1 54.00 716.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 694.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 9 of 84) Tj ET
 endstream
 endobj
@@ -380,7 +374,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3564 >>
+<< /Length 3844 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -389,35 +383,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn landlord outreach into signed leases by pitching as a corporate housing company, answering rent and condition) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (fears with proof, and negotiating terms that protect capital, then stress-test every unit against a minimum net, an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (automation stack, concentration risk, insurance, and local ordinances before scaling.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Never lead with Airbnb; write every script and tour talking point around a corporate housing company placing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (professionals in furnished units.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Set your maximum rent before the first call so a persuasive landlord cannot talk you into a spread that never pays back.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Log every rejection with its reason, because repeated objections show you exactly where your script needs to change.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Prove unit one profitable at your minimum net before you add unit two, and have your automation stack running the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (day the lease is signed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Bind your own insurance and read local ordinances repeatedly before committing capital to any additional unit or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (market.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 255.72 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Name: corporate_housing_opener) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Prompt: Write the opening line you will use when calling or touring with a landlord, framing your business as a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (corporate housing company. Include the filter question you will ask about short-term furnished leases and how you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (follow up.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: Opener: We are a corporate housing company placing professionals in furnished units. Do you allow leases) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (for short-term furnished housing? Aurelio Licata's lesson six is don't say Airbnb, say corporate housing company) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm ([Aurelio Licata - Q3hSpjquUTE @ 00:06:28], and Rafa Loza uses the filter question because it opens a conversation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm ([Rafa Loza - 894g1JF-IuM @ 00:13:25].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: landlord_fear_answers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn landlord outreach into signed leases by pitching as a corporate housing company, answering rent and condition) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (fears with proof, and negotiating terms that protect capital, then stress-test every unit against a minimum net, an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (automation stack, concentration risk, insurance, and local ordinances before scaling.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Never lead with Airbnb; write every script and tour talking point around a corporate housing company placing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (professionals in furnished units.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Set your maximum rent before the first call so a persuasive landlord cannot talk you into a spread that never pays back.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Log every rejection with its reason, because repeated objections show you exactly where your script needs to change.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Prove unit one profitable at your minimum net before you add unit two, and have your automation stack running the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (day the lease is signed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Bind your own insurance and read local ordinances repeatedly before committing capital to any additional unit or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (market.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 309.60 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Name: corporate_housing_opener) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Prompt: Write the opening line you will use when calling or touring with a landlord, framing your business as a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (corporate housing company. Include the filter question you will ask about short-term furnished leases and how you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (follow up.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: Opener: We are a corporate housing company placing professionals in furnished units. Do you allow leases) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (for short-term furnished housing? Aurelio Licata's lesson six is don't say Airbnb, say corporate housing company) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm ([Aurelio Licata - Q3hSpjquUTE @ 00:06:28], and Rafa Loza uses the filter question because it opens a conversation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm ([Rafa Loza - 894g1JF-IuM @ 00:13:25].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: landlord_fear_answers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: List the two landlord fears, on-time rent and property condition, and write your answer to each. Include the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (payment proof you will show, the damage responsibility language, and the cleaning frequency you will commit to in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (writing.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 10 of 84) Tj ET
 endstream
 endobj
@@ -425,53 +420,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5703 >>
+<< /Length 5676 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: List the two landlord fears, on-time rent and property condition, and write your answer to each. Include the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (payment proof you will show, the damage responsibility language, and the cleaning frequency you will commit to in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (writing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Rent: autopay set two days early, and when asked how they know you'll pay, show the autopay confirmation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (itself [Jorge Contreras | Airbnb Arbitrage - _M0OdXelhoU @ 00:03:55]. Jorge Contreras sets up the property on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (autopay two days early [Jorge Contreras | Airbnb Arbitrage - d8qhoiAWdLs @ 00:01:43]. Condition: written damage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (responsibility plus frequent professional cleaning.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: rent_cap_and_spread) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Set the maximum rent you will accept for this unit based on projected revenue. Show the rent-to-revenue) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (spread, the nightly rate relative to monthly rent, and the asking price at which you will walk away from the deal, even) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (after negotiation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Sean Rakidzich pays $2,000 and charges $3,000, with one guideline: don't pay too much in rent [Sean) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Rakidzich - lGwvDjwR4uU @ 00:05:05]. Linda Kim walked from a $4,000 ask against a $3,700 need [Linda Kim -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (5vV0oy-jJ7g @ 00:31:38]. Ceiling here: $1,900 rent against a $3,000 projection, before any concession.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: lease_terms_and_free_rent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Outline the lease terms you will request: length, LLC signer, start-date gap after signing, free-rent concession,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (and escape clause. Explain how each term protects your capital during setup and if the market or building changes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Note which term you will trade away first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Request a two-to-three-year lease in the LLC's name, signed June 1 and beginning June 15 [Jorge Contreras |) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Airbnb Arbitrage - _M0OdXelhoU @ 00:05:06]. Colin Wright gets free rent on all deals because Wright won't take) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (deals without it [Official Success Formula - NSyEBVGX02o @ 00:58:03], plus a one-to-two-month escape clause.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: startup_capital_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Total your startup capital for unit one: first month, deposit, furniture, photos, and setup. Identify how you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (fund it without a business loan and how many months of revenue you need to recover it at your projected net.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Rafa Loza puts per-unit setup at $5,000-$15,000 depending on market and started with $6K cash plus a $9K) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (credit card for furniture [Rafa Loza - 894g1JF-IuM @ 00:06:40]. LoCasa warns that if unit one isn't profitable, more) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (units won't solve it [LoCasa - OSi_ARPIpaM @ 00:00:42]. Plan: $11,000 total, recovered in six months.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: rejection_quota_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Set your daily outreach quota for landlord and apartment-complex calls, and log each rejection with the reason) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (given. Note which objections repeat so you can adjust your script before the next round of calls. Also list buildings) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (under construction you will target.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Quota: at least one call a day, logged by building and objection. Rafa Loza heard 30+ no's before the first yes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (and 20+ more before the second [Joshua Baldovino - 1JRlBob3GhE @ 00:20:58]. Target new construction too, since) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (those owners have vacancy to solve for years to come [Joshua Baldovino - 1JRlBob3GhE @ 00:47:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: minimum_net_threshold) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: State the minimum monthly net each property must produce to stay in your portfolio. Show the projected net) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (for this unit and decide whether to keep, renegotiate, or walk away, along with the date you will review it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Richie Matthews: if you're not spitting out at least $2,000 to $2,500 per month per property, walk away from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Rent: autopay set two days early, and when asked how they know you'll pay, show the autopay confirmation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (itself [Jorge Contreras | Airbnb Arbitrage - _M0OdXelhoU @ 00:03:55]. Jorge Contreras sets up the property on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (autopay two days early [Jorge Contreras | Airbnb Arbitrage - d8qhoiAWdLs @ 00:01:43]. Condition: written damage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (responsibility plus frequent professional cleaning.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: rent_cap_and_spread) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Set the maximum rent you will accept for this unit based on projected revenue. Show the rent-to-revenue) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (spread, the nightly rate relative to monthly rent, and the asking price at which you will walk away from the deal, even) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (after negotiation.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Sean Rakidzich pays $2,000 and charges $3,000, with one guideline: don't pay too much in rent [Sean) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Rakidzich - lGwvDjwR4uU @ 00:05:05]. Linda Kim walked from a $4,000 ask against a $3,700 need [Linda Kim -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (5vV0oy-jJ7g @ 00:31:38]. Ceiling here: $1,900 rent against a $3,000 projection, before any concession.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: lease_terms_and_free_rent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Outline the lease terms you will request: length, LLC signer, start-date gap after signing, free-rent concession,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (and escape clause. Explain how each term protects your capital during setup and if the market or building changes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Note which term you will trade away first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Request a two-to-three-year lease in the LLC's name, signed June 1 and beginning June 15 [Jorge Contreras |) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Airbnb Arbitrage - _M0OdXelhoU @ 00:05:06]. Colin Wright gets free rent on all deals because Wright won't take) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (deals without it [Official Success Formula - NSyEBVGX02o @ 00:58:03], plus a one-to-two-month escape clause.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: startup_capital_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Total your startup capital for unit one: first month, deposit, furniture, photos, and setup. Identify how you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (fund it without a business loan and how many months of revenue you need to recover it at your projected net.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Rafa Loza puts per-unit setup at $5,000-$15,000 depending on market and started with $6K cash plus a $9K) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (credit card for furniture [Rafa Loza - 894g1JF-IuM @ 00:06:40]. LoCasa warns that if unit one isn't profitable, more) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (units won't solve it [LoCasa - OSi_ARPIpaM @ 00:00:42]. Plan: $11,000 total, recovered in six months.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: rejection_quota_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Set your daily outreach quota for landlord and apartment-complex calls, and log each rejection with the reason) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (given. Note which objections repeat so you can adjust your script before the next round of calls. Also list buildings) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (under construction you will target.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Quota: at least one call a day, logged by building and objection. Rafa Loza heard 30+ no's before the first yes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (and 20+ more before the second [Joshua Baldovino - 1JRlBob3GhE @ 00:20:58]. Target new construction too, since) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (those owners have vacancy to solve for years to come [Joshua Baldovino - 1JRlBob3GhE @ 00:47:46].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: minimum_net_threshold) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: State the minimum monthly net each property must produce to stay in your portfolio. Show the projected net) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (for this unit and decide whether to keep, renegotiate, or walk away, along with the date you will review it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Richie Matthews: if you're not spitting out at least $2,000 to $2,500 per month per property, walk away from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (the deal or better yet, negotiate it [Richie Matthews - VtVf0h80q0w @ 00:06:44]. This unit projects $1,600 net, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (renegotiate rent down $500 or exit before the escape window closes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: automation_and_va_stack) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 11 of 84) Tj ET
 endstream
 endobj
@@ -479,43 +474,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4109 >>
+<< /Length 3973 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (the deal or better yet, negotiate it [Richie Matthews - VtVf0h80q0w @ 00:06:44]. This unit projects $1,600 net, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (renegotiate rent down $500 or exit before the escape window closes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: automation_and_va_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: List the software and virtual assistant setup you will have running the day the lease is signed: messaging,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (calendar sync, dynamic pricing, and written protocols. Note the monthly cost and which tasks you will delegate first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Stack: Hospitable at $40 plus dynamic pricing at $40, about $80 a month [Richie Matthews -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (O4cBKKUBS64 @ 00:13:29]. Delegate guest messaging and cleaner scheduling to a VA first. Matthews went from 18) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (to 35 units in six months after delegating [Richie Matthews - VtVf0h80q0w @ 00:04:01], because you can't scale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (chaos.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: unit_concentration_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Map where your current and planned units sit and flag any building or block where you are stacking more than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (one. Explain whether local demand can absorb the stacked units without cannibalizing your own bookings and rates.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Humza Zafar warns against stacking units in one building or across the street outside Dubai or New) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (York-type demand; Detroit cannibalization cost about $100K [Humza Zafar - 1D3J3ID1ZZM @ 00:53:42]. Current) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (plan: two units in one mid-size building, third unit moved to a separate neighborhood to protect rates.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: coverage_and_regulation_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Record the traditional insurance you will bind after signing, including liability and loss of income, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (summarize the local ordinances you have read. Note any city-staff answers you still need to verify before committing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (more capital.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Bind traditional coverage with liability and loss of income for a 3-4 month repair instead of relying on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Airbnb host guarantee [Short Term Sage - Airbnb, Vacation Rental Host - wt5AlXFsjDQ @ 00:19:07]. Read the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (ordinances repeatedly and take city-staff answers with a grain of salt [Joshua Baldovino - 1JRlBob3GhE @ 00:46:39].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (Do not sign a second arbitrage lease until unit one clears your minimum monthly net, the lease includes a start-date gap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (and escape clause under your LLC, your automation stack and VA protocols are live, no building is overstacked, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (your own liability and loss-of-income coverage is bound.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.17 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.95 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: List the software and virtual assistant setup you will have running the day the lease is signed: messaging,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (calendar sync, dynamic pricing, and written protocols. Note the monthly cost and which tasks you will delegate first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Stack: Hospitable at $40 plus dynamic pricing at $40, about $80 a month [Richie Matthews -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (O4cBKKUBS64 @ 00:13:29]. Delegate guest messaging and cleaner scheduling to a VA first. Matthews went from 18) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (to 35 units in six months after delegating [Richie Matthews - VtVf0h80q0w @ 00:04:01], because you can't scale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (chaos.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: unit_concentration_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Map where your current and planned units sit and flag any building or block where you are stacking more than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (one. Explain whether local demand can absorb the stacked units without cannibalizing your own bookings and rates.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Humza Zafar warns against stacking units in one building or across the street outside Dubai or New) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (York-type demand; Detroit cannibalization cost about $100K [Humza Zafar - 1D3J3ID1ZZM @ 00:53:42]. Current) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (plan: two units in one mid-size building, third unit moved to a separate neighborhood to protect rates.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: coverage_and_regulation_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Record the traditional insurance you will bind after signing, including liability and loss of income, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (summarize the local ordinances you have read. Note any city-staff answers you still need to verify before committing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (more capital.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Bind traditional coverage with liability and loss of income for a 3-4 month repair instead of relying on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Airbnb host guarantee [Short Term Sage - Airbnb, Vacation Rental Host - wt5AlXFsjDQ @ 00:19:07]. Read the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (ordinances repeatedly and take city-staff answers with a grain of salt [Joshua Baldovino - 1JRlBob3GhE @ 00:46:39].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 374.05 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 342.40 Tm (Do not sign a second arbitrage lease until unit one clears your minimum monthly net, the lease includes a start-date gap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (and escape clause under your LLC, your automation stack and VA protocols are live, no building is overstacked, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (your own liability and loss-of-income coverage is bound.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 289.72 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 258.07 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 235.85 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 64.20 504.00 140.00 re S Q
+0.6 w 62.00 184.20 m 550.00 184.20 l S
+0.6 w 62.00 164.20 m 550.00 164.20 l S
+0.6 w 62.00 144.20 m 550.00 144.20 l S
+0.6 w 62.00 124.20 m 550.00 124.20 l S
+0.6 w 62.00 104.20 m 550.00 104.20 l S
+0.6 w 62.00 84.20 m 550.00 84.20 l S
 BT /F2 8 Tf 274.80 30 Td (Page 12 of 84) Tj ET
 endstream
 endobj
@@ -523,6 +521,166 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 31 0 R >>
 endobj
 31 0 obj
+<< /Length 329 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 716.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 694.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 13 of 84) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
+endobj
+33 0 obj
+<< /Length 4003 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (04 / Midterm Rental Setup and the Airbnb Pivot Math) Tj ET
+q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
+BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn the midterm rental fundamentals and pivot economics into a launch file for one door: furnishing budget, rent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (multiple, conservative occupancy, payment and deposit controls, listing copy, insurance confirmation, and the tax) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (schedule decision, all built before a single lease is signed.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Work one property at a time; every figure on this sheet belongs to a single address and a single furnished unit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Use the conservative number whenever a range appears, then note the upside figure separately so it never drives the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (decision.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Complete the pivot stress test at both 95% and 65% occupancy before you buy furniture or cancel any long-term lease.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Make the insurer call and the tax review before listing, because both answers can change the rent you need to charge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Keep every citation next to the number it supports so you can defend each assumption to a partner, lender, or yourself.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: furnishing_budget) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Calculate the furnishing budget for your unit using the per-square-foot rule. Enter the square footage, the low) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (and high cost range, whether you will handle assembly yourself, and the month by which furniture must pay itself back) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (from rent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: 1,000 sq ft three-bedroom: $10,000 low, $15,000 high, because the rule of thumb runs 10 to 15 dollars per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (square foot including assembly labor [Bailey Kramer - De_DgYIghMo @ 00:03:12]. I will assemble myself to pull) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (toward the low end. Payback target: month 10, matching the $6,000-furnishing illustration paid back in a little over 10) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (months [John Racine - iNwc9csMvTA @ 00:09:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: rent_multiple_target) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Set the monthly base rent for the furnished unit by applying a multiple to the local long-term rent. Record the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (long-term comp, the multiple you chose, the resulting monthly rent, and the deposit you will collect as a fraction of a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: Long-term comp $2,000. Multiple 1.5x to 2x, the base-rent rule of thumb from a Furnished Finder marketing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (director who owns 13 MTRs [Furnished Finder - JG03P3JsuHc @ 00:25:43]. Target rent $3,000 to $4,000. Deposit set) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 14 of 84) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
+endobj
+35 0 obj
+<< /Length 5437 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (at one-third to one-half of a month, so $1,000 to $2,000. Floor check: single-family comps run 35% above long-term) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ([Midterm Rental Consulting - GC5LW4scQwo @ 00:00:55].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: occupancy_underwriting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Underwrite the unit at a conservative occupancy rather than the best-case figure you hope for. Write the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (occupancy percentage you will model, the number of vacant months you expect per year, and the cash reserve you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (hold before launch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Modeled occupancy 80 to 85%, with about two vacant months a year and a three-month cash reserve in place) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (before the first guest [Real Life Planning with Cynthia Meyer - icpm0fFsk6Y @ 00:07:54]. Upside reference only: one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (operator reports 92% occupancy with under one week vacant between rentals [Midterm Rental Consulting -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (GC5LW4scQwo @ 00:00:55]. Reserve amount: three months of rent plus utilities.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: payment_and_keys_policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Define the payment rule that controls when keys are released to an incoming tenant. List the automated) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (payment channel you will use, the payment apps you will refuse, and the exact step that must clear before anyone) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (receives access.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: No keys until first month's rent clears through the automated rent channel; Zelle, Venmo, and Cash App are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (refused outright [Jesse Vasquez - VtuboLMzJj0 @ 00:11:05]. The signed lease is the release trigger, because the lease) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (is your safety net [Jesse Vasquez - VtuboLMzJj0 @ 00:04:48]. Monthly check: send somebody every single month) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([Jesse Vasquez - VtuboLMzJj0 @ 00:16:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: deposit_handling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Describe where security deposits will be held and how deductions will be proven. Name the dedicated account,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (the documentation you will keep for each deduction, and whether you will rely on the platform damage waiver or skip) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (it entirely.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Deposit goes into a dedicated savings account opened for this property only, with every deduction) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (documented, and the Furnished Finder damage waiver is skipped [Midterm Rental Consulting - PLf1d4djjZw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (00:05:14]. Cleaners photograph the unit before each check-in and after each checkout so disputes never turn into) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (hearsay [Jacob and Elissa - ZoPbBZvfW94 @ 00:03:34].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: lease_deadline_screening) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Set the deadline an approved applicant has to sign the lease and fund the deposit. Explain how you will treat) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (applicants who miss it, and state whether your calendar stays open to other inquiries until both steps are finished.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Applicants get 72 hours to sign and fund the deposit; anyone who ghosts the process is treated as a future bad) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (tenant [Midterm Rental Consulting - r-8W10XEuGg @ 00:05:06]. The calendar stays open, following the rule do not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (block your calendar until you have a lease signed [Airbnb Hosting and Short Term Rental Tips - 264jEA_cXOw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (00:19:55]. Backup applicants stay queued.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: listing_copy_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Draft the opening lines of your Furnished Finder description and the photo shot list. Specify where your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (contact email appears, whether you write in bullets or prose, and which practical items and safety features each photo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (and bullet must show.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: First line: email address as a bullet, then bullets only, no flowery prose, since past wins came from direct) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 15 of 84) Tj ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
+endobj
+37 0 obj
+<< /Length 4507 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (one-to-one emails with nurses [Midterm Rental Consulting - kaZB8y5juss @ 00:00:51]. Shot list: coffee machine,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (dishes, Tupperware, blackout curtains, towels. Copy bullets: security, lighting, free parking [Landlord Diaries - The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Monthly Rentals Podcast - XTn3a_-I1Rg @ 00:04:37]. Photos stay true-to-property.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: pivot_stress_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Run the STR-to-MTR pivot math before switching any door. Enter the current long-term comp, projected) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (monthly furnished rent, added utilities and cleaning costs, and the resulting net at both a strong and a weak occupancy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (scenario.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Scenario from a $3,000-comp illustration: $4,800 of added costs leaves a net gain of only about $1,800,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (which is exactly why you have to run the numbers [John Racine - iNwc9csMvTA @ 00:08:21]. Stress test at 95% and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (at 65% occupancy, with added utilities and cleaning counted before calling it a raise [John Racine - iNwc9csMvTA @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (00:12:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: insurance_call_script) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Script the call to your insurer before the first monthly guest arrives. Record the exact phrase you will use to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (describe the operation, the coverage question you will ask, and what the renter's own policy does and does not protect.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Opening line: this is a furnished mid-term rental. Question: does the landlord package allow furnished) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (short-to-mid occupancy, or does it assume a 12-month lease [Short-Term Stays & Rentals - QIziS47827w @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (00:01:50]? Gap noted: a renter's policy usually covers only their belongings, not walls, appliances, or liability exposure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([Short-Term Stays & Rentals - QIziS47827w @ 00:01:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: tax_schedule_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Determine how rental income will be reported this year. Note how many days the unit will be rented, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (expected average stay length, and every guest service you provide, then mark whether the operation leans toward) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Schedule E or Schedule C.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Rented well over 14 days, so the income is reportable [Lodge Compliance - zQI1CpxOnQ0 @ 00:01:32].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Average stay is monthly, far above 7 days. Services: turnover cleaning and linens only, no daily maid service, meals,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (airport rides, or concierge, which keeps the unit off the 15.3% Schedule C self-employment path [Restart Tax Talk -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (SpF7mXFixD8 @ 00:00:59]. Lean: Schedule E.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Done when the unit has a written furnishing budget and payback month, rent set at a stated multiple of long-term rent,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (underwriting at 80 to 85% occupancy with a three-month reserve, the payment and deposit rules written, insurer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (confirmation in hand, and the pivot net positive at 65% occupancy.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 129.27 Tm (Write-in workspace) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 16 of 84) Tj ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
+endobj
+39 0 obj
 << /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
@@ -536,176 +694,6 @@ q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
 0.6 w 62.00 596.00 m 550.00 596.00 l S
 BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
 BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 13 of 84) Tj ET
-endstream
-endobj
-32 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
-endobj
-33 0 obj
-<< /Length 3728 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (04 / Midterm Rental Setup and the Airbnb Pivot Math) Tj ET
-q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
-BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn the midterm rental fundamentals and pivot economics into a launch file for one door: furnishing budget, rent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (multiple, conservative occupancy, payment and deposit controls, listing copy, insurance confirmation, and the tax) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (schedule decision, all built before a single lease is signed.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Work one property at a time; every figure on this sheet belongs to a single address and a single furnished unit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Use the conservative number whenever a range appears, then note the upside figure separately so it never drives the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (decision.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Complete the pivot stress test at both 95% and 65% occupancy before you buy furniture or cancel any long-term lease.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Make the insurer call and the tax review before listing, because both answers can change the rent you need to charge.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Keep every citation next to the number it supports so you can defend each assumption to a partner, lender, or yourself.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: furnishing_budget) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Calculate the furnishing budget for your unit using the per-square-foot rule. Enter the square footage, the low) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (and high cost range, whether you will handle assembly yourself, and the month by which furniture must pay itself back) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (from rent.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: 1,000 sq ft three-bedroom: $10,000 low, $15,000 high, because the rule of thumb runs 10 to 15 dollars per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (square foot including assembly labor [Bailey Kramer - De_DgYIghMo @ 00:03:12]. I will assemble myself to pull) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (toward the low end. Payback target: month 10, matching the $6,000-furnishing illustration paid back in a little over 10) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (months [John Racine - iNwc9csMvTA @ 00:09:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: rent_multiple_target) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Set the monthly base rent for the furnished unit by applying a multiple to the local long-term rent. Record the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (long-term comp, the multiple you chose, the resulting monthly rent, and the deposit you will collect as a fraction of a) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 14 of 84) Tj ET
-endstream
-endobj
-34 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
-endobj
-35 0 obj
-<< /Length 5413 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Long-term comp $2,000. Multiple 1.5x to 2x, the base-rent rule of thumb from a Furnished Finder marketing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (director who owns 13 MTRs [Furnished Finder - JG03P3JsuHc @ 00:25:43]. Target rent $3,000 to $4,000. Deposit set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (at one-third to one-half of a month, so $1,000 to $2,000. Floor check: single-family comps run 35% above long-term) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ([Midterm Rental Consulting - GC5LW4scQwo @ 00:00:55].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: occupancy_underwriting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Underwrite the unit at a conservative occupancy rather than the best-case figure you hope for. Write the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (occupancy percentage you will model, the number of vacant months you expect per year, and the cash reserve you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (hold before launch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Modeled occupancy 80 to 85%, with about two vacant months a year and a three-month cash reserve in place) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (before the first guest [Real Life Planning with Cynthia Meyer - icpm0fFsk6Y @ 00:07:54]. Upside reference only: one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (operator reports 92% occupancy with under one week vacant between rentals [Midterm Rental Consulting -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (GC5LW4scQwo @ 00:00:55]. Reserve amount: three months of rent plus utilities.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: payment_and_keys_policy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Define the payment rule that controls when keys are released to an incoming tenant. List the automated) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (payment channel you will use, the payment apps you will refuse, and the exact step that must clear before anyone) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (receives access.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: No keys until first month's rent clears through the automated rent channel; Zelle, Venmo, and Cash App are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (refused outright [Jesse Vasquez - VtuboLMzJj0 @ 00:11:05]. The signed lease is the release trigger, because the lease) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (is your safety net [Jesse Vasquez - VtuboLMzJj0 @ 00:04:48]. Monthly check: send somebody every single month) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([Jesse Vasquez - VtuboLMzJj0 @ 00:16:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: deposit_handling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Describe where security deposits will be held and how deductions will be proven. Name the dedicated account,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (the documentation you will keep for each deduction, and whether you will rely on the platform damage waiver or skip) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (it entirely.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Deposit goes into a dedicated savings account opened for this property only, with every deduction) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (documented, and the Furnished Finder damage waiver is skipped [Midterm Rental Consulting - PLf1d4djjZw @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (00:05:14]. Cleaners photograph the unit before each check-in and after each checkout so disputes never turn into) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (hearsay [Jacob and Elissa - ZoPbBZvfW94 @ 00:03:34].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: lease_deadline_screening) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Set the deadline an approved applicant has to sign the lease and fund the deposit. Explain how you will treat) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (applicants who miss it, and state whether your calendar stays open to other inquiries until both steps are finished.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Applicants get 72 hours to sign and fund the deposit; anyone who ghosts the process is treated as a future bad) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (tenant [Midterm Rental Consulting - r-8W10XEuGg @ 00:05:06]. The calendar stays open, following the rule do not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (block your calendar until you have a lease signed [Airbnb Hosting and Short Term Rental Tips - 264jEA_cXOw @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (00:19:55]. Backup applicants stay queued.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: listing_copy_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Draft the opening lines of your Furnished Finder description and the photo shot list. Specify where your) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 15 of 84) Tj ET
-endstream
-endobj
-36 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
-endobj
-37 0 obj
-<< /Length 4900 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (contact email appears, whether you write in bullets or prose, and which practical items and safety features each photo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (and bullet must show.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: First line: email address as a bullet, then bullets only, no flowery prose, since past wins came from direct) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (one-to-one emails with nurses [Midterm Rental Consulting - kaZB8y5juss @ 00:00:51]. Shot list: coffee machine,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (dishes, Tupperware, blackout curtains, towels. Copy bullets: security, lighting, free parking [Landlord Diaries - The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Monthly Rentals Podcast - XTn3a_-I1Rg @ 00:04:37]. Photos stay true-to-property.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: pivot_stress_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Run the STR-to-MTR pivot math before switching any door. Enter the current long-term comp, projected) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (monthly furnished rent, added utilities and cleaning costs, and the resulting net at both a strong and a weak occupancy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (scenario.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Scenario from a $3,000-comp illustration: $4,800 of added costs leaves a net gain of only about $1,800,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (which is exactly why you have to run the numbers [John Racine - iNwc9csMvTA @ 00:08:21]. Stress test at 95% and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (at 65% occupancy, with added utilities and cleaning counted before calling it a raise [John Racine - iNwc9csMvTA @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (00:12:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: insurance_call_script) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Script the call to your insurer before the first monthly guest arrives. Record the exact phrase you will use to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (describe the operation, the coverage question you will ask, and what the renter's own policy does and does not protect.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Opening line: this is a furnished mid-term rental. Question: does the landlord package allow furnished) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (short-to-mid occupancy, or does it assume a 12-month lease [Short-Term Stays & Rentals - QIziS47827w @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:01:50]? Gap noted: a renter's policy usually covers only their belongings, not walls, appliances, or liability exposure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([Short-Term Stays & Rentals - QIziS47827w @ 00:01:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: tax_schedule_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Determine how rental income will be reported this year. Note how many days the unit will be rented, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (expected average stay length, and every guest service you provide, then mark whether the operation leans toward) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Schedule E or Schedule C.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Rented well over 14 days, so the income is reportable [Lodge Compliance - zQI1CpxOnQ0 @ 00:01:32].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Average stay is monthly, far above 7 days. Services: turnover cleaning and linens only, no daily maid service, meals,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (airport rides, or concierge, which keeps the unit off the 15.3% Schedule C self-employment path [Restart Tax Talk -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (SpF7mXFixD8 @ 00:00:59]. Lean: Schedule E.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Done when the unit has a written furnishing budget and payback month, rent set at a stated multiple of long-term rent,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (underwriting at 80 to 85% occupancy with a three-month reserve, the payment and deposit rules written, insurer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (confirmation in hand, and the pivot net positive at 65% occupancy.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.60 Tm ([ ] Record next action) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 16 of 84) Tj ET
-endstream
-endobj
-38 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
-endobj
-39 0 obj
-<< /Length 672 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 17 of 84) Tj ET
 endstream
 endobj
@@ -713,7 +701,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3838 >>
+<< /Length 4152 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -722,35 +710,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Build the demand, screening, and paperwork system for 13-week travelers: confirm hospital demand, equip and list the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (unit for nurses, screen every adult, block payment fraud, write extension and sublease clauses, and collect the insurance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (certificates that keep a master lease and subtenants protected.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Start with the hospital HR call; if demand is weak, stop here before spending money on furniture or a lease.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Write every clause in plain language a tenant can read in one pass, and keep each permission in writing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Send the sublease addendum during the opening negotiation so the owner sees every term before the signing table.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Treat the payment protocol as non-negotiable; share it with every tenant before the first dollar moves.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Archive signed addenda and certificates in a property folder so permission survives any change in management.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 301.40 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Name: hospital_demand_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Prompt: Verify traveler demand before you buy or lease near a hospital. Record the hospital name, the drive time from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (the unit, who you reached in human resources, and what they said about traveler housing demand and typical contract) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (length.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Example: Target radius: within about 20 minutes of the hospital, filled by 13-week contracts that often extend. Called) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (hospital HR about traveler housing demand before buying; their answer beats any market report [The CoLiving Insider) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (- VbsbBFnJvik @ 00:06:17]. Benchmark: ensuite rehabs one mile from Johns Hopkins hold 95-97% occupancy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm ([Landlord Diaries - The Monthly Rentals Podcast - utDX2blYFMk @ 00:21:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: nurse_amenity_checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: List every amenity a travel nurse will check before booking your unit. Mark each item as installed, ordered, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (missing, and note which of them you will feature in photos and which you will call out in the listing text.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Example: Installed: blackout curtains, fast Wi-Fi, in-unit laundry, quality bed. Ordered: desk and full kitchen kit. Pets:) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build the demand, screening, and paperwork system for 13-week travelers: confirm hospital demand, equip and list the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (unit for nurses, screen every adult, block payment fraud, write extension and sublease clauses, and collect the insurance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (certificates that keep a master lease and subtenants protected.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start with the hospital HR call; if demand is weak, stop here before spending money on furniture or a lease.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Write every clause in plain language a tenant can read in one pass, and keep each permission in writing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Send the sublease addendum during the opening negotiation so the owner sees every term before the signing table.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Treat the payment protocol as non-negotiable; share it with every tenant before the first dollar moves.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Archive signed addenda and certificates in a property folder so permission survives any change in management.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: hospital_demand_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Verify traveler demand before you buy or lease near a hospital. Record the hospital name, the drive time from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (the unit, who you reached in human resources, and what they said about traveler housing demand and typical contract) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (length.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: Target radius: within about 20 minutes of the hospital, filled by 13-week contracts that often extend. Called) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (hospital HR about traveler housing demand before buying; their answer beats any market report [The CoLiving Insider) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (- VbsbBFnJvik @ 00:06:17]. Benchmark: ensuite rehabs one mile from Johns Hopkins hold 95-97% occupancy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm ([Landlord Diaries - The Monthly Rentals Podcast - utDX2blYFMk @ 00:21:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: nurse_amenity_checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: List every amenity a travel nurse will check before booking your unit. Mark each item as installed, ordered, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (missing, and note which of them you will feature in photos and which you will call out in the listing text.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: Installed: blackout curtains, fast Wi-Fi, in-unit laundry, quality bed. Ordered: desk and full kitchen kit. Pets:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (dogs allowed, since flipping to pet friendly raised revenue 30% [Clint Coons Esq. | Real Estate Asset Protection -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (2WVMiZV3TYI @ 00:16:39]. Listing text calls out security, lighting and free parking [Landlord Diaries - The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Monthly Rentals Podcast - XTn3a_-I1Rg @ 00:04:37].) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 84) Tj ET
 endstream
 endobj
@@ -758,53 +747,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5437 >>
+<< /Length 5385 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (dogs allowed, since flipping to pet friendly raised revenue 30% [Clint Coons Esq. | Real Estate Asset Protection -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (2WVMiZV3TYI @ 00:16:39]. Listing text calls out security, lighting and free parking [Landlord Diaries - The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Monthly Rentals Podcast - XTn3a_-I1Rg @ 00:04:37].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: inquiry_response_standard) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Commit to a response standard for every inquiry from nurses and contract workers. Write the maximum reply) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (window, who covers inquiries when you are unavailable, and the pre-recorded materials you will send instead of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (scheduling an in-person showing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Reply window: same day, every inquiry, because a nurse who does not hear back the same day books) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (somewhere else [The CoLiving Insider - VbsbBFnJvik @ 00:05:24]. Target is minutes, not hours, with true-to-property) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (photos and a pre-recorded walkthrough replacing in-person showings [Landlord Diaries - The Monthly Rentals Podcast) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (- n77MirHjIVo @ 00:26:26]. Backup responder: my named backup contact.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: tenant_screening_standard) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Set the screening standard every occupant must pass before a lease is offered. Specify which adults are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (screened, the checks you run on each, and whether you still verify credit when a staffing agency or employer already) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (vetted the tenant.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Every adult 18 and over is screened, and credit is still checked even when the employer has already vetted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (the nurse [Landlord Diaries - The Monthly Rentals Podcast - XTn3a_-I1Rg @ 00:24:14]. For corporate placements, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (employer is verified and every occupant is background-checked for evictions and fraud, with the employer paying by) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (credit card [LaShaun Shanae - nZd4KYLOZDw @ 00:14:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: payment_fraud_guard) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Write the payment-safety protocol you will share with every tenant before money changes hands. Include) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (when the first payment is accepted, how you test the receiving account, and the exact sentence that warns tenants about) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (fake payment requests.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: No money is taken before the lease is signed. A $1 test payment runs into a separate bank account first, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (tenants are told that I will never request money outside the agreed process [Caytlyn Cole Tolliver - ObdxpkrC-yE @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:10:02]. Warning sentence: I will never request money [Caytlyn Cole Tolliver - ObdxpkrC-yE @ 00:12:35]. Never) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Zelle, Venmo, or Cash App.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: extension_notice_clause) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Draft the lease clause that governs contract extensions for 13-week tenants. State the minimum notice you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (require, what happens to the calendar if notice is late, and how you handle the next applicant waiting in your queue) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (meanwhile.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Clause: tenant must give at least one month's notice of any contract extension, so the calendar can be held or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (released for the next tenant in the queue [Caytlyn Cole Tolliver - KIPX-8cQrqc @ 00:07:27]. Queue rule: never turn) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (anyone away until a lease is signed and a deposit is made [Caytlyn Cole Tolliver - KIPX-8cQrqc @ 00:01:27]. Late) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (notice releases the dates.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: room_vs_whole_unit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Compare renting the unit whole against renting it by the room. Enter the whole-unit monthly rent, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (per-room rent multiplied by room count, the occupancy you will underwrite for each model, and the turnover cost per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: inquiry_response_standard) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Commit to a response standard for every inquiry from nurses and contract workers. Write the maximum reply) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (window, who covers inquiries when you are unavailable, and the pre-recorded materials you will send instead of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (scheduling an in-person showing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Reply window: same day, every inquiry, because a nurse who does not hear back the same day books) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (somewhere else [The CoLiving Insider - VbsbBFnJvik @ 00:05:24]. Target is minutes, not hours, with true-to-property) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (photos and a pre-recorded walkthrough replacing in-person showings [Landlord Diaries - The Monthly Rentals Podcast) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (- n77MirHjIVo @ 00:26:26]. Backup responder: my named backup contact.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: tenant_screening_standard) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Set the screening standard every occupant must pass before a lease is offered. Specify which adults are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (screened, the checks you run on each, and whether you still verify credit when a staffing agency or employer already) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (vetted the tenant.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Every adult 18 and over is screened, and credit is still checked even when the employer has already vetted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (the nurse [Landlord Diaries - The Monthly Rentals Podcast - XTn3a_-I1Rg @ 00:24:14]. For corporate placements, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (employer is verified and every occupant is background-checked for evictions and fraud, with the employer paying by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (credit card [LaShaun Shanae - nZd4KYLOZDw @ 00:14:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: payment_fraud_guard) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Write the payment-safety protocol you will share with every tenant before money changes hands. Include) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (when the first payment is accepted, how you test the receiving account, and the exact sentence that warns tenants about) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (fake payment requests.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: No money is taken before the lease is signed. A $1 test payment runs into a separate bank account first, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (tenants are told that I will never request money outside the agreed process [Caytlyn Cole Tolliver - ObdxpkrC-yE @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:10:02]. Warning sentence: I will never request money [Caytlyn Cole Tolliver - ObdxpkrC-yE @ 00:12:35]. Never) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Zelle, Venmo, or Cash App.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: extension_notice_clause) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Draft the lease clause that governs contract extensions for 13-week tenants. State the minimum notice you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (require, what happens to the calendar if notice is late, and how you handle the next applicant waiting in your queue) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (meanwhile.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Clause: tenant must give at least one month's notice of any contract extension, so the calendar can be held or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (released for the next tenant in the queue [Caytlyn Cole Tolliver - KIPX-8cQrqc @ 00:07:27]. Queue rule: never turn) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (anyone away until a lease is signed and a deposit is made [Caytlyn Cole Tolliver - KIPX-8cQrqc @ 00:01:27]. Late) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (notice releases the dates.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: room_vs_whole_unit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Compare renting the unit whole against renting it by the room. Enter the whole-unit monthly rent, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (per-room rent multiplied by room count, the occupancy you will underwrite for each model, and the turnover cost per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (room.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Whole unit: $2,000-$2,200. By the room: 2 x $1,250 = $2,500, and about 20% of Furnished Finder listings) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (rent by the room [Landlord Diaries - The Monthly Rentals Podcast - XTn3a_-I1Rg @ 00:12:06]. Room model) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 84) Tj ET
 endstream
 endobj
@@ -812,49 +801,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4873 >>
+<< /Length 4517 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (room.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Whole unit: $2,000-$2,200. By the room: 2 x $1,250 = $2,500, and about 20% of Furnished Finder listings) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (rent by the room [Landlord Diaries - The Monthly Rentals Podcast - XTn3a_-I1Rg @ 00:12:06]. Room model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (underwritten at 75% occupancy, not 100%, with $100-$150 per room turnover and more than one guest source [The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (CoLiving Insider - VbsbBFnJvik @ 00:05:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: recruiter_feeder_channel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Map a direct feeder channel that sends tenants to you without competing in the listing scrum. Name the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (staffing agencies, recruiters, or hospital contacts you will approach, the platform you will use to find them, and your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (partnership pitch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Channel: staffing recruiters found on LinkedIn, plus direct calls to the agency pitching a housing partnership) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ([Bailey Kramer - phifsNzsrJk @ 00:11:28]. Backup listing: Furnished Finder at $99 per listing for a 12-month) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (membership with no booking fee, since one month-long booking pays for the year [The House Hacking Podcast -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (63S3a8R7kZs @ 00:05:32]. Pitch opens with a question, not a hard sell.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: sublease_addendum_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: List every term your one-page sublease addendum must contain before the first listing goes live. Cover) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (stay-length language, named platforms, guest types, a ban or pandemic opt-out, which document prevails, and when the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (addendum reaches the owner.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Terms: under-30-day hosting permitted, platforms named, addendum prevails over the lease, and a 60-day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (no-penalty opt-out after a government-mandated short-term rental ban or pandemic restrictions [LoCasa -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (VFt0XueZxpE @ 00:07:05]. Guest types broadened to all travelers so the landlord cannot turn the tables later [LoCasa) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (- VFt0XueZxpE @ 00:01:56]. Addendum sent during the opening negotiation, not at signing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: liability_certificate_requirements) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Record the insurance proof required on both sides of the lease. Enter the liability limit on your certificate,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (whether the landlord is named as additional insured, the minimum liability each subtenant must carry, and the renters) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (insurance requirement.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Certificate: $1,000,000 per occurrence with the additional insured box checked for the landlord [Commercial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Real Estate Pro Network - ZVbVs2WDmLw @ 00:03:16]. Subtenant liability minimum: $100,000. Renters insurance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (required on every new lease and renewal, citing the national average of about $132 a year for a $100,000 limit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm ([BiggerPockets - 8MMoqEHoIn0 @ 00:03:49]. Coverage verified on paper, never assumed.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Done when hospital demand is confirmed by phone, the amenity list is fully installed, screening covers every adult with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (credit checked, the payment protocol and extension clause are written into the lease, the signed addendum is archived,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (and liability certificates are on file.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.60 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (underwritten at 75% occupancy, not 100%, with $100-$150 per room turnover and more than one guest source [The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (CoLiving Insider - VbsbBFnJvik @ 00:05:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: recruiter_feeder_channel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Map a direct feeder channel that sends tenants to you without competing in the listing scrum. Name the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (staffing agencies, recruiters, or hospital contacts you will approach, the platform you will use to find them, and your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (partnership pitch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Channel: staffing recruiters found on LinkedIn, plus direct calls to the agency pitching a housing partnership) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ([Bailey Kramer - phifsNzsrJk @ 00:11:28]. Backup listing: Furnished Finder at $99 per listing for a 12-month) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (membership with no booking fee, since one month-long booking pays for the year [The House Hacking Podcast -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (63S3a8R7kZs @ 00:05:32]. Pitch opens with a question, not a hard sell.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: sublease_addendum_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: List every term your one-page sublease addendum must contain before the first listing goes live. Cover) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (stay-length language, named platforms, guest types, a ban or pandemic opt-out, which document prevails, and when the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (addendum reaches the owner.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Terms: under-30-day hosting permitted, platforms named, addendum prevails over the lease, and a 60-day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (no-penalty opt-out after a government-mandated short-term rental ban or pandemic restrictions [LoCasa -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (VFt0XueZxpE @ 00:07:05]. Guest types broadened to all travelers so the landlord cannot turn the tables later [LoCasa) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (- VFt0XueZxpE @ 00:01:56]. Addendum sent during the opening negotiation, not at signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: liability_certificate_requirements) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Record the insurance proof required on both sides of the lease. Enter the liability limit on your certificate,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (whether the landlord is named as additional insured, the minimum liability each subtenant must carry, and the renters) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (insurance requirement.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Certificate: $1,000,000 per occurrence with the additional insured box checked for the landlord [Commercial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Real Estate Pro Network - ZVbVs2WDmLw @ 00:03:16]. Subtenant liability minimum: $100,000. Renters insurance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (required on every new lease and renewal, citing the national average of about $132 a year for a $100,000 limit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ([BiggerPockets - 8MMoqEHoIn0 @ 00:03:49]. Coverage verified on paper, never assumed.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Done when hospital demand is confirmed by phone, the amenity list is fully installed, screening covers every adult with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (credit checked, the payment protocol and extension clause are written into the lease, the signed addendum is archived,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (and liability certificates are on file.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 129.27 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 84) Tj ET
 endstream
 endobj
@@ -862,20 +848,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 21 of 84) Tj ET
 endstream
 endobj
@@ -883,7 +868,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3797 >>
+<< /Length 4111 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -892,35 +877,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Price every way out of a lease before signing it and insure the operation so a claim actually pays: termination fees, state) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (rules, protected exits, signed termination agreements, move-out proof, California just cause checks, the policy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (conversion call, liability limits, honest use disclosure, and safety items.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Read the early termination clause and notice clock before signing; the exit price is set on day one, not at move-out.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Look up your state's rules yourself and confirm them with a local landlord tenant attorney before relying on them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Never stop paying rent or hand back keys without a signed termination agreement and a written key receipt.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Make the 15-minute insurance conversion call before any tenant, guest, or room renter moves in.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Disclose the real occupancy model in writing and update the carrier before renewal whenever rooms or guest types) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (change.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: termination_fee_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Price the early exit before you sign any lease, as tenant or as landlord. Record the termination fee or buyout) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (written into the agreement, how many months of rent it equals, and how it compares with paying rent on an empty unit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Example: Master lease buyout: two months rent, matching the typical landlord-side buyout of around two months) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm ([DoorLoop - DMY8aqSWFmQ @ 00:03:58]. The common range runs 1 to 3 months rent and can be cheaper than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (paying rent on an unoccupied unit until the lease is up [Tenant Law Group, PC - mXtFESh8Jwc @ 00:01:19]. On) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm ($2,000 rent, exit cost is $4,000.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: state_rule_lookup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: Look up the rules in the state where the unit sits before relying on any exit plan. Note whether the landlord has) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (a duty to re-rent, any statutory cap on default charges, and the local attorney you contacted for direction.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Example: Searched landlord's duty to re-rent plus the state, then called a local landlord tenant attorney, since many give) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Price every way out of a lease before signing it and insure the operation so a claim actually pays: termination fees, state) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (rules, protected exits, signed termination agreements, move-out proof, California just cause checks, the policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (conversion call, liability limits, honest use disclosure, and safety items.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Read the early termination clause and notice clock before signing; the exit price is set on day one, not at move-out.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Look up your state's rules yourself and confirm them with a local landlord tenant attorney before relying on them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Never stop paying rent or hand back keys without a signed termination agreement and a written key receipt.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Make the 15-minute insurance conversion call before any tenant, guest, or room renter moves in.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Disclose the real occupancy model in writing and update the carrier before renewal whenever rooms or guest types) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (change.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: termination_fee_terms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Price the early exit before you sign any lease, as tenant or as landlord. Record the termination fee or buyout) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (written into the agreement, how many months of rent it equals, and how it compares with paying rent on an empty unit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: Master lease buyout: two months rent, matching the typical landlord-side buyout of around two months) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm ([DoorLoop - DMY8aqSWFmQ @ 00:03:58]. The common range runs 1 to 3 months rent and can be cheaper than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (paying rent on an unoccupied unit until the lease is up [Tenant Law Group, PC - mXtFESh8Jwc @ 00:01:19]. On) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm ($2,000 rent, exit cost is $4,000.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: state_rule_lookup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Look up the rules in the state where the unit sits before relying on any exit plan. Note whether the landlord has) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (a duty to re-rent, any statutory cap on default charges, and the local attorney you contacted for direction.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: Searched landlord's duty to re-rent plus the state, then called a local landlord tenant attorney, since many give) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (direction for free [Adulting Shouldn't Suck - 07RfH5S46pg @ 00:05:28]. Florida note: default damages capped at up to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (two months of rent under Florida Statutes 83.595 when the lease lacks its own default section [The Listing Real Estate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Management - WU7IqO6I6fk @ 00:02:04].) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 84) Tj ET
 endstream
 endobj
@@ -928,53 +914,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5474 >>
+<< /Length 5437 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (direction for free [Adulting Shouldn't Suck - 07RfH5S46pg @ 00:05:28]. Florida note: default damages capped at up to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (two months of rent under Florida Statutes 83.595 when the lease lacks its own default section [The Listing Real Estate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Management - WU7IqO6I6fk @ 00:02:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: protected_exit_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Identify every exit that can release a tenant without penalty regardless of what the lease says. Note military) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (orders, domestic violence documentation, habitability or quiet-enjoyment failures, and illegal units, plus the notice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (clock that applies to each one.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Military: permanent change of station or deployment orders of 90 days or more end the lease 30 days after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (the next rent date, with written notice plus orders and no early termination fee [60SecondLaw - X_XeyY10oQE @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (00:03:50]. Also flagged: habitability, quiet-enjoyment, domestic violence, illegal units. Ontario rule: expiry is not a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (termination ground [Ontario Renter Rights - N08BrJ9_Luw @ 00:01:18].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: termination_agreement_checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Draft the termination agreement that must exist before anyone moves out or stops paying rent. List the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (signatures required, the dollar amount owed, the move-out date, and the release language confirming that no further) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (rent is due afterward.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: No move-out and no rent stoppage until both sides sign an agreement stating the amount, the move-out date,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (and that no further rent is owed [60SecondLaw - X_XeyY10oQE @ 00:05:52]. If no buyout exists, a written reminder) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (of the landlord's duty to re-rent goes out citing the state statute, and every vacant week with no listing is logged) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ([60SecondLaw - X_XeyY10oQE @ 00:06:09].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: move_out_documentation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Plan the move-out documentation that protects the deposit on your way out of a master lease. Describe the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (cleaning and repairs completed, the photos and videos captured, how keys are returned, and what proof you keep) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (afterward.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Unit cleaned, repaired, and documented with my own photos and videos before vacating to block deposit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (deductions [Better Call Kal - 2ZipHRbP_7U @ 00:06:13]. Keys returned against a written receipt, with nothing I want) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (and no occupants left in the apartment [The Legal Aid Society - sIjDgu8Ns9w @ 00:01:10]. Files saved in the property) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (folder alongside the original move-in condition photos.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: just_cause_exemption_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Before starting any eviction or non-renewal in California, document the AB 1482 exemption determination.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Record whether the property is exempt, the basis for that conclusion, and the just cause ground you will rely on if it is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (not exempt.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Exemption determination is run before any eviction, because a non-exempt property without just cause will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (likely lose the case [David Piotrowski - dOXVjIvVseI @ 00:07:40]. Tenant waivers are not relied on, since just cause) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (requirements cannot be waived even if the tenant agrees [David Piotrowski - dOXVjIvVseI @ 00:07:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Determination memo is filed with the lease.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: policy_conversion_call) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Script the conversion call that rewrites the property's coverage before a tenant or guest moves in. Record the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (agent's name, the exact policy form you request, the endorsements you add, and the named insured shown on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: protected_exit_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Identify every exit that can release a tenant without penalty regardless of what the lease says. Note military) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (orders, domestic violence documentation, habitability or quiet-enjoyment failures, and illegal units, plus the notice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (clock that applies to each one.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Military: permanent change of station or deployment orders of 90 days or more end the lease 30 days after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (the next rent date, with written notice plus orders and no early termination fee [60SecondLaw - X_XeyY10oQE @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (00:03:50]. Also flagged: habitability, quiet-enjoyment, domestic violence, illegal units. Ontario rule: expiry is not a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (termination ground [Ontario Renter Rights - N08BrJ9_Luw @ 00:01:18].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: termination_agreement_checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Draft the termination agreement that must exist before anyone moves out or stops paying rent. List the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (signatures required, the dollar amount owed, the move-out date, and the release language confirming that no further) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (rent is due afterward.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: No move-out and no rent stoppage until both sides sign an agreement stating the amount, the move-out date,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (and that no further rent is owed [60SecondLaw - X_XeyY10oQE @ 00:05:52]. If no buyout exists, a written reminder) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (of the landlord's duty to re-rent goes out citing the state statute, and every vacant week with no listing is logged) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ([60SecondLaw - X_XeyY10oQE @ 00:06:09].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: move_out_documentation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Plan the move-out documentation that protects the deposit on your way out of a master lease. Describe the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (cleaning and repairs completed, the photos and videos captured, how keys are returned, and what proof you keep) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (afterward.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Unit cleaned, repaired, and documented with my own photos and videos before vacating to block deposit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (deductions [Better Call Kal - 2ZipHRbP_7U @ 00:06:13]. Keys returned against a written receipt, with nothing I want) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (and no occupants left in the apartment [The Legal Aid Society - sIjDgu8Ns9w @ 00:01:10]. Files saved in the property) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (folder alongside the original move-in condition photos.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: just_cause_exemption_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Before starting any eviction or non-renewal in California, document the AB 1482 exemption determination.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Record whether the property is exempt, the basis for that conclusion, and the just cause ground you will rely on if it is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (not exempt.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Exemption determination is run before any eviction, because a non-exempt property without just cause will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (likely lose the case [David Piotrowski - dOXVjIvVseI @ 00:07:40]. Tenant waivers are not relied on, since just cause) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (requirements cannot be waived even if the tenant agrees [David Piotrowski - dOXVjIvVseI @ 00:07:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Determination memo is filed with the lease.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: policy_conversion_call) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Script the conversion call that rewrites the property's coverage before a tenant or guest moves in. Record the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (agent's name, the exact policy form you request, the endorsements you add, and the named insured shown on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (declarations.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Fifteen-minute call before move-in telling the agent this address is becoming a rental [Real Property) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Management Palisade - aUKpl6xobwU @ 00:02:05]. Form: dwelling fire pushed to DP3 with replacement cost, loss of) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 84) Tj ET
 endstream
 endobj
@@ -982,49 +968,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4774 >>
+<< /Length 4403 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (declarations.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Fifteen-minute call before move-in telling the agent this address is becoming a rental [Real Property) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Management Palisade - aUKpl6xobwU @ 00:02:05]. Form: dwelling fire pushed to DP3 with replacement cost, loss of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (rent, vandalism, and water coverage. Named insured matches the deed, including the LLC [Bryan Gutowsky | Michigan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Insurance - UUWJRIHQaqk @ 00:03:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: liability_limits_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Set the liability stack that sits behind every rental door. Enter the per-property liability limit, whether an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (umbrella policy sits on top, how premiums compare with the old homeowner policy, and whether multiple homes can) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (share one bundled policy.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Liability: at least $500,000 per door [Blue Fox Properties - 7sscnFcWkp4 @ 00:03:58], stacked toward $1) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (million with an umbrella on top. Premium expectation: about 25 percent more than homeowner coverage for the same) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (property [Steadily - 8qVhmrP1DZM @ 00:01:22]. Scaling plan: up to 30 homes on one bill with one renewal date) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ([AmericanModernIns - fR49bewBEuo @ 00:00:44].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: use_disclosure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Write the exact use disclosure you will give your carrier in writing. Describe the occupancy model, the number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (of rooms and agreements, the guest types, and the date you will report any change in rooms or guest mix before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (renewal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Disclosure: rent-by-the-room to unrelated adults on separate agreements, with every change in rooms or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (guest type reported before renewal [The CoLiving Insider - RyLyOzBiWEs @ 00:10:10]. Reason: a six-unit, roughly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (3,000 sq ft room house described as a 1,600 sq ft one-family home; after an about $371,000 loss, the policy was) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (rescinded back to inception [The CoLiving Insider - RyLyOzBiWEs @ 00:02:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: safety_and_damage_waiver) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: List the safety items that must be in place before any claim could ever be filed, and decide how guest damage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (is covered. Note smoke alarms, deadbolts, and window screens, plus the damage waiver amount and the coverage it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (buys.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Working smoke alarms installed, dual cylinder deadbolts removed, and screens on all operable windows) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (before any claim can be filed [Blue Fox Properties - 7sscnFcWkp4 @ 00:04:30]. Damage approach: a non-refundable) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm ($50 or $100 damage waiver backing about $500 of self-insured guest damage [Jacob and Elissa - ZoPbBZvfW94 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (00:08:16]. Breakage responsibility spelled out in the lease up front.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Done when each lease has a priced exit in months of rent, state rules are confirmed, a termination agreement template is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (ready, the policy is rewritten as a dwelling fire DP3 with at least $500,000 liability, the use disclosure is sent in writing,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (and safety items are installed.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.60 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (rent, vandalism, and water coverage. Named insured matches the deed, including the LLC [Bryan Gutowsky | Michigan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Insurance - UUWJRIHQaqk @ 00:03:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: liability_limits_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Set the liability stack that sits behind every rental door. Enter the per-property liability limit, whether an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (umbrella policy sits on top, how premiums compare with the old homeowner policy, and whether multiple homes can) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (share one bundled policy.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Liability: at least $500,000 per door [Blue Fox Properties - 7sscnFcWkp4 @ 00:03:58], stacked toward $1) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (million with an umbrella on top. Premium expectation: about 25 percent more than homeowner coverage for the same) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (property [Steadily - 8qVhmrP1DZM @ 00:01:22]. Scaling plan: up to 30 homes on one bill with one renewal date) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ([AmericanModernIns - fR49bewBEuo @ 00:00:44].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: use_disclosure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Write the exact use disclosure you will give your carrier in writing. Describe the occupancy model, the number) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (of rooms and agreements, the guest types, and the date you will report any change in rooms or guest mix before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (renewal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Disclosure: rent-by-the-room to unrelated adults on separate agreements, with every change in rooms or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (guest type reported before renewal [The CoLiving Insider - RyLyOzBiWEs @ 00:10:10]. Reason: a six-unit, roughly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (3,000 sq ft room house described as a 1,600 sq ft one-family home; after an about $371,000 loss, the policy was) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (rescinded back to inception [The CoLiving Insider - RyLyOzBiWEs @ 00:02:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: safety_and_damage_waiver) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: List the safety items that must be in place before any claim could ever be filed, and decide how guest damage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (is covered. Note smoke alarms, deadbolts, and window screens, plus the damage waiver amount and the coverage it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (buys.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Working smoke alarms installed, dual cylinder deadbolts removed, and screens on all operable windows) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (before any claim can be filed [Blue Fox Properties - 7sscnFcWkp4 @ 00:04:30]. Damage approach: a non-refundable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm ($50 or $100 damage waiver backing about $500 of self-insured guest damage [Jacob and Elissa - ZoPbBZvfW94 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (00:08:16]. Breakage responsibility spelled out in the lease up front.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Done when each lease has a priced exit in months of rent, state rules are confirmed, a termination agreement template is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (ready, the policy is rewritten as a dwelling fire DP3 with at least $500,000 liability, the use disclosure is sent in writing,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (and safety items are installed.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 129.27 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 84) Tj ET
 endstream
 endobj
@@ -1032,20 +1015,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 84) Tj ET
 endstream
 endobj
@@ -6096,602 +6078,602 @@ xref
 0000001195 00000 n 
 0000002050 00000 n 
 0000002196 00000 n 
-0000005950 00000 n 
-0000006098 00000 n 
-0000011718 00000 n 
-0000011866 00000 n 
-0000016378 00000 n 
-0000016526 00000 n 
-0000017185 00000 n 
-0000017333 00000 n 
-0000021025 00000 n 
-0000021173 00000 n 
-0000026954 00000 n 
-0000027102 00000 n 
-0000031096 00000 n 
-0000031244 00000 n 
-0000031903 00000 n 
-0000032051 00000 n 
-0000035668 00000 n 
-0000035816 00000 n 
-0000041572 00000 n 
-0000041720 00000 n 
-0000045882 00000 n 
-0000046030 00000 n 
-0000046690 00000 n 
-0000046838 00000 n 
-0000050619 00000 n 
-0000050767 00000 n 
-0000056233 00000 n 
-0000056381 00000 n 
-0000061334 00000 n 
-0000061482 00000 n 
-0000062206 00000 n 
-0000062354 00000 n 
-0000066245 00000 n 
-0000066393 00000 n 
-0000071883 00000 n 
-0000072031 00000 n 
-0000076957 00000 n 
-0000077105 00000 n 
-0000077829 00000 n 
-0000077977 00000 n 
-0000081827 00000 n 
-0000081975 00000 n 
-0000087502 00000 n 
-0000087650 00000 n 
-0000092477 00000 n 
-0000092625 00000 n 
-0000093349 00000 n 
-0000093525 00000 n 
-0000093702 00000 n 
-0000093877 00000 n 
-0000094053 00000 n 
-0000094230 00000 n 
-0000094408 00000 n 
-0000094608 00000 n 
-0000099492 00000 n 
-0000099668 00000 n 
-0000099845 00000 n 
-0000100021 00000 n 
-0000100198 00000 n 
-0000100374 00000 n 
-0000100551 00000 n 
-0000100728 00000 n 
-0000100906 00000 n 
-0000101120 00000 n 
-0000106224 00000 n 
-0000106400 00000 n 
-0000106577 00000 n 
-0000106753 00000 n 
-0000106930 00000 n 
-0000107106 00000 n 
-0000107283 00000 n 
-0000107460 00000 n 
-0000107638 00000 n 
-0000107852 00000 n 
-0000112868 00000 n 
-0000113044 00000 n 
-0000113221 00000 n 
-0000113398 00000 n 
-0000113576 00000 n 
-0000113751 00000 n 
-0000113927 00000 n 
-0000114101 00000 n 
-0000114276 00000 n 
-0000114490 00000 n 
-0000119370 00000 n 
-0000119546 00000 n 
-0000119723 00000 n 
-0000119899 00000 n 
-0000120076 00000 n 
-0000120251 00000 n 
-0000120427 00000 n 
-0000120629 00000 n 
-0000125544 00000 n 
-0000125721 00000 n 
-0000125899 00000 n 
-0000126075 00000 n 
-0000126252 00000 n 
-0000126430 00000 n 
-0000126609 00000 n 
-0000126785 00000 n 
-0000126962 00000 n 
-0000127186 00000 n 
-0000132397 00000 n 
-0000132575 00000 n 
-0000132754 00000 n 
-0000132931 00000 n 
-0000133109 00000 n 
-0000133286 00000 n 
-0000133464 00000 n 
-0000133640 00000 n 
-0000133856 00000 n 
-0000139228 00000 n 
-0000139407 00000 n 
-0000139585 00000 n 
-0000139764 00000 n 
-0000139942 00000 n 
-0000140121 00000 n 
-0000140298 00000 n 
-0000140476 00000 n 
-0000140692 00000 n 
-0000146050 00000 n 
-0000146227 00000 n 
-0000146405 00000 n 
-0000146581 00000 n 
-0000146758 00000 n 
-0000146936 00000 n 
-0000147115 00000 n 
-0000147292 00000 n 
-0000147470 00000 n 
-0000147694 00000 n 
-0000152639 00000 n 
-0000152817 00000 n 
-0000152996 00000 n 
-0000153174 00000 n 
-0000153353 00000 n 
-0000153531 00000 n 
-0000153710 00000 n 
-0000153885 00000 n 
-0000154061 00000 n 
-0000154285 00000 n 
-0000159762 00000 n 
-0000159939 00000 n 
-0000160117 00000 n 
-0000160293 00000 n 
-0000160470 00000 n 
-0000160648 00000 n 
-0000160827 00000 n 
-0000161035 00000 n 
-0000166557 00000 n 
-0000166735 00000 n 
-0000166914 00000 n 
-0000167092 00000 n 
-0000167271 00000 n 
-0000167448 00000 n 
-0000167626 00000 n 
-0000167802 00000 n 
-0000167979 00000 n 
-0000168203 00000 n 
-0000173469 00000 n 
-0000173645 00000 n 
-0000173822 00000 n 
-0000173999 00000 n 
-0000174177 00000 n 
-0000174354 00000 n 
-0000174532 00000 n 
-0000174708 00000 n 
-0000174884 00000 n 
-0000175108 00000 n 
-0000180147 00000 n 
-0000180325 00000 n 
-0000180504 00000 n 
-0000180681 00000 n 
-0000180859 00000 n 
-0000181036 00000 n 
-0000181214 00000 n 
-0000181422 00000 n 
-0000186697 00000 n 
-0000186874 00000 n 
-0000187052 00000 n 
-0000187229 00000 n 
-0000187407 00000 n 
-0000187583 00000 n 
-0000187760 00000 n 
-0000187937 00000 n 
-0000188115 00000 n 
-0000188339 00000 n 
-0000193566 00000 n 
-0000193743 00000 n 
-0000193921 00000 n 
-0000194099 00000 n 
-0000194278 00000 n 
-0000194454 00000 n 
-0000194631 00000 n 
-0000194808 00000 n 
-0000194986 00000 n 
-0000195210 00000 n 
-0000200369 00000 n 
-0000200547 00000 n 
-0000200726 00000 n 
-0000200904 00000 n 
-0000201083 00000 n 
-0000201259 00000 n 
-0000201436 00000 n 
-0000201611 00000 n 
-0000201786 00000 n 
-0000202010 00000 n 
-0000207198 00000 n 
-0000207375 00000 n 
-0000207553 00000 n 
-0000207730 00000 n 
-0000207908 00000 n 
-0000208085 00000 n 
-0000208263 00000 n 
-0000208471 00000 n 
-0000213500 00000 n 
-0000213676 00000 n 
-0000213853 00000 n 
-0000214030 00000 n 
-0000214208 00000 n 
-0000214385 00000 n 
-0000214563 00000 n 
-0000214741 00000 n 
-0000214920 00000 n 
-0000215144 00000 n 
-0000220385 00000 n 
-0000220562 00000 n 
-0000220740 00000 n 
-0000220917 00000 n 
-0000221095 00000 n 
-0000221272 00000 n 
-0000221450 00000 n 
-0000221627 00000 n 
-0000221805 00000 n 
-0000222029 00000 n 
-0000226999 00000 n 
-0000227176 00000 n 
-0000227354 00000 n 
-0000227531 00000 n 
-0000227709 00000 n 
-0000227887 00000 n 
-0000228066 00000 n 
-0000228242 00000 n 
-0000228418 00000 n 
-0000228642 00000 n 
-0000233759 00000 n 
-0000233937 00000 n 
-0000234116 00000 n 
-0000234293 00000 n 
-0000234471 00000 n 
-0000234649 00000 n 
-0000234828 00000 n 
-0000235036 00000 n 
-0000240144 00000 n 
-0000240322 00000 n 
-0000240501 00000 n 
-0000240678 00000 n 
-0000240856 00000 n 
-0000241033 00000 n 
-0000241211 00000 n 
-0000241388 00000 n 
-0000241566 00000 n 
-0000241790 00000 n 
-0000246745 00000 n 
-0000246923 00000 n 
-0000247102 00000 n 
-0000247278 00000 n 
-0000247455 00000 n 
-0000247633 00000 n 
-0000247812 00000 n 
-0000247990 00000 n 
-0000248169 00000 n 
-0000248393 00000 n 
-0000253491 00000 n 
-0000253669 00000 n 
-0000253848 00000 n 
-0000254025 00000 n 
-0000254203 00000 n 
-0000254379 00000 n 
-0000254556 00000 n 
-0000254732 00000 n 
-0000254908 00000 n 
-0000255132 00000 n 
-0000260196 00000 n 
-0000260374 00000 n 
-0000260553 00000 n 
-0000260730 00000 n 
-0000260908 00000 n 
-0000261086 00000 n 
-0000261265 00000 n 
-0000261473 00000 n 
-0000266796 00000 n 
-0000266974 00000 n 
-0000267153 00000 n 
-0000267330 00000 n 
-0000267508 00000 n 
-0000267685 00000 n 
-0000267863 00000 n 
-0000268041 00000 n 
-0000268220 00000 n 
-0000268444 00000 n 
-0000273608 00000 n 
-0000273785 00000 n 
-0000273963 00000 n 
-0000274140 00000 n 
-0000274318 00000 n 
-0000274495 00000 n 
-0000274673 00000 n 
-0000274850 00000 n 
-0000275028 00000 n 
-0000275252 00000 n 
-0000280501 00000 n 
-0000280678 00000 n 
-0000280856 00000 n 
-0000281034 00000 n 
-0000281213 00000 n 
-0000281391 00000 n 
-0000281570 00000 n 
-0000281747 00000 n 
-0000281925 00000 n 
-0000282149 00000 n 
-0000287121 00000 n 
-0000287298 00000 n 
-0000287476 00000 n 
-0000287653 00000 n 
-0000287831 00000 n 
-0000288009 00000 n 
-0000288188 00000 n 
-0000288396 00000 n 
-0000293347 00000 n 
-0000293524 00000 n 
-0000293702 00000 n 
-0000293879 00000 n 
-0000294057 00000 n 
-0000294234 00000 n 
-0000294412 00000 n 
-0000294589 00000 n 
-0000294767 00000 n 
-0000294991 00000 n 
-0000299852 00000 n 
-0000300029 00000 n 
-0000300207 00000 n 
-0000300384 00000 n 
-0000300562 00000 n 
-0000300740 00000 n 
-0000300919 00000 n 
-0000301096 00000 n 
-0000301274 00000 n 
-0000301498 00000 n 
-0000306527 00000 n 
-0000306703 00000 n 
-0000306880 00000 n 
-0000307057 00000 n 
-0000307235 00000 n 
-0000307412 00000 n 
-0000307590 00000 n 
-0000307767 00000 n 
-0000307944 00000 n 
-0000308168 00000 n 
-0000313195 00000 n 
-0000313372 00000 n 
-0000313550 00000 n 
-0000313728 00000 n 
-0000313907 00000 n 
-0000314085 00000 n 
-0000314264 00000 n 
-0000314472 00000 n 
-0000319605 00000 n 
-0000319781 00000 n 
-0000319958 00000 n 
-0000320136 00000 n 
-0000320315 00000 n 
-0000320493 00000 n 
-0000320672 00000 n 
-0000320849 00000 n 
-0000321027 00000 n 
-0000321251 00000 n 
-0000326269 00000 n 
-0000326445 00000 n 
-0000326622 00000 n 
-0000326799 00000 n 
-0000326977 00000 n 
-0000327152 00000 n 
-0000327328 00000 n 
-0000327504 00000 n 
-0000327680 00000 n 
-0000327904 00000 n 
-0000333039 00000 n 
-0000333216 00000 n 
-0000333394 00000 n 
-0000333571 00000 n 
-0000333749 00000 n 
-0000333926 00000 n 
-0000334104 00000 n 
-0000334312 00000 n 
-0000339468 00000 n 
-0000339646 00000 n 
-0000339825 00000 n 
-0000340003 00000 n 
-0000340182 00000 n 
-0000340359 00000 n 
-0000340537 00000 n 
-0000340713 00000 n 
-0000340890 00000 n 
-0000341114 00000 n 
-0000346344 00000 n 
-0000346520 00000 n 
-0000346697 00000 n 
-0000346873 00000 n 
-0000347050 00000 n 
-0000347227 00000 n 
-0000347405 00000 n 
-0000347582 00000 n 
-0000347759 00000 n 
-0000347983 00000 n 
-0000352865 00000 n 
-0000353041 00000 n 
-0000353218 00000 n 
-0000353395 00000 n 
-0000353573 00000 n 
-0000353750 00000 n 
-0000353928 00000 n 
-0000354136 00000 n 
-0000359132 00000 n 
-0000359309 00000 n 
-0000359487 00000 n 
-0000359663 00000 n 
-0000359840 00000 n 
-0000360017 00000 n 
-0000360195 00000 n 
-0000360373 00000 n 
-0000360552 00000 n 
-0000360776 00000 n 
-0000366050 00000 n 
-0000366227 00000 n 
-0000366405 00000 n 
-0000366581 00000 n 
-0000366758 00000 n 
-0000366935 00000 n 
-0000367113 00000 n 
-0000367290 00000 n 
-0000367468 00000 n 
-0000367692 00000 n 
-0000372870 00000 n 
-0000373047 00000 n 
-0000373225 00000 n 
-0000373403 00000 n 
-0000373582 00000 n 
-0000373760 00000 n 
-0000373939 00000 n 
-0000374116 00000 n 
-0000374294 00000 n 
-0000374518 00000 n 
-0000379747 00000 n 
-0000379924 00000 n 
-0000380102 00000 n 
-0000380279 00000 n 
-0000380457 00000 n 
-0000380634 00000 n 
-0000380812 00000 n 
-0000381020 00000 n 
-0000386147 00000 n 
-0000386323 00000 n 
-0000386500 00000 n 
-0000386676 00000 n 
-0000386853 00000 n 
-0000387030 00000 n 
-0000387208 00000 n 
-0000387385 00000 n 
-0000387563 00000 n 
-0000387787 00000 n 
-0000393287 00000 n 
-0000393464 00000 n 
-0000393642 00000 n 
-0000393819 00000 n 
-0000393997 00000 n 
-0000394174 00000 n 
-0000394352 00000 n 
-0000394529 00000 n 
-0000394706 00000 n 
-0000394930 00000 n 
-0000400257 00000 n 
-0000400434 00000 n 
-0000400612 00000 n 
-0000400789 00000 n 
-0000400967 00000 n 
-0000401143 00000 n 
-0000401320 00000 n 
-0000401528 00000 n 
-0000406909 00000 n 
-0000407085 00000 n 
-0000407262 00000 n 
-0000407439 00000 n 
-0000407617 00000 n 
-0000407794 00000 n 
-0000407972 00000 n 
-0000408149 00000 n 
-0000408326 00000 n 
-0000408550 00000 n 
-0000413942 00000 n 
-0000414119 00000 n 
-0000414297 00000 n 
-0000414473 00000 n 
-0000414650 00000 n 
-0000414826 00000 n 
-0000415003 00000 n 
-0000415211 00000 n 
-0000420435 00000 n 
-0000420612 00000 n 
-0000420790 00000 n 
-0000420967 00000 n 
-0000421145 00000 n 
-0000421322 00000 n 
-0000421500 00000 n 
-0000421708 00000 n 
-0000427150 00000 n 
-0000427327 00000 n 
-0000427505 00000 n 
-0000427681 00000 n 
-0000427858 00000 n 
-0000428035 00000 n 
-0000428213 00000 n 
-0000428389 00000 n 
-0000428566 00000 n 
-0000428790 00000 n 
-0000434252 00000 n 
-0000434429 00000 n 
-0000434607 00000 n 
-0000434784 00000 n 
-0000434962 00000 n 
-0000435139 00000 n 
-0000435317 00000 n 
-0000435525 00000 n 
-0000441232 00000 n 
-0000441409 00000 n 
-0000441587 00000 n 
-0000441764 00000 n 
-0000441942 00000 n 
-0000442118 00000 n 
-0000442295 00000 n 
-0000442472 00000 n 
-0000442650 00000 n 
-0000442874 00000 n 
-0000448369 00000 n 
-0000448545 00000 n 
-0000448722 00000 n 
-0000448898 00000 n 
-0000449075 00000 n 
-0000449251 00000 n 
-0000449428 00000 n 
-0000449636 00000 n 
-0000454922 00000 n 
-0000455098 00000 n 
-0000455275 00000 n 
-0000455451 00000 n 
-0000455628 00000 n 
-0000455805 00000 n 
-0000455983 00000 n 
-0000456160 00000 n 
-0000456338 00000 n 
-0000456562 00000 n 
-0000461839 00000 n 
-0000462016 00000 n 
-0000462194 00000 n 
-0000462371 00000 n 
-0000462549 00000 n 
-0000462726 00000 n 
-0000462904 00000 n 
-0000463112 00000 n 
-0000468595 00000 n 
-0000468772 00000 n 
-0000468950 00000 n 
-0000469127 00000 n 
-0000469305 00000 n 
-0000469481 00000 n 
-0000469658 00000 n 
-0000469833 00000 n 
-0000470008 00000 n 
-0000470232 00000 n 
-0000475649 00000 n 
-0000475825 00000 n 
-0000476002 00000 n 
-0000476179 00000 n 
-0000476357 00000 n 
-0000476534 00000 n 
-0000476712 00000 n 
-0000476920 00000 n 
-0000482348 00000 n 
-0000482524 00000 n 
-0000482701 00000 n 
-0000482878 00000 n 
-0000483056 00000 n 
-0000483233 00000 n 
-0000483411 00000 n 
-0000483619 00000 n 
+0000006137 00000 n 
+0000006285 00000 n 
+0000012102 00000 n 
+0000012250 00000 n 
+0000016219 00000 n 
+0000016367 00000 n 
+0000017026 00000 n 
+0000017174 00000 n 
+0000021218 00000 n 
+0000021366 00000 n 
+0000026990 00000 n 
+0000027138 00000 n 
+0000031054 00000 n 
+0000031202 00000 n 
+0000031582 00000 n 
+0000031730 00000 n 
+0000035627 00000 n 
+0000035775 00000 n 
+0000041504 00000 n 
+0000041652 00000 n 
+0000045678 00000 n 
+0000045826 00000 n 
+0000046207 00000 n 
+0000046355 00000 n 
+0000050411 00000 n 
+0000050559 00000 n 
+0000056049 00000 n 
+0000056197 00000 n 
+0000060757 00000 n 
+0000060905 00000 n 
+0000061565 00000 n 
+0000061713 00000 n 
+0000065918 00000 n 
+0000066066 00000 n 
+0000071504 00000 n 
+0000071652 00000 n 
+0000076222 00000 n 
+0000076370 00000 n 
+0000077030 00000 n 
+0000077178 00000 n 
+0000081342 00000 n 
+0000081490 00000 n 
+0000086980 00000 n 
+0000087128 00000 n 
+0000091584 00000 n 
+0000091732 00000 n 
+0000092392 00000 n 
+0000092568 00000 n 
+0000092745 00000 n 
+0000092920 00000 n 
+0000093096 00000 n 
+0000093273 00000 n 
+0000093451 00000 n 
+0000093651 00000 n 
+0000098535 00000 n 
+0000098711 00000 n 
+0000098888 00000 n 
+0000099064 00000 n 
+0000099241 00000 n 
+0000099417 00000 n 
+0000099594 00000 n 
+0000099771 00000 n 
+0000099949 00000 n 
+0000100163 00000 n 
+0000105267 00000 n 
+0000105443 00000 n 
+0000105620 00000 n 
+0000105796 00000 n 
+0000105973 00000 n 
+0000106149 00000 n 
+0000106326 00000 n 
+0000106503 00000 n 
+0000106681 00000 n 
+0000106895 00000 n 
+0000111911 00000 n 
+0000112087 00000 n 
+0000112264 00000 n 
+0000112441 00000 n 
+0000112619 00000 n 
+0000112794 00000 n 
+0000112970 00000 n 
+0000113144 00000 n 
+0000113319 00000 n 
+0000113533 00000 n 
+0000118413 00000 n 
+0000118589 00000 n 
+0000118766 00000 n 
+0000118942 00000 n 
+0000119119 00000 n 
+0000119294 00000 n 
+0000119470 00000 n 
+0000119672 00000 n 
+0000124587 00000 n 
+0000124764 00000 n 
+0000124942 00000 n 
+0000125118 00000 n 
+0000125295 00000 n 
+0000125473 00000 n 
+0000125652 00000 n 
+0000125828 00000 n 
+0000126005 00000 n 
+0000126229 00000 n 
+0000131440 00000 n 
+0000131618 00000 n 
+0000131797 00000 n 
+0000131974 00000 n 
+0000132152 00000 n 
+0000132329 00000 n 
+0000132507 00000 n 
+0000132683 00000 n 
+0000132899 00000 n 
+0000138271 00000 n 
+0000138450 00000 n 
+0000138628 00000 n 
+0000138807 00000 n 
+0000138985 00000 n 
+0000139164 00000 n 
+0000139341 00000 n 
+0000139519 00000 n 
+0000139735 00000 n 
+0000145093 00000 n 
+0000145270 00000 n 
+0000145448 00000 n 
+0000145624 00000 n 
+0000145801 00000 n 
+0000145979 00000 n 
+0000146158 00000 n 
+0000146335 00000 n 
+0000146513 00000 n 
+0000146737 00000 n 
+0000151682 00000 n 
+0000151860 00000 n 
+0000152039 00000 n 
+0000152217 00000 n 
+0000152396 00000 n 
+0000152574 00000 n 
+0000152753 00000 n 
+0000152928 00000 n 
+0000153104 00000 n 
+0000153328 00000 n 
+0000158805 00000 n 
+0000158982 00000 n 
+0000159160 00000 n 
+0000159336 00000 n 
+0000159513 00000 n 
+0000159691 00000 n 
+0000159870 00000 n 
+0000160078 00000 n 
+0000165600 00000 n 
+0000165778 00000 n 
+0000165957 00000 n 
+0000166135 00000 n 
+0000166314 00000 n 
+0000166491 00000 n 
+0000166669 00000 n 
+0000166845 00000 n 
+0000167022 00000 n 
+0000167246 00000 n 
+0000172512 00000 n 
+0000172688 00000 n 
+0000172865 00000 n 
+0000173042 00000 n 
+0000173220 00000 n 
+0000173397 00000 n 
+0000173575 00000 n 
+0000173751 00000 n 
+0000173927 00000 n 
+0000174151 00000 n 
+0000179190 00000 n 
+0000179368 00000 n 
+0000179547 00000 n 
+0000179724 00000 n 
+0000179902 00000 n 
+0000180079 00000 n 
+0000180257 00000 n 
+0000180465 00000 n 
+0000185740 00000 n 
+0000185917 00000 n 
+0000186095 00000 n 
+0000186272 00000 n 
+0000186450 00000 n 
+0000186626 00000 n 
+0000186803 00000 n 
+0000186980 00000 n 
+0000187158 00000 n 
+0000187382 00000 n 
+0000192609 00000 n 
+0000192786 00000 n 
+0000192964 00000 n 
+0000193142 00000 n 
+0000193321 00000 n 
+0000193497 00000 n 
+0000193674 00000 n 
+0000193851 00000 n 
+0000194029 00000 n 
+0000194253 00000 n 
+0000199412 00000 n 
+0000199590 00000 n 
+0000199769 00000 n 
+0000199947 00000 n 
+0000200126 00000 n 
+0000200302 00000 n 
+0000200479 00000 n 
+0000200654 00000 n 
+0000200829 00000 n 
+0000201053 00000 n 
+0000206241 00000 n 
+0000206418 00000 n 
+0000206596 00000 n 
+0000206773 00000 n 
+0000206951 00000 n 
+0000207128 00000 n 
+0000207306 00000 n 
+0000207514 00000 n 
+0000212543 00000 n 
+0000212719 00000 n 
+0000212896 00000 n 
+0000213073 00000 n 
+0000213251 00000 n 
+0000213428 00000 n 
+0000213606 00000 n 
+0000213784 00000 n 
+0000213963 00000 n 
+0000214187 00000 n 
+0000219428 00000 n 
+0000219605 00000 n 
+0000219783 00000 n 
+0000219960 00000 n 
+0000220138 00000 n 
+0000220315 00000 n 
+0000220493 00000 n 
+0000220670 00000 n 
+0000220848 00000 n 
+0000221072 00000 n 
+0000226042 00000 n 
+0000226219 00000 n 
+0000226397 00000 n 
+0000226574 00000 n 
+0000226752 00000 n 
+0000226930 00000 n 
+0000227109 00000 n 
+0000227285 00000 n 
+0000227461 00000 n 
+0000227685 00000 n 
+0000232802 00000 n 
+0000232980 00000 n 
+0000233159 00000 n 
+0000233336 00000 n 
+0000233514 00000 n 
+0000233692 00000 n 
+0000233871 00000 n 
+0000234079 00000 n 
+0000239187 00000 n 
+0000239365 00000 n 
+0000239544 00000 n 
+0000239721 00000 n 
+0000239899 00000 n 
+0000240076 00000 n 
+0000240254 00000 n 
+0000240431 00000 n 
+0000240609 00000 n 
+0000240833 00000 n 
+0000245788 00000 n 
+0000245966 00000 n 
+0000246145 00000 n 
+0000246321 00000 n 
+0000246498 00000 n 
+0000246676 00000 n 
+0000246855 00000 n 
+0000247033 00000 n 
+0000247212 00000 n 
+0000247436 00000 n 
+0000252534 00000 n 
+0000252712 00000 n 
+0000252891 00000 n 
+0000253068 00000 n 
+0000253246 00000 n 
+0000253422 00000 n 
+0000253599 00000 n 
+0000253775 00000 n 
+0000253951 00000 n 
+0000254175 00000 n 
+0000259239 00000 n 
+0000259417 00000 n 
+0000259596 00000 n 
+0000259773 00000 n 
+0000259951 00000 n 
+0000260129 00000 n 
+0000260308 00000 n 
+0000260516 00000 n 
+0000265839 00000 n 
+0000266017 00000 n 
+0000266196 00000 n 
+0000266373 00000 n 
+0000266551 00000 n 
+0000266728 00000 n 
+0000266906 00000 n 
+0000267084 00000 n 
+0000267263 00000 n 
+0000267487 00000 n 
+0000272651 00000 n 
+0000272828 00000 n 
+0000273006 00000 n 
+0000273183 00000 n 
+0000273361 00000 n 
+0000273538 00000 n 
+0000273716 00000 n 
+0000273893 00000 n 
+0000274071 00000 n 
+0000274295 00000 n 
+0000279544 00000 n 
+0000279721 00000 n 
+0000279899 00000 n 
+0000280077 00000 n 
+0000280256 00000 n 
+0000280434 00000 n 
+0000280613 00000 n 
+0000280790 00000 n 
+0000280968 00000 n 
+0000281192 00000 n 
+0000286164 00000 n 
+0000286341 00000 n 
+0000286519 00000 n 
+0000286696 00000 n 
+0000286874 00000 n 
+0000287052 00000 n 
+0000287231 00000 n 
+0000287439 00000 n 
+0000292390 00000 n 
+0000292567 00000 n 
+0000292745 00000 n 
+0000292922 00000 n 
+0000293100 00000 n 
+0000293277 00000 n 
+0000293455 00000 n 
+0000293632 00000 n 
+0000293810 00000 n 
+0000294034 00000 n 
+0000298895 00000 n 
+0000299072 00000 n 
+0000299250 00000 n 
+0000299427 00000 n 
+0000299605 00000 n 
+0000299783 00000 n 
+0000299962 00000 n 
+0000300139 00000 n 
+0000300317 00000 n 
+0000300541 00000 n 
+0000305570 00000 n 
+0000305746 00000 n 
+0000305923 00000 n 
+0000306100 00000 n 
+0000306278 00000 n 
+0000306455 00000 n 
+0000306633 00000 n 
+0000306810 00000 n 
+0000306987 00000 n 
+0000307211 00000 n 
+0000312238 00000 n 
+0000312415 00000 n 
+0000312593 00000 n 
+0000312771 00000 n 
+0000312950 00000 n 
+0000313128 00000 n 
+0000313307 00000 n 
+0000313515 00000 n 
+0000318648 00000 n 
+0000318824 00000 n 
+0000319001 00000 n 
+0000319179 00000 n 
+0000319358 00000 n 
+0000319536 00000 n 
+0000319715 00000 n 
+0000319892 00000 n 
+0000320070 00000 n 
+0000320294 00000 n 
+0000325312 00000 n 
+0000325488 00000 n 
+0000325665 00000 n 
+0000325842 00000 n 
+0000326020 00000 n 
+0000326195 00000 n 
+0000326371 00000 n 
+0000326547 00000 n 
+0000326723 00000 n 
+0000326947 00000 n 
+0000332082 00000 n 
+0000332259 00000 n 
+0000332437 00000 n 
+0000332614 00000 n 
+0000332792 00000 n 
+0000332969 00000 n 
+0000333147 00000 n 
+0000333355 00000 n 
+0000338511 00000 n 
+0000338689 00000 n 
+0000338868 00000 n 
+0000339046 00000 n 
+0000339225 00000 n 
+0000339402 00000 n 
+0000339580 00000 n 
+0000339756 00000 n 
+0000339933 00000 n 
+0000340157 00000 n 
+0000345387 00000 n 
+0000345563 00000 n 
+0000345740 00000 n 
+0000345916 00000 n 
+0000346093 00000 n 
+0000346270 00000 n 
+0000346448 00000 n 
+0000346625 00000 n 
+0000346802 00000 n 
+0000347026 00000 n 
+0000351908 00000 n 
+0000352084 00000 n 
+0000352261 00000 n 
+0000352438 00000 n 
+0000352616 00000 n 
+0000352793 00000 n 
+0000352971 00000 n 
+0000353179 00000 n 
+0000358175 00000 n 
+0000358352 00000 n 
+0000358530 00000 n 
+0000358706 00000 n 
+0000358883 00000 n 
+0000359060 00000 n 
+0000359238 00000 n 
+0000359416 00000 n 
+0000359595 00000 n 
+0000359819 00000 n 
+0000365093 00000 n 
+0000365270 00000 n 
+0000365448 00000 n 
+0000365624 00000 n 
+0000365801 00000 n 
+0000365978 00000 n 
+0000366156 00000 n 
+0000366333 00000 n 
+0000366511 00000 n 
+0000366735 00000 n 
+0000371913 00000 n 
+0000372090 00000 n 
+0000372268 00000 n 
+0000372446 00000 n 
+0000372625 00000 n 
+0000372803 00000 n 
+0000372982 00000 n 
+0000373159 00000 n 
+0000373337 00000 n 
+0000373561 00000 n 
+0000378790 00000 n 
+0000378967 00000 n 
+0000379145 00000 n 
+0000379322 00000 n 
+0000379500 00000 n 
+0000379677 00000 n 
+0000379855 00000 n 
+0000380063 00000 n 
+0000385190 00000 n 
+0000385366 00000 n 
+0000385543 00000 n 
+0000385719 00000 n 
+0000385896 00000 n 
+0000386073 00000 n 
+0000386251 00000 n 
+0000386428 00000 n 
+0000386606 00000 n 
+0000386830 00000 n 
+0000392330 00000 n 
+0000392507 00000 n 
+0000392685 00000 n 
+0000392862 00000 n 
+0000393040 00000 n 
+0000393217 00000 n 
+0000393395 00000 n 
+0000393572 00000 n 
+0000393749 00000 n 
+0000393973 00000 n 
+0000399300 00000 n 
+0000399477 00000 n 
+0000399655 00000 n 
+0000399832 00000 n 
+0000400010 00000 n 
+0000400186 00000 n 
+0000400363 00000 n 
+0000400571 00000 n 
+0000405952 00000 n 
+0000406128 00000 n 
+0000406305 00000 n 
+0000406482 00000 n 
+0000406660 00000 n 
+0000406837 00000 n 
+0000407015 00000 n 
+0000407192 00000 n 
+0000407369 00000 n 
+0000407593 00000 n 
+0000412985 00000 n 
+0000413162 00000 n 
+0000413340 00000 n 
+0000413516 00000 n 
+0000413693 00000 n 
+0000413869 00000 n 
+0000414046 00000 n 
+0000414254 00000 n 
+0000419478 00000 n 
+0000419655 00000 n 
+0000419833 00000 n 
+0000420010 00000 n 
+0000420188 00000 n 
+0000420365 00000 n 
+0000420543 00000 n 
+0000420751 00000 n 
+0000426193 00000 n 
+0000426370 00000 n 
+0000426548 00000 n 
+0000426724 00000 n 
+0000426901 00000 n 
+0000427078 00000 n 
+0000427256 00000 n 
+0000427432 00000 n 
+0000427609 00000 n 
+0000427833 00000 n 
+0000433295 00000 n 
+0000433472 00000 n 
+0000433650 00000 n 
+0000433827 00000 n 
+0000434005 00000 n 
+0000434182 00000 n 
+0000434360 00000 n 
+0000434568 00000 n 
+0000440275 00000 n 
+0000440452 00000 n 
+0000440630 00000 n 
+0000440807 00000 n 
+0000440985 00000 n 
+0000441161 00000 n 
+0000441338 00000 n 
+0000441515 00000 n 
+0000441693 00000 n 
+0000441917 00000 n 
+0000447412 00000 n 
+0000447588 00000 n 
+0000447765 00000 n 
+0000447941 00000 n 
+0000448118 00000 n 
+0000448294 00000 n 
+0000448471 00000 n 
+0000448679 00000 n 
+0000453965 00000 n 
+0000454141 00000 n 
+0000454318 00000 n 
+0000454494 00000 n 
+0000454671 00000 n 
+0000454848 00000 n 
+0000455026 00000 n 
+0000455203 00000 n 
+0000455381 00000 n 
+0000455605 00000 n 
+0000460882 00000 n 
+0000461059 00000 n 
+0000461237 00000 n 
+0000461414 00000 n 
+0000461592 00000 n 
+0000461769 00000 n 
+0000461947 00000 n 
+0000462155 00000 n 
+0000467638 00000 n 
+0000467815 00000 n 
+0000467993 00000 n 
+0000468170 00000 n 
+0000468348 00000 n 
+0000468524 00000 n 
+0000468701 00000 n 
+0000468876 00000 n 
+0000469051 00000 n 
+0000469275 00000 n 
+0000474692 00000 n 
+0000474868 00000 n 
+0000475045 00000 n 
+0000475222 00000 n 
+0000475400 00000 n 
+0000475577 00000 n 
+0000475755 00000 n 
+0000475963 00000 n 
+0000481391 00000 n 
+0000481567 00000 n 
+0000481744 00000 n 
+0000481921 00000 n 
+0000482099 00000 n 
+0000482276 00000 n 
+0000482454 00000 n 
+0000482662 00000 n 
 trailer
 << /Size 604 /Root 1 0 R >>
 startxref
-487218
+486261
 %%EOF

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Troutman Amin, LeadCaptureIO, Seasalt AI, Lead Generation World and the agent floor agree that one-to-one consent rewired lead capture: each seller must be named and individually selected, regulated technology such as autodialers, AI voice, voice drops and automated SMS needs that consent, and the caller must hold the TrustedForm or Jornaya record before dialing. Street mechanics are concrete: one checkbox per brand, CTA text matched word for word, 20-30px checkboxes, a hidden 'XX trusted form cert URL' field, confirmed/unconfirmed tagging, and four-to-five-year retention. Reported numbers: $500-$2,000 fines per text or call, a projected 10-20% conversion loss, and a 1-3% conversion drop traded for a 10-20% contact-rate lift. Disagreement is sharp: Troutman treated the rule as live January 27, 2025, LeadCaptureIO and Kyle Banks reported it shot down, and DatatoLeads argues even manual dialing is technically exposed.
+Practitioners from Troutman Amin, LeadCaptureIO, Seasalt AI, Lead Generation World and the agent floor agree that one-to-one consent rewired lead capture: each seller must be named and individually selected, regulated technology such as autodialers, AI voice, voice drops and automated SMS needs that consent, and the caller must hold the TrustedForm or Jornaya record before dialing. Street mechanics are concrete: one checkbox per brand, CTA text matched word for word, 20-30px checkboxes, a hidden 'XX trusted form cert URL' field, confirmed/unconfirmed tagging, and four-to-five-year retention. Reported numbers: $500-$2,000 fines per text or call, a projected 10-20% conversion loss, and a 1-3% conversion drop traded for a 10-20% contact-rate lift. Disagreement is sharp: Troutman treated the rule as live January 27, 2025, LeadCaptureIO and Kyle Banks reported it shot down, and DatatoLeads argues even manual dialing is technically exposed. [LeadCaptureIO — Zrihem0vYcU @ 00:19:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Fine Per Text or Call Violation | $500 to $2,000 per text or call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Seasalt AI ([KBFaRW7QmVQ @ 00:14:15]) |
-| Projected Conversion Loss From One-to-One Forms | 10%, 15%, 20% or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LeadCaptureIO ([Zrihem0vYcU @ 00:02:10]) |
-| Checkbox Intent-Filter Trade-Off | 1-3% conversion drop for a 10-20% contact-rate lift | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LeadCaptureIO ([Hd19AToxex4 @ 00:07:03]) |
-| Revocation Honoring Deadline | 10 business days, or sooner if practicable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lead Generation World ([OgyCXKzIJM4 @ 00:23:57]) |
+| Fine Per Text or Call Violation | $500 to $2,000 per text or call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Seasalt AI — KBFaRW7QmVQ @ 00:14:15] |
+| Projected Conversion Loss From One-to-One Forms | 10%, 15%, 20% or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LeadCaptureIO — Zrihem0vYcU @ 00:02:10] |
+| Checkbox Intent-Filter Trade-Off | 1-3% conversion drop for a 10-20% contact-rate lift | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LeadCaptureIO — Hd19AToxex4 @ 00:07:03] |
+| Revocation Honoring Deadline | 10 business days, or sooner if practicable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lead Generation World — OgyCXKzIJM4 @ 00:23:57] |
 
 ## The Practitioner Consensus
 

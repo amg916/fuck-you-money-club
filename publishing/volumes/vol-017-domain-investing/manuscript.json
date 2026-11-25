@@ -63,7 +63,8 @@
           "detection_metric": "Indexed page ratio and non-brand impression trend in Search Console",
           "fallback": "Keep strict topical continuity with historical archive theme and capture first-party email opt-ins on entry"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rare Capital — MLCZYgIwlww @ 00:04:38]"
     },
     {
       "id": "newly_registered_domain_trigger_arbitrage",
@@ -93,7 +94,8 @@
           "detection_metric": "Customer confusion inquiries, chargeback ratio >1%, and RDAP HTTP 429 response rate",
           "fallback": "Use ICANN CZDS bulk zone files + SOS LLC cross-matching instead of high-frequency WHOIS scraping, and present mailers strictly as a private technical diagnostic audit with real DNS/sitemap fixes"
         }
-      ]
+      ],
+      "practitioner_reference": "[SEARCHLIGHT HQ — RClpPcLHviU @ 00:00:30]"
     },
     {
       "id": "typo_squatting_brand_bid_hijacking",
@@ -123,7 +125,8 @@
           "detection_metric": "100% negative-keyword exclusion on prohibited TM+ terms and zero unauthorized brand-domain registrations",
           "fallback": "Bid on '[Incumbent] alternative/pricing' to send traffic to challenger brands that welcome conquesting traffic, or secure written TM+ whitelisting from the merchant"
         }
-      ]
+      ],
+      "practitioner_reference": "[domainsherpa — KYAHTsYNIPI @ 00:21:06]"
     },
     {
       "id": "expired_podcast_rss_redirect_arbitrage",
@@ -153,7 +156,8 @@
           "detection_metric": "Chain-of-title acquisition agreement for named shows and strict topical continuity on expired generic domains",
           "fallback": "Execute clean asset-purchase agreements ($500–$5,000) with retired hosts for full RSS/brand transfer, or use only generic non-trademarked expired domains"
         }
-      ]
+      ],
+      "practitioner_reference": "[Frey Chu — mHkLfhpVYqc @ 00:10:34]"
     },
     {
       "id": "domain_drop_catch_backlink_parking_arbitrage",
@@ -183,7 +187,8 @@
           "detection_metric": "100% automated USPTO trademark screen before bidding and edge ASN/bot filtering before feed handoff",
           "fallback": "Acquire strictly generic dictionary/descriptive domains, block datacenter bot ASNs at Cloudflare before monetization, and route high-intent domains to owned lead landers"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rare Capital — MLCZYgIwlww @ 00:04:38]"
     },
     {
       "id": "serverless_edge_free_tier_empire_hosting",
@@ -214,7 +219,8 @@
           "detection_metric": "Daily CI build minutes consumed and edge function invocation count vs. static asset cache-hit ratio",
           "fallback": "Pre-build static HTML bundles locally or on self-hosted runners and upload pre-compiled artifacts directly via API so cloud build-minute usage stays near zero"
         }
-      ]
+      ],
+      "practitioner_reference": "[Domain Reseller — 72rBKTbIECI @ 00:03:47]"
     },
     {
       "id": "tier1_search_feed_afd_rsoc_arbitrage",
@@ -245,7 +251,8 @@
           "detection_metric": "Advertiser conversion-rate parity score from the master feed provider and pre-lander bot/ASN filtration rate",
           "fallback": "Maintain simultaneous accounts across 3+ master syndicators (System1, Tonic, Sedo, Media.net), enforce strict RSOC editorial content compliance, and scrub datacenter/VPN traffic via edge bot challenges before rendering search units"
         }
-      ]
+      ],
+      "practitioner_reference": "[David Utke — UkMYRY9wDN0 @ 00:04:17]"
     },
     {
       "id": "copyright_phash_reverse_image_statutory_settlement",
@@ -276,7 +283,8 @@
           "detection_metric": "Counsel rejection and counter-notice success rates",
           "fallback": "Withdraw unsupported demands and retain matching only for authorized monitoring and voluntary licensing"
         }
-      ]
+      ],
+      "practitioner_reference": "[SawSells — EA8QZJvkKP4 @ 00:06:21]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -339,7 +347,7 @@
       "subtitle": "What domain flipping is, niche and keyword selection (Atom root-word data), AI-assisted name hunting (AIFlipDomains, GoDaddy AI investor tools), free investor toolkits, and first sales via Flippa, Namecheap, and $10-to-$1,500 case studies",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Across sixteen operators, the buy-low, sell-high domain flip runs on one loop: register or snipe a cheap name, verify it against comparable sales, list it wide, and survive the renewal bill. Consensus is tight on name quality: short, memorable, .com first with .ai and .io as the hot alternates, no hyphens, numbers, odd spellings, or dates. Street numbers cluster around $6 to $10 registrations, $20 to $50 per-name caps, and exits from $20 to $1,500 for beginners, with outlier sales like Girlfriend.ai at $274,610 used as proof of the ceiling. Mechanics center on ExpiredDomains.net, NameBio, GoDaddy appraisals, Afternic nameserver pointing, and Namecheap's marketplace. The splits are real: expired names with backlinks versus fresh hand-registrations, bulk portfolios of 20 versus one or two starter names, and AI appraisals that some operators trust while others discount as highball.",
+      "executive_summary": "Across sixteen operators, the buy-low, sell-high domain flip runs on one loop: register or snipe a cheap name, verify it against comparable sales, list it wide, and survive the renewal bill. Consensus is tight on name quality: short, memorable, .com first with .ai and .io as the hot alternates, no hyphens, numbers, odd spellings, or dates. Street numbers cluster around $6 to $10 registrations, $20 to $50 per-name caps, and exits from $20 to $1,500 for beginners, with outlier sales like Girlfriend.ai at $274,610 used as proof of the ceiling. Mechanics center on ExpiredDomains.net, NameBio, GoDaddy appraisals, Afternic nameserver pointing, and Namecheap's marketplace. The splits are real: expired names with backlinks versus fresh hand-registrations, bulk portfolios of 20 versus one or two starter names, and AI appraisals that some operators trust while others discount as highball. [Rare Capital — MLCZYgIwlww @ 00:04:38]",
       "key_metrics": [
         {
           "label": ".com Share of All Domain Sales",
@@ -347,7 +355,7 @@
           "value": "About 75%",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of all domain sales that are .com, used to justify a .com-first buying rule before .ai, .io, or country extensions.",
-          "source": "Thinking Blueprint ([12ohlClK0g8 @ 00:02:27])"
+          "source": "[Thinking Blueprint — 12ohlClK0g8 @ 00:02:27]"
         },
         {
           "label": "Beginner Portfolio Hit Rate",
@@ -355,7 +363,7 @@
           "value": "2 to 3 winners out of 20 domains",
           "confidence": "attributed_practitioner_claim",
           "context": "Expected winners when a beginner buys 10 to 20 names; two right domains out of 20 projected to bring $7,000 or $15,000.",
-          "source": "Thinking Blueprint ([12ohlClK0g8 @ 00:05:29])"
+          "source": "[Thinking Blueprint — 12ohlClK0g8 @ 00:05:29]"
         },
         {
           "label": "Afternic Commission With Afternic Nameservers",
@@ -363,7 +371,7 @@
           "value": "25% reduced to 15%",
           "confidence": "attributed_practitioner_claim",
           "context": "Pointing a Namecheap-registered domain's nameservers to Afternic cuts the commission and unlocks fast transfer plus a for-sale lander.",
-          "source": "David Utke ([A6-lVEeaHEs @ 00:10:27])"
+          "source": "[David Utke — A6-lVEeaHEs @ 00:10:27]"
         },
         {
           "label": "Fresh Hand-Registration Flip",
@@ -371,7 +379,7 @@
           "value": "$10 cost to $1,500 sale",
           "confidence": "attributed_practitioner_claim",
           "context": "Fresh domain bought for about 2,800 rupees, held almost a year, listed about a month, and sold for 420,000 rupees.",
-          "source": "KT Blogger ([yz0jUQvunAI @ 00:02:42])"
+          "source": "[KT Blogger — yz0jUQvunAI @ 00:02:42]"
         }
       ],
       "sections": [
@@ -974,7 +982,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "b8840b0c4b0310f6"
+      "revision": "f3f065d370a4b29a"
     },
     {
       "id": "Q2",
@@ -988,7 +996,7 @@
       "subtitle": "Porkbun vs Cloudflare vs Dynadot vs Namecheap comparisons (free privacy, SSL, refunds, renewals), reseller margins (GoDaddy vs Domain Name API), Cloudflare caveats, nameserver and DNS record setup, and BigRock fast-transfer for Afternic/Sedo",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree on three rules for a domain portfolio: register at a dedicated registrar rather than a host, require free WHOIS privacy, and price every name on its renewal rate instead of first-year bait. The cheapest published .com figures sit close together: Cloudflare Registrar at $11.17 (Utke's cart showed $10.46), Porkbun at $11.81, Dynadot at $10.88, and Spaceship at $8.88 renewing at $9.98. Namecheap's Beast Mode handles bulk searches of up to 5,000 names. Cloudflare's free plan is the default DNS layer. The workflow is to quick-scan records, swap in two nameservers, disable DNSSEC at the old registrar first, set MX and TXT records to gray-cloud, and wait anywhere from minutes to 48 hours. The disagreements are sharp. Cloudflare is non-refundable and locks nameservers. One reviewer reports a 4-day Porkbun refund window and another reports none. Luka Knows has demoted both Porkbun and Dynadot over support problems and domain-snatching reports.",
+      "executive_summary": "Practitioners agree on three rules for a domain portfolio: register at a dedicated registrar rather than a host, require free WHOIS privacy, and price every name on its renewal rate instead of first-year bait. The cheapest published .com figures sit close together: Cloudflare Registrar at $11.17 (Utke's cart showed $10.46), Porkbun at $11.81, Dynadot at $10.88, and Spaceship at $8.88 renewing at $9.98. Namecheap's Beast Mode handles bulk searches of up to 5,000 names. Cloudflare's free plan is the default DNS layer. The workflow is to quick-scan records, swap in two nameservers, disable DNSSEC at the old registrar first, set MX and TXT records to gray-cloud, and wait anywhere from minutes to 48 hours. The disagreements are sharp. Cloudflare is non-refundable and locks nameservers. One reviewer reports a 4-day Porkbun refund window and another reports none. Luka Knows has demoted both Porkbun and Dynadot over support problems and domain-snatching reports. [SEARCHLIGHT HQ — RClpPcLHviU @ 00:00:30]",
       "key_metrics": [
         {
           "label": "Cloudflare Registrar .com At-Cost Price",
@@ -996,7 +1004,7 @@
           "value": "$11.17 to register, renew, or transfer in",
           "confidence": "attributed_practitioner_claim",
           "context": "Design Guy's published-price comparison put Cloudflare 64 cents under Porkbun's $11.81 on all three .com price rounds.",
-          "source": "Design Guy ([mMGvtO-bkPI @ 00:00:59])"
+          "source": "[Design Guy — mMGvtO-bkPI @ 00:00:59]"
         },
         {
           "label": "Porkbun .com Flat Registration and Renewal",
@@ -1004,7 +1012,7 @@
           "value": "Approximately $11.81 per year including the ICANN fee",
           "confidence": "attributed_practitioner_claim",
           "context": "SEARCHLIGHT HQ reported that registration and renewal are generally the same price, so there is no jump after year one.",
-          "source": "SEARCHLIGHT HQ ([RClpPcLHviU @ 00:00:30])"
+          "source": "[SEARCHLIGHT HQ — RClpPcLHviU @ 00:00:30]"
         },
         {
           "label": "Spaceship .com Register vs Renew",
@@ -1012,7 +1020,7 @@
           "value": "$8.88 to register, $9.98 to renew",
           "confidence": "attributed_practitioner_claim",
           "context": "David Utke's live cart check on Spaceship, the Namecheap-run brand, with WHOIS protection included.",
-          "source": "David Utke ([UkMYRY9wDN0 @ 00:10:42])"
+          "source": "[David Utke — UkMYRY9wDN0 @ 00:10:42]"
         },
         {
           "label": "Reseller Margin Scaling Example",
@@ -1020,7 +1028,7 @@
           "value": "$5 gross margin x 10,000 registrations = $50,000",
           "confidence": "attributed_practitioner_claim",
           "context": "The Domain Reseller channel's hypothetical volume math, stated as figures before taxes, payment fees, and operating costs.",
-          "source": "Domain Reseller ([72rBKTbIECI @ 00:03:27])"
+          "source": "[Domain Reseller — 72rBKTbIECI @ 00:03:27]"
         }
       ],
       "sections": [
@@ -1625,7 +1633,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "f041879ec3a4f595"
+      "revision": "3cb4fcd78d931a07"
     },
     {
       "id": "Q3",
@@ -1639,7 +1647,7 @@
       "subtitle": "GoDaddy Auctions filters and bargain-bin salvage, ExpiredDomains.net and DomCop screening, NameJet/SnapNames backorders, Dynadot's aftermarket, SMS auction alerts, auction bidding tactics, live hunts, drop-catch ethics, and what drives expired inventory quality",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Expired-domain hunters converge on one clock and one discipline. GoDaddy's panel maps the cycle: a 10-day auction from day 26, a 5-day declining Closeout from day 36, registry release on day 43, and a public drop around day 75 to 80. Filters do the culling. ReviewUP and Scott Redgate strip numbers and hyphens and lock English .com, while Jamie Lewis calls expired lists 99% trash. The street economics are tight: a GoDaddy backorder places a $10 opening bid, credits cost just under $21, SnapNames runs about 79 per domain, and Closeouts bottom at $5. Practitioners split on bidding style. GoDaddy staff push proxy bids, while Affiliate Credo refuses to reveal a maximum. They also split on supply: Drew Rosner credits a registrar's net transfer-ins, not new registrations, for quality drops.",
+      "executive_summary": "Expired-domain hunters converge on one clock and one discipline. GoDaddy's panel maps the cycle: a 10-day auction from day 26, a 5-day declining Closeout from day 36, registry release on day 43, and a public drop around day 75 to 80. Filters do the culling. ReviewUP and Scott Redgate strip numbers and hyphens and lock English .com, while Jamie Lewis calls expired lists 99% trash. The street economics are tight: a GoDaddy backorder places a $10 opening bid, credits cost just under $21, SnapNames runs about 79 per domain, and Closeouts bottom at $5. Practitioners split on bidding style. GoDaddy staff push proxy bids, while Affiliate Credo refuses to reveal a maximum. They also split on supply: Drew Rosner credits a registrar's net transfer-ins, not new registrations, for quality drops. [ReviewUP — LqUB5Dr0vrE @ 00:00:14]",
       "key_metrics": [
         {
           "label": "Weekly GoDaddy expiring inventory",
@@ -1647,7 +1655,7 @@
           "value": "Usually over 400,000 expiring domains each week",
           "confidence": "attributed_practitioner_claim",
           "context": "Size of the GoDaddy Expired Domains list on expireddomains.net before any filters are applied",
-          "source": "ReviewUP ([LqUB5Dr0vrE @ 00:00:14])"
+          "source": "[ReviewUP — LqUB5Dr0vrE @ 00:00:14]"
         },
         {
           "label": "GoDaddy backorder credit cost",
@@ -1655,7 +1663,7 @@
           "value": "Just under $21 per credit, about $25 of value, tiering down to about $16-17",
           "confidence": "attributed_practitioner_claim",
           "context": "A credit bundles the $10 opening bid and a .com registration worth about $15; volume tiers drop about $2 each",
-          "source": "GoDaddy ([OM_5VESPepY @ 00:15:23])"
+          "source": "[GoDaddy — OM_5VESPepY @ 00:15:23]"
         },
         {
           "label": "SnapNames drop-catch fee",
@@ -1663,7 +1671,7 @@
           "value": "About 79 per domain",
           "confidence": "attributed_practitioner_claim",
           "context": "Rob Kerry's catch fee at SnapNames, with a refund or rollover on a failed catch and an auction for contested names",
-          "source": "Ecommerce FM ([N8NOW92hCY4 @ 00:12:10])"
+          "source": "[Ecommerce FM — N8NOW92hCY4 @ 00:12:10]"
         },
         {
           "label": "Expired-domain flip return",
@@ -1671,7 +1679,7 @@
           "value": "$35,000 on $280 invested",
           "confidence": "attributed_practitioner_claim",
           "context": "getsober.org was built into a starter blog with a Freelancer dev and a ChatGPT logo, then sold on Flippa",
-          "source": "Jamie Lewis ([h0uYdy4XIdY @ 00:14:56])"
+          "source": "[Jamie Lewis — h0uYdy4XIdY @ 00:14:56]"
         }
       ],
       "sections": [
@@ -2290,7 +2298,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "1ada1e57f22ea1ac"
+      "revision": "df7059829dc9b8bd"
     },
     {
       "id": "Q4",
@@ -2304,7 +2312,7 @@
       "subtitle": "Backlink checkers (Ahrefs, Semrush, Ubersuggest, OpenSEO, free tools), toxic and spam link detection, link audits, safe use of expired-domain links, Archive.org analysis, archive vs WHOIS birth year, and Wayback content restoration for PBN rebuilds",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Aged-domain operators agree on one gate: domain scores mislead, and page-level and history-level evidence decides the bid. SearchGAPMethod found 44 of 49 entries on a top-ranking free backlinks list passed DR, but only 15 passed six live link checks, a 31% pass rate. Frey Chu passed on a DR59 magpress.com after spotting zero-traffic best links and referring domains doubling from 1,900 to 4,000 in under a year. Affiliate Credo, Shawna Newman and SERPSUPPORT treat Wayback history as a hard filter: no archive index, hidden redirects, or casino and pharma anchors kill the deal. Street tooling runs from Ahrefs and Semrush to expireddomains.com ABY/WBY columns and Abbas Ravji's Wayback Machine Downloader. The split: Ravji restores old content verbatim to mask the ownership change, while SERPSUPPORT says rebuilding for links breaks Google's expired domain abuse policy.",
+      "executive_summary": "Aged-domain operators agree on one gate: domain scores mislead, and page-level and history-level evidence decides the bid. SearchGAPMethod found 44 of 49 entries on a top-ranking free backlinks list passed DR, but only 15 passed six live link checks, a 31% pass rate. Frey Chu passed on a DR59 magpress.com after spotting zero-traffic best links and referring domains doubling from 1,900 to 4,000 in under a year. Affiliate Credo, Shawna Newman and SERPSUPPORT treat Wayback history as a hard filter: no archive index, hidden redirects, or casino and pharma anchors kill the deal. Street tooling runs from Ahrefs and Semrush to expireddomains.com ABY/WBY columns and Abbas Ravji's Wayback Machine Downloader. The split: Ravji restores old content verbatim to mask the ownership change, while SERPSUPPORT says rebuilding for links breaks Google's expired domain abuse policy. [SERPSUPPORT — _rpmkLdcJvc @ 00:04:42]",
       "key_metrics": [
         {
           "label": "Free Backlink List Live Pass Rate",
@@ -2312,7 +2320,7 @@
           "value": "31% (15 of 49 entries passed all six checks; 44 of 49 passed DR)",
           "confidence": "attributed_practitioner_claim",
           "context": "SearchGAPMethod ran status, pricing, indexed profile page, rel attribute, robots meta and traffic checks on every entry of the number one Google result for free backlinks: 15 pass, 29 fail, 5 unverified behind bot walls.",
-          "source": "SearchGAPMethod ([UXycltw74Bw @ 00:05:05])"
+          "source": "[SearchGAPMethod — UXycltw74Bw @ 00:05:05]"
         },
         {
           "label": "Referring Domain Spike Red Flag",
@@ -2320,7 +2328,7 @@
           "value": "1,900 to 4,000 referring domains in roughly 9-10 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Frey Chu read the Ahrefs referring-domain line on magpress.com from June 2015 to spring 2016, followed by a traffic spike and crash, and passed on the DR59 expired domain.",
-          "source": "Frey Chu ([mHkLfhpVYqc @ 00:09:08])"
+          "source": "[Frey Chu — mHkLfhpVYqc @ 00:09:08]"
         },
         {
           "label": "Cross-Tool Backlink Count Spread",
@@ -2328,7 +2336,7 @@
           "value": "14.9K (SE Ranking) to 65.62K (SEO Review Tools), roughly a 4x multiplier",
           "confidence": "attributed_practitioner_claim",
           "context": "Edvido ran the same site through 11 free backlink checkers on one afternoon; Majestic showed about 21.8K and Ahrefs 35K for the identical URL.",
-          "source": "Edvido ([XjoQwN4FcDU @ 00:01:32])"
+          "source": "[Edvido — XjoQwN4FcDU @ 00:01:32]"
         },
         {
           "label": "Purchased Backlinks Still Live",
@@ -2336,7 +2344,7 @@
           "value": "54% of 650 rechecked backlinks",
           "confidence": "attributed_practitioner_claim",
           "context": "Ajit Sahane's team rechecked 650 of their own backlinks from Google Search Console and found only 54% still live, with the rest removed, nofollowed, or sitting on unindexed pages.",
-          "source": "Ajit Sahane | AI SEO, Backlinks & Websites ([4HSXReKgl4o @ 00:00:40])"
+          "source": "Ajit Sahane | [AI SEO, Backlinks & Websites — 4HSXReKgl4o @ 00:00:40]"
         }
       ],
       "sections": [
@@ -2939,7 +2947,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "a64a3a48ed31b7de"
+      "revision": "2f671d79f0dcd151"
     },
     {
       "id": "Q5",
@@ -2953,7 +2961,7 @@
       "subtitle": "Whether EMDs still rank in Google and AI answers, good vs bad backlinks, the VPN.com 7-figure acquisition lessons, the Forbes EMD valuation debate, startup brand acquisition, one-word value, three pricing frames, and reading appraisals correctly",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Brokers and SEO operators agree that generic exact-match and one-word .coms are scarce assets whose power now comes from consumer trust and click share more than algorithm favoritism. Andrew Rosener values them from exact-match AdWords volume above 1,000 monthly searches, CPC and an 85% top-organic capture rate, then pitches buyers on lost revenue and bridges budget gaps with option-plus-lease deals carrying $25-50K deposits on $500K names. Michael Gargiulo paid $1M for vpn.com after four years and claims his dollar of spend equals a rival's ten. SEO operators run cheap satellite EMDs capped near $400 and still insist content, links and reviews do the ranking. Disagreement is sharp: PPC Better says EMDs have had no SEO benefit since 2012, while Rosener predicts a rebound and Quaid calls the advantage massive.",
+      "executive_summary": "Brokers and SEO operators agree that generic exact-match and one-word .coms are scarce assets whose power now comes from consumer trust and click share more than algorithm favoritism. Andrew Rosener values them from exact-match AdWords volume above 1,000 monthly searches, CPC and an 85% top-organic capture rate, then pitches buyers on lost revenue and bridges budget gaps with option-plus-lease deals carrying $25-50K deposits on $500K names. Michael Gargiulo paid $1M for vpn.com after four years and claims his dollar of spend equals a rival's ten. SEO operators run cheap satellite EMDs capped near $400 and still insist content, links and reviews do the ranking. Disagreement is sharp: PPC Better says EMDs have had no SEO benefit since 2012, while Rosener predicts a rebound and Quaid calls the advantage massive. [Edward Sturm — MvbVisdUAZ0 @ 00:25:54]",
       "key_metrics": [
         {
           "label": "Exact-Match Search Volume Floor",
@@ -2961,7 +2969,7 @@
           "value": "More than 1,000 exact-match searches per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Rosener's minimum threshold for a generic keyword .com to carry traffic-based value; some buyers accept 200-300 or none, and the highest he has seen is about 11M.",
-          "source": "domainsherpa ([HfWOYwPZ1HU @ 00:11:38])"
+          "source": "[domainsherpa — HfWOYwPZ1HU @ 00:11:38]"
         },
         {
           "label": "Top Organic Click Capture",
@@ -2969,7 +2977,7 @@
           "value": "75-90% of clicks, roughly 85%",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of clicks Rosener assigns to the number one organic spot when converting exact-match volume into visits; sponsored links get far fewer.",
-          "source": "domainsherpa ([HfWOYwPZ1HU @ 00:13:01])"
+          "source": "[domainsherpa — HfWOYwPZ1HU @ 00:13:01]"
         },
         {
           "label": "EMD Spend Leverage",
@@ -2977,7 +2985,7 @@
           "value": "$1 of EMD spend equals $10 for a non-exact-match brand",
           "confidence": "attributed_practitioner_claim",
           "context": "Gargiulo's claim for vpn.com, alongside 3-5x the click-through rate of competitors.",
-          "source": "domainsherpa ([J6_UP-VNOco @ 00:14:45])"
+          "source": "[domainsherpa — J6_UP-VNOco @ 00:14:45]"
         },
         {
           "label": "Purchase Option Deposit",
@@ -2985,7 +2993,7 @@
           "value": "$25-50K on a $500K domain",
           "confidence": "attributed_practitioner_claim",
           "context": "Rosener's appropriate deposit to buy a five-year purchase option, paired with a lease of roughly 0.5-1% of price per month.",
-          "source": "MarkUpgrade ([8mDbRg8x4DA @ 00:33:51])"
+          "source": "[MarkUpgrade — 8mDbRg8x4DA @ 00:33:51]"
         }
       ],
       "sections": [
@@ -3606,7 +3614,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "089e687ab2942298"
+      "revision": "84a2872865a7413e"
     },
     {
       "id": "Q6",
@@ -3620,7 +3628,7 @@
       "subtitle": "User-submitted portfolio critiques, appraised vs market value, DotDB end-user research, moonshot pricing, whether price changes trigger sales, the biggest investor mistakes, Adam Dicker's valuation tools, making money on the buy, and premium sale breakdowns (Techno.com)",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "The DomainSherpa Valuation Room panel, with Drew Rosener, Shane Cultra, Michael Cyger, Adam Dicker and Andrew Allemann, agrees on one core rule: profit is set on the buy. Value comes from an identifiable end-user pool, not from automated appraisals. Rosener pays at most 10% of resale for illiquid names and 30-50% for liquid ones. Dicker counts potential buyers and the advertisers already paying for the keyword. Allemann bulk-checks DotDB for registrations across TLDs and live companies. Portfolio reviews usually end with most hand-registrations dropped and the renewal money moved into $1K-5K names. The disagreements are sharp. Rosener treats $25K as table stakes for payments, crypto and AI names, while Cultra cuts brandables to clear 10-20K names for cash flow. appraise.net numbers are quoted on nearly every show, yet Dicker puts zero value on online appraisals.",
+      "executive_summary": "The DomainSherpa Valuation Room panel, with Drew Rosener, Shane Cultra, Michael Cyger, Adam Dicker and Andrew Allemann, agrees on one core rule: profit is set on the buy. Value comes from an identifiable end-user pool, not from automated appraisals. Rosener pays at most 10% of resale for illiquid names and 30-50% for liquid ones. Dicker counts potential buyers and the advertisers already paying for the keyword. Allemann bulk-checks DotDB for registrations across TLDs and live companies. Portfolio reviews usually end with most hand-registrations dropped and the renewal money moved into $1K-5K names. The disagreements are sharp. Rosener treats $25K as table stakes for payments, crypto and AI names, while Cultra cuts brandables to clear 10-20K names for cash flow. appraise.net numbers are quoted on nearly every show, yet Dicker puts zero value on online appraisals. [HostMaria — anQ8Zjhrg_M @ 00:06:02]",
       "key_metrics": [
         {
           "label": "Illiquid-Name Buy Ceiling",
@@ -3628,7 +3636,7 @@
           "value": "No more than 10% of expected resale for illiquid names; 30-50% for liquid names",
           "confidence": "attributed_practitioner_claim",
           "context": "Rosener's acquisition rule at Media Options. Diagnose.com, worth about $100-150K retail, gets a bid of about $30-35K.",
-          "source": "domainsherpa ([KZqosumnXfg @ 01:09:57])"
+          "source": "[domainsherpa — KZqosumnXfg @ 01:09:57]"
         },
         {
           "label": "Lifetime Sell-Through Behind the 10x Rule",
@@ -3636,7 +3644,7 @@
           "value": "About 10% of a portfolio sells in an investor's lifetime, so asks carry roughly 10x",
           "confidence": "attributed_practitioner_claim",
           "context": "Rosener used this rule while reviewing a listener portfolio and set a roughly $250K ask on Timeless.com.",
-          "source": "domainsherpa ([cb-n0okmiuw @ 00:17:23])"
+          "source": "[domainsherpa — cb-n0okmiuw @ 00:17:23]"
         },
         {
           "label": "Minimum Viable Portfolio",
@@ -3644,7 +3652,7 @@
           "value": "$5K-$25K",
           "confidence": "attributed_practitioner_claim",
           "context": "A panelist's floor for getting consistent sales. The advice is to buy names with 2-3 active bidders, which implies liquidity within 10-20% of cost.",
-          "source": "domainsherpa ([KYAHTsYNIPI @ 00:39:42])"
+          "source": "[domainsherpa — KYAHTsYNIPI @ 00:39:42]"
         },
         {
           "label": "Repricing Test Outcome",
@@ -3652,7 +3660,7 @@
           "value": "About 50 names repriced; one lowered-price sale versus three raised-price sales in under a month",
           "confidence": "attributed_practitioner_claim",
           "context": "Every name in the test had received Afternic inquiries or offers in the prior 60-90 days. Most prices went up 10-15%, and 15-20 were lowered.",
-          "source": "domainsherpa ([DLZJeUWhf3I @ 00:52:42])"
+          "source": "[domainsherpa — DLZJeUWhf3I @ 00:52:42]"
         }
       ],
       "sections": [
@@ -4255,7 +4263,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "ae538b9a3378a8f7"
+      "revision": "343a70aeaa52ca76"
     },
     {
       "id": "Q7",
@@ -4269,7 +4277,7 @@
       "subtitle": "The Dan.com outbound method, finding end users with DotOutbound, outreach scripts and team training, what brokers require before taking a name, end-user mindset, interest vs desire, buyer-side negotiation, GoDaddy's premium consultant model, and broker journeys (Media Options, Brent Brokerage)",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Brokers and outbound sellers converge on one rule: name the buyer before you buy or pitch. Zuiker, Conkle and Saw.com's Jeff Gabriel all screen for obvious end users, while Harbin and Rosener push quality over volume, citing 1–5% passive sell-through and $15K yearly renewals per 1,000 names. Street mechanics are precise: Yogi Solanki mines Google pages 1–20, withholds price in the first email, follows up every third day up to three times, and closes $300–700 deals through Dan at about 9% versus GoDaddy's 20%. Alex Verdea imports how-much replies as Dan leads, offers installments and caps discounts at 10%. Disagreements are sharp: Chris Zuiker gives a price when asked while Eisler and Yogi make buyers raise it first, and Chandler Bolt tells buyers never to hire the brokers that GoDaddy's Joe recommends.",
+      "executive_summary": "Brokers and outbound sellers converge on one rule: name the buyer before you buy or pitch. Zuiker, Conkle and Saw.com's Jeff Gabriel all screen for obvious end users, while Harbin and Rosener push quality over volume, citing 1–5% passive sell-through and $15K yearly renewals per 1,000 names. Street mechanics are precise: Yogi Solanki mines Google pages 1–20, withholds price in the first email, follows up every third day up to three times, and closes $300–700 deals through Dan at about 9% versus GoDaddy's 20%. Alex Verdea imports how-much replies as Dan leads, offers installments and caps discounts at 10%. Disagreements are sharp: Chris Zuiker gives a price when asked while Eisler and Yogi make buyers raise it first, and Chandler Bolt tells buyers never to hire the brokers that GoDaddy's Joe recommends. [Chandler Bolt — NheyTdmBlH0 @ 00:04:08]",
       "key_metrics": [
         {
           "label": "Passive Sell-Through Rate",
@@ -4277,7 +4285,7 @@
           "value": "1–5% of names per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Brian Harbin's estimate for investors who wait for inbound buyers; 1,000 domains might only sell a handful each year.",
-          "source": "Brooks Conkle // Build Income Streams ([uIsWkqUglS4 @ 00:10:09])"
+          "source": "[Brooks Conkle // Build Income Streams — uIsWkqUglS4 @ 00:10:09]"
         },
         {
           "label": "Marketplace Commission Spread",
@@ -4285,7 +4293,7 @@
           "value": "GoDaddy 20% vs. Dan about 9%",
           "confidence": "attributed_practitioner_claim",
           "context": "Yogi Solanki's reason for moving outbound closes from GoDaddy Buy Now links to Dan once buyer trust was established.",
-          "source": "kickstartcommerce ([yMsNlST-y9M @ 00:43:04])"
+          "source": "[kickstartcommerce — yMsNlST-y9M @ 00:43:04]"
         },
         {
           "label": "Follow-Up Cadence",
@@ -4293,7 +4301,7 @@
           "value": "Every third day, no more than 3 follow-ups",
           "confidence": "attributed_practitioner_claim",
           "context": "Yogi Solanki follows up only with recipients who open the first email, then lists the name everywhere and re-pitches after about 3 months.",
-          "source": "kickstartcommerce ([gQJxEyrhqec @ 00:38:36])"
+          "source": "[kickstartcommerce — gQJxEyrhqec @ 00:38:36]"
         },
         {
           "label": "Share of Replies Asking Price",
@@ -4301,7 +4309,7 @@
           "value": "About 80% of replies are 'how much'",
           "confidence": "attributed_practitioner_claim",
           "context": "Jason Eisler lets the buyer raise price first and reports most outbound replies open with a price question.",
-          "source": "kickstartcommerce ([gQJxEyrhqec @ 01:06:01])"
+          "source": "[kickstartcommerce — gQJxEyrhqec @ 01:06:01]"
         }
       ],
       "sections": [
@@ -4922,7 +4930,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "4d044a46ed439805"
+      "revision": "dde16f354d3c527c"
     },
     {
       "id": "Q8",
@@ -4936,7 +4944,7 @@
       "subtitle": "Step-by-step Afternic listing and payment setup, Fast Transfer and the GoDaddy integration, Afternic masterclass tips and criticisms, Sedo Buy Now vs Make Offer settings, listing DropCatch and NameBright purchases, and Atom listing tutorials",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Sellers working Afternic, Sedo, and Atom converge on one playbook: list once on Afternic to syndicate across a network of 120-plus reseller partners, put a Buy Now price on everything possible, opt into fast transfer, and run a for-sale lander so brokers can work inbound leads. Afternic's sales team reports over 60% of sub-$10,000 sales close within 48 hours, and says a 1,500-name sample climbs from about 2 to 10-13 sales a year once it is priced, fast-transfer enabled, and bannered. Sedo says Buy Now listings sell three times more often than make-offer listings. Commission math splits the field: Afternic drops from 25% to 15% on its nameservers, while Atom charges 7.5% standard. Reza Taheri moved every name to Atom after an Afternic transfer sat pending for 12 days.",
+      "executive_summary": "Sellers working Afternic, Sedo, and Atom converge on one playbook: list once on Afternic to syndicate across a network of 120-plus reseller partners, put a Buy Now price on everything possible, opt into fast transfer, and run a for-sale lander so brokers can work inbound leads. Afternic's sales team reports over 60% of sub-$10,000 sales close within 48 hours, and says a 1,500-name sample climbs from about 2 to 10-13 sales a year once it is priced, fast-transfer enabled, and bannered. Sedo says Buy Now listings sell three times more often than make-offer listings. Commission math splits the field: Afternic drops from 25% to 15% on its nameservers, while Atom charges 7.5% standard. Reza Taheri moved every name to Atom after an Afternic transfer sat pending for 12 days. [The How-To Learning Academy — r3zrQNCo_eU @ 00:01:37]",
       "key_metrics": [
         {
           "label": "Afternic Commission With Afternic Nameservers",
@@ -4944,7 +4952,7 @@
           "value": "15% instead of the standard 25%",
           "confidence": "attributed_practitioner_claim",
           "context": "Afternic dashboard warning shown while pricing a newly added domain: pointing to Afternic nameservers reduces the commission rate.",
-          "source": "Web Whizz ([UPcwro2bxDg @ 00:04:02])"
+          "source": "[Web Whizz — UPcwro2bxDg @ 00:04:02]"
         },
         {
           "label": "Atom Listing Commission Tiers",
@@ -4952,7 +4960,7 @@
           "value": "7.5% standard vs 15% Plus",
           "confidence": "attributed_practitioner_claim",
           "context": "Upgrading an Atom listing from standard to Plus doubles the commission; Premium requires Atom approval.",
-          "source": "ReviewUP ([Tf5gRH1YWFE @ 00:00:31])"
+          "source": "[ReviewUP — Tf5gRH1YWFE @ 00:00:31]"
         },
         {
           "label": "Priced Sub-$10,000 Sales Closing Fast",
@@ -4960,7 +4968,7 @@
           "value": "Over 60% close within 48 hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Afternic sales team data on domains priced under $10,000; close percentage drops significantly on day three.",
-          "source": "GoDaddy ([PPJ8y-pwY38 @ 00:07:28])"
+          "source": "[GoDaddy — PPJ8y-pwY38 @ 00:07:28]"
         },
         {
           "label": "Buy Now vs Make Offer Sell-Through",
@@ -4968,7 +4976,7 @@
           "value": "Buy Now listings 3x more likely to sell",
           "confidence": "attributed_practitioner_claim",
           "context": "Sedo research comparing Buy Now listings with standard make-offer listings on its marketplace.",
-          "source": "Sedo.com, LLC ([XPj2Qjpi55Y @ 00:00:15])"
+          "source": "[Sedo.com, LLC — XPj2Qjpi55Y @ 00:00:15]"
         }
       ],
       "sections": [
@@ -5589,7 +5597,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "1198603b83c097ef"
+      "revision": "dd900dcbee77a3b7"
     },
     {
       "id": "Q9",
@@ -5603,7 +5611,7 @@
       "subtitle": "Escrow.com transaction flows and safety, contract vs escrow terms, domain leasing with Brian Tharp, Afternic 14-month and Efty lease-to-own setup, DaaZ installments, WordPress for-sale plugins, Escrow.com market reports (.AI vs .com), fake $50K offer scams, and seven seller mistakes",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "The working closers all run the same spine: the buyer funds escrow first, funds get verified, and only then does the domain move. Escrow.com dominates the stack, and Matt Barrie sizes it at roughly $400-600M a year. Afternic, Efty/Dan, DaaZ and Escrow.com domain holding turn lease-to-own into a sales lever. The mechanics are concrete. Afternic's 14-month lander term carries a 5% discount. Dan runs 2-60 month plans. Escrow.com holding deals run up to 5 years 11 months with a 5-business-day default cure. DNH reports about 3,000 deals averaging about $230K at a 3.6% default rate. The disagreements center on term length, lease-only versus lease-to-own, and Escrow.com's service. Drew Rosner says price doubled while service slipped. Make Money Anthony had $3,600 frozen for a month when a seller went silent.",
+      "executive_summary": "The working closers all run the same spine: the buyer funds escrow first, funds get verified, and only then does the domain move. Escrow.com dominates the stack, and Matt Barrie sizes it at roughly $400-600M a year. Afternic, Efty/Dan, DaaZ and Escrow.com domain holding turn lease-to-own into a sales lever. The mechanics are concrete. Afternic's 14-month lander term carries a 5% discount. Dan runs 2-60 month plans. Escrow.com holding deals run up to 5 years 11 months with a 5-business-day default cure. DNH reports about 3,000 deals averaging about $230K at a 3.6% default rate. The disagreements center on term length, lease-only versus lease-to-own, and Escrow.com's service. Drew Rosner says price doubled while service slipped. Make Money Anthony had $3,600 frozen for a month when a seller went silent. [domainsherpa — Y1dwwAJKRdg @ 01:05:33]",
       "key_metrics": [
         {
           "label": "Afternic 14-Month Lease-to-Own Discount",
@@ -5611,7 +5619,7 @@
           "value": "5% discount at a 14-month custom term",
           "confidence": "attributed_practitioner_claim",
           "context": "The Afternic custom term picker shows the discount for each term length. Fourteen months carries 5%. The term was adopted after Andrew Allemann's 2025 sales review.",
-          "source": "GoDaddy Domain Academy ([Osg5qiW8qYI @ 00:01:24])"
+          "source": "[GoDaddy Domain Academy — Osg5qiW8qYI @ 00:01:24]"
         },
         {
           "label": "DNH Lease-to-Own Default Rate",
@@ -5619,7 +5627,7 @@
           "value": "About 3.6% default rate with roughly 0% loss",
           "confidence": "attributed_practitioner_claim",
           "context": "Reported across about 3,000 DNH vendor-financing transactions averaging about $230K, out of $670 million in total DNH volume.",
-          "source": "domainsherpa ([Y1dwwAJKRdg @ 01:05:33])"
+          "source": "[domainsherpa — Y1dwwAJKRdg @ 01:05:33]"
         },
         {
           "label": "Escrow.com Fee Floor",
@@ -5627,7 +5635,7 @@
           "value": "As low as 0.89%",
           "confidence": "attributed_practitioner_claim",
           "context": "Brian Tharp contrasts escrow with card and PayPal payments. Escrow leaves sellers with no chargeback exposure, while card and PayPal buyers can charge back for up to six months.",
-          "source": "kickstartcommerce ([IJ9lx010Yps @ 00:36:35])"
+          "source": "[kickstartcommerce — IJ9lx010Yps @ 00:36:35]"
         },
         {
           "label": "Escrow.com Default Cure Period",
@@ -5635,7 +5643,7 @@
           "value": "5 business days, adjustable",
           "confidence": "attributed_practitioner_claim",
           "context": "This is the default window on domain holding and lease deals before a missed payment counts as a default. It can be extended, for example to 15 days, or paired with late fees.",
-          "source": "kickstartcommerce ([IJ9lx010Yps @ 00:24:58])"
+          "source": "[kickstartcommerce — IJ9lx010Yps @ 00:24:58]"
         }
       ],
       "sections": [
@@ -6254,7 +6262,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "ae090d3a15592c7a"
+      "revision": "5f87e866808bb112"
     },
     {
       "id": "Q10",
@@ -6268,7 +6276,7 @@
       "subtitle": "Parking setup with Voodoo, Bodis, ParkLogic, Namecheap, and Domain Notebook, monetization options beyond parking, embarking, viability for low-traffic names, Cloudflare DNS pointing, and the dark side of parking (typo traffic, malicious redirects)",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Parking operators agree on the core loop: point a domain's nameservers or DNS records at a parking service, let it serve a keyword-matched ad lander, and collect a revenue share on every click while the name sits for sale. David Utke treats it as a portfolio game where 100 names at $5 a month yield $500 a month, while Michael Gilmour of ParkLogic routes each visit through a 100-millisecond auction because the best single provider wins only 25% of traffic. Payout floors run $20 at Sedo and $25 at Domain Notebook, and ParkLogic gates entry at $250 a month in existing revenue. The fault lines are sharp: Semantic Mastery's Bradley has never earned a penny from parking, Braden Pollock says parking revenue is going into the toilet, and USENIX researchers classified about 45% of parking traffic as click fraud.",
+      "executive_summary": "Parking operators agree on the core loop: point a domain's nameservers or DNS records at a parking service, let it serve a keyword-matched ad lander, and collect a revenue share on every click while the name sits for sale. David Utke treats it as a portfolio game where 100 names at $5 a month yield $500 a month, while Michael Gilmour of ParkLogic routes each visit through a 100-millisecond auction because the best single provider wins only 25% of traffic. Payout floors run $20 at Sedo and $25 at Domain Notebook, and ParkLogic gates entry at $250 a month in existing revenue. The fault lines are sharp: Semantic Mastery's Bradley has never earned a penny from parking, Braden Pollock says parking revenue is going into the toilet, and USENIX researchers classified about 45% of parking traffic as click fraud. [David Utke — ck1VMki_11Q @ 00:02:24]",
       "key_metrics": [
         {
           "label": "Per-Domain Parking Revenue Target",
@@ -6276,7 +6284,7 @@
           "value": "$5+/month per domain; 100 domains x $5 = $500/month passive",
           "confidence": "attributed_practitioner_claim",
           "context": "Utke's 80/20 portfolio math: of 100 parked names, 5-10 earn $1-5/month and 1-2 earn $10+, so the operating goal is a $5 monthly floor per domain.",
-          "source": "David Utke ([ck1VMki_11Q @ 00:02:24])"
+          "source": "[David Utke — ck1VMki_11Q @ 00:02:24]"
         },
         {
           "label": "Best Single Provider Traffic Win Rate",
@@ -6284,7 +6292,7 @@
           "value": "25% of traffic (underperforms 75% of the time)",
           "confidence": "attributed_practitioner_claim",
           "context": "Gilmour's case for ParkLogic's 100 ms meta-auction across Sedo, Bodis, ParkingCrew and about 20 global ad networks instead of a single parking feed.",
-          "source": "HostMaria ([SE1nkvW6rGw @ 00:12:59])"
+          "source": "[HostMaria — SE1nkvW6rGw @ 00:12:59]"
         },
         {
           "label": "ParkLogic Entry Threshold",
@@ -6292,7 +6300,7 @@
           "value": "$250/month existing revenue; about 98% of applicants rejected",
           "confidence": "attributed_practitioner_claim",
           "context": "Minimum existing parking revenue required to apply to ParkLogic, with a typical 80% owner / 20% ParkLogic revenue split once approved.",
-          "source": "HostMaria ([SE1nkvW6rGw @ 00:34:40])"
+          "source": "[HostMaria — SE1nkvW6rGw @ 00:34:40]"
         },
         {
           "label": "Click Fraud Share of Parking Traffic",
@@ -6300,7 +6308,7 @@
           "value": "About 45% of classified traffic",
           "confidence": "attributed_practitioner_claim",
           "context": "Researchers posing as advertisers, traffic buyers and domain owners classified over 200,000 monetization chains; traffic spam was 38% and malware 2%.",
-          "source": "USENIX ([XyzbG8sP8iA @ 00:14:29])"
+          "source": "[USENIX — XyzbG8sP8iA @ 00:14:29]"
         }
       ],
       "sections": [
@@ -6903,7 +6911,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "f39328a789ae4d22"
+      "revision": "61e7cebec1e212f1"
     },
     {
       "id": "Q11",
@@ -6917,7 +6925,7 @@
       "subtitle": "UDRP vs ACPA, trademark requirements for complaints, USPTO checks, the Debevoise cybersquatting case, ICANN's role, the new gTLD program and 2026 round, Name Collision Observatory, IDNs, .WEB, .AI vs .SI speculation, and NFT/ENS domains",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Domain investors and dispute lawyers agree the UDRP is the trademark owner's default weapon: cheap, electronic, and fast. Doug Isenberg clocks a typical UDRP at about 60 days versus 259 days for the Debevoise ACPA judgment, Steven Rinehart quotes 34 to 44 days, and an NDDCamp panel prices a complainant's run at roughly $5,000 in lawyer fees plus a $1,500 filing fee. A Serbian investor lost kerosoft.co after filing no response to a $1,330 Forum complaint, and binance.ae, bought for $300,000, went to Binance via WIPO. On the extension side, ICANN cites $185,000 to apply while Dotup cites $227,000, and Miller abstains because most TLDs fail. Practitioners split on .si: James Booth tells companies to grab .si defensively under $5K, Amar Kuba calls the odds stacked against it, and NDDCamp warns of investor-to-investor predators.",
+      "executive_summary": "Domain investors and dispute lawyers agree the UDRP is the trademark owner's default weapon: cheap, electronic, and fast. Doug Isenberg clocks a typical UDRP at about 60 days versus 259 days for the Debevoise ACPA judgment, Steven Rinehart quotes 34 to 44 days, and an NDDCamp panel prices a complainant's run at roughly $5,000 in lawyer fees plus a $1,500 filing fee. A Serbian investor lost kerosoft.co after filing no response to a $1,330 Forum complaint, and binance.ae, bought for $300,000, went to Binance via WIPO. On the extension side, ICANN cites $185,000 to apply while Dotup cites $227,000, and Miller abstains because most TLDs fail. Practitioners split on .si: James Booth tells companies to grab .si defensively under $5K, Amar Kuba calls the odds stacked against it, and NDDCamp warns of investor-to-investor predators. [live NDDCamp — PdwE4T9wmMo @ 00:04:24]",
       "key_metrics": [
         {
           "label": "UDRP vs ACPA Time to Final Outcome",
@@ -6925,7 +6933,7 @@
           "value": "About 60 days (UDRP) vs 259 days (ACPA final judgment)",
           "confidence": "attributed_practitioner_claim",
           "context": "Doug Isenberg compared the Debevoise ACPA case, which took 8+ months to final judgment, against a typical UDRP decision, roughly 4x faster.",
-          "source": "GigaLaw - Doug Isenberg ([GI9Us2WWsAo @ 00:06:31])"
+          "source": "[GigaLaw - Doug Isenberg — GI9Us2WWsAo @ 00:06:31]"
         },
         {
           "label": "Complainant All-In UDRP Budget",
@@ -6933,7 +6941,7 @@
           "value": "About $5,000 lawyer fees plus $1,500 filing fee",
           "confidence": "attributed_practitioner_claim",
           "context": "NDDCamp panelists priced a complainant's UDRP run, contrasting it with 50,000 to 100,000 euros to buy a contested name outright.",
-          "source": "live NDDCamp ([PdwE4T9wmMo @ 00:41:15])"
+          "source": "[live NDDCamp — PdwE4T9wmMo @ 00:41:15]"
         },
         {
           "label": "New gTLD Application Fee",
@@ -6941,7 +6949,7 @@
           "value": "$227,000 per string",
           "confidence": "attributed_practitioner_claim",
           "context": "Dotup's 2026 registry cost stack, before a $10,000 to $100,000 yearly backend provider and a $25,000 annual ICANN fee; ICANN's earlier overview cited $185,000 or more.",
-          "source": "Dotup ICANN Accreditation Consulting ([UVaTuGEfJF8 @ 00:03:13])"
+          "source": "[Dotup ICANN Accreditation Consulting — UVaTuGEfJF8 @ 00:03:13]"
         },
         {
           "label": ".ai Resale Spread on Two-Word Names",
@@ -6949,7 +6957,7 @@
           "value": "Bought at $200-300, sold at $50-100K; .ai sells about 5x the .com",
           "confidence": "attributed_practitioner_claim",
           "context": "James Booth reported .ai resale economics, while noting a one-word .com is still worth about 4-5x the one-word .ai to mid-six-figure buyers.",
-          "source": "domainsherpa ([35YUAM-dUn0 @ 00:21:41])"
+          "source": "[domainsherpa — 35YUAM-dUn0 @ 00:21:41]"
         }
       ],
       "sections": [
@@ -7574,7 +7582,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "44afc4735f697eaf"
+      "revision": "fb7d47fb109db9f7"
     },
     {
       "id": "Q12",
@@ -7588,7 +7596,7 @@
       "subtitle": "Eight-figure sales stories (Tim Ferriss, Manic Millionaire), Peter Askew and Paul Nicks interviews, the $500 and $2K flipping challenges, Andrew Allemann's year in review, 15 years of lessons, the reality of a flipping business, building a portfolio, starting in Nigeria, plus off-niche capital lessons on margin-financed dividend portfolios and how investors evaluate startups",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Andrew Rosener's eight-figure domain brokerage to GoDaddy's $500 challenge converge on one spine: .com first, generic terms over trademarks, cheap sourcing from expiring and closeout inventory, and an annual sell-through of roughly 1-3% where one or two names carry the year. The mechanics are specific: Mike Zigger hunts $1-$50 GoDaddy closeouts, Manic Millionaire runs a three-bucket ladder from $30 buys listed at $299 up to $50K-$500K holds, Andrew Allemann logs 21 of 25 sales through Afternic plus $5-7K monthly lease-to-own income, and Rosener leases names at 0.5-1 point per month. Disagreements run hot: Peter Askew overbids 2-3x flippers because he develops, Manic says sell any offer above cost, Mike Zigger rejects tagging buyers on UDRP exposure, and parking is either dead or displaced by lease-to-own.",
+      "executive_summary": "Practitioners from Andrew Rosener's eight-figure domain brokerage to GoDaddy's $500 challenge converge on one spine: .com first, generic terms over trademarks, cheap sourcing from expiring and closeout inventory, and an annual sell-through of roughly 1-3% where one or two names carry the year. The mechanics are specific: Mike Zigger hunts $1-$50 GoDaddy closeouts, Manic Millionaire runs a three-bucket ladder from $30 buys listed at $299 up to $50K-$500K holds, Andrew Allemann logs 21 of 25 sales through Afternic plus $5-7K monthly lease-to-own income, and Rosener leases names at 0.5-1 point per month. Disagreements run hot: Peter Askew overbids 2-3x flippers because he develops, Manic says sell any offer above cost, Mike Zigger rejects tagging buyers on UDRP exposure, and parking is either dead or displaced by lease-to-own. [Manic Millionaire — rMXyBJCRlDQ @ 00:14:59]",
       "key_metrics": [
         {
           "label": "Annual Portfolio Sell-Through Rate",
@@ -7596,7 +7604,7 @@
           "value": "1-3% of a portfolio per year (roughly 2 of every 100 names)",
           "confidence": "attributed_practitioner_claim",
           "context": "Typical share of a domain portfolio that sells in a given year, framed as a lottery ticket business with a holding cost",
-          "source": "Ownerly ([xPtTNJU_OGE @ 00:02:01])"
+          "source": "[Ownerly — xPtTNJU_OGE @ 00:02:01]"
         },
         {
           "label": "Afternic Share of Annual Sales",
@@ -7604,7 +7612,7 @@
           "value": "21 of 25 sales; about 60% of revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "Venue breakdown of Allemann's sales year to date, with the remainder split across Sedo, Spaceship and saw.com",
-          "source": "Andrew Allemann ([E4jnQONuo6E @ 00:15:21])"
+          "source": "[Andrew Allemann — E4jnQONuo6E @ 00:15:21]"
         },
         {
           "label": "Domain Lease Pricing",
@@ -7612,7 +7620,7 @@
           "value": "5-10% option fee credited to strike; 0.5-1 point per month lease, not credited",
           "confidence": "attributed_practitioner_claim",
           "context": "Exclusive fixed-price option held at escrow.com, default five-year term; a $100K name yields $500-1,000 per month",
-          "source": "Tim Ferriss ([ApCGeST90RA @ 01:03:55])"
+          "source": "[Tim Ferriss — ApCGeST90RA @ 01:03:55]"
         },
         {
           "label": "Challenge Starting Capital",
@@ -7620,7 +7628,7 @@
           "value": "$500 per investor, one-year contest, only cash from sales counts",
           "confidence": "attributed_practitioner_claim",
           "context": "Rules of the GoDaddy Domain Academy $500 investing challenge ending April 15",
-          "source": "GoDaddy Domain Academy ([d1VjM9-Tyig @ 00:00:00])"
+          "source": "[GoDaddy Domain Academy — d1VjM9-Tyig @ 00:00:00]"
         }
       ],
       "sections": [
@@ -8223,11 +8231,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "1f92b96a75c7285a"
+      "revision": "838eda5884a2c8c4"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 71909,
+  "total_word_count": 71979,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol017_domain_investing_corpus.json.",
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:28Z"
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners running authorized-dealer stores converge on one model: list $1,000-plus products from established US brands, collect the customer's money first, and let the supplier ship within days. Margins cluster at 15-30%, with Joe Verschoor putting realistic net at 15-20% of revenue. Google Shopping is the near-universal traffic engine, with Meta pushed to remarketing. Street mechanics are specific: validate demand with WordStream or Semrush, confirm evergreen trends, count thriving online-only dealers through Similarweb math, and insist on strict MAP. Kenny's store hit about $207,953 in a month on $4,376.72 of ad spend; Brook Hiddink did about $4.7M in 16 months. Disagreements center on the price floor, competitor counts, conversion assumptions of 0.5% versus 1%, and whether cold-email B2B can replace paid ads entirely.
+Practitioners running authorized-dealer stores converge on one model: list $1,000-plus products from established US brands, collect the customer's money first, and let the supplier ship within days. Margins cluster at 15-30%, with Joe Verschoor putting realistic net at 15-20% of revenue. Google Shopping is the near-universal traffic engine, with Meta pushed to remarketing. Street mechanics are specific: validate demand with WordStream or Semrush, confirm evergreen trends, count thriving online-only dealers through Similarweb math, and insist on strict MAP. Kenny's store hit about $207,953 in a month on $4,376.72 of ad spend; Brook Hiddink did about $4.7M in 16 months. Disagreements center on the price floor, competitor counts, conversion assumptions of 0.5% versus 1%, and whether cold-email B2B can replace paid ads entirely. [built with ali — pbk_t9e4Xpo @ 00:23:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Single-Month Store Revenue vs Ad Spend | About $207,953 revenue on $4,376.72 ad spend (about 47.5x ROAS) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Asonjf ([91zki-xXArY @ 00:37:42]) |
-| Realistic Net Margin on Gross Revenue | 15-20% net of all gross revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Verschoor ([5jY7d_1m1t0 @ 00:06:13]) |
-| First High-Ticket Store Run | $14k first sale, $177k in the next 39 days, about $4.7M in 16 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Theo Clarke Podcast ([8V2vAoy6GNA @ 00:03:41]) |
-| Multi-Year Store Sales and Peak Month | $8.3M in under 4 years; best month $474k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Natan ([YHmvKbjg81E @ 00:00:28]) |
+| Single-Month Store Revenue vs Ad Spend | About $207,953 revenue on $4,376.72 ad spend (about 47.5x ROAS) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Asonjf — 91zki-xXArY @ 00:37:42] |
+| Realistic Net Margin on Gross Revenue | 15-20% net of all gross revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Verschoor — 5jY7d_1m1t0 @ 00:06:13] |
+| First High-Ticket Store Run | $14k first sale, $177k in the next 39 days, about $4.7M in 16 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Theo Clarke Podcast — 8V2vAoy6GNA @ 00:03:41] |
+| Multi-Year Store Sales and Peak Month | $8.3M in under 4 years; best month $474k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Natan — YHmvKbjg81E @ 00:00:28] |
 
 ## Section 1: The Practitioner Consensus
 

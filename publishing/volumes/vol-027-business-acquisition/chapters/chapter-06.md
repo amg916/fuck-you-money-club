@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-SBA lenders, brokers, and deal attorneys agree that the seller note is the most-used bridge between buyer cash and the purchase price. It keeps the seller's skin in the game, keeps the old owner answering the phone, and lowers the bank's exposure. The street baseline is a 90% SBA loan, 5% buyer cash, and a 5% seller note. Under the latest rule swing, that note only counts toward equity if it sits on full standby for the life of the loan and covers no more than half the required injection. Operators bridge the 10-year wait by grossing up the price by 5%, offering interest-only where the bank allows, or splitting large notes in two. Earnouts divide the room. Roland Frasier prefers them over any note, while Jason Paul Rogers says formal earnouts will not work with SBA and substitutes a consulting agreement.
+SBA lenders, brokers, and deal attorneys agree that the seller note is the most-used bridge between buyer cash and the purchase price. It keeps the seller's skin in the game, keeps the old owner answering the phone, and lowers the bank's exposure. The street baseline is a 90% SBA loan, 5% buyer cash, and a 5% seller note. Under the latest rule swing, that note only counts toward equity if it sits on full standby for the life of the loan and covers no more than half the required injection. Operators bridge the 10-year wait by grossing up the price by 5%, offering interest-only where the bank allows, or splitting large notes in two. Earnouts divide the room. Roland Frasier prefers them over any note, while Jason Paul Rogers says formal earnouts will not work with SBA and substitutes a consulting agreement. [Loan To Launch — OSZgayF9jHw @ 00:03:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Most Common SBA Capital Stack | 90% SBA loan / 5% buyer cash / 5% seller note | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Keira Hamilton ([7RAyVC1b9Pg @ 00:01:27]) |
-| Seller Note Cap Toward Equity Injection | No more than 50% of the required injection, on full standby for the life of the loan | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | JackQuisitions ([I6M8wAaqm5s @ 00:22:18]) |
-| Combined Debt Service Coverage Floor | 1.25x across SBA note plus seller note payments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Josh Kim ([W3nhTnkKZcU @ 00:04:29]) |
-| Earnout Affordability Ceiling | About 50% of available profit after debt service | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Roland Frasier ([onN8dTJIXAM @ 00:07:30]) |
+| Most Common SBA Capital Stack | 90% SBA loan / 5% buyer cash / 5% seller note | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keira Hamilton — 7RAyVC1b9Pg @ 00:01:27] |
+| Seller Note Cap Toward Equity Injection | No more than 50% of the required injection, on full standby for the life of the loan | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [JackQuisitions — I6M8wAaqm5s @ 00:22:18] |
+| Combined Debt Service Coverage Floor | 1.25x across SBA note plus seller note payments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Josh Kim — W3nhTnkKZcU @ 00:04:29] |
+| Earnout Affordability Ceiling | About 50% of available profit after debt service | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Roland Frasier — onN8dTJIXAM @ 00:07:30] |
 
 ## The Practitioner Consensus
 

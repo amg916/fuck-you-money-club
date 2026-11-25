@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Ricky Howard's client won a nine-figure contract as a subcontractor. James Walk won $42K of VA cooling-tower parts. David Packouz bid just under $300M on munitions. The practitioners behind these wins describe the same engine: find a live solicitation, phone subs for quotes, and price in the middle. A contracting officer told Kizzy Parks that the winning band is 7-25%. Walk won at 15% without being the lowest bidder. Packouz ran a 10-20% margin and came in $52M under the next bidder. Dr. Wes Fisher compresses execution into five days: list 15-20 opportunities, get a quote within 48 hours, then submit price, past performance and technical approach. Derek James says bids 10-20 are 'in the money.' The practitioners split on SAM versus USASpending, on whether certifications matter, on prime versus sub cash flow, and on how hard to mark up.
+Ricky Howard's client won a nine-figure contract as a subcontractor. James Walk won $42K of VA cooling-tower parts. David Packouz bid just under $300M on munitions. The practitioners behind these wins describe the same engine: find a live solicitation, phone subs for quotes, and price in the middle. A contracting officer told Kizzy Parks that the winning band is 7-25%. Walk won at 15% without being the lowest bidder. Packouz ran a 10-20% margin and came in $52M under the next bidder. Dr. Wes Fisher compresses execution into five days: list 15-20 opportunities, get a quote within 48 hours, then submit price, past performance and technical approach. Derek James says bids 10-20 are 'in the money.' The practitioners split on SAM versus USASpending, on whether certifications matter, on prime versus sub cash flow, and on how hard to mark up. [Kizzy Parks — AHQVro9N9HM @ 00:07:50]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Contracting-Officer Markup Sweet Spot | 7-25% middle band; 10-13% on gravel | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kizzy Parks ([etvo2gL7_Cs @ 00:02:23]) |
-| James Walk First Federal Win | About $42K in parts at a 15% markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kizzy Parks ([AHQVro9N9HM @ 00:08:02]) |
-| Packouz Munitions Bid Gap | Bid just under $300M, $52M under the next bidder, at a 10-20% margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kizzy Parks ([RrDUfb8vNms @ 00:10:46]) |
-| Teaming Outreach Hit Rate | 3 of 5 firms should say yes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovClose \| DoD Contract Academy ([z6ZNrmprd-o @ 00:04:59]) |
+| Contracting-Officer Markup Sweet Spot | 7-25% middle band; 10-13% on gravel | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — etvo2gL7_Cs @ 00:02:23] |
+| James Walk First Federal Win | About $42K in parts at a 15% markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — AHQVro9N9HM @ 00:08:02] |
+| Packouz Munitions Bid Gap | Bid just under $300M, $52M under the next bidder, at a 10-20% margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — RrDUfb8vNms @ 00:10:46] |
+| Teaming Outreach Hit Rate | 3 of 5 firms should say yes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovClose \| [DoD Contract Academy — z6ZNrmprd-o @ 00:04:59] |
 
 ## Section 1: The Practitioner Consensus
 

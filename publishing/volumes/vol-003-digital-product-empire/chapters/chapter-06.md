@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The common play is a related checkout add-on, a post-payment offer, and delivery tied to what the buyer actually purchased. Marketing Mark demonstrates a $27 checkout becoming $44 with a $17 bump; Maik Kleinert reports a $7 product producing a $57 order. The builders connect products, prices, page elements, acceptance buttons, and access workflows rather than stopping at persuasive copy. Their alternatives matter: Zero to Launch starts with a bump, Knola builds the upsell first, and SamCart distinguishes additive offers from prorated upgrades. Default selection, downsell structure, and funnel length also differ. Social Nest Marketing encounters oversized files, broken routing, and mismatched prices; Prompt On Fire warns that a purchase tag does not book a call.
+The common play is a related checkout add-on, a post-payment offer, and delivery tied to what the buyer actually purchased. Marketing Mark demonstrates a $27 checkout becoming $44 with a $17 bump; Maik Kleinert reports a $7 product producing a $57 order. The builders connect products, prices, page elements, acceptance buttons, and access workflows rather than stopping at persuasive copy. Their alternatives matter: Zero to Launch starts with a bump, Knola builds the upsell first, and SamCart distinguishes additive offers from prorated upgrades. Default selection, downsell structure, and funnel length also differ. Social Nest Marketing encounters oversized files, broken routing, and mismatched prices; Prompt On Fire warns that a purchase tag does not book a call. [Marketing Mark — qUqLPLYblBI @ 00:03:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| GoHighLevel checkout with bump | $27 + $17 = $44 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Marketing Mark ([qUqLPLYblBI @ 00:03:11]) |
-| DM-connected product bundle | $7 entry product; $57 three-product order | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Maik Kleinert \| Content-to-Conversion Systems ([pE2Z7vTYfSw @ 00:03:27]) |
-| SamCart bump acceptance benchmark | 30 to 40% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SamCart ([UxhtBuVj4gY @ 00:25:13]) |
-| Watercolor downsell payment schedule | $10 each month; three payments; zero trial period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zero to Launch ([PX4xnrhsmpM @ 00:11:46]) |
+| GoHighLevel checkout with bump | $27 + $17 = $44 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Marketing Mark — qUqLPLYblBI @ 00:03:11] |
+| DM-connected product bundle | $7 entry product; $57 three-product order | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Maik Kleinert \| [Content-to-Conversion Systems — pE2Z7vTYfSw @ 00:03:27] |
+| SamCart bump acceptance benchmark | 30 to 40% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SamCart — UxhtBuVj4gY @ 00:25:13] |
+| Watercolor downsell payment schedule | $10 each month; three payments; zero trial period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Zero to Launch — PX4xnrhsmpM @ 00:11:46] |
 
 ## The Practitioner Consensus
 

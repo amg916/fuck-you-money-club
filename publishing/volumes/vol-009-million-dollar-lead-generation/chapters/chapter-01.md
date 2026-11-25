@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners converge on one rule: define the buyer by the pain you fix, then cut the market until only accounts with active, budgeted, urgent pain remain. OGONJO Workbooks, Myk Pono and Connor Murray all build targeting from problems and outcomes rather than products or titles, while The Influence, WebFX and Misar AI put the company-level ICP filter ahead of persona work. The street mechanics are tight. Hunter's 31M-email data shows lists of 100 or fewer more than double replies. OGONJO scores 5 to 7 criteria and disqualifies 20 to 30%, and Dan Martell trims 50,000 accounts to 800 with technographics. The disagreements run on list size and route to market: Hunter's 50-to-100-person sequences against Jeff Borshawa's 10-to-12 whales, sales-led against marketing-led on Prairie Founders Club's $10K LTV line, and Neil McDonnell's federal notice-and-teaming path.
+The practitioners converge on one rule: define the buyer by the pain you fix, then cut the market until only accounts with active, budgeted, urgent pain remain. OGONJO Workbooks, Myk Pono and Connor Murray all build targeting from problems and outcomes rather than products or titles, while The Influence, WebFX and Misar AI put the company-level ICP filter ahead of persona work. The street mechanics are tight. Hunter's 31M-email data shows lists of 100 or fewer more than double replies. OGONJO scores 5 to 7 criteria and disqualifies 20 to 30%, and Dan Martell trims 50,000 accounts to 800 with technographics. The disagreements run on list size and route to market: Hunter's 50-to-100-person sequences against Jeff Borshawa's 10-to-12 whales, sales-led against marketing-led on Prairie Founders Club's $10K LTV line, and Neil McDonnell's federal notice-and-teaming path. [OGONJO Workbooks — ZSqgCrydlAo @ 00:05:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Small-List Reply Lift | Lists of 100 leads or fewer more than double replies | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hunter ([35H3HVb8ymw @ 00:09:28]) |
-| Problem-Led ICP Conversion Lift | +32% conversion and a 20% shorter sales cycle | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OGONJO Workbooks ([ZSqgCrydlAo @ 00:04:50]) |
-| Healthy ICP Disqualification Rate | 20-30% disqualified, with roughly a 3x win-rate gap between high and low scores | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OGONJO Workbooks ([4S63IHiDhTk @ 00:07:53]) |
-| Share of Market Actively Buying | Only 2-8% of a market is actively looking at any time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hunter ([35H3HVb8ymw @ 00:29:38]) |
+| Small-List Reply Lift | Lists of 100 leads or fewer more than double replies | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hunter — 35H3HVb8ymw @ 00:09:28] |
+| Problem-Led ICP Conversion Lift | +32% conversion and a 20% shorter sales cycle | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OGONJO Workbooks — ZSqgCrydlAo @ 00:04:50] |
+| Healthy ICP Disqualification Rate | 20-30% disqualified, with roughly a 3x win-rate gap between high and low scores | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OGONJO Workbooks — 4S63IHiDhTk @ 00:07:53] |
+| Share of Market Actively Buying | Only 2-8% of a market is actively looking at any time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hunter — 35H3HVb8ymw @ 00:29:38] |
 
 ## Section 1: The Practitioner Consensus
 

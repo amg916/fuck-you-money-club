@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from PCI, GovSuccess, Contract Warrior, FedAccess, Neybor and GovCon Empire converge on one operating rule: only the contracting officer binds the government, and the clauses physically in your contract govern your money. Tim Sullivan and Christopher Williams both treat CORs as having zero contracting authority, and Williams describes a contractor filing a roughly $38k REA after a COR-directed ductwork move. Street mechanics center on Ctrl-F for '52.2', checking clause dates, flagging the 30-day change notice, the 60-day/75% limitation-of-cost warning, and $100,000 claim certification. FAR overhaul operators report about 25% of the text moved to companion guides and Part 12 awards in roughly 45 days versus 5+ months under Part 15. They split on how to read clause numbers, how many pages the FAR runs, and whether to read it at all.
+Practitioners from PCI, GovSuccess, Contract Warrior, FedAccess, Neybor and GovCon Empire converge on one operating rule: only the contracting officer binds the government, and the clauses physically in your contract govern your money. Tim Sullivan and Christopher Williams both treat CORs as having zero contracting authority, and Williams describes a contractor filing a roughly $38k REA after a COR-directed ductwork move. Street mechanics center on Ctrl-F for '52.2', checking clause dates, flagging the 30-day change notice, the 60-day/75% limitation-of-cost warning, and $100,000 claim certification. FAR overhaul operators report about 25% of the text moved to companion guides and Part 12 awards in roughly 45 days versus 5+ months under Part 15. They split on how to read clause numbers, how many pages the FAR runs, and whether to read it at all. [Neybor Consulting — TFl20T0yyig @ 00:15:50]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| FAR Content Removed in the Overhaul | About 25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Public Contracting Institute (PCI) ([Gisvrg813kY @ 00:18:42]) |
-| Part 12 vs Part 15 Award Speed | About 45 days vs 5+ months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neybor Consulting ([TFl20T0yyig @ 00:02:10]) |
-| REA After a COR-Directed Change | About $38k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Contract Warrior ([pktnZU4AWIE @ 00:04:13]) |
-| Claim Certification Threshold | Over $100,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | How To Sell To & Win Federal Government Contracts ([h1yszOmFw3w @ 01:01:54]) |
+| FAR Content Removed in the Overhaul | About 25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Public Contracting Institute (PCI) ([Practitioner — Gisvrg813kY @ 00:18:42]) |
+| Part 12 vs Part 15 Award Speed | About 45 days vs 5+ months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Neybor Consulting — TFl20T0yyig @ 00:02:10] |
+| REA After a COR-Directed Change | About $38k | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Contract Warrior — pktnZU4AWIE @ 00:04:13] |
+| Claim Certification Threshold | Over $100,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [How To Sell To & Win Federal Government Contracts — h1yszOmFw3w @ 01:01:54] |
 
 ## Section 1: The Practitioner Consensus
 

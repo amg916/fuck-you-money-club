@@ -61,7 +61,7 @@
   "title": "BUYING GROUP, COMMERCIAL CARD-FLOAT & REBATE ARBITRAGE",
   "subtitle": "Buying-group spreads of 2-5 percent turned into points, $500-$1,000 orders that survive cancellation, liquidation fees of 5-6 percent netted against rewards, 0% intro stacks spaced six months apart, Plum 60-day float vs. the 1.5 percent early-pay discount, Spark and Ink flat-rate engines, Amex financial-review survival, and portal stacks that only pay when every statement is cleared in full",
   "chapter_count": 12,
-  "total_word_count": 73077,
+  "total_word_count": 73153,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T23:55:16Z"
+  "updated_at": "2026-11-25T14:41:12Z",
+  "provenance_verification": {
+    "volume_id": "vol-041-buying-group-card-float-and-rebate-arbitrage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "f55f491bbe53ad58ee3083d3fad73fd45642cb07aa1ce95f67e64f3be429c777",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Every practitioner agrees on the core trade: buying groups exist because retailers cap units per household, so members b",
+        "references": [
+          {
+            "channel": "Pack Your Bag With Points",
+            "video_id": "bUKjFvG2KfM",
+            "cited_sec": 243,
+            "ceil_bound": 446,
+            "lexical_overlap": 33
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Typical buying-group profit margin 2-5% per deal, rarely 10% Frequent Miler hosts on the usual spread, with mint coin de",
+        "references": [
+          {
+            "channel": "Frequent Miler",
+            "video_id": "nMlQUH3s8qY",
+            "cited_sec": 2309,
+            "ceil_bound": 4650,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "BFMR first-month earnings $1,800 in July on about $70,000 processed Czech It Out's July result after a card decline; clo",
+        "references": [
+          {
+            "channel": "Czech It Out: Money Hacks",
+            "video_id": "HNO_8rnhPeE",
+            "cited_sec": 477,
+            "ceil_bound": 552,
+            "lexical_overlap": 8
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Cancellation-safe order size $500 to $1,000 per order John Muscarello's ceiling after a $2,000 Target order was cited as",
+        "references": [
+          {
+            "channel": "John Muscarello",
+            "video_id": "ThO9ard-k8E",
+            "cited_sec": 204,
+            "ceil_bound": 702,
+            "lexical_overlap": 5
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Annual spend-to-points yield About $250,000 per year at 4x is roughly 1M points Frequent Miler's estimate of what buying",
+        "references": [
+          {
+            "channel": "Frequent Miler",
+            "video_id": "nMlQUH3s8qY",
+            "cited_sec": 2243,
+            "ceil_bound": 4650,
+            "lexical_overlap": 11
+          }
+        ]
+      }
+    ]
+  }
 }

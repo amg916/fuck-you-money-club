@@ -52,7 +52,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3616 >>
+<< /Length 3923 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -61,35 +61,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Map a lean launch budget, a first-week calling plan, and the walkthrough-to-close sequence that wins the first recurring) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (contract on dependability and speed, priced from day one for the labor the account will eventually need.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Separate every launch expense into buy-now and defer-until-close columns before spending a single dollar on supplies) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (or insurance.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Set a daily calling target and project the walkthroughs and contracts that volume should produce over the first thirty) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (days.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Price the first account for hired labor, not for your own time, and confirm worker classification before any helper starts.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Arrive early to every walkthrough, measure only cleanable square footage, and qualify the prospect on pain, decision,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (and budget.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Send the proposal within two to three hours of the walkthrough and expand only when current accounts run smoothly.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 270.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Name: launch_budget_ledger) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Prompt: List every dollar you will spend before your first signed contract, separating items you must buy now from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (items you will defer until a deal closes, such as supplies and insurance. Write the total and confirm it stays under your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (launch ceiling.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Example: Buy now: $99 CBN membership, about $200 for the LLC, and a $25 domain, roughly $324 against a $1,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (ceiling [AJ SIMMONS - VrlDbQP4iQI @ 00:14:20]. Defer: zero cleaning supplies until a deal closes. Insurance is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (quoted today but purchased only when a deal is ready to close [AJ SIMMONS - VrlDbQP4iQI @ 00:15:12].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: week_one_call_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Write your first-week calling target, the daily dial count Monday through Friday, and the walkthroughs you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (expect from that volume. Then project how many additional calls it will take to convert those walkthroughs into) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Map a lean launch budget, a first-week calling plan, and the walkthrough-to-close sequence that wins the first recurring) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (contract on dependability and speed, priced from day one for the labor the account will eventually need.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Separate every launch expense into buy-now and defer-until-close columns before spending a single dollar on supplies) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (or insurance.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Set a daily calling target and project the walkthroughs and contracts that volume should produce over the first thirty) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (days.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Price the first account for hired labor, not for your own time, and confirm worker classification before any helper starts.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Arrive early to every walkthrough, measure only cleanable square footage, and qualify the prospect on pain, decision,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (and budget.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Send the proposal within two to three hours of the walkthrough and expand only when current accounts run smoothly.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 324.82 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Name: launch_budget_ledger) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prompt: List every dollar you will spend before your first signed contract, separating items you must buy now from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (items you will defer until a deal closes, such as supplies and insurance. Write the total and confirm it stays under your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (launch ceiling.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Example: Buy now: $99 CBN membership, about $200 for the LLC, and a $25 domain, roughly $324 against a $1,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (ceiling [AJ SIMMONS - VrlDbQP4iQI @ 00:14:20]. Defer: zero cleaning supplies until a deal closes. Insurance is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (quoted today but purchased only when a deal is ready to close [AJ SIMMONS - VrlDbQP4iQI @ 00:15:12].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: week_one_call_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Write your first-week calling target, the daily dial count Monday through Friday, and the walkthroughs you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (expect from that volume. Then project how many additional calls it will take to convert those walkthroughs into) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (recurring contracts and monthly revenue.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: Target 400 calls in week one, projecting one to four walkthroughs. Another 1,500 calls should yield one to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (four contracts worth about $2K a month recurring [AJ SIMMONS - VrlDbQP4iQI @ 00:14:20]. 100 calls a day means) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 2 of 84) Tj ET
 endstream
 endobj
@@ -97,53 +98,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5549 >>
+<< /Length 5484 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (recurring contracts and monthly revenue.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Target 400 calls in week one, projecting one to four walkthroughs. Another 1,500 calls should yield one to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (four contracts worth about $2K a month recurring [AJ SIMMONS - VrlDbQP4iQI @ 00:14:20]. 100 calls a day means) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (2,000 a month, 10-20 appointments and at least 1-2 closes [AJ SIMMONS - ZDdd0TDbbFo @ 00:03:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: hands_on_vs_hire_decision) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Decide whether you will clean the first accounts yourself or hire from day one, and explain why. Note which) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (tasks you must personally learn before delegating and the point at which a helper takes over the account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: I will clean the gym account myself for the first months, because 'you have to do everything yourself first') Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ([AJ SIMMONS - 7pVd69Als0I @ 00:00:57]. Counterpoint logged: AJ also says 'Hire people from day one' [AJ) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (SIMMONS - srB5UatlJlU @ 00:16:38]. Compromise: I work alongside the first helper, then step back once the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (checklist runs without me.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: labor_priced_rate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: State the monthly price for your first account and show it covers the labor you will eventually hire, not just) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (your own time. Record the wage you assume, the expected labor share, and the net margin you are protecting.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Priced the gymnastics facility 'to have employees in there' from the first invoice [DJ The Boss -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (ZVDOV6jG8Dw @ 00:09:55]. Benchmark split: labor 60%, supplies 10%, marketing and operations 10%, net 15-20%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ([UpFlip - d4Iip7BHXwg @ 00:08:13]. If my quote only works while I personally clean, it fails the gate and gets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (repriced before sending.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: worker_classification_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Name the accountant or bookkeeper who will confirm how your first helper is classified, the date of that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (conversation, and the classification decided. This must be settled before the helper works a single shift on any account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Booked a call with our bookkeeper before the first helper starts on the gym account, because one operator) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (paid a $12,000 misclassification fine [UpFlip - d4Iip7BHXwg @ 00:24:43]. Decision recorded in writing with the date.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (If the bookkeeper cannot confirm the classification in time, the helper's start date moves; I cover the shifts until it is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (settled.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: prospect_list_source) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Build a qualified prospect list and describe where each name came from, such as Google Maps, referrals, or a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (networking group. Write the number of qualified prospects, the filter you used, and the first referral channel you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (join.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Pulled 50 qualified offices from Google Maps, since 50 qualified prospects beat hundreds of random calls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm ([Janitorial Empire - 8ireVJkHvoo @ 00:02:03]. Referral channel: a BNI group of 15 to 30 people, doing the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (one-to-ones and expecting 3 to 4 offices [Mike Mak - G2qoM4LqGdM @ 00:04:46]. Every name gets a source tag on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (the list.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: walkthrough_observation_notes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Record what you observed during the walkthrough, starting with the lobby wait. List the dust, smudges, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (fixture details you checked, your laser-measured cleanable square footage, and any test the point of contact set for you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Arrived 20 minutes early; lobby showed cobwebs, ledge dust, floor smudges and window fingerprints [AJ) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (SIMMONS - IMsJ1NxKfUk @ 00:04:13]. Checked partition ledges, blinds and toilet bolts when the manager tested) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (2,000 a month, 10-20 appointments and at least 1-2 closes [AJ SIMMONS - ZDdd0TDbbFo @ 00:03:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: hands_on_vs_hire_decision) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Decide whether you will clean the first accounts yourself or hire from day one, and explain why. Note which) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (tasks you must personally learn before delegating and the point at which a helper takes over the account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: I will clean the gym account myself for the first months, because 'you have to do everything yourself first') Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ([AJ SIMMONS - 7pVd69Als0I @ 00:00:57]. Counterpoint logged: AJ also says 'Hire people from day one' [AJ) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (SIMMONS - srB5UatlJlU @ 00:16:38]. Compromise: I work alongside the first helper, then step back once the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (checklist runs without me.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: labor_priced_rate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: State the monthly price for your first account and show it covers the labor you will eventually hire, not just) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (your own time. Record the wage you assume, the expected labor share, and the net margin you are protecting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Priced the gymnastics facility 'to have employees in there' from the first invoice [DJ The Boss -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (ZVDOV6jG8Dw @ 00:09:55]. Benchmark split: labor 60%, supplies 10%, marketing and operations 10%, net 15-20%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ([UpFlip - d4Iip7BHXwg @ 00:08:13]. If my quote only works while I personally clean, it fails the gate and gets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (repriced before sending.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: worker_classification_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Name the accountant or bookkeeper who will confirm how your first helper is classified, the date of that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (conversation, and the classification decided. This must be settled before the helper works a single shift on any account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Booked a call with our bookkeeper before the first helper starts on the gym account, because one operator) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (paid a $12,000 misclassification fine [UpFlip - d4Iip7BHXwg @ 00:24:43]. Decision recorded in writing with the date.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (If the bookkeeper cannot confirm the classification in time, the helper's start date moves; I cover the shifts until it is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (settled.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: prospect_list_source) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Build a qualified prospect list and describe where each name came from, such as Google Maps, referrals, or a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (networking group. Write the number of qualified prospects, the filter you used, and the first referral channel you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (join.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Pulled 50 qualified offices from Google Maps, since 50 qualified prospects beat hundreds of random calls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm ([Janitorial Empire - 8ireVJkHvoo @ 00:02:03]. Referral channel: a BNI group of 15 to 30 people, doing the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (one-to-ones and expecting 3 to 4 offices [Mike Mak - G2qoM4LqGdM @ 00:04:46]. Every name gets a source tag on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (the list.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: walkthrough_observation_notes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Record what you observed during the walkthrough, starting with the lobby wait. List the dust, smudges, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (fixture details you checked, your laser-measured cleanable square footage, and any test the point of contact set for you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Arrived 20 minutes early; lobby showed cobwebs, ledge dust, floor smudges and window fingerprints [AJ) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (SIMMONS - IMsJ1NxKfUk @ 00:04:13]. Checked partition ledges, blinds and toilet bolts when the manager tested) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (me [AJ SIMMONS - Xvc-7yo1lng @ 00:05:39]. Laser-measured cleanable space only, skipping storage, so the bid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (does not run way too high [AJ SIMMONS - mk-8avM72Ms @ 00:02:52].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: qualification_and_pain) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 3 of 84) Tj ET
 endstream
 endobj
@@ -151,45 +152,41 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4376 >>
+<< /Length 3975 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (me [AJ SIMMONS - Xvc-7yo1lng @ 00:05:39]. Laser-measured cleanable space only, skipping storage, so the bid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (does not run way too high [AJ SIMMONS - mk-8avM72Ms @ 00:02:52].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: qualification_and_pain) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Write the prospect's answers to the three qualifiers of pain, decision, and budget. Identify who signs, what) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (frustrates them about the current cleaner, and the number you will float if the budget conversation stalls before the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (proposal stage.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Pain: the current vendor skips restroom restocking. Decision: the office manager influences, the owner signs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Budget: stalled, so I floated a number 25-30% higher, per the three qualifiers of pain, decision and budget [OctoClean) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Media - 1tf8JMWxi98 @ 00:00:44]. Because a cleaner is already in place, I offered a complimentary quote 'on file' [AJ) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (SIMMONS - ZDdd0TDbbFo @ 00:05:20].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: proposal_turnaround_and_contents) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Log the time the walkthrough ended and the time the proposal was sent. List the sections included, covering) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (facility understanding, your systems, the scope, security procedures, and the work-order rule for extras, so it can be) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (forwarded upward.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Walkthrough ended 10:15, proposal sent 12:40, inside the two-to-three-hour gate [AJ SIMMONS -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (QBuGc_Q36dg @ 00:05:39]. Sections: facility understanding, systems, defined scope [OctoClean Media -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (OzSRs5osKKI @ 00:01:34]; alarm, locks, lights and calling-security steps, since silence on security cost a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ($50,000-a-year account [Cleaning Launch - V84a_KWRYU4 @ 00:07:28]. Written to stand alone when forwarded.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: close_terms_and_onboarding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Record the closing terms you secured, including payment timing, contract length, and references offered. Then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (list the onboarding steps for the first two weeks and the condition that must be true before you pursue the next account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Closed a 12-month agreement on net 15 after asking for upfront payment [AJ SIMMONS - VrlDbQP4iQI @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:16:03]. Closed with references instead of pricing a scope of work [AJ SIMMONS - QBuGc_Q36dg @ 00:04:54].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Onboarding: keys, alarm codes, supply closet, first-week check-in. Next account waits until current accounts run) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (smoothly [ONLY MAIDS PODCAST - aQj7G__L-iE @ 00:23:04].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Complete when launch spending stays under the ceiling with supplies and insurance deferred, the first price covers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (hired labor, classification is confirmed in writing, and the proposal left within three hours of the walkthrough.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.72 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.50 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Write the prospect's answers to the three qualifiers of pain, decision, and budget. Identify who signs, what) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (frustrates them about the current cleaner, and the number you will float if the budget conversation stalls before the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (proposal stage.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Pain: the current vendor skips restroom restocking. Decision: the office manager influences, the owner signs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Budget: stalled, so I floated a number 25-30% higher, per the three qualifiers of pain, decision and budget [OctoClean) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Media - 1tf8JMWxi98 @ 00:00:44]. Because a cleaner is already in place, I offered a complimentary quote 'on file' [AJ) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (SIMMONS - ZDdd0TDbbFo @ 00:05:20].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: proposal_turnaround_and_contents) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Log the time the walkthrough ended and the time the proposal was sent. List the sections included, covering) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (facility understanding, your systems, the scope, security procedures, and the work-order rule for extras, so it can be) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (forwarded upward.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Walkthrough ended 10:15, proposal sent 12:40, inside the two-to-three-hour gate [AJ SIMMONS -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (QBuGc_Q36dg @ 00:05:39]. Sections: facility understanding, systems, defined scope [OctoClean Media -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (OzSRs5osKKI @ 00:01:34]; alarm, locks, lights and calling-security steps, since silence on security cost a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ($50,000-a-year account [Cleaning Launch - V84a_KWRYU4 @ 00:07:28]. Written to stand alone when forwarded.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: close_terms_and_onboarding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Record the closing terms you secured, including payment timing, contract length, and references offered. Then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (list the onboarding steps for the first two weeks and the condition that must be true before you pursue the next account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Closed a 12-month agreement on net 15 after asking for upfront payment [AJ SIMMONS - VrlDbQP4iQI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (00:16:03]. Closed with references instead of pricing a scope of work [AJ SIMMONS - QBuGc_Q36dg @ 00:04:54].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Onboarding: keys, alarm codes, supply closet, first-week check-in. Next account waits until current accounts run) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (smoothly [ONLY MAIDS PODCAST - aQj7G__L-iE @ 00:23:04].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (Complete when launch spending stays under the ceiling with supplies and insurance deferred, the first price covers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (hired labor, classification is confirmed in writing, and the proposal left within three hours of the walkthrough.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 259.27 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 227.62 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 205.40 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 4 of 84) Tj ET
 endstream
 endobj
@@ -217,7 +214,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3872 >>
+<< /Length 4070 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -226,35 +223,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Design the outreach machine that opens doors through cold calls, cold email, in-person visits, and paid search, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (convert each qualified walkthrough into a labor-hour bid built on tested production rates and an honest bill rate.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Script every opener so it leads with a neighbor reference and asks only for a walkthrough or permission to follow up.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Set dial volume, email caps, and paid-search guardrails in writing before any outreach begins or any ad dollar is spent.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Collect cleanable square footage, not building totals, and use headcount when the prospect cannot give the number.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Convert footage into hours with your own tested production rate, then multiply by visits, 52 weeks, and divide by 12.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Never shrink the honest labor estimate to look competitive; load every real cost before the price leaves your hands.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 316.62 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 284.97 Tm (Name: call_opener_script) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Prompt: Write your cold-call opener word for word. Remove any line that leads with your name, company name, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (services, and replace it with a neighbor reference. State the single ask of the call, which must be a walkthrough or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (follow-up permission.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Example: Opener: 'We just started serving that facility next door,' before any name, because buildings take hundreds of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (calls a day [Commercial Cleaning CEO - f9f6YA_kX78 @ 00:00:55]. 'Can I speak to the person in charge of your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (janitorial services, would you be open to us coming out and giving you a quote' [Jeremy Dixon - -LFfJivPXKw @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (00:02:41]. No price over the phone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Name: dial_volume_and_dialer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Prompt: Set the daily dial target and name who makes the calls, you or a trained setter. Write the expected funnel from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (100 calls down to walkthroughs, and state the close rate you need to reach your yearly contract goal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Example: Owner dials 50 a day now, the top of the 20-50 range, against 250-400 for a trained setter [Anton Pantio -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (-1k_o5iWj8w @ 00:08:12]. Funnel: 100 calls, 20-30 reached, 10-15 conversations, 3-5 qualified, 1-2 walkthroughs; 8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Design the outreach machine that opens doors through cold calls, cold email, in-person visits, and paid search, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (convert each qualified walkthrough into a labor-hour bid built on tested production rates and an honest bill rate.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Script every opener so it leads with a neighbor reference and asks only for a walkthrough or permission to follow up.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Set dial volume, email caps, and paid-search guardrails in writing before any outreach begins or any ad dollar is spent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Collect cleanable square footage, not building totals, and use headcount when the prospect cannot give the number.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Convert footage into hours with your own tested production rate, then multiply by visits, 52 weeks, and divide by 12.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Never shrink the honest labor estimate to look competitive; load every real cost before the price leaves your hands.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 370.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Name: call_opener_script) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Prompt: Write your cold-call opener word for word. Remove any line that leads with your name, company name, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (services, and replace it with a neighbor reference. State the single ask of the call, which must be a walkthrough or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (follow-up permission.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: Opener: 'We just started serving that facility next door,' before any name, because buildings take hundreds of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (calls a day [Commercial Cleaning CEO - f9f6YA_kX78 @ 00:00:55]. 'Can I speak to the person in charge of your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (janitorial services, would you be open to us coming out and giving you a quote' [Jeremy Dixon - -LFfJivPXKw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (00:02:41]. No price over the phone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Name: dial_volume_and_dialer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Prompt: Set the daily dial target and name who makes the calls, you or a trained setter. Write the expected funnel from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (100 calls down to walkthroughs, and state the close rate you need to reach your yearly contract goal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Example: Owner dials 50 a day now, the top of the 20-50 range, against 250-400 for a trained setter [Anton Pantio -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (-1k_o5iWj8w @ 00:08:12]. Funnel: 100 calls, 20-30 reached, 10-15 conversations, 3-5 qualified, 1-2 walkthroughs; 8) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (walkthroughs a month at 25% equals 2 contracts monthly, 24 a year [Carolyn Arellano - xJ6TUBTc4Qo @ 00:03:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Name: number_screening_and_location) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Type: text) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 6 of 84) Tj ET
 endstream
 endobj
@@ -262,53 +260,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5565 >>
+<< /Length 5520 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (walkthroughs a month at 25% equals 2 contracts monthly, 24 a year [Carolyn Arellano - xJ6TUBTc4Qo @ 00:03:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: number_screening_and_location) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Describe how you screen phone numbers before dialing and what you say when a prospect asks where you are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (based. Note which number patterns you skip, which you call direct, and how the answer keeps the conversation local.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Skip 844 and 1-800 numbers because they route into a call tree; dial local 303-style numbers, which signal a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (privately owned business [The Profitable Cleaner - u3njpVGKi3M @ 00:12:01]. When asked where we are based,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (answer with the prospect's own city, the way Linton's setters do across about 90 served cities [Daniel Linton -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (B415KkGunUw @ 00:09:39].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: cold_email_sequence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Outline your cold email sequence, including the list source, the sending tool, the number of emails, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (daily send volume. Note the seasonal angle you will use and the safeguard that keeps your sending domain off) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (blacklists.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Four-email property manager sequence built with Lemlist plus D7 Lead Finder; a December send asks to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ('quote for 2025' because December is slow for property managers [Constantin Schrock - Q5K2zTuisJc @ 00:04:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (That campaign drew 8 positive replies [Constantin Schrock - Q5K2zTuisJc @ 00:00:00]. Capped daily volume well) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (below 1,000, never from Gmail [Commercial Cleaning CEO - esIqvQsbxco @ 00:15:55].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: paid_search_guardrails) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Set your Google Ads guardrails before spending a dollar. Record the daily budget, the target cost per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (conversion, the target conversion rate, and the rule for when you raise spend, so the platform never controls your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (money.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Daily budget $100; targets of $60-70 per conversion at a 20-25% rate, benchmarked against a janitorial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (account that ran $95 per conversion at 24% [Clicks Geek - EuwGlvViI4w @ 00:01:28]. Raise spend only $25 a week) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (while both numbers hold [Clicks Geek - EuwGlvViI4w @ 00:03:10]. Rule: 'don't give Google the power to go spend) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (your money' [Commercial Cleaning CEO - esIqvQsbxco @ 00:12:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: property_manager_access) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Name the route you will use to reach property managers who rarely answer cold calls, such as trade groups,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (email, or in-person visits. Write the specific group or site, the meeting cadence, and the first introduction you plan to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (request.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Join IFMA, the trade group The Profitable Cleaner's property-manager guest pointed to. In person: pull up on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (construction trailers at 5 to 6 AM to catch project managers and general contractors, the way Charles Banks fed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (post-construction work [AJ SIMMONS - du4OAGZv9AE @ 00:15:26]. Talk to the right people and reference) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (neighbors [Commercial Cleaning CEO - wC3VDZWQwZk @ 00:13:12].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: cleanable_square_footage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Record the cleanable square footage, not the building total, and how you obtained it. If the prospect did not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (know it, show the headcount estimate you used and whether the job clears your in-house minimum bid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Prospect quoted building square footage; I asked for cleanable space, remembering the 655,000 sq ft claim) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (that held an 823 sq ft office [OctoClean Media - zAGjNnpTUcY @ 00:17:52]. Headcount: 20 employees at about 200) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (cleanable sq ft each, roughly 4,000 sq ft [OctoClean Media - zAGjNnpTUcY @ 00:18:31]. Weekly service, so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Describe how you screen phone numbers before dialing and what you say when a prospect asks where you are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (based. Note which number patterns you skip, which you call direct, and how the answer keeps the conversation local.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Skip 844 and 1-800 numbers because they route into a call tree; dial local 303-style numbers, which signal a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (privately owned business [The Profitable Cleaner - u3njpVGKi3M @ 00:12:01]. When asked where we are based,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (answer with the prospect's own city, the way Linton's setters do across about 90 served cities [Daniel Linton -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (B415KkGunUw @ 00:09:39].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: cold_email_sequence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Outline your cold email sequence, including the list source, the sending tool, the number of emails, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (daily send volume. Note the seasonal angle you will use and the safeguard that keeps your sending domain off) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (blacklists.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Four-email property manager sequence built with Lemlist plus D7 Lead Finder; a December send asks to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ('quote for 2025' because December is slow for property managers [Constantin Schrock - Q5K2zTuisJc @ 00:04:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (That campaign drew 8 positive replies [Constantin Schrock - Q5K2zTuisJc @ 00:00:00]. Capped daily volume well) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (below 1,000, never from Gmail [Commercial Cleaning CEO - esIqvQsbxco @ 00:15:55].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: paid_search_guardrails) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Set your Google Ads guardrails before spending a dollar. Record the daily budget, the target cost per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (conversion, the target conversion rate, and the rule for when you raise spend, so the platform never controls your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (money.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Daily budget $100; targets of $60-70 per conversion at a 20-25% rate, benchmarked against a janitorial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (account that ran $95 per conversion at 24% [Clicks Geek - EuwGlvViI4w @ 00:01:28]. Raise spend only $25 a week) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (while both numbers hold [Clicks Geek - EuwGlvViI4w @ 00:03:10]. Rule: 'don't give Google the power to go spend) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (your money' [Commercial Cleaning CEO - esIqvQsbxco @ 00:12:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: property_manager_access) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Name the route you will use to reach property managers who rarely answer cold calls, such as trade groups,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (email, or in-person visits. Write the specific group or site, the meeting cadence, and the first introduction you plan to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (request.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Join IFMA, the trade group The Profitable Cleaner's property-manager guest pointed to. In person: pull up on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (construction trailers at 5 to 6 AM to catch project managers and general contractors, the way Charles Banks fed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (post-construction work [AJ SIMMONS - du4OAGZv9AE @ 00:15:26]. Talk to the right people and reference) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (neighbors [Commercial Cleaning CEO - wC3VDZWQwZk @ 00:13:12].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: cleanable_square_footage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Record the cleanable square footage, not the building total, and how you obtained it. If the prospect did not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (know it, show the headcount estimate you used and whether the job clears your in-house minimum bid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Prospect quoted building square footage; I asked for cleanable space, remembering the 655,000 sq ft claim) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (that held an 823 sq ft office [OctoClean Media - zAGjNnpTUcY @ 00:17:52]. Headcount: 20 employees at about 200) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (cleanable sq ft each, roughly 4,000 sq ft [OctoClean Media - zAGjNnpTUcY @ 00:18:31]. Weekly service, so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (in-house minimum price applies [AJ SIMMONS - vqE3IAR7B18 @ 00:12:18].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: production_rate_hours) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 7 of 84) Tj ET
 endstream
 endobj
@@ -316,43 +314,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4060 >>
+<< /Length 4024 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (in-house minimum price applies [AJ SIMMONS - vqE3IAR7B18 @ 00:12:18].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: production_rate_hours) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Convert cleanable square footage into labor hours using a production rate you have tested on your own crews.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Show the rate, the hours per visit, the visit count, and the monthly hours after multiplying by 52 and dividing by 12.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: 4,000 cleanable sq ft at a tested 3,500 sq ft per hour equals about 1.14 hours per visit, inside the 3,500-4,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (office band [ONLY MAIDS PODCAST - aQj7G__L-iE @ 00:05:57]. Five visits a week times 52, divided by 12, gives) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (roughly 24.7 hours a month [OctoClean Media - SXNq_81x8SY @ 00:05:48]. Walk time is priced separately [ISSA) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Media - nBB03PNbUHI @ 00:06:03].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: bill_rate_and_split) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Set your hourly bill rate from the going wage for incoming janitors in your territory, not the legal minimum.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Show the multiplier, the monthly base, the supply charge, and how the result lands against a forty-thirty-thirty cost) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (split.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Going rate for incoming janitors here is $15, so doubling gives a $30 bill rate [AJ SIMMONS -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (7VHAkhs_HG4 @ 00:02:48]. 24.7 hours at $30 is $741, plus 3% supplies, about $22, for roughly $763 [Carolyn) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Arellano - IJlyq2UAXqU @ 00:06:05]. Labor lands near 49%, above the 40/30/30 target, so I revisit the rate [7 Figure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Cleaning - 1_z-Kgj0GYM @ 00:01:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: honest_estimate_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Compare your honest labor estimate against the price you are tempted to send. Record whether you trimmed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (hours to look competitive, the square-foot cross-check figure if you ran one, and the final number you will defend.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Honest estimate is five hours a visit; I refused to present three, because 'the work doesn't disappear because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (you lowered your price' [Clean Ops Guide - 9ojOIxznBUc @ 00:06:46]. Cross-check at 19-20 cents per foot, then met) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (in the middle [Darian Jarrett - QlIScHN-MPE @ 00:00:15]. Loaded back office, transportation, churn and overtime) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (first [OctoClean Media - cVCpNgEj_zc @ 00:06:12].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Complete when the opener leads with a neighbor reference, dial and ad guardrails are written, cleanable footage is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (confirmed, and the bid shows tested production hours, a market-based bill rate, and an unshrunk labor estimate.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.17 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.95 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Convert cleanable square footage into labor hours using a production rate you have tested on your own crews.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Show the rate, the hours per visit, the visit count, and the monthly hours after multiplying by 52 and dividing by 12.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: 4,000 cleanable sq ft at a tested 3,500 sq ft per hour equals about 1.14 hours per visit, inside the 3,500-4,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (office band [ONLY MAIDS PODCAST - aQj7G__L-iE @ 00:05:57]. Five visits a week times 52, divided by 12, gives) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (roughly 24.7 hours a month [OctoClean Media - SXNq_81x8SY @ 00:05:48]. Walk time is priced separately [ISSA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Media - nBB03PNbUHI @ 00:06:03].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: bill_rate_and_split) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Set your hourly bill rate from the going wage for incoming janitors in your territory, not the legal minimum.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Show the multiplier, the monthly base, the supply charge, and how the result lands against a forty-thirty-thirty cost) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (split.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Going rate for incoming janitors here is $15, so doubling gives a $30 bill rate [AJ SIMMONS -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (7VHAkhs_HG4 @ 00:02:48]. 24.7 hours at $30 is $741, plus 3% supplies, about $22, for roughly $763 [Carolyn) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Arellano - IJlyq2UAXqU @ 00:06:05]. Labor lands near 49%, above the 40/30/30 target, so I revisit the rate [7 Figure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Cleaning - 1_z-Kgj0GYM @ 00:01:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: honest_estimate_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Compare your honest labor estimate against the price you are tempted to send. Record whether you trimmed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (hours to look competitive, the square-foot cross-check figure if you ran one, and the final number you will defend.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Honest estimate is five hours a visit; I refused to present three, because 'the work doesn't disappear because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (you lowered your price' [Clean Ops Guide - 9ojOIxznBUc @ 00:06:46]. Cross-check at 19-20 cents per foot, then met) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (in the middle [Darian Jarrett - QlIScHN-MPE @ 00:00:15]. Loaded back office, transportation, churn and overtime) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (first [OctoClean Media - cVCpNgEj_zc @ 00:06:12].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 358.82 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (Complete when the opener leads with a neighbor reference, dial and ad guardrails are written, cleanable footage is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (confirmed, and the bid shows tested production hours, a market-based bill rate, and an unshrunk labor estimate.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 289.72 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 258.07 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 235.85 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 64.20 504.00 140.00 re S Q
+0.6 w 62.00 184.20 m 550.00 184.20 l S
+0.6 w 62.00 164.20 m 550.00 164.20 l S
+0.6 w 62.00 144.20 m 550.00 144.20 l S
+0.6 w 62.00 124.20 m 550.00 124.20 l S
+0.6 w 62.00 104.20 m 550.00 104.20 l S
+0.6 w 62.00 84.20 m 550.00 84.20 l S
 BT /F2 8 Tf 283.32 30 Td (Page 8 of 84) Tj ET
 endstream
 endobj
@@ -360,19 +361,12 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 607 >>
+<< /Length 328 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
-0.6 w 62.00 696.00 m 550.00 696.00 l S
-0.6 w 62.00 676.00 m 550.00 676.00 l S
-0.6 w 62.00 656.00 m 550.00 656.00 l S
-0.6 w 62.00 636.00 m 550.00 636.00 l S
-0.6 w 62.00 616.00 m 550.00 616.00 l S
-0.6 w 62.00 596.00 m 550.00 596.00 l S
-BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 10 Tf 1 0 0 1 54.00 716.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 694.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 9 of 84) Tj ET
 endstream
 endobj
@@ -380,7 +374,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3706 >>
+<< /Length 4063 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -389,35 +383,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Run a full worked bid from fixture counts to a stress-tested monthly price, protect cash flow through slow payment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (terms, and assemble the niche selection, day porter math, and low-risk proof package that big clients require.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Count fixtures as individual units and subtract walls and fixed furniture from measured footage before applying any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (production rate.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Load the base wage with every payroll liability, then build full cost line by line including forgotten site tasks.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Divide full cost by one minus the target margin, price weekly service at 4.33 weeks, and stress-test one extra hour.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Bank one month of account costs before pursuing the next contract, because slow terms push payment toward day 60.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Choose a stable niche, confirm the porter bill rate clears wage plus load, and package proof that makes you look safe.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 301.40 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Name: fixture_and_area_count) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Prompt: Inventory every fixture and surface before pricing, counting toilets, urinals, and sinks as individual units rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (than rooms. Record each flooring type, the measured square footage, and the deduction you applied for walls and fixed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (furniture on this site.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Example: Counted 6 toilets, 2 urinals and 5 sinks as units, not two bathrooms, since units are what take time) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm ([Commercial Cleaning CEO - IMbK5m7qbY0 @ 00:07:02]. Flooring: carpet offices, VCT break room, tile restrooms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm ([ISSA Media - nBB03PNbUHI @ 00:05:11]. Measured 12,000 sq ft, subtracted 15% for walls and furniture, leaving) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (10,200 cleanable [Commercial Cleaning CEO - IMbK5m7qbY0 @ 00:10:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: loaded_labor_rate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: Calculate the true hourly cost of each cleaner by stacking payroll liabilities on the base wage. List) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (unemployment, FICA, and workers comp loads, the source you used to benchmark the starting wage, and the final) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (loaded hourly figure.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Run a full worked bid from fixture counts to a stress-tested monthly price, protect cash flow through slow payment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (terms, and assemble the niche selection, day porter math, and low-risk proof package that big clients require.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Count fixtures as individual units and subtract walls and fixed furniture from measured footage before applying any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (production rate.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Load the base wage with every payroll liability, then build full cost line by line including forgotten site tasks.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Divide full cost by one minus the target margin, price weekly service at 4.33 weeks, and stress-test one extra hour.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Bank one month of account costs before pursuing the next contract, because slow terms push payment toward day 60.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Choose a stable niche, confirm the porter bill rate clears wage plus load, and package proof that makes you look safe.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: fixture_and_area_count) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Inventory every fixture and surface before pricing, counting toilets, urinals, and sinks as individual units rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (than rooms. Record each flooring type, the measured square footage, and the deduction you applied for walls and fixed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (furniture on this site.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: Counted 6 toilets, 2 urinals and 5 sinks as units, not two bathrooms, since units are what take time) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm ([Commercial Cleaning CEO - IMbK5m7qbY0 @ 00:07:02]. Flooring: carpet offices, VCT break room, tile restrooms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm ([ISSA Media - nBB03PNbUHI @ 00:05:11]. Measured 12,000 sq ft, subtracted 15% for walls and furniture, leaving) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (10,200 cleanable [Commercial Cleaning CEO - IMbK5m7qbY0 @ 00:10:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: loaded_labor_rate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Calculate the true hourly cost of each cleaner by stacking payroll liabilities on the base wage. List) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (unemployment, FICA, and workers comp loads, the source you used to benchmark the starting wage, and the final) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (loaded hourly figure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Benchmarked starting pay on Indeed before setting the wage; a PayScale report runs about $100) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm ([Commercial Cleaning CEO - 598Td1ks52Y @ 00:04:22]. Base $15 plus state and federal unemployment, FICA and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (workers comp equals $17.71 an hour [Commercial Cleaning CEO - IMbK5m7qbY0 @ 00:04:42]. Every later step of) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 10 of 84) Tj ET
 endstream
 endobj
@@ -425,53 +420,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5501 >>
+<< /Length 5435 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Benchmarked starting pay on Indeed before setting the wage; a PayScale report runs about $100) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ([Commercial Cleaning CEO - 598Td1ks52Y @ 00:04:22]. Base $15 plus state and federal unemployment, FICA and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (workers comp equals $17.71 an hour [Commercial Cleaning CEO - IMbK5m7qbY0 @ 00:04:42]. Every later step of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (the bid uses $17.71, never the raw $15 wage.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: full_cost_build) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Build the full monthly cost of the account line by line. Include labor hours at the loaded rate, supplies,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (equipment wear, overhead, and every forgotten site task such as keys, alarm codes, lock-up, restocking, and inspections) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (before any margin math.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Reference model for 10,000 sq ft, five nights: 86.6 labor hours at a $22.50 loaded rate, plus $225 supplies,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ($125 equipment wear and $350 overhead, totaling $2,650 [Janitorial Empire - PmZvMyhPjCM @ 00:03:49]. Added) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (lines for keys, alarm codes, lock-up, restock checks and quality inspections before quoting [True Trade Cost -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (8lFhFbsEuDc @ 00:01:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: margin_division_and_weeks) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Convert full cost into price by dividing by one minus your target margin, not by adding a markup. Show the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (weekly figure multiplied by 4.33 weeks, the target margin chosen, and the rounded monthly price that goes on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (proposal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: $2,650 divided by 0.75 is about $3,530, rounded to roughly $3,600 a month [Janitorial Empire -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (PmZvMyhPjCM @ 00:03:49]. Weekly pricing always uses 4.33 weeks: a $65 twice-weekly visit is $563 a month, not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ($520, recovering about $516 a year [Channel Zero Marketing - Ey7iPjW1uZQ @ 00:13:44]. Clean Proposals' 30%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (floor is noted for comparison.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: stress_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Stress-test the bid by adding one extra worker hour per visit and recalculating profit and margin. Record the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (original margin, the stressed margin, and whether the price still holds or must be revised before sending to the client.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Reference case: a 20,000 sq ft, three-visit model priced at $2,800 moves from five to six worker hours per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (visit, cost rises to $2,425, profit drops to $375, and margin falls from 25% to about 13.4% [Bid & Profit Lab -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (T-l3Df3Iino @ 00:04:10]. My bid gets the same test before it leaves [Bid & Profit Lab - T-l3Df3Iino @ 00:04:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: deep_clean_and_scope_clause) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Price the initial deep clean as a separate one-off line and write the clause that reopens pricing when the client) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (adds space or staff. Note the minimum visit charge you enforce on small jobs regardless of hourly math.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Initial deep clean billed as its own one-time line; contract clause reopens the monthly price if the client adds) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (space or staff, because scope creep is the silent margin killer [Solo Business Systems - hf0U17FyA58 @ 00:08:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Small visits carry a $65 floor whatever the hourly math says; price it like someone will be hired to work it [Channel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Zero Marketing - Ey7iPjW1uZQ @ 00:22:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: cash_flow_reserve) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: State the cash reserve you hold before chasing the next account, measured in months of the new account's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (costs. Record the payment terms you accepted, when the first payment realistically lands, and how payroll is covered) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (meanwhile.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Banked one full month of the new account's costs, about $2,650, before pursuing account two, because net 30) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (the bid uses $17.71, never the raw $15 wage.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: full_cost_build) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Build the full monthly cost of the account line by line. Include labor hours at the loaded rate, supplies,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (equipment wear, overhead, and every forgotten site task such as keys, alarm codes, lock-up, restocking, and inspections) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (before any margin math.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Reference model for 10,000 sq ft, five nights: 86.6 labor hours at a $22.50 loaded rate, plus $225 supplies,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ($125 equipment wear and $350 overhead, totaling $2,650 [Janitorial Empire - PmZvMyhPjCM @ 00:03:49]. Added) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (lines for keys, alarm codes, lock-up, restock checks and quality inspections before quoting [True Trade Cost -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (8lFhFbsEuDc @ 00:01:49].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: margin_division_and_weeks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Convert full cost into price by dividing by one minus your target margin, not by adding a markup. Show the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (weekly figure multiplied by 4.33 weeks, the target margin chosen, and the rounded monthly price that goes on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (proposal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: $2,650 divided by 0.75 is about $3,530, rounded to roughly $3,600 a month [Janitorial Empire -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (PmZvMyhPjCM @ 00:03:49]. Weekly pricing always uses 4.33 weeks: a $65 twice-weekly visit is $563 a month, not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ($520, recovering about $516 a year [Channel Zero Marketing - Ey7iPjW1uZQ @ 00:13:44]. Clean Proposals' 30%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (floor is noted for comparison.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: stress_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Stress-test the bid by adding one extra worker hour per visit and recalculating profit and margin. Record the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (original margin, the stressed margin, and whether the price still holds or must be revised before sending to the client.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Reference case: a 20,000 sq ft, three-visit model priced at $2,800 moves from five to six worker hours per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (visit, cost rises to $2,425, profit drops to $375, and margin falls from 25% to about 13.4% [Bid & Profit Lab -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (T-l3Df3Iino @ 00:04:10]. My bid gets the same test before it leaves [Bid & Profit Lab - T-l3Df3Iino @ 00:04:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: deep_clean_and_scope_clause) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Price the initial deep clean as a separate one-off line and write the clause that reopens pricing when the client) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (adds space or staff. Note the minimum visit charge you enforce on small jobs regardless of hourly math.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Initial deep clean billed as its own one-time line; contract clause reopens the monthly price if the client adds) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (space or staff, because scope creep is the silent margin killer [Solo Business Systems - hf0U17FyA58 @ 00:08:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Small visits carry a $65 floor whatever the hourly math says; price it like someone will be hired to work it [Channel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Zero Marketing - Ey7iPjW1uZQ @ 00:22:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: cash_flow_reserve) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: State the cash reserve you hold before chasing the next account, measured in months of the new account's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (costs. Record the payment terms you accepted, when the first payment realistically lands, and how payroll is covered) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (meanwhile.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Banked one full month of the new account's costs, about $2,650, before pursuing account two, because net 30) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (money lands around day 60 [Solo Business Systems - hf0U17FyA58 @ 00:09:25]. Following the rule to reject net 30) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (and net 60 terms and pay within 5 to 7 days of being paid [Commercial Cleaning CEO - o6xwPfuhTI4 @ 00:18:59].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: niche_target_selection) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 11 of 84) Tj ET
 endstream
 endobj
@@ -479,44 +474,40 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4323 >>
+<< /Length 3873 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (money lands around day 60 [Solo Business Systems - hf0U17FyA58 @ 00:09:25]. Following the rule to reject net 30) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (and net 60 terms and pay within 5 to 7 days of being paid [Commercial Cleaning CEO - o6xwPfuhTI4 @ 00:18:59].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: niche_target_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Pick the high-profit niche you will target next and justify it. Name the client type, why it rewards stability, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (compliance requirements crews must meet, and the margin range you expect compared with smaller accounts in your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (current book.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Target: private medical offices, not hospitals; one company reached 97%+ medical revenue, about $550k a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (year, roughly one year in [Commercial Cleaning CEO - gqEvFieh5-k @ 00:02:15]. Compliance: bloodborne pathogen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (training, PPE and sharps handling for every crew member [nurselyf - Efj3Vo_qlBY @ 00:00:45]. Margin expectation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (for large accounts: 35-40% versus 50-60% on small [Commercial Cleaning CEO - -IxCGolievQ @ 00:21:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: day_porter_pricing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Price a day porter position from hours, wage, and bill rate. Show daily hours, days per week, annual hours) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (divided by twelve, the loaded bill rate, and confirm the bill rate clears wage plus load before the bid goes out.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Four hours a day, five days, 10am-2pm: 1,040 hours a year divided by 12, rounded to 87 hours a month. An) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ($18 wage loaded to a $26 bill rate gives $2,262 monthly [The Janitorial Store - 1c9Ty46MQbg @ 00:01:28]. Bidding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ($16 on a $15 wage would lose money every hour [OctoClean Media - 52I2LNERY3E @ 00:20:41].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: low_risk_proof_package) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: List the proof you will include to look less risky to a large client. Cover communication speed, written SOPs,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (QC reporting, a custom never-miss checklist, background checks where required, and reporting for any new property) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (manager who inherits the account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Being small is not the problem, looking risky is [Commercial Cleaning CEO - yfZUE5PZgvk @ 00:18:45].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Asked what one thing current cleaners always miss and built the never-miss checklist around it [Mike Mak -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (92cY7nLDqTI @ 00:04:11]. Every new property manager gets a personal welcome with a historical snapshot report) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (and a forward-looking report [Commercial Cleaning CEO - TCaVkVk94bc @ 00:08:10].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Complete when fixtures are counted as units, cost is fully loaded, price is divided by one minus margin at 4.33 weeks,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (the extra-hour stress test passes, one month of costs is banked, and the proof package is assembled.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.95 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.72 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Pick the high-profit niche you will target next and justify it. Name the client type, why it rewards stability, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (compliance requirements crews must meet, and the margin range you expect compared with smaller accounts in your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (current book.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Target: private medical offices, not hospitals; one company reached 97%+ medical revenue, about $550k a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (year, roughly one year in [Commercial Cleaning CEO - gqEvFieh5-k @ 00:02:15]. Compliance: bloodborne pathogen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (training, PPE and sharps handling for every crew member [nurselyf - Efj3Vo_qlBY @ 00:00:45]. Margin expectation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (for large accounts: 35-40% versus 50-60% on small [Commercial Cleaning CEO - -IxCGolievQ @ 00:21:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: day_porter_pricing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Price a day porter position from hours, wage, and bill rate. Show daily hours, days per week, annual hours) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (divided by twelve, the loaded bill rate, and confirm the bill rate clears wage plus load before the bid goes out.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Four hours a day, five days, 10am-2pm: 1,040 hours a year divided by 12, rounded to 87 hours a month. An) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ($18 wage loaded to a $26 bill rate gives $2,262 monthly [The Janitorial Store - 1c9Ty46MQbg @ 00:01:28]. Bidding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ($16 on a $15 wage would lose money every hour [OctoClean Media - 52I2LNERY3E @ 00:20:41].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: low_risk_proof_package) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: List the proof you will include to look less risky to a large client. Cover communication speed, written SOPs,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (QC reporting, a custom never-miss checklist, background checks where required, and reporting for any new property) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (manager who inherits the account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Being small is not the problem, looking risky is [Commercial Cleaning CEO - yfZUE5PZgvk @ 00:18:45].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Asked what one thing current cleaners always miss and built the never-miss checklist around it [Mike Mak -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (92cY7nLDqTI @ 00:04:11]. Every new property manager gets a personal welcome with a historical snapshot report) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (and a forward-looking report [Commercial Cleaning CEO - TCaVkVk94bc @ 00:08:10].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 343.60 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Complete when fixtures are counted as units, cost is fully loaded, price is divided by one minus margin at 4.33 weeks,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (the extra-hour stress test passes, one month of costs is banked, and the proof package is assembled.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 274.50 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 242.85 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 220.62 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 12 of 84) Tj ET
 endstream
 endobj
@@ -544,7 +535,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3557 >>
+<< /Length 3835 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -553,35 +544,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Pressure-test your readiness for government janitorial bids and construction cleanup work by building cash reserves,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (compliance checklists, true-margin pricing, and phase-by-phase production math before any proposal or builder quote) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (leaves your hands.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Start with the payroll float field; if you cannot fund payroll through slow public and builder payment cycles, stop) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (before pricing anything.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Use measured square footage, tracked production rates, and loaded wages in every calculation rather than gut feel or a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (competitor's number.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Price public work by dividing total cost by one minus your target margin, never by adding a markup percentage to cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Read every solicitation and construction spec in full, noting mandatory site visits, submission formats, and buried extra) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (cleans.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Keep the completed sheet in each bid file so pricing assumptions can be checked when the contract is awarded or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (audited.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: payroll_float_reserve) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Calculate the cash you need to float payroll before the first public or builder payment lands. Count net 30 to 60) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (terms, roughly 30 extra days for new vendors, and the crew size you would field on day one.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: Karen Denton warns you might pay employees before the customer pays you, so the gate is funding payroll) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (for 10 employees first [Karen Denton KSC - xeZ8_Jlv0AI @ 00:01:44]. Darian Jarrett adds that net 30 can land closer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (to net 45 or 50 [Darian Jarrett - c9LRSgPQlvE @ 00:02:15]. Reserve target: 10-person payroll through day 60.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: public_contract_targets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: List the public contracts you will chase this quarter. For each, record where you found it, the contract end date,) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Pressure-test your readiness for government janitorial bids and construction cleanup work by building cash reserves,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (compliance checklists, true-margin pricing, and phase-by-phase production math before any proposal or builder quote) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (leaves your hands.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start with the payroll float field; if you cannot fund payroll through slow public and builder payment cycles, stop) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (before pricing anything.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Use measured square footage, tracked production rates, and loaded wages in every calculation rather than gut feel or a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (competitor's number.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Price public work by dividing total cost by one minus your target margin, never by adding a markup percentage to cost.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Read every solicitation and construction spec in full, noting mandatory site visits, submission formats, and buried extra) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (cleans.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Keep the completed sheet in each bid file so pricing assumptions can be checked when the contract is awarded or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (audited.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: payroll_float_reserve) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Calculate the cash you need to float payroll before the first public or builder payment lands. Count net 30 to 60) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (terms, roughly 30 extra days for new vendors, and the crew size you would field on day one.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: Karen Denton warns you might pay employees before the customer pays you, so the gate is funding payroll) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (for 10 employees first [Karen Denton KSC - xeZ8_Jlv0AI @ 00:01:44]. Darian Jarrett adds that net 30 can land closer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (to net 45 or 50 [Darian Jarrett - c9LRSgPQlvE @ 00:02:15]. Reserve target: 10-person payroll through day 60.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: public_contract_targets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: List the public contracts you will chase this quarter. For each, record where you found it, the contract end date,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (the agency, and why it fits your crew size, cash reserves, and past performance, plus which registration steps remain) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (open.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Example: Sort FPDS by date signed and target contracts ending in 90 days to 4 months; Victoria Menifee surfaced a) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 14 of 84) Tj ET
 endstream
 endobj
@@ -589,53 +581,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5462 >>
+<< /Length 5468 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (the agency, and why it fits your crew size, cash reserves, and past performance, plus which registration steps remain) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (open.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Sort FPDS by date signed and target contracts ending in 90 days to 4 months; Victoria Menifee surfaced a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ($27,000 embassy BPA exactly this way [victoria menifee - 5htVyehKCRo @ 00:46:54]. GovKidMethod notes not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (every contract requires past performance [GovKidMethod - dOj6rxt15uE @ 00:48:56], so a newer firm logs those first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Each row gets the end date and agency.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: site_visit_and_submission_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Before drafting any public bid, confirm mandatory site visit attendance, the exact submission format, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (deadline, and every required form. Note which questions you will ask privately in person and which you will email to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (contracting, so nothing disqualifies the proposal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Non-attendees at a mandatory site visit are immediately rejected [Commercial Cleaning CEO - j4duUCt9Dlw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (@ 00:05:39]. Matt asked privately in the hallway how many staff the job should take and why it was rebid. Separately,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (one emailed question from Derek forced an amendment adding a pricing schedule the solicitation had omitted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ([GovKidMethod - dOj6rxt15uE @ 00:59:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: true_margin_monthly_price) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Build your monthly public-sector price by totaling labor, loaded payroll, supplies, transportation, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (overhead, then dividing by one minus your target margin. Show the markup version beside it on paper so the gap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (between the two methods is visible.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Small Business Bid School stresses a 20% margin is not the same as adding 20% to cost [Small Business Bid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (School - uARedcLLS5c @ 00:02:12]. Five nights at four hours, $22 an hour loaded 25%, plus $180 supplies, $120) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (transportation and $300 overhead, totals about $2,983; divided by 0.8, that becomes about $3,729 a month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: sca_billable_hours) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: For any federal service contract, record paid hours, billable hours, the health and welfare rate, and the vacation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (and holiday load from the wage determination. Explain how your labor line prices the gap between paid and billable) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (time.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: GovKidMethod bills federal work off 1,920 billable hours out of 2,080 paid, because SCA wage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (determinations carry two weeks of vacation and two weeks of holidays [GovKidMethod - dr59GJ2T5v4 @ 00:43:54].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Skipping that gap has produced Department of Labor back-pay findings in the hundreds of thousands, so health and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (welfare get loaded too.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: workers_comp_activity_coding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Map each crew activity on the bid to its workers comp class code, then model premium as payroll by class) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (code times the state base rate times the carrier loss cost multiplier. Flag activities likely to shift at audit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Runjob Software notes the same laborer carries a different comp rate sweeping a floor than working on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (30th floor or 16 feet underground, and the annual audit trues up every underestimate [Runjob Software -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (0pkOO_oVhN8 @ 00:01:23]. New York janitorial base rates ran $12.31 down to $3.03 in 2022 [The Coyle Group -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Business Insurance - HSh0vcHYmUI @ 00:00:56].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: post_construction_spec_read) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Read the full construction cleaning spec and list every phase you are actually being asked to perform: rough,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ($27,000 embassy BPA exactly this way [victoria menifee - 5htVyehKCRo @ 00:46:54]. GovKidMethod notes not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (every contract requires past performance [GovKidMethod - dOj6rxt15uE @ 00:48:56], so a newer firm logs those first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Each row gets the end date and agency.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: site_visit_and_submission_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Before drafting any public bid, confirm mandatory site visit attendance, the exact submission format, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (deadline, and every required form. Note which questions you will ask privately in person and which you will email to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (contracting, so nothing disqualifies the proposal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Non-attendees at a mandatory site visit are immediately rejected [Commercial Cleaning CEO - j4duUCt9Dlw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (@ 00:05:39]. Matt asked privately in the hallway how many staff the job should take and why it was rebid. Separately,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (one emailed question from Derek forced an amendment adding a pricing schedule the solicitation had omitted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ([GovKidMethod - dOj6rxt15uE @ 00:59:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: true_margin_monthly_price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Build your monthly public-sector price by totaling labor, loaded payroll, supplies, transportation, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (overhead, then dividing by one minus your target margin. Show the markup version beside it on paper so the gap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (between the two methods is visible.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Small Business Bid School stresses a 20% margin is not the same as adding 20% to cost [Small Business Bid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (School - uARedcLLS5c @ 00:02:12]. Five nights at four hours, $22 an hour loaded 25%, plus $180 supplies, $120) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (transportation and $300 overhead, totals about $2,983; divided by 0.8, that becomes about $3,729 a month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: sca_billable_hours) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: For any federal service contract, record paid hours, billable hours, the health and welfare rate, and the vacation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (and holiday load from the wage determination. Explain how your labor line prices the gap between paid and billable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (time.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: GovKidMethod bills federal work off 1,920 billable hours out of 2,080 paid, because SCA wage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (determinations carry two weeks of vacation and two weeks of holidays [GovKidMethod - dr59GJ2T5v4 @ 00:43:54].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Skipping that gap has produced Department of Labor back-pay findings in the hundreds of thousands, so health and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (welfare get loaded too.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: workers_comp_activity_coding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Map each crew activity on the bid to its workers comp class code, then model premium as payroll by class) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (code times the state base rate times the carrier loss cost multiplier. Flag activities likely to shift at audit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Runjob Software notes the same laborer carries a different comp rate sweeping a floor than working on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (30th floor or 16 feet underground, and the annual audit trues up every underestimate [Runjob Software -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (0pkOO_oVhN8 @ 00:01:23]. New York janitorial base rates ran $12.31 down to $3.03 in 2022 [The Coyle Group -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Business Insurance - HSh0vcHYmUI @ 00:00:56].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: post_construction_spec_read) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Read the full construction cleaning spec and list every phase you are actually being asked to perform: rough,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (final, punch, touch-up, and trade cleans. Note buried extra cleans, window coverage, and who handles overspray on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (glass.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: OctoClean warns that final only versus final, punch and trade clean language is where six-figure labor losses) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 15 of 84) Tj ET
 endstream
 endobj
@@ -643,49 +635,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 4836 >>
+<< /Length 4528 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (final, punch, touch-up, and trade cleans. Note buried extra cleans, window coverage, and who handles overspray on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (glass.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: OctoClean warns that final only versus final, punch and trade clean language is where six-figure labor losses) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (hide [OctoClean Media - 9TymiXPWhyY @ 00:10:13]. Ask the super whether the trade fixes overspray or the cleaner) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (bills it as T&M. If windows went uncovered, get a signed waiver before scraping [The Janitorial Store - RNflg846cs4) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (@ 00:08:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: post_construction_price_build) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Price the construction cleanup from measured square footage and a tracked production rate. Record phase) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (pricing per square foot, labor hours, crew size, and the conditions that push you up, such as dust, debris, windows,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (restrooms, and deadline pressure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Steve Hansen tracks finals at 150 square feet per hour, so 15,000 square feet becomes 100 labor hours [The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Janitorial Store - gTK5pzrNCqg @ 00:01:23]. His bands run rough $0.10 to $0.15, final $0.15 to $0.30, touch-up $0.06) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (to $0.12. Mark Etherton prices on dust, debris, windows, restrooms and deadline pressure [Mark Etherton - The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Millionaire Playbook - PG-8SEuPFQk @ 00:02:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: site_readiness_and_paperwork) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: List the site conditions and paperwork you must confirm before quoting a builder: water, electrical power,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (dumpsters, a named site contact, plus your W9, general liability, and workers compensation proof ready to send the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (same day.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Builders ask for a W9, general liability and workers compensation regardless [Darian Jarrett - _hqGinSApYg) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (@ 00:08:14], and Construction Clean Partners says 99% will not work with you without comp. On the walkthrough,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (confirm water, power and dumpsters, because no water means hauling it in and no power can mean generators [The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Janitorial Store - RNflg846cs4 @ 00:03:41].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: floor_care_addon_menu) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Design your specialty add-on menu for VCT strip-and-refinish, touch-ups, and subbed exterior work. Set a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (per-square-foot range, a job minimum, the adjustments for density and finish buildup, and the referral fee you keep on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (subcontracted work.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: OctoClean bills strip-and-refinish at 35 to 45 cents a square foot with a $450 minimum, even on a closet) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm ([OctoClean Media - X3MX2xOshA4 @ 00:05:33]. Darian Jarrett grew a $7,083 medical-office bid to roughly $9,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (through $75-per-hour touch-ups and a subbed pressure wash, keeping about 10 percent of the $917 sub [Darian Jarrett -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (c9LRSgPQlvE @ 00:13:19].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Complete only when payroll float is funded, site visit and submission requirements are confirmed, the bid is priced at a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (true margin with SCA hours and comp class codes loaded, and the construction spec, site utilities, and W9, liability,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (and comp packet are all verified.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Review assumptions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (hide [OctoClean Media - 9TymiXPWhyY @ 00:10:13]. Ask the super whether the trade fixes overspray or the cleaner) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (bills it as T&M. If windows went uncovered, get a signed waiver before scraping [The Janitorial Store - RNflg846cs4) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (@ 00:08:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: post_construction_price_build) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Price the construction cleanup from measured square footage and a tracked production rate. Record phase) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (pricing per square foot, labor hours, crew size, and the conditions that push you up, such as dust, debris, windows,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (restrooms, and deadline pressure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Steve Hansen tracks finals at 150 square feet per hour, so 15,000 square feet becomes 100 labor hours [The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Janitorial Store - gTK5pzrNCqg @ 00:01:23]. His bands run rough $0.10 to $0.15, final $0.15 to $0.30, touch-up $0.06) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (to $0.12. Mark Etherton prices on dust, debris, windows, restrooms and deadline pressure [Mark Etherton - The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Millionaire Playbook - PG-8SEuPFQk @ 00:02:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: site_readiness_and_paperwork) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: List the site conditions and paperwork you must confirm before quoting a builder: water, electrical power,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (dumpsters, a named site contact, plus your W9, general liability, and workers compensation proof ready to send the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (same day.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Builders ask for a W9, general liability and workers compensation regardless [Darian Jarrett - _hqGinSApYg) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (@ 00:08:14], and Construction Clean Partners says 99% will not work with you without comp. On the walkthrough,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (confirm water, power and dumpsters, because no water means hauling it in and no power can mean generators [The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Janitorial Store - RNflg846cs4 @ 00:03:41].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: floor_care_addon_menu) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Design your specialty add-on menu for VCT strip-and-refinish, touch-ups, and subbed exterior work. Set a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (per-square-foot range, a job minimum, the adjustments for density and finish buildup, and the referral fee you keep on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (subcontracted work.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: OctoClean bills strip-and-refinish at 35 to 45 cents a square foot with a $450 minimum, even on a closet) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm ([OctoClean Media - X3MX2xOshA4 @ 00:05:33]. Darian Jarrett grew a $7,083 medical-office bid to roughly $9,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (through $75-per-hour touch-ups and a subbed pressure wash, keeping about 10 percent of the $917 sub [Darian Jarrett -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (c9LRSgPQlvE @ 00:13:19].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Complete only when payroll float is funded, site visit and submission requirements are confirmed, the bid is priced at a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (true margin with SCA hours and comp class codes loaded, and the construction spec, site utilities, and W9, liability,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (and comp packet are all verified.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 114.05 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 16 of 84) Tj ET
 endstream
 endobj
@@ -693,21 +683,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
-<< /Length 742 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 693.77 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 522.12 504.00 140.00 re S Q
-0.6 w 62.00 642.12 m 550.00 642.12 l S
-0.6 w 62.00 622.12 m 550.00 622.12 l S
-0.6 w 62.00 602.12 m 550.00 602.12 l S
-0.6 w 62.00 582.12 m 550.00 582.12 l S
-0.6 w 62.00 562.12 m 550.00 562.12 l S
-0.6 w 62.00 542.12 m 550.00 542.12 l S
-BT /F0 10 Tf 1 0 0 1 54.00 507.12 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 485.62 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 17 of 84) Tj ET
 endstream
 endobj
@@ -715,7 +703,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3532 >>
+<< /Length 3835 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -724,35 +712,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn timekeeping, QR feedback, and inspection reporting into proof that wins bids, and lock in a bloodborne pathogen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (program covering spill response, sharps handling, waste routing, vaccination offers, and training records for every crew) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (member.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Answer the growth blocker field before evaluating any platform, so software is chosen to solve a named problem rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (than bought on impulse.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Describe each system as the client will experience it: what they see, when they receive it, and how it proves the work) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (happened.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Write crew-facing language from the cleaner's point of view, leading with shifts, hours, and fewer interruptions off the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (clock.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Treat every blood, vomit, or unknown spill as infectious when completing the safety fields, and write steps a new hire) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (could follow alone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Review the safety and records fields every time turnover brings in a new group of cleaners.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: growth_blockers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Before booking any software demo, write your top three growth blockers in plain language. Then ask your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (team the same question, record their answers word for word, and note where their list differs from yours and why.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: Swept advises writing the top three blockers, then asking the team and sitting through the awkward silence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm ([Swept - lPuBkaocWL8 @ 00:04:22]. Michael Brown warns that people negotiate and research at length, finally buy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (the software, and never log in. Software is a tool like a mop and bucket; it fails if the mop water never changes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: clock_in_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: Describe how cleaners will clock in and how you will verify they are physically on site. Specify geofencing,) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn timekeeping, QR feedback, and inspection reporting into proof that wins bids, and lock in a bloodborne pathogen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (program covering spill response, sharps handling, waste routing, vaccination offers, and training records for every crew) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (member.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Answer the growth blocker field before evaluating any platform, so software is chosen to solve a named problem rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (than bought on impulse.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Describe each system as the client will experience it: what they see, when they receive it, and how it proves the work) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (happened.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Write crew-facing language from the cleaner's point of view, leading with shifts, hours, and fewer interruptions off the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (clock.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Treat every blood, vomit, or unknown spill as infectious when completing the safety fields, and write steps a new hire) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (could follow alone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Review the safety and records fields every time turnover brings in a new group of cleaners.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: growth_blockers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Before booking any software demo, write your top three growth blockers in plain language. Then ask your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (team the same question, record their answers word for word, and note where their list differs from yours and why.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: Swept advises writing the top three blockers, then asking the team and sitting through the awkward silence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm ([Swept - lPuBkaocWL8 @ 00:04:22]. Michael Brown warns that people negotiate and research at length, finally buy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (the software, and never log in. Software is a tool like a mop and bucket; it fails if the mop water never changes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: clock_in_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: Describe how cleaners will clock in and how you will verify they are physically on site. Specify geofencing,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (facial recognition, or schedule-based clock-ins, and explain which convenient shortcuts you will refuse because they) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (break location verification.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Example: Janitorial Manager limits clock-ins to the geofence and uses facial recognition to eliminate buddy punching) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 18 of 84) Tj ET
 endstream
 endobj
@@ -760,53 +749,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5426 >>
+<< /Length 5405 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (facial recognition, or schedule-based clock-ins, and explain which convenient shortcuts you will refuse because they) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (break location verification.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Janitorial Manager limits clock-ins to the geofence and uses facial recognition to eliminate buddy punching) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ([Janitorial Manager - LFXytjdaxWA @ 00:01:17]. Swept cautions that text-message clock-in gives no idea where the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (cleaner physically is [Swept - W0BOiP7F_64 @ 00:26:03]. Clock in from the schedule tab so reminders like the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (every-other-Tuesday boardroom clean appear.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: crew_rollout_message) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Draft the opening of the all-hands meeting where you introduce timekeeping and geofencing to your crews.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Lead with what is in it for them, such as more shifts and hours, and list the phrases you will avoid saying.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Swept says never pitch the geofence as anti-theft tracking; open with more shifts, more hours and what is in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (it for them [Swept - lPuBkaocWL8 @ 00:20:30]. Service On Command frames in-app messaging as a way to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (communicate without bugging staff off the clock [Service On Command - CXVWaxMTpV0 @ 00:03:58]. Avoid:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (watching, catching, stealing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: payroll_variance_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Set your pre-payroll review routine. State which variance report you run, the threshold that flags a shift, who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (corrects outliers, and the rule that nothing pays out until every flagged entry is fixed or explained in writing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Swept runs the 60-minute variance report before payroll and corrects outliers like a 96-hour shift before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (anything pays out [Swept - W0BOiP7F_64 @ 00:19:43]. Janitorial Manager adds that technology can reduce labor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (costs while making sure payroll is correct and people show up [Janitorial Manager - D60Eb-ryFyc @ 00:01:22]. Flag) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (threshold: 60 minutes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: qr_feedback_placement) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Map where QR feedback codes will go in each client facility. Choose spots where staff and the public actually) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (notice issues, decide what the scan reports, and set who receives the nightly summary of scanned areas and service) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (times.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Matt stopped trusting a site manager's verbal all-clear and placed codes where staff see issues, so complaints) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (arrive timestamped and located [Commercial Cleaning CEO - -DEX3b-m000 @ 00:09:13]. Janitorial Manager puts the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (business logo on every code and can send a nightly email listing scanned areas and service times [Janitorial Manager -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (NDvJAHP1GQo @ 00:03:25].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: inspection_reporting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Define your inspection routine for each account: who inspects, how often, which checklist is used, and how the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (report reaches the customer. Explain how you will prove inspections happen rather than simply claiming they do in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (proposals.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Swept emails the inspection report to the customer before the supervisor leaves the building, because sharing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (inspections is what proves you do them [Swept - W0BOiP7F_64 @ 00:18:13]. Modern Field Service adds that when) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (bidding a medical office, the inspection trail is the thing that wins and keeps the contract [Modern Field Service -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Y00vfNH19Q4 @ 00:01:19].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: system_led_sales_pitch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Script the proof section of your next proposal. Describe the demo account you will load with the prospect's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm ([Janitorial Manager - LFXytjdaxWA @ 00:01:17]. Swept cautions that text-message clock-in gives no idea where the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (cleaner physically is [Swept - W0BOiP7F_64 @ 00:26:03]. Clock in from the schedule tab so reminders like the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (every-other-Tuesday boardroom clean appear.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: crew_rollout_message) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Draft the opening of the all-hands meeting where you introduce timekeeping and geofencing to your crews.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Lead with what is in it for them, such as more shifts and hours, and list the phrases you will avoid saying.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Swept says never pitch the geofence as anti-theft tracking; open with more shifts, more hours and what is in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (it for them [Swept - lPuBkaocWL8 @ 00:20:30]. Service On Command frames in-app messaging as a way to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (communicate without bugging staff off the clock [Service On Command - CXVWaxMTpV0 @ 00:03:58]. Avoid:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (watching, catching, stealing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: payroll_variance_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Set your pre-payroll review routine. State which variance report you run, the threshold that flags a shift, who) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (corrects outliers, and the rule that nothing pays out until every flagged entry is fixed or explained in writing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Swept runs the 60-minute variance report before payroll and corrects outliers like a 96-hour shift before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (anything pays out [Swept - W0BOiP7F_64 @ 00:19:43]. Janitorial Manager adds that technology can reduce labor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (costs while making sure payroll is correct and people show up [Janitorial Manager - D60Eb-ryFyc @ 00:01:22]. Flag) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (threshold: 60 minutes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: qr_feedback_placement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Map where QR feedback codes will go in each client facility. Choose spots where staff and the public actually) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (notice issues, decide what the scan reports, and set who receives the nightly summary of scanned areas and service) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (times.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Matt stopped trusting a site manager's verbal all-clear and placed codes where staff see issues, so complaints) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (arrive timestamped and located [Commercial Cleaning CEO - -DEX3b-m000 @ 00:09:13]. Janitorial Manager puts the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (business logo on every code and can send a nightly email listing scanned areas and service times [Janitorial Manager -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (NDvJAHP1GQo @ 00:03:25].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: inspection_reporting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Define your inspection routine for each account: who inspects, how often, which checklist is used, and how the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (report reaches the customer. Explain how you will prove inspections happen rather than simply claiming they do in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (proposals.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Swept emails the inspection report to the customer before the supervisor leaves the building, because sharing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (inspections is what proves you do them [Swept - W0BOiP7F_64 @ 00:18:13]. Modern Field Service adds that when) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (bidding a medical office, the inspection trail is the thing that wins and keeps the contract [Modern Field Service -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Y00vfNH19Q4 @ 00:01:19].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: system_led_sales_pitch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Script the proof section of your next proposal. Describe the demo account you will load with the prospect's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (name, the client portal login, QR codes, and inspection samples, and state which price-only buyers you will knowingly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (let go.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Swept's co-founder won 80% of contracts at premium prices by proving the app in the bid; the lost 20% were) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 19 of 84) Tj ET
 endstream
 endobj
@@ -814,48 +803,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4710 >>
+<< /Length 4334 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (name, the client portal login, QR codes, and inspection samples, and state which price-only buyers you will knowingly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (let go.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Swept's co-founder won 80% of contracts at premium prices by proving the app in the bid; the lost 20% were) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (price-only buyers [Swept - O45aBb4kNlA @ 00:06:14]. Matt credits QR codes and a pre-built client login for a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ($200,000-a-year contract after losing a six-figure account without them [Commercial Cleaning CEO - -DEX3b-m000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (@ 00:09:44].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: bbp_spill_protocol) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Write your step-by-step blood and unknown spill protocol for crews on every account. Include area lockout,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (PPE, sharps handling, absorbing, the disinfectant dilution, the wet dwell time, bagging, glove removal order,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (handwashing, and how the incident gets logged.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Greg at OctoClean mixes 2 1/4 cups water with 1/4 cup 5.25% bleach for a 1:10 dilution and keeps the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (surface wet for three minutes [OctoClean Media - Z8hsIGjmi_c @ 00:00:59]. Open the biohazard bag first, then swap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (to fresh gloves before grabbing the clean disinfectant bottle [OctoClean Media - Z8hsIGjmi_c @ 00:02:57].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: sharps_and_waste_route) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Document how sharps are picked up, contained, and removed, and confirm the waste route for spent spill kits) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (at each site. Name the container, the tools used, and who you call so nothing contaminated reaches the regular) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (dumpster.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Set the sharps container on the ground with the lid open before lifting the syringe, never holding container) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (and needle together [MA Exec. Office of Labor and Workforce Development - 4xmWcKLIfmA @ 00:14:09]. Imperial) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Brady warns that kit bags tossed in the dumpster turn the whole dumpster into hazardous waste charged to the facility) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([Imperial Brady - tCz-yNw0WBo @ 00:08:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: bbp_training_and_records) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Plan annual bloodborne pathogen training for your actual turnover. Estimate how many people you will train) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (each year, the course cost, the hepatitis B vaccine offer timeline, waiver handling, exposure follow-up, and how long) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (records are kept.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Keep It Clean sizes 100 employees at 200% turnover as 300 people trained a year, with the course under $30) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm ([Keep It Clean - 8EjRhmcPsz0 @ 00:04:06]. Offer the free hepatitis B series by day 10 and keep training records with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (dates and attendee names for three years [Training Videos - AxPTARAhtdA @ 00:04:45].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Complete only when growth blockers are written by owner and team, clock-ins are location-verified, a variance review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (runs before every payroll, QR and inspection reports reach clients automatically, and the spill, sharps, waste, vaccine,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (and training-record procedures are written and assigned.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.82 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (price-only buyers [Swept - O45aBb4kNlA @ 00:06:14]. Matt credits QR codes and a pre-built client login for a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ($200,000-a-year contract after losing a six-figure account without them [Commercial Cleaning CEO - -DEX3b-m000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (@ 00:09:44].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: bbp_spill_protocol) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Write your step-by-step blood and unknown spill protocol for crews on every account. Include area lockout,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (PPE, sharps handling, absorbing, the disinfectant dilution, the wet dwell time, bagging, glove removal order,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (handwashing, and how the incident gets logged.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Greg at OctoClean mixes 2 1/4 cups water with 1/4 cup 5.25% bleach for a 1:10 dilution and keeps the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (surface wet for three minutes [OctoClean Media - Z8hsIGjmi_c @ 00:00:59]. Open the biohazard bag first, then swap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (to fresh gloves before grabbing the clean disinfectant bottle [OctoClean Media - Z8hsIGjmi_c @ 00:02:57].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: sharps_and_waste_route) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Document how sharps are picked up, contained, and removed, and confirm the waste route for spent spill kits) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (at each site. Name the container, the tools used, and who you call so nothing contaminated reaches the regular) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (dumpster.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Set the sharps container on the ground with the lid open before lifting the syringe, never holding container) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (and needle together [MA Exec. Office of Labor and Workforce Development - 4xmWcKLIfmA @ 00:14:09]. Imperial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Brady warns that kit bags tossed in the dumpster turn the whole dumpster into hazardous waste charged to the facility) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([Imperial Brady - tCz-yNw0WBo @ 00:08:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: bbp_training_and_records) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Plan annual bloodborne pathogen training for your actual turnover. Estimate how many people you will train) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (each year, the course cost, the hepatitis B vaccine offer timeline, waiver handling, exposure follow-up, and how long) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (records are kept.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Keep It Clean sizes 100 employees at 200% turnover as 300 people trained a year, with the course under $30) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm ([Keep It Clean - 8EjRhmcPsz0 @ 00:04:06]. Offer the free hepatitis B series by day 10 and keep training records with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (dates and attendee names for three years [Training Videos - AxPTARAhtdA @ 00:04:45].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Complete only when growth blockers are written by owner and team, clock-ins are location-verified, a variance review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (runs before every payroll, QR and inspection reports reach clients automatically, and the spill, sharps, waste, vaccine,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (and training-record procedures are written and assigned.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 144.50 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 20 of 84) Tj ET
 endstream
 endobj
@@ -863,20 +849,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 21 of 84) Tj ET
 endstream
 endobj
@@ -884,7 +869,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3554 >>
+<< /Length 3839 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -893,35 +878,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Classify every cleaner by control rather than paperwork, size insurance and bonding to your real headcount, and test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (any franchise, subcontract, or remote model against what you actually keep per hour and whether you truly own the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (contracts you service.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Fill in the classification fields person by person, judging each relationship by who controls schedules, supplies,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (uniforms, and training.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Bring the classification and insurance answers to an accountant or bookkeeper before adding the next helper or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (subcontractor.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Record actual quoted premiums and bond amounts rather than estimates, and note the date each quote was received.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Convert every franchise, subcontract, or remote package into dollars kept and true hours worked before judging it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Revisit this sheet whenever headcount, contract ownership terms, or your crew model changes.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 270.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Name: classification_control_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Prompt: For every person who cleans for you, answer the control questions honestly: who sets the schedule, who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (supplies equipment and uniforms, who trains them, and whether they serve other clients. Record the resulting W2 or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (1099 classification.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Example: Commercial Cleaning CEO puts it plainly: it is not about taxes, it is about control [Commercial Cleaning) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (CEO - 9BXhBVRp_XU @ 00:03:59]. DJ The Boss adds that part-timers using your equipment and training are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (employees. A contractor doing business only with you is probably an employee [The Janitorial Store - YC2NrvVJqlg) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (@ 00:03:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: misclassification_risk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: Identify the events most likely to trigger a classification audit in your business, such as a released worker filing) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Classify every cleaner by control rather than paperwork, size insurance and bonding to your real headcount, and test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (any franchise, subcontract, or remote model against what you actually keep per hour and whether you truly own the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (contracts you service.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Fill in the classification fields person by person, judging each relationship by who controls schedules, supplies,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (uniforms, and training.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Bring the classification and insurance answers to an accountant or bookkeeper before adding the next helper or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (subcontractor.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Record actual quoted premiums and bond amounts rather than estimates, and note the date each quote was received.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Convert every franchise, subcontract, or remote package into dollars kept and true hours worked before judging it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Revisit this sheet whenever headcount, contract ownership terms, or your crew model changes.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 324.82 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Name: classification_control_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prompt: For every person who cleans for you, answer the control questions honestly: who sets the schedule, who) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (supplies equipment and uniforms, who trains them, and whether they serve other clients. Record the resulting W2 or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (1099 classification.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Example: Commercial Cleaning CEO puts it plainly: it is not about taxes, it is about control [Commercial Cleaning) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (CEO - 9BXhBVRp_XU @ 00:03:59]. DJ The Boss adds that part-timers using your equipment and training are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (employees. A contractor doing business only with you is probably an employee [The Janitorial Store - YC2NrvVJqlg) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (@ 00:03:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: misclassification_risk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: Identify the events most likely to trigger a classification audit in your business, such as a released worker filing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (for unemployment or an injured cleaner claiming comp. Estimate the exposure and name the accountant or bookkeeper) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (reviewing it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Example: The Janitorial Store ran 1099 labor for about a year until a laid-off employee claimed unemployment and the) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 22 of 84) Tj ET
 endstream
 endobj
@@ -929,53 +915,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5276 >>
+<< /Length 5378 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (for unemployment or an injured cleaner claiming comp. Estimate the exposure and name the accountant or bookkeeper) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (reviewing it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: The Janitorial Store ran 1099 labor for about a year until a laid-off employee claimed unemployment and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (company paid a fine and penalties [The Janitorial Store - YC2NrvVJqlg @ 00:01:38]. UpFlip's operator paid a $12,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (misclassification fine, so settle classification with an accountant before the first helper starts [UpFlip - d4Iip7BHXwg) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (@ 00:24:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: subcontractor_compliance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: If you use subcontractors, list the proof you collect from each before they start: current general liability,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (workers comp, and evidence of other clients. Describe how your checklists and job queue enforce quality without) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (directing how they clean.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Your policy covers you and your legal employees, not subs, so collect their liability and comp proof [The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Professional Cleaner - DDLzG49aDvU @ 00:04:43]. Jon Margalit never hands contractors schedules, supplies,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (uniforms or how-to instructions; network contractors who follow the process get more work and the rest fall off) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (naturally [Jon Margalit - 8gbn-TCd4l4 @ 00:04:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: insurance_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: List every policy you carry or need: general liability limits, workers comp, janitorial bond amount, and any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (add-on riders. Record the monthly or annual premium for each, and set your threshold for paying small damage claims) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (out of pocket.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: The Professional Cleaner recommends $1,000,000 aggregate and $500,000 per occurrence general liability at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm ($30 to $100 a month [The Professional Cleaner - DDLzG49aDvU @ 00:03:20], and would pay a $500 floor restoration) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (personally because filing raises rates. For luxury homes, mentioning a fine-art rider during the walkthrough typically) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (drew a response of how soon can you start.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: bond_sizing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Choose your janitorial bond amount based on headcount and the properties you serve. Record the bond level,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (the annual premium quoted, and which prospects or contracts require it, and note when headcount growth will force a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (larger bond.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Surety Bonds Direct quotes five employees at $150 a year for a $15,000 bond and $171 for $25,000 [Surety) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Bonds Direct - uMW_ZJMW0ZU @ 00:03:46]. Commercial firms with 10 employees pay $328 for a $50,000 bond) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (and $547 for $150,000, typically choosing $50,000 up to $250,000 by property [Surety Bonds Direct -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (uMW_ZJMW0ZU @ 00:04:12].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: w2_positioning) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Decide how your crew model shows up in proposals. If you run W2 crews, write the sentence you will use) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (when buyers ask about 1099 versus W2, and explain how that choice supports brand control and retention.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Commercial Cleaning CEO reviewed past proposals and found clients who asked about 1099 versus W2) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (consistently reacted with excitement to hearing the crew was W2 [Commercial Cleaning CEO - 9BXhBVRp_XU @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (00:10:06]. Draft line: every cleaner on your site is our W2 employee, trained, background-checked and covered by our) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (workers comp.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: franchise_fee_stack) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (company paid a fine and penalties [The Janitorial Store - YC2NrvVJqlg @ 00:01:38]. UpFlip's operator paid a $12,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (misclassification fine, so settle classification with an accountant before the first helper starts [UpFlip - d4Iip7BHXwg) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (@ 00:24:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: subcontractor_compliance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: If you use subcontractors, list the proof you collect from each before they start: current general liability,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (workers comp, and evidence of other clients. Describe how your checklists and job queue enforce quality without) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (directing how they clean.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Your policy covers you and your legal employees, not subs, so collect their liability and comp proof [The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Professional Cleaner - DDLzG49aDvU @ 00:04:43]. Jon Margalit never hands contractors schedules, supplies,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (uniforms or how-to instructions; network contractors who follow the process get more work and the rest fall off) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (naturally [Jon Margalit - 8gbn-TCd4l4 @ 00:04:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: insurance_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: List every policy you carry or need: general liability limits, workers comp, janitorial bond amount, and any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (add-on riders. Record the monthly or annual premium for each, and set your threshold for paying small damage claims) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (out of pocket.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: The Professional Cleaner recommends $1,000,000 aggregate and $500,000 per occurrence general liability at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ($30 to $100 a month [The Professional Cleaner - DDLzG49aDvU @ 00:03:20], and would pay a $500 floor restoration) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (personally because filing raises rates. For luxury homes, mentioning a fine-art rider during the walkthrough typically) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (drew a response of how soon can you start.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: bond_sizing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Choose your janitorial bond amount based on headcount and the properties you serve. Record the bond level,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (the annual premium quoted, and which prospects or contracts require it, and note when headcount growth will force a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (larger bond.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Surety Bonds Direct quotes five employees at $150 a year for a $15,000 bond and $171 for $25,000 [Surety) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Bonds Direct - uMW_ZJMW0ZU @ 00:03:46]. Commercial firms with 10 employees pay $328 for a $50,000 bond) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (and $547 for $150,000, typically choosing $50,000 up to $250,000 by property [Surety Bonds Direct -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (uMW_ZJMW0ZU @ 00:04:12].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: w2_positioning) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Decide how your crew model shows up in proposals. If you run W2 crews, write the sentence you will use) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (when buyers ask about 1099 versus W2, and explain how that choice supports brand control and retention.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Commercial Cleaning CEO reviewed past proposals and found clients who asked about 1099 versus W2) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (consistently reacted with excitement to hearing the crew was W2 [Commercial Cleaning CEO - 9BXhBVRp_XU @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (00:10:06]. Draft line: every cleaner on your site is our W2 employee, trained, background-checked and covered by our) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (workers comp.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: franchise_fee_stack) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: If you are weighing a unit franchise, list every fee: royalty, marketing, admin and collection, insurance, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (finder fee per new account. Convert the stack into a percentage of billing and the dollars you actually keep.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Commercial Cleaning CEO stacks royalty near 10 percent, marketing 2 to 10, and admin and collection 5 to) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 23 of 84) Tj ET
 endstream
 endobj
@@ -983,48 +969,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4767 >>
+<< /Length 4286 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: If you are weighing a unit franchise, list every fee: royalty, marketing, admin and collection, insurance, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (finder fee per new account. Convert the stack into a percentage of billing and the dollars you actually keep.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Commercial Cleaning CEO stacks royalty near 10 percent, marketing 2 to 10, and admin and collection 5 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (10 into 20 to 35 percent, sometimes 40, so $1,000 billed nets $600 to $800 [Commercial Cleaning CEO -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (xqw9zag57Uk @ 00:05:18]. Mike Mak paid four times monthly value per new account [Mike Mak - 6MDrTK46_8g) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (@ 00:04:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: effective_hourly_wage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Convert any franchise or subcontract package into a true hourly wage. Divide the post-fee monthly payout by) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (the hours you would honestly work, then compare it against the $16 to $30 range the account should have paid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Clean For A Dream shows a $705 monthly payout on a five-night account that should take 24 to 44 hours,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (yet franchisees actually work about 100 hours, roughly $7 an hour [Clean For A Dream - fs86ZhCBfJ8 @ 00:51:00].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Ben Bragg says the franchising industry is designed to supplement income, not create owners.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: contract_ownership_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Confirm who owns each customer contract you service. Note whether a franchisor or prime can reassign) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (accounts when the customer is happy, what new accounts cost, and the two questions you will ask before signing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (anything.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: AJ Simmons describes walking away with pretty much nothing after fees and underbidding, feeling like a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (glorified employee [AJ SIMMONS - Bbay8f0-XFM @ 00:03:28]. Win Driggins puts it simply: the hidden business is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the contract itself. Mike Mak asks what the support fees are and what a new account costs [Mike Mak - 6MDrTK46_8g) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (@ 00:06:32].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: remote_model_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: If you are considering a remote or laptop-run model, rerun the per-job math with real acquisition cost, card) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (fees, software, insurance, refunds, and recleans. Compare the net per job against a commercial contract alternative) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (before scaling into hundreds of jobs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Mike Mak shows a $225 clean leaving a $90 owner split that shrinks to about $30 after $40 to $50) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (acquisition, card fees, software, insurance, refunds and recleans [Mike Mak - kbRmM3sctgA @ 00:03:13]. Logan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Robison charges new short-term rental hosts a $150 onboarding fee plus a mandatory deep clean [Logan Robison -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (mrd8LK8fcFM @ 00:25:24].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Complete only when every cleaner is classified by control and reviewed by an accountant, sub liability and comp proof) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (is on file, insurance and bond premiums are recorded from real quotes, and any franchise, subcontract, or remote model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (is converted to dollars kept, true hourly pay, and confirmed contract ownership.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.82 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (10 into 20 to 35 percent, sometimes 40, so $1,000 billed nets $600 to $800 [Commercial Cleaning CEO -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (xqw9zag57Uk @ 00:05:18]. Mike Mak paid four times monthly value per new account [Mike Mak - 6MDrTK46_8g) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (@ 00:04:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: effective_hourly_wage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Convert any franchise or subcontract package into a true hourly wage. Divide the post-fee monthly payout by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (the hours you would honestly work, then compare it against the $16 to $30 range the account should have paid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Clean For A Dream shows a $705 monthly payout on a five-night account that should take 24 to 44 hours,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (yet franchisees actually work about 100 hours, roughly $7 an hour [Clean For A Dream - fs86ZhCBfJ8 @ 00:51:00].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Ben Bragg says the franchising industry is designed to supplement income, not create owners.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: contract_ownership_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Confirm who owns each customer contract you service. Note whether a franchisor or prime can reassign) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (accounts when the customer is happy, what new accounts cost, and the two questions you will ask before signing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (anything.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: AJ Simmons describes walking away with pretty much nothing after fees and underbidding, feeling like a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (glorified employee [AJ SIMMONS - Bbay8f0-XFM @ 00:03:28]. Win Driggins puts it simply: the hidden business is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (the contract itself. Mike Mak asks what the support fees are and what a new account costs [Mike Mak - 6MDrTK46_8g) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (@ 00:06:32].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: remote_model_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: If you are considering a remote or laptop-run model, rerun the per-job math with real acquisition cost, card) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (fees, software, insurance, refunds, and recleans. Compare the net per job against a commercial contract alternative) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (before scaling into hundreds of jobs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Mike Mak shows a $225 clean leaving a $90 owner split that shrinks to about $30 after $40 to $50) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (acquisition, card fees, software, insurance, refunds and recleans [Mike Mak - kbRmM3sctgA @ 00:03:13]. Logan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Robison charges new short-term rental hosts a $150 onboarding fee plus a mandatory deep clean [Logan Robison -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (mrd8LK8fcFM @ 00:25:24].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Complete only when every cleaner is classified by control and reviewed by an accountant, sub liability and comp proof) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (is on file, insurance and bond premiums are recorded from real quotes, and any franchise, subcontract, or remote model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (is converted to dollars kept, true hourly pay, and confirmed contract ownership.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 144.50 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 24 of 84) Tj ET
 endstream
 endobj
@@ -1032,20 +1015,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 25 of 84) Tj ET
 endstream
 endobj
@@ -6034,592 +6016,592 @@ xref
 0000001197 00000 n 
 0000001990 00000 n 
 0000002136 00000 n 
-0000005804 00000 n 
-0000005952 00000 n 
-0000011554 00000 n 
-0000011702 00000 n 
-0000016131 00000 n 
-0000016279 00000 n 
-0000016938 00000 n 
-0000017086 00000 n 
-0000021011 00000 n 
-0000021159 00000 n 
-0000026777 00000 n 
-0000026925 00000 n 
-0000031038 00000 n 
-0000031186 00000 n 
-0000031845 00000 n 
-0000031993 00000 n 
-0000035752 00000 n 
-0000035900 00000 n 
-0000041454 00000 n 
-0000041602 00000 n 
-0000045978 00000 n 
-0000046126 00000 n 
-0000046786 00000 n 
-0000046934 00000 n 
-0000050544 00000 n 
-0000050692 00000 n 
-0000056207 00000 n 
-0000056355 00000 n 
-0000061244 00000 n 
-0000061392 00000 n 
-0000062186 00000 n 
-0000062334 00000 n 
-0000065919 00000 n 
-0000066067 00000 n 
-0000071546 00000 n 
-0000071694 00000 n 
-0000076457 00000 n 
-0000076605 00000 n 
-0000077329 00000 n 
-0000077477 00000 n 
-0000081084 00000 n 
-0000081232 00000 n 
-0000086561 00000 n 
-0000086709 00000 n 
-0000091529 00000 n 
-0000091677 00000 n 
-0000092401 00000 n 
-0000092577 00000 n 
-0000092754 00000 n 
-0000092930 00000 n 
-0000093107 00000 n 
-0000093282 00000 n 
-0000093458 00000 n 
-0000093658 00000 n 
-0000098760 00000 n 
-0000098936 00000 n 
-0000099113 00000 n 
-0000099289 00000 n 
-0000099466 00000 n 
-0000099642 00000 n 
-0000099819 00000 n 
-0000099995 00000 n 
-0000100172 00000 n 
-0000100386 00000 n 
-0000105440 00000 n 
-0000105615 00000 n 
-0000105791 00000 n 
-0000105967 00000 n 
-0000106144 00000 n 
-0000106320 00000 n 
-0000106497 00000 n 
-0000106673 00000 n 
-0000106849 00000 n 
-0000107063 00000 n 
-0000112226 00000 n 
-0000112403 00000 n 
-0000112581 00000 n 
-0000112758 00000 n 
-0000112936 00000 n 
-0000113113 00000 n 
-0000113291 00000 n 
-0000113491 00000 n 
-0000118434 00000 n 
-0000118610 00000 n 
-0000118787 00000 n 
-0000118963 00000 n 
-0000119140 00000 n 
-0000119317 00000 n 
-0000119495 00000 n 
-0000119671 00000 n 
-0000119848 00000 n 
-0000120064 00000 n 
-0000125086 00000 n 
-0000125263 00000 n 
-0000125441 00000 n 
-0000125617 00000 n 
-0000125794 00000 n 
-0000125970 00000 n 
-0000126147 00000 n 
-0000126325 00000 n 
-0000126504 00000 n 
-0000126728 00000 n 
-0000131849 00000 n 
-0000132026 00000 n 
-0000132204 00000 n 
-0000132381 00000 n 
-0000132559 00000 n 
-0000132736 00000 n 
-0000132914 00000 n 
-0000133090 00000 n 
-0000133266 00000 n 
-0000133490 00000 n 
-0000138712 00000 n 
-0000138889 00000 n 
-0000139067 00000 n 
-0000139245 00000 n 
-0000139424 00000 n 
-0000139601 00000 n 
-0000139779 00000 n 
-0000139987 00000 n 
-0000145037 00000 n 
-0000145214 00000 n 
-0000145392 00000 n 
-0000145569 00000 n 
-0000145747 00000 n 
-0000145924 00000 n 
-0000146102 00000 n 
-0000146279 00000 n 
-0000146457 00000 n 
-0000146681 00000 n 
-0000151947 00000 n 
-0000152124 00000 n 
-0000152302 00000 n 
-0000152479 00000 n 
-0000152657 00000 n 
-0000152834 00000 n 
-0000153012 00000 n 
-0000153188 00000 n 
-0000153365 00000 n 
-0000153589 00000 n 
-0000158670 00000 n 
-0000158847 00000 n 
-0000159025 00000 n 
-0000159203 00000 n 
-0000159382 00000 n 
-0000159559 00000 n 
-0000159737 00000 n 
-0000159913 00000 n 
-0000160089 00000 n 
-0000160313 00000 n 
-0000165547 00000 n 
-0000165724 00000 n 
-0000165902 00000 n 
-0000166079 00000 n 
-0000166257 00000 n 
-0000166434 00000 n 
-0000166612 00000 n 
-0000166820 00000 n 
-0000171761 00000 n 
-0000171937 00000 n 
-0000172114 00000 n 
-0000172292 00000 n 
-0000172471 00000 n 
-0000172648 00000 n 
-0000172826 00000 n 
-0000173003 00000 n 
-0000173181 00000 n 
-0000173405 00000 n 
-0000178540 00000 n 
-0000178718 00000 n 
-0000178897 00000 n 
-0000179074 00000 n 
-0000179252 00000 n 
-0000179429 00000 n 
-0000179607 00000 n 
-0000179783 00000 n 
-0000179960 00000 n 
-0000180184 00000 n 
-0000185249 00000 n 
-0000185426 00000 n 
-0000185604 00000 n 
-0000185782 00000 n 
-0000185961 00000 n 
-0000186139 00000 n 
-0000186318 00000 n 
-0000186526 00000 n 
-0000191985 00000 n 
-0000192162 00000 n 
-0000192340 00000 n 
-0000192517 00000 n 
-0000192695 00000 n 
-0000192872 00000 n 
-0000193050 00000 n 
-0000193227 00000 n 
-0000193405 00000 n 
-0000193629 00000 n 
-0000198850 00000 n 
-0000199027 00000 n 
-0000199205 00000 n 
-0000199381 00000 n 
-0000199558 00000 n 
-0000199734 00000 n 
-0000199911 00000 n 
-0000200119 00000 n 
-0000205629 00000 n 
-0000205805 00000 n 
-0000205982 00000 n 
-0000206159 00000 n 
-0000206337 00000 n 
-0000206512 00000 n 
-0000206688 00000 n 
-0000206864 00000 n 
-0000207040 00000 n 
-0000207264 00000 n 
-0000212622 00000 n 
-0000212799 00000 n 
-0000212977 00000 n 
-0000213153 00000 n 
-0000213330 00000 n 
-0000213507 00000 n 
-0000213685 00000 n 
-0000213893 00000 n 
-0000219292 00000 n 
-0000219469 00000 n 
-0000219647 00000 n 
-0000219824 00000 n 
-0000220002 00000 n 
-0000220179 00000 n 
-0000220357 00000 n 
-0000220535 00000 n 
-0000220714 00000 n 
-0000220938 00000 n 
-0000226061 00000 n 
-0000226237 00000 n 
-0000226414 00000 n 
-0000226591 00000 n 
-0000226769 00000 n 
-0000226946 00000 n 
-0000227124 00000 n 
-0000227300 00000 n 
-0000227476 00000 n 
-0000227700 00000 n 
-0000233034 00000 n 
-0000233211 00000 n 
-0000233389 00000 n 
-0000233566 00000 n 
-0000233744 00000 n 
-0000233920 00000 n 
-0000234097 00000 n 
-0000234305 00000 n 
-0000239600 00000 n 
-0000239777 00000 n 
-0000239955 00000 n 
-0000240132 00000 n 
-0000240310 00000 n 
-0000240487 00000 n 
-0000240665 00000 n 
-0000240842 00000 n 
-0000241020 00000 n 
-0000241244 00000 n 
-0000246541 00000 n 
-0000246718 00000 n 
-0000246896 00000 n 
-0000247073 00000 n 
-0000247251 00000 n 
-0000247427 00000 n 
-0000247604 00000 n 
-0000247780 00000 n 
-0000247957 00000 n 
-0000248181 00000 n 
-0000253323 00000 n 
-0000253500 00000 n 
-0000253678 00000 n 
-0000253856 00000 n 
-0000254035 00000 n 
-0000254212 00000 n 
-0000254390 00000 n 
-0000254598 00000 n 
-0000259619 00000 n 
-0000259796 00000 n 
-0000259974 00000 n 
-0000260151 00000 n 
-0000260329 00000 n 
-0000260506 00000 n 
-0000260684 00000 n 
-0000260861 00000 n 
-0000261039 00000 n 
-0000261263 00000 n 
-0000266391 00000 n 
-0000266568 00000 n 
-0000266746 00000 n 
-0000266923 00000 n 
-0000267101 00000 n 
-0000267279 00000 n 
-0000267458 00000 n 
-0000267634 00000 n 
-0000267811 00000 n 
-0000268035 00000 n 
-0000273209 00000 n 
-0000273385 00000 n 
-0000273562 00000 n 
-0000273739 00000 n 
-0000273917 00000 n 
-0000274094 00000 n 
-0000274272 00000 n 
-0000274480 00000 n 
-0000279577 00000 n 
-0000279753 00000 n 
-0000279930 00000 n 
-0000280107 00000 n 
-0000280285 00000 n 
-0000280462 00000 n 
-0000280640 00000 n 
-0000280817 00000 n 
-0000280995 00000 n 
-0000281219 00000 n 
-0000286199 00000 n 
-0000286375 00000 n 
-0000286552 00000 n 
-0000286729 00000 n 
-0000286907 00000 n 
-0000287084 00000 n 
-0000287262 00000 n 
-0000287440 00000 n 
-0000287619 00000 n 
-0000287843 00000 n 
-0000292953 00000 n 
-0000293130 00000 n 
-0000293308 00000 n 
-0000293485 00000 n 
-0000293663 00000 n 
-0000293840 00000 n 
-0000294018 00000 n 
-0000294195 00000 n 
-0000294372 00000 n 
-0000294596 00000 n 
-0000299661 00000 n 
-0000299837 00000 n 
-0000300014 00000 n 
-0000300192 00000 n 
-0000300371 00000 n 
-0000300549 00000 n 
-0000300728 00000 n 
-0000300936 00000 n 
-0000306187 00000 n 
-0000306365 00000 n 
-0000306544 00000 n 
-0000306721 00000 n 
-0000306899 00000 n 
-0000307076 00000 n 
-0000307254 00000 n 
-0000307431 00000 n 
-0000307609 00000 n 
-0000307833 00000 n 
-0000312961 00000 n 
-0000313137 00000 n 
-0000313314 00000 n 
-0000313490 00000 n 
-0000313667 00000 n 
-0000313843 00000 n 
-0000314020 00000 n 
-0000314197 00000 n 
-0000314374 00000 n 
-0000314598 00000 n 
-0000319906 00000 n 
-0000320082 00000 n 
-0000320259 00000 n 
-0000320436 00000 n 
-0000320614 00000 n 
-0000320791 00000 n 
-0000320969 00000 n 
-0000321177 00000 n 
-0000326584 00000 n 
-0000326761 00000 n 
-0000326939 00000 n 
-0000327116 00000 n 
-0000327294 00000 n 
-0000327470 00000 n 
-0000327647 00000 n 
-0000327822 00000 n 
-0000327998 00000 n 
-0000328222 00000 n 
-0000333716 00000 n 
-0000333893 00000 n 
-0000334071 00000 n 
-0000334247 00000 n 
-0000334424 00000 n 
-0000334601 00000 n 
-0000334779 00000 n 
-0000334987 00000 n 
-0000340197 00000 n 
-0000340374 00000 n 
-0000340552 00000 n 
-0000340729 00000 n 
-0000340907 00000 n 
-0000341083 00000 n 
-0000341260 00000 n 
-0000341435 00000 n 
-0000341611 00000 n 
-0000341835 00000 n 
-0000347383 00000 n 
-0000347560 00000 n 
-0000347738 00000 n 
-0000347914 00000 n 
-0000348091 00000 n 
-0000348268 00000 n 
-0000348446 00000 n 
-0000348654 00000 n 
-0000353988 00000 n 
-0000354164 00000 n 
-0000354341 00000 n 
-0000354517 00000 n 
-0000354694 00000 n 
-0000354872 00000 n 
-0000355051 00000 n 
-0000355259 00000 n 
-0000360587 00000 n 
-0000360765 00000 n 
-0000360944 00000 n 
-0000361120 00000 n 
-0000361297 00000 n 
-0000361474 00000 n 
-0000361652 00000 n 
-0000361828 00000 n 
-0000362005 00000 n 
-0000362229 00000 n 
-0000367605 00000 n 
-0000367781 00000 n 
-0000367958 00000 n 
-0000368135 00000 n 
-0000368313 00000 n 
-0000368489 00000 n 
-0000368666 00000 n 
-0000368874 00000 n 
-0000374189 00000 n 
-0000374366 00000 n 
-0000374544 00000 n 
-0000374721 00000 n 
-0000374899 00000 n 
-0000375076 00000 n 
-0000375254 00000 n 
-0000375430 00000 n 
-0000375607 00000 n 
-0000375831 00000 n 
-0000381293 00000 n 
-0000381471 00000 n 
-0000381650 00000 n 
-0000381828 00000 n 
-0000382007 00000 n 
-0000382183 00000 n 
-0000382360 00000 n 
-0000382568 00000 n 
-0000387923 00000 n 
-0000388100 00000 n 
-0000388278 00000 n 
-0000388455 00000 n 
-0000388633 00000 n 
-0000388810 00000 n 
-0000388988 00000 n 
-0000389165 00000 n 
-0000389343 00000 n 
-0000389567 00000 n 
-0000394905 00000 n 
-0000395082 00000 n 
-0000395260 00000 n 
-0000395436 00000 n 
-0000395613 00000 n 
-0000395790 00000 n 
-0000395968 00000 n 
-0000396176 00000 n 
-0000401603 00000 n 
-0000401780 00000 n 
-0000401958 00000 n 
-0000402135 00000 n 
-0000402313 00000 n 
-0000402490 00000 n 
-0000402668 00000 n 
-0000402845 00000 n 
-0000403023 00000 n 
-0000403247 00000 n 
-0000408340 00000 n 
-0000408517 00000 n 
-0000408695 00000 n 
-0000408873 00000 n 
-0000409052 00000 n 
-0000409230 00000 n 
-0000409409 00000 n 
-0000409617 00000 n 
-0000415119 00000 n 
-0000415295 00000 n 
-0000415472 00000 n 
-0000415649 00000 n 
-0000415827 00000 n 
-0000416004 00000 n 
-0000416182 00000 n 
-0000416359 00000 n 
-0000416537 00000 n 
-0000416761 00000 n 
-0000421971 00000 n 
-0000422148 00000 n 
-0000422326 00000 n 
-0000422503 00000 n 
-0000422681 00000 n 
-0000422858 00000 n 
-0000423036 00000 n 
-0000423244 00000 n 
-0000428595 00000 n 
-0000428771 00000 n 
-0000428948 00000 n 
-0000429125 00000 n 
-0000429303 00000 n 
-0000429479 00000 n 
-0000429656 00000 n 
-0000429833 00000 n 
-0000430011 00000 n 
-0000430235 00000 n 
-0000435692 00000 n 
-0000435869 00000 n 
-0000436047 00000 n 
-0000436224 00000 n 
-0000436402 00000 n 
-0000436578 00000 n 
-0000436755 00000 n 
-0000436963 00000 n 
-0000442605 00000 n 
-0000442781 00000 n 
-0000442958 00000 n 
-0000443135 00000 n 
-0000443313 00000 n 
-0000443490 00000 n 
-0000443668 00000 n 
-0000443844 00000 n 
-0000444021 00000 n 
-0000444245 00000 n 
-0000449548 00000 n 
-0000449724 00000 n 
-0000449901 00000 n 
-0000450078 00000 n 
-0000450256 00000 n 
-0000450432 00000 n 
-0000450609 00000 n 
-0000450783 00000 n 
-0000450999 00000 n 
-0000456454 00000 n 
-0000456631 00000 n 
-0000456808 00000 n 
-0000456986 00000 n 
-0000457164 00000 n 
-0000457343 00000 n 
-0000457520 00000 n 
-0000457698 00000 n 
-0000457914 00000 n 
-0000463318 00000 n 
-0000463494 00000 n 
-0000463671 00000 n 
-0000463848 00000 n 
-0000464026 00000 n 
-0000464203 00000 n 
-0000464381 00000 n 
-0000464558 00000 n 
-0000464736 00000 n 
-0000464960 00000 n 
-0000470159 00000 n 
-0000470336 00000 n 
-0000470514 00000 n 
-0000470692 00000 n 
-0000470871 00000 n 
-0000471049 00000 n 
-0000471228 00000 n 
-0000471405 00000 n 
-0000471582 00000 n 
-0000471806 00000 n 
-0000476719 00000 n 
-0000476896 00000 n 
-0000477074 00000 n 
-0000477250 00000 n 
-0000477427 00000 n 
-0000477604 00000 n 
-0000477782 00000 n 
-0000477957 00000 n 
-0000478173 00000 n 
-0000483094 00000 n 
-0000483272 00000 n 
-0000483440 00000 n 
+0000006111 00000 n 
+0000006259 00000 n 
+0000011796 00000 n 
+0000011944 00000 n 
+0000015972 00000 n 
+0000016120 00000 n 
+0000016779 00000 n 
+0000016927 00000 n 
+0000021050 00000 n 
+0000021198 00000 n 
+0000026771 00000 n 
+0000026919 00000 n 
+0000030996 00000 n 
+0000031144 00000 n 
+0000031524 00000 n 
+0000031672 00000 n 
+0000035788 00000 n 
+0000035936 00000 n 
+0000041424 00000 n 
+0000041572 00000 n 
+0000045498 00000 n 
+0000045646 00000 n 
+0000046306 00000 n 
+0000046454 00000 n 
+0000050342 00000 n 
+0000050490 00000 n 
+0000056011 00000 n 
+0000056159 00000 n 
+0000060740 00000 n 
+0000060888 00000 n 
+0000061548 00000 n 
+0000061696 00000 n 
+0000065584 00000 n 
+0000065732 00000 n 
+0000071190 00000 n 
+0000071338 00000 n 
+0000075725 00000 n 
+0000075873 00000 n 
+0000076533 00000 n 
+0000076681 00000 n 
+0000080573 00000 n 
+0000080721 00000 n 
+0000086152 00000 n 
+0000086300 00000 n 
+0000090639 00000 n 
+0000090787 00000 n 
+0000091447 00000 n 
+0000091623 00000 n 
+0000091800 00000 n 
+0000091976 00000 n 
+0000092153 00000 n 
+0000092328 00000 n 
+0000092504 00000 n 
+0000092704 00000 n 
+0000097806 00000 n 
+0000097982 00000 n 
+0000098159 00000 n 
+0000098335 00000 n 
+0000098512 00000 n 
+0000098688 00000 n 
+0000098865 00000 n 
+0000099041 00000 n 
+0000099218 00000 n 
+0000099432 00000 n 
+0000104486 00000 n 
+0000104661 00000 n 
+0000104837 00000 n 
+0000105013 00000 n 
+0000105190 00000 n 
+0000105366 00000 n 
+0000105543 00000 n 
+0000105719 00000 n 
+0000105895 00000 n 
+0000106109 00000 n 
+0000111272 00000 n 
+0000111449 00000 n 
+0000111627 00000 n 
+0000111804 00000 n 
+0000111982 00000 n 
+0000112159 00000 n 
+0000112337 00000 n 
+0000112537 00000 n 
+0000117480 00000 n 
+0000117656 00000 n 
+0000117833 00000 n 
+0000118009 00000 n 
+0000118186 00000 n 
+0000118363 00000 n 
+0000118541 00000 n 
+0000118717 00000 n 
+0000118894 00000 n 
+0000119110 00000 n 
+0000124132 00000 n 
+0000124309 00000 n 
+0000124487 00000 n 
+0000124663 00000 n 
+0000124840 00000 n 
+0000125016 00000 n 
+0000125193 00000 n 
+0000125371 00000 n 
+0000125550 00000 n 
+0000125774 00000 n 
+0000130895 00000 n 
+0000131072 00000 n 
+0000131250 00000 n 
+0000131427 00000 n 
+0000131605 00000 n 
+0000131782 00000 n 
+0000131960 00000 n 
+0000132136 00000 n 
+0000132312 00000 n 
+0000132536 00000 n 
+0000137758 00000 n 
+0000137935 00000 n 
+0000138113 00000 n 
+0000138291 00000 n 
+0000138470 00000 n 
+0000138647 00000 n 
+0000138825 00000 n 
+0000139033 00000 n 
+0000144083 00000 n 
+0000144260 00000 n 
+0000144438 00000 n 
+0000144615 00000 n 
+0000144793 00000 n 
+0000144970 00000 n 
+0000145148 00000 n 
+0000145325 00000 n 
+0000145503 00000 n 
+0000145727 00000 n 
+0000150993 00000 n 
+0000151170 00000 n 
+0000151348 00000 n 
+0000151525 00000 n 
+0000151703 00000 n 
+0000151880 00000 n 
+0000152058 00000 n 
+0000152234 00000 n 
+0000152411 00000 n 
+0000152635 00000 n 
+0000157716 00000 n 
+0000157893 00000 n 
+0000158071 00000 n 
+0000158249 00000 n 
+0000158428 00000 n 
+0000158605 00000 n 
+0000158783 00000 n 
+0000158959 00000 n 
+0000159135 00000 n 
+0000159359 00000 n 
+0000164593 00000 n 
+0000164770 00000 n 
+0000164948 00000 n 
+0000165125 00000 n 
+0000165303 00000 n 
+0000165480 00000 n 
+0000165658 00000 n 
+0000165866 00000 n 
+0000170807 00000 n 
+0000170983 00000 n 
+0000171160 00000 n 
+0000171338 00000 n 
+0000171517 00000 n 
+0000171694 00000 n 
+0000171872 00000 n 
+0000172049 00000 n 
+0000172227 00000 n 
+0000172451 00000 n 
+0000177586 00000 n 
+0000177764 00000 n 
+0000177943 00000 n 
+0000178120 00000 n 
+0000178298 00000 n 
+0000178475 00000 n 
+0000178653 00000 n 
+0000178829 00000 n 
+0000179006 00000 n 
+0000179230 00000 n 
+0000184295 00000 n 
+0000184472 00000 n 
+0000184650 00000 n 
+0000184828 00000 n 
+0000185007 00000 n 
+0000185185 00000 n 
+0000185364 00000 n 
+0000185572 00000 n 
+0000191031 00000 n 
+0000191208 00000 n 
+0000191386 00000 n 
+0000191563 00000 n 
+0000191741 00000 n 
+0000191918 00000 n 
+0000192096 00000 n 
+0000192273 00000 n 
+0000192451 00000 n 
+0000192675 00000 n 
+0000197896 00000 n 
+0000198073 00000 n 
+0000198251 00000 n 
+0000198427 00000 n 
+0000198604 00000 n 
+0000198780 00000 n 
+0000198957 00000 n 
+0000199165 00000 n 
+0000204675 00000 n 
+0000204851 00000 n 
+0000205028 00000 n 
+0000205205 00000 n 
+0000205383 00000 n 
+0000205558 00000 n 
+0000205734 00000 n 
+0000205910 00000 n 
+0000206086 00000 n 
+0000206310 00000 n 
+0000211668 00000 n 
+0000211845 00000 n 
+0000212023 00000 n 
+0000212199 00000 n 
+0000212376 00000 n 
+0000212553 00000 n 
+0000212731 00000 n 
+0000212939 00000 n 
+0000218338 00000 n 
+0000218515 00000 n 
+0000218693 00000 n 
+0000218870 00000 n 
+0000219048 00000 n 
+0000219225 00000 n 
+0000219403 00000 n 
+0000219581 00000 n 
+0000219760 00000 n 
+0000219984 00000 n 
+0000225107 00000 n 
+0000225283 00000 n 
+0000225460 00000 n 
+0000225637 00000 n 
+0000225815 00000 n 
+0000225992 00000 n 
+0000226170 00000 n 
+0000226346 00000 n 
+0000226522 00000 n 
+0000226746 00000 n 
+0000232080 00000 n 
+0000232257 00000 n 
+0000232435 00000 n 
+0000232612 00000 n 
+0000232790 00000 n 
+0000232966 00000 n 
+0000233143 00000 n 
+0000233351 00000 n 
+0000238646 00000 n 
+0000238823 00000 n 
+0000239001 00000 n 
+0000239178 00000 n 
+0000239356 00000 n 
+0000239533 00000 n 
+0000239711 00000 n 
+0000239888 00000 n 
+0000240066 00000 n 
+0000240290 00000 n 
+0000245587 00000 n 
+0000245764 00000 n 
+0000245942 00000 n 
+0000246119 00000 n 
+0000246297 00000 n 
+0000246473 00000 n 
+0000246650 00000 n 
+0000246826 00000 n 
+0000247003 00000 n 
+0000247227 00000 n 
+0000252369 00000 n 
+0000252546 00000 n 
+0000252724 00000 n 
+0000252902 00000 n 
+0000253081 00000 n 
+0000253258 00000 n 
+0000253436 00000 n 
+0000253644 00000 n 
+0000258665 00000 n 
+0000258842 00000 n 
+0000259020 00000 n 
+0000259197 00000 n 
+0000259375 00000 n 
+0000259552 00000 n 
+0000259730 00000 n 
+0000259907 00000 n 
+0000260085 00000 n 
+0000260309 00000 n 
+0000265437 00000 n 
+0000265614 00000 n 
+0000265792 00000 n 
+0000265969 00000 n 
+0000266147 00000 n 
+0000266325 00000 n 
+0000266504 00000 n 
+0000266680 00000 n 
+0000266857 00000 n 
+0000267081 00000 n 
+0000272255 00000 n 
+0000272431 00000 n 
+0000272608 00000 n 
+0000272785 00000 n 
+0000272963 00000 n 
+0000273140 00000 n 
+0000273318 00000 n 
+0000273526 00000 n 
+0000278623 00000 n 
+0000278799 00000 n 
+0000278976 00000 n 
+0000279153 00000 n 
+0000279331 00000 n 
+0000279508 00000 n 
+0000279686 00000 n 
+0000279863 00000 n 
+0000280041 00000 n 
+0000280265 00000 n 
+0000285245 00000 n 
+0000285421 00000 n 
+0000285598 00000 n 
+0000285775 00000 n 
+0000285953 00000 n 
+0000286130 00000 n 
+0000286308 00000 n 
+0000286486 00000 n 
+0000286665 00000 n 
+0000286889 00000 n 
+0000291999 00000 n 
+0000292176 00000 n 
+0000292354 00000 n 
+0000292531 00000 n 
+0000292709 00000 n 
+0000292886 00000 n 
+0000293064 00000 n 
+0000293241 00000 n 
+0000293418 00000 n 
+0000293642 00000 n 
+0000298707 00000 n 
+0000298883 00000 n 
+0000299060 00000 n 
+0000299238 00000 n 
+0000299417 00000 n 
+0000299595 00000 n 
+0000299774 00000 n 
+0000299982 00000 n 
+0000305233 00000 n 
+0000305411 00000 n 
+0000305590 00000 n 
+0000305767 00000 n 
+0000305945 00000 n 
+0000306122 00000 n 
+0000306300 00000 n 
+0000306477 00000 n 
+0000306655 00000 n 
+0000306879 00000 n 
+0000312007 00000 n 
+0000312183 00000 n 
+0000312360 00000 n 
+0000312536 00000 n 
+0000312713 00000 n 
+0000312889 00000 n 
+0000313066 00000 n 
+0000313243 00000 n 
+0000313420 00000 n 
+0000313644 00000 n 
+0000318952 00000 n 
+0000319128 00000 n 
+0000319305 00000 n 
+0000319482 00000 n 
+0000319660 00000 n 
+0000319837 00000 n 
+0000320015 00000 n 
+0000320223 00000 n 
+0000325630 00000 n 
+0000325807 00000 n 
+0000325985 00000 n 
+0000326162 00000 n 
+0000326340 00000 n 
+0000326516 00000 n 
+0000326693 00000 n 
+0000326868 00000 n 
+0000327044 00000 n 
+0000327268 00000 n 
+0000332762 00000 n 
+0000332939 00000 n 
+0000333117 00000 n 
+0000333293 00000 n 
+0000333470 00000 n 
+0000333647 00000 n 
+0000333825 00000 n 
+0000334033 00000 n 
+0000339243 00000 n 
+0000339420 00000 n 
+0000339598 00000 n 
+0000339775 00000 n 
+0000339953 00000 n 
+0000340129 00000 n 
+0000340306 00000 n 
+0000340481 00000 n 
+0000340657 00000 n 
+0000340881 00000 n 
+0000346429 00000 n 
+0000346606 00000 n 
+0000346784 00000 n 
+0000346960 00000 n 
+0000347137 00000 n 
+0000347314 00000 n 
+0000347492 00000 n 
+0000347700 00000 n 
+0000353034 00000 n 
+0000353210 00000 n 
+0000353387 00000 n 
+0000353563 00000 n 
+0000353740 00000 n 
+0000353918 00000 n 
+0000354097 00000 n 
+0000354305 00000 n 
+0000359633 00000 n 
+0000359811 00000 n 
+0000359990 00000 n 
+0000360166 00000 n 
+0000360343 00000 n 
+0000360520 00000 n 
+0000360698 00000 n 
+0000360874 00000 n 
+0000361051 00000 n 
+0000361275 00000 n 
+0000366651 00000 n 
+0000366827 00000 n 
+0000367004 00000 n 
+0000367181 00000 n 
+0000367359 00000 n 
+0000367535 00000 n 
+0000367712 00000 n 
+0000367920 00000 n 
+0000373235 00000 n 
+0000373412 00000 n 
+0000373590 00000 n 
+0000373767 00000 n 
+0000373945 00000 n 
+0000374122 00000 n 
+0000374300 00000 n 
+0000374476 00000 n 
+0000374653 00000 n 
+0000374877 00000 n 
+0000380339 00000 n 
+0000380517 00000 n 
+0000380696 00000 n 
+0000380874 00000 n 
+0000381053 00000 n 
+0000381229 00000 n 
+0000381406 00000 n 
+0000381614 00000 n 
+0000386969 00000 n 
+0000387146 00000 n 
+0000387324 00000 n 
+0000387501 00000 n 
+0000387679 00000 n 
+0000387856 00000 n 
+0000388034 00000 n 
+0000388211 00000 n 
+0000388389 00000 n 
+0000388613 00000 n 
+0000393951 00000 n 
+0000394128 00000 n 
+0000394306 00000 n 
+0000394482 00000 n 
+0000394659 00000 n 
+0000394836 00000 n 
+0000395014 00000 n 
+0000395222 00000 n 
+0000400649 00000 n 
+0000400826 00000 n 
+0000401004 00000 n 
+0000401181 00000 n 
+0000401359 00000 n 
+0000401536 00000 n 
+0000401714 00000 n 
+0000401891 00000 n 
+0000402069 00000 n 
+0000402293 00000 n 
+0000407386 00000 n 
+0000407563 00000 n 
+0000407741 00000 n 
+0000407919 00000 n 
+0000408098 00000 n 
+0000408276 00000 n 
+0000408455 00000 n 
+0000408663 00000 n 
+0000414165 00000 n 
+0000414341 00000 n 
+0000414518 00000 n 
+0000414695 00000 n 
+0000414873 00000 n 
+0000415050 00000 n 
+0000415228 00000 n 
+0000415405 00000 n 
+0000415583 00000 n 
+0000415807 00000 n 
+0000421017 00000 n 
+0000421194 00000 n 
+0000421372 00000 n 
+0000421549 00000 n 
+0000421727 00000 n 
+0000421904 00000 n 
+0000422082 00000 n 
+0000422290 00000 n 
+0000427641 00000 n 
+0000427817 00000 n 
+0000427994 00000 n 
+0000428171 00000 n 
+0000428349 00000 n 
+0000428525 00000 n 
+0000428702 00000 n 
+0000428879 00000 n 
+0000429057 00000 n 
+0000429281 00000 n 
+0000434738 00000 n 
+0000434915 00000 n 
+0000435093 00000 n 
+0000435270 00000 n 
+0000435448 00000 n 
+0000435624 00000 n 
+0000435801 00000 n 
+0000436009 00000 n 
+0000441651 00000 n 
+0000441827 00000 n 
+0000442004 00000 n 
+0000442181 00000 n 
+0000442359 00000 n 
+0000442536 00000 n 
+0000442714 00000 n 
+0000442890 00000 n 
+0000443067 00000 n 
+0000443291 00000 n 
+0000448594 00000 n 
+0000448770 00000 n 
+0000448947 00000 n 
+0000449124 00000 n 
+0000449302 00000 n 
+0000449478 00000 n 
+0000449655 00000 n 
+0000449829 00000 n 
+0000450045 00000 n 
+0000455500 00000 n 
+0000455677 00000 n 
+0000455854 00000 n 
+0000456032 00000 n 
+0000456210 00000 n 
+0000456389 00000 n 
+0000456566 00000 n 
+0000456744 00000 n 
+0000456960 00000 n 
+0000462364 00000 n 
+0000462540 00000 n 
+0000462717 00000 n 
+0000462894 00000 n 
+0000463072 00000 n 
+0000463249 00000 n 
+0000463427 00000 n 
+0000463604 00000 n 
+0000463782 00000 n 
+0000464006 00000 n 
+0000469205 00000 n 
+0000469382 00000 n 
+0000469560 00000 n 
+0000469738 00000 n 
+0000469917 00000 n 
+0000470095 00000 n 
+0000470274 00000 n 
+0000470451 00000 n 
+0000470628 00000 n 
+0000470852 00000 n 
+0000475765 00000 n 
+0000475942 00000 n 
+0000476120 00000 n 
+0000476296 00000 n 
+0000476473 00000 n 
+0000476650 00000 n 
+0000476828 00000 n 
+0000477003 00000 n 
+0000477219 00000 n 
+0000482140 00000 n 
+0000482318 00000 n 
+0000482486 00000 n 
 trailer
 << /Size 594 /Root 1 0 R >>
 startxref
-483968
+483014
 %%EOF

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Plaintiff firms agree a mass tort is thousands of individual suits against one defendant, consolidated in an MDL under one federal judge, tested through bellwether trials and closed by global settlements, with payouts tied to each plaintiff's own damages rather than a class pool. The Lovely Law Firm warns the payday sits three to seven years out and intake criteria can shrink. On the lead side, Cash Network's Rasheed Ali buys and converts mass tort and MVA traffic, pricing MVA leads at three to four figures, while Eric Troutman sets the exposure: $500 per invalid call, $166,000 regulator penalties, a $17 billion certified class over one bad lead, and full buyer liability for upstream warm transfers. The split is regulatory direction: Troutman forecast an FCC push to ban consent transfer, while Revenx reports one-to-one consent vacated in 2025.
+Plaintiff firms agree a mass tort is thousands of individual suits against one defendant, consolidated in an MDL under one federal judge, tested through bellwether trials and closed by global settlements, with payouts tied to each plaintiff's own damages rather than a class pool. The Lovely Law Firm warns the payday sits three to seven years out and intake criteria can shrink. On the lead side, Cash Network's Rasheed Ali buys and converts mass tort and MVA traffic, pricing MVA leads at three to four figures, while Eric Troutman sets the exposure: $500 per invalid call, $166,000 regulator penalties, a $17 billion certified class over one bad lead, and full buyer liability for upstream warm transfers. The split is regulatory direction: Troutman forecast an FCC push to ban consent transfer, while Revenx reports one-to-one consent vacated in 2025. [Legal Case Info — 5BIMYhzNMzE @ 00:04:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Statutory Floor Per Invalid Call | $500 minimum per violation; regulator penalties up to $166,000 per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Channel Automation ([NlU2OB8OEBI @ 00:16:53]) |
-| Certified Class Exposure From One Bad Lead | $17 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Troutman Amin, LLP ([AyhsduniOPA @ 00:05:46]) |
-| MVA Lead Value | Three and sometimes four figures per lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Peak ROI ([MR5_DoylzPY @ 00:04:04]) |
-| Mass Tort Time To Payout | Three to seven years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Lovely Law Firm ([Uh9pQb_1l_I @ 00:00:32]) |
+| Statutory Floor Per Invalid Call | $500 minimum per violation; regulator penalties up to $166,000 per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Channel Automation — NlU2OB8OEBI @ 00:16:53] |
+| Certified Class Exposure From One Bad Lead | $17 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Troutman Amin, LLP — AyhsduniOPA @ 00:05:46] |
+| MVA Lead Value | Three and sometimes four figures per lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Peak ROI — MR5_DoylzPY @ 00:04:04] |
+| Mass Tort Time To Payout | Three to seven years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Lovely Law Firm — Uh9pQb_1l_I @ 00:00:32] |
 
 ## Section 1: The Practitioner Consensus
 

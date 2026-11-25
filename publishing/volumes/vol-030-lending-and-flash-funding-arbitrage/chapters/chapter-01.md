@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Wholesalers, title operators and transactional lenders converge on one structure: two contracts, two independent back-to-back closings, so the seller never sees the resale price and the end buyer never sees the buy price. They reach for it when a spread crosses roughly $10,000 to $20,000, when REO, HUD, hedge-fund or no-assignment paper blocks assignments, and as states and title underwriters shut down pass-through funding and blind HUDs. Funders price at 1% to 3% of purchase, flat $850 to $2,000, or 1% plus $100, wire only after the end buyer's cash sits in escrow, and get repaid on the B-to-C leg, often within an hour. The split: Kevin Tacher and the funders insist leg one closes with outside cash, while Jerry Norton, Luigi Ontiveros, Travis Stagg and Rick use the end buyer's wire to fund both legs.
+Wholesalers, title operators and transactional lenders converge on one structure: two contracts, two independent back-to-back closings, so the seller never sees the resale price and the end buyer never sees the buy price. They reach for it when a spread crosses roughly $10,000 to $20,000, when REO, HUD, hedge-fund or no-assignment paper blocks assignments, and as states and title underwriters shut down pass-through funding and blind HUDs. Funders price at 1% to 3% of purchase, flat $850 to $2,000, or 1% plus $100, wire only after the end buyer's cash sits in escrow, and get repaid on the B-to-C leg, often within an hour. The split: Kevin Tacher and the funders insist leg one closes with outside cash, while Jerry Norton, Luigi Ontiveros, Travis Stagg and Rick use the end buyer's wire to fund both legs. [Flip Lab — Qk7hhsytc9Y @ 00:06:50]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Transactional Funding Fee Range | 1% to 3% of the purchase price, plus the wholesaler's closing costs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flip Lab ([Qk7hhsytc9Y @ 00:07:52]) |
-| Bright Closings Pricing Above $75,000 | 1% of purchase price plus $100 processing; flat $850 below $75,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jasper Cool ([EUE6UWl2qBA @ 00:03:19]) |
-| Velocity Capital Upfront Initiation Fee | $250, subtracted from the back-end fee when the deal closes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Closer Control ([qtTEzFSMqJg @ 00:14:38]) |
-| Minimum Non-Refundable Buyer Deposit | $2,500 minimum; $5,000 up to $10,000 preferred | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([Jfl-5LgDTaM @ 00:11:13]) |
+| Transactional Funding Fee Range | 1% to 3% of the purchase price, plus the wholesaler's closing costs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flip Lab — Qk7hhsytc9Y @ 00:07:52] |
+| Bright Closings Pricing Above $75,000 | 1% of purchase price plus $100 processing; flat $850 below $75,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jasper Cool — EUE6UWl2qBA @ 00:03:19] |
+| Velocity Capital Upfront Initiation Fee | $250, subtracted from the back-end fee when the deal closes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Closer Control — qtTEzFSMqJg @ 00:14:38] |
+| Minimum Non-Refundable Buyer Deposit | $2,500 minimum; $5,000 up to $10,000 preferred | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — Jfl-5LgDTaM @ 00:11:13] |
 
 ## The Practitioner Consensus
 

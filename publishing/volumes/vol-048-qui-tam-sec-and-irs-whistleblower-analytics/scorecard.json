@@ -26,13 +26,13 @@
     "low": 89,
     "high": 95
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Justia — HocnawRgrAA @ 00:05:11].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 24/25. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards.",
-    "profit_margin_potential": "Profit Margin Potential: 24/25. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards.",
-    "team_efficiency": "Team Efficiency: 20/20. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards.",
-    "startup_accessibility": "Startup Accessibility: 12/15. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards.",
-    "automation_potential": "Automation Potential: 12/15. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards."
+    "revenue_potential": "Revenue Potential: 24/25. Retained fee band $95,000–$880,000 USD/yr (gross $95,000–$880,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 32–58% (32–58% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+    "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $10,000–$45,000 USD with 4–12 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 83%."
   },
   "economics": {
     "gross_revenue_range": "$95,000–$880,000 USD annually",

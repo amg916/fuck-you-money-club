@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-NEMT software vendors, operators, and enforcement reporting converge on one rule: a trip that cannot be proven will not get paid and may get prosecuted. RouteGenie tracks HR 10618's proposed six-point electronic verification and a DOJ case over $12 million in allegedly fraudulent rides built on GPS-spoofed coordinates, while WTEN shows an operator charged after already settling for $1.1 million. Street mechanics center on bulk auto-dispatch (Bambi solving 41 trips in about 10 seconds, MediRoutes assigning 100 daily trips in under 60 seconds), in-app timestamps, signatures, breadcrumbs, geofences, dash cams, and claim scrubbing that SwiftAid credits with cutting denials from 23% to 6%. Disagreement centers on pricing and usability: Bambi's flat per-car pricing versus RouteGenie's $50 base plus setup, messaging, and $250 training fees, and ZeitRide's $50 small-fleet play.
+NEMT software vendors, operators, and enforcement reporting converge on one rule: a trip that cannot be proven will not get paid and may get prosecuted. RouteGenie tracks HR 10618's proposed six-point electronic verification and a DOJ case over $12 million in allegedly fraudulent rides built on GPS-spoofed coordinates, while WTEN shows an operator charged after already settling for $1.1 million. Street mechanics center on bulk auto-dispatch (Bambi solving 41 trips in about 10 seconds, MediRoutes assigning 100 daily trips in under 60 seconds), in-app timestamps, signatures, breadcrumbs, geofences, dash cams, and claim scrubbing that SwiftAid credits with cutting denials from 23% to 6%. Disagreement centers on pricing and usability: Bambi's flat per-car pricing versus RouteGenie's $50 base plus setup, messaging, and $250 training fees, and ZeitRide's $50 small-fleet play. [SwiftAid Transport — YGC_f04Hg3g @ 00:37:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Improper NEMT payments found in New York audit | $196 million; 72% of audited claims non-compliant | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SwiftAid Transport ([YGC_f04Hg3g @ 00:03:28]) |
-| Allegedly fraudulent claims tied to the war room case | More than $12 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RouteGenie ([GWBpqyUYyjE @ 00:01:27]) |
-| Claim denial rate after integrated platform | 23% down to 6% in 6 months, recovering an extra $200,000 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SwiftAid Transport ([YGC_f04Hg3g @ 00:37:06]) |
-| RouteGenie fee stack quoted by a prospective buyer | $50 per vehicle per month + $100 setup + 2.5 cents per text + 5 cents per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bambi ([CbCgWxHPCxU @ 00:09:38]) |
+| Improper NEMT payments found in New York audit | $196 million; 72% of audited claims non-compliant | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SwiftAid Transport — YGC_f04Hg3g @ 00:03:28] |
+| Allegedly fraudulent claims tied to the war room case | More than $12 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RouteGenie — GWBpqyUYyjE @ 00:01:27] |
+| Claim denial rate after integrated platform | 23% down to 6% in 6 months, recovering an extra $200,000 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SwiftAid Transport — YGC_f04Hg3g @ 00:37:06] |
+| RouteGenie fee stack quoted by a prospective buyer | $50 per vehicle per month + $100 setup + 2.5 cents per text + 5 cents per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bambi — CbCgWxHPCxU @ 00:09:38] |
 
 ## The Practitioner Consensus: Proof of Trip Is Now the Product
 

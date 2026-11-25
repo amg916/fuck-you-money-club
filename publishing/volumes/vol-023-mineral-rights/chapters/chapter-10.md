@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree on the split that drives every tax and inheritance decision. Royalty owners pay no drilling costs and shelter 15% of gross royalties through percentage depletion. Working interest owners fund wells and write off 65-85% of the ticket as intangible drilling costs against ordinary income. The street mechanics run through Schedule E depletion lines, a tax ID on file with every operator to stop roughly 30% withholding, cost-depletion appraisals costing a couple thousand dollars, and Texas affidavits of heirship recorded in every county to release suspended royalties. The disagreements are sharp. IDC percentages range from 65-80% up to 100%, royalty 1031 eligibility is contested, and working interest reporting splits between K-1 and Schedule C. Troy Eckard calls drilling mandatory above $300-500K of income, while Tracy Lenz says non-op owners are stuck in the middle.
+Practitioners agree on the split that drives every tax and inheritance decision. Royalty owners pay no drilling costs and shelter 15% of gross royalties through percentage depletion. Working interest owners fund wells and write off 65-85% of the ticket as intangible drilling costs against ordinary income. The street mechanics run through Schedule E depletion lines, a tax ID on file with every operator to stop roughly 30% withholding, cost-depletion appraisals costing a couple thousand dollars, and Texas affidavits of heirship recorded in every county to release suspended royalties. The disagreements are sharp. IDC percentages range from 65-80% up to 100%, royalty 1031 eligibility is contested, and working interest reporting splits between K-1 and Schedule C. Troy Eckard calls drilling mandatory above $300-500K of income, while Tracy Lenz says non-op owners are stuck in the middle. [Tracy Lenz — mHolW0RfGQ0 @ 00:08:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Percentage Depletion Rate on Gross Royalties | 15% of gross income, checked every year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tracy Lenz ([NYvxAlVlAmQ @ 00:10:25]) |
-| Intangible Drilling Cost Share of Well Costs | 70-85%, up to 100% for small producers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Protect Wealth Academy ([J21M9DVmwY8 @ 00:08:37]) |
-| Operator Withholding Without Tax ID on File | About 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([_MHogbd2xzU @ 00:16:53]) |
-| Cost to Clear Heirship Suspense per State | Several thousand dollars in each state | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([cO3OBCezwjw @ 00:10:28]) |
+| Percentage Depletion Rate on Gross Royalties | 15% of gross income, checked every year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tracy Lenz — NYvxAlVlAmQ @ 00:10:25] |
+| Intangible Drilling Cost Share of Well Costs | 70-85%, up to 100% for small producers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Protect Wealth Academy — J21M9DVmwY8 @ 00:08:37] |
+| Operator Withholding Without Tax ID on File | About 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — _MHogbd2xzU @ 00:16:53] |
+| Cost to Clear Heirship Suspense per State | Several thousand dollars in each state | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — cO3OBCezwjw @ 00:10:28] |
 
 ## Section 1: The Practitioner Consensus
 

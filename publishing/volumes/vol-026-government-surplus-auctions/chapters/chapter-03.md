@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Jeff of Auction Reviews With Jeff and Retired and Winging it, Sean Drake, and Cereal Marshmallows walk GSA, Florida county and state, and New Hampshire surplus lots and report what iron actually hammered for. Consensus: buy government-titled units over private consignment, because fleets retire on mileage or age with mandated maintenance, then inspect in person since everything sells as-is and often absolute. Street numbers: a 2018 Silverado at $6,750, 2014 and 2012 Chevys at $3,200, ex-cop Chargers and Impalas at $3,000 to $4,000, a 55,000-mile Merrimack unit at $6,500, Jeff's 2021 Explorer at $15,000 and their 2008 Malibu at $2,800. Fees swing from zero at the GSA Orlando sale to 2% on some agency lots. Friction points: Jeff leans toward GSA prices beating state sales, while Drake watched New Hampshire vehicles go sky high past their ceilings.
+Jeff of Auction Reviews With Jeff and Retired and Winging it, Sean Drake, and Cereal Marshmallows walk GSA, Florida county and state, and New Hampshire surplus lots and report what iron actually hammered for. Consensus: buy government-titled units over private consignment, because fleets retire on mileage or age with mandated maintenance, then inspect in person since everything sells as-is and often absolute. Street numbers: a 2018 Silverado at $6,750, 2014 and 2012 Chevys at $3,200, ex-cop Chargers and Impalas at $3,000 to $4,000, a 55,000-mile Merrimack unit at $6,500, Jeff's 2021 Explorer at $15,000 and their 2008 Malibu at $2,800. Fees swing from zero at the GSA Orlando sale to 2% on some agency lots. Friction points: Jeff leans toward GSA prices beating state sales, while Drake watched New Hampshire vehicles go sky high past their ceilings. [Sean Drake — ovCY1VA7klw @ 00:04:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Late-model ex-government Explorer purchase price | $15,000 for a 2021 Explorer with under 50,000 miles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Auction Reviews With Jeff ([YaIalHq0RVU @ 01:06:59]) |
-| Hammer price versus bidder ceiling on a small pickup | $2,750 hammer versus a personal ceiling just under $2,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sean Drake ([ovCY1VA7klw @ 00:02:13]) |
-| Government pickup sold-price spread | $3,200 (2014 Silverado, 2012 Chevrolet) up to $6,750 (2018 Silverado) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Auction Reviews With Jeff ([P82Ir2OeO50 @ 00:01:43]) |
-| Agency pickup buy versus going rate | About $8,588 paid while comparable trucks went for about 12 to 14 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Retired and Winging it ([pl4wTzpNWRQ @ 00:22:10]) |
+| Late-model ex-government Explorer purchase price | $15,000 for a 2021 Explorer with under 50,000 miles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Auction Reviews With Jeff — YaIalHq0RVU @ 01:06:59] |
+| Hammer price versus bidder ceiling on a small pickup | $2,750 hammer versus a personal ceiling just under $2,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sean Drake — ovCY1VA7klw @ 00:02:13] |
+| Government pickup sold-price spread | $3,200 (2014 Silverado, 2012 Chevrolet) up to $6,750 (2018 Silverado) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Auction Reviews With Jeff — P82Ir2OeO50 @ 00:01:43] |
+| Agency pickup buy versus going rate | About $8,588 paid while comparable trucks went for about 12 to 14 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Retired and Winging it — pl4wTzpNWRQ @ 00:22:10] |
 
 ## Section 1: The Practitioner Consensus
 

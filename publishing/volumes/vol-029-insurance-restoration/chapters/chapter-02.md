@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Shane O'Dazier, who reports more than a thousand water claims as an owner, runs a blunt playbook built on one premise: carriers 'control the end by controlling the means.' The answer is to write mitigation estimates heavy, before the work is done, as story-based 'muddy scopes' instead of line-item invoices. Albi of Restoration Success Strategies supports the core myth-busting: Xactimate and dry logs are not required to get paid in full. Shane moved mitigation to QuickBooks Online, and uses time-and-material sheets for jobs above roughly $18,000. The street numbers are $400-$500 per truck roll, a $2,000 cash-pay floor, a $285 initial response, $489 monitoring trips, half-day roundup billing worth $30,000-$40,000 a year, and a 10% streamline discount for immediate payment. Pushing back, ReconSmart insists documentation drives the estimate, never a target dollar figure. Jason Peters lost $50,000 after fronting a flood-insurance job.
+Shane O'Dazier, who reports more than a thousand water claims as an owner, runs a blunt playbook built on one premise: carriers 'control the end by controlling the means.' The answer is to write mitigation estimates heavy, before the work is done, as story-based 'muddy scopes' instead of line-item invoices. Albi of Restoration Success Strategies supports the core myth-busting: Xactimate and dry logs are not required to get paid in full. Shane moved mitigation to QuickBooks Online, and uses time-and-material sheets for jobs above roughly $18,000. The street numbers are $400-$500 per truck roll, a $2,000 cash-pay floor, a $285 initial response, $489 monitoring trips, half-day roundup billing worth $30,000-$40,000 a year, and a 10% streamline discount for immediate payment. Pushing back, ReconSmart insists documentation drives the estimate, never a target dollar figure. Jason Peters lost $50,000 after fronting a flood-insurance job. [Shane O'Dazier | RestorationProfits — 72Qh6dRR94U @ 00:02:07]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Minimum Revenue Per Truck Roll | $400-$500 per roll; $2,000 small cash-pay floor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| RestorationProfits ([72Qh6dRR94U @ 00:02:07]) |
-| Carrier Savings Per Water-Category Downgrade | 30-40% of the estimate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| RestorationProfits ([NyqgMvKRX14 @ 00:08:48]) |
-| Half-Day Roundup Equipment Billing | $30,000-$40,000 per year at 3-4 water jobs per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| RestorationProfits ([roHp-ZzbYvs @ 00:07:49]) |
-| Per-Trip Monitoring Charge | $489 per trip vs roughly $150 hourly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| RestorationProfits ([m97k7TBcJgY @ 00:05:45]) |
+| Minimum Revenue Per Truck Roll | $400-$500 per roll; $2,000 small cash-pay floor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — 72Qh6dRR94U @ 00:02:07] |
+| Carrier Savings Per Water-Category Downgrade | 30-40% of the estimate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — NyqgMvKRX14 @ 00:08:48] |
+| Half-Day Roundup Equipment Billing | $30,000-$40,000 per year at 3-4 water jobs per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — roHp-ZzbYvs @ 00:07:49] |
+| Per-Trip Monitoring Charge | $489 per trip vs roughly $150 hourly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — m97k7TBcJgY @ 00:05:45] |
 
 ## The Practitioner Consensus
 

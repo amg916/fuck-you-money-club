@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-CPAs, tax attorneys and engineering-led study shops agree cost segregation is a timing weapon: carve 25-40% of a building's basis into 5-, 7- and 15-year buckets and, with 100% bonus restored, write it off in year one. Engineered Tax Services turns a $2.5M depreciable basis from $64K of straight-line into $794K in year one; CostSegRx shows $25,921 saved on a $750K commercial buy at 24%. Studies run $500 DIY to $15K, averaging $3-6K, with the free benefit analysis back in 1-2 days and final reports inside about six weeks. Land value is, per CSA Partners' Chris Streit, the easiest thing for the IRS to deny. The fault lines: whether the loss is usable outside REPS or the short-term-rental loophole, what rate recapture hits at, whether 2026 bonus sits at 100% or 20%, and whether small deals beat the fee.
+CPAs, tax attorneys and engineering-led study shops agree cost segregation is a timing weapon: carve 25-40% of a building's basis into 5-, 7- and 15-year buckets and, with 100% bonus restored, write it off in year one. Engineered Tax Services turns a $2.5M depreciable basis from $64K of straight-line into $794K in year one; CostSegRx shows $25,921 saved on a $750K commercial buy at 24%. Studies run $500 DIY to $15K, averaging $3-6K, with the free benefit analysis back in 1-2 days and final reports inside about six weeks. Land value is, per CSA Partners' Chris Streit, the easiest thing for the IRS to deny. The fault lines: whether the loss is usable outside REPS or the short-term-rental loophole, what rate recapture hits at, whether 2026 bonus sits at 100% or 20%, and whether small deals beat the fee. [CostSegRx — IFbN2m1Gw3Y @ 00:01:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Typical Reclassification Range on Good Candidates | 25-40% of basis | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Toby Mathis Esq \| Tax Planning & Asset Protection ([beMOZDrXOJ8 @ 00:15:54]) |
-| Year-One Write-Off With Bonus on a $2.5M Basis | $794K year one vs $64K straight-line | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Engineered Tax Services ([qEFJIGNNOkw @ 00:12:13]) |
-| Cost of a Study | $500 DIY up to $15K; average $3-6K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mark Perlberg, CPA ([3bjz5YCldWA @ 00:21:12]) |
-| Audit Frequency on Cost Segregation Studies | About 4-5 audits per ~5,000 studies a year (1 in 1,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Toby Mathis Esq \| Tax Planning & Asset Protection ([beMOZDrXOJ8 @ 00:18:44]) |
+| Typical Reclassification Range on Good Candidates | 25-40% of basis | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Toby Mathis Esq \| [Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:15:54] |
+| Year-One Write-Off With Bonus on a $2.5M Basis | $794K year one vs $64K straight-line | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Engineered Tax Services — qEFJIGNNOkw @ 00:12:13] |
+| Cost of a Study | $500 DIY up to $15K; average $3-6K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mark Perlberg, CPA — 3bjz5YCldWA @ 00:21:12] |
+| Audit Frequency on Cost Segregation Studies | About 4-5 audits per ~5,000 studies a year (1 in 1,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Toby Mathis Esq \| [Tax Planning & Asset Protection — beMOZDrXOJ8 @ 00:18:44] |
 
 ## The Practitioner Consensus
 

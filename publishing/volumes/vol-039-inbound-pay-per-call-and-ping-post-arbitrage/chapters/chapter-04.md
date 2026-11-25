@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Pay-per-call operators teaching on Ringba's channel agree on one premise: whoever owns the call tracking and routing layer owns the margin. Adam of Ringba argues that affiliates running on network numbers lose control of busy-signal recovery, ring-timeout rerouting, duplicate remonetization and geo-accurate routing, and that duplicate routing alone typically pays for the platform, with duplicates running 5% to 25% of call flow. Jordan Soto and Mattias Mesters translate that into configuration: priority tiers, weight fractions, concurrency and dollar caps, hours of operation with lunch breaks, tag routing filters fed by URL parameters, and SIP delivery. Attribution vendors CallPOP, Invoca and Travis Wilkie's CallRail walkthrough split between static source numbers and dynamic number pools, while tool reviewers split on pricing: CallRail looks cheap until add-ons triple the bill, Invoca is quote-only enterprise, Ringba targets pay-per-call.
+Pay-per-call operators teaching on Ringba's channel agree on one premise: whoever owns the call tracking and routing layer owns the margin. Adam of Ringba argues that affiliates running on network numbers lose control of busy-signal recovery, ring-timeout rerouting, duplicate remonetization and geo-accurate routing, and that duplicate routing alone typically pays for the platform, with duplicates running 5% to 25% of call flow. Jordan Soto and Mattias Mesters translate that into configuration: priority tiers, weight fractions, concurrency and dollar caps, hours of operation with lunch breaks, tag routing filters fed by URL parameters, and SIP delivery. Attribution vendors CallPOP, Invoca and Travis Wilkie's CallRail walkthrough split between static source numbers and dynamic number pools, while tool reviewers split on pricing: CallRail looks cheap until add-ons triple the bill, Invoca is quote-only enterprise, Ringba targets pay-per-call. [Ringba — ytuZI-5RwoI @ 00:01:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Duplicate Call Share of Call Flow | At least 5% on the low end, up to 25% on the high end | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([ojcbZuG798w @ 00:14:05]) |
-| Area Code Mismatch Rate | Approximately 35% of people | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([ojcbZuG798w @ 00:22:10]) |
-| Zip-Level Mortgage Call Payout Lift | From $10 per call to up to $250 per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([ojcbZuG798w @ 00:41:53]) |
-| New Buyer Financial Exposure Cap | $2,000 for the first 2 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([yFkULiyenzk @ 00:01:44]) |
+| Duplicate Call Share of Call Flow | At least 5% on the low end, up to 25% on the high end | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — ojcbZuG798w @ 00:14:05] |
+| Area Code Mismatch Rate | Approximately 35% of people | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — ojcbZuG798w @ 00:22:10] |
+| Zip-Level Mortgage Call Payout Lift | From $10 per call to up to $250 per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — ojcbZuG798w @ 00:41:53] |
+| New Buyer Financial Exposure Cap | $2,000 for the first 2 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — yFkULiyenzk @ 00:01:44] |
 
 ## The Practitioner Consensus
 

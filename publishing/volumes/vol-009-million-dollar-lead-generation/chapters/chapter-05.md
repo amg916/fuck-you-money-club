@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-LinkedIn and podcast operators agree that thought leadership only works when the principal's own point of view is extracted live and published consistently, because it pre-sells deals: Impactable reports exposed prospects arrive 60 or 70% sold, and Edelman-based research says 95% of hidden buyers grow more receptive. The street mechanics are specific: a 45-minute extraction every six weeks, four posts weekly, two lead magnets per client per week, three-to-five-message DM ladders, and thought leader ads hitting 13% CTR against 1% for image ads. Podcast operators run a Trojan horse: conference press credentials, Vendelux attendee lists, and invites that draw 25 to 45% response versus 1 to 3% for cold email. Practitioners split on CTAs, cadence ceilings, CEO account control, AI tooling versus human ghostwriters, and whether thought leadership moves sales or merely perception.
+LinkedIn and podcast operators agree that thought leadership only works when the principal's own point of view is extracted live and published consistently, because it pre-sells deals: Impactable reports exposed prospects arrive 60 or 70% sold, and Edelman-based research says 95% of hidden buyers grow more receptive. The street mechanics are specific: a 45-minute extraction every six weeks, four posts weekly, two lead magnets per client per week, three-to-five-message DM ladders, and thought leader ads hitting 13% CTR against 1% for image ads. Podcast operators run a Trojan horse: conference press credentials, Vendelux attendee lists, and invites that draw 25 to 45% response versus 1 to 3% for cold email. Practitioners split on CTAs, cadence ceilings, CEO account control, AI tooling versus human ghostwriters, and whether thought leadership moves sales or merely perception. [Social-Hire.com — VesCkYBJkFA @ 00:02:41]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Thought Leader Ad CTR | 13% or more (versus about 1% for image ads) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adam Holmgren ([eFSMGI_UK38 @ 00:00:14]) |
-| Podcast Invite Response Rate | 25 to 45% (versus 1 to 3% for cold email) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dylan Conroy ([yja0j6pWgP0 @ 00:20:04]) |
-| Best Single Post Outcome | 64,000 impressions, 623 likes, 10+ qualified leads, 3 clients, over $20k MRR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ZenPilot ([-zNdXXrY9lU @ 00:17:16]) |
-| Pre-Sold Prospect Share | 60 or 70% sold at first sales call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Impactable - B2B LinkedIn Ads Agency ([s0wOPmHvpWM @ 00:07:22]) |
+| Thought Leader Ad CTR | 13% or more (versus about 1% for image ads) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adam Holmgren — eFSMGI_UK38 @ 00:00:14] |
+| Podcast Invite Response Rate | 25 to 45% (versus 1 to 3% for cold email) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dylan Conroy — yja0j6pWgP0 @ 00:20:04] |
+| Best Single Post Outcome | 64,000 impressions, 623 likes, 10+ qualified leads, 3 clients, over $20k MRR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ZenPilot — -zNdXXrY9lU @ 00:17:16] |
+| Pre-Sold Prospect Share | 60 or 70% sold at first sales call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Impactable - B2B LinkedIn Ads Agency — s0wOPmHvpWM @ 00:07:22] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who moved from Uber Black to private work agree the app is a launchpad, not a business. Fares and Frustrations says Uber Black gets you 80 percent of the way but private keeps 100 percent, while TJackk watched the platform take 50 percent within two months. Black Truck Mick grossed $15,070 in month one on a rented SUV costing $1,250 a week, moving from $75 to $100 an hour direct, with affiliates paying $80. The service layer, not the driving, wins repeat clients, and hotel concierges, event planners and corporate assistants feed referrals. Limo Anywhere anchors dispatch, from FAA flight tracking to review-routing surveys, hotel portals and dynamic LQC pricing. Disagreements center on the platform cut, reported anywhere from 10 to 20 percent up to 50 to 70 percent, and on startup cost, which Your Solvent Uncle pegs at $100K to $3M.
+Operators who moved from Uber Black to private work agree the app is a launchpad, not a business. Fares and Frustrations says Uber Black gets you 80 percent of the way but private keeps 100 percent, while TJackk watched the platform take 50 percent within two months. Black Truck Mick grossed $15,070 in month one on a rented SUV costing $1,250 a week, moving from $75 to $100 an hour direct, with affiliates paying $80. The service layer, not the driving, wins repeat clients, and hotel concierges, event planners and corporate assistants feed referrals. Limo Anywhere anchors dispatch, from FAA flight tracking to review-routing surveys, hotel portals and dynamic LQC pricing. Disagreements center on the platform cut, reported anywhere from 10 to 20 percent up to 50 to 70 percent, and on startup cost, which Your Solvent Uncle pegs at $100K to $3M. [My Chauffeur Life — Y-1AudoR8JA @ 00:05:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| First-month gross on a rented luxury SUV | $15,070 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Black Truck Mick ([uODRGjORQF4 @ 00:00:00]) |
-| Direct hourly rate vs affiliate rate | $100/hr direct; $80/hr affiliates; $75/hr on multi-hour affiliate jobs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Black Truck Mick ([uODRGjORQF4 @ 00:14:11]) |
-| Blended weekly floor from app plus private clients | $3,000-$4,000 per week minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TJackk ([o8EUtCEWMzY @ 00:03:55]) |
-| Share of the business Uber Black delivers | 80% of the way on Uber Black vs 100% of the fare kept private | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fares and Frustrations ([TxZA7z6wXLg @ 00:00:54]) |
+| First-month gross on a rented luxury SUV | $15,070 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Black Truck Mick — uODRGjORQF4 @ 00:00:00] |
+| Direct hourly rate vs affiliate rate | $100/hr direct; $80/hr affiliates; $75/hr on multi-hour affiliate jobs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Black Truck Mick — uODRGjORQF4 @ 00:14:11] |
+| Blended weekly floor from app plus private clients | $3,000-$4,000 per week minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TJackk — o8EUtCEWMzY @ 00:03:55] |
+| Share of the business Uber Black delivers | 80% of the way on Uber Black vs 100% of the fare kept private | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fares and Frustrations — TxZA7z6wXLg @ 00:00:54] |
 
 ## 1. The Practitioner Consensus
 

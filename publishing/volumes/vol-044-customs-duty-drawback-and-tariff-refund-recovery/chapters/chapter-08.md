@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Customs brokers, valuation trainers and trade-data sellers converge on one point: transaction value, the price actually paid or payable, drives 90 to 95 percent of import valuations, and every dollar of markup baked into that price gets taxed. Harry F. Long, Scarbrough, Flexport and Ask The Customs Manager all teach the US first sale rule as the lever: declare the factory-to-middleman price instead of the middleman's resale price, provided the first sale is arm's length, bona fide, and the goods are locked to the US at manufacture. Street numbers run from a $10-to-$7 jacket cut worth 30 percent to $6 per unit at a stacked 30 percent duty rate. ImportGenius operators show bill-of-lading data exposing hidden suppliers and freight-forwarder masks. The fault lines: whether the two sales may be simultaneous, and how far Europe's latest-sale logic diverges.
+Customs brokers, valuation trainers and trade-data sellers converge on one point: transaction value, the price actually paid or payable, drives 90 to 95 percent of import valuations, and every dollar of markup baked into that price gets taxed. Harry F. Long, Scarbrough, Flexport and Ask The Customs Manager all teach the US first sale rule as the lever: declare the factory-to-middleman price instead of the middleman's resale price, provided the first sale is arm's length, bona fide, and the goods are locked to the US at manufacture. Street numbers run from a $10-to-$7 jacket cut worth 30 percent to $6 per unit at a stacked 30 percent duty rate. ImportGenius operators show bill-of-lading data exposing hidden suppliers and freight-forwarder masks. The fault lines: whether the two sales may be simultaneous, and how far Europe's latest-sale logic diverges. [Ask The Customs Manager — 5fk-EKpR8Zw @ 00:02:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Share of imports valued on transaction value | 90 to 95 percent of import transactions globally | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flexport ([yR_RXKhapxo @ 00:09:13]) |
-| First sale duty liability cut on the jacket example | 30 percent ($7 factory price declared instead of $10 middleman price) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ask The Customs Manager ([5fk-EKpR8Zw @ 00:01:26]) |
-| Per-unit duty savings at a stacked 30 percent rate | $6 per unit ($24 duty on $80 first sale versus $30 on $100 second sale) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flexport ([yR_RXKhapxo @ 00:10:37]) |
-| Share of US imports valued under first sale | Approximately 2.4 percent of all US imports | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flexport ([yR_RXKhapxo @ 00:10:59]) |
+| Share of imports valued on transaction value | 90 to 95 percent of import transactions globally | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flexport — yR_RXKhapxo @ 00:09:13] |
+| First sale duty liability cut on the jacket example | 30 percent ($7 factory price declared instead of $10 middleman price) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ask The Customs Manager — 5fk-EKpR8Zw @ 00:01:26] |
+| Per-unit duty savings at a stacked 30 percent rate | $6 per unit ($24 duty on $80 first sale versus $30 on $100 second sale) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flexport — yR_RXKhapxo @ 00:10:37] |
+| Share of US imports valued under first sale | Approximately 2.4 percent of all US imports | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flexport — yR_RXKhapxo @ 00:10:59] |
 
 ## Section 1: The Practitioner Consensus
 

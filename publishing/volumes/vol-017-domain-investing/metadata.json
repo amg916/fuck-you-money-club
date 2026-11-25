@@ -60,7 +60,7 @@
   "title": "DOMAIN INVESTING",
   "subtitle": "Buy Low on Comps, Vet Expired Names on Links and Archive History, List Wide on Afternic and Atom, Close Through Escrow or Lease-to-Own, Defend Against UDRP, and Survive the Renewal Bill",
   "chapter_count": 12,
-  "total_word_count": 71909,
+  "total_word_count": 71979,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:29Z",
+  "provenance_verification": {
+    "volume_id": "vol-017-domain-investing",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "408f078fa912e29e7b2ddaa3da8e38e320550a44f6a3e1b56921fae8f046886e",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Across sixteen operators, the buy-low, sell-high domain flip runs on one loop: register or snipe a cheap name, verify it",
+        "references": [
+          {
+            "channel": "Rare Capital",
+            "video_id": "MLCZYgIwlww",
+            "cited_sec": 278,
+            "ceil_bound": 396,
+            "lexical_overlap": 34
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": ".com Share of All Domain Sales About 75% Share of all domain sales that are .com, used to justify a .com-first buying ru",
+        "references": [
+          {
+            "channel": "Thinking Blueprint",
+            "video_id": "12ohlClK0g8",
+            "cited_sec": 147,
+            "ceil_bound": 368,
+            "lexical_overlap": 13
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Beginner Portfolio Hit Rate 2 to 3 winners out of 20 domains Expected winners when a beginner buys 10 to 20 names; two r",
+        "references": [
+          {
+            "channel": "Thinking Blueprint",
+            "video_id": "12ohlClK0g8",
+            "cited_sec": 329,
+            "ceil_bound": 368,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Afternic Commission With Afternic Nameservers 25% reduced to 15% Pointing a Namecheap-registered domain's nameservers to",
+        "references": [
+          {
+            "channel": "David Utke",
+            "video_id": "A6-lVEeaHEs",
+            "cited_sec": 627,
+            "ceil_bound": 917,
+            "lexical_overlap": 13
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Fresh Hand-Registration Flip $10 cost to $1,500 sale Fresh domain bought for about 2,800 rupees, held almost a year, lis",
+        "references": [
+          {
+            "channel": "KT Blogger",
+            "video_id": "yz0jUQvunAI",
+            "cited_sec": 162,
+            "ceil_bound": 2859,
+            "lexical_overlap": 15
+          }
+        ]
+      }
+    ]
+  }
 }

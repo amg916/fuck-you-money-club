@@ -53,7 +53,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3587 >>
+<< /Length 3874 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -62,35 +62,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Build a disciplined read of the Super Bowl resale curve before committing capital, then trace every seat back to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (allocation door it came through. This ledger turns face-value spreads, commission drag, buyer geography, timing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (windows and fraud screens into one written buy-or-pass decision.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Start with the face-value floor and the cheapest live resale listing, because every later margin calculation depends on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (knowing that spread in writing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Fill the timing and collapse fields before buying anything, so the exit price exists before emotion and game-week noise) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (arrive.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Map the allocation and supplier channels next, naming the specific roster segment, team door or hospitality partner) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (behind each seat you pursue.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Run every inbound offer through the fraud screen field, rejecting below-market listings, physical tickets for a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (mobile-only game and unverified private sellers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Review the completed ledger against the completion gate, and do not wire money until every field carries a dated figure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (and a named reference.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: face_value_vs_resale_floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Record the face-value floor for the target game alongside the cheapest live resale listing and the game-day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (average listing, then state the multiple between face and resale so every later pricing decision starts from a documented) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (spread rather than memory.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Face value floor sits at $950 while the cheapest resale listing reads about $4,950, a spread above five times) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (face. Game-day resale listings averaged about $8,100, so any seat bought near face is a rare allotment, not a market buy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm ([Overtime Economics - C_QtPWHCo_U @ 00:01:58]. Logged spread: 5.2x floor, 8.5x average.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: commission_and_fee_drag) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build a disciplined read of the Super Bowl resale curve before committing capital, then trace every seat back to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (allocation door it came through. This ledger turns face-value spreads, commission drag, buyer geography, timing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (windows and fraud screens into one written buy-or-pass decision.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Start with the face-value floor and the cheapest live resale listing, because every later margin calculation depends on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (knowing that spread in writing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Fill the timing and collapse fields before buying anything, so the exit price exists before emotion and game-week noise) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (arrive.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Map the allocation and supplier channels next, naming the specific roster segment, team door or hospitality partner) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (behind each seat you pursue.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Run every inbound offer through the fraud screen field, rejecting below-market listings, physical tickets for a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (mobile-only game and unverified private sellers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Review the completed ledger against the completion gate, and do not wire money until every field carries a dated figure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (and a named reference.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: face_value_vs_resale_floor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Record the face-value floor for the target game alongside the cheapest live resale listing and the game-day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (average listing, then state the multiple between face and resale so every later pricing decision starts from a documented) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (spread rather than memory.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Face value floor sits at $950 while the cheapest resale listing reads about $4,950, a spread above five times) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (face. Game-day resale listings averaged about $8,100, so any seat bought near face is a rare allotment, not a market buy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm ([Overtime Economics - C_QtPWHCo_U @ 00:01:58]. Logged spread: 5.2x floor, 8.5x average.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: commission_and_fee_drag) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Enter the marketplace commission or fee you expect to absorb on each trade, name the platform, and estimate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (what share of the stadium crowd buys through that channel so your net margin reflects the real cost of reaching buyers.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 84) Tj ET
 endstream
 endobj
@@ -98,53 +99,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5386 >>
+<< /Length 5384 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Enter the marketplace commission or fee you expect to absorb on each trade, name the platform, and estimate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (what share of the stadium crowd buys through that channel so your net margin reflects the real cost of reaching buyers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: StubHub takes an average 25% commission on secondary trades, and interim president Noah Goldberg) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (estimated 10 to 15% of the Super Bowl stadium crowd buys through the site [CBS Mornings - RGn3Hcnvklg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (00:02:26]. On a $5,000 listing that commission removes roughly $1,250, so the break-even purchase price must sit near) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ($3,750 or lower.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: matchup_and_buyer_geography) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Describe the matchup and the traveling fan bases behind it, identify which buyer markets are driving demand,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (and note whether fatigue or a single regional surge is bending the curve before you commit capital to inventory this) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (week.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: A single traveling fan base can carry the whole market: Philadelphia buyers kept StubHub sales running 30 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (40% ahead of the prior year even after the hometown team was knocked out [AP Archive - NwYrOSq9-5Q @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (00:00:15]. Contrast that with a Patriots-fatigue year, when a New York broker sat holding a backpack of slow-moving) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (tickets.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: buy_window_timing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Set your planned buy window in hours before kickoff, name which timing camp you follow, and write the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (trigger that would make you abandon the plan, such as a conference-championship spike that refuses to burn off on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (schedule.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Planned window: 48 to 72 hours out, the sweet spot where prices dip before game-day purchases pop them) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (again [NBC10 Boston - -GwKaOFdk_M @ 00:01:24]. Counter-view logged: watch early, wait a few days to a week) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (for the dip, and stay out of the final rush, when desperation pushes prices back up [N.F.L Podcast - Aj09Nv4kg04 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:03:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: week_of_collapse_scenario) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Model the downside case for the final week by recording a documented price collapse, the leftover supply you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (expect on game day, and the exit price at which you would cut inventory rather than carry it into kickoff.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: In one week, 50-yard-line seats fell from $56,000 to $23,000 and the cheapest tickets fell from $6,400 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm ($4,600, a 58% drop [Valuetainment Short Clips - jQCA_9sgdpM @ 00:00:52]. StubHub noted downward movement) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (depends on how much inventory is left on game day [AP Archive - NxbqrXeuWTI @ 00:00:38], so the exit price is set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (before that supply read.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: soft_year_exit_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Write the exit plan for unsold inventory in a soft-matchup week, including the floor you will accept, the perk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (or bundle you could attach to move seats, and the date by which any remaining tickets must be liquidated.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Warning case: one broker sat on a backpack of tickets as the average slid to just over $4,400 and the low hit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm ($1,900 [CBS Boston - hhJFZEqMUpQ @ 00:01:16]. Perk play from the same market: a pop-up near NRG Stadium) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (threw a tailgate bash for anyone who bought from that operation [CBS Boston - hhJFZEqMUpQ @ 00:01:02].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: allocation_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Map where face-value seats originate for this game, listing each competing team's share, the host allocation,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: StubHub takes an average 25% commission on secondary trades, and interim president Noah Goldberg) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (estimated 10 to 15% of the Super Bowl stadium crowd buys through the site [CBS Mornings - RGn3Hcnvklg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:02:26]. On a $5,000 listing that commission removes roughly $1,250, so the break-even purchase price must sit near) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ($3,750 or lower.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: matchup_and_buyer_geography) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Describe the matchup and the traveling fan bases behind it, identify which buyer markets are driving demand,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (and note whether fatigue or a single regional surge is bending the curve before you commit capital to inventory this) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (week.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: A single traveling fan base can carry the whole market: Philadelphia buyers kept StubHub sales running 30 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (40% ahead of the prior year even after the hometown team was knocked out [AP Archive - NwYrOSq9-5Q @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (00:00:15]. Contrast that with a Patriots-fatigue year, when a New York broker sat holding a backpack of slow-moving) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (tickets.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: buy_window_timing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Set your planned buy window in hours before kickoff, name which timing camp you follow, and write the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (trigger that would make you abandon the plan, such as a conference-championship spike that refuses to burn off on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (schedule.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Planned window: 48 to 72 hours out, the sweet spot where prices dip before game-day purchases pop them) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (again [NBC10 Boston - -GwKaOFdk_M @ 00:01:24]. Counter-view logged: watch early, wait a few days to a week) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (for the dip, and stay out of the final rush, when desperation pushes prices back up [N.F.L Podcast - Aj09Nv4kg04 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:03:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: week_of_collapse_scenario) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Model the downside case for the final week by recording a documented price collapse, the leftover supply you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (expect on game day, and the exit price at which you would cut inventory rather than carry it into kickoff.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: In one week, 50-yard-line seats fell from $56,000 to $23,000 and the cheapest tickets fell from $6,400 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm ($4,600, a 58% drop [Valuetainment Short Clips - jQCA_9sgdpM @ 00:00:52]. StubHub noted downward movement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (depends on how much inventory is left on game day [AP Archive - NxbqrXeuWTI @ 00:00:38], so the exit price is set) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (before that supply read.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: soft_year_exit_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Write the exit plan for unsold inventory in a soft-matchup week, including the floor you will accept, the perk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (or bundle you could attach to move seats, and the date by which any remaining tickets must be liquidated.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Warning case: one broker sat on a backpack of tickets as the average slid to just over $4,400 and the low hit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm ($1,900 [CBS Boston - hhJFZEqMUpQ @ 00:01:16]. Perk play from the same market: a pop-up near NRG Stadium) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (threw a tailgate bash for anyone who bought from that operation [CBS Boston - hhJFZEqMUpQ @ 00:01:02].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: allocation_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Map where face-value seats originate for this game, listing each competing team's share, the host allocation,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (the other clubs, and the hospitality partner block, so you know which doors exist before approaching any single) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (supplier or broker.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Each competing team gets 17.5 percent, about 11,375 seats on a 65,000-ticket assumption; the host takes) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 84) Tj ET
 endstream
 endobj
@@ -152,47 +153,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4643 >>
+<< /Length 4199 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (the other clubs, and the hospitality partner block, so you know which doors exist before approaching any single) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (supplier or broker.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Each competing team gets 17.5 percent, about 11,375 seats on a 65,000-ticket assumption; the host takes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (about 5 percent and the other 29 clubs 1.2 percent each [thumbsuprun - O-Sq4DDGKAY @ 00:00:27]. The remaining) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (25.2 percent routes to hospitality partners such as NFL On Location and Prime Sport, selling at market value.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: supplier_channel_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: List every supplier channel you are working, such as players, coaches, agents, season holders or front-door) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (team deals, and note which roster segment is most likely to sell and what cash offer has opened conversations before.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: About 80 percent of listed seats that week came from players, coaches and agents, starting at $3,500 apiece) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ([24H SPORT - pAU7eEVgp1A @ 00:00:40]. Roster players 35 through 53, not the multimillion-dollar names, are the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (likeliest sellers [24H SPORT - pAU7eEVgp1A @ 00:02:14], and brokers open with an offer of $2,500 cash at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (pre-game parties.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: fraud_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Document the fraud screen applied to every inbound offer: the verified marketplace used, the ticket format) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (required, the below-market threshold that triggers rejection, and any location rule that governs in-person game-day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (transactions in the host city.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Kill any listing sitting $1,000 to $2,000 under the going resale market, because a set market price exists for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Super Bowl seats [thumbsuprun - O-Sq4DDGKAY @ 00:06:51]. Reject physical tickets offered for a mobile-only) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (game [N.F.L Podcast - Aj09Nv4kg04 @ 00:04:00], and in Glendale transact only inside the designated resale corral.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: price_alert_and_seat_rights) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Set a price alert target below the current listed floor, choose the seating level, and record any early-season) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (seat-rights gamble you are weighing, including the rights cost, the total outlay, and what you lose if your team misses.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Alert set under the listed floor so the app pings the moment seats drop below target [TickPick -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (tY7hYkxsK3k @ 00:00:41]. Seat-rights benchmark: Ray Pena paid nearly $4,300 for rights, $11,300 total for two seats) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (then trading above $12,000 apiece, money that would have been lost had the 49ers missed [ABC7 News Bay Area -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (YZ3TuDNRcvw @ 00:00:54].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Do not buy or list a single seat until the face-to-resale spread, commission drag, buy window, collapse scenario and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (soft-year exit price are written with figures, every supplier is tied to a named allocation door, and every offer has) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (cleared the fraud screen on verified digital rails.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.27 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (about 5 percent and the other 29 clubs 1.2 percent each [thumbsuprun - O-Sq4DDGKAY @ 00:00:27]. The remaining) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (25.2 percent routes to hospitality partners such as NFL On Location and Prime Sport, selling at market value.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: supplier_channel_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: List every supplier channel you are working, such as players, coaches, agents, season holders or front-door) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (team deals, and note which roster segment is most likely to sell and what cash offer has opened conversations before.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: About 80 percent of listed seats that week came from players, coaches and agents, starting at $3,500 apiece) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ([24H SPORT - pAU7eEVgp1A @ 00:00:40]. Roster players 35 through 53, not the multimillion-dollar names, are the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (likeliest sellers [24H SPORT - pAU7eEVgp1A @ 00:02:14], and brokers open with an offer of $2,500 cash at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (pre-game parties.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: fraud_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Document the fraud screen applied to every inbound offer: the verified marketplace used, the ticket format) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (required, the below-market threshold that triggers rejection, and any location rule that governs in-person game-day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (transactions in the host city.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Kill any listing sitting $1,000 to $2,000 under the going resale market, because a set market price exists for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Super Bowl seats [thumbsuprun - O-Sq4DDGKAY @ 00:06:51]. Reject physical tickets offered for a mobile-only) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (game [N.F.L Podcast - Aj09Nv4kg04 @ 00:04:00], and in Glendale transact only inside the designated resale corral.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: price_alert_and_seat_rights) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Set a price alert target below the current listed floor, choose the seating level, and record any early-season) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (seat-rights gamble you are weighing, including the rights cost, the total outlay, and what you lose if your team misses.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Alert set under the listed floor so the app pings the moment seats drop below target [TickPick -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (tY7hYkxsK3k @ 00:00:41]. Seat-rights benchmark: Ray Pena paid nearly $4,300 for rights, $11,300 total for two seats) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (then trading above $12,000 apiece, money that would have been lost had the 49ers missed [ABC7 News Bay Area -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (YZ3TuDNRcvw @ 00:00:54].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Do not buy or list a single seat until the face-to-resale spread, commission drag, buy window, collapse scenario and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (soft-year exit price are written with figures, every supplier is tied to a named allocation door, and every offer has) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (cleared the fraud screen on verified digital rails.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 84) Tj ET
 endstream
 endobj
@@ -220,7 +217,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3397 >>
+<< /Length 3841 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -230,33 +227,35 @@ q 0 0 0 RG 54.00 655.70 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 659.70 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 637.48 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 605.83 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 529.73 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 498.08 Tm (Underwrite premium hospitality as an access product rather than a seat. This sheet prices the full ladder from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 482.85 Tm (lower-bowl seats to suites and Paddock Club rooms, protects license-backed inventory, splits client invoices correctly,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (and maps race-day logistics so premium guests never lose time or value.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 391.52 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 359.88 Tm (Lay out the complete price ladder first, then mark the rung your client can afford and the rung you can realistically) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 344.65 Tm (source.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 329.42 Tm (Check official hospitality launch and sellout timing before deciding whether to hold or release premium inventory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 314.20 Tm (during game week.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 298.97 Tm (Split every suite invoice into separate ticket and food lines and send the hosting and clientele email before each event.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 283.75 Tm (For motorsport hospitality, build the access timeline from stand opening through pit lane, garage tour and the exit route) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 268.52 Tm (out.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 253.30 Tm (Strip networking from any pitch unless introductions are staffed, and verify the seat count behind every premium ticket) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (before quoting.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 215.85 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 184.20 Tm (Name: hospitality_ladder) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 168.97 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 153.75 Tm (Prompt: Lay out the full premium price ladder for the target event, from lower-bowl seats through club tables to suites,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 138.52 Tm (and note which rung your client can afford and which rung you can actually source this cycle.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 123.30 Tm (Example: Allegiant Super Bowl ladder: $20,000 to $50,000 lower-bowl seats, a $700,000 Wynn Field Club table, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 108.07 Tm (suites from $300,000 to $2.5 million [GQ - nT-DpxVmqC0 @ 00:07:04]. Client brief targets the lower-bowl rung; suite) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 92.85 Tm (inventory is logged as out of reach this cycle unless a corporate host co-funds the room.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 77.62 Tm (Name: sellout_timing) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 583.60 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 551.95 Tm (Underwrite premium hospitality as an access product rather than a seat. This sheet prices the full ladder from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 536.73 Tm (lower-bowl seats to suites and Paddock Club rooms, protects license-backed inventory, splits client invoices correctly,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 521.50 Tm (and maps race-day logistics so premium guests never lose time or value.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 499.27 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 467.62 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 445.40 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 413.75 Tm (Lay out the complete price ladder first, then mark the rung your client can afford and the rung you can realistically) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 398.52 Tm (source.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 383.30 Tm (Check official hospitality launch and sellout timing before deciding whether to hold or release premium inventory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 368.07 Tm (during game week.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 352.85 Tm (Split every suite invoice into separate ticket and food lines and send the hosting and clientele email before each event.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 337.62 Tm (For motorsport hospitality, build the access timeline from stand opening through pit lane, garage tour and the exit route) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 322.40 Tm (out.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 307.17 Tm (Strip networking from any pitch unless introductions are staffed, and verify the seat count behind every premium ticket) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 291.95 Tm (before quoting.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 269.72 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 238.07 Tm (Name: hospitality_ladder) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 222.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 207.62 Tm (Prompt: Lay out the full premium price ladder for the target event, from lower-bowl seats through club tables to suites,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 192.40 Tm (and note which rung your client can afford and which rung you can actually source this cycle.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 177.17 Tm (Example: Allegiant Super Bowl ladder: $20,000 to $50,000 lower-bowl seats, a $700,000 Wynn Field Club table, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 161.95 Tm (suites from $300,000 to $2.5 million [GQ - nT-DpxVmqC0 @ 00:07:04]. Client brief targets the lower-bowl rung; suite) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 146.72 Tm (inventory is logged as out of reach this cycle unless a corporate host co-funds the room.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 131.50 Tm (Name: sellout_timing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 116.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 101.05 Tm (Prompt: Record when the official hospitality program launched and when it sold out, then decide whether to hold or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 85.82 Tm (release premium inventory during game week, noting any early softness you are reading as choice rather than collapse.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 70.60 Tm (Example: On Location launched Super Bowl LX premium hospitality in May and sold out its best seating long before) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 84) Tj ET
 endstream
 endobj
@@ -264,53 +263,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5347 >>
+<< /Length 5446 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Record when the official hospitality program launched and when it sold out, then decide whether to hold or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (release premium inventory during game week, noting any early softness you are reading as choice rather than collapse.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: On Location launched Super Bowl LX premium hospitality in May and sold out its best seating long before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (game week [Front Office Sports News - 6ufb5u4PcIQ @ 00:05:16]. Paul Caine read early game-week softness as too) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (much choice and expected demand to climb into the weekend [Front Office Sports News - 6ufb5u4PcIQ @ 00:06:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Decision: hold, no midweek dump.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: matchup_venue_pricing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Note how matchup and venue are shaping average and cheapest prices for this edition, compare against a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (documented record year, and state whether your premium quotes should lean above or below that benchmark when the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (teams are set.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Benchmark year: Super Bowl 58 in Las Vegas averaged over $9,000 a ticket, with some secondary seats at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ($12,000 and the cheapest at $5,000 to $7,000, roughly tripling the $3,000 minimum of recent years [Bloomberg) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Television - zXgujuB9yXw @ 00:01:31]. Quotes for a less hyped venue lean below that benchmark until the matchup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (confirms demand.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: suite_tax_split) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: For every client suite outing, break the invoice into separate ticket and food lines, record who is hosting and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (who the clientele is, and confirm staff have been briefed on whether the room is closing business or celebrating.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Invoice split into ticket and food lines, since an all-inclusive suite with meals not separately stated kills the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (meal deduction [David Fiene - QPC4K8A6GJg @ 00:05:16]. Two-field email sent before the event asking who is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (hosting and who the clientele is, so staff know whether the suite is closing a $2 million deal or partying [ALSD -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (ImKo957VLSo @ 00:02:32].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: per_game_suite_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Convert a per-game suite price into an equivalent number of standard tickets for the same week, note what the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (suite excludes such as alcohol, and judge whether the conversion makes the suite pitch stronger or weaker for this) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (client.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: A SoFi terrace suite ran $41,000 per game with no alcohol included, equal to 221 top-section tickets at $185) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (for the same week against the 49ers [Morning Brew - ow9KXpcvvEg @ 00:04:56]. For a client hosting twelve guests,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (the per-head suite cost still dwarfs standard seats, so the pitch rests on privacy and hosting, not price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: psl_resale_route) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Name the resale route for any PSL-backed premium seats, record the transaction fee percentage on a secondary) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (license sale, and confirm the annual season-ticket purchase is current so the license cannot be revoked or sold out from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (under you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Allegiant secondary PSL fee is 10% of the negotiated price, so four seats at $16,000 each \($64,000\) carry a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm ($6,400 fee [Power Raider - o_WpoJl9phM @ 00:04:19]. Game resales route through Ticketmaster even though it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (charges more, because a bad buyer from a cheaper site can get the PSL revoked [Power Raider - o_WpoJl9phM @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (00:20:53].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: seat_selection_and_dead_games) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (game week [Front Office Sports News - 6ufb5u4PcIQ @ 00:05:16]. Paul Caine read early game-week softness as too) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (much choice and expected demand to climb into the weekend [Front Office Sports News - 6ufb5u4PcIQ @ 00:06:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Decision: hold, no midweek dump.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: matchup_venue_pricing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Note how matchup and venue are shaping average and cheapest prices for this edition, compare against a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (documented record year, and state whether your premium quotes should lean above or below that benchmark when the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (teams are set.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Benchmark year: Super Bowl 58 in Las Vegas averaged over $9,000 a ticket, with some secondary seats at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ($12,000 and the cheapest at $5,000 to $7,000, roughly tripling the $3,000 minimum of recent years [Bloomberg) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Television - zXgujuB9yXw @ 00:01:31]. Quotes for a less hyped venue lean below that benchmark until the matchup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (confirms demand.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: suite_tax_split) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: For every client suite outing, break the invoice into separate ticket and food lines, record who is hosting and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (who the clientele is, and confirm staff have been briefed on whether the room is closing business or celebrating.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Invoice split into ticket and food lines, since an all-inclusive suite with meals not separately stated kills the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (meal deduction [David Fiene - QPC4K8A6GJg @ 00:05:16]. Two-field email sent before the event asking who is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (hosting and who the clientele is, so staff know whether the suite is closing a $2 million deal or partying [ALSD -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (ImKo957VLSo @ 00:02:32].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: per_game_suite_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Convert a per-game suite price into an equivalent number of standard tickets for the same week, note what the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (suite excludes such as alcohol, and judge whether the conversion makes the suite pitch stronger or weaker for this) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (client.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: A SoFi terrace suite ran $41,000 per game with no alcohol included, equal to 221 top-section tickets at $185) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (for the same week against the 49ers [Morning Brew - ow9KXpcvvEg @ 00:04:56]. For a client hosting twelve guests,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (the per-head suite cost still dwarfs standard seats, so the pitch rests on privacy and hosting, not price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: psl_resale_route) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Name the resale route for any PSL-backed premium seats, record the transaction fee percentage on a secondary) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (license sale, and confirm the annual season-ticket purchase is current so the license cannot be revoked or sold out from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (under you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Allegiant secondary PSL fee is 10% of the negotiated price, so four seats at $16,000 each \($64,000\) carry a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm ($6,400 fee [Power Raider - o_WpoJl9phM @ 00:04:19]. Game resales route through Ticketmaster even though it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (charges more, because a bad buyer from a cheaper site can get the PSL revoked [Power Raider - o_WpoJl9phM @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (00:20:53].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: seat_selection_and_dead_games) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Identify the specific seat location you are targeting for resale perception, such as a last-row lower level priced) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (against a club tier, and list which games on the schedule you expect to give away or sell below cost.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Target the last row of the 100 level: casual buyers see 100 and assume they are closer, while the pricier 200) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (club level makes 100-level listings look like a deal [Dave Chung - CpHB_gOGYSs @ 00:04:22]. Weak-opponent dates) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 84) Tj ET
 endstream
 endobj
@@ -318,47 +317,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4702 >>
+<< /Length 4064 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Identify the specific seat location you are targeting for resale perception, such as a last-row lower level priced) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (against a club tier, and list which games on the schedule you expect to give away or sell below cost.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Target the last row of the 100 level: casual buyers see 100 and assume they are closer, while the pricier 200) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (club level makes 100-level listings look like a deal [Dave Chung - CpHB_gOGYSs @ 00:04:22]. Weak-opponent dates) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (are budgeted as giveaways or below-cost dumps even with a winning roster [Dave Chung - CpHB_gOGYSs @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (00:06:30].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: paddock_club_buyer_profile) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Profile the likely Paddock Club buyer for this race, recording the seat price ceiling, the share of guests who) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (attend company-paid or free, and whether your pitch should target corporate hosts or individual enthusiasts paying their) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (own way.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Seats run up to $15,000 per race weekend, with most guests company-paid, against 65,000 guests and over) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ($450M in revenue [Pit Stop Lab - qjr3BHunOxo @ 00:00:00]. Kayvan Goes estimates about 30% of the room pays) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (nothing [Kayvan Goes - 2UDtC8EP8GA @ 00:21:38], so the pitch targets the corporate host funding the table.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: access_and_logistics) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Map the access timeline for the race day, including stand opening against track opening, pit lane opening) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (before lights out, garage tour timing, and the exit route out of the venue, so no premium guest loses time or the race.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Pit lane opens to ticket holders about 90 minutes before lights out [SOL - Supercars of London -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (rQvPQuH1YXw @ 00:05:16]. An 8:30 track with a 9:30 stand cost one premium buyer a race [Global Nomads -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (ePgxCdmE8o8 @ 00:14:58], and a one-gate exit funnel stretched a Silverstone McLaren hospitality day to about 12) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (hours [LawVS - 0KKYkQr1SBk @ 00:15:22].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: value_and_tier_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Choose the hospitality tier for this client by comparing entry and upgrade prices at the chosen circuit, verifying) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (the seat count behind each ticket, and stating honestly whether networking is staffed or should be dropped from the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (pitch.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Melbourne spread runs from a $600 Champions Club to a $6,000 Red Bull Pit Lane, and about $6,000 per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (person bought a run at roughly 40 available seats [Global Nomads - ePgxCdmE8o8 @ 00:31:34]. Networking scored 1) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (out of 10 when left unassisted [Kayvan Goes - 2UDtC8EP8GA @ 00:24:42], so it stays out of the pitch.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (No premium quote leaves the desk until the full price ladder is priced, the sellout timing is logged, suite invoices are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (split into ticket and food lines, PSL resales are routed through Ticketmaster with renewals current, and every race-day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (access window and exit route is mapped in writing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (are budgeted as giveaways or below-cost dumps even with a winning roster [Dave Chung - CpHB_gOGYSs @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (00:06:30].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: paddock_club_buyer_profile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Profile the likely Paddock Club buyer for this race, recording the seat price ceiling, the share of guests who) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (attend company-paid or free, and whether your pitch should target corporate hosts or individual enthusiasts paying their) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (own way.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Seats run up to $15,000 per race weekend, with most guests company-paid, against 65,000 guests and over) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ($450M in revenue [Pit Stop Lab - qjr3BHunOxo @ 00:00:00]. Kayvan Goes estimates about 30% of the room pays) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (nothing [Kayvan Goes - 2UDtC8EP8GA @ 00:21:38], so the pitch targets the corporate host funding the table.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: access_and_logistics) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Map the access timeline for the race day, including stand opening against track opening, pit lane opening) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (before lights out, garage tour timing, and the exit route out of the venue, so no premium guest loses time or the race.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Pit lane opens to ticket holders about 90 minutes before lights out [SOL - Supercars of London -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (rQvPQuH1YXw @ 00:05:16]. An 8:30 track with a 9:30 stand cost one premium buyer a race [Global Nomads -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (ePgxCdmE8o8 @ 00:14:58], and a one-gate exit funnel stretched a Silverstone McLaren hospitality day to about 12) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (hours [LawVS - 0KKYkQr1SBk @ 00:15:22].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: value_and_tier_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Choose the hospitality tier for this client by comparing entry and upgrade prices at the chosen circuit, verifying) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the seat count behind each ticket, and stating honestly whether networking is staffed or should be dropped from the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (pitch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Melbourne spread runs from a $600 Champions Club to a $6,000 Red Bull Pit Lane, and about $6,000 per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (person bought a run at roughly 40 available seats [Global Nomads - ePgxCdmE8o8 @ 00:31:34]. Networking scored 1) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (out of 10 when left unassisted [Kayvan Goes - 2UDtC8EP8GA @ 00:24:42], so it stays out of the pitch.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (No premium quote leaves the desk until the full price ladder is priced, the sellout timing is logged, suite invoices are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (split into ticket and food lines, PSL resales are routed through Ticketmaster with renewals current, and every race-day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (access window and exit route is mapped in writing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 84) Tj ET
 endstream
 endobj
@@ -366,20 +361,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 671 >>
+<< /Length 607 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 9 of 84) Tj ET
 endstream
 endobj
@@ -387,7 +381,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3519 >>
+<< /Length 3913 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -396,35 +390,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Separate official-channel lockboxes from resale-driven marquee events, then underwrite personal seat licenses as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (obligations rather than assets. This sheet covers Masters ballots and badge risk, championship listing reads, UFC and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (tennis access, and the full fee, financing and exit math behind every license purchase.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Classify each event first as an official-channel-only lockbox or a resale market, because that single call decides every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (later step.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (For the Masters, file one ballot per household address and price gate-level voiding risk before touching any third-party) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (badge.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Treat every championship listing as an ask, buy only on verified sites, and keep proof of purchase for every order.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (For any personal seat license, confirm the full renewal obligation and financing terms before discussing price with a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (seller.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Net out both marketplace fees and any loan payoff, then stress-test the exit against a losing season before signing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (anything.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: masters_ballot_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Record your Masters ballot plan for the household, including the application window, the single address used,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (the days and ticket count requested, and the odds you are assuming, so nobody else at the address files a duplicate.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: One application per household inside the June 1-20 window; duplicate entries from roommates get both) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (disqualified [Gameday Guides - LtTBm2wHjoE @ 00:01:03]. Requested two tickets for every day, since a winner is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (only offered one day anyway [Sports Travel Tom - iKAz6YJRTXI @ 00:02:35]. Assumed odds: under 1%, against the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (3-5% optimistic read.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: masters_resale_risk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Separate official-channel lockboxes from resale-driven marquee events, then underwrite personal seat licenses as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (obligations rather than assets. This sheet covers Masters ballots and badge risk, championship listing reads, UFC and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (tennis access, and the full fee, financing and exit math behind every license purchase.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Classify each event first as an official-channel-only lockbox or a resale market, because that single call decides every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (later step.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (For the Masters, file one ballot per household address and price gate-level voiding risk before touching any third-party) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (badge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Treat every championship listing as an ask, buy only on verified sites, and keep proof of purchase for every order.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (For any personal seat license, confirm the full renewal obligation and financing terms before discussing price with a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (seller.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (Net out both marketplace fees and any loan payoff, then stress-test the exit against a losing season before signing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (anything.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: masters_ballot_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Record your Masters ballot plan for the household, including the application window, the single address used,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (the days and ticket count requested, and the odds you are assuming, so nobody else at the address files a duplicate.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: One application per household inside the June 1-20 window; duplicate entries from roommates get both) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (disqualified [Gameday Guides - LtTBm2wHjoE @ 00:01:03]. Requested two tickets for every day, since a winner is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (only offered one day anyway [Sports Travel Tom - iKAz6YJRTXI @ 00:02:35]. Assumed odds: under 1%, against the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (3-5% optimistic read.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: masters_resale_risk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Before touching any third-party Masters badge, write down the enforcement risk at the gate, the rental price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (you are being quoted per day, and whether a package route with guaranteed attendance is the safer use of client money.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Example: Augusta is voiding tickets at the gate with RFID tracking to catch brokers and permanently revoking lifetime) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 10 of 84) Tj ET
 endstream
 endobj
@@ -432,53 +427,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5680 >>
+<< /Length 5558 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Before touching any third-party Masters badge, write down the enforcement risk at the gate, the rental price) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (you are being quoted per day, and whether a package route with guaranteed attendance is the safer use of client money.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Augusta is voiding tickets at the gate with RFID tracking to catch brokers and permanently revoking lifetime) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (badges [Gameday Guides - LtTBm2wHjoE @ 00:01:59]. Brokers still rent badges for up to four grand a day. Packages) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (run from $4,000 upwards of $10,000 but secure attendance [Sports Travel Tom - iKAz6YJRTXI @ 00:04:58], so the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (package wins.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: lodging_arbitrage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Identify a lodging base outside the host city that avoids event-week markups, record the nightly rate against) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (the in-town rate, and set the date you will book, ideally the moment lottery or allocation results are released.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Base set in Columbia, South Carolina at $100 to $200 a night instead of Augusta's 5 to 10x markups, saving) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ($300 to $800 per night [Gameday Guides - LtTBm2wHjoE @ 00:06:02]. Booking fires as soon as lottery results drop) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (in July. The same logic applies at the Super Bowl: look outside the city for the best price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: championship_listing_read) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: For a college or tennis championship, separate listed asking prices from completed sales, record the floor and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (premium seat asks, and note whether you expect prices to fall toward the event or hold because supply is thin.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: IU vs Miami listings started above $3,000 in the nosebleeds and reached $20,000 at the 50-yard line [WTHR) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (- OSa-CK_qebs @ 00:00:01]. Those are asks, not sales; an IU economist says nine times out of ten prices come down) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (near game time because most sellers never clear at those numbers [WTHR - OSa-CK_qebs @ 00:01:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: ufc_vip_package) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Price the UFC VIP option under review, listing the pair cost, the inclusions such as weigh-in access or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (transportation, and a sightline check for any cheaper seat, so the client compares the full experience rather than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (headline price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Front-row cage-side pair at T-Mobile Arena cost 46,747.22 Canadian, roughly $35,000 American, with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (weigh-in stage access and private transportation [Troydan - 0jqhQFvHHcc @ 00:00:32]. Cheaper alternative flagged: a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm ($470 last-section seat put a metal pillar between the buyer and the cage [MMALeaked - 2vauuB_YXFc @ 00:04:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Sightline photos required before quoting.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: tennis_and_festival_access) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Document the access route for tennis or festival inventory, including any debenture or tradable seat asset, free) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (pre-event days worth using, and the checkout tactics you will run if the purchase queue crashes or restarts mid-sale.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Wimbledon Center Court debentures for 2026-2030 cost more than $275,000, a 75% profit on previous) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (prices [Firstpost - R9QNsXzjvxU @ 00:02:22]. US Open fan week offers free qualifying and uncrowded practice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (courts [BAG & TRAVEL - B2P9oIBqq5Q @ 00:01:37]. For Coachella crashes: cycle tabs, go incognito, switch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Chrome profiles [Courtney Willis - f5hPIW3U13c @ 00:01:20].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: psl_obligation_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Confirm you understand the license buys zero tickets, then record the one-time PSL fee, the annual) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (season-ticket bill it obligates, any financing terms, and whether your cash flow can cover every renewal before the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (license is forfeited.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: A PSL holder must purchase and renew season tickets each year, or the PSL is forfeited and sold to someone) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (badges [Gameday Guides - LtTBm2wHjoE @ 00:01:59]. Brokers still rent badges for up to four grand a day. Packages) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (run from $4,000 upwards of $10,000 but secure attendance [Sports Travel Tom - iKAz6YJRTXI @ 00:04:58], so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (package wins.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: lodging_arbitrage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Identify a lodging base outside the host city that avoids event-week markups, record the nightly rate against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (the in-town rate, and set the date you will book, ideally the moment lottery or allocation results are released.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Base set in Columbia, South Carolina at $100 to $200 a night instead of Augusta's 5 to 10x markups, saving) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ($300 to $800 per night [Gameday Guides - LtTBm2wHjoE @ 00:06:02]. Booking fires as soon as lottery results drop) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (in July. The same logic applies at the Super Bowl: look outside the city for the best price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: championship_listing_read) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: For a college or tennis championship, separate listed asking prices from completed sales, record the floor and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (premium seat asks, and note whether you expect prices to fall toward the event or hold because supply is thin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: IU vs Miami listings started above $3,000 in the nosebleeds and reached $20,000 at the 50-yard line [WTHR) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (- OSa-CK_qebs @ 00:00:01]. Those are asks, not sales; an IU economist says nine times out of ten prices come down) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (near game time because most sellers never clear at those numbers [WTHR - OSa-CK_qebs @ 00:01:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: ufc_vip_package) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Price the UFC VIP option under review, listing the pair cost, the inclusions such as weigh-in access or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (transportation, and a sightline check for any cheaper seat, so the client compares the full experience rather than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (headline price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Front-row cage-side pair at T-Mobile Arena cost 46,747.22 Canadian, roughly $35,000 American, with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (weigh-in stage access and private transportation [Troydan - 0jqhQFvHHcc @ 00:00:32]. Cheaper alternative flagged: a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm ($470 last-section seat put a metal pillar between the buyer and the cage [MMALeaked - 2vauuB_YXFc @ 00:04:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Sightline photos required before quoting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: tennis_and_festival_access) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Document the access route for tennis or festival inventory, including any debenture or tradable seat asset, free) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (pre-event days worth using, and the checkout tactics you will run if the purchase queue crashes or restarts mid-sale.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Wimbledon Center Court debentures for 2026-2030 cost more than $275,000, a 75% profit on previous) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (prices [Firstpost - R9QNsXzjvxU @ 00:02:22]. US Open fan week offers free qualifying and uncrowded practice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (courts [BAG & TRAVEL - B2P9oIBqq5Q @ 00:01:37]. For Coachella crashes: cycle tabs, go incognito, switch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Chrome profiles [Courtney Willis - f5hPIW3U13c @ 00:01:20].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: psl_obligation_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Confirm you understand the license buys zero tickets, then record the one-time PSL fee, the annual) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (season-ticket bill it obligates, any financing terms, and whether your cash flow can cover every renewal before the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (license is forfeited.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: A PSL holder must purchase and renew season tickets each year, or the PSL is forfeited and sold to someone) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (else [JCFB - Dl5FeuC7tUA @ 00:03:05]. The Bills contract forfeits on non-payment [9NEWS - w0cU0-OiMB8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (00:03:26]. Financing modeled at 10% over ten years, with every future renewal budgeted before signing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: psl_market_and_why) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 11 of 84) Tj ET
 endstream
 endobj
@@ -486,43 +481,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4161 >>
+<< /Length 4006 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (else [JCFB - Dl5FeuC7tUA @ 00:03:05]. The Bills contract forfeits on non-payment [9NEWS - w0cU0-OiMB8 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (00:03:26]. Financing modeled at 10% over ten years, with every future renewal budgeted before signing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: psl_market_and_why) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Record the price range for licenses in the target market and the gross the team raised, then note why the owner) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (prefers PSLs over higher ticket prices, so you understand the seller's incentive before negotiating any purchase.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Buffalo sold over 53,000 licenses priced from $750 to $50,000 for approximately $262 million gross, beating) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (a $225 million target [THE MARKUP FILES - rT4gQkoEVDI @ 00:01:40]. Owners prefer PSLs because 34% of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (ticket revenue is shared with other teams while PSL revenue is not, and the cash arrives early [9NEWS -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (s4p8gnL-WFw @ 00:01:12].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: psl_offer_strategy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Write your offer ladder for resale licenses: the asking price, your opening lowball, the counter you expect, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (number of sellers you will approach in parallel, and how you will verify any counterparty found in social media groups.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Answer a $3,500 two-seat ask with $2,800 and expect a counter near $3,100 [TicketWire - hlfwsoMBQS0 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (00:02:11]. Lowballs go to several sellers at once; the route saved roughly $3,000 to $4,000 [TicketWire - M80btlo7xJc) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (@ 00:01:48]. Facebook sellers are checked as real people with legit offers, since scams happen every day there.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: psl_flip_and_exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Net out a planned license flip by subtracting both marketplace fees and any loan payoff, list which games you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (will sell individually to recoup costs, and stress-test the exit against a losing season with few willing buyers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: A $10,000 Raiders license sale nets the seller $8,800 and costs the buyer $11,200 after 12% fees on each side) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([THE MARKUP FILES - rT4gQkoEVDI @ 00:13:14]. Unwanted games go to the secondary market to recover part of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (the investment, and the exit is tested against Falcons-style defaults around 2020 [9NEWS - w0cU0-OiMB8 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:03:41].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (Close the deal sheet only when every marquee event is classified as lockbox or resale market, the Masters ballot is filed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (once per household, championship prices are logged as asks versus sales, and every license purchase shows renewal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (coverage, both-side fees, loan payoff and a losing-season exit plan.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.17 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.95 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Record the price range for licenses in the target market and the gross the team raised, then note why the owner) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (prefers PSLs over higher ticket prices, so you understand the seller's incentive before negotiating any purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Buffalo sold over 53,000 licenses priced from $750 to $50,000 for approximately $262 million gross, beating) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (a $225 million target [THE MARKUP FILES - rT4gQkoEVDI @ 00:01:40]. Owners prefer PSLs because 34% of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (ticket revenue is shared with other teams while PSL revenue is not, and the cash arrives early [9NEWS -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (s4p8gnL-WFw @ 00:01:12].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: psl_offer_strategy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Write your offer ladder for resale licenses: the asking price, your opening lowball, the counter you expect, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (number of sellers you will approach in parallel, and how you will verify any counterparty found in social media groups.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Answer a $3,500 two-seat ask with $2,800 and expect a counter near $3,100 [TicketWire - hlfwsoMBQS0 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (00:02:11]. Lowballs go to several sellers at once; the route saved roughly $3,000 to $4,000 [TicketWire - M80btlo7xJc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (@ 00:01:48]. Facebook sellers are checked as real people with legit offers, since scams happen every day there.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: psl_flip_and_exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Net out a planned license flip by subtracting both marketplace fees and any loan payoff, list which games you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (will sell individually to recoup costs, and stress-test the exit against a losing season with few willing buyers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: A $10,000 Raiders license sale nets the seller $8,800 and costs the buyer $11,200 after 12% fees on each side) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([THE MARKUP FILES - rT4gQkoEVDI @ 00:13:14]. Unwanted games go to the secondary market to recover part of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the investment, and the exit is tested against Falcons-style defaults around 2020 [9NEWS - w0cU0-OiMB8 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:03:41].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 374.05 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 342.40 Tm (Close the deal sheet only when every marquee event is classified as lockbox or resale market, the Masters ballot is filed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (once per household, championship prices are logged as asks versus sales, and every license purchase shows renewal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (coverage, both-side fees, loan payoff and a losing-season exit plan.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 289.72 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 258.07 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 235.85 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 64.20 504.00 140.00 re S Q
+0.6 w 62.00 184.20 m 550.00 184.20 l S
+0.6 w 62.00 164.20 m 550.00 164.20 l S
+0.6 w 62.00 144.20 m 550.00 144.20 l S
+0.6 w 62.00 124.20 m 550.00 124.20 l S
+0.6 w 62.00 104.20 m 550.00 104.20 l S
+0.6 w 62.00 84.20 m 550.00 84.20 l S
 BT /F2 8 Tf 274.80 30 Td (Page 12 of 84) Tj ET
 endstream
 endobj
@@ -530,6 +528,165 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 31 0 R >>
 endobj
 31 0 obj
+<< /Length 329 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 716.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 694.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 13 of 84) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
+endobj
+33 0 obj
+<< /Length 4000 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (04 / World Cup Orders and Ticketmaster Delivery Control) Tj ET
+q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
+BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Price World Cup seats match by match, choose hospitality on value, screen out scam channels, and carry every order) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (through a verified Ticketmaster or FIFA app transfer so the buyer ends up inside the stadium instead of stranded in the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (security line.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Work through the fields in order, because channel screening and pricing must be settled before any transfer is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (attempted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Cite the practitioner source for every figure you record, using the channel name, clip ID and timestamp.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Price every seat from completed sales and all-in totals, never from asking prices or teaser listings.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Confirm the ticket is visible in the official app days before kickoff, not on game day.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Stop and escalate any order where a paper ticket, an unverified seller or a missing barcode appears.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: match_premium_tier_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: List every World Cup fixture you are considering and sort each into a premium tier or an opening-price tier.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Note which nations or star players drive the demand, and record the cheapest listing you can actually see today for each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (match.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Premium tier: Portugal, Argentina and Mexico fixtures plus any Messi match, because brokers set price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (match by match and those nations command the top of the board. Opening tier: San Francisco and some Kansas City) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (games with sub-$300 openings. The Houston broker treats the tournament like a Super Bowl and says buy now [KPRC) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (2 Click2Houston - UVUOSv2U_BM @ 00:02:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: fee_load_comparison) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Compare the all-in cost of buying the same seat through a secondary site versus a local broker. Write the listed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (price, the buyer fee, the seller fee the broker avoids, and the final number that leaves the client's account on each route.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Secondary route: StubHub and similar sites charge the buyer a fee and charge the seller a fee, about 15 to 20) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (percent on each side [KPRC 2 Click2Houston - UVUOSv2U_BM @ 00:05:31]. Broker route: the Houston broker) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (pitches local inventory as the way to save the client those fees. Record both totals side by side before quoting a price.) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 14 of 84) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
+endobj
+35 0 obj
+<< /Length 5471 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: hospitality_package_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Choose a hospitality level for the client and justify it against general admission. Record the package price,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (what food, drink and lounge time are included, when it was purchased, and whether the client cares more about the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (teams or the experience itself.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Entry packages start at $1,400 across all three host nations [Adventure & Sports - qSTxMUdp-ro @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (00:00:16]. One buyer took the VIP level, second most expensive of four, nine months out for $2,900 [Travel with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Frodo - 3jMjNVjPzTo @ 00:00:46]. Another pre-bought FIFA Pavilion before the draw because the teams did not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (matter [Landon Kissell - 76zFs7tuCJw @ 00:00:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: lounge_capacity_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Before arrival, assess whether the hospitality lounge is likely to be oversold. Note the seating plan, food) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (service timing, and your on-arrival routine for securing a seat, and list any in-lounge services such as merchandise that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (beat the outside queues.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: An oversold $2,000 Champions Club ran out of seating and guests ate off bins until chairs freed up after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (desserts were pulled [AwayDays - Hl-tVhzYfsw @ 00:20:50]. Grab and hold a seat on arrival. The outside FIFA shop) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (queued massively an hour before kickoff while the in-lounge store had little queue [Travel with Frodo - 3jMjNVjPzTo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (@ 00:06:29].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: transfer_visibility_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Record the date and time you confirmed the ticket was actually transferred and visible in the official FIFA app) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (under the client's account. Note how many days remained before kickoff and who on your team verified it on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (client's phone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Confirmed visible in the FIFA app five days out, verified on the client's phone by the account lead. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (failure case to avoid: a buyer learned in the security line, 20 minutes before kickoff, that the only option was a refund,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (with two 16-year-olds expecting to attend since January [CBS Boston - QRxTlhb8Bt4 @ 00:02:01].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: counterfeit_and_channel_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: List every channel where the client has been offered seats and mark each as approved or rejected. Flag paper) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (or in-hand tickets, prices far under the online market, and any platform that offers no buyer guarantee while barcodes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (remain unreleased.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Rejected: a paper ticket offered in hand well under the online price, since FIFA issues only mobile tickets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm ([KPRC 2 Click2Houston - UVUOSv2U_BM @ 00:06:17]. Rejected: Facebook Marketplace, social media sellers and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Craigslist, which offer no buyer protection while barcodes stay unreleased [WFAA - OSbD9xp5Dw4 @ 00:01:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Approved: a marketplace with a written guarantee.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: completed_sales_pricing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Price the client's seat from completed sales rather than active listings. Record the recent average final sale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (price, the average active listing, and the gap between them, then explain which number you quoted and why the other) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (one misleads.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Final-week snapshot: SeatGeek's seven-day average final sale price sat above $11,000 while average active) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (listings ran above $18,000, with a few FIFA-platform listings near $32,000 [Lessons Untold - Je00xGIU3m0 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (00:00:22]. Quote the $11,000 sale figure, because anyone can list at any number and an unsold listing is not the market) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 15 of 84) Tj ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
+endobj
+37 0 obj
+<< /Length 4273 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (rate [NBC New York - -NeAkVXcsP4 @ 00:03:38].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: transfer_execution_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Log each Ticketmaster transfer step for the order: event selected in My Events, seats chosen, verification code) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (passed, recipient address confirmed, and the moment the buyer accepted. Note whether the transfer button was live and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (whether you used website or app.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Transfer button confirmed live; no delivery delay, hard stock or will call block [thumbsuprun -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (MP1aH4hgG70 @ 00:01:35]. Four seats sent from the Ticketmaster website on a phone, multi-selected to one email) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (instead of one at a time in the app [Poolarity - Life Hacks - IENQeieAOCo @ 00:00:00]. Buyer accepted; sender) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (barcodes died on acceptance.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: recipient_address_confirmation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: On mobile transfers, record exactly how you confirmed the recipient's email before sending, since no) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (confirmation email arrives afterward. Note the address shown on the confirmation screen and whether it matched the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (buyer's order record character for character.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Pasted the buyer's email into the Last Name field before hitting transfer, so the confirmation screen displayed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (the exact address that received the seats [thumbsuprun - MP1aH4hgG70 @ 00:04:41]. Screen matched the order record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (exactly. No screenshot or Apple Wallet copy was sent, because entry scanners reject copies of dynamic barcodes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ([Nexustech - lBLVmAx5wkQ @ 00:02:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: barcode_and_refund_contingency) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Write the contingency plan for barcode timing and event changes. Record when barcodes should appear, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (transfer deadline, what happens if the event is postponed or cancelled, and which refund or credit lane applies to how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (the seats were purchased.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Barcodes typically surface 24 to 48 hours out [Helpful Solutions - hNlTOy1daSA @ 00:00:19]; transfer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (cutoff assumed at 72 hours [Gadget Tune - 8yXxF_U1uek @ 00:01:13]. If postponed, old barcodes scan at the new) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (date because they tie to the event manifest [thumbsuprun - MP1aH4hgG70 @ 00:05:39]. Seats bought into an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (already-postponed event generally get no refund lane.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Do not mark this worksheet complete until every World Cup order shows a completed-sales price, an approved channel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (with a buyer guarantee, a confirmed recipient address, a written barcode and refund contingency, and tickets verified as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (visible in the official app days before kickoff.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 144.50 Tm (Write-in workspace) Tj ET
+BT /F2 8 Tf 274.80 30 Td (Page 16 of 84) Tj ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
+endobj
+39 0 obj
 << /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
@@ -543,175 +700,6 @@ q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
 0.6 w 62.00 596.00 m 550.00 596.00 l S
 BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
 BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 13 of 84) Tj ET
-endstream
-endobj
-32 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
-endobj
-33 0 obj
-<< /Length 3616 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (04 / World Cup Orders and Ticketmaster Delivery Control) Tj ET
-q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
-BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Price World Cup seats match by match, choose hospitality on value, screen out scam channels, and carry every order) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (through a verified Ticketmaster or FIFA app transfer so the buyer ends up inside the stadium instead of stranded in the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (security line.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Work through the fields in order, because channel screening and pricing must be settled before any transfer is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (attempted.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Cite the practitioner source for every figure you record, using the channel name, clip ID and timestamp.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Price every seat from completed sales and all-in totals, never from asking prices or teaser listings.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Confirm the ticket is visible in the official app days before kickoff, not on game day.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Stop and escalate any order where a paper ticket, an unverified seller or a missing barcode appears.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: match_premium_tier_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: List every World Cup fixture you are considering and sort each into a premium tier or an opening-price tier.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Note which nations or star players drive the demand, and record the cheapest listing you can actually see today for each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (match.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Premium tier: Portugal, Argentina and Mexico fixtures plus any Messi match, because brokers set price) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (match by match and those nations command the top of the board. Opening tier: San Francisco and some Kansas City) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (games with sub-$300 openings. The Houston broker treats the tournament like a Super Bowl and says buy now [KPRC) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (2 Click2Houston - UVUOSv2U_BM @ 00:02:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: fee_load_comparison) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Compare the all-in cost of buying the same seat through a secondary site versus a local broker. Write the listed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (price, the buyer fee, the seller fee the broker avoids, and the final number that leaves the client's account on each route.) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 14 of 84) Tj ET
-endstream
-endobj
-34 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
-endobj
-35 0 obj
-<< /Length 5473 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Secondary route: StubHub and similar sites charge the buyer a fee and charge the seller a fee, about 15 to 20) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (percent on each side [KPRC 2 Click2Houston - UVUOSv2U_BM @ 00:05:31]. Broker route: the Houston broker) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (pitches local inventory as the way to save the client those fees. Record both totals side by side before quoting a price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: hospitality_package_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Choose a hospitality level for the client and justify it against general admission. Record the package price,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (what food, drink and lounge time are included, when it was purchased, and whether the client cares more about the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (teams or the experience itself.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Entry packages start at $1,400 across all three host nations [Adventure & Sports - qSTxMUdp-ro @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:00:16]. One buyer took the VIP level, second most expensive of four, nine months out for $2,900 [Travel with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Frodo - 3jMjNVjPzTo @ 00:00:46]. Another pre-bought FIFA Pavilion before the draw because the teams did not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (matter [Landon Kissell - 76zFs7tuCJw @ 00:00:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: lounge_capacity_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Before arrival, assess whether the hospitality lounge is likely to be oversold. Note the seating plan, food) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (service timing, and your on-arrival routine for securing a seat, and list any in-lounge services such as merchandise that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (beat the outside queues.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: An oversold $2,000 Champions Club ran out of seating and guests ate off bins until chairs freed up after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (desserts were pulled [AwayDays - Hl-tVhzYfsw @ 00:20:50]. Grab and hold a seat on arrival. The outside FIFA shop) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (queued massively an hour before kickoff while the in-lounge store had little queue [Travel with Frodo - 3jMjNVjPzTo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (@ 00:06:29].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: transfer_visibility_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Record the date and time you confirmed the ticket was actually transferred and visible in the official FIFA app) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (under the client's account. Note how many days remained before kickoff and who on your team verified it on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (client's phone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Confirmed visible in the FIFA app five days out, verified on the client's phone by the account lead. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (failure case to avoid: a buyer learned in the security line, 20 minutes before kickoff, that the only option was a refund,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (with two 16-year-olds expecting to attend since January [CBS Boston - QRxTlhb8Bt4 @ 00:02:01].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: counterfeit_and_channel_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: List every channel where the client has been offered seats and mark each as approved or rejected. Flag paper) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (or in-hand tickets, prices far under the online market, and any platform that offers no buyer guarantee while barcodes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (remain unreleased.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Rejected: a paper ticket offered in hand well under the online price, since FIFA issues only mobile tickets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm ([KPRC 2 Click2Houston - UVUOSv2U_BM @ 00:06:17]. Rejected: Facebook Marketplace, social media sellers and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Craigslist, which offer no buyer protection while barcodes stay unreleased [WFAA - OSbD9xp5Dw4 @ 00:01:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Approved: a marketplace with a written guarantee.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: completed_sales_pricing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Price the client's seat from completed sales rather than active listings. Record the recent average final sale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (price, the average active listing, and the gap between them, then explain which number you quoted and why the other) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (one misleads.) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 15 of 84) Tj ET
-endstream
-endobj
-36 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
-endobj
-37 0 obj
-<< /Length 4749 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Final-week snapshot: SeatGeek's seven-day average final sale price sat above $11,000 while average active) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (listings ran above $18,000, with a few FIFA-platform listings near $32,000 [Lessons Untold - Je00xGIU3m0 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:00:22]. Quote the $11,000 sale figure, because anyone can list at any number and an unsold listing is not the market) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (rate [NBC New York - -NeAkVXcsP4 @ 00:03:38].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: transfer_execution_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Log each Ticketmaster transfer step for the order: event selected in My Events, seats chosen, verification code) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (passed, recipient address confirmed, and the moment the buyer accepted. Note whether the transfer button was live and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (whether you used website or app.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Transfer button confirmed live; no delivery delay, hard stock or will call block [thumbsuprun -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (MP1aH4hgG70 @ 00:01:35]. Four seats sent from the Ticketmaster website on a phone, multi-selected to one email) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (instead of one at a time in the app [Poolarity - Life Hacks - IENQeieAOCo @ 00:00:00]. Buyer accepted; sender) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (barcodes died on acceptance.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: recipient_address_confirmation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: On mobile transfers, record exactly how you confirmed the recipient's email before sending, since no) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (confirmation email arrives afterward. Note the address shown on the confirmation screen and whether it matched the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (buyer's order record character for character.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Pasted the buyer's email into the Last Name field before hitting transfer, so the confirmation screen displayed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (the exact address that received the seats [thumbsuprun - MP1aH4hgG70 @ 00:04:41]. Screen matched the order record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (exactly. No screenshot or Apple Wallet copy was sent, because entry scanners reject copies of dynamic barcodes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm ([Nexustech - lBLVmAx5wkQ @ 00:02:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: barcode_and_refund_contingency) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Write the contingency plan for barcode timing and event changes. Record when barcodes should appear, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (transfer deadline, what happens if the event is postponed or cancelled, and which refund or credit lane applies to how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (the seats were purchased.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Barcodes typically surface 24 to 48 hours out [Helpful Solutions - hNlTOy1daSA @ 00:00:19]; transfer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (cutoff assumed at 72 hours [Gadget Tune - 8yXxF_U1uek @ 00:01:13]. If postponed, old barcodes scan at the new) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (date because they tie to the event manifest [thumbsuprun - MP1aH4hgG70 @ 00:05:39]. Seats bought into an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (already-postponed event generally get no refund lane.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Do not mark this worksheet complete until every World Cup order shows a completed-sales price, an approved channel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (with a buyer guarantee, a confirmed recipient address, a written barcode and refund contingency, and tickets verified as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (visible in the official app days before kickoff.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.82 Tm ([ ] Record next action) Tj ET
-BT /F2 8 Tf 274.80 30 Td (Page 16 of 84) Tj ET
-endstream
-endobj
-38 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
-endobj
-39 0 obj
-<< /Length 672 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 17 of 84) Tj ET
 endstream
 endobj
@@ -719,7 +707,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3641 >>
+<< /Length 3950 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -728,35 +716,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Keep AXS and back-office inventory clean from purchase email to door scan, and keep every buy and listing on the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (legal side of the BOTS Act, the FTC fee rule and the refund guarantees your operation publishes.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Complete the AXS audit fields before listing any inventory on a marketplace.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Record every account used in an on-sale and the real, provable person it belongs to.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Move tickets only through platform transfers that cancel the original QR code and issue a new one.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Show the all-in price first on every listing and keep the published guarantee attached to each order.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Cite the channel, clip ID and timestamp for every rule or figure you rely on.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 316.62 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 284.97 Tm (Name: axs_credential_and_email_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Prompt: Audit each AXS order before listing it. Record the purchase email tied to the order, whether the tickets appear) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (in the phone app, the delivery method the venue predetermined, and whether a delivery change is still needed through) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (live chat.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Example: Purchase email matches the account; tickets display digitally on mobile after booking [Web Mind -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (RDQeHkadlqk @ 00:00:59]. Delivery method was predetermined by the venue, and the one change requested went) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (through a live chat agent who took a while to respond, so it was locked early [Simply Finance - s7E1Yc3RoQc @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (00:00:19]. If the app misbehaves, reinstall it completely.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Name: cross_platform_exit_route) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Prompt: For every AXS seat headed to a buyer on another platform, write the exit route before you sell. Note whether a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (direct transfer exists, which resale marketplace you will list on instead, and the fallback if the buyer insists on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Ticketmaster delivery.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Example: Buyer wants Ticketmaster delivery, but direct cross-platform transfers between AXS and Ticketmaster are) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Keep AXS and back-office inventory clean from purchase email to door scan, and keep every buy and listing on the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (legal side of the BOTS Act, the FTC fee rule and the refund guarantees your operation publishes.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Complete the AXS audit fields before listing any inventory on a marketplace.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Record every account used in an on-sale and the real, provable person it belongs to.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Move tickets only through platform transfers that cancel the original QR code and issue a new one.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Show the all-in price first on every listing and keep the published guarantee attached to each order.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Cite the channel, clip ID and timestamp for every rule or figure you rely on.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 370.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Name: axs_credential_and_email_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Prompt: Audit each AXS order before listing it. Record the purchase email tied to the order, whether the tickets appear) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (in the phone app, the delivery method the venue predetermined, and whether a delivery change is still needed through) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (live chat.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: Purchase email matches the account; tickets display digitally on mobile after booking [Web Mind -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (RDQeHkadlqk @ 00:00:59]. Delivery method was predetermined by the venue, and the one change requested went) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (through a live chat agent who took a while to respond, so it was locked early [Simply Finance - s7E1Yc3RoQc @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (00:00:19]. If the app misbehaves, reinstall it completely.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Name: cross_platform_exit_route) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Prompt: For every AXS seat headed to a buyer on another platform, write the exit route before you sell. Note whether a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (direct transfer exists, which resale marketplace you will list on instead, and the fallback if the buyer insists on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Ticketmaster delivery.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: Buyer wants Ticketmaster delivery, but direct cross-platform transfers between AXS and Ticketmaster are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (generally not supported [AidensGotGuides - xEM0K5YLBZk @ 00:02:09]. Route: list the AXS seats on StubHub or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (SeatGeek and let the buyer purchase there. Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, so confirm) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (it works for this event before promising it.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 84) Tj ET
 endstream
 endobj
@@ -764,53 +753,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5516 >>
+<< /Length 5406 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (generally not supported [AidensGotGuides - xEM0K5YLBZk @ 00:02:09]. Route: list the AXS seats on StubHub or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (SeatGeek and let the buyer purchase there. Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, so confirm) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (it works for this event before promising it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: qr_reissue_transfer_record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Record how each ticket was moved to its new owner and confirm the original QR code was canceled. Note the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (platform used, the new registered owner's name, and the date you confirmed that a fresh QR code was issued to them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Moved by platform transfer, never by emailed PDF. The original QR code was canceled and a new one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (generated and issued to the new registered owner, so the old code is dead at the door [PromoTix - IdHpcPxQTfU @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:21:49]. Confirmed the reissue on the buyer's account two days before the event and logged the owner name.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: comp_and_will_call_controls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: List every guest-list comp and contest-winner ticket for the event and how each was issued. Note whether it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (was set to will call, what identification the guest must show, and how you prevent free tickets from undercutting your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (paid inventory.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: All comps and contest-winner tickets issued as will call, so each guest is notified without a QR code and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (must show ID or another form of identification for a manual check-in [PromoTix - IdHpcPxQTfU @ 00:33:47]. Royall) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (says this stops free tickets being resold and flooding the market against the organizer's own sales.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: promotix_fee_and_tier_setup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Document the event setup before the on-sale: shared inventory caps, the order of daisy-chained price tiers, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (any organizer percentage added on top. Record exactly how that percentage appears to the buyer at checkout and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (all-in total shown.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Organizer fee set at 10% on top of ticket price; buyers see it only inside a single service fees line, so a $20) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (ticket clears above face value [PromoTix - IdHpcPxQTfU @ 00:10:46]. Because the all-in price must be shown first,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (the total including that fee leads the listing rather than appearing at checkout [The Fine Print Audit - SdsGfL0IdKk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (00:06:48].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: marketplace_mapping_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Before leaving the event detail page in your inventory tool, check every marketplace icon. Record which icons) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (are mapped and active, which are grayed out, what mapping is still missing, and whether all flagged edits were) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (published to the marketplaces.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Three marketplace icons active blue; one grayed out, meaning no mapping exists for that event yet, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (inventory will not broadcast there until mapping is in place and the group is activated [Logitix - YaZpToURgBk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (00:01:20]. Mass edit applied the new price to every section, and all flagged edits were published before closing the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (page.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: door_scan_and_box_office_protocol) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Write the door and box office protocol for event night. Explain how staff answer the check-in prompt on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (walk-up sales, how a split party with a missing seat is admitted, and how every door phone stays synchronized during) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (entry.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Box office: answer no to check-in when the buyer enters later so items stay checked out for scanning, yes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (only when they walk straight in [PromoTix - IdHpcPxQTfU @ 00:29:26]. Split party: tap the missing seat to leave it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: qr_reissue_transfer_record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Record how each ticket was moved to its new owner and confirm the original QR code was canceled. Note the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (platform used, the new registered owner's name, and the date you confirmed that a fresh QR code was issued to them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Moved by platform transfer, never by emailed PDF. The original QR code was canceled and a new one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (generated and issued to the new registered owner, so the old code is dead at the door [PromoTix - IdHpcPxQTfU @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (00:21:49]. Confirmed the reissue on the buyer's account two days before the event and logged the owner name.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: comp_and_will_call_controls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: List every guest-list comp and contest-winner ticket for the event and how each was issued. Note whether it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (was set to will call, what identification the guest must show, and how you prevent free tickets from undercutting your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (paid inventory.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: All comps and contest-winner tickets issued as will call, so each guest is notified without a QR code and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (must show ID or another form of identification for a manual check-in [PromoTix - IdHpcPxQTfU @ 00:33:47]. Royall) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (says this stops free tickets being resold and flooding the market against the organizer's own sales.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: promotix_fee_and_tier_setup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Document the event setup before the on-sale: shared inventory caps, the order of daisy-chained price tiers, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (any organizer percentage added on top. Record exactly how that percentage appears to the buyer at checkout and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (all-in total shown.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Organizer fee set at 10% on top of ticket price; buyers see it only inside a single service fees line, so a $20) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (ticket clears above face value [PromoTix - IdHpcPxQTfU @ 00:10:46]. Because the all-in price must be shown first,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (the total including that fee leads the listing rather than appearing at checkout [The Fine Print Audit - SdsGfL0IdKk @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (00:06:48].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: marketplace_mapping_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Before leaving the event detail page in your inventory tool, check every marketplace icon. Record which icons) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (are mapped and active, which are grayed out, what mapping is still missing, and whether all flagged edits were) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (published to the marketplaces.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Three marketplace icons active blue; one grayed out, meaning no mapping exists for that event yet, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (inventory will not broadcast there until mapping is in place and the group is activated [Logitix - YaZpToURgBk @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (00:01:20]. Mass edit applied the new price to every section, and all flagged edits were published before closing the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (page.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: door_scan_and_box_office_protocol) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Write the door and box office protocol for event night. Explain how staff answer the check-in prompt on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (walk-up sales, how a split party with a missing seat is admitted, and how every door phone stays synchronized during) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (entry.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Box office: answer no to check-in when the buyer enters later so items stay checked out for scanning, yes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (only when they walk straight in [PromoTix - IdHpcPxQTfU @ 00:29:26]. Split party: tap the missing seat to leave it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (out and admit the rest; the rescan shows amber, and the list updates every few seconds [Brian Jones - 4Ddm_7kF3nc @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (00:04:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: purchase_limit_compliance) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 84) Tj ET
 endstream
 endobj
@@ -818,47 +807,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4428 >>
+<< /Length 4070 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (out and admit the rest; the rescan shows amber, and the list updates every few seconds [Brian Jones - 4Ddm_7kF3nc @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (00:04:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: purchase_limit_compliance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: For every on-sale you entered, record the posted per-person purchase limit, the number of accounts used, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (the real, provable person behind each account. Explain why your method does not depend on beating any limit the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (seller set.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Six-ticket limit; one account, one named buyer, six tickets. Methods that depend on beating a seller's limit,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (whether bots, checkout scripts or armies of accounts, are what the BOTS Act punishes at over $53,000 per violation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ([Hustle Audit - NOBp14Qcy_8 @ 00:06:47]. Discovery will ask the operator to show the human behind every account) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ([NBC News - BOIfCHick7o @ 00:04:05].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: enforcement_case_lessons) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Summarize two enforcement cases that shape your own buying rules. For each, record the alleged conduct, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (account or ticket counts involved, the money at stake, and the specific rule you adopted so your operation never repeats) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (that pattern.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Key Investment Group allegedly used 49 accounts for 273 Eras Tour tickets against a six-ticket cap; it says) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (no bots were used [Hustle Audit - NOBp14Qcy_8 @ 00:05:27]. REPS allegedly ran up to 40 accounts per name to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (spend $1.3 billion; it denies this and no court has ruled [Dot Detective - 7SSPFtppfGE @ 00:00:17]. Rule adopted: one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (verified person per account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: listing_disclosure_and_guarantee) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Write the listing and guarantee policy your operation publishes. Confirm the all-in price appears first on every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (listing, state the refund owed on a canceled event, and state what the buyer receives if a promised ticket is never) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (delivered.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: All-in total first: a listing showing $299 then $422.45 at checkout is the practice the FTC fee rule bans [The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Fine Print Audit - SdsGfL0IdKk @ 00:06:48]. Full refund when the promoter refunds a canceled event; 200%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (guarantee on any undelivered ticket [BBB National Programs - 111H45dtJsI @ 00:07:47]. No selling unheld seats, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (move that collapsed Ticket Secrets.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Do not mark this worksheet complete until every AXS seat has a confirmed exit route, every transfer shows a reissued) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (QR code, every marketplace icon is mapped or deliberately excluded, every account maps to a provable person within) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (the posted limit, and every listing leads with the all-in price.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.27 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: For every on-sale you entered, record the posted per-person purchase limit, the number of accounts used, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (the real, provable person behind each account. Explain why your method does not depend on beating any limit the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (seller set.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Six-ticket limit; one account, one named buyer, six tickets. Methods that depend on beating a seller's limit,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (whether bots, checkout scripts or armies of accounts, are what the BOTS Act punishes at over $53,000 per violation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ([Hustle Audit - NOBp14Qcy_8 @ 00:06:47]. Discovery will ask the operator to show the human behind every account) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ([NBC News - BOIfCHick7o @ 00:04:05].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: enforcement_case_lessons) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Summarize two enforcement cases that shape your own buying rules. For each, record the alleged conduct, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (account or ticket counts involved, the money at stake, and the specific rule you adopted so your operation never repeats) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (that pattern.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Key Investment Group allegedly used 49 accounts for 273 Eras Tour tickets against a six-ticket cap; it says) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (no bots were used [Hustle Audit - NOBp14Qcy_8 @ 00:05:27]. REPS allegedly ran up to 40 accounts per name to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (spend $1.3 billion; it denies this and no court has ruled [Dot Detective - 7SSPFtppfGE @ 00:00:17]. Rule adopted: one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (verified person per account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: listing_disclosure_and_guarantee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Write the listing and guarantee policy your operation publishes. Confirm the all-in price appears first on every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (listing, state the refund owed on a canceled event, and state what the buyer receives if a promised ticket is never) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (delivered.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: All-in total first: a listing showing $299 then $422.45 at checkout is the practice the FTC fee rule bans [The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Fine Print Audit - SdsGfL0IdKk @ 00:06:48]. Full refund when the promoter refunds a canceled event; 200%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (guarantee on any undelivered ticket [BBB National Programs - 111H45dtJsI @ 00:07:47]. No selling unheld seats, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (move that collapsed Ticket Secrets.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (Do not mark this worksheet complete until every AXS seat has a confirmed exit route, every transfer shows a reissued) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (QR code, every marketplace icon is mapped or deliberately excluded, every account maps to a provable person within) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (the posted limit, and every listing leads with the all-in price.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 84) Tj ET
 endstream
 endobj
@@ -886,7 +871,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3656 >>
+<< /Length 3984 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -895,35 +880,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Underwrite each concert or season-seat flip against real availability, platinum conversion, fee drag and sell-through, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (capital goes only to events where demand outruns seats and the exit is confirmed before any payment is made.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Screen the event and run the inventory math before entering any queue.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Re-verify the price on the final payment screen and record the all-in ratio for every order.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Check for face-value caps and single-platform resale rules before buying to flip.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Stay inside every posted purchase limit with one real person per account; volume never justifies crossing it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Log cost, comparable listing and spread for every buy, citing the channel, clip ID and timestamp.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 316.62 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 284.97 Tm (Name: inventory_availability_reality) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Prompt: Before planning a buy, estimate how much of the event's inventory will actually reach public sale. Record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (insider holds, presale share, and the presales you personally qualify for, including card programs, so you know what) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (remains after early waves.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Example: Benchmark: 54% of major-event tickets never reach the public, 16% in insider holds and 38% in presales,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (with presales alone up to 70% at some top shows [Follow The Why - cmeE4rZAlVk @ 00:00:52]. Qualifying presales:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Amex, plus Citi Entertainment and Mastercard through Citi Strata; check every presale available [The Credit Nerd -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (JS9sO0Fx9A0 @ 00:02:23].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Name: presale_entry_and_platinum_watch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Prompt: Record when you entered the first presale waiting room, your queue number, and whether any seats in your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (target section had converted to Official Platinum or higher face values. Explain why click speed was not part of your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (plan.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Example: Entered the very first presale wave, before the platform gathered demand data to convert seats to Official) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Underwrite each concert or season-seat flip against real availability, platinum conversion, fee drag and sell-through, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (capital goes only to events where demand outruns seats and the exit is confirmed before any payment is made.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Screen the event and run the inventory math before entering any queue.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Re-verify the price on the final payment screen and record the all-in ratio for every order.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Check for face-value caps and single-platform resale rules before buying to flip.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Stay inside every posted purchase limit with one real person per account; volume never justifies crossing it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Log cost, comparable listing and spread for every buy, citing the channel, clip ID and timestamp.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 370.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Name: inventory_availability_reality) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Prompt: Before planning a buy, estimate how much of the event's inventory will actually reach public sale. Record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (insider holds, presale share, and the presales you personally qualify for, including card programs, so you know what) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (remains after early waves.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: Benchmark: 54% of major-event tickets never reach the public, 16% in insider holds and 38% in presales,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (with presales alone up to 70% at some top shows [Follow The Why - cmeE4rZAlVk @ 00:00:52]. Qualifying presales:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Amex, plus Citi Entertainment and Mastercard through Citi Strata; check every presale available [The Credit Nerd -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (JS9sO0Fx9A0 @ 00:02:23].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Name: presale_entry_and_platinum_watch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Prompt: Record when you entered the first presale waiting room, your queue number, and whether any seats in your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (target section had converted to Official Platinum or higher face values. Explain why click speed was not part of your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (plan.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: Entered the very first presale wave, before the platform gathered demand data to convert seats to Official) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Platinum or raise face values [thumbsuprun - TpXJCfuFf4o @ 00:06:35]. Platinum conversion can turn a $299 floor) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (seat into $799 mid-checkout. Queue positions are handed out essentially by lottery, so even the fastest fiber can draw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (number 80,000 [Follow The Why - cmeE4rZAlVk @ 00:02:53].) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 84) Tj ET
 endstream
 endobj
@@ -931,53 +917,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5451 >>
+<< /Length 5406 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Platinum or raise face values [thumbsuprun - TpXJCfuFf4o @ 00:06:35]. Platinum conversion can turn a $299 floor) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (seat into $799 mid-checkout. Queue positions are handed out essentially by lottery, so even the fastest fiber can draw) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (number 80,000 [Follow The Why - cmeE4rZAlVk @ 00:02:53].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: final_screen_price_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Record the price shown in your cart and the price shown on the final payment screen for every order. Note the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (difference in dollars and as a percentage, and whether you completed or abandoned the purchase after seeing it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Cart showed $227 each; the payment screen showed $291 apiece, a 30% bump on the last step [Scott Cramer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (- kFsH01UthzA @ 00:11:23]. On a Rolling Stones general admission sale, prices jumped $50, $70 or $90 between cart) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (and checkout [thumbsuprun - TpXJCfuFf4o @ 00:09:44]. Abandoned the order because the margin no longer cleared) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (target.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: all_in_fee_ratio) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Add every line on the order, every fee included, and divide the total by face value. Compare that all-in ratio) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (across sites and note whether the fees scale with ticket price or are rebated to the venue. Then record the single number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (you will underwrite.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Every line added, then divided by face value, and only that all-in total compared across sites, because it is the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (only number that leaves the account [Business Made Simple - VBp4zpS7F3o @ 00:09:17]. Benchmarks: a 27%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (average primary fee in the GAO sample, and 40% to 50% in a touring band's testimony, with one show hitting 82%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([Scott Cramer - kFsH01UthzA @ 00:08:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: resale_restriction_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Before buying any tour to resell, check whether resale is capped at face value or restricted to one platform.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Record the artist's resale model, who absorbs the original fees, and whether any markup survives once those rules are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (applied.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Noah Kahan's model allows resale only on Ticketmaster at base price, so the seller eats the original fees and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (the markup disappears [Scott Cramer - kFsH01UthzA @ 00:23:58]. Verdict: skip the tour as a flip. Also logged that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (weak demand can leave resellers with losses, as Beyonce's $35 resale floor showed, so caps are not the only risk.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: event_selection_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Score each candidate event on venue size, day of the week, hometown appeal, and artist streaming audience.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Explain why each event is or is not a case where demand outruns seats, and how it compares with headline stadium) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (acts.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Small-venue Saturday hometown show with a strong Spotify listener count scores high; a headline stadium) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (act scores low, because both Ticket Flipping and Emmanuel Ak steer operators toward small venues, weekend dates) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (and hometown shows where demand outruns seats. Target: a 25% margin on every ticket, with 9 of 10 selling well) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm ([Ticket Flipping - JwHo6if-9Wo @ 00:09:05].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: sell_through_trend_tracker) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Track remaining tickets for the event each day and divide by venue capacity. Record every count, note any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (jump caused by held inventory being released, and state whether you have seen two or three large drops before trusting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (the trend.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Day one 500 remaining, day two back up to 700 after a release, so no trend yet [Ticket Flipping -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: final_screen_price_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Record the price shown in your cart and the price shown on the final payment screen for every order. Note the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (difference in dollars and as a percentage, and whether you completed or abandoned the purchase after seeing it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Cart showed $227 each; the payment screen showed $291 apiece, a 30% bump on the last step [Scott Cramer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (- kFsH01UthzA @ 00:11:23]. On a Rolling Stones general admission sale, prices jumped $50, $70 or $90 between cart) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (and checkout [thumbsuprun - TpXJCfuFf4o @ 00:09:44]. Abandoned the order because the margin no longer cleared) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (target.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: all_in_fee_ratio) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Add every line on the order, every fee included, and divide the total by face value. Compare that all-in ratio) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (across sites and note whether the fees scale with ticket price or are rebated to the venue. Then record the single number) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (you will underwrite.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Every line added, then divided by face value, and only that all-in total compared across sites, because it is the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (only number that leaves the account [Business Made Simple - VBp4zpS7F3o @ 00:09:17]. Benchmarks: a 27%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (average primary fee in the GAO sample, and 40% to 50% in a touring band's testimony, with one show hitting 82%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ([Scott Cramer - kFsH01UthzA @ 00:08:46].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: resale_restriction_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Before buying any tour to resell, check whether resale is capped at face value or restricted to one platform.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Record the artist's resale model, who absorbs the original fees, and whether any markup survives once those rules are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (applied.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Noah Kahan's model allows resale only on Ticketmaster at base price, so the seller eats the original fees and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (the markup disappears [Scott Cramer - kFsH01UthzA @ 00:23:58]. Verdict: skip the tour as a flip. Also logged that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (weak demand can leave resellers with losses, as Beyonce's $35 resale floor showed, so caps are not the only risk.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: event_selection_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Score each candidate event on venue size, day of the week, hometown appeal, and artist streaming audience.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Explain why each event is or is not a case where demand outruns seats, and how it compares with headline stadium) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (acts.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Small-venue Saturday hometown show with a strong Spotify listener count scores high; a headline stadium) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (act scores low, because both Ticket Flipping and Emmanuel Ak steer operators toward small venues, weekend dates) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (and hometown shows where demand outruns seats. Target: a 25% margin on every ticket, with 9 of 10 selling well) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm ([Ticket Flipping - JwHo6if-9Wo @ 00:09:05].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: sell_through_trend_tracker) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Track remaining tickets for the event each day and divide by venue capacity. Record every count, note any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (jump caused by held inventory being released, and state whether you have seen two or three large drops before trusting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (the trend.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Day one 500 remaining, day two back up to 700 after a release, so no trend yet [Ticket Flipping -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (hw92haJDs9Y @ 00:11:21]. Waiting for two or three large drops relative to capacity and a real daily downtrend. Flare) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (drop and price alerts are set so each release or price move is logged the moment it happens.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: price_break_and_cart_check) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 84) Tj ET
 endstream
 endobj
@@ -985,43 +971,46 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4217 >>
+<< /Length 4051 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (hw92haJDs9Y @ 00:11:21]. Waiting for two or three large drops relative to capacity and a real daily downtrend. Flare) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (drop and price alerts are set so each release or price move is logged the moment it happens.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: price_break_and_cart_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Identify the price breaks in the section you are buying and choose seats just behind a break. Before paying,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (check the resale market while seats sit in your cart, and record your cost, the comparable listing, and the projected) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (spread.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: $89 seats behind a 113 break list at 110 to 115, so buy the row where the price drops, not the front row) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ([Ticket Flipping - GORTWFnPPt0 @ 00:04:15]. Cart check: Rush seats at about $300 cost against about $570 listed on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (StubHub, roughly $270 profit per ticket, confirmed before paying [Emmanuel Ak - RsyNgibgVJY @ 00:24:33].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: season_ticket_resale_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Plan how your season seats will be resold across the year. Record when the schedule drops, which games you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (keep, which you list immediately, the early price per ticket, and how playoff inventory changes your recovery math.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: List season seats as soon as the schedule drops, since holders know seat locations before the general sale; $75) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (per ticket six months out in Calgary [thumbsuprun - sQtHQZ6UoRM @ 00:04:57]. Playoffs carry the year: upper-bowl) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (seats costing about $180 resold for over $1,500 by Game 6 [thumbsuprun - sQtHQZ6UoRM @ 00:08:00].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: liquidity_and_timing_gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Before committing capital, confirm you have time to receive, list, sell and transfer out, and decide whether you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (are buying late on confirmed scarcity or at release. Record how much cash stays free for the next buy.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Timing check passed: tickets arrive in time to receive, list, sell and transfer out before the event [Ticket) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Flipping - NGFBVOXqxpA @ 00:04:09]. Chose to buy late on confirmed scarcity, single account, within the posted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (limit. Skipped a second event that would tie up money in dead stock, staying liquid for the next buy [Emmanuel Ak -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (ETQnblEeP94 @ 00:32:36].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (Do not mark this worksheet complete until each buy shows a 25% margin case built on completed comparables, a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (final-screen price check, an all-in fee ratio, a resale-restriction screen, a sell-through trend with real drops, purchases) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (inside every posted limit, and confirmed time to transfer out with cash left free for the next buy.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.17 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.95 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Identify the price breaks in the section you are buying and choose seats just behind a break. Before paying,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (check the resale market while seats sit in your cart, and record your cost, the comparable listing, and the projected) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (spread.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: $89 seats behind a 113 break list at 110 to 115, so buy the row where the price drops, not the front row) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ([Ticket Flipping - GORTWFnPPt0 @ 00:04:15]. Cart check: Rush seats at about $300 cost against about $570 listed on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (StubHub, roughly $270 profit per ticket, confirmed before paying [Emmanuel Ak - RsyNgibgVJY @ 00:24:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: season_ticket_resale_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Plan how your season seats will be resold across the year. Record when the schedule drops, which games you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (keep, which you list immediately, the early price per ticket, and how playoff inventory changes your recovery math.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: List season seats as soon as the schedule drops, since holders know seat locations before the general sale; $75) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (per ticket six months out in Calgary [thumbsuprun - sQtHQZ6UoRM @ 00:04:57]. Playoffs carry the year: upper-bowl) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (seats costing about $180 resold for over $1,500 by Game 6 [thumbsuprun - sQtHQZ6UoRM @ 00:08:00].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: liquidity_and_timing_gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Before committing capital, confirm you have time to receive, list, sell and transfer out, and decide whether you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (are buying late on confirmed scarcity or at release. Record how much cash stays free for the next buy.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Timing check passed: tickets arrive in time to receive, list, sell and transfer out before the event [Ticket) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Flipping - NGFBVOXqxpA @ 00:04:09]. Chose to buy late on confirmed scarcity, single account, within the posted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (limit. Skipped a second event that would tie up money in dead stock, staying liquid for the next buy [Emmanuel Ak -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (ETQnblEeP94 @ 00:32:36].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 374.05 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 342.40 Tm (Do not mark this worksheet complete until each buy shows a 25% margin case built on completed comparables, a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (final-screen price check, an all-in fee ratio, a resale-restriction screen, a sell-through trend with real drops, purchases) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (inside every posted limit, and confirmed time to transfer out with cash left free for the next buy.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 289.72 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 258.07 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 235.85 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 64.20 504.00 140.00 re S Q
+0.6 w 62.00 184.20 m 550.00 184.20 l S
+0.6 w 62.00 164.20 m 550.00 164.20 l S
+0.6 w 62.00 144.20 m 550.00 144.20 l S
+0.6 w 62.00 124.20 m 550.00 124.20 l S
+0.6 w 62.00 104.20 m 550.00 104.20 l S
+0.6 w 62.00 84.20 m 550.00 84.20 l S
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 84) Tj ET
 endstream
 endobj
@@ -1029,19 +1018,12 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 608 >>
+<< /Length 329 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
-0.6 w 62.00 696.00 m 550.00 696.00 l S
-0.6 w 62.00 676.00 m 550.00 676.00 l S
-0.6 w 62.00 656.00 m 550.00 656.00 l S
-0.6 w 62.00 636.00 m 550.00 636.00 l S
-0.6 w 62.00 616.00 m 550.00 616.00 l S
-0.6 w 62.00 596.00 m 550.00 596.00 l S
-BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 10 Tf 1 0 0 1 54.00 716.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 694.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 84) Tj ET
 endstream
 endobj
@@ -6072,596 +6054,596 @@ xref
 0000001195 00000 n 
 0000002049 00000 n 
 0000002195 00000 n 
-0000005834 00000 n 
-0000005982 00000 n 
-0000011421 00000 n 
-0000011569 00000 n 
-0000016265 00000 n 
-0000016413 00000 n 
-0000017072 00000 n 
-0000017220 00000 n 
-0000020670 00000 n 
-0000020818 00000 n 
-0000026218 00000 n 
-0000026366 00000 n 
-0000031121 00000 n 
-0000031269 00000 n 
-0000031992 00000 n 
-0000032140 00000 n 
-0000035712 00000 n 
-0000035860 00000 n 
-0000041593 00000 n 
-0000041741 00000 n 
-0000045955 00000 n 
-0000046103 00000 n 
-0000046763 00000 n 
-0000046911 00000 n 
-0000050580 00000 n 
-0000050728 00000 n 
-0000056254 00000 n 
-0000056402 00000 n 
-0000061204 00000 n 
-0000061352 00000 n 
-0000062076 00000 n 
-0000062224 00000 n 
-0000065918 00000 n 
-0000066066 00000 n 
-0000071635 00000 n 
-0000071783 00000 n 
-0000076264 00000 n 
-0000076412 00000 n 
-0000077072 00000 n 
-0000077220 00000 n 
-0000080929 00000 n 
-0000081077 00000 n 
-0000086581 00000 n 
-0000086729 00000 n 
-0000090999 00000 n 
-0000091147 00000 n 
-0000091807 00000 n 
-0000091983 00000 n 
-0000092160 00000 n 
-0000092336 00000 n 
-0000092513 00000 n 
-0000092688 00000 n 
-0000092864 00000 n 
-0000093064 00000 n 
-0000098099 00000 n 
-0000098274 00000 n 
-0000098450 00000 n 
-0000098625 00000 n 
-0000098801 00000 n 
-0000098976 00000 n 
-0000099152 00000 n 
-0000099326 00000 n 
-0000099500 00000 n 
-0000099714 00000 n 
-0000105024 00000 n 
-0000105200 00000 n 
-0000105377 00000 n 
-0000105553 00000 n 
-0000105730 00000 n 
-0000105905 00000 n 
-0000106081 00000 n 
-0000106281 00000 n 
-0000111444 00000 n 
-0000111619 00000 n 
-0000111795 00000 n 
-0000111971 00000 n 
-0000112148 00000 n 
-0000112325 00000 n 
-0000112503 00000 n 
-0000112678 00000 n 
-0000112854 00000 n 
-0000113068 00000 n 
-0000118415 00000 n 
-0000118591 00000 n 
-0000118768 00000 n 
-0000118942 00000 n 
-0000119117 00000 n 
-0000119292 00000 n 
-0000119468 00000 n 
-0000119641 00000 n 
-0000119815 00000 n 
-0000120031 00000 n 
-0000125161 00000 n 
-0000125337 00000 n 
-0000125514 00000 n 
-0000125690 00000 n 
-0000125867 00000 n 
-0000126043 00000 n 
-0000126220 00000 n 
-0000126428 00000 n 
-0000131654 00000 n 
-0000131831 00000 n 
-0000132009 00000 n 
-0000132186 00000 n 
-0000132364 00000 n 
-0000132540 00000 n 
-0000132717 00000 n 
-0000132893 00000 n 
-0000133070 00000 n 
-0000133294 00000 n 
-0000138455 00000 n 
-0000138631 00000 n 
-0000138808 00000 n 
-0000138984 00000 n 
-0000139161 00000 n 
-0000139338 00000 n 
-0000139516 00000 n 
-0000139691 00000 n 
-0000139907 00000 n 
-0000144953 00000 n 
-0000145131 00000 n 
-0000145307 00000 n 
-0000145484 00000 n 
-0000145660 00000 n 
-0000145837 00000 n 
-0000146013 00000 n 
-0000146190 00000 n 
-0000146406 00000 n 
-0000151871 00000 n 
-0000152047 00000 n 
-0000152224 00000 n 
-0000152401 00000 n 
-0000152579 00000 n 
-0000152755 00000 n 
-0000152932 00000 n 
-0000153108 00000 n 
-0000153284 00000 n 
-0000153508 00000 n 
-0000158676 00000 n 
-0000158853 00000 n 
-0000159031 00000 n 
-0000159207 00000 n 
-0000159384 00000 n 
-0000159561 00000 n 
-0000159739 00000 n 
-0000159947 00000 n 
-0000165260 00000 n 
-0000165437 00000 n 
-0000165615 00000 n 
-0000165791 00000 n 
-0000165968 00000 n 
-0000166144 00000 n 
-0000166321 00000 n 
-0000166497 00000 n 
-0000166674 00000 n 
-0000166898 00000 n 
-0000172082 00000 n 
-0000172258 00000 n 
-0000172435 00000 n 
-0000172612 00000 n 
-0000172790 00000 n 
-0000172967 00000 n 
-0000173145 00000 n 
-0000173322 00000 n 
-0000173500 00000 n 
-0000173724 00000 n 
-0000179040 00000 n 
-0000179217 00000 n 
-0000179395 00000 n 
-0000179572 00000 n 
-0000179750 00000 n 
-0000179927 00000 n 
-0000180105 00000 n 
-0000180282 00000 n 
-0000180459 00000 n 
-0000180683 00000 n 
-0000186045 00000 n 
-0000186222 00000 n 
-0000186400 00000 n 
-0000186577 00000 n 
-0000186755 00000 n 
-0000186932 00000 n 
-0000187110 00000 n 
-0000187318 00000 n 
-0000192323 00000 n 
-0000192500 00000 n 
-0000192678 00000 n 
-0000192856 00000 n 
-0000193035 00000 n 
-0000193213 00000 n 
-0000193392 00000 n 
-0000193569 00000 n 
-0000193747 00000 n 
-0000193971 00000 n 
-0000198816 00000 n 
-0000198993 00000 n 
-0000199171 00000 n 
-0000199348 00000 n 
-0000199526 00000 n 
-0000199702 00000 n 
-0000199879 00000 n 
-0000200057 00000 n 
-0000200235 00000 n 
-0000200459 00000 n 
-0000205570 00000 n 
-0000205747 00000 n 
-0000205925 00000 n 
-0000206102 00000 n 
-0000206280 00000 n 
-0000206456 00000 n 
-0000206633 00000 n 
-0000206841 00000 n 
-0000211844 00000 n 
-0000212020 00000 n 
-0000212197 00000 n 
-0000212374 00000 n 
-0000212552 00000 n 
-0000212728 00000 n 
-0000212905 00000 n 
-0000213082 00000 n 
-0000213260 00000 n 
-0000213484 00000 n 
-0000218464 00000 n 
-0000218641 00000 n 
-0000218819 00000 n 
-0000218996 00000 n 
-0000219174 00000 n 
-0000219351 00000 n 
-0000219529 00000 n 
-0000219706 00000 n 
-0000219884 00000 n 
-0000220108 00000 n 
-0000225464 00000 n 
-0000225640 00000 n 
-0000225817 00000 n 
-0000225994 00000 n 
-0000226172 00000 n 
-0000226350 00000 n 
-0000226529 00000 n 
-0000226703 00000 n 
-0000226878 00000 n 
-0000227102 00000 n 
-0000232546 00000 n 
-0000232722 00000 n 
-0000232899 00000 n 
-0000233076 00000 n 
-0000233254 00000 n 
-0000233431 00000 n 
-0000233609 00000 n 
-0000233817 00000 n 
-0000239117 00000 n 
-0000239293 00000 n 
-0000239470 00000 n 
-0000239648 00000 n 
-0000239827 00000 n 
-0000240004 00000 n 
-0000240182 00000 n 
-0000240357 00000 n 
-0000240532 00000 n 
-0000240756 00000 n 
-0000246140 00000 n 
-0000246316 00000 n 
-0000246493 00000 n 
-0000246669 00000 n 
-0000246846 00000 n 
-0000247022 00000 n 
-0000247199 00000 n 
-0000247407 00000 n 
-0000252809 00000 n 
-0000252986 00000 n 
-0000253164 00000 n 
-0000253340 00000 n 
-0000253517 00000 n 
-0000253694 00000 n 
-0000253872 00000 n 
-0000254048 00000 n 
-0000254224 00000 n 
-0000254448 00000 n 
-0000259720 00000 n 
-0000259897 00000 n 
-0000260075 00000 n 
-0000260252 00000 n 
-0000260430 00000 n 
-0000260607 00000 n 
-0000260785 00000 n 
-0000260993 00000 n 
-0000266285 00000 n 
-0000266462 00000 n 
-0000266640 00000 n 
-0000266816 00000 n 
-0000266993 00000 n 
-0000267170 00000 n 
-0000267348 00000 n 
-0000267525 00000 n 
-0000267703 00000 n 
-0000267927 00000 n 
-0000273328 00000 n 
-0000273505 00000 n 
-0000273683 00000 n 
-0000273860 00000 n 
-0000274038 00000 n 
-0000274216 00000 n 
-0000274395 00000 n 
-0000274603 00000 n 
-0000280049 00000 n 
-0000280225 00000 n 
-0000280402 00000 n 
-0000280578 00000 n 
-0000280755 00000 n 
-0000280931 00000 n 
-0000281108 00000 n 
-0000281284 00000 n 
-0000281461 00000 n 
-0000281685 00000 n 
-0000287064 00000 n 
-0000287240 00000 n 
-0000287417 00000 n 
-0000287593 00000 n 
-0000287770 00000 n 
-0000287947 00000 n 
-0000288125 00000 n 
-0000288300 00000 n 
-0000288516 00000 n 
-0000293786 00000 n 
-0000293964 00000 n 
-0000294141 00000 n 
-0000294319 00000 n 
-0000294495 00000 n 
-0000294672 00000 n 
-0000294848 00000 n 
-0000295025 00000 n 
-0000295241 00000 n 
-0000300618 00000 n 
-0000300794 00000 n 
-0000300971 00000 n 
-0000301147 00000 n 
-0000301324 00000 n 
-0000301501 00000 n 
-0000301679 00000 n 
-0000301856 00000 n 
-0000302033 00000 n 
-0000302257 00000 n 
-0000307690 00000 n 
-0000307866 00000 n 
-0000308043 00000 n 
-0000308220 00000 n 
-0000308398 00000 n 
-0000308575 00000 n 
-0000308753 00000 n 
-0000308961 00000 n 
-0000314245 00000 n 
-0000314421 00000 n 
-0000314598 00000 n 
-0000314775 00000 n 
-0000314953 00000 n 
-0000315129 00000 n 
-0000315306 00000 n 
-0000315483 00000 n 
-0000315661 00000 n 
-0000315885 00000 n 
-0000321167 00000 n 
-0000321343 00000 n 
-0000321520 00000 n 
-0000321697 00000 n 
-0000321875 00000 n 
-0000322051 00000 n 
-0000322228 00000 n 
-0000322436 00000 n 
-0000327955 00000 n 
-0000328130 00000 n 
-0000328306 00000 n 
-0000328482 00000 n 
-0000328659 00000 n 
-0000328835 00000 n 
-0000329012 00000 n 
-0000329188 00000 n 
-0000329365 00000 n 
-0000329589 00000 n 
-0000334655 00000 n 
-0000334831 00000 n 
-0000335008 00000 n 
-0000335184 00000 n 
-0000335361 00000 n 
-0000335537 00000 n 
-0000335714 00000 n 
-0000335888 00000 n 
-0000336063 00000 n 
-0000336287 00000 n 
-0000341708 00000 n 
-0000341884 00000 n 
-0000342061 00000 n 
-0000342238 00000 n 
-0000342416 00000 n 
-0000342592 00000 n 
-0000342769 00000 n 
-0000342977 00000 n 
-0000348538 00000 n 
-0000348715 00000 n 
-0000348893 00000 n 
-0000349070 00000 n 
-0000349248 00000 n 
-0000349425 00000 n 
-0000349603 00000 n 
-0000349777 00000 n 
-0000349952 00000 n 
-0000350176 00000 n 
-0000355448 00000 n 
-0000355625 00000 n 
-0000355803 00000 n 
-0000355980 00000 n 
-0000356158 00000 n 
-0000356336 00000 n 
-0000356515 00000 n 
-0000356723 00000 n 
-0000362178 00000 n 
-0000362356 00000 n 
-0000362535 00000 n 
-0000362711 00000 n 
-0000362888 00000 n 
-0000363064 00000 n 
-0000363241 00000 n 
-0000363417 00000 n 
-0000363594 00000 n 
-0000363818 00000 n 
-0000368927 00000 n 
-0000369103 00000 n 
-0000369280 00000 n 
-0000369456 00000 n 
-0000369633 00000 n 
-0000369809 00000 n 
-0000369986 00000 n 
-0000370160 00000 n 
-0000370334 00000 n 
-0000370558 00000 n 
-0000375751 00000 n 
-0000375927 00000 n 
-0000376104 00000 n 
-0000376280 00000 n 
-0000376457 00000 n 
-0000376634 00000 n 
-0000376812 00000 n 
-0000377020 00000 n 
-0000382257 00000 n 
-0000382433 00000 n 
-0000382610 00000 n 
-0000382787 00000 n 
-0000382965 00000 n 
-0000383141 00000 n 
-0000383318 00000 n 
-0000383494 00000 n 
-0000383671 00000 n 
-0000383895 00000 n 
-0000388864 00000 n 
-0000389040 00000 n 
-0000389217 00000 n 
-0000389394 00000 n 
-0000389572 00000 n 
-0000389748 00000 n 
-0000389925 00000 n 
-0000390133 00000 n 
-0000395838 00000 n 
-0000396015 00000 n 
-0000396193 00000 n 
-0000396369 00000 n 
-0000396546 00000 n 
-0000396723 00000 n 
-0000396901 00000 n 
-0000397077 00000 n 
-0000397254 00000 n 
-0000397478 00000 n 
-0000402868 00000 n 
-0000403044 00000 n 
-0000403221 00000 n 
-0000403398 00000 n 
-0000403576 00000 n 
-0000403753 00000 n 
-0000403931 00000 n 
-0000404139 00000 n 
-0000409692 00000 n 
-0000409870 00000 n 
-0000410049 00000 n 
-0000410227 00000 n 
-0000410406 00000 n 
-0000410583 00000 n 
-0000410761 00000 n 
-0000410938 00000 n 
-0000411116 00000 n 
-0000411340 00000 n 
-0000416683 00000 n 
-0000416859 00000 n 
-0000417036 00000 n 
-0000417213 00000 n 
-0000417391 00000 n 
-0000417568 00000 n 
-0000417746 00000 n 
-0000417954 00000 n 
-0000423571 00000 n 
-0000423748 00000 n 
-0000423926 00000 n 
-0000424101 00000 n 
-0000424277 00000 n 
-0000424453 00000 n 
-0000424630 00000 n 
-0000424807 00000 n 
-0000424985 00000 n 
-0000425209 00000 n 
-0000430503 00000 n 
-0000430679 00000 n 
-0000430856 00000 n 
-0000431033 00000 n 
-0000431211 00000 n 
-0000431388 00000 n 
-0000431566 00000 n 
-0000431774 00000 n 
-0000437182 00000 n 
-0000437358 00000 n 
-0000437535 00000 n 
-0000437712 00000 n 
-0000437890 00000 n 
-0000438067 00000 n 
-0000438245 00000 n 
-0000438421 00000 n 
-0000438598 00000 n 
-0000438822 00000 n 
-0000444093 00000 n 
-0000444270 00000 n 
-0000444448 00000 n 
-0000444625 00000 n 
-0000444803 00000 n 
-0000444980 00000 n 
-0000445158 00000 n 
-0000445335 00000 n 
-0000445512 00000 n 
-0000445736 00000 n 
-0000451168 00000 n 
-0000451345 00000 n 
-0000451523 00000 n 
-0000451700 00000 n 
-0000451878 00000 n 
-0000452055 00000 n 
-0000452233 00000 n 
-0000452441 00000 n 
-0000457704 00000 n 
-0000457881 00000 n 
-0000458059 00000 n 
-0000458235 00000 n 
-0000458412 00000 n 
-0000458588 00000 n 
-0000458765 00000 n 
-0000458943 00000 n 
-0000459122 00000 n 
-0000459346 00000 n 
-0000464165 00000 n 
-0000464341 00000 n 
-0000464518 00000 n 
-0000464695 00000 n 
-0000464873 00000 n 
-0000465050 00000 n 
-0000465228 00000 n 
-0000465405 00000 n 
-0000465583 00000 n 
-0000465807 00000 n 
-0000471092 00000 n 
-0000471269 00000 n 
-0000471447 00000 n 
-0000471625 00000 n 
-0000471804 00000 n 
-0000471981 00000 n 
-0000472159 00000 n 
-0000472334 00000 n 
-0000472510 00000 n 
-0000472734 00000 n 
-0000478032 00000 n 
-0000478209 00000 n 
-0000478387 00000 n 
-0000478564 00000 n 
-0000478742 00000 n 
-0000478919 00000 n 
-0000479097 00000 n 
-0000479305 00000 n 
-0000484354 00000 n 
-0000484532 00000 n 
-0000484711 00000 n 
-0000484888 00000 n 
-0000485066 00000 n 
-0000485242 00000 n 
-0000485419 00000 n 
-0000485627 00000 n 
+0000006121 00000 n 
+0000006269 00000 n 
+0000011706 00000 n 
+0000011854 00000 n 
+0000016106 00000 n 
+0000016254 00000 n 
+0000016913 00000 n 
+0000017061 00000 n 
+0000020955 00000 n 
+0000021103 00000 n 
+0000026602 00000 n 
+0000026750 00000 n 
+0000030867 00000 n 
+0000031015 00000 n 
+0000031674 00000 n 
+0000031822 00000 n 
+0000035788 00000 n 
+0000035936 00000 n 
+0000041547 00000 n 
+0000041695 00000 n 
+0000045754 00000 n 
+0000045902 00000 n 
+0000046283 00000 n 
+0000046431 00000 n 
+0000050484 00000 n 
+0000050632 00000 n 
+0000056156 00000 n 
+0000056304 00000 n 
+0000060630 00000 n 
+0000060778 00000 n 
+0000061438 00000 n 
+0000061586 00000 n 
+0000065589 00000 n 
+0000065737 00000 n 
+0000071196 00000 n 
+0000071344 00000 n 
+0000075467 00000 n 
+0000075615 00000 n 
+0000076275 00000 n 
+0000076423 00000 n 
+0000080460 00000 n 
+0000080608 00000 n 
+0000086067 00000 n 
+0000086215 00000 n 
+0000090319 00000 n 
+0000090467 00000 n 
+0000090848 00000 n 
+0000091024 00000 n 
+0000091201 00000 n 
+0000091377 00000 n 
+0000091554 00000 n 
+0000091729 00000 n 
+0000091905 00000 n 
+0000092105 00000 n 
+0000097140 00000 n 
+0000097315 00000 n 
+0000097491 00000 n 
+0000097666 00000 n 
+0000097842 00000 n 
+0000098017 00000 n 
+0000098193 00000 n 
+0000098367 00000 n 
+0000098541 00000 n 
+0000098755 00000 n 
+0000104065 00000 n 
+0000104241 00000 n 
+0000104418 00000 n 
+0000104594 00000 n 
+0000104771 00000 n 
+0000104946 00000 n 
+0000105122 00000 n 
+0000105322 00000 n 
+0000110485 00000 n 
+0000110660 00000 n 
+0000110836 00000 n 
+0000111012 00000 n 
+0000111189 00000 n 
+0000111366 00000 n 
+0000111544 00000 n 
+0000111719 00000 n 
+0000111895 00000 n 
+0000112109 00000 n 
+0000117456 00000 n 
+0000117632 00000 n 
+0000117809 00000 n 
+0000117983 00000 n 
+0000118158 00000 n 
+0000118333 00000 n 
+0000118509 00000 n 
+0000118682 00000 n 
+0000118856 00000 n 
+0000119072 00000 n 
+0000124202 00000 n 
+0000124378 00000 n 
+0000124555 00000 n 
+0000124731 00000 n 
+0000124908 00000 n 
+0000125084 00000 n 
+0000125261 00000 n 
+0000125469 00000 n 
+0000130695 00000 n 
+0000130872 00000 n 
+0000131050 00000 n 
+0000131227 00000 n 
+0000131405 00000 n 
+0000131581 00000 n 
+0000131758 00000 n 
+0000131934 00000 n 
+0000132111 00000 n 
+0000132335 00000 n 
+0000137496 00000 n 
+0000137672 00000 n 
+0000137849 00000 n 
+0000138025 00000 n 
+0000138202 00000 n 
+0000138379 00000 n 
+0000138557 00000 n 
+0000138732 00000 n 
+0000138948 00000 n 
+0000143994 00000 n 
+0000144172 00000 n 
+0000144348 00000 n 
+0000144525 00000 n 
+0000144701 00000 n 
+0000144878 00000 n 
+0000145054 00000 n 
+0000145231 00000 n 
+0000145447 00000 n 
+0000150912 00000 n 
+0000151088 00000 n 
+0000151265 00000 n 
+0000151442 00000 n 
+0000151620 00000 n 
+0000151796 00000 n 
+0000151973 00000 n 
+0000152149 00000 n 
+0000152325 00000 n 
+0000152549 00000 n 
+0000157717 00000 n 
+0000157894 00000 n 
+0000158072 00000 n 
+0000158248 00000 n 
+0000158425 00000 n 
+0000158602 00000 n 
+0000158780 00000 n 
+0000158988 00000 n 
+0000164301 00000 n 
+0000164478 00000 n 
+0000164656 00000 n 
+0000164832 00000 n 
+0000165009 00000 n 
+0000165185 00000 n 
+0000165362 00000 n 
+0000165538 00000 n 
+0000165715 00000 n 
+0000165939 00000 n 
+0000171123 00000 n 
+0000171299 00000 n 
+0000171476 00000 n 
+0000171653 00000 n 
+0000171831 00000 n 
+0000172008 00000 n 
+0000172186 00000 n 
+0000172363 00000 n 
+0000172541 00000 n 
+0000172765 00000 n 
+0000178081 00000 n 
+0000178258 00000 n 
+0000178436 00000 n 
+0000178613 00000 n 
+0000178791 00000 n 
+0000178968 00000 n 
+0000179146 00000 n 
+0000179323 00000 n 
+0000179500 00000 n 
+0000179724 00000 n 
+0000185086 00000 n 
+0000185263 00000 n 
+0000185441 00000 n 
+0000185618 00000 n 
+0000185796 00000 n 
+0000185973 00000 n 
+0000186151 00000 n 
+0000186359 00000 n 
+0000191364 00000 n 
+0000191541 00000 n 
+0000191719 00000 n 
+0000191897 00000 n 
+0000192076 00000 n 
+0000192254 00000 n 
+0000192433 00000 n 
+0000192610 00000 n 
+0000192788 00000 n 
+0000193012 00000 n 
+0000197857 00000 n 
+0000198034 00000 n 
+0000198212 00000 n 
+0000198389 00000 n 
+0000198567 00000 n 
+0000198743 00000 n 
+0000198920 00000 n 
+0000199098 00000 n 
+0000199276 00000 n 
+0000199500 00000 n 
+0000204611 00000 n 
+0000204788 00000 n 
+0000204966 00000 n 
+0000205143 00000 n 
+0000205321 00000 n 
+0000205497 00000 n 
+0000205674 00000 n 
+0000205882 00000 n 
+0000210885 00000 n 
+0000211061 00000 n 
+0000211238 00000 n 
+0000211415 00000 n 
+0000211593 00000 n 
+0000211769 00000 n 
+0000211946 00000 n 
+0000212123 00000 n 
+0000212301 00000 n 
+0000212525 00000 n 
+0000217505 00000 n 
+0000217682 00000 n 
+0000217860 00000 n 
+0000218037 00000 n 
+0000218215 00000 n 
+0000218392 00000 n 
+0000218570 00000 n 
+0000218747 00000 n 
+0000218925 00000 n 
+0000219149 00000 n 
+0000224505 00000 n 
+0000224681 00000 n 
+0000224858 00000 n 
+0000225035 00000 n 
+0000225213 00000 n 
+0000225391 00000 n 
+0000225570 00000 n 
+0000225744 00000 n 
+0000225919 00000 n 
+0000226143 00000 n 
+0000231587 00000 n 
+0000231763 00000 n 
+0000231940 00000 n 
+0000232117 00000 n 
+0000232295 00000 n 
+0000232472 00000 n 
+0000232650 00000 n 
+0000232858 00000 n 
+0000238158 00000 n 
+0000238334 00000 n 
+0000238511 00000 n 
+0000238689 00000 n 
+0000238868 00000 n 
+0000239045 00000 n 
+0000239223 00000 n 
+0000239398 00000 n 
+0000239573 00000 n 
+0000239797 00000 n 
+0000245181 00000 n 
+0000245357 00000 n 
+0000245534 00000 n 
+0000245710 00000 n 
+0000245887 00000 n 
+0000246063 00000 n 
+0000246240 00000 n 
+0000246448 00000 n 
+0000251850 00000 n 
+0000252027 00000 n 
+0000252205 00000 n 
+0000252381 00000 n 
+0000252558 00000 n 
+0000252735 00000 n 
+0000252913 00000 n 
+0000253089 00000 n 
+0000253265 00000 n 
+0000253489 00000 n 
+0000258761 00000 n 
+0000258938 00000 n 
+0000259116 00000 n 
+0000259293 00000 n 
+0000259471 00000 n 
+0000259648 00000 n 
+0000259826 00000 n 
+0000260034 00000 n 
+0000265326 00000 n 
+0000265503 00000 n 
+0000265681 00000 n 
+0000265857 00000 n 
+0000266034 00000 n 
+0000266211 00000 n 
+0000266389 00000 n 
+0000266566 00000 n 
+0000266744 00000 n 
+0000266968 00000 n 
+0000272369 00000 n 
+0000272546 00000 n 
+0000272724 00000 n 
+0000272901 00000 n 
+0000273079 00000 n 
+0000273257 00000 n 
+0000273436 00000 n 
+0000273644 00000 n 
+0000279090 00000 n 
+0000279266 00000 n 
+0000279443 00000 n 
+0000279619 00000 n 
+0000279796 00000 n 
+0000279972 00000 n 
+0000280149 00000 n 
+0000280325 00000 n 
+0000280502 00000 n 
+0000280726 00000 n 
+0000286105 00000 n 
+0000286281 00000 n 
+0000286458 00000 n 
+0000286634 00000 n 
+0000286811 00000 n 
+0000286988 00000 n 
+0000287166 00000 n 
+0000287341 00000 n 
+0000287557 00000 n 
+0000292827 00000 n 
+0000293005 00000 n 
+0000293182 00000 n 
+0000293360 00000 n 
+0000293536 00000 n 
+0000293713 00000 n 
+0000293889 00000 n 
+0000294066 00000 n 
+0000294282 00000 n 
+0000299659 00000 n 
+0000299835 00000 n 
+0000300012 00000 n 
+0000300188 00000 n 
+0000300365 00000 n 
+0000300542 00000 n 
+0000300720 00000 n 
+0000300897 00000 n 
+0000301074 00000 n 
+0000301298 00000 n 
+0000306731 00000 n 
+0000306907 00000 n 
+0000307084 00000 n 
+0000307261 00000 n 
+0000307439 00000 n 
+0000307616 00000 n 
+0000307794 00000 n 
+0000308002 00000 n 
+0000313286 00000 n 
+0000313462 00000 n 
+0000313639 00000 n 
+0000313816 00000 n 
+0000313994 00000 n 
+0000314170 00000 n 
+0000314347 00000 n 
+0000314524 00000 n 
+0000314702 00000 n 
+0000314926 00000 n 
+0000320208 00000 n 
+0000320384 00000 n 
+0000320561 00000 n 
+0000320738 00000 n 
+0000320916 00000 n 
+0000321092 00000 n 
+0000321269 00000 n 
+0000321477 00000 n 
+0000326996 00000 n 
+0000327171 00000 n 
+0000327347 00000 n 
+0000327523 00000 n 
+0000327700 00000 n 
+0000327876 00000 n 
+0000328053 00000 n 
+0000328229 00000 n 
+0000328406 00000 n 
+0000328630 00000 n 
+0000333696 00000 n 
+0000333872 00000 n 
+0000334049 00000 n 
+0000334225 00000 n 
+0000334402 00000 n 
+0000334578 00000 n 
+0000334755 00000 n 
+0000334929 00000 n 
+0000335104 00000 n 
+0000335328 00000 n 
+0000340749 00000 n 
+0000340925 00000 n 
+0000341102 00000 n 
+0000341279 00000 n 
+0000341457 00000 n 
+0000341633 00000 n 
+0000341810 00000 n 
+0000342018 00000 n 
+0000347579 00000 n 
+0000347756 00000 n 
+0000347934 00000 n 
+0000348111 00000 n 
+0000348289 00000 n 
+0000348466 00000 n 
+0000348644 00000 n 
+0000348818 00000 n 
+0000348993 00000 n 
+0000349217 00000 n 
+0000354489 00000 n 
+0000354666 00000 n 
+0000354844 00000 n 
+0000355021 00000 n 
+0000355199 00000 n 
+0000355377 00000 n 
+0000355556 00000 n 
+0000355764 00000 n 
+0000361219 00000 n 
+0000361397 00000 n 
+0000361576 00000 n 
+0000361752 00000 n 
+0000361929 00000 n 
+0000362105 00000 n 
+0000362282 00000 n 
+0000362458 00000 n 
+0000362635 00000 n 
+0000362859 00000 n 
+0000367968 00000 n 
+0000368144 00000 n 
+0000368321 00000 n 
+0000368497 00000 n 
+0000368674 00000 n 
+0000368850 00000 n 
+0000369027 00000 n 
+0000369201 00000 n 
+0000369375 00000 n 
+0000369599 00000 n 
+0000374792 00000 n 
+0000374968 00000 n 
+0000375145 00000 n 
+0000375321 00000 n 
+0000375498 00000 n 
+0000375675 00000 n 
+0000375853 00000 n 
+0000376061 00000 n 
+0000381298 00000 n 
+0000381474 00000 n 
+0000381651 00000 n 
+0000381828 00000 n 
+0000382006 00000 n 
+0000382182 00000 n 
+0000382359 00000 n 
+0000382535 00000 n 
+0000382712 00000 n 
+0000382936 00000 n 
+0000387905 00000 n 
+0000388081 00000 n 
+0000388258 00000 n 
+0000388435 00000 n 
+0000388613 00000 n 
+0000388789 00000 n 
+0000388966 00000 n 
+0000389174 00000 n 
+0000394879 00000 n 
+0000395056 00000 n 
+0000395234 00000 n 
+0000395410 00000 n 
+0000395587 00000 n 
+0000395764 00000 n 
+0000395942 00000 n 
+0000396118 00000 n 
+0000396295 00000 n 
+0000396519 00000 n 
+0000401909 00000 n 
+0000402085 00000 n 
+0000402262 00000 n 
+0000402439 00000 n 
+0000402617 00000 n 
+0000402794 00000 n 
+0000402972 00000 n 
+0000403180 00000 n 
+0000408733 00000 n 
+0000408911 00000 n 
+0000409090 00000 n 
+0000409268 00000 n 
+0000409447 00000 n 
+0000409624 00000 n 
+0000409802 00000 n 
+0000409979 00000 n 
+0000410157 00000 n 
+0000410381 00000 n 
+0000415724 00000 n 
+0000415900 00000 n 
+0000416077 00000 n 
+0000416254 00000 n 
+0000416432 00000 n 
+0000416609 00000 n 
+0000416787 00000 n 
+0000416995 00000 n 
+0000422612 00000 n 
+0000422789 00000 n 
+0000422967 00000 n 
+0000423142 00000 n 
+0000423318 00000 n 
+0000423494 00000 n 
+0000423671 00000 n 
+0000423848 00000 n 
+0000424026 00000 n 
+0000424250 00000 n 
+0000429544 00000 n 
+0000429720 00000 n 
+0000429897 00000 n 
+0000430074 00000 n 
+0000430252 00000 n 
+0000430429 00000 n 
+0000430607 00000 n 
+0000430815 00000 n 
+0000436223 00000 n 
+0000436399 00000 n 
+0000436576 00000 n 
+0000436753 00000 n 
+0000436931 00000 n 
+0000437108 00000 n 
+0000437286 00000 n 
+0000437462 00000 n 
+0000437639 00000 n 
+0000437863 00000 n 
+0000443134 00000 n 
+0000443311 00000 n 
+0000443489 00000 n 
+0000443666 00000 n 
+0000443844 00000 n 
+0000444021 00000 n 
+0000444199 00000 n 
+0000444376 00000 n 
+0000444553 00000 n 
+0000444777 00000 n 
+0000450209 00000 n 
+0000450386 00000 n 
+0000450564 00000 n 
+0000450741 00000 n 
+0000450919 00000 n 
+0000451096 00000 n 
+0000451274 00000 n 
+0000451482 00000 n 
+0000456745 00000 n 
+0000456922 00000 n 
+0000457100 00000 n 
+0000457276 00000 n 
+0000457453 00000 n 
+0000457629 00000 n 
+0000457806 00000 n 
+0000457984 00000 n 
+0000458163 00000 n 
+0000458387 00000 n 
+0000463206 00000 n 
+0000463382 00000 n 
+0000463559 00000 n 
+0000463736 00000 n 
+0000463914 00000 n 
+0000464091 00000 n 
+0000464269 00000 n 
+0000464446 00000 n 
+0000464624 00000 n 
+0000464848 00000 n 
+0000470133 00000 n 
+0000470310 00000 n 
+0000470488 00000 n 
+0000470666 00000 n 
+0000470845 00000 n 
+0000471022 00000 n 
+0000471200 00000 n 
+0000471375 00000 n 
+0000471551 00000 n 
+0000471775 00000 n 
+0000477073 00000 n 
+0000477250 00000 n 
+0000477428 00000 n 
+0000477605 00000 n 
+0000477783 00000 n 
+0000477960 00000 n 
+0000478138 00000 n 
+0000478346 00000 n 
+0000483395 00000 n 
+0000483573 00000 n 
+0000483752 00000 n 
+0000483929 00000 n 
+0000484107 00000 n 
+0000484283 00000 n 
+0000484460 00000 n 
+0000484668 00000 n 
 trailer
 << /Size 598 /Root 1 0 R >>
 startxref
-488845
+487886
 %%EOF

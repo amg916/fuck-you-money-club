@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokers, exam coaches, a customs law office, and CBP's own protest team converge on one rule: the 7501 is the shipment's tax return, every supporting document must tell the same story, and the importer of record owns the numbers even when a broker files. CBP reports protests jumping from about 28,000 a year to 93,000 in 2020, a 221 percent increase, so packaging matters: lead entry first in ACE, grouped exclusions, 10-digit HTS plus Chapter 99 numbers, and a specific because statement for further review. The challenge ladder runs 180 days to protest after liquidation, 30 days to deemed denial under accelerated disposition, pay duties and interest, then a CIT summons within 180 days. Practitioners split on whether a revised 7501 is required with a protest and on when a continuous bond beats single-transaction bonds.
+Brokers, exam coaches, a customs law office, and CBP's own protest team converge on one rule: the 7501 is the shipment's tax return, every supporting document must tell the same story, and the importer of record owns the numbers even when a broker files. CBP reports protests jumping from about 28,000 a year to 93,000 in 2020, a 221 percent increase, so packaging matters: lead entry first in ACE, grouped exclusions, 10-digit HTS plus Chapter 99 numbers, and a specific because statement for further review. The challenge ladder runs 180 days to protest after liquidation, 30 days to deemed denial under accelerated disposition, pay duties and interest, then a CIT summons within 180 days. Practitioners split on whether a revised 7501 is required with a protest and on when a continuous bond beats single-transaction bonds. [FDAImports.com, LLC — vv45EYjpwXM @ 00:07:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Protest Volume Surge | 221 percent increase: about 28,000 per year before 2019 to nearly 60,000 in 2019 and 93,000 in 2020 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | U.S. Customs and Border Protection ([lGkujBtNI0A @ 00:01:41]) |
-| Protest Filing Window | 180 days after the date of liquidation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FDAImports.com, LLC ([vv45EYjpwXM @ 00:02:22]) |
-| Accelerated Disposition Deemed Denial | Deemed denied after 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | U.S. Customs and Border Protection ([lGkujBtNI0A @ 01:04:12]) |
-| 2026 Form 7501 Block Renumbering | 23 of 43 block numbers moved; page one now 47 blocks in five zones | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CustomsPrep — Customs Broker License Exam ([qORXZ_TDyKg @ 00:00:20]) |
+| Protest Volume Surge | 221 percent increase: about 28,000 per year before 2019 to nearly 60,000 in 2019 and 93,000 in 2020 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [U.S. Customs and Border Protection — lGkujBtNI0A @ 00:01:41] |
+| Protest Filing Window | 180 days after the date of liquidation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FDAImports.com, LLC — vv45EYjpwXM @ 00:02:22] |
+| Accelerated Disposition Deemed Denial | Deemed denied after 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [U.S. Customs and Border Protection — lGkujBtNI0A @ 01:04:12] |
+| 2026 Form 7501 Block Renumbering | 23 of 43 block numbers moved; page one now 47 blocks in five zones | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CustomsPrep — [Customs Broker License Exam — qORXZ_TDyKg @ 00:00:20] |
 
 ## Section 1: The Practitioner Consensus
 

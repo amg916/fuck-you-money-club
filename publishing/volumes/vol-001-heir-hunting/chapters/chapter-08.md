@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Eric Richardson and David Wilkerson put jurisdiction knowledge, understandable paperwork, organized follow-up, and calm conversations ahead of elaborate branding. Richardson builds county expertise around sale results, claim instructions, existing claims, and liens; Wilkerson explains distinct California, Delaware, and New Mexico operating requirements. Their execution includes number validation, proof packets, CRM reminders, local notary coverage, and measured assistant performance. Wilkerson reports a 10% Delaware commission cap, recommends weekly notary recruiting, and evaluates cancellations against an eight-week sales average. Their approaches differ on first-call objectives, fee presentation, and how quickly to invest in software. Heir Hunters adds the competitive Norman Hunt search, Cambridge college-servant history, and Mary Jean Gurnie's labor-intensive estate: 15 heirs sharing an estate valued at £13,000.
+Eric Richardson and David Wilkerson put jurisdiction knowledge, understandable paperwork, organized follow-up, and calm conversations ahead of elaborate branding. Richardson builds county expertise around sale results, claim instructions, existing claims, and liens; Wilkerson explains distinct California, Delaware, and New Mexico operating requirements. Their execution includes number validation, proof packets, CRM reminders, local notary coverage, and measured assistant performance. Wilkerson reports a 10% Delaware commission cap, recommends weekly notary recruiting, and evaluates cancellations against an eight-week sales average. Their approaches differ on first-call objectives, fee presentation, and how quickly to invest in software. Heir Hunters adds the competitive Norman Hunt search, Cambridge college-servant history, and Mary Jean Gurnie's labor-intensive estate: 15 heirs sharing an estate valued at £13,000. [Surplus Funds 101 — ASO1JUOWTjA @ 00:06:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Delaware commission cap | 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Funds 101 ([TTfaOSBvLDc @ 00:05:14]) |
-| Recurring notary recruitment | 15 to 30 minutes once a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Funds 101 ([Qn63DtrxFts @ 00:02:01]) |
-| Cancellation review baseline | Eight-week sales average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Funds 101 ([foMCyYJ4LgY @ 00:08:17]) |
-| Mary Jean Gurnie estate outcome | £13,000 estate; 15 heirs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Heir Hunters ([rvjn6936-aM @ 00:32:51]) |
+| Delaware commission cap | 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Funds 101 — TTfaOSBvLDc @ 00:05:14] |
+| Recurring notary recruitment | 15 to 30 minutes once a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Funds 101 — Qn63DtrxFts @ 00:02:01] |
+| Cancellation review baseline | Eight-week sales average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Funds 101 — foMCyYJ4LgY @ 00:08:17] |
+| Mary Jean Gurnie estate outcome | £13,000 estate; 15 heirs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Heir Hunters — rvjn6936-aM @ 00:32:51] |
 
 ## The Practitioner Consensus
 

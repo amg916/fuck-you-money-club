@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators across Expand Energy, Chesapeake, Range Resources and the British Columbia Energy Regulator describe the same drilling sequence: conductor, surface casing set below the deepest fresh water, a vertical section stopped a few hundred feet above the shale, a gradual build curve steered by an adjustable-bend motor or rotary steerable system, then a cemented production string and plug-and-perf stimulation. The numbers are specific: 21 to 28 rig days, laterals up to 28,000 ft, one pad replacing 32 vertical wells on 1,280 acres with 90% less surface disturbance. Play-level data shows Utica laterals doubling since 2017 and Marcellus pads costing up to $70 million. Disagreements surface over conductor depths, lateral lengths, mud versus air intervals, and whether geology or technology deserves credit for the shale boom.
+Operators across Expand Energy, Chesapeake, Range Resources and the British Columbia Energy Regulator describe the same drilling sequence: conductor, surface casing set below the deepest fresh water, a vertical section stopped a few hundred feet above the shale, a gradual build curve steered by an adjustable-bend motor or rotary steerable system, then a cemented production string and plug-and-perf stimulation. The numbers are specific: 21 to 28 rig days, laterals up to 28,000 ft, one pad replacing 32 vertical wells on 1,280 acres with 90% less surface disturbance. Play-level data shows Utica laterals doubling since 2017 and Marcellus pads costing up to $70 million. Disagreements surface over conductor depths, lateral lengths, mud versus air intervals, and whether geology or technology deserves credit for the shale boom. [Expand Energy — zhTs0NrEVgE @ 00:03:57]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Continuous Rig Time Per Well | 24 hours a day, 7 days a week for approximately 21 to 28 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Expand Energy ([zhTs0NrEVgE @ 00:00:16]) |
-| Pad Consolidation on a 1,280-Acre Tract | Up to 32 vertical wells on separate pads replaced by one multi-well horizontal pad, 90% less surface disturbance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Oil & Gas Industry VDA ([7tXxUXv528A @ 00:05:10]) |
-| Utica Lateral Length Benchmark | Nearly 9 out of 10 wells drilled in 2025 had laterals longer than 12,500 ft | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FutureWise Energy ([nbj7-lPJ59w @ 00:11:46]) |
-| Upfront Capital Per Marcellus Pad | Upwards of $60 million, maybe even $70 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Range Resources Corporation ([8M30VzyjEpk @ 00:01:53]) |
+| Continuous Rig Time Per Well | 24 hours a day, 7 days a week for approximately 21 to 28 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Expand Energy — zhTs0NrEVgE @ 00:00:16] |
+| Pad Consolidation on a 1,280-Acre Tract | Up to 32 vertical wells on separate pads replaced by one multi-well horizontal pad, 90% less surface disturbance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Oil & Gas Industry VDA — 7tXxUXv528A @ 00:05:10] |
+| Utica Lateral Length Benchmark | Nearly 9 out of 10 wells drilled in 2025 had laterals longer than 12,500 ft | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FutureWise Energy — nbj7-lPJ59w @ 00:11:46] |
+| Upfront Capital Per Marcellus Pad | Upwards of $60 million, maybe even $70 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Range Resources Corporation — 8M30VzyjEpk @ 00:01:53] |
 
 ## Section 1: The Practitioner Consensus
 

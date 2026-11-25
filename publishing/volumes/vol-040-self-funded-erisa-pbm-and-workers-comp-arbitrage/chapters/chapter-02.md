@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Level-funding operators from Security Health Plan, American Trust Administrators, BeneSmart and Benefit Experts converge on one model: fixed monthly payments split across administration, stop-loss and a pre-funded claims account the employer owns, with unused dollars refunded after run-out. They agree it fits healthy, stable groups that can commit to a full 12-month contract and want the upside a fully insured carrier keeps. Street mechanics are concrete: IHQs at 5 to 10 minutes per employee, quarterly wage filings, census with SIC and zip, Milliman Curve pharmacy underwriting, SHP specific stop-loss of $10,000 to $20,000 with 125% aggregate, and a 66% refund rate. Plan redesign levers include regional networks or RBP at $9 versus $25 access fees and DPC diverting about $40 PMPM. Practitioners split on surplus splits, IHQ thresholds and which carriers quote the smallest groups.
+Level-funding operators from Security Health Plan, American Trust Administrators, BeneSmart and Benefit Experts converge on one model: fixed monthly payments split across administration, stop-loss and a pre-funded claims account the employer owns, with unused dollars refunded after run-out. They agree it fits healthy, stable groups that can commit to a full 12-month contract and want the upside a fully insured carrier keeps. Street mechanics are concrete: IHQs at 5 to 10 minutes per employee, quarterly wage filings, census with SIC and zip, Milliman Curve pharmacy underwriting, SHP specific stop-loss of $10,000 to $20,000 with 125% aggregate, and a 66% refund rate. Plan redesign levers include regional networks or RBP at $9 versus $25 access fees and DPC diverting about $40 PMPM. Practitioners split on surplus splits, IHQ thresholds and which carriers quote the smallest groups. [Security Health Plan — 8FR_2qIAL34 @ 00:15:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| SHP Refund Rate on Unused Claim Dollars | 66% of unused claim dollars after the run-out period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Security Health Plan ([8FR_2qIAL34 @ 00:15:46]) |
-| Level-Funded Program Growth | About 800% growth in the last decade | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Trust Administrators \| Level Funding ([QBs9tuVEIhw @ 00:01:49]) |
-| Fully Insured to Level-Funded Premium Savings | 45% annual premium savings | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BeneSmart - A Modern Approach to Benefits ([UOjbo9Dprhw @ 00:04:53]) |
-| IHQ Completion Time per Employee | 5 to 10 minutes from each employee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Trust Administrators \| Level Funding ([ise8qdroICE @ 00:02:28]) |
+| SHP Refund Rate on Unused Claim Dollars | 66% of unused claim dollars after the run-out period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Security Health Plan — 8FR_2qIAL34 @ 00:15:46] |
+| Level-Funded Program Growth | About 800% growth in the last decade | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Trust Administrators \| [Level Funding — QBs9tuVEIhw @ 00:01:49] |
+| Fully Insured to Level-Funded Premium Savings | 45% annual premium savings | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BeneSmart - A Modern Approach to Benefits — UOjbo9Dprhw @ 00:04:53] |
+| IHQ Completion Time per Employee | 5 to 10 minutes from each employee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Trust Administrators \| [Level Funding — ise8qdroICE @ 00:02:28] |
 
 ## Section 1: The Practitioner Consensus
 

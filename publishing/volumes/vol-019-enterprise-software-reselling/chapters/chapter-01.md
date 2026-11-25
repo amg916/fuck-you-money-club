@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-VAR operators agree the license is a thin-margin entry ticket and the money sits in implementation, training, customization and support layered on top. Positive Results says most software providers push over 80 percent of sales through VARs and pay the VAR directly, while Phil Morettini warns VARs will not create demand for a vendor. Steve Preda's XAPT case shows the upside of verticalizing a commodity Microsoft ERP: $24 million in revenue and $14 million pre-tax profit, near 60 percent margin. TC2's Ben Fox details how markups hide in shaved OEM discounts and buried fees, and Stuart Sutton lays out a full license stack of setup fees, monthly minimums, usage pricing and per-hour customization. The friction points: Scott Alan Miller says a VAR's sales incentive overrides any advisory role, and Sheldon Needle flags small, high-turnover VARs.
+VAR operators agree the license is a thin-margin entry ticket and the money sits in implementation, training, customization and support layered on top. Positive Results says most software providers push over 80 percent of sales through VARs and pay the VAR directly, while Phil Morettini warns VARs will not create demand for a vendor. Steve Preda's XAPT case shows the upside of verticalizing a commodity Microsoft ERP: $24 million in revenue and $14 million pre-tax profit, near 60 percent margin. TC2's Ben Fox details how markups hide in shaved OEM discounts and buried fees, and Stuart Sutton lays out a full license stack of setup fees, monthly minimums, usage pricing and per-hour customization. The friction points: Scott Alan Miller says a VAR's sales incentive overrides any advisory role, and Sheldon Needle flags small, high-turnover VARs. [Steve Preda — 5n6g3xVFV88 @ 00:04:18]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Share of software sales routed through VARs | Over 80 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Positive Results ([z6rVTIy-FOg @ 00:02:59]) |
-| XAPT pre-tax margin as a niche Microsoft ERP VAR | $14 million pre-tax profit on $24 million revenue (almost 60 percent), 2015 financials | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steve Preda ([5n6g3xVFV88 @ 00:04:18]) |
-| Price lift from verticalized Salesforce customization | 25 per seat generic versus 250 per month customized (10x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steve Preda ([5n6g3xVFV88 @ 00:05:29]) |
-| OEM discount shaved as the VAR markup | 60 percent OEM discount passed through as 58 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Staying Connected ([BJPNVL1CIiM @ 00:04:10]) |
+| Share of software sales routed through VARs | Over 80 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Positive Results — z6rVTIy-FOg @ 00:02:59] |
+| XAPT pre-tax margin as a niche Microsoft ERP VAR | $14 million pre-tax profit on $24 million revenue (almost 60 percent), 2015 financials | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Steve Preda — 5n6g3xVFV88 @ 00:04:18] |
+| Price lift from verticalized Salesforce customization | 25 per seat generic versus 250 per month customized (10x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Steve Preda — 5n6g3xVFV88 @ 00:05:29] |
+| OEM discount shaved as the VAR markup | 60 percent OEM discount passed through as 58 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Staying Connected — BJPNVL1CIiM @ 00:04:10] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Payer, provider, and policy practitioners agree that the No Surprises Act's patient protections work. IDR is where the system broke: 17,000 expected disputes became more than 2.6 million, a handful of repeat filers including HaloMD drive most of the volume, and providers win roughly 85 to 88 percent of determinations. The May 28, 2026 operations final rule changes the plumbing, not the substance. The CMS administrative fee drops from $115 to $15 per party. Batches are capped at 50 line items for open negotiations starting on or after November 1, 2026. Non-initiating parties must respond by business day 15. A 30-business-day cooling-off period now feeds a four-business-day filing window with no grace period, and unregistered plans default at the offer stage. Practitioners split on whether the batch cap rose from 25 or from unlimited, and on whether the rule fixes anything that matters.
+Payer, provider, and policy practitioners agree that the No Surprises Act's patient protections work. IDR is where the system broke: 17,000 expected disputes became more than 2.6 million, a handful of repeat filers including HaloMD drive most of the volume, and providers win roughly 85 to 88 percent of determinations. The May 28, 2026 operations final rule changes the plumbing, not the substance. The CMS administrative fee drops from $115 to $15 per party. Batches are capped at 50 line items for open negotiations starting on or after November 1, 2026. Non-initiating parties must respond by business day 15. A 30-business-day cooling-off period now feeds a four-business-day filing window with no grace period, and unregistered plans default at the offer stage. Practitioners split on whether the batch cap rose from 25 or from unlimited, and on whether the rule fixes anything that matters. [KLGatesLaw — NwapzBNojY0 @ 00:04:19]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Provider Win Rate in IDR Determinations (Jan-Jun 2025) | About 88% providers vs. 12% plans | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Phia Group, LLC ([ksxW878eWWk @ 00:07:44]) |
-| CMS Non-Refundable Administrative Fee Per Party | $115 cut to $15 per party ($30 total), effective June 11, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HaloMD ([of6CD7esHY0 @ 00:02:33]) |
-| Batch Cap for Open Negotiations Starting On or After Nov 1, 2026 | Exactly 50 line items per batched dispute | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Xpert Billing Talk ([g3C-DoM_9CI @ 00:00:45]) |
-| Disputes Initiated Through the IDR Portal (Jan-Jun 2025) | 1,186,812 disputes, 39% above H2 2024, 81% initiated by providers or their representatives | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Phia Group, LLC ([ksxW878eWWk @ 00:02:28]) |
+| Provider Win Rate in IDR Determinations (Jan-Jun 2025) | About 88% providers vs. 12% plans | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Phia Group, LLC — ksxW878eWWk @ 00:07:44] |
+| CMS Non-Refundable Administrative Fee Per Party | $115 cut to $15 per party ($30 total), effective June 11, 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HaloMD — of6CD7esHY0 @ 00:02:33] |
+| Batch Cap for Open Negotiations Starting On or After Nov 1, 2026 | Exactly 50 line items per batched dispute | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Xpert Billing Talk — g3C-DoM_9CI @ 00:00:45] |
+| Disputes Initiated Through the IDR Portal (Jan-Jun 2025) | 1,186,812 disputes, 39% above H2 2024, 81% initiated by providers or their representatives | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Phia Group, LLC — ksxW878eWWk @ 00:02:28] |
 
 ## Section 1: The Practitioner Consensus: Protections Work, IDR Broke, and the Rulebook Keeps Moving
 

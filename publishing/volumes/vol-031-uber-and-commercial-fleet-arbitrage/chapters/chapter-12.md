@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators running 15 to 300+ cars agree that scale only works once systems exist: adding cars to a broken process adds fuel to the fire, revenue is not profit, and Turo is not an operating system. The street mechanics are concrete: per-job 1099 vendors instead of employees, timestamped check-in and check-out evidence, kill-switch trackers, lockboxes, and minimum discount settings. The numbers are blunt. A modeled 100-car fleet earns about $240K operating profit at a 12% margin, and the gap between a good and a bad resale year exceeds $1M. King of Rentals hit 84% average utilization after pivoting to direct rideshare rentals versus 65-70% on Turo. Disagreements center on when to leave Turo, whether to own cars or scale through consignment and other people's cars, and whether delivery and private rentals are worth the added risk.
+Operators running 15 to 300+ cars agree that scale only works once systems exist: adding cars to a broken process adds fuel to the fire, revenue is not profit, and Turo is not an operating system. The street mechanics are concrete: per-job 1099 vendors instead of employees, timestamped check-in and check-out evidence, kill-switch trackers, lockboxes, and minimum discount settings. The numbers are blunt. A modeled 100-car fleet earns about $240K operating profit at a 12% margin, and the gap between a good and a bad resale year exceeds $1M. King of Rentals hit 84% average utilization after pivoting to direct rideshare rentals versus 65-70% on Turo. Disagreements center on when to leave Turo, whether to own cars or scale through consignment and other people's cars, and whether delivery and private rentals are worth the added risk. [King of Rentals — 706e4cdleYQ @ 00:00:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| 100-Car Modeled Operating Profit | $240K operating profit (12% margin) on about $2M revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Prism ([tNUrWA8I5bI @ 00:19:23]) |
-| Direct Rideshare Utilization vs. Turo | 84% average, 93% peak vs. 65-70% on Turo | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | King of Rentals ([NQzlTWjz8a0 @ 00:06:38]) |
-| Hands-Off Team Revenue and Margin | $150K per month at 30-35% margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Etienne Elsaesser ([VUKM00PHEmI @ 00:13:18]) |
-| Lot Overhead Per Car at Scale | $50/car/month at 20 cars vs. $35/car/month at 280 cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | King of Rentals ([by_FGx_s0B0 @ 00:04:58]) |
+| 100-Car Modeled Operating Profit | $240K operating profit (12% margin) on about $2M revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Prism — tNUrWA8I5bI @ 00:19:23] |
+| Direct Rideshare Utilization vs. Turo | 84% average, 93% peak vs. 65-70% on Turo | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — NQzlTWjz8a0 @ 00:06:38] |
+| Hands-Off Team Revenue and Margin | $150K per month at 30-35% margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Etienne Elsaesser — VUKM00PHEmI @ 00:13:18] |
+| Lot Overhead Per Car at Scale | $50/car/month at 20 cars vs. $35/car/month at 280 cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — by_FGx_s0B0 @ 00:04:58] |
 
 ## Section 1: The Practitioner Consensus
 

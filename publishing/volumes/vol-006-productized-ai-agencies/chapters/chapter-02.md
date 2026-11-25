@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brett Williams sells immediate access to a defined design service, not an unlimited production team: clients queue requests, prioritize one active item, and receive finished work asynchronously. Harry Roper and Demandflow also favor recurring payment and repeatable delivery, while using different onboarding and communication systems. Williams reports a $5,000 monthly package and teaches five clients at that price rather than copying their largest solo workload. Figma, Trello, Stripe, and Webflow support the operation; quality, speed, and strict boundaries support delivery. Acquisition remains separate from packaging: Roper reactivated previous clients, while Williams used launch exposure, communities, referrals, and public business updates. Bal Sieber disputes subscription-first selling to strangers and favors proving results before offering recurring service. Demandflow instead schedules agreed workdays with a delivery team.
+Brett Williams sells immediate access to a defined design service, not an unlimited production team: clients queue requests, prioritize one active item, and receive finished work asynchronously. Harry Roper and Demandflow also favor recurring payment and repeatable delivery, while using different onboarding and communication systems. Williams reports a $5,000 monthly package and teaches five clients at that price rather than copying their largest solo workload. Figma, Trello, Stripe, and Webflow support the operation; quality, speed, and strict boundaries support delivery. Acquisition remains separate from packaging: Roper reactivated previous clients, while Williams used launch exposure, communities, referrals, and public business updates. Bal Sieber disputes subscription-first selling to strangers and favors proving results before offering recurring service. Demandflow instead schedules agreed workdays with a delivery team. [Starter Story — dXKzST0FE-A @ 00:04:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Designjoy monthly subscription | $5,000/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Creative Crew with Brad Hussey ([o-UR3rkPgJ4 @ 00:01:36]) |
-| Williams's teaching target | Five clients × $5,000 = $25,000/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Futur ([8vwgUwgH2Js @ 00:43:19]) |
-| Reported monthly operating tools cost | $176/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Starter Story ([dXKzST0FE-A @ 00:04:54]); Brett Malinowski ([IvZxfvECZnA @ 00:29:56]) |
-| Roper's launch subscription price | $1,000/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Harry Roper ([rO0i7sGwhCU @ 00:00:00]) |
+| Designjoy monthly subscription | $5,000/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Creative Crew with Brad Hussey — o-UR3rkPgJ4 @ 00:01:36] |
+| Williams's teaching target | Five clients × $5,000 = $25,000/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Futur — 8vwgUwgH2Js @ 00:43:19] |
+| Reported monthly operating tools cost | $176/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — dXKzST0FE-A @ 00:04:54]; [Brett Malinowski — IvZxfvECZnA @ 00:29:56] |
+| Roper's launch subscription price | $1,000/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Harry Roper — rO0i7sGwhCU @ 00:00:00] |
 
 ## The Practitioner Consensus
 

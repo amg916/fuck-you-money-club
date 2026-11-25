@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Across sixteen trainers, janitorial suppliers, and cleaning-industry operators, the verdict is unanimous: treat every blood, vomit, or unknown spill as infectious, and treat custodians as covered workers, because hygiene-bin service, school vomit, and lobby falls put cleaners against blood daily. The street mechanics are tight: lock off the area, suit up, pull sharps with tools, absorb or solidify, then hit the surface with a 1:10 bleach mix or EPA-registered disinfectant and hold it wet for the labeled dwell time before wiping, bagging, doffing gloves last, washing, and logging the incident. Numbers include a 3-minute bleach dwell, vaccine offers by day 10, 3-year record retention, and sub-$30 annual training for high-turnover crews. Practitioners split on dwell time, one minute courtside versus three on the bottle, on field hand sanitizer, and on 20- versus 30-second washes.
+Across sixteen trainers, janitorial suppliers, and cleaning-industry operators, the verdict is unanimous: treat every blood, vomit, or unknown spill as infectious, and treat custodians as covered workers, because hygiene-bin service, school vomit, and lobby falls put cleaners against blood daily. The street mechanics are tight: lock off the area, suit up, pull sharps with tools, absorb or solidify, then hit the surface with a 1:10 bleach mix or EPA-registered disinfectant and hold it wet for the labeled dwell time before wiping, bagging, doffing gloves last, washing, and logging the incident. Numbers include a 3-minute bleach dwell, vaccine offers by day 10, 3-year record retention, and sub-$30 annual training for high-turnover crews. Practitioners split on dwell time, one minute courtside versus three on the bottle, on field hand sanitizer, and on 20- versus 30-second washes. [Training Videos — AxPTARAhtdA @ 00:02:50]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Household Bleach Dilution and Dwell Time | 1:10 dilution (2 1/4 cups water + 1/4 cup 5.25% bleach), 3-minute wet dwell | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OctoClean Media ([Z8hsIGjmi_c @ 00:00:59]) |
-| Hepatitis B Vaccine Offer Deadline | Free vaccine series offered by day 10 of assignment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Training Videos ([AxPTARAhtdA @ 00:04:07]) |
-| Annual Training Volume Under High Turnover | 100 employees at 200% turnover = 300 people trained per year; course under $30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Keep It Clean ([8EjRhmcPsz0 @ 00:04:06]) |
-| Training Record Retention | 3 years, with dates and attendee names | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Training Videos ([AxPTARAhtdA @ 00:04:45]) |
+| Household Bleach Dilution and Dwell Time | 1:10 dilution (2 1/4 cups water + 1/4 cup 5.25% bleach), 3-minute wet dwell | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OctoClean Media — Z8hsIGjmi_c @ 00:00:59] |
+| Hepatitis B Vaccine Offer Deadline | Free vaccine series offered by day 10 of assignment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Training Videos — AxPTARAhtdA @ 00:04:07] |
+| Annual Training Volume Under High Turnover | 100 employees at 200% turnover = 300 people trained per year; course under $30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keep It Clean — 8EjRhmcPsz0 @ 00:04:06] |
+| Training Record Retention | 3 years, with dates and attendee names | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Training Videos — AxPTARAhtdA @ 00:04:45] |
 
 ## The Practitioner Consensus
 

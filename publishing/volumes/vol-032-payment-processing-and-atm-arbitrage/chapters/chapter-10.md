@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators running from one machine to nearly a hundred agree on one rule: an ATM is a location business, and the surcharge, usually $2.50 to $3.50 and up to $7 to $8 in clubs and bars, is where the money lives. Realistic per-machine startup lands between $4,700 and $8,500 once vault cash, install, formation, and reserves are counted, well above the $3,000 sales pitch. The street math is consistent. A 150 to 300 transaction venue nets roughly $280 to $570 a month after location commission, processing, and connectivity, while sub-100 venues bleed. Operators split hard on four points: whether interchange flows to the owner, how big the location share should be (15% to 50%), whether to buy new or used, and whether to sign month-to-month or five-year contracts. Ten-machine route claims range from $3,000 to $7,825 a month net, and every one depends on bank access and vault-cash discipline.
+Operators running from one machine to nearly a hundred agree on one rule: an ATM is a location business, and the surcharge, usually $2.50 to $3.50 and up to $7 to $8 in clubs and bars, is where the money lives. Realistic per-machine startup lands between $4,700 and $8,500 once vault cash, install, formation, and reserves are counted, well above the $3,000 sales pitch. The street math is consistent. A 150 to 300 transaction venue nets roughly $280 to $570 a month after location commission, processing, and connectivity, while sub-100 venues bleed. Operators split hard on four points: whether interchange flows to the owner, how big the location share should be (15% to 50%), whether to buy new or used, and whether to sign month-to-month or five-year contracts. Ten-machine route claims range from $3,000 to $7,825 a month net, and every one depends on bank access and vault-cash discipline. [The Payout — Q4wB_IBk6ik @ 00:01:40]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Realistic Per-Machine Startup Budget | $5,500 to $8,500 all-in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Juan Jeronimo ([2iQEC3gV3oo @ 00:00:42]) |
-| Operating Surplus at 200 Withdrawals | $370 surplus from $700 gross | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MASTER FINANCE TV ([pxfdlwdIz2E @ 00:01:28]) |
-| Ten-Machine Route Net Profit | $7,825/month net, $93,900/year, 3.6-month payback | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lines & Gains ([-6VRYcYBnSA @ 00:06:40]) |
-| Working Capital Underestimation | Up to 300% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Philip Webb ([nAL1HBqHAl8 @ 00:01:31]) |
+| Realistic Per-Machine Startup Budget | $5,500 to $8,500 all-in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Juan Jeronimo — 2iQEC3gV3oo @ 00:00:42] |
+| Operating Surplus at 200 Withdrawals | $370 surplus from $700 gross | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MASTER FINANCE TV — pxfdlwdIz2E @ 00:01:28] |
+| Ten-Machine Route Net Profit | $7,825/month net, $93,900/year, 3.6-month payback | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lines & Gains — -6VRYcYBnSA @ 00:06:40] |
+| Working Capital Underestimation | Up to 300% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Philip Webb — nAL1HBqHAl8 @ 00:01:31] |
 
 ## The Practitioner Consensus
 

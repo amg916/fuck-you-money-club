@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who actually cut open returns pallets agree on three things: start local, buy at a fraction of retail, and treat freight as the line between profit and a wash. Levi Salas pushes beginners into local pallets that turn in two to three days instead of truckloads that took two weeks to arrive. T.J. Lovelady pays roughly 10% of MSRP and watched a $280 Liquidation.com bid balloon toward $1,000 once $543.96 freight landed. Operation Liquidation pays 15% of retail and hopes for 50-60% back. Jona Shone netted £385.47 after Whatnot's 13% cut on a £1,000 tool pallet, while Niche Pursuits showed teen wages zeroing out $4,000 of revenue. Matt Goldberg rejects buying returns pallets from middlemen entirely, brokering surplus for finder's fees without touching goods.
+Operators who actually cut open returns pallets agree on three things: start local, buy at a fraction of retail, and treat freight as the line between profit and a wash. Levi Salas pushes beginners into local pallets that turn in two to three days instead of truckloads that took two weeks to arrive. T.J. Lovelady pays roughly 10% of MSRP and watched a $280 Liquidation.com bid balloon toward $1,000 once $543.96 freight landed. Operation Liquidation pays 15% of retail and hopes for 50-60% back. Jona Shone netted £385.47 after Whatnot's 13% cut on a £1,000 tool pallet, while Niche Pursuits showed teen wages zeroing out $4,000 of revenue. Matt Goldberg rejects buying returns pallets from middlemen entirely, brokering surplus for finder's fees without touching goods. [T.J. Lovelady — Lvrvr_hNtcE @ 00:19:19]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Liquidation.com Actual Freight on a 446 lb Lot | $543.96 actual shipping; about $1,000 all-in on a $280 current bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | T.J. Lovelady ([Lvrvr_hNtcE @ 00:19:19]) |
-| Whatnot Tool Pallet Net Profit | £385.47 profit on £1,592.50 gross after Whatnot's 13% fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jona Shone ([WG6vp4_R0nc @ 00:42:34]) |
-| Labor-Adjusted Profit on Three Amazon Return Pallets | $0 ($4,000 revenue minus $2,500 wages minus $1,500 pallets) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Niche Pursuits ([orDRxYfVypw @ 00:12:16]) |
-| Returns Pallet Buy Price Versus Retail | 15% of retail paid; $50-$60 targeted back on each $100 retail item | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Operation Liquidation ([f12reX7DS-U @ 00:01:01]) |
+| Liquidation.com Actual Freight on a 446 lb Lot | $543.96 actual shipping; about $1,000 all-in on a $280 current bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [T.J. Lovelady — Lvrvr_hNtcE @ 00:19:19] |
+| Whatnot Tool Pallet Net Profit | £385.47 profit on £1,592.50 gross after Whatnot's 13% fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jona Shone — WG6vp4_R0nc @ 00:42:34] |
+| Labor-Adjusted Profit on Three Amazon Return Pallets | $0 ($4,000 revenue minus $2,500 wages minus $1,500 pallets) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Niche Pursuits — orDRxYfVypw @ 00:12:16] |
+| Returns Pallet Buy Price Versus Retail | 15% of retail paid; $50-$60 targeted back on each $100 retail item | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Operation Liquidation — f12reX7DS-U @ 00:01:01] |
 
 ## The Practitioner Consensus
 

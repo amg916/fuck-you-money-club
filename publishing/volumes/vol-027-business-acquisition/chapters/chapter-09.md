@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from growthink, The Finance Lab, Transact Capital, A Simple Model and John Colley converge on one operating truth: adjusted EBITDA sets the price, but working capital and cash conversion decide what the buyer actually gets. growthink shows $250,000 of accepted add-backs worth about $1.5 million at six times, with the burden of proof on the seller. The Finance Lab's three-question test caps credible add-backs near 15 to 20 percent of reported EBITDA and sizes owner pay against a replacement salary. Transact Capital adjusts $1.8 million of reported working capital to $1.85 million, sets a $1.6 million twelve-month target, and books a $143,000 closing excess. Colley's bridge turns $20.7 million of EBITDA into $8.1 million of free cash flow. Fault lines run through owner-salary add-backs, debt-like liabilities, deferred revenue and lookback periods.
+Practitioners from growthink, The Finance Lab, Transact Capital, A Simple Model and John Colley converge on one operating truth: adjusted EBITDA sets the price, but working capital and cash conversion decide what the buyer actually gets. growthink shows $250,000 of accepted add-backs worth about $1.5 million at six times, with the burden of proof on the seller. The Finance Lab's three-question test caps credible add-backs near 15 to 20 percent of reported EBITDA and sizes owner pay against a replacement salary. Transact Capital adjusts $1.8 million of reported working capital to $1.85 million, sets a $1.6 million twelve-month target, and books a $143,000 closing excess. Colley's bridge turns $20.7 million of EBITDA into $8.1 million of free cash flow. Fault lines run through owner-salary add-backs, debt-like liabilities, deferred revenue and lookback periods. [CandiMentor — siH_wi11PX8 @ 00:04:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Enterprise value of accepted add-backs at 6x | $250,000 of add-backs = roughly $1.5 million of enterprise value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | growthink ([UfQ-Ho_j61s @ 00:03:52]) |
-| Add-back structural warning threshold | 15% to 20% of reported EBITDA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Finance Lab ([hIU9zSg4cQg @ 00:00:59]) |
-| Healthy free cash flow conversion for industrials | 60% to 80% (Summit case: 39%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Colley \| The Investment Banking Practitioner ([ha9dRzcYak4 @ 00:03:17]) |
-| Working capital excess delivered at closing | $143,000 excess lifts a $20 million price to $20.14 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Transact Capital ([YAk3dxgnsBU @ 00:11:52]) |
+| Enterprise value of accepted add-backs at 6x | $250,000 of add-backs = roughly $1.5 million of enterprise value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [growthink — UfQ-Ho_j61s @ 00:03:52] |
+| Add-back structural warning threshold | 15% to 20% of reported EBITDA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Finance Lab — hIU9zSg4cQg @ 00:00:59] |
+| Healthy free cash flow conversion for industrials | 60% to 80% (Summit case: 39%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Colley \| [The Investment Banking Practitioner — ha9dRzcYak4 @ 00:03:17] |
+| Working capital excess delivered at closing | $143,000 excess lifts a $20 million price to $20.14 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Transact Capital — YAk3dxgnsBU @ 00:11:52] |
 
 ## Section 1: The Practitioner Consensus
 

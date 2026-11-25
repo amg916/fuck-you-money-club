@@ -63,7 +63,8 @@
         "2. Screen intent, geography, duplicates and applicable transfer restrictions; obtain required permission before transmitting personal information and send only permitted minimal qualification metadata in bid requests.",
         "3. Run the supported sub-second auction with timeouts and capacity checks, identify the selected recipient and obtain any required recipient-specific permission before transfer, then connect the caller without artificially extending duration.",
         "4. Reconcile buyer acceptance and any 90–120-second billing condition against call records, resolve disputes, suppress invalid sources and settle only genuine, contract-qualified calls."
-      ]
+      ],
+      "practitioner_reference": "[TrackDrive — _h1_mcKPGjY @ 00:08:23]"
     },
     {
       "id": "rank_and_rent_pay_per_call_routing",
@@ -93,7 +94,8 @@
           "detection_metric": "Organic-vs-Maps call split and prepaid Stripe wallet balance per partner",
           "fallback": "Anchor traffic in organic city/calculator pages (immune to GBP suspension), co-verify Maps only with real partner physical addresses, and enforce prepaid auto-refill call wallets"
         }
-      ]
+      ],
+      "practitioner_reference": "[ExclusiveLiveCall — u_m2wo44WpQ @ 00:05:20]"
     },
     {
       "id": "social_to_search_ping_post_arbitrage",
@@ -123,7 +125,8 @@
           "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
           "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
         }
-      ]
+      ],
+      "practitioner_reference": "[ExclusiveLiveCall — grygjesM2j8 @ 00:10:04]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -154,7 +157,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[John Ventura — GV0ML_xytX8 @ 00:07:43]"
     },
     {
       "id": "google_maps_gbp_lead_gen_network",
@@ -184,7 +188,8 @@
           "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ryan Moran — yB7cDGVlP0k @ 00:05:59]"
     },
     {
       "id": "paid_to_organic_media_arbitrage",
@@ -214,7 +219,8 @@
           "detection_metric": "Hourly CPC-to-EPC ratio and server-side conversion match rate",
           "fallback": "Enforce automated spend circuit-breakers when spread narrows and rely on first-party newsletter monetization"
         }
-      ]
+      ],
+      "practitioner_reference": "[Matt Wacek — t7-UhvFv7r4 @ 00:03:53]"
     },
     {
       "id": "ad_library_spend_velocity_arbitrage",
@@ -244,7 +250,8 @@
           "detection_metric": "100% original creative asset attestation and zero DMCA/trademark notices",
           "fallback": "Extract only the structural hook, quiz flow, and offer positioning while producing 100% original copy, design, and video assets"
         }
-      ]
+      ],
+      "practitioner_reference": "[TrackDrive — c0SftnU2FZI @ 00:02:26]"
     },
     {
       "id": "competitor_intent_comparison_hijacking",
@@ -274,7 +281,8 @@
           "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
           "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ringba — 0QJvQjrUoX8 @ 00:00:19]"
     },
     {
       "id": "arizona_abs_mass_tort_cocounsel",
@@ -304,7 +312,8 @@
           "detection_metric": "100% primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
           "fallback": "Ensure licensed ABS attorneys perform substantive legal intake/case-work or pair with an MSO (Management Services Organization) structure in restrictive states, enforce strict primary-document verification before filing, and blend fast-settling single-event injury cases with multi-year institutional dockets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Neinstein Personal Injury Lawyers — KfNVbP_VKgQ @ 00:00:00]"
     },
     {
       "id": "litigation_finance_mass_tort_docket_securitization",
@@ -335,7 +344,8 @@
           "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
           "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders"
         }
-      ]
+      ],
+      "practitioner_reference": "[Legal Case Info — 5BIMYhzNMzE @ 00:04:21]"
     },
     {
       "id": "public_adjuster_appraisal_clause_storm_arbitrage",
@@ -366,7 +376,8 @@
           "detection_metric": "License exceptions and appraisal requests rejected for coverage disputes",
           "fallback": "Pause solicitation and refer coverage disputes to qualified counsel while licensed adjusters handle supported valuations"
         }
-      ]
+      ],
+      "practitioner_reference": "[Calldrive — jHMaZ1k0rpY @ 00:02:28]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -396,7 +407,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ryan Moran — NC4s18S7p00 @ 00:04:00]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -427,7 +439,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Matt Wacek — uxYMcIUwpLA @ 00:06:30]"
     },
     {
       "id": "telecom_voice_traffic_pumping_8yy_sms_arbitrage",
@@ -458,7 +471,8 @@
           "detection_metric": "Per-OCN inbound/outbound traffic ratio and zero synthetic/auto-dialed CDR patterns",
           "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require 100% genuine human user initiation with STIR/SHAKEN attestation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ringba — 8ojiGzzsrV0 @ 00:02:20]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -519,7 +533,7 @@
       "subtitle": "Inbound vs. outbound calls, core PPC terminology, pay-per-call vs. pay-per-lead, affiliate vs. local client lead gen, SEO and rank-and-rent call sites, niche selection, startup requirements, and the industry's biggest obstacles",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Ringba, TrackDrive, Matt Wacek, John Ventura, ceohec, John Casto, Leadbase and WordsAtScale converge on one model: a buyer pays a fixed price for a live inbound call that clears pre-agreed rules on duration, geography and hours, and the publisher or broker pockets the spread between what traffic costs and what the call sells for. The street numbers are concrete: TrackDrive's $50 revenue, $35 payout, $15 margin split; ceohec's 40% minimum markup that turns a $150 roofing call into $210; Ringba's $25 call costing $2 to generate; Ventura's $150-$400 personal-injury and $70-$1,000 water-damage payouts. The fight is over the starting lane: Leadbase argues pay-per-lead is two and a half times likelier to succeed for beginners, Wacek weighs easy network approval against fatter direct-client checks, and Casto would rather sell 100 calls than 1,000 leads.",
+      "executive_summary": "Practitioners from Ringba, TrackDrive, Matt Wacek, John Ventura, ceohec, John Casto, Leadbase and WordsAtScale converge on one model: a buyer pays a fixed price for a live inbound call that clears pre-agreed rules on duration, geography and hours, and the publisher or broker pockets the spread between what traffic costs and what the call sells for. The street numbers are concrete: TrackDrive's $50 revenue, $35 payout, $15 margin split; ceohec's 40% minimum markup that turns a $150 roofing call into $210; Ringba's $25 call costing $2 to generate; Ventura's $150-$400 personal-injury and $70-$1,000 water-damage payouts. The fight is over the starting lane: Leadbase argues pay-per-lead is two and a half times likelier to succeed for beginners, Wacek weighs easy network approval against fatter direct-client checks, and Casto would rather sell 100 calls than 1,000 leads. [WordsAtScale — DJFaYJ3O7aU @ 00:03:47]",
       "key_metrics": [
         {
           "label": "Network Margin Per Qualified Call",
@@ -527,7 +541,7 @@
           "value": "$15 per call ($50 revenue minus $35 publisher payout)",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked example of how revenue, payout and margin split on one call; in a direct buyer-seller deal there is no margin to split.",
-          "source": "TrackDrive ([V1FTIO7peWA @ 00:02:27])"
+          "source": "[TrackDrive — V1FTIO7peWA @ 00:02:27]"
         },
         {
           "label": "Broker Minimum Markup",
@@ -535,7 +549,7 @@
           "value": "40% minimum markup ($150 publisher call resold at $210)",
           "confidence": "attributed_practitioner_claim",
           "context": "Roofing call bought on a 120-second buffer and resold to an end buyer; 10-call minimum yields $600 gross for one buyer in one week.",
-          "source": "ceohec ([Rcc1hu6P28g @ 00:04:34])"
+          "source": "[ceohec — Rcc1hu6P28g @ 00:04:34]"
         },
         {
           "label": "Advertiser Predictable Cost Per Customer",
@@ -543,7 +557,7 @@
           "value": "About $40 per customer ($10 per call at a 25% close rate)",
           "confidence": "attributed_practitioner_claim",
           "context": "Illustrates why buyers like the model: a fixed call price lets them know acquisition cost every single time.",
-          "source": "Ringba ([4kaOQgGnpJo @ 00:01:48])"
+          "source": "[Ringba — 4kaOQgGnpJo @ 00:01:48]"
         },
         {
           "label": "Legal Call Versus Web Lead Conversion",
@@ -551,7 +565,7 @@
           "value": "25% to 33% for calls versus 5% to 15% for web leads",
           "confidence": "attributed_practitioner_claim",
           "context": "Consultation-to-signed-retainer conversion for legal calls compared with regular web leads.",
-          "source": "John Ventura ([KAXRt_1Gm_4 @ 00:02:00])"
+          "source": "[John Ventura — KAXRt_1Gm_4 @ 00:02:00]"
         }
       ],
       "sections": [
@@ -1138,7 +1152,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "3029a2522dd533ad"
+      "revision": "718a8fb6b4aad3f3"
     },
     {
       "id": "Q2",
@@ -1152,7 +1166,7 @@
       "subtitle": "Ringba account, campaign and target setup, trackable numbers, seller ring trees and RingbaX buyer campaigns, dynamic ring tree targets, programmatic RTB mechanics, overflow routing, and Retreaver and TrackDrive campaign setup",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Ringba, TrackDrive, ExclusiveLiveCall, ceohec, and Decoding Ads all describe call RTB as ping-post for live phone calls. The platform pings buyers with call data, bids and durations come back in a couple hundred milliseconds, and the call routes to the best expected payout before the phone rings. The consensus prerequisites are unique tracking numbers per publisher, owning your own numbers, eligibility filters on geo, hours, caps, and concurrency, and failover so an unanswered winner never kills a paid call. The street mechanics include Ringba ring trees with a $29.01 minimum-revenue floor over static fallbacks, and RingbaX's 10-second dial and 3,000 ms ping timeouts. They also include ceohec's Retreaver build at about 4 cents a minute, with TTL 45, a 5-second timeout, and an 8-second billing buffer. Practitioners split on static versus RTB buyers, Ringba versus Retreaver, and highest-bid versus earnings-per-call routing.",
+      "executive_summary": "Ringba, TrackDrive, ExclusiveLiveCall, ceohec, and Decoding Ads all describe call RTB as ping-post for live phone calls. The platform pings buyers with call data, bids and durations come back in a couple hundred milliseconds, and the call routes to the best expected payout before the phone rings. The consensus prerequisites are unique tracking numbers per publisher, owning your own numbers, eligibility filters on geo, hours, caps, and concurrency, and failover so an unanswered winner never kills a paid call. The street mechanics include Ringba ring trees with a $29.01 minimum-revenue floor over static fallbacks, and RingbaX's 10-second dial and 3,000 ms ping timeouts. They also include ceohec's Retreaver build at about 4 cents a minute, with TTL 45, a 5-second timeout, and an 8-second billing buffer. Practitioners split on static versus RTB buyers, Ringba versus Retreaver, and highest-bid versus earnings-per-call routing. [TrackDrive — 9uZila67hss @ 00:03:50]",
       "key_metrics": [
         {
           "label": "Ping-to-route decision time",
@@ -1160,7 +1174,7 @@
           "value": "A couple hundred milliseconds, always under one second",
           "confidence": "attributed_practitioner_claim",
           "context": "Ringba says all pings, posts, and routing decisions finish before the phone rings or the caller knows they are being connected",
-          "source": "Ringba ([yat7hRHHsKY @ 00:02:28])"
+          "source": "[Ringba — yat7hRHHsKY @ 00:02:28]"
         },
         {
           "label": "Retreaver usage cost",
@@ -1168,7 +1182,7 @@
           "value": "About 4 cents per minute, pay-as-you-go, no monthly fee",
           "confidence": "attributed_practitioner_claim",
           "context": "ceohec's stated cost of sending calls to buyers through Retreaver, which they describe as free to open",
-          "source": "ceohec ([RWVdTqjVYE8 @ 00:00:36])"
+          "source": "[ceohec — RWVdTqjVYE8 @ 00:00:36]"
         },
         {
           "label": "Billing latency buffer",
@@ -1176,7 +1190,7 @@
           "value": "+8 seconds (a 120-second buffer converts at 128 seconds)",
           "confidence": "attributed_practitioner_claim",
           "context": "Padding ceohec pitches to publishers so connect and ring time does not create billing discrepancies against the buyer",
-          "source": "ceohec ([RWVdTqjVYE8 @ 00:09:59])"
+          "source": "[ceohec — RWVdTqjVYE8 @ 00:09:59]"
         },
         {
           "label": "RingbaX ring tree timeouts",
@@ -1184,7 +1198,7 @@
           "value": "10-second dial timeout and 3,000 ms ping timeout",
           "confidence": "attributed_practitioner_claim",
           "context": "Values in Ringba's seller ring tree recipe for selling calls into the RingbaX exchange",
-          "source": "Ringba ([uDzWrD17wqg @ 00:02:04])"
+          "source": "[Ringba — uDzWrD17wqg @ 00:02:04]"
         }
       ],
       "sections": [
@@ -1781,7 +1795,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "d3c7385fd474c58b"
+      "revision": "ce334dcd55d2c25c"
     },
     {
       "id": "Q3",
@@ -1795,7 +1809,7 @@
       "subtitle": "How IVR works, Ringba IVR, Dial IVR and call flows, profitable call-flow builds, quiz-funnel pre-qualification, visual flow builders (SignalWire, WildJar, RingCentral, Autocia), IVR best practices, Retell AI inbound webhooks, and GoHighLevel inbound routing",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Ringba, Landerlab, SignalWire, WildJar, GetVoIP and independent operators agree on one rule: the IVR is a qualification gate that sorts callers on the attribute that decides payout before any buyer phone rings. Ringba's debt example forwards only callers with more than $10,000 in unsecured credit card debt. Carlos Corona's ACA flow routes uninsured callers into RTB and re-asks anyone who claims coverage, because many callers press the wrong key the first time. Corona does not monetize non-qualified Medicare and Medicaid callers as calls. He converts them into an IVR SMS opt-in, and the opt-in webhook carries the call UUID, the E.164 number, the campaign and the state. Landerlab pushes quiz answers such as carrier into Ringba URL parameters so router filters can use them. Practitioners disagree on two points. The first is whether to route mismatched callers to adjacent buyers, which Corona says breeds complaints. The second is whether to use audible menus or silent background IVR functions.",
+      "executive_summary": "Practitioners from Ringba, Landerlab, SignalWire, WildJar, GetVoIP and independent operators agree on one rule: the IVR is a qualification gate that sorts callers on the attribute that decides payout before any buyer phone rings. Ringba's debt example forwards only callers with more than $10,000 in unsecured credit card debt. Carlos Corona's ACA flow routes uninsured callers into RTB and re-asks anyone who claims coverage, because many callers press the wrong key the first time. Corona does not monetize non-qualified Medicare and Medicaid callers as calls. He converts them into an IVR SMS opt-in, and the opt-in webhook carries the call UUID, the E.164 number, the campaign and the state. Landerlab pushes quiz answers such as carrier into Ringba URL parameters so router filters can use them. Practitioners disagree on two points. The first is whether to route mismatched callers to adjacent buyers, which Corona says breeds complaints. The second is whether to use audible menus or silent background IVR functions. [Ringba — 4dnXkZ7u6zw @ 00:00:51]",
       "key_metrics": [
         {
           "label": "Debt Campaign IVR Qualification Threshold",
@@ -1803,7 +1817,7 @@
           "value": "More than $10,000 in unsecured credit card debt (press 1 = qualified, press 2 = not qualified)",
           "confidence": "attributed_practitioner_claim",
           "context": "Jordan Soto's example of an IVR call flow where only the press-1 caller is forwarded to the buyer and the affiliate earns credit.",
-          "source": "Ringba ([4dnXkZ7u6zw @ 00:00:51])"
+          "source": "[Ringba — 4dnXkZ7u6zw @ 00:00:51]"
         },
         {
           "label": "Inbound Call Webhook Timeout and Retries",
@@ -1811,7 +1825,7 @@
           "value": "10-second timeout, retried up to 3 times, then falls back to the default agent",
           "confidence": "attributed_practitioner_claim",
           "context": "Henryk Brzozowski's test of the Retell AI inbound webhook. When make.com returns nothing, the call uses the agent already set on the number.",
-          "source": "Henryk Brzozowski ([p7WavoW_6to @ 00:04:24])"
+          "source": "[Henryk Brzozowski — p7WavoW_6to @ 00:04:24]"
         },
         {
           "label": "Gather Failure Disconnect Rule",
@@ -1819,7 +1833,7 @@
           "value": "Disconnect after 2 failed attempts (timeout or unknown input)",
           "confidence": "attributed_practitioner_claim",
           "context": "Nicholas at SignalWire increments an attempt variable on each gather failure. The flow loops the caller back once with an audio cue, then hangs up.",
-          "source": "SignalWire ([VByuomL6T0s @ 00:05:14])"
+          "source": "[SignalWire — VByuomL6T0s @ 00:05:14]"
         },
         {
           "label": "Maximum Options Per IVR Menu",
@@ -1827,7 +1841,7 @@
           "value": "Limit each menu to 5 options, most common items listed first",
           "confidence": "attributed_practitioner_claim",
           "context": "Nate at GetVoIP gives this as a best practice so inbound callers can identify their path instantly and select the DTMF option.",
-          "source": "GetVoIP - Simplify your search ([7vsOEhARsdU @ 00:02:23])"
+          "source": "[GetVoIP - Simplify your search — 7vsOEhARsdU @ 00:02:23]"
         }
       ],
       "sections": [
@@ -2430,7 +2444,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "c2cced583609ae33"
+      "revision": "d42dceee4d089b37"
     },
     {
       "id": "Q4",
@@ -2444,7 +2458,7 @@
       "subtitle": "Automated precision routing, tag routing filters, URL parameters as tags, SIP routing, routing methods explained, dynamic number pool tracking, and call tracking tools compared (Invoca, CallRail, CallPOP, CloudTalk)",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Pay-per-call operators teaching on Ringba's channel agree on one premise: whoever owns the call tracking and routing layer owns the margin. Adam of Ringba argues that affiliates running on network numbers lose control of busy-signal recovery, ring-timeout rerouting, duplicate remonetization and geo-accurate routing, and that duplicate routing alone typically pays for the platform, with duplicates running 5% to 25% of call flow. Jordan Soto and Mattias Mesters translate that into configuration: priority tiers, weight fractions, concurrency and dollar caps, hours of operation with lunch breaks, tag routing filters fed by URL parameters, and SIP delivery. Attribution vendors CallPOP, Invoca and Travis Wilkie's CallRail walkthrough split between static source numbers and dynamic number pools, while tool reviewers split on pricing: CallRail looks cheap until add-ons triple the bill, Invoca is quote-only enterprise, Ringba targets pay-per-call.",
+      "executive_summary": "Pay-per-call operators teaching on Ringba's channel agree on one premise: whoever owns the call tracking and routing layer owns the margin. Adam of Ringba argues that affiliates running on network numbers lose control of busy-signal recovery, ring-timeout rerouting, duplicate remonetization and geo-accurate routing, and that duplicate routing alone typically pays for the platform, with duplicates running 5% to 25% of call flow. Jordan Soto and Mattias Mesters translate that into configuration: priority tiers, weight fractions, concurrency and dollar caps, hours of operation with lunch breaks, tag routing filters fed by URL parameters, and SIP delivery. Attribution vendors CallPOP, Invoca and Travis Wilkie's CallRail walkthrough split between static source numbers and dynamic number pools, while tool reviewers split on pricing: CallRail looks cheap until add-ons triple the bill, Invoca is quote-only enterprise, Ringba targets pay-per-call. [Ringba — ytuZI-5RwoI @ 00:01:00]",
       "key_metrics": [
         {
           "label": "Duplicate Call Share of Call Flow",
@@ -2452,7 +2466,7 @@
           "value": "At least 5% on the low end, up to 25% on the high end",
           "confidence": "attributed_practitioner_claim",
           "context": "Adam reports this range from Ringba platform statistics across hundreds of verticals, calling monetized duplicates pure profit that networks pay only once for",
-          "source": "Ringba ([ojcbZuG798w @ 00:14:05])"
+          "source": "[Ringba — ojcbZuG798w @ 00:14:05]"
         },
         {
           "label": "Area Code Mismatch Rate",
@@ -2460,7 +2474,7 @@
           "value": "Approximately 35% of people",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of people whose area code differs from where they physically live, which Adam says makes area-code geo routing burn licensed insurance and mortgage call flow",
-          "source": "Ringba ([ojcbZuG798w @ 00:22:10])"
+          "source": "[Ringba — ojcbZuG798w @ 00:22:10]"
         },
         {
           "label": "Zip-Level Mortgage Call Payout Lift",
@@ -2468,7 +2482,7 @@
           "value": "From $10 per call to up to $250 per call",
           "confidence": "attributed_practitioner_claim",
           "context": "A Ringba mortgage client combined demographic and geographic routing on high home-value California zip codes, selling premium calls to smarter buyers and dumping the rest on networks",
-          "source": "Ringba ([ojcbZuG798w @ 00:41:53])"
+          "source": "[Ringba — ojcbZuG798w @ 00:41:53]"
         },
         {
           "label": "New Buyer Financial Exposure Cap",
@@ -2476,7 +2490,7 @@
           "value": "$2,000 for the first 2 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Jordan Soto's example of capping a new buyer by dollar amount so they pay before more calls are sent",
-          "source": "Ringba ([yFkULiyenzk @ 00:01:44])"
+          "source": "[Ringba — yFkULiyenzk @ 00:01:44]"
         }
       ],
       "sections": [
@@ -3097,7 +3111,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "b9e21a60db6fd627"
+      "revision": "84c6f1b32df93f9e"
     },
     {
       "id": "Q5",
@@ -3111,7 +3125,7 @@
       "subtitle": "Ping-post definitions, partial-data pings and buyer bids, ping-post for calls, boberdoo demos and webinars, ping-post lead type specs, buyer API setup via Lead Prosper, and selling calls through boberdoo",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "boberdoo's Scott Hoffman, Brett and the Lead Prosper team describe ping post as an exclusionary auction: a non-contact ping is fired simultaneously to every buyer with an active account, funds and a matching filter set, the best bid minus your margin goes back to the seller, and the PII post only lands after the buyer returns success. Street numbers recur: $10 bid minus $2 margin returns $8; variable margin tiers of 10-50%; 15s/30s or 20s/60s ping/post timeouts; a 15% refund cap over 30 days; call minutes at 10 cents down to 6 cents. Operators split on 'yes' versus 'yes but sold non-exclusively' fallback and on exclusive versus shared scenarios, and the call desk warns that a $50 duration-gated buyer can lose on earnings per call to a $30 no-duration buyer.",
+      "executive_summary": "boberdoo's Scott Hoffman, Brett and the Lead Prosper team describe ping post as an exclusionary auction: a non-contact ping is fired simultaneously to every buyer with an active account, funds and a matching filter set, the best bid minus your margin goes back to the seller, and the PII post only lands after the buyer returns success. Street numbers recur: $10 bid minus $2 margin returns $8; variable margin tiers of 10-50%; 15s/30s or 20s/60s ping/post timeouts; a 15% refund cap over 30 days; call minutes at 10 cents down to 6 cents. Operators split on 'yes' versus 'yes but sold non-exclusively' fallback and on exclusive versus shared scenarios, and the call desk warns that a $50 duration-gated buyer can lose on earnings per call to a $30 no-duration buyer. [boberdoo.com — W03nRhCi63A @ 00:31:46]",
       "key_metrics": [
         {
           "label": "Static Ping Post Margin Math",
@@ -3119,7 +3133,7 @@
           "value": "$10 bid - $2 margin = $8 offer returned to the seller",
           "confidence": "attributed_practitioner_claim",
           "context": "Fixed-dollar margin carved off a static buyer bid before the price offer is passed back to the lead seller; a $3 margin drops the bid to $7.",
-          "source": "boberdoo.com ([yCAVYNpSdZI @ 00:28:04])"
+          "source": "[boberdoo.com — yCAVYNpSdZI @ 00:28:04]"
         },
         {
           "label": "Typical Ping/Post Timeout Windows",
@@ -3127,7 +3141,7 @@
           "value": "15 seconds on the ping, 30 seconds on the post",
           "confidence": "attributed_practitioner_claim",
           "context": "Typical windows quoted for ping post sources; lagging buyers are excluded so the seller always gets a bid back.",
-          "source": "boberdoo.com ([yCAVYNpSdZI @ 00:15:39])"
+          "source": "[boberdoo.com — yCAVYNpSdZI @ 00:15:39]"
         },
         {
           "label": "Buyer Refund Cap",
@@ -3135,7 +3149,7 @@
           "value": "15% of leads over a 30-day window",
           "confidence": "attributed_practitioner_claim",
           "context": "Refund limit set on buyer accounts to stop a buyer from refunding 90 of 100 leads.",
-          "source": "boberdoo.com ([yCAVYNpSdZI @ 00:22:50])"
+          "source": "[boberdoo.com — yCAVYNpSdZI @ 00:22:50]"
         },
         {
           "label": "Call Routing Minute Pricing",
@@ -3143,7 +3157,7 @@
           "value": "10 cents down to 6 cents per minute, both legs; first block 30,000 minutes, blocks never expire",
           "confidence": "attributed_practitioner_claim",
           "context": "Per-minute pricing for routed calls covering both legs of the call, sold in non-expiring minute blocks.",
-          "source": "boberdoo.com ([I3MdV-IDLRk @ 00:49:12])"
+          "source": "[boberdoo.com — I3MdV-IDLRk @ 00:49:12]"
         }
       ],
       "sections": [
@@ -3746,7 +3760,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "ec5762205228d755"
+      "revision": "6f580d073f350f7c"
     },
     {
       "id": "Q6",
@@ -3760,7 +3774,7 @@
       "subtitle": "FCC one-to-one consent rules and the third-party affiliate loophole, consent capture in forms, consent tracking checklists, TCPA-compliant texting, DNC and opt-in lead rules, TPMO disclaimers, compliant lead capture with AI scoring, and compliance essentials",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Pay-per-call and ping-post operators agree the 'our partners' blanket is dead. Consent must name one business per unchecked box, match the ad's context, list every regulated technology, and live in a timestamped record that both buyer and seller can produce. The buyer carries the burden of proof. Street mechanics range from Calldrive's token-plus-IP-plus-video capture, 50,000-transaction AI scoring and $20 to $1,000 RTB call bids, to LeadCaptureIO's dynamic buyer insertion, Gravity Forms-to-Airtable consent logs, $150-a-month DNC scrubbing, and SMS kept under 320 characters. Eric Troutman estimates only two of 10 circulating one-to-one forms pass. The disagreements are sharp. Quoted fines run from $100 to $2,000 per violation. Eli Rivera treats B2B as exposed while Mike Fitzpatrick says it is not covered. Agent CRM reports the rule thrown out entirely, while Troutman treats January 27 as live.",
+      "executive_summary": "Pay-per-call and ping-post operators agree the 'our partners' blanket is dead. Consent must name one business per unchecked box, match the ad's context, list every regulated technology, and live in a timestamped record that both buyer and seller can produce. The buyer carries the burden of proof. Street mechanics range from Calldrive's token-plus-IP-plus-video capture, 50,000-transaction AI scoring and $20 to $1,000 RTB call bids, to LeadCaptureIO's dynamic buyer insertion, Gravity Forms-to-Airtable consent logs, $150-a-month DNC scrubbing, and SMS kept under 320 characters. Eric Troutman estimates only two of 10 circulating one-to-one forms pass. The disagreements are sharp. Quoted fines run from $100 to $2,000 per violation. Eli Rivera treats B2B as exposed while Mike Fitzpatrick says it is not covered. Agent CRM reports the rule thrown out entirely, while Troutman treats January 27 as live. [Eli Rivera | The AI Growth Operator — OwaZv3PLkqg @ 00:07:15]",
       "key_metrics": [
         {
           "label": "Per-Violation Fine Exposure",
@@ -3768,7 +3782,7 @@
           "value": "$500 to $2,000 per text or call violation",
           "confidence": "attributed_practitioner_claim",
           "context": "Amy Chan's fine range for contacting leads without one-to-one consent ahead of the January 27 deadline, counted per text or call.",
-          "source": "Seasalt AI ([KBFaRW7QmVQ @ 00:14:15])"
+          "source": "[Seasalt AI — KBFaRW7QmVQ @ 00:14:15]"
         },
         {
           "label": "Circulating One-to-One Forms That Pass",
@@ -3776,7 +3790,7 @@
           "value": "Probably only 2 of 10",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Troutman's read on one-to-one forms in circulation. Lead sellers create the risk, but buyers bear it, with indemnity flowing back.",
-          "source": "Seasalt AI ([KBFaRW7QmVQ @ 00:33:10])"
+          "source": "[Seasalt AI — KBFaRW7QmVQ @ 00:33:10]"
         },
         {
           "label": "RTB Pay-Per-Call Bid Range",
@@ -3784,7 +3798,7 @@
           "value": "$20 to $1,000 per call",
           "confidence": "attributed_practitioner_claim",
           "context": "Calldrive buyers bid with no fixed cost per call. Calls route to the highest earnings per call, and lower bids mean fewer calls.",
-          "source": "Calldrive ([jHMaZ1k0rpY @ 00:06:16])"
+          "source": "[Calldrive — jHMaZ1k0rpY @ 00:06:16]"
         },
         {
           "label": "Industry Readiness Poll",
@@ -3792,7 +3806,7 @@
           "value": "20% ready, 50% testing, 22% have an idea, 7% not started",
           "confidence": "attributed_practitioner_claim",
           "context": "ActiveProspect and boberdoo webinar poll of lead-gen operators, taken 111 days before January 27 enforcement.",
-          "source": "ActiveProspect, Inc. ([uXTg2yB_ZTM @ 00:08:03])"
+          "source": "[ActiveProspect, Inc. — uXTg2yB_ZTM @ 00:08:03]"
         }
       ],
       "sections": [
@@ -4413,7 +4427,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "abcb818cc8520b80"
+      "revision": "613bf999dfe2a796"
     },
     {
       "id": "Q7",
@@ -4427,7 +4441,7 @@
       "subtitle": "Google call-only campaigns and their 2026 phase-out, call assets, clicks-without-calls fixes, Google Ads best practices, local call-only industry selection, flight-booking campaigns, Facebook and quiz ads, health insurance on Facebook, low-budget Meta scaling, and paid/organic/owned traffic",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Pay-per-call operators running Google and Meta agree the scoreboard is the billable call, not the click or the lead. Search intent drives the cleanest calls: long-tail local keywords, exact and phrase match, aggressive negatives, and plain Search campaigns over Performance Max and Smart. With new call-only ads blocked from February 2026, Google builds now pair responsive search ads with call assets, minus-100-percent desktop and tablet bids, and tap-to-call mobile pages, counting calls over 15 seconds as conversions. On Meta, operators use call-now buttons, Reach campaigns, or lead-to-call flows at $8 to $15 per call and $20 to $25 per billable call. Answer speed decides revenue: 31 percent conversion inside 30 seconds versus 4 percent after five minutes. Brokers live on $3 to $10 spreads. The split is channel choice: Google for intent versus Meta for cheaper, riskier volume.",
+      "executive_summary": "Pay-per-call operators running Google and Meta agree the scoreboard is the billable call, not the click or the lead. Search intent drives the cleanest calls: long-tail local keywords, exact and phrase match, aggressive negatives, and plain Search campaigns over Performance Max and Smart. With new call-only ads blocked from February 2026, Google builds now pair responsive search ads with call assets, minus-100-percent desktop and tablet bids, and tap-to-call mobile pages, counting calls over 15 seconds as conversions. On Meta, operators use call-now buttons, Reach campaigns, or lead-to-call flows at $8 to $15 per call and $20 to $25 per billable call. Answer speed decides revenue: 31 percent conversion inside 30 seconds versus 4 percent after five minutes. Brokers live on $3 to $10 spreads. The split is channel choice: Google for intent versus Meta for cheaper, riskier volume. [Downey Marketing — _VG0M_8UuLs @ 00:01:49]",
       "key_metrics": [
         {
           "label": "Cost Per Call By Channel",
@@ -4435,7 +4449,7 @@
           "value": "Google $50-150; Facebook/Instagram $15-40; YouTube/TikTok/Outbrain $25-60",
           "confidence": "attributed_practitioner_claim",
           "context": "Ventura's per-call cost ranges by traffic source, with Facebook and Instagram creative refreshed every 2-3 weeks to hold the lower range.",
-          "source": "John Ventura ([GV0ML_xytX8 @ 00:04:04])"
+          "source": "[John Ventura — GV0ML_xytX8 @ 00:04:04]"
         },
         {
           "label": "Answer Speed Conversion Rate",
@@ -4443,7 +4457,7 @@
           "value": "31% when answered within 30 seconds; 4% after 5 minutes",
           "confidence": "attributed_practitioner_claim",
           "context": "Research Ventura cites on inbound call pickup, alongside the claim that 80% of callers will not leave a voicemail.",
-          "source": "John Ventura ([GV0ML_xytX8 @ 00:07:43])"
+          "source": "[John Ventura — GV0ML_xytX8 @ 00:07:43]"
         },
         {
           "label": "Facebook Health Insurance Cost Per Billable Call",
@@ -4451,7 +4465,7 @@
           "value": "$8-15 per call; $20-25 per billable call; 40-70% billable rate",
           "confidence": "attributed_practitioner_claim",
           "context": "Marketcall's benchmark for health insurance pay-per-call on Facebook, with CPM about $10, CTR 1-1.5% and ROI of 20-50%.",
-          "source": "Marketcall ([9msaK2zlGMI @ 00:29:13])"
+          "source": "[Marketcall — 9msaK2zlGMI @ 00:29:13]"
         },
         {
           "label": "Brokering Margin At Scale",
@@ -4459,7 +4473,7 @@
           "value": "$10 margin x 2,000 calls/day = $20,000/day",
           "confidence": "attributed_practitioner_claim",
           "context": "Ancelet's brokering math: 50 calls a day at $10 margin is $500 profit, scaling to $20,000 at 2,000 calls, starting from a $3-5 margin.",
-          "source": "Nate Ancelet ([q4tpqSo7KCE @ 00:10:09])"
+          "source": "[Nate Ancelet — q4tpqSo7KCE @ 00:10:09]"
         }
       ],
       "sections": [
@@ -5080,7 +5094,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "0373674072f89be9"
+      "revision": "8d888b9fce3ebbf1"
     },
     {
       "id": "Q8",
@@ -5094,7 +5108,7 @@
       "subtitle": "Water damage restoration sites and call-only case studies, roofing and plumbing lead generation, $150 lead economics, pest control paid search and the Marketcall pest playbook, Craigslist calls, local lead-gen results, and landing your own local clients",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Home-services call operators converge on emergency-intent search as the engine: pest control, plumbing, water damage and roofing calls are bought on duration buffers and sold or brokered for spreads. Marketcall quotes $20-$65 per pest call by zip, a $42 average payout against $20-$28 ad cost, and a 20-30% margin; Dollar_Earn_with_us runs call-only Google campaigns on a $10 budget with a 120-second conversion; Matt Wacek posts $5 Craigslist plumbing ads for a $16-per-90-second payout. Restoration operators price exclusive live calls from about $125 (Google Guaranteed) to $350-$1,000, and Shane O'Dazier reports $2.5K in pay-per-call returning $66K. Disagreements are sharp: Meta call-only ads versus landing pages, pay-per-call first versus attacking all fronts, and leased or flipped SEO assets versus one-and-done ad-generated calls with no back end.",
+      "executive_summary": "Home-services call operators converge on emergency-intent search as the engine: pest control, plumbing, water damage and roofing calls are bought on duration buffers and sold or brokered for spreads. Marketcall quotes $20-$65 per pest call by zip, a $42 average payout against $20-$28 ad cost, and a 20-30% margin; Dollar_Earn_with_us runs call-only Google campaigns on a $10 budget with a 120-second conversion; Matt Wacek posts $5 Craigslist plumbing ads for a $16-per-90-second payout. Restoration operators price exclusive live calls from about $125 (Google Guaranteed) to $350-$1,000, and Shane O'Dazier reports $2.5K in pay-per-call returning $66K. Disagreements are sharp: Meta call-only ads versus landing pages, pay-per-call first versus attacking all fronts, and leased or flipped SEO assets versus one-and-done ad-generated calls with no back end. [99 Calls — 3QfUnDzO3pw @ 00:00:38]",
       "key_metrics": [
         {
           "label": "Pest Control Payout vs Ad Cost Per Call",
@@ -5102,7 +5116,7 @@
           "value": "$42 average payout vs $20-$28 average ad cost (about $10-$20 profit per call)",
           "confidence": "attributed_practitioner_claim",
           "context": "Marketcall's last-30-day snapshot of its pest control pay-per-call offer, payout set by zip",
-          "source": "Marketcall ([g3sxn6A6bDc @ 00:06:41])"
+          "source": "[Marketcall — g3sxn6A6bDc @ 00:06:41]"
         },
         {
           "label": "Pest Control Payout Range and Buffer",
@@ -5110,7 +5124,7 @@
           "value": "$20-$65 per call on a 90-125 second buffer",
           "confidence": "attributed_practitioner_claim",
           "context": "Offer ID 11558 routes each call to the highest-paying buyer, with payout set by zip",
-          "source": "Marketcall ([g3sxn6A6bDc @ 00:03:56])"
+          "source": "[Marketcall — g3sxn6A6bDc @ 00:03:56]"
         },
         {
           "label": "Restoration Pay-Per-Call Spend vs Return",
@@ -5118,7 +5132,7 @@
           "value": "About $2.5K spent returned $66K (pay-per-click: $15K spent returned $76K)",
           "confidence": "attributed_practitioner_claim",
           "context": "Water damage company results for one quarter; disputes on unqualified calls kept pay-per-call cost low",
-          "source": "Shane O'Dazier | RestorationProfits ([nAr6UU57eZY @ 00:13:21])"
+          "source": "Shane O'Dazier | [RestorationProfits — nAr6UU57eZY @ 00:13:21]"
         },
         {
           "label": "Craigslist Plumbing Post Economics",
@@ -5126,7 +5140,7 @@
           "value": "$5 per post; one qualified lead equals a 4x return",
           "confidence": "attributed_practitioner_claim",
           "context": "Craigslist-only plumbing offer paying $16 on any call over 90 seconds, posted in Hennepin County small business ads",
-          "source": "Matt Wacek ([S1xXLvaXSvU @ 00:05:02])"
+          "source": "[Matt Wacek — S1xXLvaXSvU @ 00:05:02]"
         }
       ],
       "sections": [
@@ -5747,7 +5761,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "300492e4bfc3dd8d"
+      "revision": "5dd46293f60960ef"
     },
     {
       "id": "Q9",
@@ -5761,7 +5775,7 @@
       "subtitle": "Insurance vertical pros and cons, inbound standards and expectations, inbound scripts and getting back on script, live transfer sales and role plays, opener-to-closer transfers, buffer times, buying qualified calls, call center software and recording, and TCPA for agents",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Buyer-side insurance operators agree that inbound calls and live transfers are a paid conversation, and the whole game is protecting revenue per call. Integrity Connect and Ringba run final expense inbounds on billable buffers, PRiMeCalls sets buffers from 20 to 180 seconds, and agents who drop below roughly a $5 to $9 RPC get paused or removed. Carlos Corona pushes at least 10 buyers and AI catch-all agents, while John Ventura sells a single platform with dead-air refunds. The scripts converge: open with a question, never quote price inside 90 seconds, and qualify area, health, bank account and age early. Willie Goldberg's test turned 49 transfers at $25 into 5 sales. Adeline runs an $18 RPC while taking about 40% of calls. Disagreements center on refunds, buyer concentration, and follow-up.",
+      "executive_summary": "Buyer-side insurance operators agree that inbound calls and live transfers are a paid conversation, and the whole game is protecting revenue per call. Integrity Connect and Ringba run final expense inbounds on billable buffers, PRiMeCalls sets buffers from 20 to 180 seconds, and agents who drop below roughly a $5 to $9 RPC get paused or removed. Carlos Corona pushes at least 10 buyers and AI catch-all agents, while John Ventura sells a single platform with dead-air refunds. The scripts converge: open with a question, never quote price inside 90 seconds, and qualify area, health, bank account and age early. Willie Goldberg's test turned 49 transfers at $25 into 5 sales. Adeline runs an $18 RPC while taking about 40% of calls. Disagreements center on refunds, buyer concentration, and follow-up. [PRiMeCalls — B5upgjqvbi4 @ 00:02:34]",
       "key_metrics": [
         {
           "label": "Live Transfer Close Rate and Cost Per Sale",
@@ -5769,7 +5783,7 @@
           "value": "5 sales from 49 transfers (about 1 in 10) at $25 per transfer, roughly $250-300 per sale",
           "confidence": "attributed_practitioner_claim",
           "context": "Two-week live transfer test run by Willie Goldberg's team, with Willie personally closing 3 of the 5 sales",
-          "source": "Willie Goldberg ([A4zDgHX2VWI @ 00:01:15])"
+          "source": "[Willie Goldberg — A4zDgHX2VWI @ 00:01:15]"
         },
         {
           "label": "Inbound Agent RPC and Removal Floor",
@@ -5777,7 +5791,7 @@
           "value": "About $18 RPC while taking about 40% of calls; below about $9 RPC gets the agent removed",
           "confidence": "attributed_practitioner_claim",
           "context": "Adeline's revenue per call on the Integrity Connect x Ringba final expense inbound program",
-          "source": "FFL Success Zone | Integrity Connect Inbounds ([-YRrdoKG1xs @ 00:07:47])"
+          "source": "FFL Success Zone | [Integrity Connect Inbounds — -YRrdoKG1xs @ 00:07:47]"
         },
         {
           "label": "Final Expense Billable Buffer Lengths",
@@ -5785,7 +5799,7 @@
           "value": "20 seconds on FE raw inbound, 180 seconds on FE inbound transfer, 90 seconds on FE Spanish and FEX, 60 seconds on CTV",
           "confidence": "attributed_practitioner_claim",
           "context": "Time on a call before it becomes billable, set per campaign in PRiMe Calls agent training",
-          "source": "PRiMeCalls ([B5upgjqvbi4 @ 00:00:36])"
+          "source": "[PRiMeCalls — B5upgjqvbi4 @ 00:00:36]"
         },
         {
           "label": "Agency Return on Inbound Spend",
@@ -5793,7 +5807,7 @@
           "value": "4-5x return: $500 spent yields $2,000-2,500 issued",
           "confidence": "attributed_practitioner_claim",
           "context": "Return reported for agencies buying billable inbound calls through the Integrity Connect x Ringba program",
-          "source": "FFL Success Zone | Integrity Connect Inbounds ([N3imbfBa8rI @ 00:45:09])"
+          "source": "FFL Success Zone | [Integrity Connect Inbounds — N3imbfBa8rI @ 00:45:09]"
         }
       ],
       "sections": [
@@ -6414,7 +6428,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "fdf192fe4089c1a9"
+      "revision": "99fb28247be7acac"
     },
     {
       "id": "Q10",
@@ -6428,7 +6442,7 @@
       "subtitle": "Mass tort vs. class action, mass tort filing and litigation process, mass tort and MVA lead generation, FCC rule delays and the vacated one-to-one rule, consent revocation NPRMs, dialer rules, and TCPA lawsuit risk",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Plaintiff firms agree a mass tort is thousands of individual suits against one defendant, consolidated in an MDL under one federal judge, tested through bellwether trials and closed by global settlements, with payouts tied to each plaintiff's own damages rather than a class pool. The Lovely Law Firm warns the payday sits three to seven years out and intake criteria can shrink. On the lead side, Cash Network's Rasheed Ali buys and converts mass tort and MVA traffic, pricing MVA leads at three to four figures, while Eric Troutman sets the exposure: $500 per invalid call, $166,000 regulator penalties, a $17 billion certified class over one bad lead, and full buyer liability for upstream warm transfers. The split is regulatory direction: Troutman forecast an FCC push to ban consent transfer, while Revenx reports one-to-one consent vacated in 2025.",
+      "executive_summary": "Plaintiff firms agree a mass tort is thousands of individual suits against one defendant, consolidated in an MDL under one federal judge, tested through bellwether trials and closed by global settlements, with payouts tied to each plaintiff's own damages rather than a class pool. The Lovely Law Firm warns the payday sits three to seven years out and intake criteria can shrink. On the lead side, Cash Network's Rasheed Ali buys and converts mass tort and MVA traffic, pricing MVA leads at three to four figures, while Eric Troutman sets the exposure: $500 per invalid call, $166,000 regulator penalties, a $17 billion certified class over one bad lead, and full buyer liability for upstream warm transfers. The split is regulatory direction: Troutman forecast an FCC push to ban consent transfer, while Revenx reports one-to-one consent vacated in 2025. [Legal Case Info — 5BIMYhzNMzE @ 00:04:21]",
       "key_metrics": [
         {
           "label": "Statutory Floor Per Invalid Call",
@@ -6436,7 +6450,7 @@
           "value": "$500 minimum per violation; regulator penalties up to $166,000 per call",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Troutman on every outbound call made in reliance on an invalid purchased lead, even when the vendor contract promised TCPA-valid data.",
-          "source": "Channel Automation ([NlU2OB8OEBI @ 00:16:53])"
+          "source": "[Channel Automation — NlU2OB8OEBI @ 00:16:53]"
         },
         {
           "label": "Certified Class Exposure From One Bad Lead",
@@ -6444,7 +6458,7 @@
           "value": "$17 billion",
           "confidence": "attributed_practitioner_claim",
           "context": "Troutman reports a Federal Savings Bank facing $17 billion in a certified class action arising from a lead generation situation where it bought a bad lead.",
-          "source": "Troutman Amin, LLP ([AyhsduniOPA @ 00:05:46])"
+          "source": "[Troutman Amin, LLP — AyhsduniOPA @ 00:05:46]"
         },
         {
           "label": "MVA Lead Value",
@@ -6452,7 +6466,7 @@
           "value": "Three and sometimes four figures per lead",
           "confidence": "attributed_practitioner_claim",
           "context": "Rasheed Ali of Cash Network contrasts National Injury Assist motor vehicle accident leads with five-dollar leads, pitched against 18,720 average daily accidents.",
-          "source": "Peak ROI ([MR5_DoylzPY @ 00:04:04])"
+          "source": "[Peak ROI — MR5_DoylzPY @ 00:04:04]"
         },
         {
           "label": "Mass Tort Time To Payout",
@@ -6460,7 +6474,7 @@
           "value": "Three to seven years",
           "confidence": "attributed_practitioner_claim",
           "context": "The Lovely Law Firm on centralized federal mass torts versus single-event cases, noting some claimants never get paid as intake criteria shrink.",
-          "source": "The Lovely Law Firm ([Uh9pQb_1l_I @ 00:00:32])"
+          "source": "[The Lovely Law Firm — Uh9pQb_1l_I @ 00:00:32]"
         }
       ],
       "sections": [
@@ -7087,7 +7101,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "146f97d508e440eb"
+      "revision": "b24810c5c5dc4392"
     },
     {
       "id": "Q11",
@@ -7101,7 +7115,7 @@
       "subtitle": "How networks function, creating a buyer network, negotiating for scale, finding offers on OfferVault and affiliate networks, finding buyers and publishers, working with publishers, lead exchange buying, white-label pay-per-call, no-prepayment terms, and media brokering",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one arc: start as an affiliate sending calls into networks, load-balance across several, then go direct to buyers as fast as possible because a network-to-direct jump is worth 100 to 300 points. Ringba's masterclass pegs network margins at 35-100% on average, has seen 100-400%, and pushes operators to own tracking, lock payout bumps in writing, and never bluff a takeaway. ExclusiveLiveCall frames the business as a flywheel where buyer coverage attracts publishers, held together by vetted sources, separate sub IDs, conservative caps, and on-time publisher pay. Street numbers include a $200 prepayment to open local buyers, five free calls to build a track record, 8-12 network applications for 4-6 acceptances, and a $1 card check unlocking $250 credit. The disagreements are prepayment versus credit, and whether opening a network is worth the grind.",
+      "executive_summary": "Practitioners converge on one arc: start as an affiliate sending calls into networks, load-balance across several, then go direct to buyers as fast as possible because a network-to-direct jump is worth 100 to 300 points. Ringba's masterclass pegs network margins at 35-100% on average, has seen 100-400%, and pushes operators to own tracking, lock payout bumps in writing, and never bluff a takeaway. ExclusiveLiveCall frames the business as a flywheel where buyer coverage attracts publishers, held together by vetted sources, separate sub IDs, conservative caps, and on-time publisher pay. Street numbers include a $200 prepayment to open local buyers, five free calls to build a track record, 8-12 network applications for 4-6 acceptances, and a $1 card check unlocking $250 credit. The disagreements are prepayment versus credit, and whether opening a network is worth the grind. [Ringba — AMwEMCOuhA0 @ 00:56:56]",
       "key_metrics": [
         {
           "label": "Average Network Margin",
@@ -7109,7 +7123,7 @@
           "value": "35-100% on average; 100-400% observed",
           "confidence": "attributed_practitioner_claim",
           "context": "Margin that networks take between the affiliate payout and the buyer price, listed as the core con of running through networks",
-          "source": "Ringba ([20s5iGyl_MY @ 00:24:29])"
+          "source": "[Ringba — 20s5iGyl_MY @ 00:24:29]"
         },
         {
           "label": "Direct Buyer Uplift",
@@ -7117,7 +7131,7 @@
           "value": "100 to 300 points; a $10 network call becomes $30-$80 direct",
           "confidence": "attributed_practitioner_claim",
           "context": "Price difference between running a campaign through a network and selling direct to a local advertiser",
-          "source": "Ringba ([RhODbxB4ylU @ 00:01:36])"
+          "source": "[Ringba — RhODbxB4ylU @ 00:01:36]"
         },
         {
           "label": "Network Application Hit Rate",
@@ -7125,7 +7139,7 @@
           "value": "Apply to 8-12 networks, expect 4-6 acceptances",
           "confidence": "attributed_practitioner_claim",
           "context": "Expected acceptance ratio for newer affiliates applying to pay-per-call networks",
-          "source": "Ryan Moran ([NC4s18S7p00 @ 00:04:32])"
+          "source": "[Ryan Moran — NC4s18S7p00 @ 00:04:32]"
         },
         {
           "label": "Capacity Test Payout Gap",
@@ -7133,7 +7147,7 @@
           "value": "50 calls each: Network A paid 8, Network B paid 19",
           "confidence": "attributed_practitioner_claim",
           "context": "Routing example comparing a network claiming 'unlimited' capacity with one stating a 100/day cap",
-          "source": "Ringba ([20s5iGyl_MY @ 00:52:19])"
+          "source": "[Ringba — 20s5iGyl_MY @ 00:52:19]"
         }
       ],
       "sections": [
@@ -7738,7 +7752,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "90f0425709e85baa"
+      "revision": "f0fcec0d4c657847"
     },
     {
       "id": "Q12",
@@ -7752,7 +7766,7 @@
       "subtitle": "Economics of a call, billing, payouts and margins, net terms with publishers, reading campaign rules, billable call criteria, quality assurance, fraud control, call center lead verification, optimization reporting, and debt settlement and million-dollar case studies",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from TrackDrive, Ringba, ExclusiveLiveCall, Marketcall, John Ventura, Yoder, ceohec and DigitalTriggers agree on one rule: the payout rate alone never proves a deal is profitable. Margin lives in the spread between buyer price and publisher payout. Rejected calls, duplicates, callback fraud, telecom costs and buyer credit risk then eat into it. Street numbers cluster around $35 publisher payouts against $50+ buyer prices and 90-second billable thresholds. Marketcall's debt-settlement funnel converts 25-35% of calls to billable. Operators demand upfront buyer deposits, align net terms so wires clear before publishers are paid, and run QA as a profit center. They disagree on duration-based versus conversation-based billing and on network versus direct-to-business selling. They also split on whether to chase cheap calls or pricier calls that close one in three or four.",
+      "executive_summary": "Practitioners from TrackDrive, Ringba, ExclusiveLiveCall, Marketcall, John Ventura, Yoder, ceohec and DigitalTriggers agree on one rule: the payout rate alone never proves a deal is profitable. Margin lives in the spread between buyer price and publisher payout. Rejected calls, duplicates, callback fraud, telecom costs and buyer credit risk then eat into it. Street numbers cluster around $35 publisher payouts against $50+ buyer prices and 90-second billable thresholds. Marketcall's debt-settlement funnel converts 25-35% of calls to billable. Operators demand upfront buyer deposits, align net terms so wires clear before publishers are paid, and run QA as a profit center. They disagree on duration-based versus conversation-based billing and on network versus direct-to-business selling. They also split on whether to chase cheap calls or pricier calls that close one in three or four. [TrackDrive — yYZ5s6jFzQs @ 00:02:27]",
       "key_metrics": [
         {
           "label": "Affiliate-to-Buyer Spread Per Call",
@@ -7760,7 +7774,7 @@
           "value": "$35 affiliate payout vs $50+ buyer price = $15 spread; 500 calls/day = $7,500/day",
           "confidence": "attributed_practitioner_claim",
           "context": "John Ventura's core middleman math, scaled to '$225,000 every single month' at 500 calls per day",
-          "source": "John Ventura ([KeC4mKXnzs4 @ 00:03:05])"
+          "source": "[John Ventura — KeC4mKXnzs4 @ 00:03:05]"
         },
         {
           "label": "Margin Collapse When Paying On All Calls",
@@ -7768,7 +7782,7 @@
           "value": "30% margin ($1,200) falls to 12.5% ($500)",
           "confidence": "attributed_practitioner_claim",
           "context": "TrackDrive's illustrative 100-call example where the publisher is paid on all 100 calls instead of the 80 that qualify",
-          "source": "TrackDrive ([yYZ5s6jFzQs @ 00:02:04])"
+          "source": "[TrackDrive — yYZ5s6jFzQs @ 00:02:04]"
         },
         {
           "label": "Call-to-Billable Conversion Rate",
@@ -7776,7 +7790,7 @@
           "value": "25-35% of calls go billable (>90s); 8-13% of billable calls enroll",
           "confidence": "attributed_practitioner_claim",
           "context": "Marketcall's debt settlement Facebook funnel benchmarks from an 8-month case run",
-          "source": "Marketcall ([Dq9KUpYUWsE @ 00:09:49])"
+          "source": "[Marketcall — Dq9KUpYUWsE @ 00:09:49]"
         },
         {
           "label": "Minimum Billable Rate Before Scaling",
@@ -7784,7 +7798,7 @@
           "value": "50% or higher billable rate, plus positive post-reconciliation margin and clean QA",
           "confidence": "attributed_practitioner_claim",
           "context": "John Ventura's fifth step: scale only past this bar and never add 10 affiliates at once",
-          "source": "John Ventura ([KeC4mKXnzs4 @ 00:09:37])"
+          "source": "[John Ventura — KeC4mKXnzs4 @ 00:09:37]"
         }
       ],
       "sections": [
@@ -8399,11 +8413,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "b3ba9a26b7830254"
+      "revision": "0237d4753708520f"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72306,
+  "total_word_count": 72376,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol039_inbound_pay_per_call_and_ping_post_arbitrage_corpus.json.",
-  "updated_at": "2026-11-24T23:55:16Z"
+  "updated_at": "2026-11-25T14:41:08Z"
 }

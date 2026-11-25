@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Post-construction cleaning pays as a lump-sum cash infusion and a door-opener to recurring janitorial, and the operators who make it work bid it off measured production rates, not gut feel. The Janitorial Store's Steve Hansen anchors rough cleans at 10-15 cents, finals at 15-30 cents and touch-ups at 6-12 cents per square foot, with a tracked final-clean rate of 150 square feet per hour; OctoClean plans around 200 square feet per person-hour and bills VCT strip-and-finish at 35-45 cents with a $450 minimum. Darian Jarrett turned a $7,083 medical-office bid into roughly $9,000 through $75-per-hour touch-ups and a subbed pressure-wash. Practitioners split on startup gear, Mark Etherton saying no $10K kit is needed while OctoClean calls the work cleaning on steroids, and on whether to touch prevailing-wage public jobs at all.
+Post-construction cleaning pays as a lump-sum cash infusion and a door-opener to recurring janitorial, and the operators who make it work bid it off measured production rates, not gut feel. The Janitorial Store's Steve Hansen anchors rough cleans at 10-15 cents, finals at 15-30 cents and touch-ups at 6-12 cents per square foot, with a tracked final-clean rate of 150 square feet per hour; OctoClean plans around 200 square feet per person-hour and bills VCT strip-and-finish at 35-45 cents with a $450 minimum. Darian Jarrett turned a $7,083 medical-office bid into roughly $9,000 through $75-per-hour touch-ups and a subbed pressure-wash. Practitioners split on startup gear, Mark Etherton saying no $10K kit is needed while OctoClean calls the work cleaning on steroids, and on whether to touch prevailing-wage public jobs at all. [The Janitorial Store — gTK5pzrNCqg @ 00:01:23]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Final-Clean Production Rate | 150 square feet per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Janitorial Store ([gTK5pzrNCqg @ 00:01:23]) |
-| Post-Construction Square-Foot Pricing Bands | Rough $0.10-$0.15; final $0.15-$0.30; touch-up $0.06-$0.12 per sq ft | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Janitorial Store ([RNflg846cs4 @ 00:00:47]) |
-| VCT Strip-and-Refinish Rate | $0.35-$0.45 per sq ft with a $450 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OctoClean Media ([X3MX2xOshA4 @ 00:05:33]) |
-| First Post-Construction Job Total | $7,083 bid grew to roughly $9,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Darian Jarrett ([c9LRSgPQlvE @ 00:13:36]) |
+| Final-Clean Production Rate | 150 square feet per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Janitorial Store — gTK5pzrNCqg @ 00:01:23] |
+| Post-Construction Square-Foot Pricing Bands | Rough $0.10-$0.15; final $0.15-$0.30; touch-up $0.06-$0.12 per sq ft | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Janitorial Store — RNflg846cs4 @ 00:00:47] |
+| VCT Strip-and-Refinish Rate | $0.35-$0.45 per sq ft with a $450 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OctoClean Media — X3MX2xOshA4 @ 00:05:33] |
+| First Post-Construction Job Total | $7,083 bid grew to roughly $9,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Darian Jarrett — c9LRSgPQlvE @ 00:13:36] |
 
 ## Section 1: The Practitioner Consensus
 

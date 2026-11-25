@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Patent attorneys, licensing coaches and product founders converge on one fork: make it yourself, sell the rights outright through an assignment, or license them while keeping title. Licensing wins the consensus for inventors who want the licensee's money, staff and shelf space. inventRightTV contrasts an instant 20,000-store footprint with the quarter-million-dollar inventory float that venturing demands. The street numbers are royalties of 2 to 10% of wholesale (Patent Question), 3 to 5% and up to 10% (Patent pc), 5 to 20% (UpCounsel), and roughly 7 to 11% in software (ICIP). Deal mechanics run from exclusive, co-exclusive and sole grants to field-of-use and territory splits, per-unit caps, guaranteed minimums and equity. The sharpest disagreement is over assignment. Some practitioners frame a lump sum as a clean exit. ICIP reports inventors asking a million dollars while buyers offer five thousand.
+Patent attorneys, licensing coaches and product founders converge on one fork: make it yourself, sell the rights outright through an assignment, or license them while keeping title. Licensing wins the consensus for inventors who want the licensee's money, staff and shelf space. inventRightTV contrasts an instant 20,000-store footprint with the quarter-million-dollar inventory float that venturing demands. The street numbers are royalties of 2 to 10% of wholesale (Patent Question), 3 to 5% and up to 10% (Patent pc), 5 to 20% (UpCounsel), and roughly 7 to 11% in software (ICIP). Deal mechanics run from exclusive, co-exclusive and sole grants to field-of-use and territory splits, per-unit caps, guaranteed minimums and equity. The sharpest disagreement is over assignment. Some practitioners frame a lump sum as a clean exit. ICIP reports inventors asking a million dollars while buyers offer five thousand. [Patent Question — E7nUaZBoVeI @ 00:05:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Inventor Royalty on Wholesale Sales | 2 to 10% of wholesale sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Patent Question ([dlTT-hWgkB8 @ 00:00:43]) |
-| Quoted Royalty Rate Band | 5 to 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UpCounsel ([wiI7fBL42Vg @ 00:02:12]) |
-| Venturing Inventory Float | At least $250,000 floated, with retailers paying in 60 to 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([E5dH32uMqOY @ 00:05:05]) |
-| Pure-Play Licensing EBITDA Margin | 73 to 79% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | INDIAN MARKETS DECODED ([3P0vRsEmqtY @ 00:04:02]) |
+| Inventor Royalty on Wholesale Sales | 2 to 10% of wholesale sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Patent Question — dlTT-hWgkB8 @ 00:00:43] |
+| Quoted Royalty Rate Band | 5 to 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UpCounsel — wiI7fBL42Vg @ 00:02:12] |
+| Venturing Inventory Float | At least $250,000 floated, with retailers paying in 60 to 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — E5dH32uMqOY @ 00:05:05] |
+| Pure-Play Licensing EBITDA Margin | 73 to 79% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [INDIAN MARKETS DECODED — 3P0vRsEmqtY @ 00:04:02] |
 
 ## Section 1: The Practitioner Consensus
 

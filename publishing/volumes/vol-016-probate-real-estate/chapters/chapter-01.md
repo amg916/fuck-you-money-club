@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate practitioners, including realtors, estate attorneys, and probate software operators, converge on one hard rule: nothing moves on an estate property until the court issues letters. A will names the executor, but only the court appoints. Banks, title companies, and insurers stonewall death certificates and wills alike. The street sequence is consistent: file in the decedent's county of domicile with the original will, certified death certificate, petition and fee; notify heirs and publish; clear the hearing; pull certified letters; grab an EIN and open an estate account. Cited numbers range from two-to-six-week letters in straightforward cases to a nine-month floor and a year-to-year-and-a-half average in California. Practitioners split on independent administration leverage, DIY filing versus hiring counsel, and how strictly to wall off the decedent's own accounts.
+Probate practitioners, including realtors, estate attorneys, and probate software operators, converge on one hard rule: nothing moves on an estate property until the court issues letters. A will names the executor, but only the court appoints. Banks, title companies, and insurers stonewall death certificates and wills alike. The street sequence is consistent: file in the decedent's county of domicile with the original will, certified death certificate, petition and fee; notify heirs and publish; clear the hearing; pull certified letters; grab an EIN and open an estate account. Cited numbers range from two-to-six-week letters in straightforward cases to a nine-month floor and a year-to-year-and-a-half average in California. Practitioners split on independent administration leverage, DIY filing versus hiring counsel, and how strictly to wall off the decedent's own accounts. [The Executor's Guide — HPpVk5fp1No @ 00:04:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Letters issuance window (straightforward cases) | 2 to 6 weeks from filing; several months for busy courts or contested cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SwiftProbate ([lAC-1ovhHAo @ 00:03:49]) |
-| Certified copies of letters to order | At least 5 to 10 certified copies | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SwiftProbate ([lAC-1ovhHAo @ 00:02:45]) |
-| Realistic California probate timeline | Never quoted shorter than 9 months; 1 to 1.5 years average to distribution | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RLS Law Corporation ([lNaVAVnUZTE @ 00:03:28]) |
-| California probate referee fee | 0.1% of total asset values, $75 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | California Probate Real Estate Made Simple ([lrpGu0nZK1E @ 00:07:41]) |
+| Letters issuance window (straightforward cases) | 2 to 6 weeks from filing; several months for busy courts or contested cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SwiftProbate — lAC-1ovhHAo @ 00:03:49] |
+| Certified copies of letters to order | At least 5 to 10 certified copies | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SwiftProbate — lAC-1ovhHAo @ 00:02:45] |
+| Realistic California probate timeline | Never quoted shorter than 9 months; 1 to 1.5 years average to distribution | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RLS Law Corporation — lNaVAVnUZTE @ 00:03:28] |
+| California probate referee fee | 0.1% of total asset values, $75 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [California Probate Real Estate Made Simple — lrpGu0nZK1E @ 00:07:41] |
 
 ## Section 1: The Practitioner Consensus: No Letters, No Deal
 

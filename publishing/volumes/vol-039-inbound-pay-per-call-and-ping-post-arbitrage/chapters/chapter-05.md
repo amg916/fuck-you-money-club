@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-boberdoo's Scott Hoffman, Brett and the Lead Prosper team describe ping post as an exclusionary auction: a non-contact ping is fired simultaneously to every buyer with an active account, funds and a matching filter set, the best bid minus your margin goes back to the seller, and the PII post only lands after the buyer returns success. Street numbers recur: $10 bid minus $2 margin returns $8; variable margin tiers of 10-50%; 15s/30s or 20s/60s ping/post timeouts; a 15% refund cap over 30 days; call minutes at 10 cents down to 6 cents. Operators split on 'yes' versus 'yes but sold non-exclusively' fallback and on exclusive versus shared scenarios, and the call desk warns that a $50 duration-gated buyer can lose on earnings per call to a $30 no-duration buyer.
+boberdoo's Scott Hoffman, Brett and the Lead Prosper team describe ping post as an exclusionary auction: a non-contact ping is fired simultaneously to every buyer with an active account, funds and a matching filter set, the best bid minus your margin goes back to the seller, and the PII post only lands after the buyer returns success. Street numbers recur: $10 bid minus $2 margin returns $8; variable margin tiers of 10-50%; 15s/30s or 20s/60s ping/post timeouts; a 15% refund cap over 30 days; call minutes at 10 cents down to 6 cents. Operators split on 'yes' versus 'yes but sold non-exclusively' fallback and on exclusive versus shared scenarios, and the call desk warns that a $50 duration-gated buyer can lose on earnings per call to a $30 no-duration buyer. [boberdoo.com — W03nRhCi63A @ 00:31:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Static Ping Post Margin Math | $10 bid - $2 margin = $8 offer returned to the seller | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | boberdoo.com ([yCAVYNpSdZI @ 00:28:04]) |
-| Typical Ping/Post Timeout Windows | 15 seconds on the ping, 30 seconds on the post | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | boberdoo.com ([yCAVYNpSdZI @ 00:15:39]) |
-| Buyer Refund Cap | 15% of leads over a 30-day window | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | boberdoo.com ([yCAVYNpSdZI @ 00:22:50]) |
-| Call Routing Minute Pricing | 10 cents down to 6 cents per minute, both legs; first block 30,000 minutes, blocks never expire | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | boberdoo.com ([I3MdV-IDLRk @ 00:49:12]) |
+| Static Ping Post Margin Math | $10 bid - $2 margin = $8 offer returned to the seller | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [boberdoo.com — yCAVYNpSdZI @ 00:28:04] |
+| Typical Ping/Post Timeout Windows | 15 seconds on the ping, 30 seconds on the post | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [boberdoo.com — yCAVYNpSdZI @ 00:15:39] |
+| Buyer Refund Cap | 15% of leads over a 30-day window | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [boberdoo.com — yCAVYNpSdZI @ 00:22:50] |
+| Call Routing Minute Pricing | 10 cents down to 6 cents per minute, both legs; first block 30,000 minutes, blocks never expire | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [boberdoo.com — I3MdV-IDLRk @ 00:49:12] |
 
 ## Section 1: The Practitioner Consensus - Exclusionary Auctions, Success-Gated Responses and One Rulebook for Leads and Calls
 

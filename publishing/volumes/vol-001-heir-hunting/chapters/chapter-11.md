@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners separate inherited ownership, recorded title, and mortgage liability. Their common starting point is the acquisition deed, the complete family tree, and the debts and conditions affecting the property. Richardson searches owner names; the Clerk-Recorder distinguishes deeds from deeds of trust; Reynolds reconstructs families through archives. Gibbs quotes $100–$150 for preliminary professional searches, while Nicoletti usually quotes four to eight weeks for Florida summary administration. Fullmer pursues difficult interests when the equity supports curative work; housing and agricultural practitioners emphasize retention, shared governance, and successor servicing rights. Goldovansky negotiates governmental claims that Fullmer often avoids on a short holding cycle. Their failure stories expose hidden relatives, wetlands, municipal charges, missing originals, and probate orders that still do not deliver an insurable closing.
+The practitioners separate inherited ownership, recorded title, and mortgage liability. Their common starting point is the acquisition deed, the complete family tree, and the debts and conditions affecting the property. Richardson searches owner names; the Clerk-Recorder distinguishes deeds from deeds of trust; Reynolds reconstructs families through archives. Gibbs quotes $100–$150 for preliminary professional searches, while Nicoletti usually quotes four to eight weeks for Florida summary administration. Fullmer pursues difficult interests when the equity supports curative work; housing and agricultural practitioners emphasize retention, shared governance, and successor servicing rights. Goldovansky negotiates governmental claims that Fullmer often avoids on a short holding cycle. Their failure stories expose hidden relatives, wetlands, municipal charges, missing originals, and probate orders that still do not deliver an insurable closing. [LSBA Access To Justice — 59C1meISvlc @ 00:47:45]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Preliminary professional title search | $100–$150 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jamel Gibbs ([TWPIHeWyybg @ 00:04:30]) |
-| Florida summary-administration planning range | 4–8 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Logan Fullmer ([onebNbNQSBM @ 00:24:21]) |
-| Late environmental cost that killed a probate deal | $50,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Courtney Fricke ([pQwwvYbUYrU @ 00:02:00]) |
-| Quoted mortgage-release work | $150–$175 all-in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Logan Fullmer ([lKsfBAioCYU @ 00:27:03]) |
+| Preliminary professional title search | $100–$150 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jamel Gibbs — TWPIHeWyybg @ 00:04:30] |
+| Florida summary-administration planning range | 4–8 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Logan Fullmer — onebNbNQSBM @ 00:24:21] |
+| Late environmental cost that killed a probate deal | $50,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Courtney Fricke — pQwwvYbUYrU @ 00:02:00] |
+| Quoted mortgage-release work | $150–$175 all-in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Logan Fullmer — lKsfBAioCYU @ 00:27:03] |
 
 ## The Practitioner Consensus
 

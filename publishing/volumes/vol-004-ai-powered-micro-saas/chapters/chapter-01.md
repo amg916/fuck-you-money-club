@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Start where people already spend money or repeatedly do work by hand. Rob Walling reports that 48% of surveyed founders found their problem at work; Thomas turned application packaging into Packager, while Abhishek found dissatisfied Typeform users. Greg Isenberg maps workflows before automating mechanical tasks. Fomin and Brett Malinowski put distribution beside demand, not after development. Gil collected $20,000 before building Subscribr; My Ask AI reportedly collected around $5,000 before launch. But the playbooks diverge: Screenshot One's founder wants outside customers actually using the product, Nexus Research's builder favors one-time purchases, and freemium survives in some businesses while draining others. Screenshot One's near-zero early margins and Blackmagic's API-driven sale make pricing, infrastructure costs, and platform dependence part of choosing the problem.
+Start where people already spend money or repeatedly do work by hand. Rob Walling reports that 48% of surveyed founders found their problem at work; Thomas turned application packaging into Packager, while Abhishek found dissatisfied Typeform users. Greg Isenberg maps workflows before automating mechanical tasks. Fomin and Brett Malinowski put distribution beside demand, not after development. Gil collected $20,000 before building Subscribr; My Ask AI reportedly collected around $5,000 before launch. But the playbooks diverge: Screenshot One's founder wants outside customers actually using the product, Nexus Research's builder favors one-time purchases, and freemium survives in some businesses while draining others. Screenshot One's near-zero early margins and Blackmagic's API-driven sale make pricing, infrastructure costs, and platform dependence part of choosing the problem. [Starter Story — LRX8TWC2hTM @ 00:02:18]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Day-job problem discovery | 48% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rob Walling ([6sgCo6fMSGY @ 00:00:58]) |
-| Subscribr pre-build sales | $20,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Starter Story ([7KqlwjBM_tM @ 00:05:34]) |
-| Screenshot One operating margins | 40% to 60% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Starter Story ([TCGXT7ySco8 @ 00:10:42]) |
-| Google Sheets builder milestone | $300 MRR after roughly one year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AI Tomorrow Desk ([TzwPPvJaXCI @ 00:00:16]) |
+| Day-job problem discovery | 48% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rob Walling — 6sgCo6fMSGY @ 00:00:58] |
+| Subscribr pre-build sales | $20,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — 7KqlwjBM_tM @ 00:05:34] |
+| Screenshot One operating margins | 40% to 60% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — TCGXT7ySco8 @ 00:10:42] |
+| Google Sheets builder milestone | $300 MRR after roughly one year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AI Tomorrow Desk — TzwPPvJaXCI @ 00:00:16] |
 
 ## The Practitioner Consensus
 

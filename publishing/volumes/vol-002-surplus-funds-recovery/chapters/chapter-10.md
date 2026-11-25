@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Attorney Jack, Dreams & Dollars, and the recovery operators agree that an auction spread starts the investigation; records, claimant authority, competing liens, and local procedure determine the recovery. Money Making Juggernaut demonstrates Florida research and a Lee County collection that required a 120-day wait plus about four weeks. Surplus Funds Secrets and Overage Acquisition separate Texas tax claims from mortgage claims, describing restricted fees and capital-intensive assignments. Haynes Law Group shows how complaint language changed a contested payout. The sharp disagreements concern attorney involvement, deadline shorthand, and California's proposed 10% cap: Overages Overflow favors operational adaptation, while Nick Fullmer argues reduced fees discourage claimant searches. Across these accounts, the working sequence is identify, verify, document, file, and track—not promise the list amount.
+Attorney Jack, Dreams & Dollars, and the recovery operators agree that an auction spread starts the investigation; records, claimant authority, competing liens, and local procedure determine the recovery. Money Making Juggernaut demonstrates Florida research and a Lee County collection that required a 120-day wait plus about four weeks. Surplus Funds Secrets and Overage Acquisition separate Texas tax claims from mortgage claims, describing restricted fees and capital-intensive assignments. Haynes Law Group shows how complaint language changed a contested payout. The sharp disagreements concern attorney involvement, deadline shorthand, and California's proposed 10% cap: Overages Overflow favors operational adaptation, while Nick Fullmer argues reduced fees discourage claimant searches. Across these accounts, the working sequence is identify, verify, document, file, and track—not promise the list amount. [Dreams & Dollars: The Everyday Entrepreneur — pSC1FfAjNuo @ 00:01:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Texas tax-recovery attorney fee ceiling | 25% or $1,000, whichever is less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Funds Secrets ([uyZ7HIGnVzE @ 00:00:16]) |
-| Texas assignment purchase payment | At least 80% of the claim on assignment day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Overage Acquisition ([F9-rceUCqYE @ 00:03:45]) |
-| Florida tax-deed review waiting period | 120 days after the notice of surplus funds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([FIgAVvrCcC8 @ 00:05:08]) |
-| California proposed recovery fee cap | 10% of excess proceeds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nick Fullmer- Overage Syndicate ([ahrG-1tcbxM @ 00:01:46]) |
+| Texas tax-recovery attorney fee ceiling | 25% or $1,000, whichever is less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Funds Secrets — uyZ7HIGnVzE @ 00:00:16] |
+| Texas assignment purchase payment | At least 80% of the claim on assignment day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Overage Acquisition — F9-rceUCqYE @ 00:03:45] |
+| Florida tax-deed review waiting period | 120 days after the notice of surplus funds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — FIgAVvrCcC8 @ 00:05:08] |
+| California proposed recovery fee cap | 10% of excess proceeds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nick Fullmer- Overage Syndicate — ahrG-1tcbxM @ 00:01:46] |
 
 ## The Practitioner Consensus
 

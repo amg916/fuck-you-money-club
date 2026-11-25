@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners treat FTZs, returned-goods relief and tariff engineering as structural levers that only pay when built before goods hit the border. Zone operators agree duty is deferred until goods leave the zone, entries collapse to weekly filings, and exports exit duty-free; Montana World Trade Center models $2M in baseline duty on $50M of imports, while CNBC reports the inverted-tariff option has ended under privileged foreign status. Returned-goods specialists converge on a 3-year window, no added value abroad, no drawback on export, and serial-matched paperwork, with JSJ International listing four proof documents and Shipping Solutions coding returns under 9801.00.1055. Flexport and JSJ agree engineering must happen before importation, citing 7.2% snow globes dropping to 0% and vendor codes wrong 99% of the time. Deer Stags parked a container in bonded storage to pay an expected 30% instead of 125%.
+Practitioners treat FTZs, returned-goods relief and tariff engineering as structural levers that only pay when built before goods hit the border. Zone operators agree duty is deferred until goods leave the zone, entries collapse to weekly filings, and exports exit duty-free; Montana World Trade Center models $2M in baseline duty on $50M of imports, while CNBC reports the inverted-tariff option has ended under privileged foreign status. Returned-goods specialists converge on a 3-year window, no added value abroad, no drawback on export, and serial-matched paperwork, with JSJ International listing four proof documents and Shipping Solutions coding returns under 9801.00.1055. Flexport and JSJ agree engineering must happen before importation, citing 7.2% snow globes dropping to 0% and vendor codes wrong 99% of the time. Deer Stags parked a container in bonded storage to pay an expected 30% instead of 125%. [OSV FTWZ — gKGLwtinJk8 @ 00:06:57]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| FTZ foreign-status receipts, 2023 | $304B, 9.7% of $3.1T in US imports | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CNBC ([KFKpVuWoQLU @ 00:05:02]) |
-| Inverted tariff savings in $50M FTZ hypothetical | $800K against $2M baseline duty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Montana World Trade Center ([xWFmdLRN9Ro @ 00:38:53]) |
-| Regent Tek FTZ savings | $4M+ after 18-month FTZ approval | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CNBC ([KFKpVuWoQLU @ 00:13:18]) |
-| Vendor-provided HTS code error rate | Incorrect '99% of the time' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flexport ([2Z2HUuGsrFI @ 00:12:20]) |
+| FTZ foreign-status receipts, 2023 | $304B, 9.7% of $3.1T in US imports | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CNBC — KFKpVuWoQLU @ 00:05:02] |
+| Inverted tariff savings in $50M FTZ hypothetical | $800K against $2M baseline duty | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Montana World Trade Center — xWFmdLRN9Ro @ 00:38:53] |
+| Regent Tek FTZ savings | $4M+ after 18-month FTZ approval | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CNBC — KFKpVuWoQLU @ 00:13:18] |
+| Vendor-provided HTS code error rate | Incorrect '99% of the time' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flexport — 2Z2HUuGsrFI @ 00:12:20] |
 
 ## Section 1: The Practitioner Consensus
 

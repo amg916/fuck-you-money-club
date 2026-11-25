@@ -61,7 +61,7 @@
   "title": "REGULATED PREDICTION-MARKET TERMINALS & LICENSED IGAMING AFFILIATES",
   "subtitle": "Cache the catalog, normalize Kalshi and Polymarket, gate every cross-venue pair on equivalence and book depth, make markets where retail buys longshots, read the rules before the first order, and run every affiliate deal through NGR math, FTD-first traffic and registration checks",
   "chapter_count": 12,
-  "total_word_count": 73077,
+  "total_word_count": 73242,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:28Z",
+  "provenance_verification": {
+    "volume_id": "vol-049-prediction-market-terminals-and-igaming-affiliates",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "1a801e779d2ea81dbf96d9b214ff3eddd53336d16341ec7a1f87ff7f479e48a7",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners wiring prediction-market terminals agree on a split stack: Kalshi for the regulated, KYC'd, fiat-funded US",
+        "references": [
+          {
+            "channel": "OngPredicts",
+            "video_id": "OEhjqCpa1Uw",
+            "cited_sec": 286,
+            "ceil_bound": 549,
+            "lexical_overlap": 35
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Predictify cross-venue coverage 16 prediction-market venues through one normalized API OngPredicts ranks Predictify firs",
+        "references": [
+          {
+            "channel": "OngPredicts",
+            "video_id": "HtGMBJ7ynjs",
+            "cited_sec": 231,
+            "ceil_bound": 417,
+            "lexical_overlap": 43
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Predictify Builder plan pricing $48.88 per month for 500,000 credits; free plan 25,000 credits and 7 days of history The",
+        "references": [
+          {
+            "channel": "OngPredicts",
+            "video_id": "OEhjqCpa1Uw",
+            "cited_sec": 479,
+            "ceil_bound": 549,
+            "lexical_overlap": 32
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Kalshi full-catalog load time 193 seconds for 30,000 events cold; 1.5 seconds from cache Part Time Larry's Streamlit ass",
+        "references": [
+          {
+            "channel": "Part Time Larry",
+            "video_id": "Ib0BEFKAvn0",
+            "cited_sec": 887,
+            "ceil_bound": 1658,
+            "lexical_overlap": 22
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Perplexity structured-output reliability Works about 90% of the time Part Time Larry found Perplexity Sonar's JSON schem",
+        "references": [
+          {
+            "channel": "Part Time Larry",
+            "video_id": "Ib0BEFKAvn0",
+            "cited_sec": 1372,
+            "ceil_bound": 1658,
+            "lexical_overlap": 30
+          }
+        ]
+      }
+    ]
+  }
 }

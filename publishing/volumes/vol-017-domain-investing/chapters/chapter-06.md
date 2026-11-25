@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The DomainSherpa Valuation Room panel, with Drew Rosener, Shane Cultra, Michael Cyger, Adam Dicker and Andrew Allemann, agrees on one core rule: profit is set on the buy. Value comes from an identifiable end-user pool, not from automated appraisals. Rosener pays at most 10% of resale for illiquid names and 30-50% for liquid ones. Dicker counts potential buyers and the advertisers already paying for the keyword. Allemann bulk-checks DotDB for registrations across TLDs and live companies. Portfolio reviews usually end with most hand-registrations dropped and the renewal money moved into $1K-5K names. The disagreements are sharp. Rosener treats $25K as table stakes for payments, crypto and AI names, while Cultra cuts brandables to clear 10-20K names for cash flow. appraise.net numbers are quoted on nearly every show, yet Dicker puts zero value on online appraisals.
+The DomainSherpa Valuation Room panel, with Drew Rosener, Shane Cultra, Michael Cyger, Adam Dicker and Andrew Allemann, agrees on one core rule: profit is set on the buy. Value comes from an identifiable end-user pool, not from automated appraisals. Rosener pays at most 10% of resale for illiquid names and 30-50% for liquid ones. Dicker counts potential buyers and the advertisers already paying for the keyword. Allemann bulk-checks DotDB for registrations across TLDs and live companies. Portfolio reviews usually end with most hand-registrations dropped and the renewal money moved into $1K-5K names. The disagreements are sharp. Rosener treats $25K as table stakes for payments, crypto and AI names, while Cultra cuts brandables to clear 10-20K names for cash flow. appraise.net numbers are quoted on nearly every show, yet Dicker puts zero value on online appraisals. [HostMaria — anQ8Zjhrg_M @ 00:06:02]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Illiquid-Name Buy Ceiling | No more than 10% of expected resale for illiquid names; 30-50% for liquid names | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | domainsherpa ([KZqosumnXfg @ 01:09:57]) |
-| Lifetime Sell-Through Behind the 10x Rule | About 10% of a portfolio sells in an investor's lifetime, so asks carry roughly 10x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | domainsherpa ([cb-n0okmiuw @ 00:17:23]) |
-| Minimum Viable Portfolio | $5K-$25K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | domainsherpa ([KYAHTsYNIPI @ 00:39:42]) |
-| Repricing Test Outcome | About 50 names repriced; one lowered-price sale versus three raised-price sales in under a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | domainsherpa ([DLZJeUWhf3I @ 00:52:42]) |
+| Illiquid-Name Buy Ceiling | No more than 10% of expected resale for illiquid names; 30-50% for liquid names | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [domainsherpa — KZqosumnXfg @ 01:09:57] |
+| Lifetime Sell-Through Behind the 10x Rule | About 10% of a portfolio sells in an investor's lifetime, so asks carry roughly 10x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [domainsherpa — cb-n0okmiuw @ 00:17:23] |
+| Minimum Viable Portfolio | $5K-$25K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [domainsherpa — KYAHTsYNIPI @ 00:39:42] |
+| Repricing Test Outcome | About 50 names repriced; one lowered-price sale versus three raised-price sales in under a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [domainsherpa — DLZJeUWhf3I @ 00:52:42] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across the US, Canada, England, Vietnam, and India agree that a judgment is only a right to collect, not cash: it must be recognized or domesticated where the debtor's assets sit, then executed with local tools. For sister-state money judgments, full faith and credit and the Uniform Enforcement of Foreign Judgments Act make domestication a paperwork drill: certified copy, filing, service, and a 30-day response window, with defenses confined to jurisdiction and service defects. Foreign-country judgments face real screens: due process, notice, fraud, public policy, and a limitation capped at the earlier of the foreign validity period or 15 years. Street mechanics include Florida 'machine gun' garnishment writs at $50 to $100 each across about 10 banks and New York clearing-bank freezes. Disagreement centers on Florida limitation math and on whether foreign collection abroad is even economic.
+Practitioners across the US, Canada, England, Vietnam, and India agree that a judgment is only a right to collect, not cash: it must be recognized or domesticated where the debtor's assets sit, then executed with local tools. For sister-state money judgments, full faith and credit and the Uniform Enforcement of Foreign Judgments Act make domestication a paperwork drill: certified copy, filing, service, and a 30-day response window, with defenses confined to jurisdiction and service defects. Foreign-country judgments face real screens: due process, notice, fraud, public policy, and a limitation capped at the earlier of the foreign validity period or 15 years. Street mechanics include Florida 'machine gun' garnishment writs at $50 to $100 each across about 10 banks and New York clearing-bank freezes. Disagreement centers on Florida limitation math and on whether foreign collection abroad is even economic. [Vann Attorneys, PLLC — YhtCR_GKvQ4 @ 00:01:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Machine Gun Garnishment Writ Cost | $50 to $100 per writ, served across about 10 banks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Haber Law ([ZdVZvPMh4qM @ 00:19:17]) |
-| Uniform Act Recognition Limitation Window | Earlier of the foreign validity period or 15 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OffshoreAlert ([ruQAKGpCYE8 @ 00:01:20]) |
-| Debtor Response Window After Domestication Service | 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vann Attorneys, PLLC ([YhtCR_GKvQ4 @ 00:02:00]) |
-| Contingency Domestication Settlement Recovery | $350,000 judgment settled at almost 100 cents on the dollar | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Haber Law ([ZdVZvPMh4qM @ 00:12:49]) |
+| Machine Gun Garnishment Writ Cost | $50 to $100 per writ, served across about 10 banks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Haber Law — ZdVZvPMh4qM @ 00:19:17] |
+| Uniform Act Recognition Limitation Window | Earlier of the foreign validity period or 15 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OffshoreAlert — ruQAKGpCYE8 @ 00:01:20] |
+| Debtor Response Window After Domestication Service | 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vann Attorneys, PLLC — YhtCR_GKvQ4 @ 00:02:00] |
+| Contingency Domestication Settlement Recovery | $350,000 judgment settled at almost 100 cents on the dollar | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Haber Law — ZdVZvPMh4qM @ 00:12:49] |
 
 ## Section 1: The Practitioner Consensus
 

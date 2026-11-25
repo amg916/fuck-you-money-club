@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who buy, broker, fund, and assert patents converge on one rule: a patent with no evidence of use and no enforcement threat does not sell and does not license. Funders pass on 19 of every 20 portfolios, brokers accept one or two percent of intake, and money flows to claim-charted, multi-family portfolios backing cases with at least $100M in damages. The street numbers are blunt. US litigation runs $12-20M at full rates. The starting proceeds split is 50/30/20 between owner, funder, and law firm. Broker commissions run 10-30%, and sales take 6-18 months. Qualcomm's 3-5% per-phone royalty and Arm's $2.61B royalty line show the upside. Practitioners split on whether NPEs are essential leverage or a value-draining middleman, and on whether a falling buyer's market still rewards selling over licensing.
+Operators who buy, broker, fund, and assert patents converge on one rule: a patent with no evidence of use and no enforcement threat does not sell and does not license. Funders pass on 19 of every 20 portfolios, brokers accept one or two percent of intake, and money flows to claim-charted, multi-family portfolios backing cases with at least $100M in damages. The street numbers are blunt. US litigation runs $12-20M at full rates. The starting proceeds split is 50/30/20 between owner, funder, and law firm. Broker commissions run 10-30%, and sales take 6-18 months. Qualcomm's 3-5% per-phone royalty and Arm's $2.61B royalty line show the upside. Practitioners split on whether NPEs are essential leverage or a value-draining middleman, and on whether a falling buyer's market still rewards selling over licensing. [UpCounsel — xRRc9i7j5A8 @ 00:04:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Litigation Funder Portfolio Rejection Rate | 19 of every 20 portfolios passed on | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | IPWatchdog, Inc. ([pyi_x9MFGjs @ 00:23:42]) |
-| Starting Funded-Case Proceeds Split | 50% patent owner / 30% funder / 20% law firm | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | IPWatchdog, Inc. ([pyi_x9MFGjs @ 00:07:24]) |
-| Patent Broker Commission Range | 10-30% of the sale price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UpCounsel ([xRRc9i7j5A8 @ 00:04:11]) |
-| Broker Intake Acceptance Rate | 4-5 portfolios offered daily; accepted 1-2% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Clause 8 ([t98CwzofUz0 @ 00:32:03]) |
+| Litigation Funder Portfolio Rejection Rate | 19 of every 20 portfolios passed on | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [IPWatchdog, Inc. — pyi_x9MFGjs @ 00:23:42] |
+| Starting Funded-Case Proceeds Split | 50% patent owner / 30% funder / 20% law firm | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [IPWatchdog, Inc. — pyi_x9MFGjs @ 00:07:24] |
+| Patent Broker Commission Range | 10-30% of the sale price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UpCounsel — xRRc9i7j5A8 @ 00:04:11] |
+| Broker Intake Acceptance Rate | 4-5 portfolios offered daily; accepted 1-2% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Clause 8 — t98CwzofUz0 @ 00:32:03] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The third trap is treating licensing revenue as steady. Useless Money flags that
 
 ## Action Checklist
 
-- [ ] Run an IP audit for pivoted, discontinued or non-core assets, and drop patents that carry maintenance cost with no revenue so the money moves to new filings (Patent pc, Tv_OWgYldPw @ 00:01:22).
-- [ ] Build a patent taxonomy that maps every patent to product, segment revenue and growth curves before choosing what to monetize (IPWatchdog, Inc., 1UEOTCZ_qYA @ 00:06:23).
-- [ ] Vet in order: assertion potential with litigation-grade claim charts, validity including priority and 101, likely targets, then damages (Clause 8, t98CwzofUz0 @ 00:35:13).
-- [ ] Use claim charts as evidence of use and limit outreach to the entities that matter for the case, timed before budgets close (International Trade Council, _bueYwQ3iHE @ 00:34:17).
-- [ ] Prepare a sales package, run redacted outreach, and close on a purchase agreement with independent legal review (UpCounsel, xRRc9i7j5A8 @ 00:02:11).
-- [ ] Record the assignment with the USPTO through its forms and fees so both parties receive confirmation of the transfer (Berkeley Law & Technology Group, oRUwDt8nD5k @ 00:03:01).
+- [ ] Run an IP audit for pivoted, discontinued or non-core assets, and drop patents that carry maintenance cost with no revenue so the money moves to new filings (Patent pc, Tv_OWgYldPw @ 00:01:22). [Patent pc — Tv_OWgYldPw @ 00:00:40]
+- [ ] Build a patent taxonomy that maps every patent to product, segment revenue and growth curves before choosing what to monetize (IPWatchdog, Inc., 1UEOTCZ_qYA @ 00:06:23). [UpCounsel — xRRc9i7j5A8 @ 00:04:11]
+- [ ] Vet in order: assertion potential with litigation-grade claim charts, validity including priority and 101, likely targets, then damages (Clause 8, t98CwzofUz0 @ 00:35:13). [Clause 8 — t98CwzofUz0 @ 00:34:27]
+- [ ] Use claim charts as evidence of use and limit outreach to the entities that matter for the case, timed before budgets close (International Trade Council, _bueYwQ3iHE @ 00:34:17). [Clause 8 — t98CwzofUz0 @ 00:34:27]
+- [ ] Prepare a sales package, run redacted outreach, and close on a purchase agreement with independent legal review (UpCounsel, xRRc9i7j5A8 @ 00:02:11). [UpCounsel — xRRc9i7j5A8 @ 00:04:11]
+- [ ] Record the assignment with the USPTO through its forms and fees so both parties receive confirmation of the transfer (Berkeley Law & Technology Group, oRUwDt8nD5k @ 00:03:01). [Berkeley Law & Technology Group — oRUwDt8nD5k @ 00:01:59]
 
 ## Statutory & Primary Authorities
 

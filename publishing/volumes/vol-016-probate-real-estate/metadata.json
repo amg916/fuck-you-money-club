@@ -61,7 +61,7 @@
   "title": "PROBATE REAL ESTATE",
   "subtitle": "Letters before listings, overbid-ready court confirmations, step-up appraisals, Medicaid claim checks, call-first probate pipelines, attorney referral runways, and pre-completion wholesale contracts",
   "chapter_count": 12,
-  "total_word_count": 75408,
+  "total_word_count": 75525,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:27Z",
+  "provenance_verification": {
+    "volume_id": "vol-016-probate-real-estate",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "f9a3e0a5419172ae7ec9d62b6f09c7f201ec95a300386ac07a2bf69344e45853",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Probate practitioners, including realtors, estate attorneys, and probate software operators, converge on one hard rule: ",
+        "references": [
+          {
+            "channel": "The Executor's Guide",
+            "video_id": "HPpVk5fp1No",
+            "cited_sec": 254,
+            "ceil_bound": 500,
+            "lexical_overlap": 53
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Letters issuance window (straightforward cases) 2 to 6 weeks from filing; several months for busy courts or contested ca",
+        "references": [
+          {
+            "channel": "SwiftProbate",
+            "video_id": "lAC-1ovhHAo",
+            "cited_sec": 229,
+            "ceil_bound": 287,
+            "lexical_overlap": 27
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Certified copies of letters to order At least 5 to 10 certified copies Ordered at issuance because some institutions kee",
+        "references": [
+          {
+            "channel": "SwiftProbate",
+            "video_id": "lAC-1ovhHAo",
+            "cited_sec": 165,
+            "ceil_bound": 287,
+            "lexical_overlap": 24
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Realistic California probate timeline Never quoted shorter than 9 months; 1 to 1.5 years average to distribution Renee S",
+        "references": [
+          {
+            "channel": "RLS Law Corporation",
+            "video_id": "lNaVAVnUZTE",
+            "cited_sec": 208,
+            "ceil_bound": 998,
+            "lexical_overlap": 19
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "California probate referee fee 0.1% of total asset values, $75 minimum Referee values assets for the DE160 and DE161 inv",
+        "references": [
+          {
+            "channel": "California Probate Real Estate Made Simple",
+            "video_id": "lrpGu0nZK1E",
+            "cited_sec": 461,
+            "ceil_bound": 656,
+            "lexical_overlap": 21
+          }
+        ]
+      }
+    ]
+  }
 }

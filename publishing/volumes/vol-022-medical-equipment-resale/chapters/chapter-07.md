@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one spine for the 510(k): lock the predicate, copy its indications for use word-for-word, mirror FDA's guidance headings exactly, and treat performance testing as the critical path that drives cost and calendar. Rob Packard pegs the RTA screen as the first kill zone, with more than half of submissions bounced and the clock reset to zero, while Qualio reports 30% not accepted for initial review and 15% failing on the wrong predicate. Street numbers run from a $10,953 standard fee (Packard) to almost $20,000 in 2023 (Qualio), $13,000 biocompatibility, $50-60k EMC, and consultants at $20K-$25K typical. Disagreements center on predicate age, whether pre-subs always pay, whether abbreviated or special 510(k)s save time, and how conservative FDA is on software changes, as the O.N. Diagnostics warning letter showed.
+Practitioners converge on one spine for the 510(k): lock the predicate, copy its indications for use word-for-word, mirror FDA's guidance headings exactly, and treat performance testing as the critical path that drives cost and calendar. Rob Packard pegs the RTA screen as the first kill zone, with more than half of submissions bounced and the clock reset to zero, while Qualio reports 30% not accepted for initial review and 15% failing on the wrong predicate. Street numbers run from a $10,953 standard fee (Packard) to almost $20,000 in 2023 (Qualio), $13,000 biocompatibility, $50-60k EMC, and consultants at $20K-$25K typical. Disagreements center on predicate age, whether pre-subs always pay, whether abbreviated or special 510(k)s save time, and how conservative FDA is on software changes, as the O.N. Diagnostics warning letter showed. [MedicalMarcom — -ceDuiClggg @ 00:13:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| RTA First-Pass Rejection Rate | More than 50% of submissions rejected at RTA screening | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MedicalMarcom ([-ceDuiClggg @ 00:13:03]) |
-| FDA 510(k) User Fee | $10,953 standard; $2,738 small business | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MedicalMarcom ([-ceDuiClggg @ 00:08:36]) |
-| Wrong-Predicate Failure Rate | 15% of submissions fail because of the wrong predicate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Qualio ([1GKnWm8UYVk @ 00:59:39]) |
-| Realistic Total Review Time | 120-130 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MedicalMarcom ([gGje01O9B44 @ 00:11:34]) |
+| RTA First-Pass Rejection Rate | More than 50% of submissions rejected at RTA screening | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MedicalMarcom — -ceDuiClggg @ 00:13:03] |
+| FDA 510(k) User Fee | $10,953 standard; $2,738 small business | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MedicalMarcom — -ceDuiClggg @ 00:08:36] |
+| Wrong-Predicate Failure Rate | 15% of submissions fail because of the wrong predicate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Qualio — 1GKnWm8UYVk @ 00:59:39] |
+| Realistic Total Review Time | 120-130 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MedicalMarcom — gGje01O9B44 @ 00:11:34] |
 
 ## Section 1: The Practitioner Consensus - Predicate First, FDA's Exact Words, Testing on the Critical Path
 

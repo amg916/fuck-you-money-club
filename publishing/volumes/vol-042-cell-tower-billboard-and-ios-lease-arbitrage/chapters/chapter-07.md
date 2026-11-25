@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Billboard operators agree that the permit, not the structure, is the asset. Highway Beautification Act grandfathering, county moratoriums and cap-and-replace laws freeze supply and give incumbents pricing power. Site filters cluster around 10,000 to 20,000 daily vehicles. Landowners take roughly 15 to 20 percent of gross, and leases run 20 years or longer, with rent starting only once the sign is permitted, built and powered. Build costs run from $5,000 wood structures to $100,000-plus digitals. One static two-face board nets about $68,000 a year, and a digital conversion turns two ad slots into sixteen. Operators split on four questions: owning land or leasing it, flat or percentage rent, converting to digital or keeping static faces, and developing new sites or slowly buying distressed boards and portfolios.
+Billboard operators agree that the permit, not the structure, is the asset. Highway Beautification Act grandfathering, county moratoriums and cap-and-replace laws freeze supply and give incumbents pricing power. Site filters cluster around 10,000 to 20,000 daily vehicles. Landowners take roughly 15 to 20 percent of gross, and leases run 20 years or longer, with rent starting only once the sign is permitted, built and powered. Build costs run from $5,000 wood structures to $100,000-plus digitals. One static two-face board nets about $68,000 a year, and a digital conversion turns two ad slots into sixteen. Operators split on four questions: owning land or leasing it, flat or percentage rent, converting to digital or keeping static faces, and developing new sites or slowly buying distressed boards and portfolios. [Mr. Money — t4mEx2qxaZ8 @ 00:04:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Digital Conversion Inventory Multiplier | 2 ads become 16 ads (8 per side) on a $250K-$400K conversion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ken McElroy ([bteMgQqmSCk @ 00:00:58]) |
-| Landowner Revenue Split | Low flat rate or 18-20% of revenue, whichever is higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bama Billboards ([rxbKA112Tdc @ 00:02:54]) |
-| Single-Board Net Cash Flow Model | $12K gross minus $2,160 (18%) and ~$1.5K costs = ~$8K/mo (~$96K/yr) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mr. Money ([t4mEx2qxaZ8 @ 00:03:50]) |
-| Ground Lease Buyout Multiple | 12-15x annual rent on old 30-year leases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Bell Board Podcast ([nCrchtKHbFw @ 00:07:38]) |
+| Digital Conversion Inventory Multiplier | 2 ads become 16 ads (8 per side) on a $250K-$400K conversion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ken McElroy — bteMgQqmSCk @ 00:00:58] |
+| Landowner Revenue Split | Low flat rate or 18-20% of revenue, whichever is higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bama Billboards — rxbKA112Tdc @ 00:02:54] |
+| Single-Board Net Cash Flow Model | $12K gross minus $2,160 (18%) and ~$1.5K costs = ~$8K/mo (~$96K/yr) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mr. Money — t4mEx2qxaZ8 @ 00:03:50] |
+| Ground Lease Buyout Multiple | 12-15x annual rent on old 30-year leases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Bell Board Podcast — nCrchtKHbFw @ 00:07:38] |
 
 ## Section 1: The Practitioner Consensus
 

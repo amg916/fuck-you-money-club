@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land operators converge on one engine: buy acreage at the bulk per-acre price and resell smaller pieces at the higher small-lot per-acre price, with road frontage, minimum lot size, utilities and access deciding how many lots a parcel can yield. Rural paper splits and exempt plats run cheap and fast: Jack Bosch cites a roughly $400 application and six weeks in Arizona, Clay Hepler netted $235K on 80 Minnesota acres in under six months, and Jon Jasniak turned 79 Texas acres into $818K of seller-financed notes. Urban and suburban operators like Jerome Maldonado and David Reitz split half-acre to two-acre infill lots for builders. Disagreements center on deal size, seller financing versus cash exits, infill versus rural recreational land, and how much engineering, hearings and timeline risk to absorb.
+Land operators converge on one engine: buy acreage at the bulk per-acre price and resell smaller pieces at the higher small-lot per-acre price, with road frontage, minimum lot size, utilities and access deciding how many lots a parcel can yield. Rural paper splits and exempt plats run cheap and fast: Jack Bosch cites a roughly $400 application and six weeks in Arizona, Clay Hepler netted $235K on 80 Minnesota acres in under six months, and Jon Jasniak turned 79 Texas acres into $818K of seller-financed notes. Urban and suburban operators like Jerome Maldonado and David Reitz split half-acre to two-acre infill lots for builders. Disagreements center on deal size, seller financing versus cash exits, infill versus rural recreational land, and how much engineering, hearings and timeline risk to absorb. [Clay Hepler — o_c7zC-iYqE @ 00:03:26]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Minnesota 80-Acre Four-Lot Split Net Profit | $235K net on $134K total cost, under 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Clay Hepler ([o_c7zC-iYqE @ 00:01:35]) |
-| Texas Exempt-Plat Seller-Financed Notes Created | $818K notes receivable; ~$538K after debt and down payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jon Jasniak ([N5LpbcKdDVE @ 00:04:19]) |
-| Arizona Five Split Application Cost And Timeline | ~$400 application fee, a few hundred dollars for descriptions, ~6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jack Bosch ([JXUkA5K7RSc @ 00:06:56]) |
-| Infill Land Cost Ceiling Versus Home Value | Land at 20% or less of total home value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | David Reitz ([WHUzvXvl_18 @ 00:02:40]) |
+| Minnesota 80-Acre Four-Lot Split Net Profit | $235K net on $134K total cost, under 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Clay Hepler — o_c7zC-iYqE @ 00:01:35] |
+| Texas Exempt-Plat Seller-Financed Notes Created | $818K notes receivable; ~$538K after debt and down payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jon Jasniak — N5LpbcKdDVE @ 00:04:19] |
+| Arizona Five Split Application Cost And Timeline | ~$400 application fee, a few hundred dollars for descriptions, ~6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jack Bosch — JXUkA5K7RSc @ 00:06:56] |
+| Infill Land Cost Ceiling Versus Home Value | Land at 20% or less of total home value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Reitz — WHUzvXvl_18 @ 00:02:40] |
 
 ## The Practitioner Consensus
 

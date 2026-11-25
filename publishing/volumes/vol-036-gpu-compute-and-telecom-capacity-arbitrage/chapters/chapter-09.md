@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on rent first, own later: Data Science Festival's Daniel keeps teams on third-party APIs under £10k a month and calls £100k a month a strong push to self-host, while Jono Finds sets the managed-gateway line at 20k a month and prices OpenRouter's 5 percent commission at 5,000 a month on 100,000 of usage. LiteLLM operators enforce budgets, rate limits, and fallbacks through virtual keys, though Ready Tensor watched the request that crossed a $500 budget still succeed. Prompt Engineer 48 found OpenRouter's cheapest provider up to 2x slower, with fastest routing costing 1.3 to 8 times more. Cheap-hardware builders hit 3 to 33 tokens per second on free Kaggle T4s, used 3090s, and laptop clusters, where adding a fourth node slowed things down. TWiz and Jono Finds clash on whether OpenRouter or LiteLLM is the self-hosted option.
+Practitioners converge on rent first, own later: Data Science Festival's Daniel keeps teams on third-party APIs under £10k a month and calls £100k a month a strong push to self-host, while Jono Finds sets the managed-gateway line at 20k a month and prices OpenRouter's 5 percent commission at 5,000 a month on 100,000 of usage. LiteLLM operators enforce budgets, rate limits, and fallbacks through virtual keys, though Ready Tensor watched the request that crossed a $500 budget still succeed. Prompt Engineer 48 found OpenRouter's cheapest provider up to 2x slower, with fastest routing costing 1.3 to 8 times more. Cheap-hardware builders hit 3 to 33 tokens per second on free Kaggle T4s, used 3090s, and laptop clusters, where adding a fourth node slowed things down. TWiz and Jono Finds clash on whether OpenRouter or LiteLLM is the self-hosted option. [Jono Finds — XZPNjgJ4E0c @ 00:02:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Monthly Spend That Pushes Toward Self-Hosting | Over £100,000 per month; stay third-party under £10,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Data Science Festival ([WiA5Hm6IpZs @ 00:13:47]) |
-| Managed Gateway Routing Commission | 5% commission: 5,000 a month on 100,000 a month of usage (60,000 a year) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jono Finds ([XZPNjgJ4E0c @ 00:02:24]) |
-| Fastest vs Cheapest Provider Latency on GPT-OSS 120B | 1.34s (Cerebras, fastest) vs 3.89s (Venice, cheapest); fastest cost 5.6x more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Prompt Engineer 48 ([FpNPRj38T6s @ 00:03:34]) |
-| Free Kaggle Dual-T4 Server Throughput | 26.6-30.1 tok/s at IQ2XS; 28.5-33.2 tok/s at Q2 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bruno Vega ([KVXaHQu32Rw @ 00:07:53]) |
+| Monthly Spend That Pushes Toward Self-Hosting | Over £100,000 per month; stay third-party under £10,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Data Science Festival — WiA5Hm6IpZs @ 00:13:47] |
+| Managed Gateway Routing Commission | 5% commission: 5,000 a month on 100,000 a month of usage (60,000 a year) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jono Finds — XZPNjgJ4E0c @ 00:02:24] |
+| Fastest vs Cheapest Provider Latency on GPT-OSS 120B | 1.34s (Cerebras, fastest) vs 3.89s (Venice, cheapest); fastest cost 5.6x more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Prompt Engineer 48 — FpNPRj38T6s @ 00:03:34] |
+| Free Kaggle Dual-T4 Server Throughput | 26.6-30.1 tok/s at IQ2XS; 28.5-33.2 tok/s at Q2 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bruno Vega — KVXaHQu32Rw @ 00:07:53] |
 
 ## Section 1: The Practitioner Consensus
 

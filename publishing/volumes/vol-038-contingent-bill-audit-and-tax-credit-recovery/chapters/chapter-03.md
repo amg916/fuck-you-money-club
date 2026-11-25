@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Carrier-contract practitioners from Refund Retriever, LJM, Shipware, Scarbrough Global and Good Citizens Society converge on one rule: every line of a UPS or FedEx agreement is negotiable at any point in the term, but only the shipper who knows its own zone, weight, service and accessorial profile better than the carrier wins. The street mechanics center on loading guaranteed grid discounts over volume-dependent tiers, cutting minimum net charges that silently pin a 50% discount to an effective 38%, discounting the top accessorials, and never signing away the money-back guarantee for a 1-2% sweetener. Reported outcomes run 25-35% from full contract engineering versus roughly 3% from audit alone. Practitioners split on who sits at the table, whether small shippers can move the DIM divisor, and how often to blow up the contract.
+Carrier-contract practitioners from Refund Retriever, LJM, Shipware, Scarbrough Global and Good Citizens Society converge on one rule: every line of a UPS or FedEx agreement is negotiable at any point in the term, but only the shipper who knows its own zone, weight, service and accessorial profile better than the carrier wins. The street mechanics center on loading guaranteed grid discounts over volume-dependent tiers, cutting minimum net charges that silently pin a 50% discount to an effective 38%, discounting the top accessorials, and never signing away the money-back guarantee for a 1-2% sweetener. Reported outcomes run 25-35% from full contract engineering versus roughly 3% from audit alone. Practitioners split on who sits at the table, whether small shippers can move the DIM divisor, and how often to blow up the contract. [Refund Retriever — JAnVvaSg0TA @ 00:03:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Headline vs Effective Discount Under Minimums | 50% offer pinned to 38% effective (Zone 4, 10 lb, $8.23 minimum) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shipware ([rjelY0C_iQg @ 00:03:37]) |
-| Stacked Grid Plus Tier Discount Constraint | 23% grid + 12% tier = 35% headline, constrained to ~22% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LJM ([56winzXYmPA @ 00:26:48]) |
-| Contract Engineering vs Audit Savings | 25-35% contract engineering; ~3% audit (range 1-5%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scarbrough Global ([jEjymzbOEFQ @ 00:45:19]) |
-| Negotiation Cycle Length | 3-6 rounds over 6-10 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LJM ([56winzXYmPA @ 00:39:24]) |
+| Headline vs Effective Discount Under Minimums | 50% offer pinned to 38% effective (Zone 4, 10 lb, $8.23 minimum) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shipware — rjelY0C_iQg @ 00:03:37] |
+| Stacked Grid Plus Tier Discount Constraint | 23% grid + 12% tier = 35% headline, constrained to ~22% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LJM — 56winzXYmPA @ 00:26:48] |
+| Contract Engineering vs Audit Savings | 25-35% contract engineering; ~3% audit (range 1-5%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scarbrough Global — jEjymzbOEFQ @ 00:45:19] |
+| Negotiation Cycle Length | 3-6 rounds over 6-10 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LJM — 56winzXYmPA @ 00:39:24] |
 
 ## Section 1: The Practitioner Consensus
 

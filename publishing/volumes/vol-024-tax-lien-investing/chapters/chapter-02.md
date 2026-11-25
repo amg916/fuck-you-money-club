@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one dividing line: a tax lien buys a claim plus statutory interest, a tax deed buys the property, and a redeemable deed hands over the deed subject to a final owner buy-back paid as a flat penalty. Lien redemption estimates run from 90% to 98%, so lien buyers price for yield while deed buyers price for discount, with Ted Thomas citing 10 to 20 cents on the dollar. Street numbers include $1,000 at 12% returning $120, an 18% lien redeemed in month one netting about 1.5%, Georgia's 20% penalty inside 12 months, and Texas windows as short as six months from the foreclosure date. The sharpest split is budget: Dustin Hahn pushes anyone under $20,000 into over-the-counter deeds, while Casey Deon steers sub-$100 budgets into liens and Sean Higgins calls liens and deeds the same process at different stages.
+Practitioners converge on one dividing line: a tax lien buys a claim plus statutory interest, a tax deed buys the property, and a redeemable deed hands over the deed subject to a final owner buy-back paid as a flat penalty. Lien redemption estimates run from 90% to 98%, so lien buyers price for yield while deed buyers price for discount, with Ted Thomas citing 10 to 20 cents on the dollar. Street numbers include $1,000 at 12% returning $120, an 18% lien redeemed in month one netting about 1.5%, Georgia's 20% penalty inside 12 months, and Texas windows as short as six months from the foreclosure date. The sharpest split is budget: Dustin Hahn pushes anyone under $20,000 into over-the-counter deeds, while Casey Deon steers sub-$100 budgets into liens and Sean Higgins calls liens and deeds the same process at different stages. [Ted Thomas — x3XX9ysKcUA @ 00:04:16]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tax Lien Redemption Rate | 95% of tax lien certificates redeem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Lien School Highlights - Dustin Hahn ([wemMjCnrX34 @ 00:01:09]) |
-| Redemption Deed Redemption Rate | About 50% or less redeem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Secrets ([0adTzNpuLtk @ 00:11:13]) |
-| Georgia Redeemable Deed Penalty | Flat 20% penalty within a 12-month window | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cecil Jones ([Yq9tyhYQJGY @ 00:03:41]) |
-| Tax Deed Auction Discount | 10 to 20 cents on the dollar (60% to 80% discount) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ted Thomas ([jWaS4Y2Z1Mg @ 00:02:24]) |
+| Tax Lien Redemption Rate | 95% of tax lien certificates redeem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Lien School Highlights - Dustin Hahn — wemMjCnrX34 @ 00:01:09] |
+| Redemption Deed Redemption Rate | About 50% or less redeem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Secrets — 0adTzNpuLtk @ 00:11:13] |
+| Georgia Redeemable Deed Penalty | Flat 20% penalty within a 12-month window | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cecil Jones — Yq9tyhYQJGY @ 00:03:41] |
+| Tax Deed Auction Discount | 10 to 20 cents on the dollar (60% to 80% discount) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ted Thomas — jWaS4Y2Z1Mg @ 00:02:24] |
 
 ## 1. The Practitioner Consensus: Paper, Property, or a Deed With a Clock
 

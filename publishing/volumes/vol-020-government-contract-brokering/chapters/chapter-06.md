@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: never price a federal bid blind. Kizzy Parks, Fox Wade, FedAccess and Neil McDonnell pull incumbent award values out of FPDS, USAspending, GSA eLibrary and direct POC emails, then work backwards from term length and evaluation criteria. Solvability's cost team builds the other half of the number: fringe near 30%, G&A at an 8-15% norm, a client-site wrap rate near 1.5 versus the Reagan-era 2.0 multiplier, and a 5-10% fee. FAR-side speakers add the hard lines: certified cost or pricing data above $2M, allocable and supportable costs, and unallowables kept out of every pool. Tension remains over how low to go: Parks priced so low a contracting office asked if it was an error and won, Bobby Butler breaks even on the first 1-12 DLA awards, while Solvability warns underbid fringe loses money.
+Practitioners converge on one rule: never price a federal bid blind. Kizzy Parks, Fox Wade, FedAccess and Neil McDonnell pull incumbent award values out of FPDS, USAspending, GSA eLibrary and direct POC emails, then work backwards from term length and evaluation criteria. Solvability's cost team builds the other half of the number: fringe near 30%, G&A at an 8-15% norm, a client-site wrap rate near 1.5 versus the Reagan-era 2.0 multiplier, and a 5-10% fee. FAR-side speakers add the hard lines: certified cost or pricing data above $2M, allocable and supportable costs, and unallowables kept out of every pool. Tension remains over how low to go: Parks priced so low a contracting office asked if it was an error and won, Bobby Butler breaks even on the first 1-12 DLA awards, while Solvability warns underbid fringe loses money. [Kizzy Parks — L0SM3XAM3IE @ 00:02:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Client-Site Wrap Rate | About 1.5 ($50/hr pay becomes about $75/hr bill); competitors may target 1.45 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Solvability ([lOumu-Dk0Jw @ 00:40:51]) |
-| Competitive G&A Band | 8-15% norm; 60% G&A is out of the game | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Solvability ([lOumu-Dk0Jw @ 00:03:35]) |
-| Recompete Pipeline Multiple | $25-100M in opportunities for every $5M of revenue targeted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neil McDonnell ([17foq325L5w @ 00:10:33]) |
-| Recovered Incumbent Base Award | $1,686,566.88 over three years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fox Wade ([Z2ZeI5rayvk @ 00:02:50]) |
+| Client-Site Wrap Rate | About 1.5 ($50/hr pay becomes about $75/hr bill); competitors may target 1.45 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Solvability — lOumu-Dk0Jw @ 00:40:51] |
+| Competitive G&A Band | 8-15% norm; 60% G&A is out of the game | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Solvability — lOumu-Dk0Jw @ 00:03:35] |
+| Recompete Pipeline Multiple | $25-100M in opportunities for every $5M of revenue targeted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Neil McDonnell — 17foq325L5w @ 00:10:33] |
+| Recovered Incumbent Base Award | $1,686,566.88 over three years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fox Wade — Z2ZeI5rayvk @ 00:02:50] |
 
 ## Section 1: The Practitioner Consensus
 

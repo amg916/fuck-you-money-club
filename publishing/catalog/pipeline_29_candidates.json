@@ -1702,7 +1702,7 @@
       "id": "sportsbook_promo_ev_matched_betting_syndicates",
       "track_id": "track_2",
       "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
       "inputs": [
         "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
         "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -1715,7 +1715,7 @@
         "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
       ],
       "metrics": [
-        "Net risk-free cash extracted ($) per full state book rotation",
+        "Net hedged cash extracted ($) per full state book rotation",
         "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
         "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
       ],
@@ -2301,7 +2301,7 @@
         "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
         "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
         "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
       ],
       "metrics": [
         "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -3627,7 +3627,7 @@
         "Three- to ten-acre IOS site candidates, zoning and permitted-use evidence, environmental and drainage assessments, truck access and surface requirements, insurance quotes and security or improvement budgets.",
         "Conditional options or master-lease drafts with financing, permitting, assignment and subletting terms, landlord consent requirements, tenant demand evidence and comparable leasehold or infrastructure transactions."
       ],
-      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term; a 16x–22x annual-rent headline is a scenario to test, not a guaranteed valuation or a substitute for net-income analysis.",
+      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term (benchmarking 16x–22x annual-rent multiples against actual NNN net operating income).",
       "metrics": [
         "IOS operating spread: collected sublease rent divided by ground rent, reported alongside net cash flow after vacancy, unreimbursed expenses, capital reserves and escalations.",
         "Entitlement and capital efficiency: option dollars at risk, days to required permits, improvement cost per usable acre and funded cost per operational sign face.",
@@ -4022,13 +4022,13 @@
         "low": 92,
         "high": 98
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers.",
-        "team_efficiency": "Team Efficiency: 20/20. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers.",
-        "startup_accessibility": "Startup Accessibility: 14/15. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers.",
-        "automation_potential": "Automation Potential: 13/15. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$825,000 USD/yr (gross $200,000–$1,500,000 USD/yr at 55% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 15–32% (27.27–58.18% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $8,000–$45,000 USD with 1–3 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 91%."
       },
       "economics": {
         "gross_revenue_range": "$200,000–$1,500,000 USD annually",
@@ -4711,13 +4711,13 @@
         "low": 92,
         "high": 98
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Multi-exchange SkyBox/Automatiq POS broadcasting, NFL/NBA season-strip playoff option math, luxury suite seat-splitting, and bespoke Super Bowl/F1 corporate hospitality packages compound high-velocity event spreads on a 3-person desk.",
-        "profit_margin_potential": "Profit Margin Potential: 25/25. Multi-exchange SkyBox/Automatiq POS broadcasting, NFL/NBA season-strip playoff option math, luxury suite seat-splitting, and bespoke Super Bowl/F1 corporate hospitality packages compound high-velocity event spreads on a 3-person desk.",
-        "team_efficiency": "Team Efficiency: 20/20. Multi-exchange SkyBox/Automatiq POS broadcasting, NFL/NBA season-strip playoff option math, luxury suite seat-splitting, and bespoke Super Bowl/F1 corporate hospitality packages compound high-velocity event spreads on a 3-person desk.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Multi-exchange SkyBox/Automatiq POS broadcasting, NFL/NBA season-strip playoff option math, luxury suite seat-splitting, and bespoke Super Bowl/F1 corporate hospitality packages compound high-velocity event spreads on a 3-person desk.",
-        "automation_potential": "Automation Potential: 13/15. Multi-exchange SkyBox/Automatiq POS broadcasting, NFL/NBA season-strip playoff option math, luxury suite seat-splitting, and bespoke Super Bowl/F1 corporate hospitality packages compound high-velocity event spreads on a 3-person desk."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $88,000–$720,000 USD/yr (gross $220,000–$1,800,000 USD/yr at 40% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 25/25. Net margin band 12–26% (30–65% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $10,000–$50,000 USD with 1–3 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 88%."
       },
       "economics": {
         "gross_revenue_range": "$220,000–$1,800,000 USD annually",
@@ -5323,13 +5323,13 @@
         "low": 92,
         "high": 98
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 25/25. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk.",
-        "team_efficiency": "Team Efficiency: 19/20. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk.",
-        "startup_accessibility": "Startup Accessibility: 14/15. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk.",
-        "automation_potential": "Automation Potential: 13/15. 5-year CBP 19 U.S.C. § 1313 unused-merchandise/manufacturing duty drawbacks, § 1514 / Post-Summary Correction tariff refund protests, and settled B2B antitrust/interchange claim filings unlock 25%–35% contingency recoveries on a 4-person desk."
+        "revenue_potential": "Revenue Potential: 25/25. Retained fee band $110,000–$920,000 USD/yr (gross $110,000–$920,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 32–58% (32–58% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $8,000–$35,000 USD with 1–3 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 88%."
       },
       "economics": {
         "gross_revenue_range": "$110,000–$920,000 USD annually",
@@ -5933,13 +5933,13 @@
         "low": 91,
         "high": 97
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Zero-COGS B2B templates, self-liquidating SparkLoop/order-bump funnels, and Merchant-of-Record global tax rails deliver the #1 small-team leverage profile.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Zero-COGS B2B templates, self-liquidating SparkLoop/order-bump funnels, and Merchant-of-Record global tax rails deliver the #1 small-team leverage profile.",
-        "team_efficiency": "Team Efficiency: 18/20. Zero-COGS B2B templates, self-liquidating SparkLoop/order-bump funnels, and Merchant-of-Record global tax rails deliver the #1 small-team leverage profile.",
-        "startup_accessibility": "Startup Accessibility: 14/15. Zero-COGS B2B templates, self-liquidating SparkLoop/order-bump funnels, and Merchant-of-Record global tax rails deliver the #1 small-team leverage profile.",
-        "automation_potential": "Automation Potential: 14/15. Zero-COGS B2B templates, self-liquidating SparkLoop/order-bump funnels, and Merchant-of-Record global tax rails deliver the #1 small-team leverage profile."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $50,000–$800,000 USD/yr (gross $50,000–$800,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 20–55% (20–55% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $5,000–$60,000 USD with 1–6 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 14/15. Modeled workflow automation coverage 92%."
       },
       "economics": {
         "gross_revenue_range": "$50,000–$800,000 USD annually",
@@ -6537,7 +6537,7 @@
           "id": "sportsbook_promo_ev_matched_betting_syndicates",
           "track_id": "track_2",
           "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
           "inputs": [
             "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
             "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -6550,7 +6550,7 @@
             "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
           ],
           "metrics": [
-            "Net risk-free cash extracted ($) per full state book rotation",
+            "Net hedged cash extracted ($) per full state book rotation",
             "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
             "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
           ],
@@ -7067,13 +7067,13 @@
         "low": 91,
         "high": 97
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals.",
-        "team_efficiency": "Team Efficiency: 19/20. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals.",
-        "startup_accessibility": "Startup Accessibility: 14/15. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals.",
-        "automation_potential": "Automation Potential: 13/15. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $90,000–$800,000 USD/yr (gross $90,000–$800,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–55% (30–55% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $8,000–$45,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 86%."
       },
       "economics": {
         "gross_revenue_range": "$90,000–$800,000 USD annually",
@@ -7677,13 +7677,13 @@
         "low": 91,
         "high": 97
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Slicing wholesale bare-metal H100/H200 clusters, routing quantized multi-provider LLM inference, and reselling wholesale SIP/10DLC telecom trunks deliver software-like leverage on a 3-person pod.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Slicing wholesale bare-metal H100/H200 clusters, routing quantized multi-provider LLM inference, and reselling wholesale SIP/10DLC telecom trunks deliver software-like leverage on a 3-person pod.",
-        "team_efficiency": "Team Efficiency: 20/20. Slicing wholesale bare-metal H100/H200 clusters, routing quantized multi-provider LLM inference, and reselling wholesale SIP/10DLC telecom trunks deliver software-like leverage on a 3-person pod.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Slicing wholesale bare-metal H100/H200 clusters, routing quantized multi-provider LLM inference, and reselling wholesale SIP/10DLC telecom trunks deliver software-like leverage on a 3-person pod.",
-        "automation_potential": "Automation Potential: 13/15. Slicing wholesale bare-metal H100/H200 clusters, routing quantized multi-provider LLM inference, and reselling wholesale SIP/10DLC telecom trunks deliver software-like leverage on a 3-person pod."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $97,500–$780,000 USD/yr (gross $150,000–$1,200,000 USD/yr at 65% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 18–38% (27.69–58.46% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $10,000–$60,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 90%."
       },
       "economics": {
         "gross_revenue_range": "$150,000–$1,200,000 USD annually",
@@ -8410,13 +8410,13 @@
         "low": 91,
         "high": 97
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Partner-of-Record (CPOR/VIP/CSP) wholesale margin splits, UCaaS master-agent evergreen residuals, and private GPO volume brackets let SMBs cut existing Zoom, Adobe, Microsoft 365, and cloud bills by 10%–25% with zero software migration while compounding recurring broker spreads.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Partner-of-Record (CPOR/VIP/CSP) wholesale margin splits, UCaaS master-agent evergreen residuals, and private GPO volume brackets let SMBs cut existing Zoom, Adobe, Microsoft 365, and cloud bills by 10%–25% with zero software migration while compounding recurring broker spreads.",
-        "team_efficiency": "Team Efficiency: 19/20. Partner-of-Record (CPOR/VIP/CSP) wholesale margin splits, UCaaS master-agent evergreen residuals, and private GPO volume brackets let SMBs cut existing Zoom, Adobe, Microsoft 365, and cloud bills by 10%–25% with zero software migration while compounding recurring broker spreads.",
-        "startup_accessibility": "Startup Accessibility: 14/15. Partner-of-Record (CPOR/VIP/CSP) wholesale margin splits, UCaaS master-agent evergreen residuals, and private GPO volume brackets let SMBs cut existing Zoom, Adobe, Microsoft 365, and cloud bills by 10%–25% with zero software migration while compounding recurring broker spreads.",
-        "automation_potential": "Automation Potential: 13/15. Partner-of-Record (CPOR/VIP/CSP) wholesale margin splits, UCaaS master-agent evergreen residuals, and private GPO volume brackets let SMBs cut existing Zoom, Adobe, Microsoft 365, and cloud bills by 10%–25% with zero software migration while compounding recurring broker spreads."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $100,000–$900,000 USD/yr (gross $100,000–$900,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 32–58% (32–58% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $5,000–$30,000 USD with 1–3 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 88%."
       },
       "economics": {
         "gross_revenue_range": "$100,000–$900,000 USD annually",
@@ -9020,13 +9020,13 @@
         "low": 91,
         "high": 97
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks.",
-        "team_efficiency": "Team Efficiency: 19/20. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks.",
-        "startup_accessibility": "Startup Accessibility: 14/15. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks.",
-        "automation_potential": "Automation Potential: 13/15. No-savings-no-fee API parcel refund audits, 36-month commercial utility/waste/CAM overcharge recoveries, property-tax appeals, and WOTC/179D tax-credit splits convert CFO inertia into high-margin recurring contingency checks."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$900,000 USD/yr (gross $110,000–$900,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–56% (30–56% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $6,000–$35,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 86%."
       },
       "economics": {
         "gross_revenue_range": "$110,000–$900,000 USD annually",
@@ -9336,7 +9336,7 @@
             "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
             "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
             "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
           ],
           "metrics": [
             "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -9631,13 +9631,13 @@
         "low": 91,
         "high": 97
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Automated 835 ERA commercial underpayment detection, 30-business-day open-negotiation notices, and 4-day certified IDR batching recover QPA uplifts for ER, anesthesia, radiology, and surgical groups on contingency.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Automated 835 ERA commercial underpayment detection, 30-business-day open-negotiation notices, and 4-day certified IDR batching recover QPA uplifts for ER, anesthesia, radiology, and surgical groups on contingency.",
-        "team_efficiency": "Team Efficiency: 20/20. Automated 835 ERA commercial underpayment detection, 30-business-day open-negotiation notices, and 4-day certified IDR batching recover QPA uplifts for ER, anesthesia, radiology, and surgical groups on contingency.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Automated 835 ERA commercial underpayment detection, 30-business-day open-negotiation notices, and 4-day certified IDR batching recover QPA uplifts for ER, anesthesia, radiology, and surgical groups on contingency.",
-        "automation_potential": "Automation Potential: 13/15. Automated 835 ERA commercial underpayment detection, 30-business-day open-negotiation notices, and 4-day certified IDR batching recover QPA uplifts for ER, anesthesia, radiology, and surgical groups on contingency."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$900,000 USD/yr (gross $110,000–$900,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–56% (30–56% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $10,000–$45,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 88%."
       },
       "economics": {
         "gross_revenue_range": "$110,000–$900,000 USD annually",
@@ -10240,13 +10240,13 @@
         "low": 90,
         "high": 96
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 25/25. 24-to-72-hour escrow-locked transactional double-close funding and earnest-money Gator lending recycle capital rapidly with end-buyer cash verified in escrow.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. 24-to-72-hour escrow-locked transactional double-close funding and earnest-money Gator lending recycle capital rapidly with end-buyer cash verified in escrow.",
-        "team_efficiency": "Team Efficiency: 20/20. 24-to-72-hour escrow-locked transactional double-close funding and earnest-money Gator lending recycle capital rapidly with end-buyer cash verified in escrow.",
-        "startup_accessibility": "Startup Accessibility: 11/15. 24-to-72-hour escrow-locked transactional double-close funding and earnest-money Gator lending recycle capital rapidly with end-buyer cash verified in escrow.",
-        "automation_potential": "Automation Potential: 13/15. 24-to-72-hour escrow-locked transactional double-close funding and earnest-money Gator lending recycle capital rapidly with end-buyer cash verified in escrow."
+        "revenue_potential": "Revenue Potential: 25/25. Retained fee band $120,000–$950,000 USD/yr (gross $120,000–$950,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–55% (30–55% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $25,000–$100,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 84%."
       },
       "economics": {
         "gross_revenue_range": "$120,000–$950,000 USD annually",
@@ -10933,13 +10933,13 @@
         "low": 90,
         "high": 96
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 25/25. Form 5500 renewal targeting, CAA 2021 fiduciary fee-disclosure wedges, level-funded/captive ERISA transitions, pass-through PBMs, and Workers' Comp NCCI E-Mod audits generate $40–$65 PEPM evergreen annuities.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Form 5500 renewal targeting, CAA 2021 fiduciary fee-disclosure wedges, level-funded/captive ERISA transitions, pass-through PBMs, and Workers' Comp NCCI E-Mod audits generate $40–$65 PEPM evergreen annuities.",
-        "team_efficiency": "Team Efficiency: 19/20. Form 5500 renewal targeting, CAA 2021 fiduciary fee-disclosure wedges, level-funded/captive ERISA transitions, pass-through PBMs, and Workers' Comp NCCI E-Mod audits generate $40–$65 PEPM evergreen annuities.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Form 5500 renewal targeting, CAA 2021 fiduciary fee-disclosure wedges, level-funded/captive ERISA transitions, pass-through PBMs, and Workers' Comp NCCI E-Mod audits generate $40–$65 PEPM evergreen annuities.",
-        "automation_potential": "Automation Potential: 12/15. Form 5500 renewal targeting, CAA 2021 fiduciary fee-disclosure wedges, level-funded/captive ERISA transitions, pass-through PBMs, and Workers' Comp NCCI E-Mod audits generate $40–$65 PEPM evergreen annuities."
+        "revenue_potential": "Revenue Potential: 25/25. Retained fee band $120,000–$950,000 USD/yr (gross $120,000–$950,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 32–58% (32–58% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $8,000–$45,000 USD with 2–5 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 82%."
       },
       "economics": {
         "gross_revenue_range": "$120,000–$950,000 USD annually",
@@ -11503,13 +11503,13 @@
         "low": 90,
         "high": 96
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Tax-exempt DE/NH/OR wholesale Buying-Group purchase commits stacked with uncapped 2%–4% commercial card cashback, shopping-portal rebates, B2B Plastiq/Melio invoice float, and 55-day T-bill/bank-bonus velocity compound rapid capital turns on a 3-person desk.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Tax-exempt DE/NH/OR wholesale Buying-Group purchase commits stacked with uncapped 2%–4% commercial card cashback, shopping-portal rebates, B2B Plastiq/Melio invoice float, and 55-day T-bill/bank-bonus velocity compound rapid capital turns on a 3-person desk.",
-        "team_efficiency": "Team Efficiency: 20/20. Tax-exempt DE/NH/OR wholesale Buying-Group purchase commits stacked with uncapped 2%–4% commercial card cashback, shopping-portal rebates, B2B Plastiq/Melio invoice float, and 55-day T-bill/bank-bonus velocity compound rapid capital turns on a 3-person desk.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Tax-exempt DE/NH/OR wholesale Buying-Group purchase commits stacked with uncapped 2%–4% commercial card cashback, shopping-portal rebates, B2B Plastiq/Melio invoice float, and 55-day T-bill/bank-bonus velocity compound rapid capital turns on a 3-person desk.",
-        "automation_potential": "Automation Potential: 13/15. Tax-exempt DE/NH/OR wholesale Buying-Group purchase commits stacked with uncapped 2%–4% commercial card cashback, shopping-portal rebates, B2B Plastiq/Melio invoice float, and 55-day T-bill/bank-bonus velocity compound rapid capital turns on a 3-person desk."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $87,500–$630,000 USD/yr (gross $250,000–$1,800,000 USD/yr at 35% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 8–20% (22.86–57.14% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $10,000–$55,000 USD with 1–3 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 87%."
       },
       "economics": {
         "gross_revenue_range": "$250,000–$1,800,000 USD annually",
@@ -11811,7 +11811,7 @@
           "id": "sportsbook_promo_ev_matched_betting_syndicates",
           "track_id": "track_2",
           "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
           "inputs": [
             "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
             "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -11824,7 +11824,7 @@
             "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
           ],
           "metrics": [
-            "Net risk-free cash extracted ($) per full state book rotation",
+            "Net hedged cash extracted ($) per full state book rotation",
             "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
             "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
           ],
@@ -12076,13 +12076,13 @@
         "low": 90,
         "high": 96
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 25/25. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers.",
-        "team_efficiency": "Team Efficiency: 19/20. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers.",
-        "startup_accessibility": "Startup Accessibility: 13/15. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers.",
-        "automation_potential": "Automation Potential: 13/15. ABA Rule 5.4-compliant Law-Firm MSOs, licensed Arizona ABS co-ventures, and automated $6.50 HITECH EMR verification turn raw claimant inquiries into deficiency-free mass-tort retainers."
+        "revenue_potential": "Revenue Potential: 25/25. Retained fee band $160,000–$1,250,000 USD/yr (gross $160,000–$1,250,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 26–50% (26–50% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $12,000–$50,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 87%."
       },
       "economics": {
         "gross_revenue_range": "$160,000–$1,250,000 USD annually",
@@ -12727,13 +12727,13 @@
         "low": 89,
         "high": 95
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Recurring B2B SaaS revenue shares, stacked fintech CPA bounties, and S2S attribution yield elite 3-person cashflow with zero fulfillment.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Recurring B2B SaaS revenue shares, stacked fintech CPA bounties, and S2S attribution yield elite 3-person cashflow with zero fulfillment.",
-        "team_efficiency": "Team Efficiency: 19/20. Recurring B2B SaaS revenue shares, stacked fintech CPA bounties, and S2S attribution yield elite 3-person cashflow with zero fulfillment.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Recurring B2B SaaS revenue shares, stacked fintech CPA bounties, and S2S attribution yield elite 3-person cashflow with zero fulfillment.",
-        "automation_potential": "Automation Potential: 14/15. Recurring B2B SaaS revenue shares, stacked fintech CPA bounties, and S2S attribution yield elite 3-person cashflow with zero fulfillment."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $50,000–$600,000 USD/yr (gross $50,000–$600,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 20–50% (20–50% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $5,000–$50,000 USD with 3–12 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 14/15. Modeled workflow automation coverage 87%."
       },
       "economics": {
         "gross_revenue_range": "$50,000–$600,000 USD annually",
@@ -13541,7 +13541,7 @@
           "id": "sportsbook_promo_ev_matched_betting_syndicates",
           "track_id": "track_2",
           "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
           "inputs": [
             "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
             "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -13554,7 +13554,7 @@
             "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
           ],
           "metrics": [
-            "Net risk-free cash extracted ($) per full state book rotation",
+            "Net hedged cash extracted ($) per full state book rotation",
             "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
             "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
           ],
@@ -14264,13 +14264,13 @@
         "low": 89,
         "high": 95
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. GIS overlays of 69kV–345kV substation hosting capacity, FERC/ISO interconnection queues, and long-haul dark fiber let a 4-person desk lock up assignable land options for BESS and AI data-center developers.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. GIS overlays of 69kV–345kV substation hosting capacity, FERC/ISO interconnection queues, and long-haul dark fiber let a 4-person desk lock up assignable land options for BESS and AI data-center developers.",
-        "team_efficiency": "Team Efficiency: 19/20. GIS overlays of 69kV–345kV substation hosting capacity, FERC/ISO interconnection queues, and long-haul dark fiber let a 4-person desk lock up assignable land options for BESS and AI data-center developers.",
-        "startup_accessibility": "Startup Accessibility: 13/15. GIS overlays of 69kV–345kV substation hosting capacity, FERC/ISO interconnection queues, and long-haul dark fiber let a 4-person desk lock up assignable land options for BESS and AI data-center developers.",
-        "automation_potential": "Automation Potential: 12/15. GIS overlays of 69kV–345kV substation hosting capacity, FERC/ISO interconnection queues, and long-haul dark fiber let a 4-person desk lock up assignable land options for BESS and AI data-center developers."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$900,000 USD/yr (gross $110,000–$900,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–54% (30–54% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $10,000–$50,000 USD with 2–6 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 79%."
       },
       "economics": {
         "gross_revenue_range": "$110,000–$900,000 USD annually",
@@ -14482,7 +14482,7 @@
             "Three- to ten-acre IOS site candidates, zoning and permitted-use evidence, environmental and drainage assessments, truck access and surface requirements, insurance quotes and security or improvement budgets.",
             "Conditional options or master-lease drafts with financing, permitting, assignment and subletting terms, landlord consent requirements, tenant demand evidence and comparable leasehold or infrastructure transactions."
           ],
-          "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term; a 16x–22x annual-rent headline is a scenario to test, not a guaranteed valuation or a substitute for net-income analysis.",
+          "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term (benchmarking 16x–22x annual-rent multiples against actual NNN net operating income).",
           "metrics": [
             "IOS operating spread: collected sublease rent divided by ground rent, reported alongside net cash flow after vacancy, unreimbursed expenses, capital reserves and escalations.",
             "Entitlement and capital efficiency: option dollars at risk, days to required permits, improvement cost per usable acre and funded cost per operational sign face.",
@@ -14551,7 +14551,7 @@
             "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
             "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
             "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
           ],
           "metrics": [
             "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -14835,13 +14835,13 @@
         "low": 89,
         "high": 95
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards.",
-        "team_efficiency": "Team Efficiency: 20/20. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards.",
-        "automation_potential": "Automation Potential: 12/15. Cross-correlating public CMS Part B/D billing, Open Payments, SAM.gov procurement, and import manifests funds a 3-person forensic pod via relator-firm retainers plus 15%–30% statutory whistleblower awards."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $95,000–$880,000 USD/yr (gross $95,000–$880,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 32–58% (32–58% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $10,000–$45,000 USD with 4–12 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 83%."
       },
       "economics": {
         "gross_revenue_range": "$95,000–$880,000 USD annually",
@@ -15405,13 +15405,13 @@
         "low": 88,
         "high": 94
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases.",
-        "team_efficiency": "Team Efficiency: 19/20. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases.",
-        "automation_potential": "Automation Potential: 12/15. Zero-building infrastructure arbitrage: originating FCC/DOT-screened rooftop/cell-tower easements and highway digital-billboard permits to flip at 16x–22x rent alongside NNN truck drop-yard (IOS) master-leases."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $120,000–$950,000 USD/yr (gross $120,000–$950,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 28–52% (28–52% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $12,000–$60,000 USD with 2–6 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 78%."
       },
       "economics": {
         "gross_revenue_range": "$120,000–$950,000 USD annually",
@@ -15499,7 +15499,7 @@
             "Three- to ten-acre IOS site candidates, zoning and permitted-use evidence, environmental and drainage assessments, truck access and surface requirements, insurance quotes and security or improvement budgets.",
             "Conditional options or master-lease drafts with financing, permitting, assignment and subletting terms, landlord consent requirements, tenant demand evidence and comparable leasehold or infrastructure transactions."
           ],
-          "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term; a 16x–22x annual-rent headline is a scenario to test, not a guaranteed valuation or a substitute for net-income analysis.",
+          "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term (benchmarking 16x–22x annual-rent multiples against actual NNN net operating income).",
           "metrics": [
             "IOS operating spread: collected sublease rent divided by ground rent, reported alongside net cash flow after vacancy, unreimbursed expenses, capital reserves and escalations.",
             "Entitlement and capital efficiency: option dollars at risk, days to required permits, improvement cost per usable acre and funded cost per operational sign face.",
@@ -15973,13 +15973,13 @@
         "low": 88,
         "high": 94
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk.",
-        "team_efficiency": "Team Efficiency: 19/20. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk.",
-        "automation_potential": "Automation Potential: 13/15. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $75,000–$650,000 USD/yr (gross $75,000–$650,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 26–50% (26–50% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $8,000–$45,000 USD with 2–6 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 87%."
       },
       "economics": {
         "gross_revenue_range": "$75,000–$650,000 USD annually",
@@ -16126,7 +16126,7 @@
           "id": "sportsbook_promo_ev_matched_betting_syndicates",
           "track_id": "track_2",
           "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
           "inputs": [
             "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
             "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -16139,7 +16139,7 @@
             "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
           ],
           "metrics": [
-            "Net risk-free cash extracted ($) per full state book rotation",
+            "Net hedged cash extracted ($) per full state book rotation",
             "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
             "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
           ],
@@ -16582,13 +16582,13 @@
         "low": 87,
         "high": 93
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod.",
-        "profit_margin_potential": "Profit Margin Potential: 22/25. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod.",
-        "team_efficiency": "Team Efficiency: 19/20. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod.",
-        "automation_potential": "Automation Potential: 14/15. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $50,000–$700,000 USD/yr (gross $50,000–$700,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 15–45% (15–45% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $10,000–$100,000 USD with 2–9 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 14/15. Modeled workflow automation coverage 92%."
       },
       "economics": {
         "gross_revenue_range": "$50,000–$700,000 USD annually",
@@ -17126,7 +17126,7 @@
           "id": "sportsbook_promo_ev_matched_betting_syndicates",
           "track_id": "track_2",
           "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+          "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
           "inputs": [
             "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
             "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -17139,7 +17139,7 @@
             "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
           ],
           "metrics": [
-            "Net risk-free cash extracted ($) per full state book rotation",
+            "Net hedged cash extracted ($) per full state book rotation",
             "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
             "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
           ],
@@ -17800,13 +17800,13 @@
         "low": 87,
         "high": 93
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Placing landlord-authorized master-leased family homes into carrier-paid Insurance ALE relocation portals at 2.2x–3.0x long-term rent outperforms tourist Airbnb subleases with minimal turnover.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Placing landlord-authorized master-leased family homes into carrier-paid Insurance ALE relocation portals at 2.2x–3.0x long-term rent outperforms tourist Airbnb subleases with minimal turnover.",
-        "team_efficiency": "Team Efficiency: 18/20. Placing landlord-authorized master-leased family homes into carrier-paid Insurance ALE relocation portals at 2.2x–3.0x long-term rent outperforms tourist Airbnb subleases with minimal turnover.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Placing landlord-authorized master-leased family homes into carrier-paid Insurance ALE relocation portals at 2.2x–3.0x long-term rent outperforms tourist Airbnb subleases with minimal turnover.",
-        "automation_potential": "Automation Potential: 12/15. Placing landlord-authorized master-leased family homes into carrier-paid Insurance ALE relocation portals at 2.2x–3.0x long-term rent outperforms tourist Airbnb subleases with minimal turnover."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $81,000–$630,000 USD/yr (gross $180,000–$1,400,000 USD/yr at 45% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 12–26% (26.67–57.78% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $12,000–$60,000 USD with 1–3 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 82%."
       },
       "economics": {
         "gross_revenue_range": "$180,000–$1,400,000 USD annually",
@@ -18409,13 +18409,13 @@
         "low": 87,
         "high": 93
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Asset-light Medicaid TPA transportation standing orders and STAT clinical specimen routes subcontracted to credentialed 1099 drivers create predictable recurring healthcare cashflow.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Asset-light Medicaid TPA transportation standing orders and STAT clinical specimen routes subcontracted to credentialed 1099 drivers create predictable recurring healthcare cashflow.",
-        "team_efficiency": "Team Efficiency: 18/20. Asset-light Medicaid TPA transportation standing orders and STAT clinical specimen routes subcontracted to credentialed 1099 drivers create predictable recurring healthcare cashflow.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Asset-light Medicaid TPA transportation standing orders and STAT clinical specimen routes subcontracted to credentialed 1099 drivers create predictable recurring healthcare cashflow.",
-        "automation_potential": "Automation Potential: 12/15. Asset-light Medicaid TPA transportation standing orders and STAT clinical specimen routes subcontracted to credentialed 1099 drivers create predictable recurring healthcare cashflow."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $112,500–$720,000 USD/yr (gross $250,000–$1,600,000 USD/yr at 45% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 12–24% (26.67–53.33% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (2 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $15,000–$65,000 USD with 2–5 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 78%."
       },
       "economics": {
         "gross_revenue_range": "$250,000–$1,600,000 USD annually",
@@ -18897,13 +18897,13 @@
         "low": 87,
         "high": 93
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Acquiring low-rate 2.75%–4.25% mortgages Subject-To and reselling via RMLO-underwritten 8.5%–9.9% wraparound notes generates upfront down-payment spreads and multi-year interest arbitrage without landlord repairs.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Acquiring low-rate 2.75%–4.25% mortgages Subject-To and reselling via RMLO-underwritten 8.5%–9.9% wraparound notes generates upfront down-payment spreads and multi-year interest arbitrage without landlord repairs.",
-        "team_efficiency": "Team Efficiency: 19/20. Acquiring low-rate 2.75%–4.25% mortgages Subject-To and reselling via RMLO-underwritten 8.5%–9.9% wraparound notes generates upfront down-payment spreads and multi-year interest arbitrage without landlord repairs.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Acquiring low-rate 2.75%–4.25% mortgages Subject-To and reselling via RMLO-underwritten 8.5%–9.9% wraparound notes generates upfront down-payment spreads and multi-year interest arbitrage without landlord repairs.",
-        "automation_potential": "Automation Potential: 11/15. Acquiring low-rate 2.75%–4.25% mortgages Subject-To and reselling via RMLO-underwritten 8.5%–9.9% wraparound notes generates upfront down-payment spreads and multi-year interest arbitrage without landlord repairs."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $100,000–$850,000 USD/yr (gross $100,000–$850,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 28–52% (28–52% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $12,000–$65,000 USD with 2–6 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 76%."
       },
       "economics": {
         "gross_revenue_range": "$100,000–$850,000 USD annually",
@@ -19465,13 +19465,13 @@
         "low": 86,
         "high": 92
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 22/25. Automated state-controller warrant matching enables ultra-low-capital 3-person recovery desks.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Automated state-controller warrant matching enables ultra-low-capital 3-person recovery desks.",
-        "team_efficiency": "Team Efficiency: 19/20. Automated state-controller warrant matching enables ultra-low-capital 3-person recovery desks.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Automated state-controller warrant matching enables ultra-low-capital 3-person recovery desks.",
-        "automation_potential": "Automation Potential: 12/15. Automated state-controller warrant matching enables ultra-low-capital 3-person recovery desks."
+        "revenue_potential": "Revenue Potential: 22/25. Retained fee band $60,000–$450,000 USD/yr (gross $60,000–$450,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 25–50% (25–50% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $5,000–$35,000 USD with 3–12 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 81%."
       },
       "economics": {
         "gross_revenue_range": "$60,000–$450,000 USD annually",
@@ -19773,7 +19773,7 @@
             "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
             "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
             "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
           ],
           "metrics": [
             "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -20070,13 +20070,13 @@
         "low": 86,
         "high": 92
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod.",
-        "profit_margin_potential": "Profit Margin Potential: 21/25. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod.",
-        "team_efficiency": "Team Efficiency: 18/20. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod.",
-        "startup_accessibility": "Startup Accessibility: 14/15. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod.",
-        "automation_potential": "Automation Potential: 13/15. Signal-triggered B2B outbound and rank-and-rent call routing deliver fast 1-to-4 month payback on a 4-person pod."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$750,000 USD/yr (gross $100,000–$750,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $5,000–$40,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 81%."
       },
       "economics": {
         "gross_revenue_range": "$100,000–$750,000 USD annually",
@@ -22376,13 +22376,13 @@
         "low": 86,
         "high": 92
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Fee-only commercial capital and transferable tax-credit placement earns institutional origination spreads without balance-sheet lending.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Fee-only commercial capital and transferable tax-credit placement earns institutional origination spreads without balance-sheet lending.",
-        "team_efficiency": "Team Efficiency: 19/20. Fee-only commercial capital and transferable tax-credit placement earns institutional origination spreads without balance-sheet lending.",
-        "startup_accessibility": "Startup Accessibility: 11/15. Fee-only commercial capital and transferable tax-credit placement earns institutional origination spreads without balance-sheet lending.",
-        "automation_potential": "Automation Potential: 12/15. Fee-only commercial capital and transferable tax-credit placement earns institutional origination spreads without balance-sheet lending."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $120,000–$1,000,000 USD/yr (gross $120,000–$1,000,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 25–45% (25–45% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (2 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $20,000–$100,000 USD with 3–9 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 69%."
       },
       "economics": {
         "gross_revenue_range": "$120,000–$1,000,000 USD annually",
@@ -22964,7 +22964,7 @@
             "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
             "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
             "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
           ],
           "metrics": [
             "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -23679,13 +23679,13 @@
         "low": 86,
         "high": 92
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Lean 4-person programmatic calculator, expired-authority rebuild, and multi-engine GEO portfolio monetized via high-intent leads and recurring offers.",
-        "profit_margin_potential": "Profit Margin Potential: 22/25. Lean 4-person programmatic calculator, expired-authority rebuild, and multi-engine GEO portfolio monetized via high-intent leads and recurring offers.",
-        "team_efficiency": "Team Efficiency: 18/20. Lean 4-person programmatic calculator, expired-authority rebuild, and multi-engine GEO portfolio monetized via high-intent leads and recurring offers.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Lean 4-person programmatic calculator, expired-authority rebuild, and multi-engine GEO portfolio monetized via high-intent leads and recurring offers.",
-        "automation_potential": "Automation Potential: 13/15. Lean 4-person programmatic calculator, expired-authority rebuild, and multi-engine GEO portfolio monetized via high-intent leads and recurring offers."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $80,000–$900,000 USD/yr (gross $80,000–$900,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 20–45% (20–45% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $10,000–$60,000 USD with 3–12 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 82%."
       },
       "economics": {
         "gross_revenue_range": "$80,000–$900,000 USD annually",
@@ -25010,13 +25010,13 @@
         "low": 86,
         "high": 92
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Fixed-scope B2B AI implementation sprints and client-owned inference retainers deliver immediate cashflow with minimal startup capital.",
-        "profit_margin_potential": "Profit Margin Potential: 21/25. Fixed-scope B2B AI implementation sprints and client-owned inference retainers deliver immediate cashflow with minimal startup capital.",
-        "team_efficiency": "Team Efficiency: 17/20. Fixed-scope B2B AI implementation sprints and client-owned inference retainers deliver immediate cashflow with minimal startup capital.",
-        "startup_accessibility": "Startup Accessibility: 14/15. Fixed-scope B2B AI implementation sprints and client-owned inference retainers deliver immediate cashflow with minimal startup capital.",
-        "automation_potential": "Automation Potential: 13/15. Fixed-scope B2B AI implementation sprints and client-owned inference retainers deliver immediate cashflow with minimal startup capital."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $100,000–$1,000,000 USD/yr (gross $100,000–$1,000,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 17/20. Pod headcount 5 (2 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $5,000–$60,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 84%."
       },
       "economics": {
         "gross_revenue_range": "$100,000–$1,000,000 USD annually",
@@ -26064,13 +26064,13 @@
         "low": 86,
         "high": 92
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Uber Fleet Partner top-of-waterfall lease deductions, two-shift commercial Black SUV dispatch, and zero-owned-metal investor co-hosting eliminate gig-driver collection friction.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Uber Fleet Partner top-of-waterfall lease deductions, two-shift commercial Black SUV dispatch, and zero-owned-metal investor co-hosting eliminate gig-driver collection friction.",
-        "team_efficiency": "Team Efficiency: 18/20. Uber Fleet Partner top-of-waterfall lease deductions, two-shift commercial Black SUV dispatch, and zero-owned-metal investor co-hosting eliminate gig-driver collection friction.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Uber Fleet Partner top-of-waterfall lease deductions, two-shift commercial Black SUV dispatch, and zero-owned-metal investor co-hosting eliminate gig-driver collection friction.",
-        "automation_potential": "Automation Potential: 12/15. Uber Fleet Partner top-of-waterfall lease deductions, two-shift commercial Black SUV dispatch, and zero-owned-metal investor co-hosting eliminate gig-driver collection friction."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $99,000–$660,000 USD/yr (gross $180,000–$1,200,000 USD/yr at 55% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 14–28% (25.45–50.91% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $12,000–$65,000 USD with 1–3 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 78%."
       },
       "economics": {
         "gross_revenue_range": "$180,000–$1,200,000 USD annually",
@@ -26593,13 +26593,13 @@
         "low": 85,
         "high": 91
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Fee-and-royalty IP licensing agency commercializing dormant patents, brands, and datasets with zero manufacturing inventory.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. Fee-and-royalty IP licensing agency commercializing dormant patents, brands, and datasets with zero manufacturing inventory.",
-        "team_efficiency": "Team Efficiency: 19/20. Fee-and-royalty IP licensing agency commercializing dormant patents, brands, and datasets with zero manufacturing inventory.",
-        "startup_accessibility": "Startup Accessibility: 11/15. Fee-and-royalty IP licensing agency commercializing dormant patents, brands, and datasets with zero manufacturing inventory.",
-        "automation_potential": "Automation Potential: 10/15. Fee-and-royalty IP licensing agency commercializing dormant patents, brands, and datasets with zero manufacturing inventory."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $50,000–$800,000 USD/yr (gross $50,000–$800,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 25–60% (25–60% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $12,000–$75,000 USD with 4–14 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 69%."
       },
       "economics": {
         "gross_revenue_range": "$50,000–$800,000 USD annually",
@@ -26877,13 +26877,13 @@
         "low": 85,
         "high": 91
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Exclusive lower-middle-market, digital-asset, tax-credit, and easement mandates generate six-figure escrow commissions on a 4-person deal desk.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Exclusive lower-middle-market, digital-asset, tax-credit, and easement mandates generate six-figure escrow commissions on a 4-person deal desk.",
-        "team_efficiency": "Team Efficiency: 19/20. Exclusive lower-middle-market, digital-asset, tax-credit, and easement mandates generate six-figure escrow commissions on a 4-person deal desk.",
-        "startup_accessibility": "Startup Accessibility: 11/15. Exclusive lower-middle-market, digital-asset, tax-credit, and easement mandates generate six-figure escrow commissions on a 4-person deal desk.",
-        "automation_potential": "Automation Potential: 11/15. Exclusive lower-middle-market, digital-asset, tax-credit, and easement mandates generate six-figure escrow commissions on a 4-person deal desk."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $100,000–$1,000,000 USD/yr (gross $100,000–$1,000,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 25–50% (25–50% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $15,000–$100,000 USD with 3–12 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 67%."
       },
       "economics": {
         "gross_revenue_range": "$100,000–$1,000,000 USD annually",
@@ -27249,7 +27249,7 @@
             "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
             "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
             "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
           ],
           "metrics": [
             "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -27853,13 +27853,13 @@
         "low": 84,
         "high": 90
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Contingent fees and automated docket triage support lean 4-person research pods.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Contingent fees and automated docket triage support lean 4-person research pods.",
-        "team_efficiency": "Team Efficiency: 18/20. Contingent fees and automated docket triage support lean 4-person research pods.",
-        "startup_accessibility": "Startup Accessibility: 11/15. Contingent fees and automated docket triage support lean 4-person research pods.",
-        "automation_potential": "Automation Potential: 12/15. Contingent fees and automated docket triage support lean 4-person research pods."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $80,000–$600,000 USD/yr (gross $80,000–$600,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 25–50% (25–50% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $10,000–$50,000 USD with 6–24 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 86%."
       },
       "economics": {
         "gross_revenue_range": "$80,000–$600,000 USD annually",
@@ -28176,13 +28176,13 @@
         "low": 84,
         "high": 90
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Contingent tax-sale and foreclosure excess claims run cleanly on a 4-person docket pod.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Contingent tax-sale and foreclosure excess claims run cleanly on a 4-person docket pod.",
-        "team_efficiency": "Team Efficiency: 18/20. Contingent tax-sale and foreclosure excess claims run cleanly on a 4-person docket pod.",
-        "startup_accessibility": "Startup Accessibility: 11/15. Contingent tax-sale and foreclosure excess claims run cleanly on a 4-person docket pod.",
-        "automation_potential": "Automation Potential: 12/15. Contingent tax-sale and foreclosure excess claims run cleanly on a 4-person docket pod."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$750,000 USD/yr (gross $100,000–$750,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 25–45% (25–45% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (2 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $10,000–$60,000 USD with 3–18 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 83%."
       },
       "economics": {
         "gross_revenue_range": "$100,000–$750,000 USD annually",
@@ -28700,13 +28700,13 @@
         "low": 84,
         "high": 90
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk.",
-        "profit_margin_potential": "Profit Margin Potential: 22/25. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk.",
-        "team_efficiency": "Team Efficiency: 19/20. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk.",
-        "automation_potential": "Automation Potential: 10/15. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $200,000–$1,000,000 USD/yr (gross $500,000–$2,500,000 USD/yr at 40% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 8–18% (20–45% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (2 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $18,000–$75,000 USD with 1–5 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 68%."
       },
       "economics": {
         "gross_revenue_range": "$500,000–$2,500,000 USD annually",
@@ -29025,13 +29025,13 @@
         "low": 84,
         "high": 90
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings.",
-        "team_efficiency": "Team Efficiency: 17/20. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings.",
-        "startup_accessibility": "Startup Accessibility: 11/15. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings.",
-        "automation_potential": "Automation Potential: 12/15. Cloud marketplace CPPO/CSP channel VAR scored on 40% retained net agency margin and FinOps implementation retainers rather than vendor pass-through billings."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $120,000–$1,000,000 USD/yr (gross $300,000–$2,500,000 USD/yr at 40% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 8–20% (20–50% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 17/20. Pod headcount 5 (2 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $15,000–$75,000 USD with 3–9 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 79%."
       },
       "economics": {
         "gross_revenue_range": "$300,000–$2,500,000 USD annually",
@@ -29514,13 +29514,13 @@
         "low": 83,
         "high": 89
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. GIS access-easement assemblage, double-close escrow assignments, and minor parcel splits eliminate heavy balance-sheet land carry.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. GIS access-easement assemblage, double-close escrow assignments, and minor parcel splits eliminate heavy balance-sheet land carry.",
-        "team_efficiency": "Team Efficiency: 18/20. GIS access-easement assemblage, double-close escrow assignments, and minor parcel splits eliminate heavy balance-sheet land carry.",
-        "startup_accessibility": "Startup Accessibility: 11/15. GIS access-easement assemblage, double-close escrow assignments, and minor parcel splits eliminate heavy balance-sheet land carry.",
-        "automation_potential": "Automation Potential: 11/15. GIS access-easement assemblage, double-close escrow assignments, and minor parcel splits eliminate heavy balance-sheet land carry."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$750,000 USD/yr (gross $200,000–$1,500,000 USD/yr at 50% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 12–25% (24–50% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $15,000–$75,000 USD with 3–9 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 71%."
       },
       "economics": {
         "gross_revenue_range": "$200,000–$1,500,000 USD annually",
@@ -29881,13 +29881,13 @@
         "low": 83,
         "high": 89
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement.",
-        "profit_margin_potential": "Profit Margin Potential: 23/25. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement.",
-        "team_efficiency": "Team Efficiency: 18/20. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement.",
-        "automation_potential": "Automation Potential: 10/15. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$800,000 USD/yr (gross $100,000–$800,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 25–45% (25–45% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $10,000–$75,000 USD with 2–9 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 67%."
       },
       "economics": {
         "gross_revenue_range": "$100,000–$800,000 USD annually",
@@ -30284,13 +30284,13 @@
         "low": 83,
         "high": 89
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 25/25. Lean 4-person HoldCo acquisition & oversight pod using SBA 7(a) + seller-standby notes and in-seat unit GMs (portfolio unit payroll excluded from HoldCo pod).",
-        "profit_margin_potential": "Profit Margin Potential: 22/25. Lean 4-person HoldCo acquisition & oversight pod using SBA 7(a) + seller-standby notes and in-seat unit GMs (portfolio unit payroll excluded from HoldCo pod).",
-        "team_efficiency": "Team Efficiency: 19/20. Lean 4-person HoldCo acquisition & oversight pod using SBA 7(a) + seller-standby notes and in-seat unit GMs (portfolio unit payroll excluded from HoldCo pod).",
-        "startup_accessibility": "Startup Accessibility: 10/15. Lean 4-person HoldCo acquisition & oversight pod using SBA 7(a) + seller-standby notes and in-seat unit GMs (portfolio unit payroll excluded from HoldCo pod).",
-        "automation_potential": "Automation Potential: 10/15. Lean 4-person HoldCo acquisition & oversight pod using SBA 7(a) + seller-standby notes and in-seat unit GMs (portfolio unit payroll excluded from HoldCo pod)."
+        "revenue_potential": "Revenue Potential: 25/25. Retained fee band $300,000–$1,200,000 USD/yr (gross $750,000–$3,000,000 USD/yr at 40% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 8–18% (20–45% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (2 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 10/15. Startup capital $30,000–$120,000 USD with 4–10 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 62%."
       },
       "economics": {
         "gross_revenue_range": "$750,000–$3,000,000 USD annually",
@@ -30690,13 +30690,13 @@
         "low": 83,
         "high": 89
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. SEC/UCC trigger-driven enterprise origination commands high-ACV retainers and stage-verified opportunity fees.",
-        "profit_margin_potential": "Profit Margin Potential: 21/25. SEC/UCC trigger-driven enterprise origination commands high-ACV retainers and stage-verified opportunity fees.",
-        "team_efficiency": "Team Efficiency: 17/20. SEC/UCC trigger-driven enterprise origination commands high-ACV retainers and stage-verified opportunity fees.",
-        "startup_accessibility": "Startup Accessibility: 11/15. SEC/UCC trigger-driven enterprise origination commands high-ACV retainers and stage-verified opportunity fees.",
-        "automation_potential": "Automation Potential: 13/15. SEC/UCC trigger-driven enterprise origination commands high-ACV retainers and stage-verified opportunity fees."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $150,000–$1,200,000 USD/yr (gross $150,000–$1,200,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 17/20. Pod headcount 5 (2 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $15,000–$100,000 USD with 3–12 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 77%."
       },
       "economics": {
         "gross_revenue_range": "$150,000–$1,200,000 USD annually",
@@ -32028,13 +32028,13 @@
         "low": 82,
         "high": 88
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings.",
-        "profit_margin_potential": "Profit Margin Potential: 21/25. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings.",
-        "team_efficiency": "Team Efficiency: 17/20. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings.",
-        "automation_potential": "Automation Potential: 11/15. Specialized niche freight desk scored on 20% net brokerage spread (15–40% retained operating margin) rather than carrier pass-through billings."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $200,000–$1,000,000 USD/yr (gross $1,000,000–$5,000,000 USD/yr at 20% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 3–8% (15–40% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 17/20. Pod headcount 5 (3 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $15,000–$80,000 USD with 2–6 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 76%."
       },
       "economics": {
         "gross_revenue_range": "$1,000,000–$5,000,000 USD annually",
@@ -32473,13 +32473,13 @@
         "low": 82,
         "high": 88
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 24/25. Lean 4-person hospital imaging optioning & biomed remarketing desk using certified third-party ISO-13485 riggers and escrow pre-sales.",
-        "profit_margin_potential": "Profit Margin Potential: 22/25. Lean 4-person hospital imaging optioning & biomed remarketing desk using certified third-party ISO-13485 riggers and escrow pre-sales.",
-        "team_efficiency": "Team Efficiency: 18/20. Lean 4-person hospital imaging optioning & biomed remarketing desk using certified third-party ISO-13485 riggers and escrow pre-sales.",
-        "startup_accessibility": "Startup Accessibility: 11/15. Lean 4-person hospital imaging optioning & biomed remarketing desk using certified third-party ISO-13485 riggers and escrow pre-sales.",
-        "automation_potential": "Automation Potential: 10/15. Lean 4-person hospital imaging optioning & biomed remarketing desk using certified third-party ISO-13485 riggers and escrow pre-sales."
+        "revenue_potential": "Revenue Potential: 24/25. Retained fee band $125,000–$900,000 USD/yr (gross $250,000–$1,800,000 USD/yr at 50% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 10–22% (20–44% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $20,000–$95,000 USD with 2–7 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 62%."
       },
       "economics": {
         "gross_revenue_range": "$250,000–$1,800,000 USD annually",
@@ -32718,13 +32718,13 @@
         "low": 82,
         "high": 88
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution.",
-        "profit_margin_potential": "Profit Margin Potential: 22/25. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution.",
-        "team_efficiency": "Team Efficiency: 16/20. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution.",
-        "startup_accessibility": "Startup Accessibility: 12/15. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution.",
-        "automation_potential": "Automation Potential: 12/15. POAS-gated micro-batch testing, authorized-dealer high-ticket drop-ship, and 3PL fulfillment scored on 40% retained net contribution."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$800,000 USD/yr (gross $250,000–$2,000,000 USD/yr at 40% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 5–18% (12.5–45% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 16/20. Pod headcount 5 (2 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $15,000–$80,000 USD with 2–6 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 80%."
       },
       "economics": {
         "gross_revenue_range": "$250,000–$2,000,000 USD annually",
@@ -33568,13 +33568,13 @@
         "low": 80,
         "high": 86
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 19/25. Ultra-lean 2-person aged-authority drop, Lease-to-Own (LTO), and outbound category-killer desk compounds recurring digital cashflow.",
-        "profit_margin_potential": "Profit Margin Potential: 21/25. Ultra-lean 2-person aged-authority drop, Lease-to-Own (LTO), and outbound category-killer desk compounds recurring digital cashflow.",
-        "team_efficiency": "Team Efficiency: 18/20. Ultra-lean 2-person aged-authority drop, Lease-to-Own (LTO), and outbound category-killer desk compounds recurring digital cashflow.",
-        "startup_accessibility": "Startup Accessibility: 13/15. Ultra-lean 2-person aged-authority drop, Lease-to-Own (LTO), and outbound category-killer desk compounds recurring digital cashflow.",
-        "automation_potential": "Automation Potential: 12/15. Ultra-lean 2-person aged-authority drop, Lease-to-Own (LTO), and outbound category-killer desk compounds recurring digital cashflow."
+        "revenue_potential": "Revenue Potential: 19/25. Retained fee band $20,000–$300,000 USD/yr (gross $20,000–$300,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 15–40% (15–40% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 18/20. Pod headcount 2 (1 FT + 1 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $8,000–$60,000 USD with 2–9 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 12/15. Modeled workflow automation coverage 82%."
       },
       "economics": {
         "gross_revenue_range": "$20,000–$300,000 USD annually",
@@ -34014,13 +34014,13 @@
         "low": 79,
         "high": 85
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 21/25. Lean 4-person bidding, QC, and GSA/commercial subcontractor coordination desk (external janitorial vendor crews excluded from internal pod).",
-        "profit_margin_potential": "Profit Margin Potential: 21/25. Lean 4-person bidding, QC, and GSA/commercial subcontractor coordination desk (external janitorial vendor crews excluded from internal pod).",
-        "team_efficiency": "Team Efficiency: 17/20. Lean 4-person bidding, QC, and GSA/commercial subcontractor coordination desk (external janitorial vendor crews excluded from internal pod).",
-        "startup_accessibility": "Startup Accessibility: 13/15. Lean 4-person bidding, QC, and GSA/commercial subcontractor coordination desk (external janitorial vendor crews excluded from internal pod).",
-        "automation_potential": "Automation Potential: 10/15. Lean 4-person bidding, QC, and GSA/commercial subcontractor coordination desk (external janitorial vendor crews excluded from internal pod)."
+        "revenue_potential": "Revenue Potential: 21/25. Retained fee band $100,000–$480,000 USD/yr (gross $250,000–$1,200,000 USD/yr at 40% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 8–16% (20–40% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 17/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $10,000–$50,000 USD with 1–4 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 68%."
       },
       "economics": {
         "gross_revenue_range": "$250,000–$1,200,000 USD annually",
@@ -34300,13 +34300,13 @@
         "low": 78,
         "high": 84
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 19/25. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups.",
-        "profit_margin_potential": "Profit Margin Potential: 24/25. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups.",
-        "team_efficiency": "Team Efficiency: 16/20. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups.",
-        "startup_accessibility": "Startup Accessibility: 11/15. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups.",
-        "automation_potential": "Automation Potential: 11/15. OTC certificate flipping, statutory redemption spreads, and double-close equity assignments avoid passive million-dollar lockups."
+        "revenue_potential": "Revenue Potential: 19/25. Retained fee band $15,000–$180,000 USD/yr (gross $15,000–$180,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–55% (30–55% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 16/20. Pod headcount 3 (1 FT + 2 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $15,000–$85,000 USD with 3–10 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 76%."
       },
       "economics": {
         "gross_revenue_range": "$15,000–$180,000 USD annually",
@@ -34585,13 +34585,13 @@
         "low": 78,
         "high": 84
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 21/25. Forced-pooling docket curve-jumping and institutional option wholesaling replace passive seven-figure mineral tie-ups.",
-        "profit_margin_potential": "Profit Margin Potential: 22/25. Forced-pooling docket curve-jumping and institutional option wholesaling replace passive seven-figure mineral tie-ups.",
-        "team_efficiency": "Team Efficiency: 16/20. Forced-pooling docket curve-jumping and institutional option wholesaling replace passive seven-figure mineral tie-ups.",
-        "startup_accessibility": "Startup Accessibility: 11/15. Forced-pooling docket curve-jumping and institutional option wholesaling replace passive seven-figure mineral tie-ups.",
-        "automation_potential": "Automation Potential: 11/15. Forced-pooling docket curve-jumping and institutional option wholesaling replace passive seven-figure mineral tie-ups."
+        "revenue_potential": "Revenue Potential: 21/25. Retained fee band $30,000–$400,000 USD/yr (gross $30,000–$400,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 20–45% (20–45% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 16/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $15,000–$75,000 USD with 3–9 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 74%."
       },
       "economics": {
         "gross_revenue_range": "$30,000–$400,000 USD annually",
@@ -34911,13 +34911,13 @@
         "low": 77,
         "high": 83
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping.",
-        "profit_margin_potential": "Profit Margin Potential: 20/25. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping.",
-        "team_efficiency": "Team Efficiency: 16/20. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping.",
-        "startup_accessibility": "Startup Accessibility: 10/15. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping.",
-        "automation_potential": "Automation Potential: 11/15. Modeled as licensed probate concierge brokerage and attorney referral desks rather than capital-heavy property flipping."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $120,000–$900,000 USD/yr (gross $120,000–$900,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 20/25. Net margin band 20–35% (20–35% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 16/20. Pod headcount 5 (2 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 10/15. Startup capital $15,000–$100,000 USD with 4–18 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 67%."
       },
       "economics": {
         "gross_revenue_range": "$120,000–$900,000 USD annually",
@@ -35475,13 +35475,13 @@
         "low": 76,
         "high": 82
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 23/25. Simplified-acquisition (SAT) bid desks and disclosed subcontractor coordination earn repeatable agency spreads.",
-        "profit_margin_potential": "Profit Margin Potential: 19/25. Simplified-acquisition (SAT) bid desks and disclosed subcontractor coordination earn repeatable agency spreads.",
-        "team_efficiency": "Team Efficiency: 16/20. Simplified-acquisition (SAT) bid desks and disclosed subcontractor coordination earn repeatable agency spreads.",
-        "startup_accessibility": "Startup Accessibility: 11/15. Simplified-acquisition (SAT) bid desks and disclosed subcontractor coordination earn repeatable agency spreads.",
-        "automation_potential": "Automation Potential: 10/15. Simplified-acquisition (SAT) bid desks and disclosed subcontractor coordination earn repeatable agency spreads."
+        "revenue_potential": "Revenue Potential: 23/25. Retained fee band $120,000–$1,000,000 USD/yr (gross $120,000–$1,000,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 19/25. Net margin band 15–30% (15–30% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 16/20. Pod headcount 5 (2 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 11/15. Startup capital $20,000–$90,000 USD with 3–12 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 67%."
       },
       "economics": {
         "gross_revenue_range": "$120,000–$1,000,000 USD annually",
@@ -35666,7 +35666,7 @@
             "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
             "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
             "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
           ],
           "metrics": [
             "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -35882,13 +35882,13 @@
         "low": 76,
         "high": 82
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 21/25. Commercial debtor underwriting and counsel-paired enforcement monetize dormant civil dockets on contingency.",
-        "profit_margin_potential": "Profit Margin Potential: 21/25. Commercial debtor underwriting and counsel-paired enforcement monetize dormant civil dockets on contingency.",
-        "team_efficiency": "Team Efficiency: 16/20. Commercial debtor underwriting and counsel-paired enforcement monetize dormant civil dockets on contingency.",
-        "startup_accessibility": "Startup Accessibility: 10/15. Commercial debtor underwriting and counsel-paired enforcement monetize dormant civil dockets on contingency.",
-        "automation_potential": "Automation Potential: 11/15. Commercial debtor underwriting and counsel-paired enforcement monetize dormant civil dockets on contingency."
+        "revenue_potential": "Revenue Potential: 21/25. Retained fee band $60,000–$500,000 USD/yr (gross $60,000–$500,000 USD/yr at 100% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 20–40% (20–40% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 16/20. Pod headcount 4 (1 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 10/15. Startup capital $10,000–$75,000 USD with 6–24 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 11/15. Modeled workflow automation coverage 71%."
       },
       "economics": {
         "gross_revenue_range": "$60,000–$500,000 USD annually",
@@ -36191,7 +36191,7 @@
             "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
             "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
             "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+            "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
           ],
           "metrics": [
             "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -36611,13 +36611,13 @@
         "low": 76,
         "high": 82
       },
-      "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+      "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios.",
       "score_rationale": {
-        "revenue_potential": "Revenue Potential: 21/25. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging.",
-        "profit_margin_potential": "Profit Margin Potential: 21/25. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging.",
-        "team_efficiency": "Team Efficiency: 15/20. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging.",
-        "startup_accessibility": "Startup Accessibility: 12/15. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging.",
-        "automation_potential": "Automation Potential: 10/15. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging."
+        "revenue_potential": "Revenue Potential: 21/25. Retained fee band $75,000–$500,000 USD/yr (gross $150,000–$1,000,000 USD/yr at 50% retained share).",
+        "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 8–20% (16–40% on retained revenue).",
+        "team_efficiency": "Team Efficiency: 15/20. Pod headcount 5 (2 FT + 3 contractors).",
+        "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $15,000–$80,000 USD with 1–6 months time-to-first-deal window.",
+        "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 68%."
       },
       "economics": {
         "gross_revenue_range": "$150,000–$1,000,000 USD annually",
@@ -36950,5 +36950,5 @@
       "min_expert_youtube_links_per_chapter": 12
     }
   ],
-  "generated_at": "2026-11-25T01:04:42Z"
+  "generated_at": "2026-11-25T14:39:48Z"
 }

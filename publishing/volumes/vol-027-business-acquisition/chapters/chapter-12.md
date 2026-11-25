@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators converge on one rule for the first 100 days: don't break the business. Stabilize cash, people and controls before accelerating, tell employees before customers, and keep the market from seeing a blackout. Lighthouse Capital wants a 13-week cash forecast live within two weeks, dual bank signatures by Day 15, and a close of 10 business days or less for three straight months by Day 100. Walker Deibel reports revenue fell 5-10% in the year after each of seven acquisitions, so the plan must survive a stress test. Deibel's roll-up model centralizes back office, buys at 4-5x and targets 7-7.5x exits. The fights are about timing: Deibel has watched drastic early change both create value and wreck a personally guaranteed loan, while Middle Market Smart warns that delaying hard decisions is a top integration mistake.
+Operators converge on one rule for the first 100 days: don't break the business. Stabilize cash, people and controls before accelerating, tell employees before customers, and keep the market from seeing a blackout. Lighthouse Capital wants a 13-week cash forecast live within two weeks, dual bank signatures by Day 15, and a close of 10 business days or less for three straight months by Day 100. Walker Deibel reports revenue fell 5-10% in the year after each of seven acquisitions, so the plan must survive a stress test. Deibel's roll-up model centralizes back office, buys at 4-5x and targets 7-7.5x exits. The fights are about timing: Deibel has watched drastic early change both create value and wreck a personally guaranteed loan, while Middle Market Smart warns that delaying hard decisions is a top integration mistake. [Walker Deibel — fFDPLnXTi0o @ 00:03:19]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| 13-Week Cash Forecast Go-Live Deadline | Live within 2 weeks of closing; red flag at a gap above 10% for two consecutive weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lighthouse Capital ([OwAOc9xgv9U @ 00:00:51]) |
-| Month-End Close Target By Day 100 | 10 business days or less for 3 consecutive months; red flag above 15 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lighthouse Capital ([OwAOc9xgv9U @ 00:01:55]) |
-| Post-Acquisition Revenue Dip | Revenue fell 5-10% in the year after every one of 7 acquisitions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Walker Deibel ([fFDPLnXTi0o @ 00:06:22]) |
-| Lead Flow Loss From Going Dark | Lead flow dipped 40% within 3 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Strategy Leaders Inc. ([OeJwN9bz5dE @ 00:12:31]) |
+| 13-Week Cash Forecast Go-Live Deadline | Live within 2 weeks of closing; red flag at a gap above 10% for two consecutive weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lighthouse Capital — OwAOc9xgv9U @ 00:00:51] |
+| Month-End Close Target By Day 100 | 10 business days or less for 3 consecutive months; red flag above 15 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lighthouse Capital — OwAOc9xgv9U @ 00:01:55] |
+| Post-Acquisition Revenue Dip | Revenue fell 5-10% in the year after every one of 7 acquisitions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Walker Deibel — fFDPLnXTi0o @ 00:06:22] |
+| Lead Flow Loss From Going Dark | Lead flow dipped 40% within 3 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Strategy Leaders Inc. — OeJwN9bz5dE @ 00:12:31] |
 
 ## 1. The Practitioner Consensus: Stabilize, See the Cash, Sequence the People
 

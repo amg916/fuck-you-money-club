@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Commercial loan brokers still operate unlicensed in most states, but practitioners agree the gap is closing. Jonathan Mills Patrick brokered from Tennessee unlicensed and routes licensing-state deals through a licensed associate for a referral fee. Funder Intel tracks a California bill requiring a $500 to $1,000 license and $25,000 net worth by July 2028, and the Texas OCCC sets NMLS registration for sales-based financing by December 31, 2026. Securities lawyers draw a hard line at selling someone else's security, where a $25,000 fee on a $1 million raise can become a $1 million rescission judgment. Commercial Loan Broker Institute frames positioning as lender trust: build the network first, add two new lenders a month, and pass five lender screens. Practitioners split on which Texas auto-debit rule version to adopt and on whether a 50-state patchwork stifles innovation.
+Commercial loan brokers still operate unlicensed in most states, but practitioners agree the gap is closing. Jonathan Mills Patrick brokered from Tennessee unlicensed and routes licensing-state deals through a licensed associate for a referral fee. Funder Intel tracks a California bill requiring a $500 to $1,000 license and $25,000 net worth by July 2028, and the Texas OCCC sets NMLS registration for sales-based financing by December 31, 2026. Securities lawyers draw a hard line at selling someone else's security, where a $25,000 fee on a $1 million raise can become a $1 million rescission judgment. Commercial Loan Broker Institute frames positioning as lender trust: build the network first, add two new lenders a month, and pass five lender screens. Practitioners split on which Texas auto-debit rule version to adopt and on whether a 50-state patchwork stifles innovation. [Funder Intel — jCWdtQmKTiU @ 00:00:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| California Commercial Finance License Cost | $500 to $1,000 plus $25,000 net worth | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Funder Intel ([jCWdtQmKTiU @ 00:00:34]) |
-| Texas Sales-Based Financing Registration Deadline | December 31, 2026 via NMLS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Texas Office of Consumer Credit Commissioner ([rhDEWGC8KqM @ 00:06:28]) |
-| Unlicensed Securities Sale Rescission Exposure | $25,000 fee earned on $1M raised becomes a $1M judgment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Trowbridge Law Group ([8p8VFFvdliQ @ 00:07:22]) |
-| Annual Lender Network Growth Target | 15 to 20 percent new lenders per year, about 2 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Loan Broker Institute ([tgEHrpyZE9U @ 00:11:45]) |
+| California Commercial Finance License Cost | $500 to $1,000 plus $25,000 net worth | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Funder Intel — jCWdtQmKTiU @ 00:00:34] |
+| Texas Sales-Based Financing Registration Deadline | December 31, 2026 via NMLS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Texas Office of Consumer Credit Commissioner — rhDEWGC8KqM @ 00:06:28] |
+| Unlicensed Securities Sale Rescission Exposure | $25,000 fee earned on $1M raised becomes a $1M judgment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Trowbridge Law Group — 8p8VFFvdliQ @ 00:07:22] |
+| Annual Lender Network Growth Target | 15 to 20 percent new lenders per year, about 2 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Loan Broker Institute — tgEHrpyZE9U @ 00:11:45] |
 
 ## Section 1: The Practitioner Consensus
 

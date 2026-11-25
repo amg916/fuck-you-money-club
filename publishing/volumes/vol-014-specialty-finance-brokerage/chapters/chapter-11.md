@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokers and lenders across the field agree that DSCR is the gatekeeper metric: divide what the property earns by what the debt costs, and if the answer clears the lender's bar, personal income, W-2s and tax returns stop mattering. Small-balance DSCR lenders like Ryan Marks, Andrew Russell and Brandon Turner qualify on gross market rent against full PITI, with a 1.0 floor at SEI Mortgage and a 1.2 target at Turner's shop, while commercial underwriters such as Trevor Calton, Tactica RES and Chalkboard Real Estate size loans off NOI at 1.2 to 1.25x. Once a deal crosses five units, Marks reports 680 credit, 25% down and six months reserves. The sharpest split is debt yield: Academy For Commercial Lending argues it, not DSCR, separated CMBS loans that refinanced cleanly (13.3% to 14.4%) from sub-10% failures.
+Brokers and lenders across the field agree that DSCR is the gatekeeper metric: divide what the property earns by what the debt costs, and if the answer clears the lender's bar, personal income, W-2s and tax returns stop mattering. Small-balance DSCR lenders like Ryan Marks, Andrew Russell and Brandon Turner qualify on gross market rent against full PITI, with a 1.0 floor at SEI Mortgage and a 1.2 target at Turner's shop, while commercial underwriters such as Trevor Calton, Tactica RES and Chalkboard Real Estate size loans off NOI at 1.2 to 1.25x. Once a deal crosses five units, Marks reports 680 credit, 25% down and six months reserves. The sharpest split is debt yield: Academy For Commercial Lending argues it, not DSCR, separated CMBS loans that refinanced cleanly (13.3% to 14.4%) from sub-10% failures. [Eli the DSCR Pro — 6P1p0e_NBxs @ 00:04:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Five-Plus Unit DSCR Entry Box | 680 credit score, 25% minimum down, 6 months PITI reserves, 1.0 DSCR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SEI Mortgage - Ryan Marks ([OOFsomPO_Mc @ 00:02:05]) |
-| Rent Gap Between Approval and Rejection | $11 per unit ($1,211 vs $1,200 a side; 1.19 vs 1.2 DSCR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brandon Turner \| Real Estate Investor ([-W2ThDxeu-o @ 00:09:19]) |
-| Debt Yield at Maturity: Paid vs Unpaid CMBS | 13.3% to 14.4% paid on schedule; sub-10% failed to pay off | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Academy For Commercial Lending ([NHfs2vBPCys @ 00:03:06]) |
-| Maximum Debt Service From NOI at 1.25x | $100,000 NOI / 1.25 = $80,000 annual ($6,667 monthly) maximum debt service | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Real Estate Finance Academy with Trevor Calton ([2cFIwSgUOQM @ 00:01:38]) |
+| Five-Plus Unit DSCR Entry Box | 680 credit score, 25% minimum down, 6 months PITI reserves, 1.0 DSCR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SEI Mortgage - Ryan Marks — OOFsomPO_Mc @ 00:02:05] |
+| Rent Gap Between Approval and Rejection | $11 per unit ($1,211 vs $1,200 a side; 1.19 vs 1.2 DSCR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brandon Turner \| [Real Estate Investor — -W2ThDxeu-o @ 00:09:19] |
+| Debt Yield at Maturity: Paid vs Unpaid CMBS | 13.3% to 14.4% paid on schedule; sub-10% failed to pay off | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Academy For Commercial Lending — NHfs2vBPCys @ 00:03:06] |
+| Maximum Debt Service From NOI at 1.25x | $100,000 NOI / 1.25 = $80,000 annual ($6,667 monthly) maximum debt service | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Real Estate Finance Academy with Trevor Calton — 2cFIwSgUOQM @ 00:01:38] |
 
 ## The Practitioner Consensus
 

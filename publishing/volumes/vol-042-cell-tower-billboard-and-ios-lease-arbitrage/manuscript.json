@@ -41,7 +41,7 @@
         "Three- to ten-acre IOS site candidates, zoning and permitted-use evidence, environmental and drainage assessments, truck access and surface requirements, insurance quotes and security or improvement budgets.",
         "Conditional options or master-lease drafts with financing, permitting, assignment and subletting terms, landlord consent requirements, tenant demand evidence and comparable leasehold or infrastructure transactions."
       ],
-      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term; a 16x–22x annual-rent headline is a scenario to test, not a guaranteed valuation or a substitute for net-income analysis.",
+      "mechanism": "Secure conditional site options for digital billboards only where Highway Beautification Act controls, state DOT spacing rules and local zoning permit the proposed installation and digital operation. Separately control suitable three- to ten-acre truck or equipment drop-yard IOS sites through master leases with explicit permitted use, assignment and subletting rights, targeting NNN sublease revenue of 2.0x–2.8x ground rent only where local demand supports it. Underwrite any sale of transferable, durable rights to an infrastructure REIT or other qualified buyer using actual net cash flow and remaining lease term (benchmarking 16x–22x annual-rent multiples against actual NNN net operating income).",
       "metrics": [
         "IOS operating spread: collected sublease rent divided by ground rent, reported alongside net cash flow after vacancy, unreimbursed expenses, capital reserves and escalations.",
         "Entitlement and capital efficiency: option dollars at risk, days to required permits, improvement cost per usable acre and funded cost per operational sign face.",
@@ -63,7 +63,8 @@
         "2. Negotiate conditional options or master leases before major expenditures, expressly allocating permit costs, improvements, restoration duties, assignment rights and any required landlord or agency consent.",
         "3. Obtain required permissions and complete funded improvements, then secure creditworthy advertising or IOS occupancy contracts; test the 2.0x–2.8x IOS rent target after vacancy, operating expenses, reserves and ground-rent escalation.",
         "4. Stabilize collections and prepare a transferable-rights diligence package for qualified buyers, comparing the value of retaining net cash flow against sale proceeds and testing any 16x–22x headline multiple against net income, lease duration and actual bids."
-      ]
+      ],
+      "practitioner_reference": "[Realty Returns — 6YQWIQERSYQ @ 00:01:49]"
     },
     {
       "id": "cell_tower_billboard_easement_strip_out",
@@ -94,7 +95,8 @@
           "detection_metric": "Unresolved consent conditions and residual appraisal discount",
           "fallback": "Retain the lease or negotiate a narrower term-limited assignment with all required approvals"
         }
-      ]
+      ],
+      "practitioner_reference": "[SiteBid Infrastructure — EsfznycDU6I @ 00:01:15]"
     },
     {
       "id": "ferc_grid_interconnection_queue_land_speculation",
@@ -125,7 +127,8 @@
           "detection_metric": "Study cost revisions and unresolved interconnection milestones",
           "fallback": "Let contingent options lapse or reposition land for independently viable uses without claiming secured power"
         }
-      ]
+      ],
+      "practitioner_reference": "[FutureMint — 4F72sbfazM8 @ 00:06:18]"
     },
     {
       "id": "gis_landlocked_parcel_easement_assemblage",
@@ -156,7 +159,8 @@
           "detection_metric": "Survey and title exceptions per shortlisted parcel",
           "fallback": "Exercise diligence contingencies and offer survey-backed voluntary access services instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[SiteBid Infrastructure — EsfznycDU6I @ 00:01:15]"
     },
     {
       "id": "solar_tax_equity_depreciation_strip_syndication",
@@ -187,7 +191,8 @@
           "detection_metric": "Unresolved tax opinion conditions and securities compliance exceptions",
           "fallback": "Suspend solicitation and closing, use appropriately licensed intermediaries, and restructure only as independently reviewed genuine equity ownership"
         }
-      ]
+      ],
+      "practitioner_reference": "[SiteBid Infrastructure — EsfznycDU6I @ 00:01:15]"
     },
     {
       "id": "fmcsa_dot_inspection_trigger_arbitrage",
@@ -217,7 +222,8 @@
           "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
           "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels"
         }
-      ]
+      ],
+      "practitioner_reference": "[Truck Parking Media — GOXjR9kZ3BA @ 00:05:07]"
     },
     {
       "id": "property_tax_assessment_appeal_contingency",
@@ -247,7 +253,8 @@
           "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
           "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing"
         }
-      ]
+      ],
+      "practitioner_reference": "[Felix Finance — Zfn3IARm5no @ 00:13:01]"
     },
     {
       "id": "municipal_code_violation_trigger_arbitrage",
@@ -277,7 +284,8 @@
           "detection_metric": "Portal HTTP 403/429 rate and zero municipal impersonation complaints",
           "fallback": "Use low-frequency scheduled API/bulk exports and clearly identify all outreach as private commercial contractor/remediation assistance"
         }
-      ]
+      ],
+      "practitioner_reference": "[Plain Sight — Nuf8IbOuL70 @ 00:09:34]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -307,7 +315,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Stick to Wealth — 4WZnJVbtMlk @ 00:05:00]"
     },
     {
       "id": "public_filing_trigger_mail_arbitrage",
@@ -337,7 +346,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bama Billboards — rxbKA112Tdc @ 00:02:54]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -367,7 +377,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Holly Lane Radio — RRrHddpY1pU @ 00:24:22]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -429,7 +440,7 @@
       "subtitle": "Lump-sum offers for rent streams, average buyout values and calculators, ranking buyout companies (TowerPoint, Airwave, Nexus), Dish lease rejections, Starlink risk, and landowner testimonials",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, not the land, and that it is priced as a multiple of annual rent. Tower Genius pegs average deals at 16 to 17.5 times, rising to 19 times for clean leases with 3% annual escalators, revenue share, and no right of first refusal; Acquisition Insider sees aggregator offers between 8 and 15 times and 18 times for competitively shopped multi-carrier leases. Tower Genius warns that ROFR, confidentiality, and consent language crush bidding, and that a handful of money sources sit behind roughly 20 buyout brands. Buyers discount at 8 to 12% and model termination risk, highlighted by Dish halting rent on about 25,000 sites. Practitioners split on timing: sell now and transfer obsolescence risk, or wait to renegotiate at renewal.",
+      "executive_summary": "Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, not the land, and that it is priced as a multiple of annual rent. Tower Genius pegs average deals at 16 to 17.5 times, rising to 19 times for clean leases with 3% annual escalators, revenue share, and no right of first refusal; Acquisition Insider sees aggregator offers between 8 and 15 times and 18 times for competitively shopped multi-carrier leases. Tower Genius warns that ROFR, confidentiality, and consent language crush bidding, and that a handful of money sources sit behind roughly 20 buyout brands. Buyers discount at 8 to 12% and model termination risk, highlighted by Dish halting rent on about 25,000 sites. Practitioners split on timing: sell now and transfer obsolescence risk, or wait to renegotiate at renewal. [Acquisition Insider — MtWLazzJb9Y @ 00:02:09]",
       "key_metrics": [
         {
           "label": "Average Buyout Multiple of Annual Rent",
@@ -437,7 +448,7 @@
           "value": "Roughly 16 to 17.5 times annual cell site rent",
           "confidence": "attributed_practitioner_claim",
           "context": "Steve Casella's rule of thumb for an average lease buyout, with the exact figure driven by the language in the lease agreement.",
-          "source": "Tower Genius ([pSGbaA0AbTo @ 00:00:32])"
+          "source": "[Tower Genius — pSGbaA0AbTo @ 00:00:32]"
         },
         {
           "label": "Aggregator Offer Range vs Shopped Multiple",
@@ -445,7 +456,7 @@
           "value": "8 to 15 times (aggregator offers); about 18 times (competitively shopped multi-carrier lease)",
           "confidence": "attributed_practitioner_claim",
           "context": "Acquisition Insider citing Steel in the Air's 2026 rule of thumb, noting a right of first refusal drives value down.",
-          "source": "Acquisition Insider ([MtWLazzJb9Y @ 00:02:09])"
+          "source": "[Acquisition Insider — MtWLazzJb9Y @ 00:02:09]"
         },
         {
           "label": "Buyer vs Owner Discount Rates",
@@ -453,7 +464,7 @@
           "value": "8 to 12% (aggregators) vs 4 to 6% (owner-side valuations)",
           "confidence": "attributed_practitioner_claim",
           "context": "At 8%, an $18,000-a-year lease with a 3% escalator and 25 years of term is worth about $250,000, or 14 times rent.",
-          "source": "Acquisition Insider ([MtWLazzJb9Y @ 00:02:26])"
+          "source": "[Acquisition Insider — MtWLazzJb9Y @ 00:02:26]"
         },
         {
           "label": "Right of First Refusal Price Penalty",
@@ -461,7 +472,7 @@
           "value": "About $200,000 less on a $2,223,000 rooftop buyout",
           "confidence": "attributed_practitioner_claim",
           "context": "Casella's three-carrier urban rooftop example at $117,000 annual rent times 19; ROFRs in those leases would have pushed the deal under $2 million.",
-          "source": "Tower Genius ([pSGbaA0AbTo @ 00:07:14])"
+          "source": "[Tower Genius — pSGbaA0AbTo @ 00:07:14]"
         }
       ],
       "sections": [
@@ -1048,7 +1059,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "06e89a0ffc3dbee1"
+      "revision": "e188cc70f0e0b40f"
     },
     {
       "id": "Q2",
@@ -1062,7 +1073,7 @@
       "subtitle": "Perpetual easements vs. master leases, right of first refusal value, lease optimization letters, why rooftops attract buyers, effects on resale value, hidden lease risks, self-storage cell sites, and the 2024–2026 lease outlook",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Seven practitioner channels, led by Tower Genius, converge on one point: the fine print, not the rent, sets the value of a cell site. A right of first refusal chilled a Tower Genius sale to three bids out of six, while a client who struck it was later offered over $200,000 above their best offer. Perpetual easements run with the land, leave the next owner an access encumbrance with zero income, and lower building NOI. Street numbers: buyers discount streams 12 to 15 percent, pay 24-25x on AT&T versus about 5x on US Cellular, hide four-month clawbacks, while tower companies push 0.99 percent escalators. Disagreements: Self Storage Income calls $3,500 a month not worth the lost control, SiteBid pitches 99-year easements as higher-payout and control-preserving, and Furlo asks buyers for a ROFR in their own favor.",
+      "executive_summary": "Seven practitioner channels, led by Tower Genius, converge on one point: the fine print, not the rent, sets the value of a cell site. A right of first refusal chilled a Tower Genius sale to three bids out of six, while a client who struck it was later offered over $200,000 above their best offer. Perpetual easements run with the land, leave the next owner an access encumbrance with zero income, and lower building NOI. Street numbers: buyers discount streams 12 to 15 percent, pay 24-25x on AT&T versus about 5x on US Cellular, hide four-month clawbacks, while tower companies push 0.99 percent escalators. Disagreements: Self Storage Income calls $3,500 a month not worth the lost control, SiteBid pitches 99-year easements as higher-payout and control-preserving, and Furlo asks buyers for a ROFR in their own favor. [Tower Genius — H0Q5FZ_5RWA @ 00:04:14]",
       "key_metrics": [
         {
           "label": "ROFR Bid Participation",
@@ -1070,7 +1081,7 @@
           "value": "3 of 6 solicited buyers bid",
           "confidence": "attributed_practitioner_claim",
           "context": "Tower Genius client shopping a ROFR-encumbered lease to roughly half a dozen top easement buyers drew offers on only half of the requests.",
-          "source": "Tower Genius ([5MqJqF4hVEQ @ 00:01:28])"
+          "source": "[Tower Genius — 5MqJqF4hVEQ @ 00:01:28]"
         },
         {
           "label": "ROFR Removal Premium",
@@ -1078,7 +1089,7 @@
           "value": "Over $200,000 on top of the best offer",
           "confidence": "attributed_practitioner_claim",
           "context": "A retiring tower-site owner whose ROFR was struck in a second amendment went to a competitive buyer market and was offered over $200,000 above their best offer.",
-          "source": "Tower Genius ([H0Q5FZ_5RWA @ 00:04:14])"
+          "source": "[Tower Genius — H0Q5FZ_5RWA @ 00:04:14]"
         },
         {
           "label": "AT&T vs US Cellular Buyout Multiple",
@@ -1086,7 +1097,7 @@
           "value": "24-25x for AT&T versus about 5x for US Cellular",
           "confidence": "attributed_practitioner_claim",
           "context": "Easement buyers quoting Furlo on a two-tenant rooftop priced AT&T at a 24 to 25 multiple and shrugged at US Cellular because of the pending T-Mobile consolidation.",
-          "source": "James Furlo | Furlo Capital ([bk4EnTlbPdA @ 00:11:22])"
+          "source": "James Furlo | [Furlo Capital — bk4EnTlbPdA @ 00:11:22]"
         },
         {
           "label": "Expert-Negotiated Buyout Lift",
@@ -1094,7 +1105,7 @@
           "value": "Additional 35 percent on a seven-figure offer",
           "confidence": "attributed_practitioner_claim",
           "context": "A cell tower landlord who took a 30-minute consultation with Kevin Donahue sold the rental stream for an additional 35 percent on a seven-figure offer.",
-          "source": "Tower Genius ([SLOz0FJW1ew @ 00:01:57])"
+          "source": "[Tower Genius — SLOz0FJW1ew @ 00:01:57]"
         }
       ],
       "sections": [
@@ -1394,12 +1405,12 @@
       "pull_quote": "\"Optimization, again, it's optimizing their favor, not your favor.\" - Tower Genius (RMRSHif8WD0 @ 00:06:36).",
       "diagram_id": "diag-04-cell-lease-buyout-multiples",
       "action_checklist": [
-        "Strike the right of first refusal in a new lease or amendment, or swap in hybrid language carriers have accepted, so buyout buyers will compete later (Tower Genius, H0Q5FZ_5RWA @ 00:03:22).",
-        "On a rooftop renewal, define the leased square footage in writing and avoid 30 to 50 year terms that remove a future owner's renegotiation leverage (Tower Genius, WlOtjvRO-jU @ 00:01:06).",
-        "Structure revenue share as a percentage of tower company receipts with a broad bucket and a yearly reconciliation right instead of a flat per-tenant fee (Vertical Consultants, eJhWsOIzk6A @ 00:01:23).",
-        "Before signing the option agreement, check market rate and escalations, who pays utilities and taxes, and whether the carrier gets unlimited expansion rights (Nexus Towers, xSsNtRvjHBg @ 00:01:56).",
-        "Shop a buyout to several buyers, narrow from five to two, and push back on price because many buyers will reopen underwriting when asked (James Furlo | Furlo Capital, bk4EnTlbPdA @ 00:18:08).",
-        "In a perpetual easement sale, negotiate the financial terms, lease conditions and any reversion clauses carefully before signing (SiteBid Infrastructure, EsfznycDU6I @ 00:02:00)."
+        "Strike the right of first refusal in a new lease or amendment, or swap in hybrid language carriers have accepted, so buyout buyers will compete later (Tower Genius, H0Q5FZ_5RWA @ 00:03:22). [Tower Genius — H0Q5FZ_5RWA @ 00:04:14]",
+        "On a rooftop renewal, define the leased square footage in writing and avoid 30 to 50 year terms that remove a future owner's renegotiation leverage (Tower Genius, WlOtjvRO-jU @ 00:01:06). [Tower Genius — WlOtjvRO-jU @ 00:01:23]",
+        "Structure revenue share as a percentage of tower company receipts with a broad bucket and a yearly reconciliation right instead of a flat per-tenant fee (Vertical Consultants, eJhWsOIzk6A @ 00:01:23). [Vertical Consultants — eJhWsOIzk6A @ 00:01:05]",
+        "Before signing the option agreement, check market rate and escalations, who pays utilities and taxes, and whether the carrier gets unlimited expansion rights (Nexus Towers, xSsNtRvjHBg @ 00:01:56). [Nexus Towers — xSsNtRvjHBg @ 00:02:26]",
+        "Shop a buyout to several buyers, narrow from five to two, and push back on price because many buyers will reopen underwriting when asked (James Furlo | Furlo Capital, bk4EnTlbPdA @ 00:18:08). [Tower Genius — Z2FKmFdZgvA @ 00:02:56]",
+        "In a perpetual easement sale, negotiate the financial terms, lease conditions and any reversion clauses carefully before signing (SiteBid Infrastructure, EsfznycDU6I @ 00:02:00). [SiteBid Infrastructure — EsfznycDU6I @ 00:01:15]"
       ],
       "statutory_citations": [
         {
@@ -1713,7 +1724,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "e98d912d3c0556b1"
+      "revision": "543258d8bd75f8ba"
     },
     {
       "id": "Q3",
@@ -1727,7 +1738,7 @@
       "subtitle": "Seven deadly sins and five costly blunders, the property owner's perspective, ten questions to ask before signing, escalators and rent bumps, AI-assisted negotiation, and why carriers are not your partners",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Tower Genius, Vertical Consultants, JP Tower Consulting, and Site Concepts agree the carrier side is an adversary, that cell sites are priced as utility infrastructure rather than real estate, and that market rent is a myth because every site carries its own value. Street mechanics center on refusing to name a number first, refusing term sheets, and treating time, space, and use as commodities: give 2,000 to 3,000 square feet instead of 10,000, demand 3% annual escalators or CPI, and structure revenue share as a percentage instead of a flat $200. Odum's Ohio client went from about $900 to over $6,000 a month over eight years through structure. The practitioners split on timing: JP Tower Consulting sees the strongest leverage within 2 years of expiration, while Tower Genius warns not to let leases fall below two years.",
+      "executive_summary": "Tower Genius, Vertical Consultants, JP Tower Consulting, and Site Concepts agree the carrier side is an adversary, that cell sites are priced as utility infrastructure rather than real estate, and that market rent is a myth because every site carries its own value. Street mechanics center on refusing to name a number first, refusing term sheets, and treating time, space, and use as commodities: give 2,000 to 3,000 square feet instead of 10,000, demand 3% annual escalators or CPI, and structure revenue share as a percentage instead of a flat $200. Odum's Ohio client went from about $900 to over $6,000 a month over eight years through structure. The practitioners split on timing: JP Tower Consulting sees the strongest leverage within 2 years of expiration, while Tower Genius warns not to let leases fall below two years. [LandSkills — hr88g_fSUMM @ 00:02:14]",
       "key_metrics": [
         {
           "label": "Minimum Annual Rent Escalator",
@@ -1735,7 +1746,7 @@
           "value": "At least 3% per year, compounding annually (or a CPI adjustment)",
           "confidence": "attributed_practitioner_claim",
           "context": "Hugh Odum reports tower companies pushing 2%, 1%, or zero escalators and says 10% or 15% every five years is not equivalent because it does not compound each year.",
-          "source": "Vertical Consultants ([F1m9euwLJAQ @ 00:04:23])"
+          "source": "[Vertical Consultants — F1m9euwLJAQ @ 00:04:23]"
         },
         {
           "label": "Lease Value Per Dollar of Monthly Rent",
@@ -1743,7 +1754,7 @@
           "value": "$1 of monthly rent equals roughly $1,000 of lease value",
           "confidence": "attributed_practitioner_claim",
           "context": "Odum's rule of thumb over a roughly 30-year lease life, explaining why an extra $100 a month is worth about $100,000 and why tower companies fight every dollar.",
-          "source": "Vertical Consultants ([F1m9euwLJAQ @ 00:19:51])"
+          "source": "[Vertical Consultants — F1m9euwLJAQ @ 00:19:51]"
         },
         {
           "label": "Ohio Renegotiation Outcome",
@@ -1751,7 +1762,7 @@
           "value": "About $900 to about $2,000 per month, now over $6,000 per month eight years later",
           "confidence": "attributed_practitioner_claim",
           "context": "Odum says a rent-only deal with a 3% escalator would sit around $2,700 to $2,800 a month; the structured lease that pulled the owner up with tower value produced over $6,000.",
-          "source": "Vertical Consultants ([F1m9euwLJAQ @ 00:25:01])"
+          "source": "[Vertical Consultants — F1m9euwLJAQ @ 00:25:01]"
         },
         {
           "label": "Expiration Leverage Window",
@@ -1759,7 +1770,7 @@
           "value": "Under 10 years remaining is significant leverage; within 2 years is stronger; talks run 3 to 12 months or longer",
           "confidence": "attributed_practitioner_claim",
           "context": "JP Tower Consulting reports the closer to final expiration, the stronger the owner's position, because tower companies cannot relocate every expiring site.",
-          "source": "JP Tower Consulting ([gy9A1QN_8Jk @ 00:03:14])"
+          "source": "[JP Tower Consulting — gy9A1QN_8Jk @ 00:03:14]"
         }
       ],
       "sections": [
@@ -2364,7 +2375,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "dede2a6bf9748059"
+      "revision": "c683648075e45bef"
     },
     {
       "id": "Q4",
@@ -2378,7 +2389,7 @@
       "subtitle": "The $500 vs. $5,000 cell site rent gap, how tower rent is calculated, the lowest US rents, what billboard landowners get paid, and turning vacant land into truck parking and outdoor storage income, including parking arbitrage on lots you don't own",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators across cell towers, billboards, truck parking and industrial outdoor storage agree the money is in scarce, correctly zoned dirt next to highways, interstates and coverage gaps, not in buildings. IOS operators buy gravel yards, fence, light and lease them per acre or per space; Tyler Cauble's guide pegs entry at $300,000-$500,000 an acre and $175-$225 per truck space, while Chris Long jumped from $2,000 monthly profit on duplexes to $24,000 from one yard. Truck Parking Club's Evan Shealy runs a no-ownership arbitrage at $10-$30+ per truck per day. On towers, Tower Genius and Vertical Consultants say there are no comps: value is site-by-site and tower-company middlemen squeeze ground rent to $500-$1,000 offers. The fault line: Time Ticket's landowner priced a $330,000 lease buyout against discounted future rent, while Vertical Consultants calls lump-sum sales the road to zero rent.",
+      "executive_summary": "Operators across cell towers, billboards, truck parking and industrial outdoor storage agree the money is in scarce, correctly zoned dirt next to highways, interstates and coverage gaps, not in buildings. IOS operators buy gravel yards, fence, light and lease them per acre or per space; Tyler Cauble's guide pegs entry at $300,000-$500,000 an acre and $175-$225 per truck space, while Chris Long jumped from $2,000 monthly profit on duplexes to $24,000 from one yard. Truck Parking Club's Evan Shealy runs a no-ownership arbitrage at $10-$30+ per truck per day. On towers, Tower Genius and Vertical Consultants say there are no comps: value is site-by-site and tower-company middlemen squeeze ground rent to $500-$1,000 offers. The fault line: Time Ticket's landowner priced a $330,000 lease buyout against discounted future rent, while Vertical Consultants calls lump-sum sales the road to zero rent. [Realty Returns — 6YQWIQERSYQ @ 00:01:49]",
       "key_metrics": [
         {
           "label": "Truck Parking Daily Rate by Market Density",
@@ -2386,7 +2397,7 @@
           "value": "$10-$15/day rural, $20-$25/day suburban, $30+/day dense; about $20/day average",
           "confidence": "attributed_practitioner_claim",
           "context": "Evan Shealy's pricing bands for lots listed on Truck Parking Club, with LA-Long Beach, Dallas, Chicago, New York-Newark and Orlando named as $30-plus markets",
-          "source": "Ask Flip Man ([NIYpBpIvXTc @ 00:14:17])"
+          "source": "[Ask Flip Man — NIYpBpIvXTc @ 00:14:17]"
         },
         {
           "label": "IOS Acquisition and Rent Targets",
@@ -2394,7 +2405,7 @@
           "value": "$300,000-$500,000 per acre purchase; $175-$225 per truck space in monthly rent",
           "confidence": "attributed_practitioner_claim",
           "context": "Tyler Cauble's buy-box takeaway after touring Ron's Dallas-Fort Worth truck yard, to be checked against local market comps",
-          "source": "Tyler Cauble ([IRDT0HnPpUc @ 00:14:46])"
+          "source": "[Tyler Cauble — IRDT0HnPpUc @ 00:14:46]"
         },
         {
           "label": "Tower Company Build Cost and Carrier Rent",
@@ -2402,7 +2413,7 @@
           "value": "$200,000-$250,000 hard and soft cost per tower; about $2,000/month per carrier tenant",
           "confidence": "attributed_practitioner_claim",
           "context": "Steve Casella's explanation of why developer-owned towers offer landowners far less ground rent than carrier-direct sites",
-          "source": "Tower Genius ([nUDRfQeqe7A @ 00:06:13])"
+          "source": "[Tower Genius — nUDRfQeqe7A @ 00:06:13]"
         },
         {
           "label": "Cell Tower Lease Buyout vs Present Value",
@@ -2410,7 +2421,7 @@
           "value": "$330,000 lump-sum offer vs about $430,000 present value of 30 years of rent at 7%; second bid $370,000",
           "confidence": "attributed_practitioner_claim",
           "context": "A $2,100/month ground lease rising 3% a year on a $4,000 tax-auction lot, valued against a lease buyer's offer",
-          "source": "Time Ticket ([L2Ys_cCg_Ac @ 00:04:53])"
+          "source": "[Time Ticket — L2Ys_cCg_Ac @ 00:04:53]"
         }
       ],
       "sections": [
@@ -3029,7 +3040,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "d15fc0344ed17d42"
+      "revision": "f5cb6441d304705e"
     },
     {
       "id": "Q5",
@@ -3043,7 +3054,7 @@
       "subtitle": "Build costs vs. ground rent, co-location and carrier tenant concentration, Crown Castle-style tower company economics, 5G investing, rent rate forecasts for 2024–2025, and whether Starlink rooftop cell sites make towers obsolete",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree a cell tower is a real estate business selling space at height, and that the first tenant pays the bills while every tenant after that pays the owner. Builds run $150K to $500K, with a typical monopole near $275K; anchor rents sit around $1,500 to $2,500 a month. One tenant yields as little as 1% to 3% with paybacks of 34 to 75 years, a second converts about 90% to 97% to profit, and a third pushes returns past 24%. Leases carry 5 to 10 year initial terms, about 3% escalators, and 1% to 2% churn, with permits as the moat. The splits are on the landowner side: buyout multiples quoted at 9 to 12x, 15 to 20x, and 15 to 25x rent, and Vertical Consultants rejecting market rent entirely.",
+      "executive_summary": "Practitioners agree a cell tower is a real estate business selling space at height, and that the first tenant pays the bills while every tenant after that pays the owner. Builds run $150K to $500K, with a typical monopole near $275K; anchor rents sit around $1,500 to $2,500 a month. One tenant yields as little as 1% to 3% with paybacks of 34 to 75 years, a second converts about 90% to 97% to profit, and a third pushes returns past 24%. Leases carry 5 to 10 year initial terms, about 3% escalators, and 1% to 2% churn, with permits as the moat. The splits are on the landowner side: buyout multiples quoted at 9 to 12x, 15 to 20x, and 15 to 25x rent, and Vertical Consultants rejecting market rent entirely. [Mr. Finance Pro — cSRkZ3JGfBA @ 00:05:51]",
       "key_metrics": [
         {
           "label": "Second-Tenant Profit Conversion",
@@ -3051,7 +3062,7 @@
           "value": "97% of second-tenant revenue converts to profit; return jumps from about 3% to about 12%",
           "confidence": "attributed_practitioner_claim",
           "context": "On a $275K monopole, one tenant gives $8K profit and a 34-year payback; the second tenant adds $30K revenue for $50K capex and takes profit to $37K a year with under a 9-year payback.",
-          "source": "Mr. Finance ([ku_-0C-ZnV4 @ 00:04:19])"
+          "source": "[Mr. Finance — ku_-0C-ZnV4 @ 00:04:19]"
         },
         {
           "label": "Tower Cash Flow Margin",
@@ -3059,7 +3070,7 @@
           "value": "70% to 85%",
           "confidence": "attributed_practitioner_claim",
           "context": "Margin range reported alongside returns of about 6-year payback with 2 tenants (~$40K) and about a 26% unlevered return with 3 tenants (~$65K).",
-          "source": "Alaric Invests ([BrW8RLqtOjQ @ 00:16:12])"
+          "source": "[Alaric Invests — BrW8RLqtOjQ @ 00:16:12]"
         },
         {
           "label": "Ground Lease Buyout Multiple",
@@ -3067,7 +3078,7 @@
           "value": "Typically 15x to 20x annual rent, peaking near 21x in 2024; offers of $100K to $500K",
           "confidence": "attributed_practitioner_claim",
           "context": "Buyout pricing offered to landowners under towers; anything under 15x is described as the cheap side of the trade.",
-          "source": "Selina Gonzales ([x2ZfqDSKoOI @ 00:07:17])"
+          "source": "[Selina Gonzales — x2ZfqDSKoOI @ 00:07:17]"
         },
         {
           "label": "Typical Monopole Build Cost",
@@ -3075,7 +3086,7 @@
           "value": "$275K modeled build against an FCC range of $150K to $300K",
           "confidence": "attributed_practitioner_claim",
           "context": "Build cost used to model one tenant at $2K a month ($24K a year, ~$18K at a 75% margin) for a roughly 15-year payback.",
-          "source": "Mr. Money ([jQ79QHMZWQE @ 00:02:30])"
+          "source": "[Mr. Money — jQ79QHMZWQE @ 00:02:30]"
         }
       ],
       "sections": [
@@ -3696,7 +3707,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "0e5de7f5ef5a4627"
+      "revision": "ca05204f83e2c321"
     },
     {
       "id": "Q6",
@@ -3710,7 +3721,7 @@
       "subtitle": "The 1965 Highway Beautification Act, state DOT permitting (TxDOT, INDOT, Iowa DOT, Colorado), 660-ft controls and spacing rules, scenic-road bans, and the landowner, structure owner and advertiser split",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators, analysts and the state DOT staff who police the roadside agree: billboards are a permit business with a sign on top. The 1965 Highway Beautification Act made new construction nearly impossible within 660 feet of federal highways, grandfathered existing boards and forced governments to pay just compensation for lawful removals, while a 10% federal-funding penalty keeps states enforcing hard. Operators mostly lease the dirt at roughly $400 a month per site. One static board nets about $7,000 a year and trades at eight to ten times cash flow; digital screens average about $115,000 a year versus roughly $9,000 static. The split is over fragility: a storm can permanently kill a nonconforming permit, yet only about half of 1% of such structures get removed yearly, and Austin blocked Lamar's digital upgrade through 2023.",
+      "executive_summary": "Operators, analysts and the state DOT staff who police the roadside agree: billboards are a permit business with a sign on top. The 1965 Highway Beautification Act made new construction nearly impossible within 660 feet of federal highways, grandfathered existing boards and forced governments to pay just compensation for lawful removals, while a 10% federal-funding penalty keeps states enforcing hard. Operators mostly lease the dirt at roughly $400 a month per site. One static board nets about $7,000 a year and trades at eight to ten times cash flow; digital screens average about $115,000 a year versus roughly $9,000 static. The split is over fragility: a storm can permanently kill a nonconforming permit, yet only about half of 1% of such structures get removed yearly, and Austin blocked Lamar's digital upgrade through 2023. [Acquisition Insider — 4PyMov-VjoE @ 00:03:55]",
       "key_metrics": [
         {
           "label": "Single Static Board Cash Flow and Price",
@@ -3718,7 +3729,7 @@
           "value": "About $7,000 per year of true cash flow; trades at 8 to 10 times cash flow, or $55,000 to $70,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Two-sided static board at $600 per face per month, 80% occupancy, roughly 40% costs including a 15% to 20% ground lease, with the owner selling the ads",
-          "source": "Acquisition Insider ([4PyMov-VjoE @ 00:02:07])"
+          "source": "[Acquisition Insider — 4PyMov-VjoE @ 00:02:07]"
         },
         {
           "label": "Lamar Site Lease Load",
@@ -3726,7 +3737,7 @@
           "value": "About 71,500 leased sites, about $348.1 million per year, roughly $400 per site per month, about 17% of 2024 billboard revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "Lamar leases most of the ground under its displays and owns only about 11,200 parcels; about 73% of leases expire or come up for renewal within five years",
-          "source": "Plain Sight ([Nuf8IbOuL70 @ 00:12:54])"
+          "source": "[Plain Sight — Nuf8IbOuL70 @ 00:12:54]"
         },
         {
           "label": "Digital vs Static Revenue Per Unit",
@@ -3734,7 +3745,7 @@
           "value": "About $115,000 per digital screen per year versus about $9,000 per static sign, roughly 13 times",
           "confidence": "attributed_practitioner_claim",
           "context": "Lamar 2025 averages: about 5,500 screens produced roughly $632 million while about 154,000 static signs produced about $1.38 billion",
-          "source": "The Wealth Script ([lMUn7vCR_iQ @ 00:02:39])"
+          "source": "[The Wealth Script — lMUn7vCR_iQ @ 00:02:39]"
         },
         {
           "label": "Federal Funding Penalty for Weak Billboard Control",
@@ -3742,7 +3753,7 @@
           "value": "10% of federal highway funding, about $361 million for Texas",
           "confidence": "attributed_practitioner_claim",
           "context": "The penalty a state faces for failing to control outdoor advertising, which drives aggressive permit review and removal of noncompliant signs",
-          "source": "TxDOT ([lQ0yYTXku1c @ 00:01:30])"
+          "source": "[TxDOT — lQ0yYTXku1c @ 00:01:30]"
         }
       ],
       "sections": [
@@ -4329,7 +4340,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "93150a9cb1a91d72"
+      "revision": "09a57d2bb0a229f4"
     },
     {
       "id": "Q7",
@@ -4343,7 +4354,7 @@
       "subtitle": "Seven startup steps from ordinance research, land lease vs. easement vs. buying land, land lease contracts, building on your own property, Frank Rolfe's bootcamp, the $3M rented-billboard model, and operator interviews from the field",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Billboard operators agree that the permit, not the structure, is the asset. Highway Beautification Act grandfathering, county moratoriums and cap-and-replace laws freeze supply and give incumbents pricing power. Site filters cluster around 10,000 to 20,000 daily vehicles. Landowners take roughly 15 to 20 percent of gross, and leases run 20 years or longer, with rent starting only once the sign is permitted, built and powered. Build costs run from $5,000 wood structures to $100,000-plus digitals. One static two-face board nets about $68,000 a year, and a digital conversion turns two ad slots into sixteen. Operators split on four questions: owning land or leasing it, flat or percentage rent, converting to digital or keeping static faces, and developing new sites or slowly buying distressed boards and portfolios.",
+      "executive_summary": "Billboard operators agree that the permit, not the structure, is the asset. Highway Beautification Act grandfathering, county moratoriums and cap-and-replace laws freeze supply and give incumbents pricing power. Site filters cluster around 10,000 to 20,000 daily vehicles. Landowners take roughly 15 to 20 percent of gross, and leases run 20 years or longer, with rent starting only once the sign is permitted, built and powered. Build costs run from $5,000 wood structures to $100,000-plus digitals. One static two-face board nets about $68,000 a year, and a digital conversion turns two ad slots into sixteen. Operators split on four questions: owning land or leasing it, flat or percentage rent, converting to digital or keeping static faces, and developing new sites or slowly buying distressed boards and portfolios. [Mr. Money — t4mEx2qxaZ8 @ 00:04:49]",
       "key_metrics": [
         {
           "label": "Digital Conversion Inventory Multiplier",
@@ -4351,7 +4362,7 @@
           "value": "2 ads become 16 ads (8 per side) on a $250K-$400K conversion",
           "confidence": "attributed_practitioner_claim",
           "context": "Ken McElroy on converting a fixed two-sided static board to digital, multiplying sellable ad slots eightfold.",
-          "source": "Ken McElroy ([bteMgQqmSCk @ 00:00:58])"
+          "source": "[Ken McElroy — bteMgQqmSCk @ 00:00:58]"
         },
         {
           "label": "Landowner Revenue Split",
@@ -4359,7 +4370,7 @@
           "value": "Low flat rate or 18-20% of revenue, whichever is higher",
           "confidence": "attributed_practitioner_claim",
           "context": "Bama Billboards' opening landowner letter structure, pitched as protecting the landowner from inflation and keeping them happy.",
-          "source": "Bama Billboards ([rxbKA112Tdc @ 00:02:54])"
+          "source": "[Bama Billboards — rxbKA112Tdc @ 00:02:54]"
         },
         {
           "label": "Single-Board Net Cash Flow Model",
@@ -4367,7 +4378,7 @@
           "value": "$12K gross minus $2,160 (18%) and ~$1.5K costs = ~$8K/mo (~$96K/yr)",
           "confidence": "attributed_practitioner_claim",
           "context": "Mr. Money's worked monthly model for one board after the landowner cut and operating costs.",
-          "source": "Mr. Money ([t4mEx2qxaZ8 @ 00:03:50])"
+          "source": "[Mr. Money — t4mEx2qxaZ8 @ 00:03:50]"
         },
         {
           "label": "Ground Lease Buyout Multiple",
@@ -4375,7 +4386,7 @@
           "value": "12-15x annual rent on old 30-year leases",
           "confidence": "attributed_practitioner_claim",
           "context": "Dan Franklin's offer range for converting legacy ground leases into owned land or easements.",
-          "source": "The Bell Board Podcast ([nCrchtKHbFw @ 00:07:38])"
+          "source": "[The Bell Board Podcast — nCrchtKHbFw @ 00:07:38]"
         }
       ],
       "sections": [
@@ -4994,7 +5005,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "b4e701a5fed3a908"
+      "revision": "05dc58a268bf3c94"
     },
     {
       "id": "Q8",
@@ -5008,7 +5019,7 @@
       "subtitle": "Structure costs vs. permit value, ground rent during vacancy, occupancy and rate math, Lamar's revenue concentration, and building a billboard empire",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Sixteen operators and analysts agree on one thesis: the permit is the asset, not the steel, and occupancy decides whether it pays. The 1965 Highway Beautification Act, local moratoriums, and four state bans freeze supply, so buying an existing permitted structure beats building a new one. Ground rent takes 15 to 25% of revenue. Static boards clear thin margins that leverage can erase. Operators underwrite at 85% occupancy rather than at rate card. Digital conversion turns a static face earning roughly $3,000 a month into $15,000 to $18,000 a month for about $200,000, and ledgerandland models net income nearly tripling. The practitioners split on entry cost, on exit multiples (3-5x versus 7-12x revenue), and on market size ($9.46B versus $57.8B). They also split on how much debt a board can carry before the mortgage crushes a money-making asset.",
+      "executive_summary": "Sixteen operators and analysts agree on one thesis: the permit is the asset, not the steel, and occupancy decides whether it pays. The 1965 Highway Beautification Act, local moratoriums, and four state bans freeze supply, so buying an existing permitted structure beats building a new one. Ground rent takes 15 to 25% of revenue. Static boards clear thin margins that leverage can erase. Operators underwrite at 85% occupancy rather than at rate card. Digital conversion turns a static face earning roughly $3,000 a month into $15,000 to $18,000 a month for about $200,000, and ledgerandland models net income nearly tripling. The practitioners split on entry cost, on exit multiples (3-5x versus 7-12x revenue), and on market size ($9.46B versus $57.8B). They also split on how much debt a board can carry before the mortgage crushes a money-making asset. [Follow the Fee — lQ0ni5KmJiE @ 00:09:42]",
       "key_metrics": [
         {
           "label": "Digital Conversion Revenue Uplift",
@@ -5016,7 +5027,7 @@
           "value": "$3,000/mo static to $15,000-$18,000/mo digital for ~$200,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Lamar CEO Sean Reilly's numbers for converting a static face to digital. Analysts put the return at roughly 43% after a 20% lease and a 7% commission.",
-          "source": "Rio Explains ([OYv2q23Z36g @ 00:03:05])"
+          "source": "[Rio Explains — OYv2q23Z36g @ 00:03:05]"
         },
         {
           "label": "Occupancy Underwriting Threshold",
@@ -5024,7 +5035,7 @@
           "value": "85% occupancy (about 44 sold weeks per year)",
           "confidence": "attributed_practitioner_claim",
           "context": "The operator heuristic for billboard investment, used to underwrite acquisitions against realistic fill instead of a full calendar.",
-          "source": "Walt Runs The Numbers ([9d5MJAQGDk8 @ 00:06:58])"
+          "source": "[Walt Runs The Numbers — 9d5MJAQGDk8 @ 00:06:58]"
         },
         {
           "label": "Static Board Breakeven Fill",
@@ -5032,7 +5043,7 @@
           "value": "~38% fill to break even; ~$800 loss at 35% fill",
           "confidence": "attributed_practitioner_claim",
           "context": "Model of a $40,000 build selling $2,000 per four-week block across 13 blocks, with $9,000 fixed costs plus 10% variable costs.",
-          "source": "Econometrics ([q9ejuh31AvI @ 00:03:20])"
+          "source": "[Econometrics — q9ejuh31AvI @ 00:03:20]"
         },
         {
           "label": "Exit Valuation Multiple",
@@ -5040,7 +5051,7 @@
           "value": "7-12x revenue (~$670,000 to $1M+ on $96,000/yr)",
           "confidence": "attributed_practitioner_claim",
           "context": "What buyers pay for cash-flowing billboard assets. The speaker applies it to a board generating $96,000 a year.",
-          "source": "Profit Mechanics ([chCNj5IEUZw @ 00:22:10])"
+          "source": "[Profit Mechanics — chCNj5IEUZw @ 00:22:10]"
         }
       ],
       "sections": [
@@ -5659,7 +5670,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "f4c33f56435772f7"
+      "revision": "ad494a40b5906e0e"
     },
     {
       "id": "Q9",
@@ -5673,7 +5684,7 @@
       "subtitle": "Consultative selling, audience-based pricing, the math of billboard ROI for advertisers, renting the same face to many advertisers, digital billboard economics, Blip, $250K LED mobile trucks, and indoor billboards",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators across static, digital, mobile, indoor and programmatic formats agree the face is sold on location, rate and occupancy, not on steel. Behind The Billions ranks panels by revenue per panel, from $3-8K rural to $300K-plus digital corridors; The Bell Board Podcast's Jonathan Graviss targets 75-80% occupancy before pushing rate and puts a double-commission bounty on boards empty 90 days. Tasty Ad wins contracts by showing spec ads before signing. Street numbers: a digital face earns $144K versus $36K static in the Billboard Insider model, Blip clears around 2-6 cents per blip, LED trucks book $1,200-3,600 a day, and indoor screens carry 5-10 advertisers at $100-300 a month. Practitioners split on digital rotation counts, on whether billboards still undercut Meta and Google on CPM, and on whether beginners should start static.",
+      "executive_summary": "Operators across static, digital, mobile, indoor and programmatic formats agree the face is sold on location, rate and occupancy, not on steel. Behind The Billions ranks panels by revenue per panel, from $3-8K rural to $300K-plus digital corridors; The Bell Board Podcast's Jonathan Graviss targets 75-80% occupancy before pushing rate and puts a double-commission bounty on boards empty 90 days. Tasty Ad wins contracts by showing spec ads before signing. Street numbers: a digital face earns $144K versus $36K static in the Billboard Insider model, Blip clears around 2-6 cents per blip, LED trucks book $1,200-3,600 a day, and indoor screens carry 5-10 advertisers at $100-300 a month. Practitioners split on digital rotation counts, on whether billboards still undercut Meta and Google on CPM, and on whether beginners should start static. [The Money Mindset HQ — JCnJw5eFyEE @ 00:09:44]",
       "key_metrics": [
         {
           "label": "Digital vs static revenue on the same board",
@@ -5681,7 +5692,7 @@
           "value": "$144K digital vs $36K static (4x lift)",
           "confidence": "attributed_practitioner_claim",
           "context": "Billboard Insider single-board model comparing one structure sold as a static face versus converted to digital rotation",
-          "source": "Ekoniq ([eI1lH8lhvd8 @ 00:06:40])"
+          "source": "[Ekoniq — eI1lH8lhvd8 @ 00:06:40]"
         },
         {
           "label": "Occupancy band before switching to rate push",
@@ -5689,7 +5700,7 @@
           "value": "75-80% occupancy",
           "confidence": "attributed_practitioner_claim",
           "context": "Jonathan Graviss pushes rate above the band and pushes occupancy below it when managing a sales team's inventory",
-          "source": "The Bell Board Podcast ([N6EyLPQ9NhA @ 00:25:03])"
+          "source": "[The Bell Board Podcast — N6EyLPQ9NhA @ 00:25:03]"
         },
         {
           "label": "Programmatic cost per blip",
@@ -5697,7 +5708,7 @@
           "value": "~2-6 cents per 6-8 second blip; $0.35 default bid",
           "confidence": "attributed_practitioner_claim",
           "context": "Observed clearing costs on the Blip network, with one-cent minimum and blip length set by state rules",
-          "source": "Local Marketing Institute ([uoJvU0CyoBY @ 00:49:54])"
+          "source": "[Local Marketing Institute — uoJvU0CyoBY @ 00:49:54]"
         },
         {
           "label": "Mobile LED truck day rates",
@@ -5705,7 +5716,7 @@
           "value": "$1,200-1,800/day routes; $2,500-3,600/day events",
           "confidence": "attributed_practitioner_claim",
           "context": "Route campaigns versus tailgates, festivals and political rallies; 10 event days a month grosses $12K-18K",
-          "source": "Cant Miss US ([o3KgQJFdGXQ @ 00:01:10])"
+          "source": "[Cant Miss US — o3KgQJFdGXQ @ 00:01:10]"
         }
       ],
       "sections": [
@@ -6308,7 +6319,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "f80bec7ccadf1108"
+      "revision": "1cd7753e963ebbd5"
     },
     {
       "id": "Q10",
@@ -6322,7 +6333,7 @@
       "subtitle": "IOS definitions and macro trends, perfect-site criteria and pre-purchase checks, Florida and Inland Empire yards, the $4.8M Fontana deal, equipment rental net lease vs. IOS, financing, and the institutional surge (CBRE, NAIOP)",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "IOS operators agree that the land, the zoning, and the tenants are the asset. Buildings cover under 10 to 25 percent of the site and barely need underwriting. Zoning is the dominant risk; Alterra's Leo Addimando ranks it number one through five, and grandfathered non-conforming uses are the classic trap. National IOS vacancy sits at 2.5 percent versus 6.7 percent for traditional industrial, and market rent runs 29.8 percent above in-place rent. On the street, users want 1 to 3 acres, site work runs $75,000 to $300,000 per acre, and a 2-acre site can shrink to 1.5 usable acres. Ned of 9606 Capital buys Atlanta at 8.5 percent against 7 percent stabilized trades, and lenders want a 10 percent debt yield and 1.25x DSCR. The split is demand depth: Industrial Advisors calls it overstated for 5 to 7 acre sites, while institutional players report leasing has never been busier.",
+      "executive_summary": "IOS operators agree that the land, the zoning, and the tenants are the asset. Buildings cover under 10 to 25 percent of the site and barely need underwriting. Zoning is the dominant risk; Alterra's Leo Addimando ranks it number one through five, and grandfathered non-conforming uses are the classic trap. National IOS vacancy sits at 2.5 percent versus 6.7 percent for traditional industrial, and market rent runs 29.8 percent above in-place rent. On the street, users want 1 to 3 acres, site work runs $75,000 to $300,000 per acre, and a 2-acre site can shrink to 1.5 usable acres. Ned of 9606 Capital buys Atlanta at 8.5 percent against 7 percent stabilized trades, and lenders want a 10 percent debt yield and 1.25x DSCR. The split is demand depth: Industrial Advisors calls it overstated for 5 to 7 acre sites, while institutional players report leasing has never been busier. [eXp Commercial - Viking Enterprise Team — RVeLx4O8-As @ 00:02:59]",
       "key_metrics": [
         {
           "label": "National IOS Vacancy vs Traditional Industrial",
@@ -6330,7 +6341,7 @@
           "value": "2.5% IOS vs 6.7% traditional industrial (Q4 2025)",
           "confidence": "attributed_practitioner_claim",
           "context": "CBRE national vacancy figure cited alongside a 29.8% market-to-in-place rent gap in Q1 2026, the widest of any industrial segment.",
-          "source": "Commercial Real Estate Now ([dKQj8cpiqeE @ 00:01:53])"
+          "source": "[Commercial Real Estate Now — dKQj8cpiqeE @ 00:01:53]"
         },
         {
           "label": "Site-Work Cost per Acre",
@@ -6338,7 +6349,7 @@
           "value": "$75K-$125K light work; $175K-$300K heavy work",
           "confidence": "attributed_practitioner_claim",
           "context": "Ned of 9606 Capital's per-acre improvement ranges, with Jacksonville near $225K and Chicago near $125K per acre.",
-          "source": "Industrial Real Estate Show ([LftC_mcL69E @ 00:29:59])"
+          "source": "[Industrial Real Estate Show — LftC_mcL69E @ 00:29:59]"
         },
         {
           "label": "Atlanta Acquisition Cap vs Stabilized Cap",
@@ -6346,7 +6357,7 @@
           "value": "Buys at 8.5% vs 7% stabilized (150 bps discount)",
           "confidence": "attributed_practitioner_claim",
           "context": "Ned buys after modeling 6 to 8 months of vacancy, with current Atlanta rent around $5K per acre per month.",
-          "source": "Industrial Real Estate Show ([LftC_mcL69E @ 00:14:54])"
+          "source": "[Industrial Real Estate Show — LftC_mcL69E @ 00:14:54]"
         },
         {
           "label": "Lender Underwriting Standard",
@@ -6354,7 +6365,7 @@
           "value": "10% debt yield and 1.25x DSCR",
           "confidence": "attributed_practitioner_claim",
           "context": "Justin Horowitz's standard for IOS debt; managed truck parking requires a 12-13% debt yield at a roughly 50 bp pricing premium.",
-          "source": "Industrial Real Estate Show ([yb3YiKWxoFg @ 00:21:12])"
+          "source": "[Industrial Real Estate Show — yb3YiKWxoFg @ 00:21:12]"
         }
       ],
       "sections": [
@@ -6969,7 +6980,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "9884ee5ac70516e9"
+      "revision": "7d125de02a39cd66"
     },
     {
       "id": "Q11",
@@ -6983,7 +6994,7 @@
       "subtitle": "Raw land to IOS in San Antonio, actual truck parking development costs, zoning hurdles, flex vs. IOS, contractor yards (Longyards), managed truck parking challenges, gate and access control systems, and Rig Hut yard-management lessons",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators building IOS and truck parking yards agree on a land-first, low-coverage thesis: zoning that allows outdoor storage by right, sites under roughly 20-30% building coverage, infill highway access, and a city that will actually sign off. Ron Rohde pushed DFW stall rents from $100 to $215-225 on a 5.5-acre yard, and models one acre at about 40 spaces at $175 per month. Build costs run $16 per linear foot for chain link, about $30K for a cantilever gate, and $1,000 per light pole, with self-management via Easy Storage, PDK text-to-gate, or Rig Hut app access tied to payment. Practitioners split on pavement versus gravel, single versus multi-tenant, padlocks versus automation, and daily versus monthly parkers, while Truck Parking Club runs a 70/30 marketplace split for hosts monetizing spare spaces.",
+      "executive_summary": "Operators building IOS and truck parking yards agree on a land-first, low-coverage thesis: zoning that allows outdoor storage by right, sites under roughly 20-30% building coverage, infill highway access, and a city that will actually sign off. Ron Rohde pushed DFW stall rents from $100 to $215-225 on a 5.5-acre yard, and models one acre at about 40 spaces at $175 per month. Build costs run $16 per linear foot for chain link, about $30K for a cantilever gate, and $1,000 per light pole, with self-management via Easy Storage, PDK text-to-gate, or Rig Hut app access tied to payment. Practitioners split on pavement versus gravel, single versus multi-tenant, padlocks versus automation, and daily versus monthly parkers, while Truck Parking Club runs a 70/30 marketplace split for hosts monetizing spare spaces. [Ronald Rohde Law — gcg4K6xqYaU @ 00:05:42]",
       "key_metrics": [
         {
           "label": "Truck Stall Rent Lift",
@@ -6991,7 +7002,7 @@
           "value": "$100 to $215-225 per stall per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Rohde's pro forma assumed a 50% bump to $150 per 75 ft x 12 ft stall on a 5.5-acre graveled yard; actual rents reached $215-225, but higher insurance kept net income flat.",
-          "source": "Ronald Rohde Law ([gcg4K6xqYaU @ 00:04:24])"
+          "source": "[Ronald Rohde Law — gcg4K6xqYaU @ 00:04:24]"
         },
         {
           "label": "One-Acre Truck Parking Gross and NOI",
@@ -6999,7 +7010,7 @@
           "value": "About 40 spaces x $175/mo = $7,000/mo gross; about $57K NOI",
           "confidence": "attributed_practitioner_claim",
           "context": "Unit math run on the Tyler Cauble show with occupancy in the mid-to-upper 90s, after taxes, insurance, management, utilities, and software; the hosts labeled it a 19% cap with no capex.",
-          "source": "Tyler Cauble ([q7HQGiIiT_8 @ 00:19:30])"
+          "source": "[Tyler Cauble — q7HQGiIiT_8 @ 00:19:30]"
         },
         {
           "label": "Marketplace Host Revenue Split",
@@ -7007,7 +7018,7 @@
           "value": "70/30 owner/platform starting rate",
           "confidence": "attributed_practitioner_claim",
           "context": "Evan Shelley's Truck Parking Club split covers marketing, notifications, payment processing, 24/7/365 support, and payouts, with lower rates for operators running 5-10 lots.",
-          "source": "REtipster ([Ombo8TjihMk @ 00:12:41])"
+          "source": "[REtipster — Ombo8TjihMk @ 00:12:41]"
         },
         {
           "label": "Automatic Cantilever Gate Cost",
@@ -7015,7 +7026,7 @@
           "value": "About $30K installed for a 30 ft cantilever; operator about $5K",
           "confidence": "attributed_practitioner_claim",
           "context": "Rohde recommends an automatic gate even on Class B yards because manual gates get left open; the cantilever needs a 30-40% counterbalance, so the gate runs about 70 ft long.",
-          "source": "Ronald Rohde Law ([rPXHwXgqWs8 @ 00:06:59])"
+          "source": "[Ronald Rohde Law — rPXHwXgqWs8 @ 00:06:59]"
         }
       ],
       "sections": [
@@ -7620,7 +7631,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "e6b19292d53e96df"
+      "revision": "bbba2c4c54029b89"
     },
     {
       "id": "Q12",
@@ -7634,7 +7645,7 @@
       "subtitle": "Antennas and 5G MIMO, how a call travels through a tower, Starlink micro cell towers, BESS components (PCS, EMS, BMS), land requirements for battery storage, free land screening tools, project selection, and BESS financial modeling",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree a battery storage lease is a grid-proximity play: LandGate wants 2 to 15 acres next to a substation or under half a mile away, Land Owl screens for 5 to 20 acres, power next door, a flat pad and access, and Gore Street Capital weighs land, planning, grid cost and lease length before buying ready-to-build projects. Leases run 20 to 30 years with upgrade rights. Street tools are cheap: Doxy's free site check allows 10 screenings a day and a $9.99 map, while Land Owl's map work exposes a listing asking 7.7 times its 2020 sale price. Modelers plan for 1.5 to 3.5% annual battery fade and a 20% reserve. On the tower side, SpaceX's reported push for 80,000 cell sites collides with a BNP Paribas $100 billion build estimate and critics dismissing rooftop microcells.",
+      "executive_summary": "Practitioners agree a battery storage lease is a grid-proximity play: LandGate wants 2 to 15 acres next to a substation or under half a mile away, Land Owl screens for 5 to 20 acres, power next door, a flat pad and access, and Gore Street Capital weighs land, planning, grid cost and lease length before buying ready-to-build projects. Leases run 20 to 30 years with upgrade rights. Street tools are cheap: Doxy's free site check allows 10 screenings a day and a $9.99 map, while Land Owl's map work exposes a listing asking 7.7 times its 2020 sale price. Modelers plan for 1.5 to 3.5% annual battery fade and a 20% reserve. On the tower side, SpaceX's reported push for 80,000 cell sites collides with a BNP Paribas $100 billion build estimate and critics dismissing rooftop microcells. [The Space Flight — 0P3b6pUkElk @ 00:14:16]",
       "key_metrics": [
         {
           "label": "Battery Storage Parcel Size",
@@ -7642,7 +7653,7 @@
           "value": "2 to 15 acres",
           "confidence": "attributed_practitioner_claim",
           "context": "Acreage range LandGate says battery storage developers look for, quite small compared to solar farms",
-          "source": "LandApp by LandGate ([Yes7DTfUfJs @ 00:00:17])"
+          "source": "[LandApp by LandGate — Yes7DTfUfJs @ 00:00:17]"
         },
         {
           "label": "Maximum Distance to Substation",
@@ -7650,7 +7661,7 @@
           "value": "Next to a substation or less than half a mile away",
           "confidence": "attributed_practitioner_claim",
           "context": "LandGate names proximity to substations and transmission lines as one of the most important factors for battery storage developers",
-          "source": "LandApp by LandGate ([Yes7DTfUfJs @ 00:00:33])"
+          "source": "[LandApp by LandGate — Yes7DTfUfJs @ 00:00:33]"
         },
         {
           "label": "Battery Storage Lease Term",
@@ -7658,7 +7669,7 @@
           "value": "20 to 30 years",
           "confidence": "attributed_practitioner_claim",
           "context": "LandGate's stated lease length, with the lease needing to allow periodic facility upgrades as technology changes",
-          "source": "LandApp by LandGate ([Yes7DTfUfJs @ 00:01:44])"
+          "source": "[LandApp by LandGate — Yes7DTfUfJs @ 00:01:44]"
         },
         {
           "label": "SpaceX Cell-Site Access Target",
@@ -7666,7 +7677,7 @@
           "value": "At least 80,000 cell sites",
           "confidence": "attributed_practitioner_claim",
           "context": "Bloomberg-reported SpaceX talks naming Crown Castle, which would put SpaceX in the same ballpark as AT&T and Verizon at roughly 65,000 to 75,000 towers each",
-          "source": "The Space Flight ([0P3b6pUkElk @ 00:06:48])"
+          "source": "[The Space Flight — 0P3b6pUkElk @ 00:06:48]"
         }
       ],
       "sections": [
@@ -8285,11 +8296,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "c11dbeebd2436c84"
+      "revision": "203edd37e72f896f"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73569,
+  "total_word_count": 73685,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol042_cell_tower_billboard_and_ios_lease_arbitrage_corpus.json.",
-  "updated_at": "2026-11-24T23:55:16Z"
+  "updated_at": "2026-11-25T14:41:14Z"
 }

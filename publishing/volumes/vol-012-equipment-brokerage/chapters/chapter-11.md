@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Imaging and data-center power brokers run the same play: buy equipment as a hospital or data center exits it, prove its technical identity, then resell it whole, refurbished, or as donor parts. MXR Imaging pegs reconditioned MRI and CT at 40 to 50% below new, with a one-year all-inclusive warranty as baseline, while Block Imaging says new can cost twice as much. Reclaim Atlas documents a 2026 Oak Ridge teardown where the owner was paid $12,000 because the generator and UPS resale covered removal. Sellers win on paperwork: tube scan seconds, software licenses, nameplates, battery date codes, acceptance test reports. Practitioners split on how close an independent refurb gets to OEM, whether as-is used gear is a value or a risk transfer, and whether OEM end-of-service actually ends a system's life.
+Imaging and data-center power brokers run the same play: buy equipment as a hospital or data center exits it, prove its technical identity, then resell it whole, refurbished, or as donor parts. MXR Imaging pegs reconditioned MRI and CT at 40 to 50% below new, with a one-year all-inclusive warranty as baseline, while Block Imaging says new can cost twice as much. Reclaim Atlas documents a 2026 Oak Ridge teardown where the owner was paid $12,000 because the generator and UPS resale covered removal. Sellers win on paperwork: tube scan seconds, software licenses, nameplates, battery date codes, acceptance test reports. Practitioners split on how close an independent refurb gets to OEM, whether as-is used gear is a value or a risk transfer, and whether OEM end-of-service actually ends a system's life. [Reclaim Atlas — jfdR4HzT3cU @ 00:06:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Reconditioned Imaging Discount vs New | 40 to 50% below new | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MXR Imaging ([Nw9qRw-Y6TE @ 00:06:53]) |
-| Six-Year MRI Cost-of-Ownership Savings | $335,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MXR Imaging ([Nw9qRw-Y6TE @ 00:26:53]) |
-| Oak Ridge Data Center Teardown Payout | $12,000 paid to owner; room cleared in 10 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Reclaim Atlas ([jfdR4HzT3cU @ 00:00:13]) |
-| New System Price Premium | Up to twice the price of used or refurbished | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Block Imaging ([VOR_RnHfhE4 @ 00:00:46]) |
+| Reconditioned Imaging Discount vs New | 40 to 50% below new | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MXR Imaging — Nw9qRw-Y6TE @ 00:06:53] |
+| Six-Year MRI Cost-of-Ownership Savings | $335,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MXR Imaging — Nw9qRw-Y6TE @ 00:26:53] |
+| Oak Ridge Data Center Teardown Payout | $12,000 paid to owner; room cleared in 10 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Reclaim Atlas — jfdR4HzT3cU @ 00:00:13] |
+| New System Price Premium | Up to twice the price of used or refurbished | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Block Imaging — VOR_RnHfhE4 @ 00:00:46] |
 
 ## The Practitioner Consensus
 

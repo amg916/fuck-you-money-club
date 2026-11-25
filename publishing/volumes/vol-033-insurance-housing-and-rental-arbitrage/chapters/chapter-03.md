@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Payer-side practitioners agree ALE only moves when a covered loss makes the home uninhabitable, and it only pays the increase over normal living costs. United Policyholders shows rent rising from $1,500 to $2,000 paying $500; Kela Trishaan reimburses $50 when a $150 weekly food baseline hits $200. Caps run as 20 to 30 percent of dwelling, such as $90,000 on a $300,000 home, or as Actual Loss Sustained with a usual 12-month clock, while California sets a 24-month floor extendable to 36. Adjusters switch families from hotels to comparable long-term housing after one to two weeks, which is where 30-plus-day corporate housing plugs in. Speakers split on flood as a covered peril, on whether to use furnished-rental vendors, and on how public adjusters should structure their 10 to 20 percent fees.
+Payer-side practitioners agree ALE only moves when a covered loss makes the home uninhabitable, and it only pays the increase over normal living costs. United Policyholders shows rent rising from $1,500 to $2,000 paying $500; Kela Trishaan reimburses $50 when a $150 weekly food baseline hits $200. Caps run as 20 to 30 percent of dwelling, such as $90,000 on a $300,000 home, or as Actual Loss Sustained with a usual 12-month clock, while California sets a 24-month floor extendable to 36. Adjusters switch families from hotels to comparable long-term housing after one to two weeks, which is where 30-plus-day corporate housing plugs in. Speakers split on flood as a covered peril, on whether to use furnished-rental vendors, and on how public adjusters should structure their 10 to 20 percent fees. [Kela Trishaan — awTD63In04A @ 00:07:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| ALE Percentage Cap Example | $90,000 (30% of a $300,000 dwelling limit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Insurance Savvy ([Xnrpk3PKFg4 @ 00:02:33]) |
-| California ALE Duration Floor and Extension | 24-month minimum, extendable up to 36 months in 6-month increments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | United Policyholders ([bPQqrGrXfiI @ 00:22:58]) |
-| Weekly Meal Excess Reimbursement | $50 per week ($200 spent against a $150 baseline) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kela Trishaan ([awTD63In04A @ 00:05:33]) |
-| Public Adjuster Fee vs Settlement Uplift | 10-20% fee offset by settlements 50 to 100 percent higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Public Adjuster Show with Vince Perri ([ZQjrOy75-Ow @ 00:09:02]) |
+| ALE Percentage Cap Example | $90,000 (30% of a $300,000 dwelling limit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Insurance Savvy — Xnrpk3PKFg4 @ 00:02:33] |
+| California ALE Duration Floor and Extension | 24-month minimum, extendable up to 36 months in 6-month increments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [United Policyholders — bPQqrGrXfiI @ 00:22:58] |
+| Weekly Meal Excess Reimbursement | $50 per week ($200 spent against a $150 baseline) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kela Trishaan — awTD63In04A @ 00:05:33] |
+| Public Adjuster Fee vs Settlement Uplift | 10-20% fee offset by settlements 50 to 100 percent higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Public Adjuster Show with Vince Perri — ZQjrOy75-Ow @ 00:09:02] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land operators converge on one rule: value vacant land off sold, land-only comps in a tight size band and a six-to-twelve-month window, then adjust for wetlands, septic, and frontage. Seth of REtipster turns Redfin or LandWatch exports into a price-per-acre average, and Price Boss and PRYCD automate the pull. Offer math is blunt: Cool Wholesaling pegs Fairmont retail at $5,000 to $6,000 an acre and caps an 8-acre buy at $35,000; Brent Bowers aims under 50 cents on the dollar. Acrewell's Alex Reese says asking prices run two to four times market value. In non-disclosure states, Sumner Advanced haircuts last list price by days on market, while the Apke Brothers leaned on a realtor's opinion to justify a seven-parcel subdivide. They split on tooling: Bowers calls PRYCD his easy button, while Seth says Zillow often omits acreage.
+Land operators converge on one rule: value vacant land off sold, land-only comps in a tight size band and a six-to-twelve-month window, then adjust for wetlands, septic, and frontage. Seth of REtipster turns Redfin or LandWatch exports into a price-per-acre average, and Price Boss and PRYCD automate the pull. Offer math is blunt: Cool Wholesaling pegs Fairmont retail at $5,000 to $6,000 an acre and caps an 8-acre buy at $35,000; Brent Bowers aims under 50 cents on the dollar. Acrewell's Alex Reese says asking prices run two to four times market value. In non-disclosure states, Sumner Advanced haircuts last list price by days on market, while the Apke Brothers leaned on a realtor's opinion to justify a seven-parcel subdivide. They split on tooling: Bowers calls PRYCD his easy button, while Seth says Zillow often omits acreage. [Brent Bowers — JNufnuENoDM @ 00:09:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Fairmont NC Retail Land Value and Max Buy | $5,000-$6,000 per acre retail; 8 acres = $40,000 retail; target buy $30,000, $35,000 max | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cool Wholesaling+ Land Deals-Real Estate Investing ([3x8J7AdyCEw @ 00:03:12]) |
-| Days-on-Market Discount to Last List Price | 0-15% at 1-90 days; about 20-30% at 3-6 months; 35% and up to 50% at 6-12 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sumner Advanced ([8pB5HoHJ4Bk @ 00:04:05]) |
-| Asking Price Versus Market Value on Vacant Land | Asking prices run 200-400% of market value; sellers accept offers 50-80%+ below ask | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Acrewell Land Company ([TbH_4hSsYHU @ 00:03:07]) |
-| Tate County MS Subdivide Comp Outcome | 70 acres bought for $135,000 plus ~$5,000 survey; 4 of 7 ten-acre parcels sold at ~$62,000 average (~$240,000 back) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Apke Brothers ([bIqgihxHoo8 @ 00:06:07]) |
+| Fairmont NC Retail Land Value and Max Buy | $5,000-$6,000 per acre retail; 8 acres = $40,000 retail; target buy $30,000, $35,000 max | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cool Wholesaling+ Land Deals-Real Estate Investing — 3x8J7AdyCEw @ 00:03:12] |
+| Days-on-Market Discount to Last List Price | 0-15% at 1-90 days; about 20-30% at 3-6 months; 35% and up to 50% at 6-12 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sumner Advanced — 8pB5HoHJ4Bk @ 00:04:05] |
+| Asking Price Versus Market Value on Vacant Land | Asking prices run 200-400% of market value; sellers accept offers 50-80%+ below ask | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acrewell Land Company — TbH_4hSsYHU @ 00:03:07] |
+| Tate County MS Subdivide Comp Outcome | 70 acres bought for $135,000 plus ~$5,000 survey; 4 of 7 ten-acre parcels sold at ~$62,000 average (~$240,000 back) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Apke Brothers — bIqgihxHoo8 @ 00:06:07] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate Mastery founder Chad Corbett, LA agent Bill Gross, and North Carolina operator Bruce Hill converge on a two-prong probate business: direct outreach to families plus a referral network of attorneys and senior-care professionals, built on a value-first, multi-option offer instead of a one-sided lowball. Street numbers are specific: Chad held a 6% close rate on cold probate lists, Bruce pays $32 per lead and runs ISAs, two mailhouses and a VA scrub, and Chad's campaign calculator prices a county at $813 a month recurring. Execution runs through a vendor bench, one reply-all email to heirs, and tiered or concierge listing fees. Disagreements center on expected conversion (6% personal versus 2-3% coached), when probate earns full-time focus, and whether the numbers-game mindset belongs anywhere in this niche.
+Probate Mastery founder Chad Corbett, LA agent Bill Gross, and North Carolina operator Bruce Hill converge on a two-prong probate business: direct outreach to families plus a referral network of attorneys and senior-care professionals, built on a value-first, multi-option offer instead of a one-sided lowball. Street numbers are specific: Chad held a 6% close rate on cold probate lists, Bruce pays $32 per lead and runs ISAs, two mailhouses and a VA scrub, and Chad's campaign calculator prices a county at $813 a month recurring. Execution runs through a vendor bench, one reply-all email to heirs, and tiered or concierge listing fees. Disagreements center on expected conversion (6% personal versus 2-3% coached), when probate earns full-time focus, and whether the numbers-game mindset belongs anywhere in this niche. [Probate Mastery — MVcNiQpnI5c @ 00:01:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cold probate list close rate | 6% (100 leads to 6 deals per quarter) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Beau Eckstein, Business Ownership Coach ([cbWbIqZ3KnU @ 00:04:48]) |
-| Cost per probate lead | $32 per lead (market norm $10-$20) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([7FoxQuVXm2k @ 00:47:04]) |
-| Per-county campaign budget | $813 a month recurring plus $700 one-time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bill Gross, the LA Probate Expert ([4hp5f-_boUM @ 00:51:47]) |
-| Probate-only brokerage closings | 52 in year one, 72 in year two, about 105 in year three | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bill Gross, the LA Probate Expert ([sy23pOWuMEU @ 00:13:27]) |
+| Cold probate list close rate | 6% (100 leads to 6 deals per quarter) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Beau Eckstein, Business Ownership Coach — cbWbIqZ3KnU @ 00:04:48] |
+| Cost per probate lead | $32 per lead (market norm $10-$20) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — 7FoxQuVXm2k @ 00:47:04] |
+| Per-county campaign budget | $813 a month recurring plus $700 one-time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bill Gross, the LA Probate Expert — 4hp5f-_boUM @ 00:51:47] |
+| Probate-only brokerage closings | 52 in year one, 72 in year two, about 105 in year three | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bill Gross, the LA Probate Expert — sy23pOWuMEU @ 00:13:27] |
 
 ## Section 1: The Practitioner Consensus
 

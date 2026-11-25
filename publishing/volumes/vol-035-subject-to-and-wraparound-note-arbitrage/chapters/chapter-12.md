@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Note holders exit through three doors: a full sale, a partial sale of the next block of payments, or borrowing against the paper. Fred and Tracy Rewey, Cal Ewing, and the Paperstac operators agree the partial is the sharpest lever. It lets a holder raise cash at 10-13% investor yields while keeping the tail, and the buy-full, sell-front-partial play can recover nearly all capital. Seasoning drives price: Moxxie buys after one payment, but 6-12 months moves offers and 24+ is stronger. Bank-like paper fetches 95-98% of principal versus 90%-70% for seller-finance notes. Marketplaces bundle listing, escrow, collateral audit, timed auctions, and an AI price predictor. Disagreements center on leverage: Justin Roberts hypothecates notes with local banks at about 80%, the JKP host doubts a 10x leverage claim, and Paperstac calls partials on wraps potentially sticky.
+Note holders exit through three doors: a full sale, a partial sale of the next block of payments, or borrowing against the paper. Fred and Tracy Rewey, Cal Ewing, and the Paperstac operators agree the partial is the sharpest lever. It lets a holder raise cash at 10-13% investor yields while keeping the tail, and the buy-full, sell-front-partial play can recover nearly all capital. Seasoning drives price: Moxxie buys after one payment, but 6-12 months moves offers and 24+ is stronger. Bank-like paper fetches 95-98% of principal versus 90%-70% for seller-finance notes. Marketplaces bundle listing, escrow, collateral audit, timed auctions, and an AI price predictor. Disagreements center on leverage: Justin Roberts hypothecates notes with local banks at about 80%, the JKP host doubts a 10x leverage claim, and Paperstac calls partials on wraps potentially sticky. [Paperstac — XRyBErGyKgQ @ 00:13:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Rewey partial buyer yield | 13.3% on the next 96 of 176 payments bought for $47,615 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Paperstac ([UwiEQOh84Y4 @ 00:17:14]) |
-| Cal Ewing partial investor IRR | 10.48% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cal Ewing ([LCY-eZOK6gw @ 00:09:51]) |
-| Seller-finance note sale price vs bank-like paper | 90%-70% of principal vs 95-98% for bank-like loans | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Texas Capital Finance ([w4PRGbUrreA @ 00:08:46]) |
-| Paperstac price predictor accuracy | Within about 2% on sales of $30K or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Paperstac ([zhg1k-uMJM0 @ 00:15:26]) |
+| Rewey partial buyer yield | 13.3% on the next 96 of 176 payments bought for $47,615 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Paperstac — UwiEQOh84Y4 @ 00:17:14] |
+| Cal Ewing partial investor IRR | 10.48% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Ewing — LCY-eZOK6gw @ 00:09:51] |
+| Seller-finance note sale price vs bank-like paper | 90%-70% of principal vs 95-98% for bank-like loans | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Texas Capital Finance — w4PRGbUrreA @ 00:08:46] |
+| Paperstac price predictor accuracy | Within about 2% on sales of $30K or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Paperstac — zhg1k-uMJM0 @ 00:15:26] |
 
 ## Section 1: The Practitioner Consensus
 

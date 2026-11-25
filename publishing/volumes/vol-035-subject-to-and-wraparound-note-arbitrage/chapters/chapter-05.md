@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Pace Morby, James Heller, Kevin Cho and the Flipping Mastery crew run the hybrid the same way: take the existing low-rate loan subject-to, then carry the seller's equity on a separate 0% or near-0% seller note, with private money in third position to fund the entry fee. Street numbers anchor it: Heller's Colorado Springs townhouse at 146,000 on 1.5% with $400/month and a 10-year balloon; Kevin's 381,000 duplex at 4.25% sub-to plus 0% equity; Pace's $100k note at $375 for 240 months netting $925/month. The Morby Method swaps seller carryback for seller ownership in the buyer's LLC when the seller's cash-down demand cannot be negotiated away. Disagreement centers on wraps and balloons: Pace says acquire on hybrid and dispo on wrap, Fusion Notes demands Dodd-Frank underwriting and avoids balloons, and Landlord Dropout warns the underlying payment never stops.
+Pace Morby, James Heller, Kevin Cho and the Flipping Mastery crew run the hybrid the same way: take the existing low-rate loan subject-to, then carry the seller's equity on a separate 0% or near-0% seller note, with private money in third position to fund the entry fee. Street numbers anchor it: Heller's Colorado Springs townhouse at 146,000 on 1.5% with $400/month and a 10-year balloon; Kevin's 381,000 duplex at 4.25% sub-to plus 0% equity; Pace's $100k note at $375 for 240 months netting $925/month. The Morby Method swaps seller carryback for seller ownership in the buyer's LLC when the seller's cash-down demand cannot be negotiated away. Disagreement centers on wraps and balloons: Pace says acquire on hybrid and dispo on wrap, Fusion Notes demands Dodd-Frank underwriting and avoids balloons, and Landlord Dropout warns the underlying payment never stops. [The Landlord Dropout — hIflx_8aWVI @ 00:04:26]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Share of Pace Morby's creative deals structured as hybrids | About 15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([6Bdxz-HKeFI @ 00:02:31]) |
-| Heller hybrid seller-note final terms | 146,000 at 1.5%, $400/month, 10-year balloon | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | James Heller -- Hellerman Industries ([nO_A1GtSlaA @ 00:05:26]) |
-| Net monthly cash flow on no-money-down seller finance rental | $925/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([Ke0nzzYXEfk @ 00:02:38]) |
-| Share of Pace's deals that require private money | About 70% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([pvgEqb4r4gw @ 00:32:52]) |
+| Share of Pace Morby's creative deals structured as hybrids | About 15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — 6Bdxz-HKeFI @ 00:02:31] |
+| Heller hybrid seller-note final terms | 146,000 at 1.5%, $400/month, 10-year balloon | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [James Heller -- Hellerman Industries — nO_A1GtSlaA @ 00:05:26] |
+| Net monthly cash flow on no-money-down seller finance rental | $925/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — Ke0nzzYXEfk @ 00:02:38] |
+| Share of Pace's deals that require private money | About 70% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — pvgEqb4r4gw @ 00:32:52] |
 
 ## The Practitioner Consensus
 

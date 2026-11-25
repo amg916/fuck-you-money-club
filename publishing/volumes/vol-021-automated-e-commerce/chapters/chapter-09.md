@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners treat returns as a budgeted line item, not an emergency. The consensus: publish a plain-language return policy before the first sale (30 days is the common window), ship only with tracking, reply to every customer fast, and refund-and-let-keep on cheap overseas goods where reverse shipping costs more than the item. Dropshipping Deep Dive puts online returns near 19.3%, apparel at 20 to 40%, a $15 Shopify Payments chargeback fee, and CJ's three-day damage-dispute window, then builds a per-order reserve around those figures. Shopify Mastery refunds without a return under $20 and prices in a 3 to 5% buffer. Operators split on deflection versus generosity: Flying Start Online makes refund-seekers ship to a virtual US address, while others push partial refunds, exchanges, store credit, or instant make-it-right resolutions.
+Practitioners treat returns as a budgeted line item, not an emergency. The consensus: publish a plain-language return policy before the first sale (30 days is the common window), ship only with tracking, reply to every customer fast, and refund-and-let-keep on cheap overseas goods where reverse shipping costs more than the item. Dropshipping Deep Dive puts online returns near 19.3%, apparel at 20 to 40%, a $15 Shopify Payments chargeback fee, and CJ's three-day damage-dispute window, then builds a per-order reserve around those figures. Shopify Mastery refunds without a return under $20 and prices in a 3 to 5% buffer. Operators split on deflection versus generosity: Flying Start Online makes refund-seekers ship to a virtual US address, while others push partial refunds, exchanges, store credit, or instant make-it-right resolutions. [Shopify Mastery — EjZsqaOIDsc @ 00:04:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Online Return Rate Benchmark | About 19.3% of online sales (apparel online commonly 20 to 40%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dropshipping Deep Dive ([1L4TNDjsICQ @ 00:02:33]) |
-| Shopify Payments Chargeback Fee | $15 per chargeback, plus the disputed amount pulled from the next payout | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dropshipping Deep Dive ([1L4TNDjsICQ @ 00:08:13]) |
-| CJ Damage Dispute Window | 3 days from customer receipt (7 days for electronics) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dropshipping Deep Dive ([1L4TNDjsICQ @ 00:13:07]) |
-| Refund-Without-Return Threshold | Items under $20: almost always refund without requiring a return | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shopify Mastery ([EjZsqaOIDsc @ 00:04:21]) |
+| Online Return Rate Benchmark | About 19.3% of online sales (apparel online commonly 20 to 40%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dropshipping Deep Dive — 1L4TNDjsICQ @ 00:02:33] |
+| Shopify Payments Chargeback Fee | $15 per chargeback, plus the disputed amount pulled from the next payout | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dropshipping Deep Dive — 1L4TNDjsICQ @ 00:08:13] |
+| CJ Damage Dispute Window | 3 days from customer receipt (7 days for electronics) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dropshipping Deep Dive — 1L4TNDjsICQ @ 00:13:07] |
+| Refund-Without-Return Threshold | Items under $20: almost always refund without requiring a return | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shopify Mastery — EjZsqaOIDsc @ 00:04:21] |
 
 ## The Practitioner Consensus: Returns Are a Line Item, Not a Surprise
 

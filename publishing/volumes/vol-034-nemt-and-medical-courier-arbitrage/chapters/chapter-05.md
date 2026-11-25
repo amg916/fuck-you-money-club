@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Medical courier pay is a ceiling-versus-floor game. GoShare advertises car work at up to $45 an hour, but drivers juggling six companies report $300 days only when everything lines up, and Dean Medical Courier Academy's $3,500 weeks came only during driver shortages and bad weather. The operators who clear real money price routes themselves: Giganomic Era builds a $175 flat daily rate from time, 70-cent mileage, and a 25% markup, charges $65-plus stat runs, and converts steady clients into a $2,300 monthly retainer. Sarah Davis and Dj Mo refuse to judge any rate without miles, hours, and volume attached. The split comes on structure: some stack app gigs and bids, while others insist the money lives in stacked direct contracts, subcontractor rights, and relationships that never hit a job board.
+Medical courier pay is a ceiling-versus-floor game. GoShare advertises car work at up to $45 an hour, but drivers juggling six companies report $300 days only when everything lines up, and Dean Medical Courier Academy's $3,500 weeks came only during driver shortages and bad weather. The operators who clear real money price routes themselves: Giganomic Era builds a $175 flat daily rate from time, 70-cent mileage, and a 25% markup, charges $65-plus stat runs, and converts steady clients into a $2,300 monthly retainer. Sarah Davis and Dj Mo refuse to judge any rate without miles, hours, and volume attached. The split comes on structure: some stack app gigs and bids, while others insist the money lives in stacked direct contracts, subcontractor rights, and relationships that never hit a job board. [Giganomic Era — EgbN0cCrzpk @ 00:01:19]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Flat daily route rate (morning lab route build) | $175 per service day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Giganomic Era ([EgbN0cCrzpk @ 00:01:40]) |
-| Weekly carrier settlement deductions | Roughly $50 per week before driving | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dean Medical Courier Academy ([q25UyvVRKew @ 00:03:50]) |
-| IDEXX veterinary specimen route pay | $90 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dean Medical Courier Academy ([dhyibOQPAlA @ 00:01:31]) |
-| Carrier invoice week total | $891.60 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dj Mo ([Wc0Dykqpw-Q @ 00:05:59]) |
+| Flat daily route rate (morning lab route build) | $175 per service day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Giganomic Era — EgbN0cCrzpk @ 00:01:40] |
+| Weekly carrier settlement deductions | Roughly $50 per week before driving | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dean Medical Courier Academy — q25UyvVRKew @ 00:03:50] |
+| IDEXX veterinary specimen route pay | $90 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dean Medical Courier Academy — dhyibOQPAlA @ 00:01:31] |
+| Carrier invoice week total | $891.60 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dj Mo — Wc0Dykqpw-Q @ 00:05:59] |
 
 ## Section 1: The Practitioner Consensus
 

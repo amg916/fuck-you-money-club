@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Heavy-haul operators and fleet controllers agree on one rule: price and plan from the piece, not the load board. Scott Woods of Freight Profits bids heavy haul as the truck rate plus permits, pilot cars, police, and power assistance. Woods quotes $25 to $30 a mile on a 1,600-mile CAT 777 superload, chase cars at $1.65 a mile, and permit waits running from three weeks to four months. Trinity Logistics sets the trigger points at 75 feet, 8 feet 6 inches, 13 feet 6 inches, and 80,000 pounds, with permits required state by state. On fleet control, CFO Yvette Aubin ranks a missing preventive maintenance program as the top equipment risk and says only 20 percent of contractors run work order systems. Practitioners split on software platforms, broker check-call habits, and whether to own equipment, rent it, or lease to own.
+Heavy-haul operators and fleet controllers agree on one rule: price and plan from the piece, not the load board. Scott Woods of Freight Profits bids heavy haul as the truck rate plus permits, pilot cars, police, and power assistance. Woods quotes $25 to $30 a mile on a 1,600-mile CAT 777 superload, chase cars at $1.65 a mile, and permit waits running from three weeks to four months. Trinity Logistics sets the trigger points at 75 feet, 8 feet 6 inches, 13 feet 6 inches, and 80,000 pounds, with permits required state by state. On fleet control, CFO Yvette Aubin ranks a missing preventive maintenance program as the top equipment risk and says only 20 percent of contractors run work order systems. Practitioners split on software platforms, broker check-call habits, and whether to own equipment, rent it, or lease to own. [Freight Profits — qHs0sXdzamw @ 00:15:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Superload All-In Bid Rate | $25 to $30 per mile on a 1,600-mile run, roughly a $50,000 move | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Freight Profits ([qHs0sXdzamw @ 00:14:07]) |
-| Chase Car Pilot Rate Card | $1.65/mile, $85 overnight, $250/day no-go plus hotel, about $600 day rate under 300 miles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Freight Profits ([qHs0sXdzamw @ 00:09:06]) |
-| Superload Permit Lead Time | 3 weeks for the Washington permit; up to 4 months for 500,000-lb pieces on 30-axle trailers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Freight Profits ([qHs0sXdzamw @ 00:15:56]) |
-| Contractor Work Order System Adoption | Only 20% of contractors use a work order system | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Beiing Human ([sNcACw9iXI0 @ 00:20:33]) |
+| Superload All-In Bid Rate | $25 to $30 per mile on a 1,600-mile run, roughly a $50,000 move | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Freight Profits — qHs0sXdzamw @ 00:14:07] |
+| Chase Car Pilot Rate Card | $1.65/mile, $85 overnight, $250/day no-go plus hotel, about $600 day rate under 300 miles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Freight Profits — qHs0sXdzamw @ 00:09:06] |
+| Superload Permit Lead Time | 3 weeks for the Washington permit; up to 4 months for 500,000-lb pieces on 30-axle trailers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Freight Profits — qHs0sXdzamw @ 00:15:56] |
+| Contractor Work Order System Adoption | Only 20% of contractors use a work order system | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Beiing Human — sNcACw9iXI0 @ 00:20:33] |
 
 ## Section 1: The Practitioner Consensus
 

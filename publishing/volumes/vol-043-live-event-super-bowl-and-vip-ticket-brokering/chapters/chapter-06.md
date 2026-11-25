@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree a personal seat license buys zero tickets. It is a one-time fee for the right, and the obligation, to buy season tickets for one specific seat, and it is forfeited if renewals stop. Teams favor PSLs because the cash arrives during construction and escapes the NFL's 34% ticket-revenue share, and 21 to 22 NFL teams now use them. Buffalo sold over 53,000 licenses priced from $750 to $50,000 for roughly $262 million gross. On the street, TicketWire buyers skip 20-plus-year waitlists by using team-linked marketplaces, pslsource.com, and Facebook groups, and their lowball offers saved $3,000 to $4,000. The economics hinge on 10% ten-year financing, 12%-per-side resale fees, and recouping costs by selling individual games. Practitioners split on whether licenses behave like appreciating real estate or a one-way bet where the team's downside is capped at zero.
+Practitioners agree a personal seat license buys zero tickets. It is a one-time fee for the right, and the obligation, to buy season tickets for one specific seat, and it is forfeited if renewals stop. Teams favor PSLs because the cash arrives during construction and escapes the NFL's 34% ticket-revenue share, and 21 to 22 NFL teams now use them. Buffalo sold over 53,000 licenses priced from $750 to $50,000 for roughly $262 million gross. On the street, TicketWire buyers skip 20-plus-year waitlists by using team-linked marketplaces, pslsource.com, and Facebook groups, and their lowball offers saved $3,000 to $4,000. The economics hinge on 10% ten-year financing, 12%-per-side resale fees, and recouping costs by selling individual games. Practitioners split on whether licenses behave like appreciating real estate or a one-way bet where the team's downside is capped at zero. [JCFB — Dl5FeuC7tUA @ 00:03:05]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Bills PSL Gross Proceeds | Approximately $262 million gross, roughly $259 million net, across over 53,000 licenses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | THE MARKUP FILES ([rT4gQkoEVDI @ 00:01:40]) |
-| Raiders PSL Resale Fee Load | 12% seller fee plus 12% buyer fee, $250 minimum; a $10,000 sale nets the seller $8,800 and costs the buyer $11,200 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | THE MARKUP FILES ([rT4gQkoEVDI @ 00:12:53]) |
-| Unshared NFL Ticket Revenue Advantage | 34% of each team's ticket revenue is shared with other teams; PSL revenue is not | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 9NEWS ([s4p8gnL-WFw @ 00:01:12]) |
-| Offer-Route Savings on Resale PSLs | About $3,000 to $4,000 saved by making an offer instead of paying asking price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TicketWire ([M80btlo7xJc @ 00:01:48]) |
+| Bills PSL Gross Proceeds | Approximately $262 million gross, roughly $259 million net, across over 53,000 licenses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [THE MARKUP FILES — rT4gQkoEVDI @ 00:01:40] |
+| Raiders PSL Resale Fee Load | 12% seller fee plus 12% buyer fee, $250 minimum; a $10,000 sale nets the seller $8,800 and costs the buyer $11,200 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [THE MARKUP FILES — rT4gQkoEVDI @ 00:12:53] |
+| Unshared NFL Ticket Revenue Advantage | 34% of each team's ticket revenue is shared with other teams; PSL revenue is not | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [9NEWS — s4p8gnL-WFw @ 00:01:12] |
+| Offer-Route Savings on Resale PSLs | About $3,000 to $4,000 saved by making an offer instead of paying asking price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TicketWire — M80btlo7xJc @ 00:01:48] |
 
 ## Section 1: The Practitioner Consensus
 

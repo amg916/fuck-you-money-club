@@ -63,7 +63,8 @@
           "detection_metric": "Lender acceleration notices, unresolved servicing alerts and reserve shortfall against payoff exposure",
           "fallback": "Engage counsel and the servicer, pursue lender-approved assumption or refinancing and use a documented lawful sale or payoff exit if necessary"
         }
-      ]
+      ],
+      "practitioner_reference": "[kris haskins — kM__5b36grI @ 00:10:56]"
     },
     {
       "id": "distressed_asset_recovery",
@@ -93,7 +94,8 @@
           "detection_metric": "County/state rejection notice rate and days-to-payout variance",
           "fallback": "Diversify across multi-state dockets and use attorney-backed filing partnerships where required"
         }
-      ]
+      ],
+      "practitioner_reference": "[7e Investments — El1w73FgjM0 @ 00:08:35]"
     },
     {
       "id": "probate_docket_inheritance_arbitrage",
@@ -123,7 +125,8 @@
           "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
           "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record"
         }
-      ]
+      ],
+      "practitioner_reference": "[Pace Morby — dMDfltvY39k @ 00:15:02]"
     },
     {
       "id": "hoa_super_lien_tax_deed_redemption_arbitrage",
@@ -154,7 +157,8 @@
           "detection_metric": "Unresolved title exceptions and notice defects per acquisition",
           "fallback": "Suspend bidding, seek available statutory refunds, and limit acquisitions to counsel-cleared interests"
         }
-      ]
+      ],
+      "practitioner_reference": "[Key & Capital — dzuLMB2Szxc @ 00:11:35]"
     },
     {
       "id": "public_filing_trigger_mail_arbitrage",
@@ -184,7 +188,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Pace Morby — p0ukMOdzoAc @ 00:11:34]"
     },
     {
       "id": "municipal_code_violation_trigger_arbitrage",
@@ -214,7 +219,8 @@
           "detection_metric": "Portal HTTP 403/429 rate and zero municipal impersonation complaints",
           "fallback": "Use low-frequency scheduled API/bulk exports and clearly identify all outreach as private commercial contractor/remediation assistance"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ron LeGrand — -3xVEOBXFzc @ 00:04:17]"
     },
     {
       "id": "property_tax_assessment_appeal_contingency",
@@ -244,7 +250,8 @@
           "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
           "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing"
         }
-      ]
+      ],
+      "practitioner_reference": "[My Mortgage Trainer, Inc. — 3qzRqAVS2ZA @ 00:01:12]"
     },
     {
       "id": "earnest_money_gator_escrow_lending",
@@ -275,7 +282,8 @@
           "detection_metric": "Deposits approaching contingency expiry without documented assignment or cancellation instructions",
           "fallback": "Freeze additional advances, seek timely authorized cancellation and pursue counsel-reviewed escrow release or contractual remedies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Greg Schwartz | Investing in Bryan-College Station — _xN91ltYUa0 @ 00:07:06]"
     },
     {
       "id": "transactional_double_close_flash_funding",
@@ -306,7 +314,8 @@
           "detection_metric": "Count of unresolved wire-verification exceptions and funded closings past contractual repayment deadlines",
           "fallback": "Stop disbursement, independently reverify settlement instructions and obtain counsel-directed escrow recovery before further funding"
         }
-      ]
+      ],
+      "practitioner_reference": "[Scott Horne's Owner Finance Network — adTW0EyLeRk @ 00:09:56]"
     },
     {
       "id": "social_to_search_ping_post_arbitrage",
@@ -336,7 +345,8 @@
           "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
           "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
         }
-      ]
+      ],
+      "practitioner_reference": "[Creative Finance Playbook — u3lV-kVx-LU @ 00:45:19]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -367,7 +377,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Ken McElroy — ulx_sqYnYVA @ 00:03:33]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -432,7 +443,7 @@
       "subtitle": "Wrap notes, all-inclusive trust deeds (AITD), installment notes wrapping an existing first, wrap vs. subject-to vs. land contract vs. assumable loans, the due-on-sale landmine, and exam-level definitions",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners describe one machine: a new, larger wrap note laid over a live underlying loan, the buyer paying the wrap holder and the holder paying the original lender. The consensus edge is that the spread is earned on the full balance, not just equity: Bill Brunchick, with roughly 1,200 wrap closings, shows 6% on the equity plus a 2% rate gap on an $80,000 first at 4%, and Chris Goff models $126,000 total profit on a $350,000 wrap over a $300,000 loan at 3.5%. Street mechanics include buying on mirror wraps, selling on equity wraps, unrecorded notes with recorded AITD riders, Texas bilingual disclosures, and third-party servicers who pay the underlying lender first. Disagreement centers on acquisition: Pace Morby never buys on a wrap and prefers split-note hybrids, while Brian Gibbons says never sell on a seller-held wrap.",
+      "executive_summary": "Practitioners describe one machine: a new, larger wrap note laid over a live underlying loan, the buyer paying the wrap holder and the holder paying the original lender. The consensus edge is that the spread is earned on the full balance, not just equity: Bill Brunchick, with roughly 1,200 wrap closings, shows 6% on the equity plus a 2% rate gap on an $80,000 first at 4%, and Chris Goff models $126,000 total profit on a $350,000 wrap over a $300,000 loan at 3.5%. Street mechanics include buying on mirror wraps, selling on equity wraps, unrecorded notes with recorded AITD riders, Texas bilingual disclosures, and third-party servicers who pay the underlying lender first. Disagreement centers on acquisition: Pace Morby never buys on a wrap and prefers split-note hybrids, while Brian Gibbons says never sell on a seller-held wrap. [kris haskins — kM__5b36grI @ 00:10:56]",
       "key_metrics": [
         {
           "label": "Wrap Closings by Bill Brunchick's Escrow Company",
@@ -440,7 +451,7 @@
           "value": "Roughly 1,200 wraps closed over about 25 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Attorney Bill Brunchick, appearing with Kris Haskins, says they lost count after about 1,200 wrap closings through an escrow company that specializes in wraps, more than any other attorney in their state.",
-          "source": "kris haskins ([kM__5b36grI @ 00:08:35])"
+          "source": "[kris haskins — kM__5b36grI @ 00:08:35]"
         },
         {
           "label": "Equity Wrap Monthly Spread on High-End Homes",
@@ -448,7 +459,7 @@
           "value": "$400 to $600 per month with no landlording",
           "confidence": "attributed_practitioner_claim",
           "context": "Brunchick's example: a $2,400 all-inclusive payment that only rents for $2,500 fails as a rental, but selling on an owner-carry wrap with the buyer paying PITI and a raised rate catches $400 to $600 a month.",
-          "source": "kris haskins ([kM__5b36grI @ 00:14:43])"
+          "source": "[kris haskins — kM__5b36grI @ 00:14:43]"
         },
         {
           "label": "Full-Cycle Wrap Profit Model",
@@ -456,7 +467,7 @@
           "value": "About $126,000 ($10,000 down + $63,810 cash flow + $52,415.31 balance gap)",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris Goff's example: $300,000 underlying at 3.5% wrapped into a $350,000 sale at 5% with $10,000 down, $531.75 monthly spread over a 10-year balloon.",
-          "source": "Chris Goff ([X_UODDIMvFs @ 00:05:32])"
+          "source": "[Chris Goff — X_UODDIMvFs @ 00:05:32]"
         },
         {
           "label": "Share of Wrap Business That Is Disclosure",
@@ -464,7 +475,7 @@
           "value": "90%",
           "confidence": "attributed_practitioner_claim",
           "context": "Scott Horne says 90% of the wraparound business is proper disclosure in the contract up front and at closing, so the buyer understands the existing mortgage and the due-on-sale clause.",
-          "source": "Scott Horne's Owner Finance Network ([VDXOvtqzbZk @ 00:07:01])"
+          "source": "[Scott Horne's Owner Finance Network — VDXOvtqzbZk @ 00:07:01]"
         }
       ],
       "sections": [
@@ -1084,7 +1095,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "c0017009d053ba0e"
+      "revision": "261687d674b9df91"
     },
     {
       "id": "Q2",
@@ -1098,7 +1109,7 @@
       "subtitle": "Step-by-step subject-to timeline, live seller and agent phone scripts, in-person appointments, subject-to vs. assumption vs. seller finance, talking to the seller's mortgage company, and buying pre-foreclosures before auction",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners buying subject-to converge on one pitch: the asset being bought is the existing low-rate loan, not the house. Pace Morby, Lex Levinrad and Flipping Mastery TV all frame the seller's alternative as a retail sale that eats roughly 10% in commissions and closing costs, then offer to take over payments, cover arrears or commission, and hand the seller a small check. Street numbers include Morby's 80% equity-deferral rate, Flipping Mastery's 16% entry fee scored against a 25% ceiling, and kris haskins' roughly $50,000 reinstatement on a Virginia Beach preforeclosure. Disagreements center on due-on-sale risk, where Robert Crager reports zero calls in 25 years and Morby reports multiple; on interest, where Ben Jensen never mentions it; and on balloons, which Maximilian Dier hates.",
+      "executive_summary": "Practitioners buying subject-to converge on one pitch: the asset being bought is the existing low-rate loan, not the house. Pace Morby, Lex Levinrad and Flipping Mastery TV all frame the seller's alternative as a retail sale that eats roughly 10% in commissions and closing costs, then offer to take over payments, cover arrears or commission, and hand the seller a small check. Street numbers include Morby's 80% equity-deferral rate, Flipping Mastery's 16% entry fee scored against a 25% ceiling, and kris haskins' roughly $50,000 reinstatement on a Virginia Beach preforeclosure. Disagreements center on due-on-sale risk, where Robert Crager reports zero calls in 25 years and Morby reports multiple; on interest, where Ben Jensen never mentions it; and on balloons, which Maximilian Dier hates. [Flipping Mastery TV — rYMNGajRMfo @ 00:02:27]",
       "key_metrics": [
         {
           "label": "Seller Equity Deferral Rate",
@@ -1106,7 +1117,7 @@
           "value": "80% of sellers defer equity 3–4 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Morby's share of sellers who accept deferred equity; his live-call example was $20K down with the remainder paid within about 24 months via refinance.",
-          "source": "Pace Morby ([bKMcgnoYXfQ @ 00:06:58])"
+          "source": "[Pace Morby — bKMcgnoYXfQ @ 00:06:58]"
         },
         {
           "label": "Sub-To Entry Fee Score",
@@ -1114,7 +1125,7 @@
           "value": "16% ($32,000 cash out of $192,000); under 25% is a high score",
           "confidence": "attributed_practitioner_claim",
           "context": "Commission $8,000, TC plus closing $4,000, wholesale fee $15,000 and seller $5,000 on a deal owing $160,000 with $260,000 comps.",
-          "source": "Flipping Mastery TV ([rYMNGajRMfo @ 00:02:27])"
+          "source": "[Flipping Mastery TV — rYMNGajRMfo @ 00:02:27]"
         },
         {
           "label": "Seller Retail Sale Cost",
@@ -1122,7 +1133,7 @@
           "value": "About 10% (3% + 3% + about 4%), roughly $35,000 out of pocket",
           "confidence": "attributed_practitioner_claim",
           "context": "Morby's in-person math for a seller owing about $350,000, used to show listing costs more than handing over the mortgage.",
-          "source": "Pace Morby ([1GjR0GDWoyo @ 00:03:48])"
+          "source": "[Pace Morby — 1GjR0GDWoyo @ 00:03:48]"
         },
         {
           "label": "Preforeclosure Reinstatement Entry",
@@ -1130,7 +1141,7 @@
           "value": "$46,000 reinstatement; roughly $50,000 to get in",
           "confidence": "attributed_practitioner_claim",
           "context": "Virginia Beach 3bd/1ba after a bankruptcy discharge made all missed payments due; $1,100 PITI, $119,000 principal, ARV $230,000–240,000.",
-          "source": "kris haskins ([DhOoZcypJCM @ 00:07:25])"
+          "source": "[kris haskins — DhOoZcypJCM @ 00:07:25]"
         }
       ],
       "sections": [
@@ -1751,7 +1762,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "8f47160b4339ff2e"
+      "revision": "6d409f6e21c72c12"
     },
     {
       "id": "Q3",
@@ -1765,7 +1776,7 @@
       "subtitle": "Subject-to wraparounds, $1,000/month wrap case studies, low-equity owner-finance wraps, mirror wrap vs. sub-to, wrap vs. lease option vs. contract for deed, underwriting spreadsheets, private-lender recycling, and wrapping buyers banks turn down",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Wrap arbitrage practitioners agree the money is in the spread: buy or hold a low-rate underlying loan, then sell to a non-bankable buyer at a higher price and rate. Dom Inglese wraps a 2.75% Tampa sub-to at 7% for $400,000, banking $10,000 at entry on a $50,000 down payment; Grant Kemp turns $20,000 of equity into $142,377 of total collections; Nick Disney carries notes around 10.9% on private money. Operators structure the payment first, sell the monthly number instead of the rate, and prefer principal over interest. They split on servicing, with Horne Real Estate Law always using a servicer while Nick Disney pays lenders directly, and on exit, with Creative Finance Playbook declining to sell on wraps at all and preferring lease options for depreciation.",
+      "executive_summary": "Wrap arbitrage practitioners agree the money is in the spread: buy or hold a low-rate underlying loan, then sell to a non-bankable buyer at a higher price and rate. Dom Inglese wraps a 2.75% Tampa sub-to at 7% for $400,000, banking $10,000 at entry on a $50,000 down payment; Grant Kemp turns $20,000 of equity into $142,377 of total collections; Nick Disney carries notes around 10.9% on private money. Operators structure the payment first, sell the monthly number instead of the rate, and prefer principal over interest. They split on servicing, with Horne Real Estate Law always using a servicer while Nick Disney pays lenders directly, and on exit, with Creative Finance Playbook declining to sell on wraps at all and preferring lease options for depreciation. [Make Your Money Multiply — upiVxcM_yIM @ 00:01:40]",
       "key_metrics": [
         {
           "label": "Entry Profit Before Cash Flow",
@@ -1773,7 +1784,7 @@
           "value": "$10,000 (buyer's $50,000 down vs. $40,000 of operator cash in)",
           "confidence": "attributed_practitioner_claim",
           "context": "Tampa sub-to at 2.75% with $330,000 all-in, resold on a $400,000 wrap with a $350,000 note at 7%.",
-          "source": "Dom Inglese ([Lv34MZLHg1I @ 00:03:24])"
+          "source": "[Dom Inglese — Lv34MZLHg1I @ 00:03:24]"
         },
         {
           "label": "Total Collections on a $90,000 Wrap Note",
@@ -1781,7 +1792,7 @@
           "value": "$142,377 on $20,000 of equity",
           "confidence": "attributed_practitioner_claim",
           "context": "$100,000 sale, $10,000 down, $90,000 at 9.5% over 30 years; discounted a third to a half for time value of money.",
-          "source": "Propelio TV ([pCK7ihJF_-Q @ 00:16:10])"
+          "source": "[Propelio TV — pCK7ihJF_-Q @ 00:16:10]"
         },
         {
           "label": "Typical Wrap Note Terms",
@@ -1789,7 +1800,7 @@
           "value": "$150,000 at 10.9%, about $1,400/month, amortized over 30 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Nick Disney's standard San Antonio buyer note on homes sold at or under $200,000.",
-          "source": "Flipping Mastery TV ([DAhcIhHIoI0 @ 00:21:30])"
+          "source": "[Flipping Mastery TV — DAhcIhHIoI0 @ 00:21:30]"
         },
         {
           "label": "Due-on-Sale Calls Observed",
@@ -1797,7 +1808,7 @@
           "value": "13 cases in 10,000 deals",
           "confidence": "attributed_practitioner_claim",
           "context": "Horne Real Estate Law's reported due-on-sale incidence across its owner-finance wrap closings.",
-          "source": "Horne Real Estate Law ([00RujvVfDRc @ 00:19:04])"
+          "source": "[Horne Real Estate Law — 00RujvVfDRc @ 00:19:04]"
         }
       ],
       "sections": [
@@ -2410,7 +2421,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "4528b366e73fa46c"
+      "revision": "3b3850ca5dc8a54d"
     },
     {
       "id": "Q4",
@@ -2424,7 +2435,7 @@
       "subtitle": "Seller finance vs. bank loans, seller motivations and benefits, seller finance paperwork, Texas owner-finance steps, off-market 0% marketplaces, and seller-financing businesses, trucks, and an Escalade",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Pace Morby, Key & Capital and Greg Schwartz agree that seller finance turns a free-and-clear owner into the bank, negotiated on four terms: price, down payment, interest rate and length. Pace pays the seller's number in exchange for terms: Susan's mobile home closed at $110K, principal-only, $10K down split into two $5K installments, $375/mo, while the best cash offer was $57K. Mario's 30-unit building traded at $3M, $0 down, 4%, 50 years, no balloon, against a $1.9M cash offer. Pace prices assignment fees at $2K per $100/mo net cash flow and targets 30%+ cash-on-cash. Key & Capital counters that a 0% seller note is not clever, models 6-9% rates with 5-7 year balloons, and flags due-on-sale and seasoning traps. Greg Schwartz demands credit and background checks; Pace verifies income only.",
+      "executive_summary": "Pace Morby, Key & Capital and Greg Schwartz agree that seller finance turns a free-and-clear owner into the bank, negotiated on four terms: price, down payment, interest rate and length. Pace pays the seller's number in exchange for terms: Susan's mobile home closed at $110K, principal-only, $10K down split into two $5K installments, $375/mo, while the best cash offer was $57K. Mario's 30-unit building traded at $3M, $0 down, 4%, 50 years, no balloon, against a $1.9M cash offer. Pace prices assignment fees at $2K per $100/mo net cash flow and targets 30%+ cash-on-cash. Key & Capital counters that a 0% seller note is not clever, models 6-9% rates with 5-7 year balloons, and flags due-on-sale and seasoning traps. Greg Schwartz demands credit and background checks; Pace verifies income only. [Key & Capital — dzuLMB2Szxc @ 00:10:38]",
       "key_metrics": [
         {
           "label": "Assignment Fee Per $100 Net Monthly Cash Flow",
@@ -2432,7 +2443,7 @@
           "value": "$2,000 per $100/mo net ($5,000 per $100 at 0% interest)",
           "confidence": "attributed_practitioner_claim",
           "context": "Pace's rule of thumb for paying wholesalers on seller-finance and subject-to deals; average cash flow above $500/mo puts the average fee above $10K.",
-          "source": "Flipping Mastery TV ([MeNrueZIYeE @ 00:24:45])"
+          "source": "[Flipping Mastery TV — MeNrueZIYeE @ 00:24:45]"
         },
         {
           "label": "Average All-In Entry Cost",
@@ -2440,7 +2451,7 @@
           "value": "About 8% (down payment plus closing costs)",
           "confidence": "attributed_practitioner_claim",
           "context": "Pace's average cost to get into a deal, versus the 30-35% down ($80-100K on a $300K house) a bank requires.",
-          "source": "Pace Morby ([_M0q3Da-vxU @ 00:43:32])"
+          "source": "[Pace Morby — _M0q3Da-vxU @ 00:43:32]"
         },
         {
           "label": "Bank Versus Seller Payment Spread",
@@ -2448,7 +2459,7 @@
           "value": "$1,649/mo at 7.32% vs $1,439/mo at 6%; $12,600 saved over 5 years",
           "confidence": "attributed_practitioner_claim",
           "context": "$300K Dallas duplex, 20% down, $240K financed on a 30-year amortization; savings of $210/mo or $2,520/yr.",
-          "source": "Key & Capital ([dzuLMB2Szxc @ 00:04:24])"
+          "source": "[Key & Capital — dzuLMB2Szxc @ 00:04:24]"
         },
         {
           "label": "Share Of Real Estate Owned Free And Clear",
@@ -2456,7 +2467,7 @@
           "value": "About 30%",
           "confidence": "attributed_practitioner_claim",
           "context": "Pace's sizing of the seller-finance target pool; Landwatch alone showed 11,700 listings and sellers are motivated by gain, not pain.",
-          "source": "Flipping Mastery TV ([-E2cCPmM_Q0 @ 00:16:13])"
+          "source": "[Flipping Mastery TV — -E2cCPmM_Q0 @ 00:16:13]"
         }
       ],
       "sections": [
@@ -3075,7 +3086,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "42ec4bb1a0952f97"
+      "revision": "66627e3ca2dc4a5e"
     },
     {
       "id": "Q5",
@@ -3089,7 +3100,7 @@
       "subtitle": "Sub-to + seller-finance hybrids, no-money-down structures, the Morby Method, multifamily creative finance, judging whether terms are good, underwriting wraps and sub-to, wrap drafting for consumer buyers, deed of trust vs. contract for deed, and a first-deal cost lesson",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Pace Morby, James Heller, Kevin Cho and the Flipping Mastery crew run the hybrid the same way: take the existing low-rate loan subject-to, then carry the seller's equity on a separate 0% or near-0% seller note, with private money in third position to fund the entry fee. Street numbers anchor it: Heller's Colorado Springs townhouse at 146,000 on 1.5% with $400/month and a 10-year balloon; Kevin's 381,000 duplex at 4.25% sub-to plus 0% equity; Pace's $100k note at $375 for 240 months netting $925/month. The Morby Method swaps seller carryback for seller ownership in the buyer's LLC when the seller's cash-down demand cannot be negotiated away. Disagreement centers on wraps and balloons: Pace says acquire on hybrid and dispo on wrap, Fusion Notes demands Dodd-Frank underwriting and avoids balloons, and Landlord Dropout warns the underlying payment never stops.",
+      "executive_summary": "Pace Morby, James Heller, Kevin Cho and the Flipping Mastery crew run the hybrid the same way: take the existing low-rate loan subject-to, then carry the seller's equity on a separate 0% or near-0% seller note, with private money in third position to fund the entry fee. Street numbers anchor it: Heller's Colorado Springs townhouse at 146,000 on 1.5% with $400/month and a 10-year balloon; Kevin's 381,000 duplex at 4.25% sub-to plus 0% equity; Pace's $100k note at $375 for 240 months netting $925/month. The Morby Method swaps seller carryback for seller ownership in the buyer's LLC when the seller's cash-down demand cannot be negotiated away. Disagreement centers on wraps and balloons: Pace says acquire on hybrid and dispo on wrap, Fusion Notes demands Dodd-Frank underwriting and avoids balloons, and Landlord Dropout warns the underlying payment never stops. [The Landlord Dropout — hIflx_8aWVI @ 00:04:26]",
       "key_metrics": [
         {
           "label": "Share of Pace Morby's creative deals structured as hybrids",
@@ -3097,7 +3108,7 @@
           "value": "About 15%",
           "confidence": "attributed_practitioner_claim",
           "context": "Pace's estimate of how many of his creative finance acquisitions combine subject-to with a seller-finance note.",
-          "source": "Flipping Mastery TV ([6Bdxz-HKeFI @ 00:02:31])"
+          "source": "[Flipping Mastery TV — 6Bdxz-HKeFI @ 00:02:31]"
         },
         {
           "label": "Heller hybrid seller-note final terms",
@@ -3105,7 +3116,7 @@
           "value": "146,000 at 1.5%, $400/month, 10-year balloon",
           "confidence": "attributed_practitioner_claim",
           "context": "Colorado Springs townhouse: sellers knocked 20k off the equity in exchange for 1.5% so they could sell the note; the 2.99% loan stayed in place subject-to.",
-          "source": "James Heller -- Hellerman Industries ([nO_A1GtSlaA @ 00:05:26])"
+          "source": "[James Heller -- Hellerman Industries — nO_A1GtSlaA @ 00:05:26]"
         },
         {
           "label": "Net monthly cash flow on no-money-down seller finance rental",
@@ -3113,7 +3124,7 @@
           "value": "$925/month",
           "confidence": "attributed_practitioner_claim",
           "context": "$1,650 rent minus $375 seller payment, $150 taxes and insurance, and a $200 vacancy and repair reserve on a $100k 0% note.",
-          "source": "Pace Morby ([Ke0nzzYXEfk @ 00:02:38])"
+          "source": "[Pace Morby — Ke0nzzYXEfk @ 00:02:38]"
         },
         {
           "label": "Share of Pace's deals that require private money",
@@ -3121,7 +3132,7 @@
           "value": "About 70%",
           "confidence": "attributed_practitioner_claim",
           "context": "Pace's split between deals needing private lenders to cover the entry fee versus the roughly 30% that close without it.",
-          "source": "Flipping Mastery TV ([pvgEqb4r4gw @ 00:32:52])"
+          "source": "[Flipping Mastery TV — pvgEqb4r4gw @ 00:32:52]"
         }
       ],
       "sections": [
@@ -3732,7 +3743,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "d1c2dcff656c48f3"
+      "revision": "6fad76dd81feba72"
     },
     {
       "id": "Q6",
@@ -3746,7 +3757,7 @@
       "subtitle": "Loan acceleration mechanics, Garn-St. Germain exceptions, land trusts and LLC transfers, deed-back and lease-option fallbacks, myth-busting live sessions, and what happens when a lender invokes the clause",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the due-on-sale clause is a lender right that is rarely exercised. Pace Morby puts calls at roughly one in 500 houses, the Investor Army Podcast guest reports fewer than ten across fifteen thousand owner-financed mortgages, and William Tingle reports 24 plus years without one. The real triggers are operational, not the recorded deed: botched insurance, missed payments, bad paperwork, a deed moved too fast after a foreclosure reinstatement, small local banks, and angry sellers or ex-spouses. Street mechanics include a 10 to 15 day post-reinstatement wait, Westar servicing at $27 a month, due-on-sale insurance near 1% of price, and a deed-back-plus-agreement-for-sale cure inside a 30 to 35 day letter window. The sharpest split is land trusts: Clint Coons builds subject-to deals around them, while Morby says a land trust does not stop the clause.",
+      "executive_summary": "Practitioners agree the due-on-sale clause is a lender right that is rarely exercised. Pace Morby puts calls at roughly one in 500 houses, the Investor Army Podcast guest reports fewer than ten across fifteen thousand owner-financed mortgages, and William Tingle reports 24 plus years without one. The real triggers are operational, not the recorded deed: botched insurance, missed payments, bad paperwork, a deed moved too fast after a foreclosure reinstatement, small local banks, and angry sellers or ex-spouses. Street mechanics include a 10 to 15 day post-reinstatement wait, Westar servicing at $27 a month, due-on-sale insurance near 1% of price, and a deed-back-plus-agreement-for-sale cure inside a 30 to 35 day letter window. The sharpest split is land trusts: Clint Coons builds subject-to deals around them, while Morby says a land trust does not stop the clause. [Investor Army Podcast — WFGzQCgPP54 @ 00:02:26]",
       "key_metrics": [
         {
           "label": "Due-on-sale call frequency",
@@ -3754,7 +3765,7 @@
           "value": "About 1 out of 500 houses",
           "confidence": "attributed_practitioner_claim",
           "context": "Morby's estimate of how often the clause gets called on subject-to deals, including deals using land trusts and other strategies.",
-          "source": "Pace Morby ([cOTyo3LTDPk @ 00:00:12])"
+          "source": "[Pace Morby — cOTyo3LTDPk @ 00:00:12]"
         },
         {
           "label": "Due-on-sale insurance cost",
@@ -3762,7 +3773,7 @@
           "value": "About 1% of purchase price ($4,000 on a $400,000 home)",
           "confidence": "attributed_practitioner_claim",
           "context": "Coverage whose provider will fix a called clause or refinance the house out with its own money; many operators skip it because of cost.",
-          "source": "Pace Morby ([cOTyo3LTDPk @ 00:01:54])"
+          "source": "[Pace Morby — cOTyo3LTDPk @ 00:01:54]"
         },
         {
           "label": "Post-reinstatement cooling-off wait",
@@ -3770,7 +3781,7 @@
           "value": "10 to 15 days after the loan is reinstated",
           "confidence": "attributed_practitioner_claim",
           "context": "Wait after catching up a foreclosure before closing escrow; transferring the deed 3 days into reinstatement is Morby's most common cause of a call.",
-          "source": "Pace Morby ([cOTyo3LTDPk @ 00:03:27])"
+          "source": "[Pace Morby — cOTyo3LTDPk @ 00:03:27]"
         },
         {
           "label": "Acceleration notice cure window",
@@ -3778,7 +3789,7 @@
           "value": "30 days to pay the full balance",
           "confidence": "attributed_practitioner_claim",
           "context": "Window found in every clause reviewed across private, Fannie Mae, Freddie Mac, FHA, and VA loans; lenders usually also offer a 30-day title-back option.",
-          "source": "In Rem Podcast ([d9fjKwIC-VE @ 00:00:41])"
+          "source": "[In Rem Podcast — d9fjKwIC-VE @ 00:00:41]"
         }
       ],
       "sections": [
@@ -4377,7 +4388,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "3a2b4c1ac82ee4a2"
+      "revision": "9a6eed73b209ccf3"
     },
     {
       "id": "Q7",
@@ -4391,7 +4402,7 @@
       "subtitle": "Real due-on-sale call stories, seller bankruptcy after closing, homeowners insurance and mortgagee clauses, HOA foreclosure, deed in lieu, buyer/seller risk warnings, agent 'scam' critiques, and attorney views on legality",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Attorneys, lenders, agents, and active sub-to operators agree on the structure: title moves while the seller's loan and credit exposure stay put. Due-on-sale enforcement is reported as rare but real. Eddie Speed pins 90% of trips on the hazard insurance, and Evan Ragsdale survived a PennyMac call by deeding back and restructuring as a contract for deed. A seller bankruptcy inside 90 days lets a trustee unwind the deal. To guard against that, operators wrap the loan with a secured note, add a reaffirmation clause and a notarized affidavit of solvency, and screen for judgments, tax liens, and evictions. Wrap spreads run from 3.5% underlying to 4.5%-6%. Practitioners split sharply on legality. Some call the play a legal breach of contract, while one broker calls it a scam bordering on mortgage fraud.",
+      "executive_summary": "Attorneys, lenders, agents, and active sub-to operators agree on the structure: title moves while the seller's loan and credit exposure stay put. Due-on-sale enforcement is reported as rare but real. Eddie Speed pins 90% of trips on the hazard insurance, and Evan Ragsdale survived a PennyMac call by deeding back and restructuring as a contract for deed. A seller bankruptcy inside 90 days lets a trustee unwind the deal. To guard against that, operators wrap the loan with a secured note, add a reaffirmation clause and a notarized affidavit of solvency, and screen for judgments, tax liens, and evictions. Wrap spreads run from 3.5% underlying to 4.5%-6%. Practitioners split sharply on legality. Some call the play a legal breach of contract, while one broker calls it a scam bordering on mortgage fraud. [Real Estate Law Guys I Asset Protection — nAfkFrw2mTU @ 00:04:08]",
       "key_metrics": [
         {
           "label": "Seller Bankruptcy Clawback Window",
@@ -4399,7 +4410,7 @@
           "value": "90 days after the transaction",
           "confidence": "attributed_practitioner_claim",
           "context": "Jeff Hampton cites section 547 of the Federal Bankruptcy Code: a seller filing within 90 days lets the trustee unwind the sub-to deal as an avoidable preference, costing the buyer title and possibly improvements.",
-          "source": "Real Estate Law Guys I Asset Protection ([nAfkFrw2mTU @ 00:01:00])"
+          "source": "[Real Estate Law Guys I Asset Protection — nAfkFrw2mTU @ 00:01:00]"
         },
         {
           "label": "Trustee Clawback Equity Threshold",
@@ -4407,7 +4418,7 @@
           "value": "$50,000-plus in real equity",
           "confidence": "attributed_practitioner_claim",
           "context": "William Tingle reports a Central Georgia bankruptcy trustee said she would not claw back a transfer unless there was clear real equity above this level, because of holding, insurance, tax, and resale costs.",
-          "source": "William Tingle ([D8NZHrMYpSE @ 00:11:10])"
+          "source": "[William Tingle — D8NZHrMYpSE @ 00:11:10]"
         },
         {
           "label": "Insurance as the Due-on-Sale Trip Switch",
@@ -4415,7 +4426,7 @@
           "value": "90% of the time",
           "confidence": "attributed_practitioner_claim",
           "context": "Eddie Speed says servicers are not out running title, and the change in the insured name on the annual property policy is what most often triggers an internal investigation.",
-          "source": "On The Market ([coT9sTaZqQg @ 00:13:07])"
+          "source": "[On The Market — coT9sTaZqQg @ 00:13:07]"
         },
         {
           "label": "Wrap Mortgage Rate Spread",
@@ -4423,7 +4434,7 @@
           "value": "3.5% underlying wrapped at 5.5% to 6%",
           "confidence": "attributed_practitioner_claim",
           "context": "Attorney Patrick McQueen says a seller holding a 3.5% loan should carry the wrap mortgage at 5.5% or 6% to make money on the interest-rate difference.",
-          "source": "KELLY ZITLOW ([pYujIjfIOkE @ 00:05:59])"
+          "source": "[KELLY ZITLOW — pYujIjfIOkE @ 00:05:59]"
         }
       ],
       "sections": [
@@ -5026,7 +5037,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "b761acd34e2d7cac"
+      "revision": "055a3e61214bf0c1"
     },
     {
       "id": "Q8",
@@ -5040,7 +5051,7 @@
       "subtitle": "Title company vs. law firm closings, title-company questions for creative files, Texas wrap rules and seller disclosures, IRC Section 453 installment sales, Form 6252 reporting, AFR minimum interest, monetized and structured installment sales, 1031 with seller financing, and wrap seller taxation",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Creative-finance closers agree the wrap and subject-to deal lives or dies at the closing table and on Form 6252. Attorney Hamilton Rucker and Scott Horne push files to attorney-run closing offices because escrow officers cannot draft notes or deeds and Texas demands a 7-day underlying-lien disclosure, while Caleb Christopher got turned away cold by a Wisconsin title office. Hans Goldstein shows Professional Equities lets a wrap seller keep the wrapped loan inside the contract price, taxing only cash received, and walks a $1,200,000 sale to a 0.6067 gross profit percentage. Mark J Kohler bars dealers from installment treatment, Patrick Moore models an 8% note netting $10.9 million versus $7.652 million lump sum, and practitioners split over intermediary structures, 1031 note handling, and monetized installment sales flagged on the IRS dirty dozen list.",
+      "executive_summary": "Creative-finance closers agree the wrap and subject-to deal lives or dies at the closing table and on Form 6252. Attorney Hamilton Rucker and Scott Horne push files to attorney-run closing offices because escrow officers cannot draft notes or deeds and Texas demands a 7-day underlying-lien disclosure, while Caleb Christopher got turned away cold by a Wisconsin title office. Hans Goldstein shows Professional Equities lets a wrap seller keep the wrapped loan inside the contract price, taxing only cash received, and walks a $1,200,000 sale to a 0.6067 gross profit percentage. Mark J Kohler bars dealers from installment treatment, Patrick Moore models an 8% note netting $10.9 million versus $7.652 million lump sum, and practitioners split over intermediary structures, 1031 note handling, and monetized installment sales flagged on the IRS dirty dozen list. [Hans Goldstein: Tax & Exit Planning — v8iQSeRjmR8 @ 00:00:38]",
       "key_metrics": [
         {
           "label": "Texas Wrap Underlying-Loan Disclosure Lead Time",
@@ -5048,7 +5059,7 @@
           "value": "At least 7 days before closing",
           "confidence": "attributed_practitioner_claim",
           "context": "Seller must list all existing loans and warn of due-on-sale and insurance risk; if the buyer does not get the notice 7 days out, the buyer can cancel and recover earnest money.",
-          "source": "Attorney Hamilton Rucker ([4coBBRVrtIA @ 00:05:06])"
+          "source": "[Attorney Hamilton Rucker — 4coBBRVrtIA @ 00:05:06]"
         },
         {
           "label": "Form 6252 Gross Profit Percentage on a $1.2M Seller-Financed Sale",
@@ -5056,7 +5067,7 @@
           "value": "0.6067 ($728,000 / $1,200,000); $152,118 year-one taxable gain",
           "confidence": "attributed_practitioner_claim",
           "context": "Rental building with $240,000 down and a $960,000 note at 6.5%; year-one payments of $250,730 multiplied by the gross profit percentage.",
-          "source": "Hans Goldstein: Tax & Exit Planning ([mIvRRP_DEd0 @ 00:01:46])"
+          "source": "[Hans Goldstein: Tax & Exit Planning — mIvRRP_DEd0 @ 00:01:46]"
         },
         {
           "label": "Discount on Selling a Brand-New Unseasoned Note",
@@ -5064,7 +5075,7 @@
           "value": "Roughly 25% to 35 or 40%",
           "confidence": "attributed_practitioner_claim",
           "context": "Note buyers discount fresh paper with little payment history; a $70,000 note might fetch $50,000 inside a 1031 exchange.",
-          "source": "Asset Preservation, Inc. ([uBB6B7Fz6Xc @ 00:07:59])"
+          "source": "[Asset Preservation, Inc. — uBB6B7Fz6Xc @ 00:07:59]"
         },
         {
           "label": "Texas Closing Firms With Real Creative-Finance Knowledge",
@@ -5072,7 +5083,7 @@
           "value": "Maybe three or four",
           "confidence": "attributed_practitioner_claim",
           "context": "Horne's count of closing agents in Texas with a good working knowledge of subject-to and wrap compliance, versus many title companies that only claim it.",
-          "source": "Scott Horne's Owner Finance Network ([fNubolIgxnE @ 00:08:06])"
+          "source": "[Scott Horne's Owner Finance Network — fNubolIgxnE @ 00:08:06]"
         }
       ],
       "sections": [
@@ -5691,7 +5702,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "af97ad7b1a0d7cdc"
+      "revision": "566fd9b8b602f57f"
     },
     {
       "id": "Q9",
@@ -5705,7 +5716,7 @@
       "subtitle": "One-property and three-property seller exemptions, ATR/QM reasonable determination, when an RMLO is required, SAFE Act/RESPA for owner carry, tax-sale owner financing, and underwriter traps",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators selling on owner carry agree Dodd-Frank only bites when a seller carries paper for a buyer who will live in the house, and that land contracts and contracts for deed count too. Outside two lanes, one free pass a year for a natural person, estate, or trust, and three deals in any 12 months, a licensed originator must run the eight-factor ability-to-repay file. Five-year fixed rates, no negative amortization, and 2%-per-year, 6%-lifetime adjustment caps apply, and the three-deal lane bans balloons. Street numbers: $400 to $500 per originator file, a 43% back-end DTI line versus Call the Underwriter's 57% compliance ceiling, and three-year damages exposure that survives as a foreclosure defense. The fights are over stacking LLCs, whether the free pass needs qualifying, and whether compliance pays on cheap houses.",
+      "executive_summary": "Operators selling on owner carry agree Dodd-Frank only bites when a seller carries paper for a buyer who will live in the house, and that land contracts and contracts for deed count too. Outside two lanes, one free pass a year for a natural person, estate, or trust, and three deals in any 12 months, a licensed originator must run the eight-factor ability-to-repay file. Five-year fixed rates, no negative amortization, and 2%-per-year, 6%-lifetime adjustment caps apply, and the three-deal lane bans balloons. Street numbers: $400 to $500 per originator file, a 43% back-end DTI line versus Call the Underwriter's 57% compliance ceiling, and three-year damages exposure that survives as a foreclosure defense. The fights are over stacking LLCs, whether the free pass needs qualifying, and whether compliance pays on cheap houses. [William Bronchick — MNznbFmtOwI @ 00:25:41]",
       "key_metrics": [
         {
           "label": "Originator Fee Per Seller-Carry File",
@@ -5713,7 +5724,7 @@
           "value": "$500 for roughly 40 minutes of originator work",
           "confidence": "attributed_practitioner_claim",
           "context": "Bronchick paid an originator down the hall $500 to take the application, document the eight factors, and print the disclosure stack when Colorado briefly had no state exemption.",
-          "source": "William Bronchick ([ZGvGq-_10yA @ 00:32:42])"
+          "source": "[William Bronchick — ZGvGq-_10yA @ 00:32:42]"
         },
         {
           "label": "Dodd-Frank Back-End DTI Line",
@@ -5721,7 +5732,7 @@
           "value": "43% back-end debt-to-income",
           "confidence": "attributed_practitioner_claim",
           "context": "Bronchick calls 43% the only specific guideline in the eight-part test and screens personally at a three-to-one rule, about a 33% back-end ratio.",
-          "source": "William Bronchick ([MNznbFmtOwI @ 00:19:24])"
+          "source": "[William Bronchick — MNznbFmtOwI @ 00:19:24]"
         },
         {
           "label": "Call the Underwriter Compliance DTI Ceiling",
@@ -5729,7 +5740,7 @@
           "value": "57% compliance threshold; 50% or lower when lending personally",
           "confidence": "attributed_practitioner_claim",
           "context": "Dan Deppen uses 57% DTI as the compliance threshold for issuing a certificate but pre-screens personal loans at 50% for quick mental math.",
-          "source": "Sub2Investor ([1oenw8zc-5s @ 00:23:38])"
+          "source": "[Sub2Investor — 1oenw8zc-5s @ 00:23:38]"
         },
         {
           "label": "Borrower Damages Window",
@@ -5737,7 +5748,7 @@
           "value": "3 years from origination; foreclosure defense for the life of the loan",
           "confidence": "attributed_practitioner_claim",
           "context": "Gibbons reports borrowers can sue for all finance charges and fees within 3 years of origination and raise the failure as a foreclosure defense at any time.",
-          "source": "Brian Gibbons ([r0FyiCHdxVU @ 00:02:15])"
+          "source": "[Brian Gibbons — r0FyiCHdxVU @ 00:02:15]"
         }
       ],
       "sections": [
@@ -6344,7 +6355,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "440480073ae6860f"
+      "revision": "4c607e219f7e8cd7"
     },
     {
       "id": "Q10",
@@ -6358,7 +6369,7 @@
       "subtitle": "Dodd-Frank origination and MLO compensation rules, RESPA/TILA/ECOA, SAFE Act exam concepts, non-QM qualification, choosing full-service vs. client-managed servicers, servicing timelines, reading payment histories and servicer portals, and why poorly documented seller-finance notes are worthless",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Note operators and servicers converge on one rule: board every note with a licensed servicer, because the servicer is the compliance shield, the fraud preventer, and the payment record that makes paper sellable. Sohail Badruddin sees at least a couple of noncompliant notes a week and rejects or forces reclosing on the blatant ones, while the servicing desk Scott Horne and Sohail walk through runs a fixed waterfall: four-day check hold, underlying lien first, escrow into trust, fee, then remainder to the investor. Street pricing runs $15 to $35 per loan per month for performing paper, roughly $90 plus contingency for full-service collections, and $350 to $700 for attorney-reviewed closing packages. The split comes on control: FIXnotes and Rick of Paperstac keep loss mitigation in-house, while full-service shops can bill a point on UPB when a loan reperforms.",
+      "executive_summary": "Note operators and servicers converge on one rule: board every note with a licensed servicer, because the servicer is the compliance shield, the fraud preventer, and the payment record that makes paper sellable. Sohail Badruddin sees at least a couple of noncompliant notes a week and rejects or forces reclosing on the blatant ones, while the servicing desk Scott Horne and Sohail walk through runs a fixed waterfall: four-day check hold, underlying lien first, escrow into trust, fee, then remainder to the investor. Street pricing runs $15 to $35 per loan per month for performing paper, roughly $90 plus contingency for full-service collections, and $350 to $700 for attorney-reviewed closing packages. The split comes on control: FIXnotes and Rick of Paperstac keep loss mitigation in-house, while full-service shops can bill a point on UPB when a loan reperforms. [Scott Horne's Owner Finance Network — adTW0EyLeRk @ 00:09:56]",
       "key_metrics": [
         {
           "label": "Full-Service Collections Servicing Cost",
@@ -6366,7 +6377,7 @@
           "value": "About $90 per loan per month plus a contingency fee on collected deals",
           "confidence": "attributed_practitioner_claim",
           "context": "FIXnotes calls this the most an investor pays for servicing and reports never finding a full-service shop at that price with satisfying results.",
-          "source": "FIXnotes | Non-Performing Note Investing ([5H6jVWw2QK0 @ 00:00:00])"
+          "source": "FIXnotes | [Non-Performing Note Investing — 5H6jVWw2QK0 @ 00:00:00]"
         },
         {
           "label": "Standard Client-Managed Servicing Fee",
@@ -6374,7 +6385,7 @@
           "value": "$30 per loan per month standard; as low as $15 with bare-bones servicers",
           "confidence": "attributed_practitioner_claim",
           "context": "Benchmarked against the BSI itemized fee menu for servicers doing more than sending statements.",
-          "source": "FIXnotes | Non-Performing Note Investing ([5H6jVWw2QK0 @ 00:04:06])"
+          "source": "FIXnotes | [Non-Performing Note Investing — 5H6jVWw2QK0 @ 00:04:06]"
         },
         {
           "label": "Attorney-Reviewed Closing Document Package",
@@ -6382,7 +6393,7 @@
           "value": "$350 to $400 for a standard note and deed of trust package; $600 to $700 for a wrapped note",
           "confidence": "attributed_practitioner_claim",
           "context": "Sohail Badruddin's pricing for doc prep with attorney review, usually charged to the borrower.",
-          "source": "Note Investing & Seller Financing - JKP Holdings ([uKK5_EVlvus @ 00:12:47])"
+          "source": "[Note Investing & Seller Financing - JKP Holdings — uKK5_EVlvus @ 00:12:47]"
         },
         {
           "label": "Borrower Check Clearing Hold",
@@ -6390,7 +6401,7 @@
           "value": "4 days before funds are disbursed",
           "confidence": "attributed_practitioner_claim",
           "context": "Servicer waits for a borrower check to clear before paying the underlying lien, escrow, fee, and investor remainder.",
-          "source": "Scott Horne's Owner Finance Network ([adTW0EyLeRk @ 00:09:42])"
+          "source": "[Scott Horne's Owner Finance Network — adTW0EyLeRk @ 00:09:42]"
         }
       ],
       "sections": [
@@ -6995,7 +7006,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "2734a7a2d48ba201"
+      "revision": "2d5d2c791917dd56"
     },
     {
       "id": "Q11",
@@ -7009,7 +7020,7 @@
       "subtitle": "Where to source notes, buying at deep discounts, non-performing note resolutions and six exit strategies, notes vs. rentals returns, note funds vs. direct buying, first-purchase stories, and 'become the bank' breakdowns",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Note buyers, from boutique shops to a $600-700M NPL desk, agree that non-performing mortgage paper trades cheap because banks refuse partial payments and dump defaults at 25-60% of value. They also report that most defaults trace to a life event and that many of those borrowers can be brought back to paying. The operator consensus is to buy first-position, secured, single-family collateral with deep equity. Hire a licensed servicer. Then exit through the borrower via forbearance, modification and resale rather than foreclosure. Street pricing runs from 96 cents for scratch-and-dent paper down to roughly 40 cents at notice of sale, and PPR prices off the lower of UPB or property value. Reported results include 90% reperformance, an 11.5% average yield and a 20% IRR on a 189-loan trade. Practitioners split on whether NPL foreclose-and-flip suits beginners and whether to buy notes directly or through a fund.",
+      "executive_summary": "Note buyers, from boutique shops to a $600-700M NPL desk, agree that non-performing mortgage paper trades cheap because banks refuse partial payments and dump defaults at 25-60% of value. They also report that most defaults trace to a life event and that many of those borrowers can be brought back to paying. The operator consensus is to buy first-position, secured, single-family collateral with deep equity. Hire a licensed servicer. Then exit through the borrower via forbearance, modification and resale rather than foreclosure. Street pricing runs from 96 cents for scratch-and-dent paper down to roughly 40 cents at notice of sale, and PPR prices off the lower of UPB or property value. Reported results include 90% reperformance, an 11.5% average yield and a 20% IRR on a 189-loan trade. Practitioners split on whether NPL foreclose-and-flip suits beginners and whether to buy notes directly or through a fund. [7e Investments — El1w73FgjM0 @ 00:08:35]",
       "key_metrics": [
         {
           "label": "NPL Reperformance Rate",
@@ -7017,7 +7028,7 @@
           "value": "About 90% reperform; under 5% liquidated",
           "confidence": "attributed_practitioner_claim",
           "context": "Lauren Wells of 7e Investments reports that about 90% of the non-performing notes the firm buys return to paying status. Under 5% are liquidated, tracked against biweekly benchmarks.",
-          "source": "Preferred Trust ([nauUgmh1YZg @ 00:08:27])"
+          "source": "[Preferred Trust — nauUgmh1YZg @ 00:08:27]"
         },
         {
           "label": "Seasoned Portfolio Average Yield",
@@ -7025,7 +7036,7 @@
           "value": "11.5% average yield",
           "confidence": "attributed_practitioner_claim",
           "context": "Kevin Shortle, a former commercial appraiser with 30+ years in notes, reports an 11.5% average yield with an 86% investment-to-balance ratio and investment-to-value under 60%.",
-          "source": "Investor Fuel - Real Estate Mastermind ([VrGeElvxk5E @ 00:17:02])"
+          "source": "[Investor Fuel - Real Estate Mastermind — VrGeElvxk5E @ 00:17:02]"
         },
         {
           "label": "189-Loan NPL Trade IRR",
@@ -7033,7 +7044,7 @@
           "value": "About 20% IRR, about $8M gross profit",
           "confidence": "attributed_practitioner_claim",
           "context": "PPR bought about $23M UPB against about $50M property value for about $18M. Over 50% reperformed, about 25% paid off or short-sold and about 20% foreclosed, over an 18-month weighted average hold.",
-          "source": "PPR Capital Management ([DEk2gIFHJiM @ 00:21:34])"
+          "source": "[PPR Capital Management — DEk2gIFHJiM @ 00:21:34]"
         },
         {
           "label": "DIY vs. Fund Return Spread",
@@ -7041,7 +7052,7 @@
           "value": "DIY 12-18% (NPLs up to 40-50%) vs. fund 8-12%",
           "confidence": "attributed_practitioner_claim",
           "context": "Rick Allen and TJ Osterman report that direct note buyers earn 12-18% and that NPLs have hit 40-50%, but that direct buyers will lose some deals. Funds spread risk at lower 8-12% returns.",
-          "source": "Paperstac ([EdBetMgLDeQ @ 00:06:20])"
+          "source": "[Paperstac — EdBetMgLDeQ @ 00:06:20]"
         }
       ],
       "sections": [
@@ -7406,7 +7417,7 @@
         "Build deal flow beyond the exchanges: post your buy criteria in Facebook buy/sell groups and ask foreclosure attorneys and loan servicers which clients are selling portfolios [Fusion Notes — PXDW2SqUfMA @ 00:01:19].",
         "Price every tape off the lower of UPB or property value, targeting 80 to 90 cents of UPB on equity loans and about 70 cents of value on upside-down loans [PPR Capital Management — DEk2gIFHJiM @ 00:14:14].",
         "Run diligence before closing: order a BPO, review payment history and last payment, and confirm insurance is in place and taxes are current [Colin Whitenack | Real Estate & Investing — gxiK62dzE34 @ 00:00:16].",
-        "Close with an assignment and allonge, then board the loan with a licensed servicer [Sierra Davis — UimgP_cJydU @ 00:33:40].",
+        "Close with an assignment and allonge, then board the loan with a licensed servicer [Sierra Davis — UimgP_cJydU @ 00:37:13].",
         "Open borrower calls to build rapport and gather intel using the script: What happened? Where are you now? What do you want to do? [FIXnotes | Non-Performing Note Investing — lxjMbDIOEGw @ 00:06:48].",
         "Run a 6-month forbearance or trial plan, convert it to a loan modification with arrears wrapped to the end or paid quarterly, then resell the reperformed note [Preferred Trust — nauUgmh1YZg @ 00:05:15]."
       ],
@@ -7722,7 +7733,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "6ff01b18d2cf9938"
+      "revision": "f18f9a1074f9d483"
     },
     {
       "id": "Q12",
@@ -7736,7 +7747,7 @@
       "subtitle": "Selling partials, selling a note after one payment, pricing a note for sale, buying notes with no money, five creative funding sources, hypothecation with local banks, turning a rental into a note, Paperstac listings and trading, note arbitrage, and first-deal mistakes",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Note holders exit through three doors: a full sale, a partial sale of the next block of payments, or borrowing against the paper. Fred and Tracy Rewey, Cal Ewing, and the Paperstac operators agree the partial is the sharpest lever. It lets a holder raise cash at 10-13% investor yields while keeping the tail, and the buy-full, sell-front-partial play can recover nearly all capital. Seasoning drives price: Moxxie buys after one payment, but 6-12 months moves offers and 24+ is stronger. Bank-like paper fetches 95-98% of principal versus 90%-70% for seller-finance notes. Marketplaces bundle listing, escrow, collateral audit, timed auctions, and an AI price predictor. Disagreements center on leverage: Justin Roberts hypothecates notes with local banks at about 80%, the JKP host doubts a 10x leverage claim, and Paperstac calls partials on wraps potentially sticky.",
+      "executive_summary": "Note holders exit through three doors: a full sale, a partial sale of the next block of payments, or borrowing against the paper. Fred and Tracy Rewey, Cal Ewing, and the Paperstac operators agree the partial is the sharpest lever. It lets a holder raise cash at 10-13% investor yields while keeping the tail, and the buy-full, sell-front-partial play can recover nearly all capital. Seasoning drives price: Moxxie buys after one payment, but 6-12 months moves offers and 24+ is stronger. Bank-like paper fetches 95-98% of principal versus 90%-70% for seller-finance notes. Marketplaces bundle listing, escrow, collateral audit, timed auctions, and an AI price predictor. Disagreements center on leverage: Justin Roberts hypothecates notes with local banks at about 80%, the JKP host doubts a 10x leverage claim, and Paperstac calls partials on wraps potentially sticky. [Paperstac — XRyBErGyKgQ @ 00:13:25]",
       "key_metrics": [
         {
           "label": "Rewey partial buyer yield",
@@ -7744,7 +7755,7 @@
           "value": "13.3% on the next 96 of 176 payments bought for $47,615",
           "confidence": "attributed_practitioner_claim",
           "context": "Partial carved from an $86,900 note at 9.5%; the seller is owed $47,249 when the note reassigns.",
-          "source": "Paperstac ([UwiEQOh84Y4 @ 00:17:14])"
+          "source": "[Paperstac — UwiEQOh84Y4 @ 00:17:14]"
         },
         {
           "label": "Cal Ewing partial investor IRR",
@@ -7752,7 +7763,7 @@
           "value": "10.48%",
           "confidence": "attributed_practitioner_claim",
           "context": "An IRA investor paid 55,000 for the next 120 payments on a Laredo-area mobile-home note while Cal kept the tail, valued at 95,402 at full term.",
-          "source": "Cal Ewing ([LCY-eZOK6gw @ 00:09:51])"
+          "source": "[Cal Ewing — LCY-eZOK6gw @ 00:09:51]"
         },
         {
           "label": "Seller-finance note sale price vs bank-like paper",
@@ -7760,7 +7771,7 @@
           "value": "90%-70% of principal vs 95-98% for bank-like loans",
           "confidence": "attributed_practitioner_claim",
           "context": "Pricing spread between owner-financed notes and loans that resemble a traditional bank mortgage.",
-          "source": "Texas Capital Finance ([w4PRGbUrreA @ 00:08:46])"
+          "source": "[Texas Capital Finance — w4PRGbUrreA @ 00:08:46]"
         },
         {
           "label": "Paperstac price predictor accuracy",
@@ -7768,7 +7779,7 @@
           "value": "Within about 2% on sales of $30K or more",
           "confidence": "attributed_practitioner_claim",
           "context": "Model retrained monthly on about 40 data points and used internally for 2.5-3 years before launch.",
-          "source": "Paperstac ([zhg1k-uMJM0 @ 00:15:26])"
+          "source": "[Paperstac — zhg1k-uMJM0 @ 00:15:26]"
         }
       ],
       "sections": [
@@ -8371,11 +8382,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "34d254f4903b8870"
+      "revision": "46bb975332e24eaa"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 76106,
+  "total_word_count": 76193,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol035_subject_to_and_wraparound_note_arbitrage_corpus.json.",
-  "updated_at": "2026-11-24T23:07:52Z"
+  "updated_at": "2026-11-25T14:41:00Z"
 }

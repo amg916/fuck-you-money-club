@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Licensing practitioners converge on a lean protection stack: research first, file a provisional for perceived ownership, and keep title before licensing rights out. inventRightTV reports 99% of its students over 15 years licensed without a patent, uses $65 micro-entity provisionals, and pushes the licensee to fund the non-provisional, with a 7/5/1 tiered royalty. John Ferrell insists on knowing your price, refusing permanent assignment, and enforcing annual minimums. On the research side, Edel Patents and USPTO examiner Edward teach concept-based Boolean searching where parentheses alone cut one example from 316 hits to 46, plus traps around leading zeros, legacy syntax, and application numbers. Adam Diament and Patents Demystified mine assignment records for owners, collateral, and licensing contacts. The split: Edel dismisses Quick Search that Erinnae Baker teaches, while inventRightTV's Andrew hedges on going fully patent-free.
+Licensing practitioners converge on a lean protection stack: research first, file a provisional for perceived ownership, and keep title before licensing rights out. inventRightTV reports 99% of its students over 15 years licensed without a patent, uses $65 micro-entity provisionals, and pushes the licensee to fund the non-provisional, with a 7/5/1 tiered royalty. John Ferrell insists on knowing your price, refusing permanent assignment, and enforcing annual minimums. On the research side, Edel Patents and USPTO examiner Edward teach concept-based Boolean searching where parentheses alone cut one example from 316 hits to 46, plus traps around leading zeros, legacy syntax, and application numbers. Adam Diament and Patents Demystified mine assignment records for owners, collateral, and licensing contacts. The split: Edel dismisses Quick Search that Erinnae Baker teaches, while inventRightTV's Andrew hedges on going fully patent-free. [inventRightTV — CS31715RNQk @ 00:05:12]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Students licensing without a patent | 99% of students over 15 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([CS31715RNQk @ 00:01:31]) |
-| Micro entity provisional filing fee | $65 (income under $150k a year) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([CS31715RNQk @ 00:05:30]) |
-| Tiered royalty by patent status | 7% granted / 5% pending / 1% never issues | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([CS31715RNQk @ 00:11:10]) |
-| Attorney fees for a patent application | About $6,000 to $18,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | USPTOvideo ([binARAl4AK8 @ 00:29:33]) |
+| Students licensing without a patent | 99% of students over 15 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — CS31715RNQk @ 00:01:31] |
+| Micro entity provisional filing fee | $65 (income under $150k a year) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — CS31715RNQk @ 00:05:30] |
+| Tiered royalty by patent status | 7% granted / 5% pending / 1% never issues | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — CS31715RNQk @ 00:11:10] |
+| Attorney fees for a patent application | About $6,000 to $18,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [USPTOvideo — binARAl4AK8 @ 00:29:33] |
 
 ## Section 1: The Practitioner Consensus
 

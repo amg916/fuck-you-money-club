@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on a numbers-first playbook for selling SaaS. Cold calling runs on volume and structure: 40 calls an hour, 200 a week for two meetings, a permission opener that wins the first 60-90 seconds, and selling the meeting rather than the product. Against procurement, Caliber's operators keep price as the final issue, bring the champion into the room, and turned a $200k budget into a signed $385k Gong deal with a $3.2M ARR business case. Quota math anchors on OTE multiples, from SaasRise's 5x to QuotaPath's 5.6-6.1x, with GrowthSpree benchmarks for SDR and AE loads. CRM automation handles renewals and call notes through HubSpot, Docusign, Zapier, and RingCentral. Disagreements surface on whether pain must exist before pitching, whether self-sourced pipeline earns accelerators, and when to offer payment terms.
+Practitioners converge on a numbers-first playbook for selling SaaS. Cold calling runs on volume and structure: 40 calls an hour, 200 a week for two meetings, a permission opener that wins the first 60-90 seconds, and selling the meeting rather than the product. Against procurement, Caliber's operators keep price as the final issue, bring the champion into the room, and turned a $200k budget into a signed $385k Gong deal with a $3.2M ARR business case. Quota math anchors on OTE multiples, from SaasRise's 5x to QuotaPath's 5.6-6.1x, with GrowthSpree benchmarks for SDR and AE loads. CRM automation handles renewals and call notes through HubSpot, Docusign, Zapier, and RingCentral. Disagreements surface on whether pain must exist before pitching, whether self-sourced pipeline earns accelerators, and when to offer payment terms. [Dylan Rich — D_gkFglCscs @ 00:02:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cold Call Volume to Meetings | 40 calls/hour; 200 calls/week at one hour/day yields at least 2 meetings/week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sell Better ([aW8jAYnvqyI @ 00:00:13]) |
-| Procurement Business Case Return | $3.2M ARR return against $385k spend (80 new AEs x $40k ARR for a one-month-faster ramp) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Caliber (Formerly pclub.io) ([lmaQjDuWaSY @ 00:03:57]) |
-| Quota-to-OTE Multiple | Quota = 5x OTE; $200K median OTE rep should bring in about $1M; Bridge median 4.6x, up from 4.2x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SaasRise ([3enRkyZlcQk @ 00:00:36]) |
-| Cold Call Success Rate | 1.48% average success rate; top reps 30%+ | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sell Better ([m2z1tgfv8Kc @ 00:00:03]) |
+| Cold Call Volume to Meetings | 40 calls/hour; 200 calls/week at one hour/day yields at least 2 meetings/week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sell Better — aW8jAYnvqyI @ 00:00:13] |
+| Procurement Business Case Return | $3.2M ARR return against $385k spend (80 new AEs x $40k ARR for a one-month-faster ramp) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Caliber (Formerly pclub.io) ([Practitioner — lmaQjDuWaSY @ 00:03:57]) |
+| Quota-to-OTE Multiple | Quota = 5x OTE; $200K median OTE rep should bring in about $1M; Bridge median 4.6x, up from 4.2x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SaasRise — 3enRkyZlcQk @ 00:00:36] |
+| Cold Call Success Rate | 1.48% average success rate; top reps 30%+ | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sell Better — m2z1tgfv8Kc @ 00:00:03] |
 
 ## Section 1: The Practitioner Consensus
 

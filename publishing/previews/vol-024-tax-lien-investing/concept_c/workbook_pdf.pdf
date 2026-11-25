@@ -52,7 +52,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3510 >>
+<< /Length 3903 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -61,35 +61,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn the core lien trade into written commitments: one county, a measured competition ratio, a known rate ceiling,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (honest redemption math, a chosen model between liens, deeds and redeemable deeds, a budget path, and an exit logged) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (before the first bid.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Complete every field for a single county only; spreading research across several counties before learning one auction) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (defeats the purpose of this ledger.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Call the county treasurer before filling the competition and rate fields, and write the answers exactly as the county gives) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (them, with the date of the call.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Show your arithmetic in every return field, including face amount, bid rate, months held, and dollars collected, so a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (reviewer can check each figure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Treat ownership as the rare outcome: plan around redemption first, then write how you would handle the parcel if the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (certificate never pays off.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Leave no field blank; if a number is unknown, write what is missing and who will supply it before the auction.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 240.50 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Name: target_county_profile) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Prompt: Name the single county you will study first, the state it sits in, and whether it sells liens, deeds, or redeemable) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (deeds. Record why you chose one county instead of spreading across several, and what you still do not know about its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (auction.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Example: Duval County, Florida, a lien state with certificates capped at 18 percent. Lien Ledger's rule drives the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (choice: start small in one county and learn how its auction works [Lien Ledger - H9fPhqUYPfc @ 00:08:00]. Still) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (unknown: last year's lien count, attendance, and how many certificates went unsold to the county.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: competition_ratio_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn the core lien trade into written commitments: one county, a measured competition ratio, a known rate ceiling,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (honest redemption math, a chosen model between liens, deeds and redeemable deeds, a budget path, and an exit logged) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (before the first bid.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Complete every field for a single county only; spreading research across several counties before learning one auction) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (defeats the purpose of this ledger.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Call the county treasurer before filling the competition and rate fields, and write the answers exactly as the county gives) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (them, with the date of the call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Show your arithmetic in every return field, including face amount, bid rate, months held, and dollars collected, so a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (reviewer can check each figure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Treat ownership as the rare outcome: plan around redemption first, then write how you would handle the parcel if the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (certificate never pays off.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Leave no field blank; if a number is unknown, write what is missing and who will supply it before the auction.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 294.37 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Name: target_county_profile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Prompt: Name the single county you will study first, the state it sits in, and whether it sells liens, deeds, or redeemable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (deeds. Record why you chose one county instead of spreading across several, and what you still do not know about its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (auction.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Example: Duval County, Florida, a lien state with certificates capped at 18 percent. Lien Ledger's rule drives the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (choice: start small in one county and learn how its auction works [Lien Ledger - H9fPhqUYPfc @ 00:08:00]. Still) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (unknown: last year's lien count, attendance, and how many certificates went unsold to the county.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: competition_ratio_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Write down the number of liens the county sold last year and how many bidders attended that sale. Divide one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (by the other, compare the result to the ratio test, and decide whether this county's crowd leaves room for a newcomer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Example: Called the treasurer using Dustin Hahn's phone script: 240 liens sold last year with about 20 people in the) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 2 of 84) Tj ET
 endstream
 endobj
@@ -97,53 +98,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5457 >>
+<< /Length 5452 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Write down the number of liens the county sold last year and how many bidders attended that sale. Divide one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (by the other, compare the result to the ratio test, and decide whether this county's crowd leaves room for a newcomer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Called the treasurer using Dustin Hahn's phone script: 240 liens sold last year with about 20 people in the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (room, roughly 12 liens per bidder. That sits inside the 200 to 500 liens with 20 attendees target, far from the 30 liens) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (with 50 attendees trap [Dustin Hahn - eNKIUQC6io0 @ 00:05:44]. County passes the competition screen.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: statutory_rate_ceiling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Record the statutory interest ceiling for your target state and note that it is only a maximum, not a promise.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (List two other state ceilings for comparison so you can see where your state ranks before setting any bidding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (expectations.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Florida ceiling: 18 percent. Comparison ceilings from Ted Thomas's list: Arizona 16 percent, Iowa 24) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (percent, Illinois 36 percent, with Florida offering roughly one million certificates a year [Gerald Harris - nMj50Itu21Q) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (@ 00:03:13]. Note to self: 18 percent is where bidding starts, and the crowd decides how far below it the winning rate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (lands.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: minimum_return_floor_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Work one redemption scenario using your state's minimum return rule. Show the lien face amount, your bid) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (rate, the months until redemption, and the dollars collected, then state whether a zero percent bid would forfeit the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (minimum entirely.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: $1,000 lien bid at 0.25 percent, redeemed in 3 months. Interest at a quarter percent would be under $1, but) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (the 5 percent floor pays $50, roughly 20 percent annualized [Lien Ledger - H9fPhqUYPfc @ 00:05:06]. A flat 0) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (percent bid gets no minimum at all, so my floor bid is 0.25, never zero [Lien Ledger - H9fPhqUYPfc @ 00:04:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: redemption_expectation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: State the redemption rate you are planning around and the outcome you expect on most certificates. Explain in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (your own words why that rate makes you a lender rather than a cheap-house buyer, and what share might end in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (foreclosure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Planning at 95 percent redemption: most of the time the owner comes back and pays the back taxes [Red) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Lotus Chic - ehSkuiHT060 @ 00:05:21]. The D.C. review of 9,395 properties showed 70 percent redeemed, 16 percent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (canceled, 13 percent in progress, and only 1 percent foreclosure [Lien Ledger - H9fPhqUYPfc @ 00:03:33]. I am a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (lender first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: model_choice_lien_deed_redeemable) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Choose between a tax lien, a tax deed, and a redeemable deed for your first purchase. Describe what each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (model actually buys you, how often each converts to ownership, and which one fits your budget, patience, and appetite) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (for work.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Liens buy a claim plus interest and redeem about 95 percent of the time; redemption deeds redeem about 50) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (percent or less, so they convert to ownership far more often [Tax Sale Secrets - 0adTzNpuLtk @ 00:11:13]. Deeds pay) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (more but mean possession right away [Tax Sale Academy - oKQjnGAQlGs @ 00:09:12]. Choice: liens first, deeds) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (after learning.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: budget_path) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Write your starting budget in dollars and match it to a path. Note which practitioner rule applies to that budget,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (room, roughly 12 liens per bidder. That sits inside the 200 to 500 liens with 20 attendees target, far from the 30 liens) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (with 50 attendees trap [Dustin Hahn - eNKIUQC6io0 @ 00:05:44]. County passes the competition screen.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: statutory_rate_ceiling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Record the statutory interest ceiling for your target state and note that it is only a maximum, not a promise.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (List two other state ceilings for comparison so you can see where your state ranks before setting any bidding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (expectations.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Florida ceiling: 18 percent. Comparison ceilings from Ted Thomas's list: Arizona 16 percent, Iowa 24) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (percent, Illinois 36 percent, with Florida offering roughly one million certificates a year [Gerald Harris - nMj50Itu21Q) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (@ 00:03:13]. Note to self: 18 percent is where bidding starts, and the crowd decides how far below it the winning rate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (lands.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: minimum_return_floor_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Work one redemption scenario using your state's minimum return rule. Show the lien face amount, your bid) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (rate, the months until redemption, and the dollars collected, then state whether a zero percent bid would forfeit the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (minimum entirely.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: $1,000 lien bid at 0.25 percent, redeemed in 3 months. Interest at a quarter percent would be under $1, but) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (the 5 percent floor pays $50, roughly 20 percent annualized [Lien Ledger - H9fPhqUYPfc @ 00:05:06]. A flat 0) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (percent bid gets no minimum at all, so my floor bid is 0.25, never zero [Lien Ledger - H9fPhqUYPfc @ 00:04:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: redemption_expectation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: State the redemption rate you are planning around and the outcome you expect on most certificates. Explain in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (your own words why that rate makes you a lender rather than a cheap-house buyer, and what share might end in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (foreclosure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Planning at 95 percent redemption: most of the time the owner comes back and pays the back taxes [Red) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Lotus Chic - ehSkuiHT060 @ 00:05:21]. The D.C. review of 9,395 properties showed 70 percent redeemed, 16 percent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (canceled, 13 percent in progress, and only 1 percent foreclosure [Lien Ledger - H9fPhqUYPfc @ 00:03:33]. I am a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (lender first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: model_choice_lien_deed_redeemable) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Choose between a tax lien, a tax deed, and a redeemable deed for your first purchase. Describe what each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (model actually buys you, how often each converts to ownership, and which one fits your budget, patience, and appetite) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (for work.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Liens buy a claim plus interest and redeem about 95 percent of the time; redemption deeds redeem about 50) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (percent or less, so they convert to ownership far more often [Tax Sale Secrets - 0adTzNpuLtk @ 00:11:13]. Deeds pay) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (more but mean possession right away [Tax Sale Academy - oKQjnGAQlGs @ 00:09:12]. Choice: liens first, deeds) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (after learning.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: budget_path) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Write your starting budget in dollars and match it to a path. Note which practitioner rule applies to that budget,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (whether over-the-counter deeds or small liens, and what you would need to add before the other path becomes realistic.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Budget: $15,000. The split runs from Dustin Hahn pushing anyone under $20,000 toward over-the-counter) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (deeds to Casey Deon steering tiny budgets into liens. Ted Thomas sets a $20,000 to $25,000 floor and says $500 is not) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 3 of 84) Tj ET
 endstream
 endobj
@@ -151,47 +152,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4598 >>
+<< /Length 4051 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (whether over-the-counter deeds or small liens, and what you would need to add before the other path becomes realistic.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Budget: $15,000. The split runs from Dustin Hahn pushing anyone under $20,000 toward over-the-counter) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (deeds to Casey Deon steering tiny budgets into liens. Ted Thomas sets a $20,000 to $25,000 floor and says $500 is not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (enough [REtipster - jDYlxXpw-e4 @ 00:36:45]. Path: small liens while reserving two to five grand per file [Tax Sale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Secrets - fIPCLCdZlAU @ 00:08:59].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: penalty_vs_interest) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Compare a penalty-style return with an interest-style return on the same dollar amount. Show what each pays) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (if the owner redeems after one month and after twelve months, and note which structure rewards fast redemptions more) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (heavily.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: $1,500 at Georgia's flat 20 percent pays $300 whether redemption comes the next day or in month twelve) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ([Cecil Jones - Yq9tyhYQJGY @ 00:03:41]. An 18 percent lien redeemed in month one nets only about 1.5 percent.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (That is why Cecil Jones prefers redeemable-deed states over interest-rate liens [Cecil Jones - Yq9tyhYQJGY @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (00:04:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: cushion_and_all_in_number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Size the cushion between what the property is worth and what is owed, then run the all-in number. Add the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (purchase price and estimated attorney foreclosure cost, and confirm the total sits well under resale value for this parcel.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Parcel worth roughly $60,000 with $2,000 owed: a big cushion, which is safety as a lien buyer and profit as a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (deed buyer [Lien Ledger - ul1onF24UbM @ 00:06:33]. All-in: $2,000 lien plus about $2,500 attorney foreclosure cost) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (equals $4,500, well under resale. A landlocked lot would turn this negative [Tax Sale Academy - FgLt0Zd5dxo @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:04:14].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: exit_and_deadline_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Before bidding, write the exit you would use if the certificate never redeems, and log every redemption and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (expiration date on the day you buy. Note the action deadline that, if missed, would cost you the right to collect.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Exit: if no redemption, foreclose and sell using big ugly signs and Craigslist [Gerald Harris - nMj50Itu21Q) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (@ 00:10:08]. No bid without looking at the parcel and holding an exit [Ted Thomas - JcAwqIfK0vo @ 00:12:26].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Calendar: Florida certificate expires if no deed application is filed within seven years [Lien Ledger - H9fPhqUYPfc @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (00:05:50].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Do not register for any auction until all ten fields are complete, the all-in number sits well under resale value, every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (redemption and expiration date is logged, and an exit is written for each parcel you might bid on.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.27 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (enough [REtipster - jDYlxXpw-e4 @ 00:36:45]. Path: small liens while reserving two to five grand per file [Tax Sale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Secrets - fIPCLCdZlAU @ 00:08:59].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: penalty_vs_interest) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Compare a penalty-style return with an interest-style return on the same dollar amount. Show what each pays) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (if the owner redeems after one month and after twelve months, and note which structure rewards fast redemptions more) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (heavily.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: $1,500 at Georgia's flat 20 percent pays $300 whether redemption comes the next day or in month twelve) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ([Cecil Jones - Yq9tyhYQJGY @ 00:03:41]. An 18 percent lien redeemed in month one nets only about 1.5 percent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (That is why Cecil Jones prefers redeemable-deed states over interest-rate liens [Cecil Jones - Yq9tyhYQJGY @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (00:04:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: cushion_and_all_in_number) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Size the cushion between what the property is worth and what is owed, then run the all-in number. Add the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (purchase price and estimated attorney foreclosure cost, and confirm the total sits well under resale value for this parcel.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Parcel worth roughly $60,000 with $2,000 owed: a big cushion, which is safety as a lien buyer and profit as a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (deed buyer [Lien Ledger - ul1onF24UbM @ 00:06:33]. All-in: $2,000 lien plus about $2,500 attorney foreclosure cost) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (equals $4,500, well under resale. A landlocked lot would turn this negative [Tax Sale Academy - FgLt0Zd5dxo @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (00:04:14].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: exit_and_deadline_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Before bidding, write the exit you would use if the certificate never redeems, and log every redemption and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (expiration date on the day you buy. Note the action deadline that, if missed, would cost you the right to collect.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Exit: if no redemption, foreclose and sell using big ugly signs and Craigslist [Gerald Harris - nMj50Itu21Q) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (@ 00:10:08]. No bid without looking at the parcel and holding an exit [Ted Thomas - JcAwqIfK0vo @ 00:12:26].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Calendar: Florida certificate expires if no deed application is filed within seven years [Lien Ledger - H9fPhqUYPfc @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (00:05:50].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Do not register for any auction until all ten fields are complete, the all-in number sits well under resale value, every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (redemption and expiration date is logged, and an exit is written for each parcel you might bid on.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 4 of 84) Tj ET
 endstream
 endobj
@@ -219,7 +216,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3682 >>
+<< /Length 4062 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -228,35 +225,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Replace the idea of a national playbook with your state's actual rulebook, then convert statutory ceilings into the yield) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (the auction format will really pay, stress-testing low bids, premiums, and paperwork deadlines before you raise your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (hand.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Pull the county's published terms and bidding rules first, and fill the rulebook field from those documents rather than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (from memory or general state summaries.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Write your walk-away rate in ink before the sale and do not edit it during the auction for any reason.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (For every yield calculation, show both a fast-redemption case and a no-redemption case held at least two years.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Put every recording, notice, and foreclosure deadline on a calendar the same day you buy, since one day late has gotten) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (entire foreclosures thrown out.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Sort the county list by face amount and review past auction results before deciding which property types to chase.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 270.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Name: state_rulebook_essentials) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Prompt: List the four essentials for your target state: the interest rate, the bidding procedure, the redemption period, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (the life of the lien. Mark any item you could not confirm from the county's own published terms.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Arizona: 16 percent maximum, interest bid down with no penalty floor. TaxLienLady names the four) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (essentials as interest rate, bidding procedure, redemption period, and life of the lien [TaxLienLady - 7ybooMbrE58 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (00:07:10]. Unconfirmed: whether this county runs proxy or direct bidding, which changes what a lone low bid wins) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm ([Realauction - cleRXY7vybQ @ 00:02:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: minimum_rate_walkaway) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Write your minimum acceptable rate on the list before the auction opens. Note the exact number at which you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (will stop bidding, and describe the ego-driven moment you expect to feel when someone bids one notch below you.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Replace the idea of a national playbook with your state's actual rulebook, then convert statutory ceilings into the yield) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (the auction format will really pay, stress-testing low bids, premiums, and paperwork deadlines before you raise your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (hand.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Pull the county's published terms and bidding rules first, and fill the rulebook field from those documents rather than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (from memory or general state summaries.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Write your walk-away rate in ink before the sale and do not edit it during the auction for any reason.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (For every yield calculation, show both a fast-redemption case and a no-redemption case held at least two years.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Put every recording, notice, and foreclosure deadline on a calendar the same day you buy, since one day late has gotten) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (entire foreclosures thrown out.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Sort the county list by face amount and review past auction results before deciding which property types to chase.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 324.82 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Name: state_rulebook_essentials) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prompt: List the four essentials for your target state: the interest rate, the bidding procedure, the redemption period, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (the life of the lien. Mark any item you could not confirm from the county's own published terms.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Arizona: 16 percent maximum, interest bid down with no penalty floor. TaxLienLady names the four) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (essentials as interest rate, bidding procedure, redemption period, and life of the lien [TaxLienLady - 7ybooMbrE58 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (00:07:10]. Unconfirmed: whether this county runs proxy or direct bidding, which changes what a lone low bid wins) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm ([Realauction - cleRXY7vybQ @ 00:02:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: minimum_rate_walkaway) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Write your minimum acceptable rate on the list before the auction opens. Note the exact number at which you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (will stop bidding, and describe the ego-driven moment you expect to feel when someone bids one notch below you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Minimum: 8.5 percent, written at the top of the list. The moment bidding hits 8.49 percent, I walk, following) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Bob Diamond's rule against ego-based auction fever [Bob Diamond - America's Tax Sale Attorney - B0WBR5swuac @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (00:05:05]. Expected trigger: watching a competitor win a clean single-family lien I had researched for a week.) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 6 of 84) Tj ET
 endstream
 endobj
@@ -264,53 +262,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5610 >>
+<< /Length 5338 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Minimum: 8.5 percent, written at the top of the list. The moment bidding hits 8.49 percent, I walk, following) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Bob Diamond's rule against ego-based auction fever [Bob Diamond - America's Tax Sale Attorney - B0WBR5swuac @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (00:05:05]. Expected trigger: watching a competitor win a clean single-family lien I had researched for a week.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: neighborhood_redemption_variance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Record the overall redemption rate for your county and any area-level difference you can find. Explain how a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (lower-redeeming neighborhood changes the odds that you end up owning the parcel, and whether you want that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (outcome.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Cook County: 96 percent redeem overall, but about 70 percent on Chicago's south and west sides, where) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (bidders are far more likely to end up owning [Bob Diamond - America's Tax Sale Attorney - B0WBR5swuac @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (00:03:17]. Decision: stay in high-redeeming areas for yield until an exit for owned parcels is proven.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: subsequent_tax_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Describe how you will handle the following year's unpaid taxes on a lien you already hold. Note the rate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (subsequent taxes earn in your state, who else can buy them, and how that offsets a low first-year rate.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Illinois plan: hold the first lien and pay each following year's unpaid taxes at 12 percent with no competing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (bidders, which can make up for a near-zero first-year rate [Bob Diamond - America's Tax Sale Attorney -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (bFO7QIn_w3U @ 00:02:28]. Budget an extra year of taxes per certificate so the 12 percent layer is funded on time.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: paperwork_deadlines) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: List every recording and notice deadline that decides whether your lien holds in this state. Give the number of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (days or months, the office that receives the filing, and who will prepare and serve it on your behalf.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: New Jersey: record the tax certificate with the county clerk within 90 days to keep it valid [Tax Lien Bestie |) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Sabrina - G8iotxNSgRg @ 00:06:08]. Illinois: the 22-5 notice is due four months and 15 days from the sale, prepared) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (and served by experienced tax sale counsel [Bob Diamond - America's Tax Sale Attorney - bFO7QIn_w3U @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:03:36].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: lien_position_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Confirm that the certificate you plan to buy is the first-position, first-year lien that carries the right to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (foreclose. Note whether this county restricts foreclosure to second- or third-year holders, and how you verified it with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (the county.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Verified first-position status, because that priority is what lets the holder foreclose [Dustin Hahn -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (rYcTmrny9JQ @ 00:04:41]. Confirmed this is the first-year lien, not a second or third, since a third-year buyer cannot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (foreclose [Dustin Hahn - tXVBp8vbkT4 @ 00:05:34]. Asked the county directly whether foreclosure is limited to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (later-year holders: it is not.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: auction_format_identification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Identify the auction format your county uses: interest bid-down, premium or overbid, ownership-interest) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (bid-down, or a hybrid that flips from rate to premium. Explain what you are actually competing on and what fixed rate,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (if any, survives.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: New Jersey hybrid: liens go to whoever accepts the lowest rate, and once bidding passes 0 percent, to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (whoever pays the highest premium [Realauction - hKsLdKqVOE0 @ 00:01:12]. Large investors routinely bid it to 0) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (percent [Tax Lien School Highlights - Dustin Hahn - mHvzzGVcYdI @ 00:01:53]. I am competing on premium) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: neighborhood_redemption_variance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Record the overall redemption rate for your county and any area-level difference you can find. Explain how a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (lower-redeeming neighborhood changes the odds that you end up owning the parcel, and whether you want that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (outcome.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Cook County: 96 percent redeem overall, but about 70 percent on Chicago's south and west sides, where) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (bidders are far more likely to end up owning [Bob Diamond - America's Tax Sale Attorney - B0WBR5swuac @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (00:03:17]. Decision: stay in high-redeeming areas for yield until an exit for owned parcels is proven.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: subsequent_tax_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Describe how you will handle the following year's unpaid taxes on a lien you already hold. Note the rate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (subsequent taxes earn in your state, who else can buy them, and how that offsets a low first-year rate.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Illinois plan: hold the first lien and pay each following year's unpaid taxes at 12 percent with no competing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (bidders, which can make up for a near-zero first-year rate [Bob Diamond - America's Tax Sale Attorney -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (bFO7QIn_w3U @ 00:02:28]. Budget an extra year of taxes per certificate so the 12 percent layer is funded on time.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: paperwork_deadlines) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: List every recording and notice deadline that decides whether your lien holds in this state. Give the number of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (days or months, the office that receives the filing, and who will prepare and serve it on your behalf.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: New Jersey: record the tax certificate with the county clerk within 90 days to keep it valid [Tax Lien Bestie |) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Sabrina - G8iotxNSgRg @ 00:06:08]. Illinois: the 22-5 notice is due four months and 15 days from the sale, prepared) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (and served by experienced tax sale counsel [Bob Diamond - America's Tax Sale Attorney - bFO7QIn_w3U @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (00:03:36].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: lien_position_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Confirm that the certificate you plan to buy is the first-position, first-year lien that carries the right to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (foreclose. Note whether this county restricts foreclosure to second- or third-year holders, and how you verified it with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (the county.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Verified first-position status, because that priority is what lets the holder foreclose [Dustin Hahn -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (rYcTmrny9JQ @ 00:04:41]. Confirmed this is the first-year lien, not a second or third, since a third-year buyer cannot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (foreclose [Dustin Hahn - tXVBp8vbkT4 @ 00:05:34]. Asked the county directly whether foreclosure is limited to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (later-year holders: it is not.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: auction_format_identification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Identify the auction format your county uses: interest bid-down, premium or overbid, ownership-interest) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (bid-down, or a hybrid that flips from rate to premium. Explain what you are actually competing on and what fixed rate,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (if any, survives.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: New Jersey hybrid: liens go to whoever accepts the lowest rate, and once bidding passes 0 percent, to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (whoever pays the highest premium [Realauction - hKsLdKqVOE0 @ 00:01:12]. Large investors routinely bid it to 0) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (percent [Tax Lien School Highlights - Dustin Hahn - mHvzzGVcYdI @ 00:01:53]. I am competing on premium) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (dollars, not rate.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: sub_one_percent_stress_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 7 of 84) Tj ET
 endstream
 endobj
@@ -318,45 +316,41 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4206 >>
+<< /Length 3939 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (dollars, not rate.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: sub_one_percent_stress_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Price any bid below 1 percent against a no-redemption scenario. Show the yield if the owner redeems quickly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (and the yield if the lien sits unredeemed for two years, then decide whether the quick-redemption payoff justifies the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (risk.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Florida quarter-point fast-five: 0.25 percent wins, and the 5 percent penalty applies even on a next-day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (redemption [Tax Sale Resources - XbThUArmcIE @ 00:01:24]. Stress case: never redeemed and held two years, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (return drops to about 2.5 percent a year [Tax Sale Resources - XbThUArmcIE @ 00:02:11]. Cap: no more than a small) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (slice at quarter-point.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: premium_overbid_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: If your state auctions a premium above face value, confirm whether the overbid is returned and whether it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (earns interest. Estimate how many months of interest must accrue to cover the premium, using the county's own) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (redemption timing statistics.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Called the county for stats on how long most liens take to redeem, as a starting number [Tax Sale Academy -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (cnd7EM15dyk @ 00:00:40]. Overpaying the face value without enough months of interest to cover the overbid loses) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (money [Tax Sale Academy - 0I_mhnrF0So @ 00:02:27]. Colorado alternative: fixed payoff around 13 percent under) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (premium bidding [Tax Sale Secrets - stFlmSmpP3Q @ 00:01:09].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: where_the_crowd_is_not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Review the county's past auction results and its full lien list sorted by face amount. Identify the property types) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (bid to near zero, the types clearing at double-digit rates, and any liens too large for most bidders to fund.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Pattern checked: downtown condo liens bid near zero while single-family liens cleared double digits [Smart) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Capital - TL6AIsoe5m0 @ 00:14:44]. The Montezuma list opens with $25 liens, and the $900 to $128,000 liens start) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (about 11 pages in [Tax Sale Secrets - stFlmSmpP3Q @ 00:04:24], including a $128,000 lien on a Best Western valued) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (at 5.7 million [Tax Sale Secrets - stFlmSmpP3Q @ 00:10:01].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Bidding is cleared only when the walk-away rate is written, the auction format and proxy-or-direct rule are confirmed,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (the no-redemption yield is acceptable, the lien is verified as first position, and every paperwork deadline is calendared) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (with an assigned preparer.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.72 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.50 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Price any bid below 1 percent against a no-redemption scenario. Show the yield if the owner redeems quickly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (and the yield if the lien sits unredeemed for two years, then decide whether the quick-redemption payoff justifies the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (risk.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Florida quarter-point fast-five: 0.25 percent wins, and the 5 percent penalty applies even on a next-day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (redemption [Tax Sale Resources - XbThUArmcIE @ 00:01:24]. Stress case: never redeemed and held two years, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (return drops to about 2.5 percent a year [Tax Sale Resources - XbThUArmcIE @ 00:02:11]. Cap: no more than a small) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (slice at quarter-point.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: premium_overbid_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: If your state auctions a premium above face value, confirm whether the overbid is returned and whether it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (earns interest. Estimate how many months of interest must accrue to cover the premium, using the county's own) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (redemption timing statistics.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Called the county for stats on how long most liens take to redeem, as a starting number [Tax Sale Academy -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (cnd7EM15dyk @ 00:00:40]. Overpaying the face value without enough months of interest to cover the overbid loses) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (money [Tax Sale Academy - 0I_mhnrF0So @ 00:02:27]. Colorado alternative: fixed payoff around 13 percent under) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (premium bidding [Tax Sale Secrets - stFlmSmpP3Q @ 00:01:09].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: where_the_crowd_is_not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Review the county's past auction results and its full lien list sorted by face amount. Identify the property types) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (bid to near zero, the types clearing at double-digit rates, and any liens too large for most bidders to fund.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Pattern checked: downtown condo liens bid near zero while single-family liens cleared double digits [Smart) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Capital - TL6AIsoe5m0 @ 00:14:44]. The Montezuma list opens with $25 liens, and the $900 to $128,000 liens start) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (about 11 pages in [Tax Sale Secrets - stFlmSmpP3Q @ 00:04:24], including a $128,000 lien on a Best Western valued) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (at 5.7 million [Tax Sale Secrets - stFlmSmpP3Q @ 00:10:01].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 343.60 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Bidding is cleared only when the walk-away rate is written, the auction format and proxy-or-direct rule are confirmed,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (the no-redemption yield is acceptable, the lien is verified as first position, and every paperwork deadline is calendared) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (with an assigned preparer.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 259.27 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 227.62 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 205.40 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 8 of 84) Tj ET
 endstream
 endobj
@@ -384,7 +378,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3503 >>
+<< /Length 3884 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -393,35 +387,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Walk a single parcel from the online sale list or the county's leftover list to a funded purchase, verifying identity by) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (parcel ID, condition by current image, usability by access and utilities, and price against a written maximum and a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (proven exit.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Work one parcel per copy of this checklist and attach the parcel ID to every page.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Verify on the property appraiser site and county records; never rely on a vendor listing photo, an undated image, or a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (street address alone.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Fund deposits early enough that they are received on time, and confirm the platform's payment rules before registration) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (closes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (On over-the-counter lists, assume most parcels are rejects and record your reason for every rejection.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Stop after your first-buy cap and sell what you own before adding more parcels.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 270.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Name: platform_registration) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Prompt: Name the online platform your county uses and record its registration deadline, deposit size, deposit method,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (and final payment method. Note how many working days each payment method needs so no deposit arrives late on sale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (day.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Example: Florida county on RealAuction: free registration, roughly 10 percent deposit. Deposit goes in at the county) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (counter by 4 pm the day prior; ACH is used only for the final payment, because ACH needs four working days [Loren) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Brown - The 5am Reinvention Project - gamhQuWz38o @ 00:06:56]. Deposits must be received on time, not just sent) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm ([Ted Thomas - sXKw09ndbYg @ 00:14:54].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: parcel_id_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: Take the parcel ID from the sale list and click through to the property appraiser site. Record the usage and) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Walk a single parcel from the online sale list or the county's leftover list to a funded purchase, verifying identity by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (parcel ID, condition by current image, usability by access and utilities, and price against a written maximum and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (proven exit.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Work one parcel per copy of this checklist and attach the parcel ID to every page.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Verify on the property appraiser site and county records; never rely on a vendor listing photo, an undated image, or a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (street address alone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Fund deposits early enough that they are received on time, and confirm the platform's payment rules before registration) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (closes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (On over-the-counter lists, assume most parcels are rejects and record your reason for every rejection.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Stop after your first-buy cap and sell what you own before adding more parcels.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 324.82 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Name: platform_registration) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prompt: Name the online platform your county uses and record its registration deadline, deposit size, deposit method,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (and final payment method. Note how many working days each payment method needs so no deposit arrives late on sale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (day.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Example: Florida county on RealAuction: free registration, roughly 10 percent deposit. Deposit goes in at the county) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (counter by 4 pm the day prior; ACH is used only for the final payment, because ACH needs four working days [Loren) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Brown - The 5am Reinvention Project - gamhQuWz38o @ 00:06:56]. Deposits must be received on time, not just sent) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm ([Ted Thomas - sXKw09ndbYg @ 00:14:54].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: parcel_id_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: Take the parcel ID from the sale list and click through to the property appraiser site. Record the usage and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (description shown there, and note any mismatch between the parcel ID, the street address, and the vendor's listing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: Appraiser site lists usage as vacant residential, matching the description, so the vendor's listing photo and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (assessed value were ignored [The Jackie Jackson | Tax Deed & Real Estate Coach - Pz2ZCMuIox4 @ 00:12:04].) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 10 of 84) Tj ET
 endstream
 endobj
@@ -429,53 +424,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5704 >>
+<< /Length 5499 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (description shown there, and note any mismatch between the parcel ID, the street address, and the vendor's listing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Appraiser site lists usage as vacant residential, matching the description, so the vendor's listing photo and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (assessed value were ignored [The Jackie Jackson | Tax Deed & Real Estate Coach - Pz2ZCMuIox4 @ 00:12:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Matched by parcel ID, never by street address [Dustin Hahn - YVYW5E5cTUI @ 00:03:22]. No mismatch found, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (the parcel moves to imagery checks.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: current_image_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Document the most current image you have of the parcel, its date, and its source. If county or Street View) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (images are stale, record who you will send for fresh photos, what it will cost, and when they will report back.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Street View image is years old, and county shots run stale, so no bid without a current photo [Tax Sale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Secrets - IMGzMnzQiZQ @ 01:29:27]. First pass on Google Earth, then a wegowlook.com visit for $20 to $50 in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (pictures, or a Craigslist gig driver for about $50 [Dustin Hahn - uiH28IFKgC4 @ 00:06:06]. Report due Thursday.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: access_and_utilities_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Screen the parcel for access, size, and utilities before paying anything. Note whether it is landlocked, where) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (the nearest power and sewer connections are, and what it would cost to bring them to the lot, and whether that cost) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (erases the deal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Not landlocked; landlocked lots are among the first eliminated because of the use factor, even when cheap) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ([Tax Sale Secrets - RgLErVu5_Kk @ 00:29:54]. Power poles sit at the lot line. Saen Higgins once found power at the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (end of the street, costing $20,000 to bring to a $1,500 lot [Saen Higgins - nbHUraglUQo @ 00:07:11]. Sewer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (confirmed with the county.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: max_bid_and_exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Fix your exit and your maximum bid before the auction opens. State whether you will quiet title or wholesale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (as-is, show the comparable sales behind your ceiling, and write the number you will not exceed online.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Exit: as-is wholesale. CMA built from the cheapest comps; ceiling written at $4,000 before registration [Tax) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Sale Secrets - RgLErVu5_Kk @ 00:48:38]. Once the bottom line is set and research done, there is no getting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (emotionally involved [Tax Sale Secrets - AO4ZqaMio7s @ 00:27:24]. Expect losses: one Florida run lost seven or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (eight properties before winning one [Tax Sale Secrets - IMGzMnzQiZQ @ 01:30:17].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: diligence_timing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Set the calendar window for your heavy due diligence relative to the auction date. Note how many days before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (the sale you will finish research, and why that timing keeps the parcel likely to still be available.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Heavy diligence runs one to two weeks before the auction, so the parcel is still likely to be available on sale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (day [Tax Sale Secrets - AO4ZqaMio7s @ 01:41:13]. Also watching for sales whose registration closes months in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (advance, which is very rare and thins the bidder pool [Tax Lien School Highlights - Dustin Hahn - M8AxkDXoffk @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (00:03:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: find_leftover_list) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Ask the county what happens to properties that did not sell, and record the name the county uses for its leftover) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (list. Note when the list posts, how it is delivered, and whether a paid or hidden version exists.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: County calls it the strike off list; other states use scavenger, lands available, forfeited lands, or repository. It) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (posts about 30 days after the sale [Saen Higgins - G44d74hIS_0 @ 00:09:40]. A paid version costs 15 cents a page,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Matched by parcel ID, never by street address [Dustin Hahn - YVYW5E5cTUI @ 00:03:22]. No mismatch found, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (the parcel moves to imagery checks.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: current_image_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Document the most current image you have of the parcel, its date, and its source. If county or Street View) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (images are stale, record who you will send for fresh photos, what it will cost, and when they will report back.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Street View image is years old, and county shots run stale, so no bid without a current photo [Tax Sale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Secrets - IMGzMnzQiZQ @ 01:29:27]. First pass on Google Earth, then a wegowlook.com visit for $20 to $50 in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (pictures, or a Craigslist gig driver for about $50 [Dustin Hahn - uiH28IFKgC4 @ 00:06:06]. Report due Thursday.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: access_and_utilities_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Screen the parcel for access, size, and utilities before paying anything. Note whether it is landlocked, where) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (the nearest power and sewer connections are, and what it would cost to bring them to the lot, and whether that cost) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (erases the deal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Not landlocked; landlocked lots are among the first eliminated because of the use factor, even when cheap) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ([Tax Sale Secrets - RgLErVu5_Kk @ 00:29:54]. Power poles sit at the lot line. Saen Higgins once found power at the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (end of the street, costing $20,000 to bring to a $1,500 lot [Saen Higgins - nbHUraglUQo @ 00:07:11]. Sewer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (confirmed with the county.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: max_bid_and_exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Fix your exit and your maximum bid before the auction opens. State whether you will quiet title or wholesale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (as-is, show the comparable sales behind your ceiling, and write the number you will not exceed online.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Exit: as-is wholesale. CMA built from the cheapest comps; ceiling written at $4,000 before registration [Tax) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Sale Secrets - RgLErVu5_Kk @ 00:48:38]. Once the bottom line is set and research done, there is no getting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (emotionally involved [Tax Sale Secrets - AO4ZqaMio7s @ 00:27:24]. Expect losses: one Florida run lost seven or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (eight properties before winning one [Tax Sale Secrets - IMGzMnzQiZQ @ 01:30:17].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: diligence_timing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Set the calendar window for your heavy due diligence relative to the auction date. Note how many days before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (the sale you will finish research, and why that timing keeps the parcel likely to still be available.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Heavy diligence runs one to two weeks before the auction, so the parcel is still likely to be available on sale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (day [Tax Sale Secrets - AO4ZqaMio7s @ 01:41:13]. Also watching for sales whose registration closes months in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (advance, which is very rare and thins the bidder pool [Tax Lien School Highlights - Dustin Hahn - M8AxkDXoffk @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (00:03:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: find_leftover_list) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Ask the county what happens to properties that did not sell, and record the name the county uses for its leftover) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (list. Note when the list posts, how it is delivered, and whether a paid or hidden version exists.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: County calls it the strike off list; other states use scavenger, lands available, forfeited lands, or repository. It) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (posts about 30 days after the sale [Saen Higgins - G44d74hIS_0 @ 00:09:40]. A paid version costs 15 cents a page,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (roughly $30 total, the list nobody else bothers to buy [Dustin Hahn - YVYW5E5cTUI @ 00:16:14].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: otc_screening_yield) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 11 of 84) Tj ET
 endstream
 endobj
@@ -483,46 +478,42 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4285 >>
+<< /Length 3950 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (roughly $30 total, the list nobody else bothers to buy [Dustin Hahn - YVYW5E5cTUI @ 00:16:14].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: otc_screening_yield) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Screen the full leftover list and record how many parcels you reviewed, how many looked decent, and how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (many looked great. Compare your hit rate to the practitioner benchmark and note the most common reason you rejected) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (parcels.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Reviewed 1,000 parcels: 96 decent, 4 great, close to the 100 decent and 5 great benchmark [Tax Sale Support) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (- 5t3VbtPlElc @ 00:39:46]. Most common rejection: minimum bid that made no sense against value [Dustin Hahn -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (YVYW5E5cTUI @ 00:03:22]. Dustin Hahn concedes most of it will be crap [Dustin Hahn - uiH28IFKgC4 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:03:46], so the screen did its job.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: otc_price_and_clock) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Record the over-the-counter price as a share of value and the redemption clock that applies. Note whether the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (clock runs from the original auction date or your purchase date, and when the earliest foreclosure or deed action) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (becomes possible.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Maryland OTC lien paying 20 percent. The six-month redemption counts from the auction date, not the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (purchase date, so this one is foreclosable the day I buy [Tax Lien School Highlights - Dustin Hahn - Ayjol9fgpNg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (00:02:15]. For OTC land, target 10 percent of value or less; students buy at 5 to 15 percent [Tax Sale Secrets -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (RgLErVu5_Kk @ 00:23:45].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: first_buy_cap_and_encumbrances) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Set a hard cap on your first over-the-counter purchases and list the encumbrance checks each parcel must pass.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Include IRS liens, buried tanks, municipal liens, and chain-of-title notice failures, and state when you will sell before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (buying more.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Cap: one or two liens and one deed, sold before buying more, after a student stacked 40 unsold properties) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm ([Ted Thomas - XLUuBoGUOj8 @ 00:09:47]. Each parcel screened for IRS liens, buried gas tanks, and chain-of-title) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (notification failures before money moves [Dustin Hahn - uiH28IFKgC4 @ 00:04:31]. Title search covers hidden and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (municipal liens too [Ted Thomas - 41UuQtBLiBo @ 00:03:04].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (No money moves on this parcel until the parcel ID matches the appraiser record, a current image is in hand, access and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (utilities are confirmed, encumbrance checks are clear, the redemption clock is known, and the maximum bid and exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (are written down.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.50 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.27 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Screen the full leftover list and record how many parcels you reviewed, how many looked decent, and how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (many looked great. Compare your hit rate to the practitioner benchmark and note the most common reason you rejected) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (parcels.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Reviewed 1,000 parcels: 96 decent, 4 great, close to the 100 decent and 5 great benchmark [Tax Sale Support) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (- 5t3VbtPlElc @ 00:39:46]. Most common rejection: minimum bid that made no sense against value [Dustin Hahn -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (YVYW5E5cTUI @ 00:03:22]. Dustin Hahn concedes most of it will be crap [Dustin Hahn - uiH28IFKgC4 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (00:03:46], so the screen did its job.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: otc_price_and_clock) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Record the over-the-counter price as a share of value and the redemption clock that applies. Note whether the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (clock runs from the original auction date or your purchase date, and when the earliest foreclosure or deed action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (becomes possible.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Maryland OTC lien paying 20 percent. The six-month redemption counts from the auction date, not the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (purchase date, so this one is foreclosable the day I buy [Tax Lien School Highlights - Dustin Hahn - Ayjol9fgpNg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (00:02:15]. For OTC land, target 10 percent of value or less; students buy at 5 to 15 percent [Tax Sale Secrets -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (RgLErVu5_Kk @ 00:23:45].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: first_buy_cap_and_encumbrances) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Set a hard cap on your first over-the-counter purchases and list the encumbrance checks each parcel must pass.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Include IRS liens, buried tanks, municipal liens, and chain-of-title notice failures, and state when you will sell before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (buying more.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Cap: one or two liens and one deed, sold before buying more, after a student stacked 40 unsold properties) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([Ted Thomas - XLUuBoGUOj8 @ 00:09:47]. Each parcel screened for IRS liens, buried gas tanks, and chain-of-title) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (notification failures before money moves [Dustin Hahn - uiH28IFKgC4 @ 00:04:31]. Title search covers hidden and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (municipal liens too [Ted Thomas - 41UuQtBLiBo @ 00:03:04].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (No money moves on this parcel until the parcel ID matches the appraiser record, a current image is in hand, access and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (utilities are confirmed, encumbrance checks are clear, the redemption clock is known, and the maximum bid and exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (are written down.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 190.17 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 12 of 84) Tj ET
 endstream
 endobj
@@ -550,7 +541,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3600 >>
+<< /Length 3802 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -559,35 +550,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn every parcel on the county list into a verified, valued, and title-mapped file before a single dollar moves. Then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (carry the non-redeeming lien through foreclosure, notice, and title cure, with costs and timelines budgeted before the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (bid.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Work one parcel per copy of this worksheet and identify it by parcel or account number, never by street address, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (every later step points at the same asset.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Treat research as elimination scaled to cost: a small lien earns a lighter pass, while a deed or a lien likely to end in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (ownership earns the full ledger.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Date every image, record, and phone call you rely on, because stale photos and undated county pictures are the most) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (common reason a parcel is misjudged.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Fix your maximum bid only after the valuation, land screen, and lien search are complete, and write it down before the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (sale opens so it cannot drift upward.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Complete the foreclosure and title-cure fields before you buy, not after the redemption window closes, so counsel,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (notice, cost, and carry time are already planned.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: parcel_id_gis_verification) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Record the parcel number exactly as printed on the county list, then confirm its location inside the county GIS) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (or parcel viewer. Note whether this county even runs a GIS, and log any mismatch between the parcel number and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (situs address.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Parcel 14-22-0318 located by account number in the county parcel viewer, not by the Google pin, following) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (the rule to verify location by parcel number [Jason Porter - bnQAJL9-zo0 @ 00:00:17]. The county does run a GIS,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (which only about half of counties do [Tax Sale Academy - 2B3hCb362oA @ 00:04:44]. No address listed, so the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (account number was copied directly.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn every parcel on the county list into a verified, valued, and title-mapped file before a single dollar moves. Then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (carry the non-redeeming lien through foreclosure, notice, and title cure, with costs and timelines budgeted before the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (bid.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Work one parcel per copy of this worksheet and identify it by parcel or account number, never by street address, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (every later step points at the same asset.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Treat research as elimination scaled to cost: a small lien earns a lighter pass, while a deed or a lien likely to end in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (ownership earns the full ledger.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Date every image, record, and phone call you rely on, because stale photos and undated county pictures are the most) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (common reason a parcel is misjudged.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Fix your maximum bid only after the valuation, land screen, and lien search are complete, and write it down before the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (sale opens so it cannot drift upward.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Complete the foreclosure and title-cure fields before you buy, not after the redemption window closes, so counsel,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (notice, cost, and carry time are already planned.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: parcel_id_gis_verification) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Record the parcel number exactly as printed on the county list, then confirm its location inside the county GIS) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (or parcel viewer. Note whether this county even runs a GIS, and log any mismatch between the parcel number and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (situs address.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Parcel 14-22-0318 located by account number in the county parcel viewer, not by the Google pin, following) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (the rule to verify location by parcel number [Jason Porter - bnQAJL9-zo0 @ 00:00:17]. The county does run a GIS,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (which only about half of counties do [Tax Sale Academy - 2B3hCb362oA @ 00:04:44]. No address listed, so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (account number was copied directly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: structure_imagery_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Describe how you confirmed the structure still stands using dated Street View and historical aerial imagery.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 14 of 84) Tj ET
 endstream
 endobj
@@ -595,53 +587,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5479 >>
+<< /Length 5492 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: structure_imagery_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Describe how you confirmed the structure still stands using dated Street View and historical aerial imagery.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Record the capture date of every image, flag anything older than a few years, and note signs of long vacancy, fire, or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (demolition.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Street View on the target home is six years old, and Ted Thomas warns that photos five to ten years old are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (unreliable [Ted Thomas - a81g1szr71Y @ 00:02:30]. Historical aerials show the roof intact but an overgrown lot.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Because a property vacant for 10 to 20 years means serious issues [Tax Sale Academy - yUKmyPRuIsY @ 00:01:24],) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (a drive-by is scheduled before bidding.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: land_usability_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Screen the land itself before valuing any structure. Record lot size in acres, flood exposure, buildability, road) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (access, and HOA status, and state plainly whether the parcel clears the minimum-size rule or should be eliminated) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (before more research time is spent.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Lot measures 0.08 acre, below the rule to skip anything under 0.1 acre and to call the HOA before bidding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm ([Tax Sale Secrets - GxMaS0YFT1Y @ 00:46:21]. A second candidate is landlocked, and landlocked parcels are among) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (the first eliminated even when cheap because of the use factor [Tax Sale Secrets - RgLErVu5_Kk @ 00:29:54]. Both) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (parcels are struck from the list.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: opening_bid_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Enter the opening bid, the assessed value, and the ratio between them as a percentage. State whether the parcel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (passes a first-pass screen before you spend time pulling comps, maps, and owner records on it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Opening bid $6,200 against an assessed value of $48,000, about 13 percent, inside the quick-glance screen of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (10 to 15 percent of assessed value, up to 20 percent [onlinetaxsales - OU-LqZt4nCs @ 00:47:15]. Passes to full) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (research. Address split on paste into Zillow, so it was re-entered by hand [onlinetaxsales - OU-LqZt4nCs @ 00:48:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: cma_valuation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Build a comparative market analysis from the cheapest credible comps. Record square footage, comp prices,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (the resulting price per square foot, and your valuation range, keeping the estimate within plus or minus ten percent of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (what the property would realistically sell for.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Subject is 1,800 square feet. The cheapest comps sold at $105,000 to $110,000, which works out to $55 to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm ($62 per square foot, matching the worked example and its warning, 'Don't cheat yourself' [Tax Sale Secrets -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (GxMaS0YFT1Y @ 00:34:52]. Valuation range set at $99,000 to $111,600, with the low end used for the maximum) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (bid.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: government_lien_owner_search) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: List every court and county record search run on the current owner's name, including government liens,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (municipal liens, and code violations. Note which liens would survive a sale and record the final re-confirmation that the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (parcel remains on the county list.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Owner name run through court records the week of the sale, the parcel re-confirmed on the county list, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (the maximum bid fixed [Tax Sale Secrets - GxMaS0YFT1Y @ 00:05:41]. One open code-violation file found;) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (municipal liens and code violations survive to the new buyer [The Residential Buyer - 2S4mkxCrOhM @ 00:03:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Counties never refund, so the file is flagged.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Record the capture date of every image, flag anything older than a few years, and note signs of long vacancy, fire, or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (demolition.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Street View on the target home is six years old, and Ted Thomas warns that photos five to ten years old are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (unreliable [Ted Thomas - a81g1szr71Y @ 00:02:30]. Historical aerials show the roof intact but an overgrown lot.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Because a property vacant for 10 to 20 years means serious issues [Tax Sale Academy - yUKmyPRuIsY @ 00:01:24],) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (a drive-by is scheduled before bidding.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: land_usability_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Screen the land itself before valuing any structure. Record lot size in acres, flood exposure, buildability, road) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (access, and HOA status, and state plainly whether the parcel clears the minimum-size rule or should be eliminated) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (before more research time is spent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Lot measures 0.08 acre, below the rule to skip anything under 0.1 acre and to call the HOA before bidding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ([Tax Sale Secrets - GxMaS0YFT1Y @ 00:46:21]. A second candidate is landlocked, and landlocked parcels are among) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (the first eliminated even when cheap because of the use factor [Tax Sale Secrets - RgLErVu5_Kk @ 00:29:54]. Both) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (parcels are struck from the list.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: opening_bid_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Enter the opening bid, the assessed value, and the ratio between them as a percentage. State whether the parcel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (passes a first-pass screen before you spend time pulling comps, maps, and owner records on it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Opening bid $6,200 against an assessed value of $48,000, about 13 percent, inside the quick-glance screen of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (10 to 15 percent of assessed value, up to 20 percent [onlinetaxsales - OU-LqZt4nCs @ 00:47:15]. Passes to full) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (research. Address split on paste into Zillow, so it was re-entered by hand [onlinetaxsales - OU-LqZt4nCs @ 00:48:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: cma_valuation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Build a comparative market analysis from the cheapest credible comps. Record square footage, comp prices,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (the resulting price per square foot, and your valuation range, keeping the estimate within plus or minus ten percent of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (what the property would realistically sell for.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Subject is 1,800 square feet. The cheapest comps sold at $105,000 to $110,000, which works out to $55 to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ($62 per square foot, matching the worked example and its warning, 'Don't cheat yourself' [Tax Sale Secrets -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (GxMaS0YFT1Y @ 00:34:52]. Valuation range set at $99,000 to $111,600, with the low end used for the maximum) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (bid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: government_lien_owner_search) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: List every court and county record search run on the current owner's name, including government liens,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (municipal liens, and code violations. Note which liens would survive a sale and record the final re-confirmation that the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (parcel remains on the county list.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Owner name run through court records the week of the sale, the parcel re-confirmed on the county list, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (the maximum bid fixed [Tax Sale Secrets - GxMaS0YFT1Y @ 00:05:41]. One open code-violation file found;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (municipal liens and code violations survive to the new buyer [The Residential Buyer - 2S4mkxCrOhM @ 00:03:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Counties never refund, so the file is flagged.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: lien_priority_foreclosure_right) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Confirm the certificate is the first-year lien that carries the right to foreclose, not a second- or third-year lien.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 15 of 84) Tj ET
 endstream
 endobj
@@ -649,50 +641,49 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 5099 >>
+<< /Length 4929 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: lien_priority_foreclosure_right) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Confirm the certificate is the first-year lien that carries the right to foreclose, not a second- or third-year lien.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Record the redemption expiration date and the earliest date you can file, and note whether it came from county) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (inventory.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Certificate verified as the first-year lien; Dustin Hahn warns that a third-year buyer cannot foreclose [Dustin) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Hahn - tXVBp8vbkT4 @ 00:05:34]. Bought from county inventory already past redemption, so foreclosure can start) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (immediately, which Saen Higgins likens to taking 20 shots on goal now instead of waiting two years [Saen Higgins -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (EXkUbWWenl0 @ 00:08:53]. Filing opens this month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: defendant_net_chain_of_title) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Build the full chain of title and list every undischarged interest holder who must be named and served,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (including mortgage lenders, junior lienholders, heirs, and trustees. Record the service method and date for each party so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (no claimant is missed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Chain of title shows the record owner, a first mortgage, a home-equity lender, and one judgment creditor,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (each named and served by certified mail. One missed claimant forces the whole suit to restart just to remove that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (interest [Quiet Title Michigan - kJRxvYeK_eU @ 00:03:19]. Once foreclosed, the lienholder holds the county's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (strength to extinguish encumbrances [Saen Higgins - EXkUbWWenl0 @ 00:06:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: title_cure_path_and_budget) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Choose between a suit to quiet title and a tax foreclosure certification, and explain why. Record the quoted fee,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (expected timeline, counsel name, and whether an entity owner rules out filing pro se before any rehab or resale is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (scheduled.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Certification quoted at $1,950 to $3,000 with a three-to-six-week turn [Tax Sale Academy - 7BP12s9Jn2c @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (00:15:10], versus a suit to quiet title planned at $3,000 to $5,000 over three to six months [Ted Thomas -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (MzL0xEaYnUI @ 00:01:31]. The parcel sits in an LLC, so pro se filing is off the table [Tax Sale Academy -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (vMMozg0xaSA @ 00:02:46].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: carry_cost_stress_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Stress-test the hold from foreclosure judgment to clean title. List monthly taxes, heat, snow removal, security,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (insurance, and attorney fees across a long hold, then confirm the resale margin survives a timeline far longer than the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (attorney's first estimate.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Underwriting assumes a 13-month hold, mirroring the quiet title that took 13 months of diligent work before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (the judge would issue it [Ted Thomas - O8MWhOJE6Oc @ 00:07:42]. Taxes, heat, snow removal, and security are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (carried every month because buyers cannot get a mortgage until title clears [Ted Thomas - O8MWhOJE6Oc @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (00:08:01]. Margin still clears after the full hold.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 160.90 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (Do not bid until the parcel is matched by number in the GIS, the structure is confirmed on dated imagery, the land) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (passes the size and access screen, a CMA-based maximum is written down, and the first-year lien status, defendant list,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.80 Tm (title-cure path, and 13-month carry budget are all recorded.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Record the redemption expiration date and the earliest date you can file, and note whether it came from county) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (inventory.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Certificate verified as the first-year lien; Dustin Hahn warns that a third-year buyer cannot foreclose [Dustin) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Hahn - tXVBp8vbkT4 @ 00:05:34]. Bought from county inventory already past redemption, so foreclosure can start) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (immediately, which Saen Higgins likens to taking 20 shots on goal now instead of waiting two years [Saen Higgins -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (EXkUbWWenl0 @ 00:08:53]. Filing opens this month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: defendant_net_chain_of_title) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Build the full chain of title and list every undischarged interest holder who must be named and served,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (including mortgage lenders, junior lienholders, heirs, and trustees. Record the service method and date for each party so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (no claimant is missed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Chain of title shows the record owner, a first mortgage, a home-equity lender, and one judgment creditor,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (each named and served by certified mail. One missed claimant forces the whole suit to restart just to remove that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (interest [Quiet Title Michigan - kJRxvYeK_eU @ 00:03:19]. Once foreclosed, the lienholder holds the county's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (strength to extinguish encumbrances [Saen Higgins - EXkUbWWenl0 @ 00:06:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: title_cure_path_and_budget) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Choose between a suit to quiet title and a tax foreclosure certification, and explain why. Record the quoted fee,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (expected timeline, counsel name, and whether an entity owner rules out filing pro se before any rehab or resale is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (scheduled.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Certification quoted at $1,950 to $3,000 with a three-to-six-week turn [Tax Sale Academy - 7BP12s9Jn2c @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (00:15:10], versus a suit to quiet title planned at $3,000 to $5,000 over three to six months [Ted Thomas -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (MzL0xEaYnUI @ 00:01:31]. The parcel sits in an LLC, so pro se filing is off the table [Tax Sale Academy -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (vMMozg0xaSA @ 00:02:46].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: carry_cost_stress_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Stress-test the hold from foreclosure judgment to clean title. List monthly taxes, heat, snow removal, security,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (insurance, and attorney fees across a long hold, then confirm the resale margin survives a timeline far longer than the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (attorney's first estimate.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Underwriting assumes a 13-month hold, mirroring the quiet title that took 13 months of diligent work before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (the judge would issue it [Ted Thomas - O8MWhOJE6Oc @ 00:07:42]. Taxes, heat, snow removal, and security are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (carried every month because buyers cannot get a mortgage until title clears [Ted Thomas - O8MWhOJE6Oc @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (00:08:01]. Margin still clears after the full hold.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 206.57 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (Do not bid until the parcel is matched by number in the GIS, the structure is confirmed on dated imagery, the land) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (passes the size and access screen, a CMA-based maximum is written down, and the first-year lien status, defendant list,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (title-cure path, and 13-month carry budget are all recorded.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 122.25 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 90.60 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 16 of 84) Tj ET
 endstream
 endobj
@@ -700,179 +691,6 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
-<< /Length 876 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
-BT /F2 8 Tf 281.09 30 Td (Page 17 of 84) Tj ET
-endstream
-endobj
-40 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
-endobj
-41 0 obj
-<< /Length 3683 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (05 / Title Trap Audit and Federal Lien Redemption Defense) Tj ET
-q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
-BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Expose the hidden liabilities that turn a cheap parcel into a loss, from burned structures and unrecorded municipal fines) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (to supplemental taxes and HOA claims, then protect any foreclosure purchase against the federal right of redemption) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (that can follow a property past the auction.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Get physical eyes on the property through your own visit or a hired local, because satellite imagery misses fires, floods,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (and demolitions that change the entire deal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Pull a title report before bidding and follow it with a human search of municipal and utility departments, since a large) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (share of title problems never reach the record.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Write down the strongest argument against the purchase and name the one condition that must hold for you to proceed;) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (if that condition fails, drop the parcel.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (When a federal tax lien appears, verify pre-sale notice to the IRS, mark the sale date as day zero, and freeze every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (cosmetic dollar until the window closes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Keep every preservation receipt organized from day one, and calendar each IRS letter deadline and county release) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (confirmation the moment the related document arrives.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: physical_inspection_record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Record who physically viewed the property, when, and what they saw. Note any fire damage, flood damage,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (demolition, environmental hazards such as underground tanks, or conditions that satellite imagery could have missed,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (and attach the dated photographs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: A local driver photographed the house on Tuesday and found the rear half burned out, damage Google Earth) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (never showed; a burned-down house has sold four times at auction [Dustin Hahn - vA4ImBMyenY @ 00:06:09]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (neighboring lot is a former gas station, and environmental sites are avoided outright [Dustin Hahn - vA4ImBMyenY @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (00:02:08]. Both parcels dropped.) Tj ET
-BT /F2 8 Tf 281.09 30 Td (Page 18 of 84) Tj ET
-endstream
-endobj
-42 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
-endobj
-43 0 obj
-<< /Length 5547 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: title_report_pull) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Record the title report order date, cost per report, and every IRS or government lien it revealed. Size each lien) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (against the property value and state whether the parcel stays on the bid list or is removed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Title reports pulled at $20 to $30 each, roughly $2,000 to $3,000 across 100 deeds, with IRS and government) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (liens flagged and sized against value [Dustin Hahn - vA4ImBMyenY @ 00:07:24]. This parcel shows a federal tax lien) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (near half its value, so it moves to the IRS redemption fields below before any bid is allowed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: unrecorded_municipal_lien_search) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Document the human search for unrecorded municipal, utility, and code-enforcement liens that a recorded title) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (report would miss. List each department contacted, the daily fine rate on open violations, and the running balance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (projected through your expected closing date.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Building and water departments called directly, since a quarter of title issues trace to unrecorded municipal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (liens and Arizona code fines can run $100 per day [Alex Goldovsky - O6HhpnnQADM @ 00:16:00]. One open permit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (violation found, accruing daily. Silence is what turns a small problem into a large one [HOA Insights -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (YD_WDRyFt4Q @ 00:05:53], so the fine is priced in.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: hoa_and_supplemental_tax_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: List any HOA dues, HOA liens, supplemental tax bills, and subsequent-year taxes attached to the parcel.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Record who is responsible for each, the payment deadline, and how paying subsequent taxes changes the capital) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (required to keep the position.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: A supplemental tax bill arrived after the sale and is logged as the buyer's burden: 'If you don't pay the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (supplemental, that's your fault' [Premier Wealth Builders - AYiTxfuCWHk @ 00:01:36]. Next year's taxes are reserved) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (too, since new liens take over old liens and subsequent liens require more capital [Rent To Retirement - iOoZ743spRo) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (@ 00:02:02]. HOA statement requested.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: four_essentials_and_odds) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Write down the four essentials for this county: interest rate, bidding procedure, redemption period, and life of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (the lien. Then estimate how many liens you would need to buy to land one property, given realistic redemption rates.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Interest rate, bidding procedure, redemption period, and life of the lien recorded for the county, the four) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (essentials named by TaxLienLady [TaxLienLady - 7ybooMbrE58 @ 00:07:10]. With about 95 percent of liens) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (redeeming and the bank the biggest redeemer [Dustin Hahn - iCR-rdsQrUg @ 00:02:31], $50,000 spread across 100) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (liens is modeled to produce about 5 properties.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: skeptic_counterweight) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Write the strongest case against this purchase. Record the skeptical view you take most seriously, the specific) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (failure it predicts for this parcel, and the single condition that would have to be true for you to proceed anyway.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Counterweight: a host who has owned about 2,000 properties bought two of these and called it 'a freaking) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (nightmare, never again' [The Ramsey Show Highlights - KytTy1-RC5I @ 00:05:35]. Predicted failure here is a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (contested title costing far more than budget. Proceed only if quiet title stays uncontested, near a grand or two rather) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (than $100K+ disputed [Jose Luiz Morales - B0yvMIdmaaQ @ 00:23:16].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: irs_presale_notice_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: text) Tj ET
-BT /F2 8 Tf 281.09 30 Td (Page 19 of 84) Tj ET
-endstream
-endobj
-44 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
-endobj
-45 0 obj
-<< /Length 4923 >>
-stream
-BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
-0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Confirm the foreclosing party sent written notice to the IRS at least 25 days before the sale, and that the case) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (went to an actual sale rather than a deed in lieu. Record the notice date and its proof.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Notice to the IRS confirmed 31 days before the sale, clearing the 25-day pre-sale requirement [Global Estate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Hub LLC - q4Kqh7Vleyg @ 00:06:35]. The case went to an actual sale, not a deed in lieu [LCO Law LLC | Estate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Planning & Real Estate Law - GoBskUnMJ5k @ 00:01:19]. The federal lien is discharged, and the redemption clock) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (starts on sale day.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: redemption_window_calendar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Enter the sale date as day zero, the 120-day IRS redemption deadline, and any longer state-law period that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (applies. List the cosmetic spending you will freeze until that window fully closes or a redemption waiver issues.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Sale date logged as day zero; the IRS has exactly 120 days to decide whether to redeem [Global Estate Hub) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (LLC - q4Kqh7Vleyg @ 00:03:17]. Cabinets, granite, and hardwood floors are frozen, because a redemption wipes out) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (every cent spent on upgrades [Global Estate Hub LLC - q4Kqh7Vleyg @ 00:05:23]. Thin equity here, so a redemption) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (waiver request is filed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: preservation_receipts_ledger) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Log every preservation expense that would be reimbursed if the IRS redeems, such as insurance, locks,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (superior-position property taxes, and roof repairs. Record the date, amount, and receipt location so the full claim can) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (ship within fifteen days.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Paid delinquent prior-year property taxes and a roof patch, both preserving the asset and outranking the IRS) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm ([LCO Law LLC | Estate Planning & Real Estate Law - GoBskUnMJ5k @ 00:02:37]. Reimbursement on redemption) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (would be the bid plus 6 percent annual interest plus qualifying expenses [LCO Law LLC | Estate Planning & Real) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Estate Law - GoBskUnMJ5k @ 00:01:38].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: irs_letter_and_release_followup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Record the date any IRS redemption letter or Letter 3172 arrives, the response deadline you calculated, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (mailing date and proof of mailing, and confirmation that any Certificate of Release actually posted with the county) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (recorder.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: IRS redemption letter logged on arrival, and the 15-day deadline for receipts and senior-lien release proof) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (calendared immediately [LCO Law LLC | Estate Planning & Real Estate Law - GoBskUnMJ5k @ 00:03:16]. After a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (payoff on a prior file, the recorder was checked directly, because nobody calls to say the release posted [Clarity Tax) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Relief - oPKD4zP1XUQ @ 00:07:18].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Do not bid or begin any rehab until the property has been physically viewed, the title report and municipal search are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (sized against value, supplemental and HOA charges are reserved, the skeptic condition is met, and any federal lien has) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (a verified IRS notice, a day-zero calendar, and a receipts ledger.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 83.60 Tm ([ ] Record next action) Tj ET
-BT /F2 8 Tf 281.09 30 Td (Page 20 of 84) Tj ET
-endstream
-endobj
-46 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
-endobj
-47 0 obj
 << /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
@@ -887,6 +705,173 @@ q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
 0.6 w 62.00 564.35 m 550.00 564.35 l S
 BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
 BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F2 8 Tf 281.09 30 Td (Page 17 of 84) Tj ET
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
+endobj
+41 0 obj
+<< /Length 3880 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (05 / Title Trap Audit and Federal Lien Redemption Defense) Tj ET
+q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
+BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Expose the hidden liabilities that turn a cheap parcel into a loss, from burned structures and unrecorded municipal fines) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (to supplemental taxes and HOA claims, then protect any foreclosure purchase against the federal right of redemption) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (that can follow a property past the auction.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Get physical eyes on the property through your own visit or a hired local, because satellite imagery misses fires, floods,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (and demolitions that change the entire deal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Pull a title report before bidding and follow it with a human search of municipal and utility departments, since a large) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (share of title problems never reach the record.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Write down the strongest argument against the purchase and name the one condition that must hold for you to proceed;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (if that condition fails, drop the parcel.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (When a federal tax lien appears, verify pre-sale notice to the IRS, mark the sale date as day zero, and freeze every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (cosmetic dollar until the window closes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Keep every preservation receipt organized from day one, and calendar each IRS letter deadline and county release) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (confirmation the moment the related document arrives.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: physical_inspection_record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Record who physically viewed the property, when, and what they saw. Note any fire damage, flood damage,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (demolition, environmental hazards such as underground tanks, or conditions that satellite imagery could have missed,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (and attach the dated photographs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: A local driver photographed the house on Tuesday and found the rear half burned out, damage Google Earth) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (never showed; a burned-down house has sold four times at auction [Dustin Hahn - vA4ImBMyenY @ 00:06:09]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (neighboring lot is a former gas station, and environmental sites are avoided outright [Dustin Hahn - vA4ImBMyenY @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (00:02:08]. Both parcels dropped.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: title_report_pull) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Record the title report order date, cost per report, and every IRS or government lien it revealed. Size each lien) Tj ET
+BT /F2 8 Tf 281.09 30 Td (Page 18 of 84) Tj ET
+endstream
+endobj
+42 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
+endobj
+43 0 obj
+<< /Length 5718 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (against the property value and state whether the parcel stays on the bid list or is removed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Title reports pulled at $20 to $30 each, roughly $2,000 to $3,000 across 100 deeds, with IRS and government) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (liens flagged and sized against value [Dustin Hahn - vA4ImBMyenY @ 00:07:24]. This parcel shows a federal tax lien) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (near half its value, so it moves to the IRS redemption fields below before any bid is allowed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: unrecorded_municipal_lien_search) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Document the human search for unrecorded municipal, utility, and code-enforcement liens that a recorded title) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (report would miss. List each department contacted, the daily fine rate on open violations, and the running balance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (projected through your expected closing date.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Building and water departments called directly, since a quarter of title issues trace to unrecorded municipal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (liens and Arizona code fines can run $100 per day [Alex Goldovsky - O6HhpnnQADM @ 00:16:00]. One open permit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (violation found, accruing daily. Silence is what turns a small problem into a large one [HOA Insights -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (YD_WDRyFt4Q @ 00:05:53], so the fine is priced in.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: hoa_and_supplemental_tax_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: List any HOA dues, HOA liens, supplemental tax bills, and subsequent-year taxes attached to the parcel.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Record who is responsible for each, the payment deadline, and how paying subsequent taxes changes the capital) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (required to keep the position.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: A supplemental tax bill arrived after the sale and is logged as the buyer's burden: 'If you don't pay the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (supplemental, that's your fault' [Premier Wealth Builders - AYiTxfuCWHk @ 00:01:36]. Next year's taxes are reserved) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (too, since new liens take over old liens and subsequent liens require more capital [Rent To Retirement - iOoZ743spRo) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (@ 00:02:02]. HOA statement requested.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: four_essentials_and_odds) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Write down the four essentials for this county: interest rate, bidding procedure, redemption period, and life of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (the lien. Then estimate how many liens you would need to buy to land one property, given realistic redemption rates.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Interest rate, bidding procedure, redemption period, and life of the lien recorded for the county, the four) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (essentials named by TaxLienLady [TaxLienLady - 7ybooMbrE58 @ 00:07:10]. With about 95 percent of liens) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (redeeming and the bank the biggest redeemer [Dustin Hahn - iCR-rdsQrUg @ 00:02:31], $50,000 spread across 100) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (liens is modeled to produce about 5 properties.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: skeptic_counterweight) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Write the strongest case against this purchase. Record the skeptical view you take most seriously, the specific) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (failure it predicts for this parcel, and the single condition that would have to be true for you to proceed anyway.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Counterweight: a host who has owned about 2,000 properties bought two of these and called it 'a freaking) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (nightmare, never again' [The Ramsey Show Highlights - KytTy1-RC5I @ 00:05:35]. Predicted failure here is a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (contested title costing far more than budget. Proceed only if quiet title stays uncontested, near a grand or two rather) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (than $100K+ disputed [Jose Luiz Morales - B0yvMIdmaaQ @ 00:23:16].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: irs_presale_notice_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Confirm the foreclosing party sent written notice to the IRS at least 25 days before the sale, and that the case) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (went to an actual sale rather than a deed in lieu. Record the notice date and its proof.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Notice to the IRS confirmed 31 days before the sale, clearing the 25-day pre-sale requirement [Global Estate) Tj ET
+BT /F2 8 Tf 281.09 30 Td (Page 19 of 84) Tj ET
+endstream
+endobj
+44 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
+endobj
+45 0 obj
+<< /Length 4461 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Hub LLC - q4Kqh7Vleyg @ 00:06:35]. The case went to an actual sale, not a deed in lieu [LCO Law LLC | Estate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Planning & Real Estate Law - GoBskUnMJ5k @ 00:01:19]. The federal lien is discharged, and the redemption clock) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (starts on sale day.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: redemption_window_calendar) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Enter the sale date as day zero, the 120-day IRS redemption deadline, and any longer state-law period that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (applies. List the cosmetic spending you will freeze until that window fully closes or a redemption waiver issues.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Sale date logged as day zero; the IRS has exactly 120 days to decide whether to redeem [Global Estate Hub) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (LLC - q4Kqh7Vleyg @ 00:03:17]. Cabinets, granite, and hardwood floors are frozen, because a redemption wipes out) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (every cent spent on upgrades [Global Estate Hub LLC - q4Kqh7Vleyg @ 00:05:23]. Thin equity here, so a redemption) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (waiver request is filed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: preservation_receipts_ledger) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Log every preservation expense that would be reimbursed if the IRS redeems, such as insurance, locks,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (superior-position property taxes, and roof repairs. Record the date, amount, and receipt location so the full claim can) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (ship within fifteen days.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Paid delinquent prior-year property taxes and a roof patch, both preserving the asset and outranking the IRS) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ([LCO Law LLC | Estate Planning & Real Estate Law - GoBskUnMJ5k @ 00:02:37]. Reimbursement on redemption) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (would be the bid plus 6 percent annual interest plus qualifying expenses [LCO Law LLC | Estate Planning & Real) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Estate Law - GoBskUnMJ5k @ 00:01:38].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: irs_letter_and_release_followup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Record the date any IRS redemption letter or Letter 3172 arrives, the response deadline you calculated, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (mailing date and proof of mailing, and confirmation that any Certificate of Release actually posted with the county) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (recorder.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: IRS redemption letter logged on arrival, and the 15-day deadline for receipts and senior-lien release proof) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (calendared immediately [LCO Law LLC | Estate Planning & Real Estate Law - GoBskUnMJ5k @ 00:03:16]. After a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (payoff on a prior file, the recorder was checked directly, because nobody calls to say the release posted [Clarity Tax) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Relief - oPKD4zP1XUQ @ 00:07:18].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (Do not bid or begin any rehab until the property has been physically viewed, the title report and municipal search are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (sized against value, supplemental and HOA charges are reserved, the skeptic condition is met, and any federal lien has) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (a verified IRS notice, a day-zero calendar, and a receipts ledger.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 129.27 Tm (Write-in workspace) Tj ET
+BT /F2 8 Tf 281.09 30 Td (Page 20 of 84) Tj ET
+endstream
+endobj
+46 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
+endobj
+47 0 obj
+<< /Length 608 >>
+stream
+BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
+0.6 w 54.00 747.00 m 558.00 747.00 l S
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 21 of 84) Tj ET
 endstream
 endobj
@@ -894,7 +879,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3668 >>
+<< /Length 3870 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -903,35 +888,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Shield each certificate from surplus-equity claims, defective notice, uncertain deed issuance, and bankruptcy stays, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (design the capital stack, retirement-account plumbing, entity wrappers, and exit channels that let a lien book grow) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (without one missed deadline erasing a year of returns.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Measure the equity above the taxes owed on every parcel, because surplus rulings now shape how certificates are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (challenged, compensated, and reviewed by the court.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Get the county's deed-issuance practice in writing and document every notice step to every interest holder, since a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (verbal answer or a missed trustee can unwind the deal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Check for an owner bankruptcy filing right up to the minute of sale, and keep redemption proof ticklers running long) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (after each payoff closes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Size your bankroll honestly against institutional competition, then route retirement money, entities, and borrowed funds) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (through structures set up well before sale season.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prove your exit channel before you buy in high-foreclosure states, lock the maximum bid to that exit, and hand every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (foreclosure to a tax attorney.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: surplus_equity_exposure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Estimate the equity sitting above the taxes owed on this parcel and describe how a post-Tyler surplus claim) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (could affect your position. Record the assessed value, amount owed, and expected sale price, and note whether the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (court form asks about equity.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Benchmark: in Tyler, a $40,000 sale on roughly $15,000 owed left Hennepin keeping about $25,000 [The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Deed | Real Estate - sb6T0Xe5siY @ 00:01:27]. This parcel shows heavy equity over a small tax debt, and the court) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (application form now asks whether there is equity in the property [The Devine Law Group - qAoyeFTuxms @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (00:15:05], so counsel reviews before purchase.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Shield each certificate from surplus-equity claims, defective notice, uncertain deed issuance, and bankruptcy stays, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (design the capital stack, retirement-account plumbing, entity wrappers, and exit channels that let a lien book grow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (without one missed deadline erasing a year of returns.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Measure the equity above the taxes owed on every parcel, because surplus rulings now shape how certificates are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (challenged, compensated, and reviewed by the court.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Get the county's deed-issuance practice in writing and document every notice step to every interest holder, since a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (verbal answer or a missed trustee can unwind the deal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Check for an owner bankruptcy filing right up to the minute of sale, and keep redemption proof ticklers running long) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (after each payoff closes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Size your bankroll honestly against institutional competition, then route retirement money, entities, and borrowed funds) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (through structures set up well before sale season.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Prove your exit channel before you buy in high-foreclosure states, lock the maximum bid to that exit, and hand every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (foreclosure to a tax attorney.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: surplus_equity_exposure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Estimate the equity sitting above the taxes owed on this parcel and describe how a post-Tyler surplus claim) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (could affect your position. Record the assessed value, amount owed, and expected sale price, and note whether the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (court form asks about equity.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Benchmark: in Tyler, a $40,000 sale on roughly $15,000 owed left Hennepin keeping about $25,000 [The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Deed | Real Estate - sb6T0Xe5siY @ 00:01:27]. This parcel shows heavy equity over a small tax debt, and the court) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (application form now asks whether there is equity in the property [The Devine Law Group - qAoyeFTuxms @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (00:15:05], so counsel reviews before purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: deed_issuance_confirmation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Confirm in writing how this county actually handles deed issuance after the redemption period expires. Record) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 22 of 84) Tj ET
 endstream
 endobj
@@ -939,53 +925,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5505 >>
+<< /Length 5503 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: deed_issuance_confirmation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Confirm in writing how this county actually handles deed issuance after the redemption period expires. Record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (the official contacted, the written answer received, and your fallback remedy if the county refuses or stalls on issuing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (the deed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Nebraska county treasurer emailed a written answer, because a verbal answer from a clerk is not proof [The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Deed | Real Estate - sb6T0Xe5siY @ 00:06:20]. Counties there are split between issuing deeds, requiring foreclosure,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (and staying undecided, so the fallback is a mandamus action or judicial foreclosure followed by suing the county [Tax) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Sale Resources - d67aVfAEUxg @ 00:25:05].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: notice_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Audit notice to every interest holder, including trustees, heirs, and lenders. For each, record the certified mail) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (result, any returned envelopes, and the additional reasonable steps taken afterward, so a defective-notice appeal cannot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (unwind your deed later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Certified mail to the trustee came back unclaimed, so a posted notice and a second address were documented) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (as additional reasonable steps [Florida Trust, Real Estate, Probate, & Foreclosure - RlQwxNYiqok @ 00:15:33]. Every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (notice is dated with proof of delivery, since one or two misses can derail a full year's returns [Kevin Bupp - Cash Flow) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Investor - UyiZp8ocowM @ 00:39:08].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: bankruptcy_stay_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Record the time you last checked for a bankruptcy filing by the owner before the sale, the case number if one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (exists, and the steps you will take to halt collection activity if a filing appears.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Bankruptcy search rerun at 9:55 a.m. for a 10:00 a.m. auction, because a 9:48 a.m. filing halts the sale and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (voids it [Behind The Servicing - au90-c2Pwvo @ 00:00:17]. Bankruptcy freezes the sale but never erases property) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (taxes. If a filing appears, the case number is kept on hand for every caller [Bankruptcy Explained - m1B_j8n-b9E @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:02:11].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: redemption_proof_tickler) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Set tickler dates two and three weeks after every redemption closing. Record the certificate number, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (redemption date, the date actual proof of payment arrived, and who confirmed it, so no payoff rests on an assumption.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Illinois certificate redeemed on the 3rd; ticklers set for the 17th and 24th, because 'Bob thought Stan sent the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (check' is how certificates go sideways [The Devine Law Group - qAoyeFTuxms @ 00:16:45]. Actual proof of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (redemption received in writing on the 18th. A slow payout only drags a few months, already expected with liens [Tax) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Sale Secrets - qEuYpfZ_Qgg @ 00:01:42].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: starting_bankroll_and_capital_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: State your total starting bankroll, how much stays in reserve for attorney and title-clearing costs, and the yield) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (you realistically expect at that size given institutional competition. Note whether your capital is large enough to chase) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (bank-level returns.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Bankroll is $25,000, meeting Ted Thomas's floor of $20,000 to $25,000, since $500 is not enough [REtipster) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (- jDYlxXpw-e4 @ 00:36:45]. Reserve set at $5,000 for the clear-title attorney [REtipster - jDYlxXpw-e4 @ 00:41:33].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Bank-level 15 to 18 percent yields take six to seven figures [Kevin Bupp - Cash Flow Investor - UyiZp8ocowM @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (00:14:17], so expectations stay modest.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (the official contacted, the written answer received, and your fallback remedy if the county refuses or stalls on issuing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (the deed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Nebraska county treasurer emailed a written answer, because a verbal answer from a clerk is not proof [The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Deed | Real Estate - sb6T0Xe5siY @ 00:06:20]. Counties there are split between issuing deeds, requiring foreclosure,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (and staying undecided, so the fallback is a mandamus action or judicial foreclosure followed by suing the county [Tax) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Sale Resources - d67aVfAEUxg @ 00:25:05].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: notice_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Audit notice to every interest holder, including trustees, heirs, and lenders. For each, record the certified mail) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (result, any returned envelopes, and the additional reasonable steps taken afterward, so a defective-notice appeal cannot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (unwind your deed later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Certified mail to the trustee came back unclaimed, so a posted notice and a second address were documented) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (as additional reasonable steps [Florida Trust, Real Estate, Probate, & Foreclosure - RlQwxNYiqok @ 00:15:33]. Every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (notice is dated with proof of delivery, since one or two misses can derail a full year's returns [Kevin Bupp - Cash Flow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Investor - UyiZp8ocowM @ 00:39:08].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: bankruptcy_stay_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Record the time you last checked for a bankruptcy filing by the owner before the sale, the case number if one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (exists, and the steps you will take to halt collection activity if a filing appears.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Bankruptcy search rerun at 9:55 a.m. for a 10:00 a.m. auction, because a 9:48 a.m. filing halts the sale and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (voids it [Behind The Servicing - au90-c2Pwvo @ 00:00:17]. Bankruptcy freezes the sale but never erases property) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (taxes. If a filing appears, the case number is kept on hand for every caller [Bankruptcy Explained - m1B_j8n-b9E @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (00:02:11].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: redemption_proof_tickler) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Set tickler dates two and three weeks after every redemption closing. Record the certificate number, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (redemption date, the date actual proof of payment arrived, and who confirmed it, so no payoff rests on an assumption.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Illinois certificate redeemed on the 3rd; ticklers set for the 17th and 24th, because 'Bob thought Stan sent the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (check' is how certificates go sideways [The Devine Law Group - qAoyeFTuxms @ 00:16:45]. Actual proof of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (redemption received in writing on the 18th. A slow payout only drags a few months, already expected with liens [Tax) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Sale Secrets - qEuYpfZ_Qgg @ 00:01:42].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: starting_bankroll_and_capital_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: State your total starting bankroll, how much stays in reserve for attorney and title-clearing costs, and the yield) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (you realistically expect at that size given institutional competition. Note whether your capital is large enough to chase) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (bank-level returns.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Bankroll is $25,000, meeting Ted Thomas's floor of $20,000 to $25,000, since $500 is not enough [REtipster) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (- jDYlxXpw-e4 @ 00:36:45]. Reserve set at $5,000 for the clear-title attorney [REtipster - jDYlxXpw-e4 @ 00:41:33].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Bank-level 15 to 18 percent yields take six to seven figures [Kevin Bupp - Cash Flow Investor - UyiZp8ocowM @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (00:14:17], so expectations stay modest.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: self_directed_ira_setup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Describe how retirement money will flow into liens. Record the custodian, fee schedule, the exact name the) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 23 of 84) Tj ET
 endstream
 endobj
@@ -993,49 +979,48 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 5022 >>
+<< /Length 4867 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: self_directed_ira_setup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Describe how retirement money will flow into liens. Record the custodian, fee schedule, the exact name the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (IRA bids under, its TIN, any entity bank account required by bidding sites, and the transfer start date relative to sale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (season.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Custodian charges $325 per asset per year [Next Generation - l9-Us7KWWPM @ 00:16:30]. Bids go in the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (IRA's exact name with its own TIN and an entity bank account, since bidding sites now require one [CamaPlan Self) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Directed IRA - U08uLxrDVE4 @ 00:36:29]. Transfer starts in August, well before the October Illinois sales.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: entity_structure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Decide whether liens and deeds will be held individually, jointly, or through LLCs before you bid. Record the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (entity names, which assets each entity holds, and whether any title insurance endorsement is needed before transferring) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (property into an entity.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Following Clint Coons's pattern, one Wyoming LLC holds all liens and each deed gets its own LLC. Entity) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (chosen before bidding, since re-deeding afterward can trigger tax uncapping or gift conveyance issues [Quiet Title) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Michigan - 7yD_brKdgXk @ 00:13:04]. A title insurance endorsement is ordered before any transfer, after one entity) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (transfer voided coverage [Jose Luiz Morales - B0yvMIdmaaQ @ 00:29:12].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: opm_and_ladder_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Describe any other people's money you will use, the rate you will pay lenders, and the rate the lien or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (redeemable deed earns. Explain how you will ladder maturities and reinvest redemptions so capital keeps working) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (without crowding your deadlines.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Friends lend to the LLC on unsecured notes at 10 percent while Georgia redeemable deeds earn the 20) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (percent penalty, with lenders refunded if a bid strikes out [Ross Budrakey - VmzztAnZ71w @ 01:24:13]. Florida liens) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (are allowed to run up to five years at 18 percent and are reinvested on a ladder [CamaPlan Self Directed IRA -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (U08uLxrDVE4 @ 00:44:40].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: reo_exit_and_scaling_rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Name your proven channel for selling any property you end up owning, and the scaling rule you will follow.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Record the maximum bid tied to that exit, the foreclosure attorney you will use, and the costs you will carry after year) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (one.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Exit channel proven with two wholesale sales before entering Georgia and Texas, where REO rates run at) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (least 60 percent [Platinum Investment Properties Group - Tax Liens - AcKbZeNuPr4 @ 00:21:38]. Maximum bid set) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (only after the exit was locked [Ross Budrakey - VmzztAnZ71w @ 00:36:42]. A tax attorney handles every foreclosure,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (and post-day-365 costs are budgeted [Advanta IRA - c3YDDPR5wVo @ 00:44:29].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 176.12 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (Do not commit new capital until equity exposure is measured, deed issuance is confirmed in writing, every notice is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (documented, the bankruptcy check is timed to the sale, redemption ticklers are set, the bankroll and reserve are sized,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (retirement and entity plumbing is live, and a proven exit channel is locked to the maximum bid.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (IRA bids under, its TIN, any entity bank account required by bidding sites, and the transfer start date relative to sale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (season.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Custodian charges $325 per asset per year [Next Generation - l9-Us7KWWPM @ 00:16:30]. Bids go in the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (IRA's exact name with its own TIN and an entity bank account, since bidding sites now require one [CamaPlan Self) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Directed IRA - U08uLxrDVE4 @ 00:36:29]. Transfer starts in August, well before the October Illinois sales.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: entity_structure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Decide whether liens and deeds will be held individually, jointly, or through LLCs before you bid. Record the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (entity names, which assets each entity holds, and whether any title insurance endorsement is needed before transferring) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (property into an entity.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Following Clint Coons's pattern, one Wyoming LLC holds all liens and each deed gets its own LLC. Entity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (chosen before bidding, since re-deeding afterward can trigger tax uncapping or gift conveyance issues [Quiet Title) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Michigan - 7yD_brKdgXk @ 00:13:04]. A title insurance endorsement is ordered before any transfer, after one entity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (transfer voided coverage [Jose Luiz Morales - B0yvMIdmaaQ @ 00:29:12].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: opm_and_ladder_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Describe any other people's money you will use, the rate you will pay lenders, and the rate the lien or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (redeemable deed earns. Explain how you will ladder maturities and reinvest redemptions so capital keeps working) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (without crowding your deadlines.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Friends lend to the LLC on unsecured notes at 10 percent while Georgia redeemable deeds earn the 20) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (percent penalty, with lenders refunded if a bid strikes out [Ross Budrakey - VmzztAnZ71w @ 01:24:13]. Florida liens) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (are allowed to run up to five years at 18 percent and are reinvested on a ladder [CamaPlan Self Directed IRA -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (U08uLxrDVE4 @ 00:44:40].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: reo_exit_and_scaling_rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Name your proven channel for selling any property you end up owning, and the scaling rule you will follow.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Record the maximum bid tied to that exit, the foreclosure attorney you will use, and the costs you will carry after year) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (one.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Exit channel proven with two wholesale sales before entering Georgia and Texas, where REO rates run at) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (least 60 percent [Platinum Investment Properties Group - Tax Liens - AcKbZeNuPr4 @ 00:21:38]. Maximum bid set) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (only after the exit was locked [Ross Budrakey - VmzztAnZ71w @ 00:36:42]. A tax attorney handles every foreclosure,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (and post-day-365 costs are budgeted [Advanta IRA - c3YDDPR5wVo @ 00:44:29].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 221.80 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (Do not commit new capital until equity exposure is measured, deed issuance is confirmed in writing, every notice is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (documented, the bankruptcy check is timed to the sale, redemption ticklers are set, the bankroll and reserve are sized,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (retirement and entity plumbing is live, and a proven exit channel is locked to the maximum bid.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 24 of 84) Tj ET
 endstream
 endobj
@@ -1043,23 +1028,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 876 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 25 of 84) Tj ET
 endstream
 endobj
@@ -6051,590 +6033,590 @@ xref
 0000001196 00000 n 
 0000001978 00000 n 
 0000002124 00000 n 
-0000005686 00000 n 
-0000005834 00000 n 
-0000011344 00000 n 
-0000011492 00000 n 
-0000016143 00000 n 
-0000016291 00000 n 
-0000016950 00000 n 
-0000017098 00000 n 
-0000020833 00000 n 
-0000020981 00000 n 
-0000026644 00000 n 
-0000026792 00000 n 
-0000031051 00000 n 
-0000031199 00000 n 
-0000031858 00000 n 
-0000032006 00000 n 
-0000035562 00000 n 
-0000035710 00000 n 
-0000041467 00000 n 
-0000041615 00000 n 
-0000045953 00000 n 
-0000046101 00000 n 
-0000046761 00000 n 
-0000046909 00000 n 
-0000050562 00000 n 
-0000050710 00000 n 
-0000056242 00000 n 
-0000056390 00000 n 
-0000061542 00000 n 
-0000061690 00000 n 
-0000062618 00000 n 
-0000062766 00000 n 
-0000066502 00000 n 
-0000066650 00000 n 
-0000072250 00000 n 
-0000072398 00000 n 
-0000077374 00000 n 
-0000077522 00000 n 
-0000078246 00000 n 
-0000078394 00000 n 
-0000082115 00000 n 
-0000082263 00000 n 
-0000087821 00000 n 
-0000087969 00000 n 
-0000093044 00000 n 
-0000093192 00000 n 
-0000094120 00000 n 
-0000094296 00000 n 
-0000094473 00000 n 
-0000094649 00000 n 
-0000094826 00000 n 
-0000095002 00000 n 
-0000095179 00000 n 
-0000095379 00000 n 
-0000100356 00000 n 
-0000100532 00000 n 
-0000100709 00000 n 
-0000100885 00000 n 
-0000101062 00000 n 
-0000101238 00000 n 
-0000101415 00000 n 
-0000101615 00000 n 
-0000107123 00000 n 
-0000107299 00000 n 
-0000107476 00000 n 
-0000107652 00000 n 
-0000107829 00000 n 
-0000108004 00000 n 
-0000108180 00000 n 
-0000108356 00000 n 
-0000108533 00000 n 
-0000108747 00000 n 
-0000113988 00000 n 
-0000114164 00000 n 
-0000114341 00000 n 
-0000114517 00000 n 
-0000114694 00000 n 
-0000114871 00000 n 
-0000115049 00000 n 
-0000115223 00000 n 
-0000115430 00000 n 
-0000120856 00000 n 
-0000121033 00000 n 
-0000121209 00000 n 
-0000121386 00000 n 
-0000121562 00000 n 
-0000121739 00000 n 
-0000121915 00000 n 
-0000122092 00000 n 
-0000122299 00000 n 
-0000127505 00000 n 
-0000127682 00000 n 
-0000127860 00000 n 
-0000128037 00000 n 
-0000128215 00000 n 
-0000128392 00000 n 
-0000128570 00000 n 
-0000128778 00000 n 
-0000134245 00000 n 
-0000134422 00000 n 
-0000134600 00000 n 
-0000134777 00000 n 
-0000134955 00000 n 
-0000135132 00000 n 
-0000135310 00000 n 
-0000135487 00000 n 
-0000135665 00000 n 
-0000135889 00000 n 
-0000141287 00000 n 
-0000141464 00000 n 
-0000141642 00000 n 
-0000141819 00000 n 
-0000141997 00000 n 
-0000142173 00000 n 
-0000142350 00000 n 
-0000142558 00000 n 
-0000148183 00000 n 
-0000148359 00000 n 
-0000148536 00000 n 
-0000148713 00000 n 
-0000148891 00000 n 
-0000149068 00000 n 
-0000149246 00000 n 
-0000149422 00000 n 
-0000149598 00000 n 
-0000149822 00000 n 
-0000155294 00000 n 
-0000155470 00000 n 
-0000155647 00000 n 
-0000155824 00000 n 
-0000156002 00000 n 
-0000156179 00000 n 
-0000156357 00000 n 
-0000156565 00000 n 
-0000161561 00000 n 
-0000161738 00000 n 
-0000161916 00000 n 
-0000162093 00000 n 
-0000162271 00000 n 
-0000162448 00000 n 
-0000162626 00000 n 
-0000162803 00000 n 
-0000162980 00000 n 
-0000163204 00000 n 
-0000168764 00000 n 
-0000168941 00000 n 
-0000169119 00000 n 
-0000169296 00000 n 
-0000169474 00000 n 
-0000169651 00000 n 
-0000169829 00000 n 
-0000170004 00000 n 
-0000170220 00000 n 
-0000175552 00000 n 
-0000175730 00000 n 
-0000175907 00000 n 
-0000176085 00000 n 
-0000176262 00000 n 
-0000176440 00000 n 
-0000176617 00000 n 
-0000176795 00000 n 
-0000177011 00000 n 
-0000182391 00000 n 
-0000182568 00000 n 
-0000182746 00000 n 
-0000182923 00000 n 
-0000183101 00000 n 
-0000183278 00000 n 
-0000183456 00000 n 
-0000183631 00000 n 
-0000183847 00000 n 
-0000189260 00000 n 
-0000189438 00000 n 
-0000189615 00000 n 
-0000189793 00000 n 
-0000189970 00000 n 
-0000190148 00000 n 
-0000190325 00000 n 
-0000190503 00000 n 
-0000190719 00000 n 
-0000195929 00000 n 
-0000196105 00000 n 
-0000196282 00000 n 
-0000196459 00000 n 
-0000196637 00000 n 
-0000196813 00000 n 
-0000196990 00000 n 
-0000197198 00000 n 
-0000202523 00000 n 
-0000202700 00000 n 
-0000202878 00000 n 
-0000203055 00000 n 
-0000203233 00000 n 
-0000203410 00000 n 
-0000203588 00000 n 
-0000203765 00000 n 
-0000203942 00000 n 
-0000204166 00000 n 
-0000209573 00000 n 
-0000209750 00000 n 
-0000209928 00000 n 
-0000210104 00000 n 
-0000210281 00000 n 
-0000210457 00000 n 
-0000210634 00000 n 
-0000210842 00000 n 
-0000216226 00000 n 
-0000216404 00000 n 
-0000216583 00000 n 
-0000216761 00000 n 
-0000216940 00000 n 
-0000217117 00000 n 
-0000217295 00000 n 
-0000217472 00000 n 
-0000217649 00000 n 
-0000217873 00000 n 
-0000223157 00000 n 
-0000223334 00000 n 
-0000223512 00000 n 
-0000223689 00000 n 
-0000223867 00000 n 
-0000224044 00000 n 
-0000224222 00000 n 
-0000224430 00000 n 
-0000229681 00000 n 
-0000229858 00000 n 
-0000230036 00000 n 
-0000230214 00000 n 
-0000230393 00000 n 
-0000230571 00000 n 
-0000230750 00000 n 
-0000230927 00000 n 
-0000231105 00000 n 
-0000231329 00000 n 
-0000236675 00000 n 
-0000236852 00000 n 
-0000237030 00000 n 
-0000237207 00000 n 
-0000237385 00000 n 
-0000237562 00000 n 
-0000237740 00000 n 
-0000237948 00000 n 
-0000243253 00000 n 
-0000243431 00000 n 
-0000243610 00000 n 
-0000243786 00000 n 
-0000243963 00000 n 
-0000244140 00000 n 
-0000244318 00000 n 
-0000244495 00000 n 
-0000244673 00000 n 
-0000244897 00000 n 
-0000249897 00000 n 
-0000250073 00000 n 
-0000250250 00000 n 
-0000250427 00000 n 
-0000250605 00000 n 
-0000250782 00000 n 
-0000250960 00000 n 
-0000251137 00000 n 
-0000251315 00000 n 
-0000251539 00000 n 
-0000256555 00000 n 
-0000256732 00000 n 
-0000256910 00000 n 
-0000257087 00000 n 
-0000257265 00000 n 
-0000257442 00000 n 
-0000257620 00000 n 
-0000257795 00000 n 
-0000258011 00000 n 
-0000263136 00000 n 
-0000263314 00000 n 
-0000263491 00000 n 
-0000263669 00000 n 
-0000263846 00000 n 
-0000264024 00000 n 
-0000264201 00000 n 
-0000264379 00000 n 
-0000264595 00000 n 
-0000269848 00000 n 
-0000270025 00000 n 
-0000270203 00000 n 
-0000270380 00000 n 
-0000270558 00000 n 
-0000270735 00000 n 
-0000270913 00000 n 
-0000271090 00000 n 
-0000271268 00000 n 
-0000271492 00000 n 
-0000276562 00000 n 
-0000276739 00000 n 
-0000276917 00000 n 
-0000277095 00000 n 
-0000277274 00000 n 
-0000277451 00000 n 
-0000277629 00000 n 
-0000277803 00000 n 
-0000277978 00000 n 
-0000278202 00000 n 
-0000283545 00000 n 
-0000283722 00000 n 
-0000283900 00000 n 
-0000284077 00000 n 
-0000284255 00000 n 
-0000284431 00000 n 
-0000284608 00000 n 
-0000284816 00000 n 
-0000289681 00000 n 
-0000289858 00000 n 
-0000290036 00000 n 
-0000290213 00000 n 
-0000290391 00000 n 
-0000290568 00000 n 
-0000290746 00000 n 
-0000290923 00000 n 
-0000291101 00000 n 
-0000291325 00000 n 
-0000296370 00000 n 
-0000296546 00000 n 
-0000296723 00000 n 
-0000296900 00000 n 
-0000297078 00000 n 
-0000297255 00000 n 
-0000297433 00000 n 
-0000297610 00000 n 
-0000297788 00000 n 
-0000298012 00000 n 
-0000303134 00000 n 
-0000303311 00000 n 
-0000303489 00000 n 
-0000303667 00000 n 
-0000303846 00000 n 
-0000304024 00000 n 
-0000304203 00000 n 
-0000304378 00000 n 
-0000304554 00000 n 
-0000304778 00000 n 
-0000309828 00000 n 
-0000310004 00000 n 
-0000310181 00000 n 
-0000310358 00000 n 
-0000310536 00000 n 
-0000310714 00000 n 
-0000310893 00000 n 
-0000311101 00000 n 
-0000316171 00000 n 
-0000316348 00000 n 
-0000316526 00000 n 
-0000316703 00000 n 
-0000316881 00000 n 
-0000317058 00000 n 
-0000317236 00000 n 
-0000317414 00000 n 
-0000317593 00000 n 
-0000317817 00000 n 
-0000322810 00000 n 
-0000322987 00000 n 
-0000323165 00000 n 
-0000323342 00000 n 
-0000323520 00000 n 
-0000323697 00000 n 
-0000323875 00000 n 
-0000324083 00000 n 
-0000329534 00000 n 
-0000329711 00000 n 
-0000329889 00000 n 
-0000330066 00000 n 
-0000330244 00000 n 
-0000330421 00000 n 
-0000330599 00000 n 
-0000330776 00000 n 
-0000330953 00000 n 
-0000331177 00000 n 
-0000336539 00000 n 
-0000336716 00000 n 
-0000336894 00000 n 
-0000337071 00000 n 
-0000337249 00000 n 
-0000337427 00000 n 
-0000337606 00000 n 
-0000337781 00000 n 
-0000337997 00000 n 
-0000343507 00000 n 
-0000343685 00000 n 
-0000343862 00000 n 
-0000344040 00000 n 
-0000344217 00000 n 
-0000344395 00000 n 
-0000344572 00000 n 
-0000344750 00000 n 
-0000344966 00000 n 
-0000350301 00000 n 
-0000350478 00000 n 
-0000350656 00000 n 
-0000350833 00000 n 
-0000351011 00000 n 
-0000351188 00000 n 
-0000351366 00000 n 
-0000351543 00000 n 
-0000351721 00000 n 
-0000351945 00000 n 
-0000357058 00000 n 
-0000357235 00000 n 
-0000357413 00000 n 
-0000357589 00000 n 
-0000357766 00000 n 
-0000357943 00000 n 
-0000358121 00000 n 
-0000358296 00000 n 
-0000358472 00000 n 
-0000358696 00000 n 
-0000363812 00000 n 
-0000363989 00000 n 
-0000364167 00000 n 
-0000364344 00000 n 
-0000364522 00000 n 
-0000364699 00000 n 
-0000364877 00000 n 
-0000365085 00000 n 
-0000370057 00000 n 
-0000370234 00000 n 
-0000370412 00000 n 
-0000370589 00000 n 
-0000370767 00000 n 
-0000370942 00000 n 
-0000371118 00000 n 
-0000371294 00000 n 
-0000371471 00000 n 
-0000371695 00000 n 
-0000376882 00000 n 
-0000377058 00000 n 
-0000377235 00000 n 
-0000377412 00000 n 
-0000377590 00000 n 
-0000377767 00000 n 
-0000377945 00000 n 
-0000378121 00000 n 
-0000378298 00000 n 
-0000378522 00000 n 
-0000383896 00000 n 
-0000384074 00000 n 
-0000384253 00000 n 
-0000384430 00000 n 
-0000384608 00000 n 
-0000384785 00000 n 
-0000384963 00000 n 
-0000385171 00000 n 
-0000390552 00000 n 
-0000390728 00000 n 
-0000390905 00000 n 
-0000391082 00000 n 
-0000391260 00000 n 
-0000391437 00000 n 
-0000391615 00000 n 
-0000391789 00000 n 
-0000392005 00000 n 
-0000397589 00000 n 
-0000397766 00000 n 
-0000397943 00000 n 
-0000398121 00000 n 
-0000398298 00000 n 
-0000398476 00000 n 
-0000398653 00000 n 
-0000398831 00000 n 
-0000399047 00000 n 
-0000404407 00000 n 
-0000404584 00000 n 
-0000404762 00000 n 
-0000404939 00000 n 
-0000405117 00000 n 
-0000405294 00000 n 
-0000405472 00000 n 
-0000405680 00000 n 
-0000411164 00000 n 
-0000411341 00000 n 
-0000411519 00000 n 
-0000411696 00000 n 
-0000411874 00000 n 
-0000412051 00000 n 
-0000412229 00000 n 
-0000412405 00000 n 
-0000412582 00000 n 
-0000412806 00000 n 
-0000418268 00000 n 
-0000418445 00000 n 
-0000418623 00000 n 
-0000418800 00000 n 
-0000418978 00000 n 
-0000419155 00000 n 
-0000419333 00000 n 
-0000419541 00000 n 
-0000424781 00000 n 
-0000424959 00000 n 
-0000425138 00000 n 
-0000425315 00000 n 
-0000425493 00000 n 
-0000425670 00000 n 
-0000425848 00000 n 
-0000426024 00000 n 
-0000426201 00000 n 
-0000426425 00000 n 
-0000431528 00000 n 
-0000431704 00000 n 
-0000431881 00000 n 
-0000432058 00000 n 
-0000432236 00000 n 
-0000432413 00000 n 
-0000432591 00000 n 
-0000432768 00000 n 
-0000432946 00000 n 
-0000433170 00000 n 
-0000438367 00000 n 
-0000438543 00000 n 
-0000438720 00000 n 
-0000438897 00000 n 
-0000439075 00000 n 
-0000439251 00000 n 
-0000439428 00000 n 
-0000439604 00000 n 
-0000439781 00000 n 
-0000440005 00000 n 
-0000444875 00000 n 
-0000445053 00000 n 
-0000445232 00000 n 
-0000445410 00000 n 
-0000445589 00000 n 
-0000445766 00000 n 
-0000445944 00000 n 
-0000446152 00000 n 
-0000451393 00000 n 
-0000451570 00000 n 
-0000451748 00000 n 
-0000451925 00000 n 
-0000452103 00000 n 
-0000452281 00000 n 
-0000452460 00000 n 
-0000452637 00000 n 
-0000452815 00000 n 
-0000453039 00000 n 
-0000458043 00000 n 
-0000458221 00000 n 
-0000458400 00000 n 
-0000458578 00000 n 
-0000458757 00000 n 
-0000458935 00000 n 
-0000459114 00000 n 
-0000459291 00000 n 
-0000459468 00000 n 
-0000459692 00000 n 
-0000465054 00000 n 
-0000465232 00000 n 
-0000465411 00000 n 
-0000465589 00000 n 
-0000465768 00000 n 
-0000465946 00000 n 
-0000466125 00000 n 
-0000466333 00000 n 
-0000471511 00000 n 
-0000471689 00000 n 
-0000471868 00000 n 
-0000472044 00000 n 
-0000472221 00000 n 
-0000472399 00000 n 
-0000472578 00000 n 
-0000472756 00000 n 
-0000472935 00000 n 
-0000473159 00000 n 
-0000478284 00000 n 
-0000478462 00000 n 
-0000478641 00000 n 
-0000478819 00000 n 
-0000478998 00000 n 
-0000479176 00000 n 
-0000479355 00000 n 
-0000479532 00000 n 
-0000479710 00000 n 
-0000479934 00000 n 
-0000485140 00000 n 
-0000485317 00000 n 
-0000485495 00000 n 
-0000485671 00000 n 
+0000006079 00000 n 
+0000006227 00000 n 
+0000011732 00000 n 
+0000011880 00000 n 
+0000015984 00000 n 
+0000016132 00000 n 
+0000016791 00000 n 
+0000016939 00000 n 
+0000021054 00000 n 
+0000021202 00000 n 
+0000026593 00000 n 
+0000026741 00000 n 
+0000030733 00000 n 
+0000030881 00000 n 
+0000031540 00000 n 
+0000031688 00000 n 
+0000035625 00000 n 
+0000035773 00000 n 
+0000041325 00000 n 
+0000041473 00000 n 
+0000045476 00000 n 
+0000045624 00000 n 
+0000046284 00000 n 
+0000046432 00000 n 
+0000050287 00000 n 
+0000050435 00000 n 
+0000055980 00000 n 
+0000056128 00000 n 
+0000061110 00000 n 
+0000061258 00000 n 
+0000061982 00000 n 
+0000062130 00000 n 
+0000066063 00000 n 
+0000066211 00000 n 
+0000071982 00000 n 
+0000072130 00000 n 
+0000076644 00000 n 
+0000076792 00000 n 
+0000077452 00000 n 
+0000077600 00000 n 
+0000081523 00000 n 
+0000081671 00000 n 
+0000087227 00000 n 
+0000087375 00000 n 
+0000092295 00000 n 
+0000092443 00000 n 
+0000093167 00000 n 
+0000093343 00000 n 
+0000093520 00000 n 
+0000093696 00000 n 
+0000093873 00000 n 
+0000094049 00000 n 
+0000094226 00000 n 
+0000094426 00000 n 
+0000099403 00000 n 
+0000099579 00000 n 
+0000099756 00000 n 
+0000099932 00000 n 
+0000100109 00000 n 
+0000100285 00000 n 
+0000100462 00000 n 
+0000100662 00000 n 
+0000106170 00000 n 
+0000106346 00000 n 
+0000106523 00000 n 
+0000106699 00000 n 
+0000106876 00000 n 
+0000107051 00000 n 
+0000107227 00000 n 
+0000107403 00000 n 
+0000107580 00000 n 
+0000107794 00000 n 
+0000113035 00000 n 
+0000113211 00000 n 
+0000113388 00000 n 
+0000113564 00000 n 
+0000113741 00000 n 
+0000113918 00000 n 
+0000114096 00000 n 
+0000114270 00000 n 
+0000114477 00000 n 
+0000119903 00000 n 
+0000120080 00000 n 
+0000120256 00000 n 
+0000120433 00000 n 
+0000120609 00000 n 
+0000120786 00000 n 
+0000120962 00000 n 
+0000121139 00000 n 
+0000121346 00000 n 
+0000126552 00000 n 
+0000126729 00000 n 
+0000126907 00000 n 
+0000127084 00000 n 
+0000127262 00000 n 
+0000127439 00000 n 
+0000127617 00000 n 
+0000127825 00000 n 
+0000133292 00000 n 
+0000133469 00000 n 
+0000133647 00000 n 
+0000133824 00000 n 
+0000134002 00000 n 
+0000134179 00000 n 
+0000134357 00000 n 
+0000134534 00000 n 
+0000134712 00000 n 
+0000134936 00000 n 
+0000140334 00000 n 
+0000140511 00000 n 
+0000140689 00000 n 
+0000140866 00000 n 
+0000141044 00000 n 
+0000141220 00000 n 
+0000141397 00000 n 
+0000141605 00000 n 
+0000147230 00000 n 
+0000147406 00000 n 
+0000147583 00000 n 
+0000147760 00000 n 
+0000147938 00000 n 
+0000148115 00000 n 
+0000148293 00000 n 
+0000148469 00000 n 
+0000148645 00000 n 
+0000148869 00000 n 
+0000154341 00000 n 
+0000154517 00000 n 
+0000154694 00000 n 
+0000154871 00000 n 
+0000155049 00000 n 
+0000155226 00000 n 
+0000155404 00000 n 
+0000155612 00000 n 
+0000160608 00000 n 
+0000160785 00000 n 
+0000160963 00000 n 
+0000161140 00000 n 
+0000161318 00000 n 
+0000161495 00000 n 
+0000161673 00000 n 
+0000161850 00000 n 
+0000162027 00000 n 
+0000162251 00000 n 
+0000167811 00000 n 
+0000167988 00000 n 
+0000168166 00000 n 
+0000168343 00000 n 
+0000168521 00000 n 
+0000168698 00000 n 
+0000168876 00000 n 
+0000169051 00000 n 
+0000169267 00000 n 
+0000174599 00000 n 
+0000174777 00000 n 
+0000174954 00000 n 
+0000175132 00000 n 
+0000175309 00000 n 
+0000175487 00000 n 
+0000175664 00000 n 
+0000175842 00000 n 
+0000176058 00000 n 
+0000181438 00000 n 
+0000181615 00000 n 
+0000181793 00000 n 
+0000181970 00000 n 
+0000182148 00000 n 
+0000182325 00000 n 
+0000182503 00000 n 
+0000182678 00000 n 
+0000182894 00000 n 
+0000188307 00000 n 
+0000188485 00000 n 
+0000188662 00000 n 
+0000188840 00000 n 
+0000189017 00000 n 
+0000189195 00000 n 
+0000189372 00000 n 
+0000189550 00000 n 
+0000189766 00000 n 
+0000194976 00000 n 
+0000195152 00000 n 
+0000195329 00000 n 
+0000195506 00000 n 
+0000195684 00000 n 
+0000195860 00000 n 
+0000196037 00000 n 
+0000196245 00000 n 
+0000201570 00000 n 
+0000201747 00000 n 
+0000201925 00000 n 
+0000202102 00000 n 
+0000202280 00000 n 
+0000202457 00000 n 
+0000202635 00000 n 
+0000202812 00000 n 
+0000202989 00000 n 
+0000203213 00000 n 
+0000208620 00000 n 
+0000208797 00000 n 
+0000208975 00000 n 
+0000209151 00000 n 
+0000209328 00000 n 
+0000209504 00000 n 
+0000209681 00000 n 
+0000209889 00000 n 
+0000215273 00000 n 
+0000215451 00000 n 
+0000215630 00000 n 
+0000215808 00000 n 
+0000215987 00000 n 
+0000216164 00000 n 
+0000216342 00000 n 
+0000216519 00000 n 
+0000216696 00000 n 
+0000216920 00000 n 
+0000222204 00000 n 
+0000222381 00000 n 
+0000222559 00000 n 
+0000222736 00000 n 
+0000222914 00000 n 
+0000223091 00000 n 
+0000223269 00000 n 
+0000223477 00000 n 
+0000228728 00000 n 
+0000228905 00000 n 
+0000229083 00000 n 
+0000229261 00000 n 
+0000229440 00000 n 
+0000229618 00000 n 
+0000229797 00000 n 
+0000229974 00000 n 
+0000230152 00000 n 
+0000230376 00000 n 
+0000235722 00000 n 
+0000235899 00000 n 
+0000236077 00000 n 
+0000236254 00000 n 
+0000236432 00000 n 
+0000236609 00000 n 
+0000236787 00000 n 
+0000236995 00000 n 
+0000242300 00000 n 
+0000242478 00000 n 
+0000242657 00000 n 
+0000242833 00000 n 
+0000243010 00000 n 
+0000243187 00000 n 
+0000243365 00000 n 
+0000243542 00000 n 
+0000243720 00000 n 
+0000243944 00000 n 
+0000248944 00000 n 
+0000249120 00000 n 
+0000249297 00000 n 
+0000249474 00000 n 
+0000249652 00000 n 
+0000249829 00000 n 
+0000250007 00000 n 
+0000250184 00000 n 
+0000250362 00000 n 
+0000250586 00000 n 
+0000255602 00000 n 
+0000255779 00000 n 
+0000255957 00000 n 
+0000256134 00000 n 
+0000256312 00000 n 
+0000256489 00000 n 
+0000256667 00000 n 
+0000256842 00000 n 
+0000257058 00000 n 
+0000262183 00000 n 
+0000262361 00000 n 
+0000262538 00000 n 
+0000262716 00000 n 
+0000262893 00000 n 
+0000263071 00000 n 
+0000263248 00000 n 
+0000263426 00000 n 
+0000263642 00000 n 
+0000268895 00000 n 
+0000269072 00000 n 
+0000269250 00000 n 
+0000269427 00000 n 
+0000269605 00000 n 
+0000269782 00000 n 
+0000269960 00000 n 
+0000270137 00000 n 
+0000270315 00000 n 
+0000270539 00000 n 
+0000275609 00000 n 
+0000275786 00000 n 
+0000275964 00000 n 
+0000276142 00000 n 
+0000276321 00000 n 
+0000276498 00000 n 
+0000276676 00000 n 
+0000276850 00000 n 
+0000277025 00000 n 
+0000277249 00000 n 
+0000282592 00000 n 
+0000282769 00000 n 
+0000282947 00000 n 
+0000283124 00000 n 
+0000283302 00000 n 
+0000283478 00000 n 
+0000283655 00000 n 
+0000283863 00000 n 
+0000288728 00000 n 
+0000288905 00000 n 
+0000289083 00000 n 
+0000289260 00000 n 
+0000289438 00000 n 
+0000289615 00000 n 
+0000289793 00000 n 
+0000289970 00000 n 
+0000290148 00000 n 
+0000290372 00000 n 
+0000295417 00000 n 
+0000295593 00000 n 
+0000295770 00000 n 
+0000295947 00000 n 
+0000296125 00000 n 
+0000296302 00000 n 
+0000296480 00000 n 
+0000296657 00000 n 
+0000296835 00000 n 
+0000297059 00000 n 
+0000302181 00000 n 
+0000302358 00000 n 
+0000302536 00000 n 
+0000302714 00000 n 
+0000302893 00000 n 
+0000303071 00000 n 
+0000303250 00000 n 
+0000303425 00000 n 
+0000303601 00000 n 
+0000303825 00000 n 
+0000308875 00000 n 
+0000309051 00000 n 
+0000309228 00000 n 
+0000309405 00000 n 
+0000309583 00000 n 
+0000309761 00000 n 
+0000309940 00000 n 
+0000310148 00000 n 
+0000315218 00000 n 
+0000315395 00000 n 
+0000315573 00000 n 
+0000315750 00000 n 
+0000315928 00000 n 
+0000316105 00000 n 
+0000316283 00000 n 
+0000316461 00000 n 
+0000316640 00000 n 
+0000316864 00000 n 
+0000321857 00000 n 
+0000322034 00000 n 
+0000322212 00000 n 
+0000322389 00000 n 
+0000322567 00000 n 
+0000322744 00000 n 
+0000322922 00000 n 
+0000323130 00000 n 
+0000328581 00000 n 
+0000328758 00000 n 
+0000328936 00000 n 
+0000329113 00000 n 
+0000329291 00000 n 
+0000329468 00000 n 
+0000329646 00000 n 
+0000329823 00000 n 
+0000330000 00000 n 
+0000330224 00000 n 
+0000335586 00000 n 
+0000335763 00000 n 
+0000335941 00000 n 
+0000336118 00000 n 
+0000336296 00000 n 
+0000336474 00000 n 
+0000336653 00000 n 
+0000336828 00000 n 
+0000337044 00000 n 
+0000342554 00000 n 
+0000342732 00000 n 
+0000342909 00000 n 
+0000343087 00000 n 
+0000343264 00000 n 
+0000343442 00000 n 
+0000343619 00000 n 
+0000343797 00000 n 
+0000344013 00000 n 
+0000349348 00000 n 
+0000349525 00000 n 
+0000349703 00000 n 
+0000349880 00000 n 
+0000350058 00000 n 
+0000350235 00000 n 
+0000350413 00000 n 
+0000350590 00000 n 
+0000350768 00000 n 
+0000350992 00000 n 
+0000356105 00000 n 
+0000356282 00000 n 
+0000356460 00000 n 
+0000356636 00000 n 
+0000356813 00000 n 
+0000356990 00000 n 
+0000357168 00000 n 
+0000357343 00000 n 
+0000357519 00000 n 
+0000357743 00000 n 
+0000362859 00000 n 
+0000363036 00000 n 
+0000363214 00000 n 
+0000363391 00000 n 
+0000363569 00000 n 
+0000363746 00000 n 
+0000363924 00000 n 
+0000364132 00000 n 
+0000369104 00000 n 
+0000369281 00000 n 
+0000369459 00000 n 
+0000369636 00000 n 
+0000369814 00000 n 
+0000369989 00000 n 
+0000370165 00000 n 
+0000370341 00000 n 
+0000370518 00000 n 
+0000370742 00000 n 
+0000375929 00000 n 
+0000376105 00000 n 
+0000376282 00000 n 
+0000376459 00000 n 
+0000376637 00000 n 
+0000376814 00000 n 
+0000376992 00000 n 
+0000377168 00000 n 
+0000377345 00000 n 
+0000377569 00000 n 
+0000382943 00000 n 
+0000383121 00000 n 
+0000383300 00000 n 
+0000383477 00000 n 
+0000383655 00000 n 
+0000383832 00000 n 
+0000384010 00000 n 
+0000384218 00000 n 
+0000389599 00000 n 
+0000389775 00000 n 
+0000389952 00000 n 
+0000390129 00000 n 
+0000390307 00000 n 
+0000390484 00000 n 
+0000390662 00000 n 
+0000390836 00000 n 
+0000391052 00000 n 
+0000396636 00000 n 
+0000396813 00000 n 
+0000396990 00000 n 
+0000397168 00000 n 
+0000397345 00000 n 
+0000397523 00000 n 
+0000397700 00000 n 
+0000397878 00000 n 
+0000398094 00000 n 
+0000403454 00000 n 
+0000403631 00000 n 
+0000403809 00000 n 
+0000403986 00000 n 
+0000404164 00000 n 
+0000404341 00000 n 
+0000404519 00000 n 
+0000404727 00000 n 
+0000410211 00000 n 
+0000410388 00000 n 
+0000410566 00000 n 
+0000410743 00000 n 
+0000410921 00000 n 
+0000411098 00000 n 
+0000411276 00000 n 
+0000411452 00000 n 
+0000411629 00000 n 
+0000411853 00000 n 
+0000417315 00000 n 
+0000417492 00000 n 
+0000417670 00000 n 
+0000417847 00000 n 
+0000418025 00000 n 
+0000418202 00000 n 
+0000418380 00000 n 
+0000418588 00000 n 
+0000423828 00000 n 
+0000424006 00000 n 
+0000424185 00000 n 
+0000424362 00000 n 
+0000424540 00000 n 
+0000424717 00000 n 
+0000424895 00000 n 
+0000425071 00000 n 
+0000425248 00000 n 
+0000425472 00000 n 
+0000430575 00000 n 
+0000430751 00000 n 
+0000430928 00000 n 
+0000431105 00000 n 
+0000431283 00000 n 
+0000431460 00000 n 
+0000431638 00000 n 
+0000431815 00000 n 
+0000431993 00000 n 
+0000432217 00000 n 
+0000437414 00000 n 
+0000437590 00000 n 
+0000437767 00000 n 
+0000437944 00000 n 
+0000438122 00000 n 
+0000438298 00000 n 
+0000438475 00000 n 
+0000438651 00000 n 
+0000438828 00000 n 
+0000439052 00000 n 
+0000443922 00000 n 
+0000444100 00000 n 
+0000444279 00000 n 
+0000444457 00000 n 
+0000444636 00000 n 
+0000444813 00000 n 
+0000444991 00000 n 
+0000445199 00000 n 
+0000450440 00000 n 
+0000450617 00000 n 
+0000450795 00000 n 
+0000450972 00000 n 
+0000451150 00000 n 
+0000451328 00000 n 
+0000451507 00000 n 
+0000451684 00000 n 
+0000451862 00000 n 
+0000452086 00000 n 
+0000457090 00000 n 
+0000457268 00000 n 
+0000457447 00000 n 
+0000457625 00000 n 
+0000457804 00000 n 
+0000457982 00000 n 
+0000458161 00000 n 
+0000458338 00000 n 
+0000458515 00000 n 
+0000458739 00000 n 
+0000464101 00000 n 
+0000464279 00000 n 
+0000464458 00000 n 
+0000464636 00000 n 
+0000464815 00000 n 
+0000464993 00000 n 
+0000465172 00000 n 
+0000465380 00000 n 
+0000470558 00000 n 
+0000470736 00000 n 
+0000470915 00000 n 
+0000471091 00000 n 
+0000471268 00000 n 
+0000471446 00000 n 
+0000471625 00000 n 
+0000471803 00000 n 
+0000471982 00000 n 
+0000472206 00000 n 
+0000477331 00000 n 
+0000477509 00000 n 
+0000477688 00000 n 
+0000477866 00000 n 
+0000478045 00000 n 
+0000478223 00000 n 
+0000478402 00000 n 
+0000478579 00000 n 
+0000478757 00000 n 
+0000478981 00000 n 
+0000484187 00000 n 
+0000484364 00000 n 
+0000484542 00000 n 
+0000484718 00000 n 
 trailer
 << /Size 592 /Root 1 0 R >>
 startxref
-487123
+486170
 %%EOF

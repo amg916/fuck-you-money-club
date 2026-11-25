@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Ringba, TrackDrive, ExclusiveLiveCall, ceohec, and Decoding Ads all describe call RTB as ping-post for live phone calls. The platform pings buyers with call data, bids and durations come back in a couple hundred milliseconds, and the call routes to the best expected payout before the phone rings. The consensus prerequisites are unique tracking numbers per publisher, owning your own numbers, eligibility filters on geo, hours, caps, and concurrency, and failover so an unanswered winner never kills a paid call. The street mechanics include Ringba ring trees with a $29.01 minimum-revenue floor over static fallbacks, and RingbaX's 10-second dial and 3,000 ms ping timeouts. They also include ceohec's Retreaver build at about 4 cents a minute, with TTL 45, a 5-second timeout, and an 8-second billing buffer. Practitioners split on static versus RTB buyers, Ringba versus Retreaver, and highest-bid versus earnings-per-call routing.
+Ringba, TrackDrive, ExclusiveLiveCall, ceohec, and Decoding Ads all describe call RTB as ping-post for live phone calls. The platform pings buyers with call data, bids and durations come back in a couple hundred milliseconds, and the call routes to the best expected payout before the phone rings. The consensus prerequisites are unique tracking numbers per publisher, owning your own numbers, eligibility filters on geo, hours, caps, and concurrency, and failover so an unanswered winner never kills a paid call. The street mechanics include Ringba ring trees with a $29.01 minimum-revenue floor over static fallbacks, and RingbaX's 10-second dial and 3,000 ms ping timeouts. They also include ceohec's Retreaver build at about 4 cents a minute, with TTL 45, a 5-second timeout, and an 8-second billing buffer. Practitioners split on static versus RTB buyers, Ringba versus Retreaver, and highest-bid versus earnings-per-call routing. [TrackDrive — 9uZila67hss @ 00:03:50]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Ping-to-route decision time | A couple hundred milliseconds, always under one second | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([yat7hRHHsKY @ 00:02:28]) |
-| Retreaver usage cost | About 4 cents per minute, pay-as-you-go, no monthly fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ceohec ([RWVdTqjVYE8 @ 00:00:36]) |
-| Billing latency buffer | +8 seconds (a 120-second buffer converts at 128 seconds) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ceohec ([RWVdTqjVYE8 @ 00:09:59]) |
-| RingbaX ring tree timeouts | 10-second dial timeout and 3,000 ms ping timeout | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ringba ([uDzWrD17wqg @ 00:02:04]) |
+| Ping-to-route decision time | A couple hundred milliseconds, always under one second | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — yat7hRHHsKY @ 00:02:28] |
+| Retreaver usage cost | About 4 cents per minute, pay-as-you-go, no monthly fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ceohec — RWVdTqjVYE8 @ 00:00:36] |
+| Billing latency buffer | +8 seconds (a 120-second buffer converts at 128 seconds) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ceohec — RWVdTqjVYE8 @ 00:09:59] |
+| RingbaX ring tree timeouts | 10-second dial timeout and 3,000 ms ping timeout | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ringba — uDzWrD17wqg @ 00:02:04] |
 
 ## Section 1: The Practitioner Consensus
 

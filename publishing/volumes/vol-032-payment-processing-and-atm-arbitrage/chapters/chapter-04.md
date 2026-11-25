@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Dual pricing and cash discounting sellers converge on one promise: post a cash price and a card price, let the customer choose, and push processing cost off the merchant's statement. The gas pump is the universal proof point, used by Joe Wagner, James Shepherd, FTx POS and Titan to normalize the spread, typically three to four percent. On the register, a Valor terminal turns a $100 cash price into a $104 card price; PaymentCloud prices a $17.66 cheeseburger at $18.37 on card. Shepherd warns that residuals live or die on average ticket: $25 to $70 is the sweet spot, a $10 ticket goes negative 20 basis points at 3 percent, and high-ticket corporate reward cards near 2.5 percent interchange squeeze margin. They split on whether shelves must carry both prices and on trial length, from 30 to 60 days.
+Dual pricing and cash discounting sellers converge on one promise: post a cash price and a card price, let the customer choose, and push processing cost off the merchant's statement. The gas pump is the universal proof point, used by Joe Wagner, James Shepherd, FTx POS and Titan to normalize the spread, typically three to four percent. On the register, a Valor terminal turns a $100 cash price into a $104 card price; PaymentCloud prices a $17.66 cheeseburger at $18.37 on card. Shepherd warns that residuals live or die on average ticket: $25 to $70 is the sweet spot, a $10 ticket goes negative 20 basis points at 3 percent, and high-ticket corporate reward cards near 2.5 percent interchange squeeze margin. They split on whether shelves must carry both prices and on trial length, from 30 to 60 days. [Joe Wagner | Merchant Services & Passive Income — 9ImWZ__BWMs @ 00:00:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cash Discount Residual Sweet Spot | $25 to $70 average ticket | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([AnhJYbY3ptw @ 00:01:30]) |
-| Signature Debit Per-Item Cost | 22 cents plus 5 basis points; roughly 30 to 32 cents all-in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([AnhJYbY3ptw @ 00:02:07]) |
-| Easy Pay Flat Monthly Fee Tiers | $25 under $5,000; $50 for $5,000 to $10,000; $100 flat above $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Wagner \| Merchant Services & Passive Income ([81tAw0Al6N0 @ 00:01:38]) |
-| Debit Share of Card Transactions | Over 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FTx POS ([YyYXmSsR5as @ 00:00:58]) |
+| Cash Discount Residual Sweet Spot | $25 to $70 average ticket | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — AnhJYbY3ptw @ 00:01:30] |
+| Signature Debit Per-Item Cost | 22 cents plus 5 basis points; roughly 30 to 32 cents all-in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — AnhJYbY3ptw @ 00:02:07] |
+| Easy Pay Flat Monthly Fee Tiers | $25 under $5,000; $50 for $5,000 to $10,000; $100 flat above $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Wagner \| [Merchant Services & Passive Income — 81tAw0Al6N0 @ 00:01:38] |
+| Debit Share of Card Transactions | Over 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FTx POS — YyYXmSsR5as @ 00:00:58] |
 
 ## Section 1: The Practitioner Consensus — Two Prices, the Gas Pump Frame, and a Zero-Fee Statement
 

@@ -26,13 +26,13 @@
     "low": 84,
     "high": 90
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Phill McGurk — Dl8DpDk97_A @ 00:03:11].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 24/25. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk.",
-    "profit_margin_potential": "Profit Margin Potential: 22/25. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk.",
-    "team_efficiency": "Team Efficiency: 19/20. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk.",
-    "startup_accessibility": "Startup Accessibility: 12/15. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk.",
-    "automation_potential": "Automation Potential: 10/15. Lean 4-person storm-swath origination, IICRC psychrometric/Xactimate supplement, and insured-subcontractor coordination desk."
+    "revenue_potential": "Revenue Potential: 24/25. Retained fee band $200,000–$1,000,000 USD/yr (gross $500,000–$2,500,000 USD/yr at 40% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 8–18% (20–45% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (2 FT + 2 contractors).",
+    "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $18,000–$75,000 USD with 1–5 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 68%."
   },
   "economics": {
     "gross_revenue_range": "$500,000–$2,500,000 USD annually",

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Commercial cleaning bidders from OctoClean, Clean Biz Network, The Janitorial Store, CleanGuru, 7 Figure Cleaning, and Clean Ops Guide agree that recurring janitorial work is priced on labor hours, not a flat cents-per-foot number: measure cleanable square footage yourself, divide by a production rate you have tested on your own crews, then multiply hours by visits, 52 weeks, divided by 12, and a loaded billable rate. Rates in play run from 3,000 to 5,000 square feet per cleaner-hour, bill rates of roughly 1.2x to 2x the going janitor wage, a 40/30/30 labor-expense-profit split, and 3 to 5 percent for supplies. The divide comes on square footage: AJ Simmons and CleanGuru reserve per-foot pricing for floor and specialty work, while Darian Jarrett and Rudy Perez run a 19-to-20-cent-per-foot check alongside the hourly bid and split the difference.
+Commercial cleaning bidders from OctoClean, Clean Biz Network, The Janitorial Store, CleanGuru, 7 Figure Cleaning, and Clean Ops Guide agree that recurring janitorial work is priced on labor hours, not a flat cents-per-foot number: measure cleanable square footage yourself, divide by a production rate you have tested on your own crews, then multiply hours by visits, 52 weeks, divided by 12, and a loaded billable rate. Rates in play run from 3,000 to 5,000 square feet per cleaner-hour, bill rates of roughly 1.2x to 2x the going janitor wage, a 40/30/30 labor-expense-profit split, and 3 to 5 percent for supplies. The divide comes on square footage: AJ Simmons and CleanGuru reserve per-foot pricing for floor and specialty work, while Darian Jarrett and Rudy Perez run a 19-to-20-cent-per-foot check alongside the hourly bid and split the difference. [CleanGuru — UdGEmUdlNJs @ 00:02:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Hourly bill rate multiplier | Double the cleaner wage ($15 paid becomes $30 billed); up to 2.5x still guarantees profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AJ SIMMONS ([7VHAkhs_HG4 @ 00:02:48]) |
-| Per-account cost split target | 40% labor / 30% other expenses / 30% profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 7 Figure Cleaning ([1_z-Kgj0GYM @ 00:01:17]) |
-| Monthly supply charge | 3% of base monthly rate ($64.98 on a $2,166.66 base) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Carolyn Arellano ([IJlyq2UAXqU @ 00:06:05]) |
-| Cleanable square feet per occupant | About 200 cleanable sq ft per employee (20 employees is about 4,000 sq ft) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OctoClean Media ([zAGjNnpTUcY @ 00:18:31]) |
+| Hourly bill rate multiplier | Double the cleaner wage ($15 paid becomes $30 billed); up to 2.5x still guarantees profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AJ SIMMONS — 7VHAkhs_HG4 @ 00:02:48] |
+| Per-account cost split target | 40% labor / 30% other expenses / 30% profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [7 Figure Cleaning — 1_z-Kgj0GYM @ 00:01:17] |
+| Monthly supply charge | 3% of base monthly rate ($64.98 on a $2,166.66 base) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Carolyn Arellano — IJlyq2UAXqU @ 00:06:05] |
+| Cleanable square feet per occupant | About 200 cleanable sq ft per employee (20 employees is about 4,000 sq ft) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OctoClean Media — zAGjNnpTUcY @ 00:18:31] |
 
 ## 1. The Practitioner Consensus
 

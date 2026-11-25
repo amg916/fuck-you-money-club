@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Board scrappers and test-gear operators agree that value is set before anything hits the scale. Batteries, heat sinks, brackets, tape, and connector ends come off first, and every board is graded by color, socket, and chip content. Storage Unit Scrapper's price ladder runs from 15 cents a pound for whole laptops at the local yard to about $15 a pound for IC chips and about $54 a pound for RAM at BoardSort. Shark Scrapper sorts a mixed pallet into 19 categories, charges a 10% sorting fee, and warns never to buy a gaylord blind. On test equipment, EEVblog argues that a working 30-plus-year-old Fluke is almost certainly in spec. Keysight's refurbishment line ships with calibration data. The speakers split on AI versus BoardSort's Fred photo grading, on shipping versus selling locally, and on Fluke versus cheaper meters.
+Board scrappers and test-gear operators agree that value is set before anything hits the scale. Batteries, heat sinks, brackets, tape, and connector ends come off first, and every board is graded by color, socket, and chip content. Storage Unit Scrapper's price ladder runs from 15 cents a pound for whole laptops at the local yard to about $15 a pound for IC chips and about $54 a pound for RAM at BoardSort. Shark Scrapper sorts a mixed pallet into 19 categories, charges a 10% sorting fee, and warns never to buy a gaylord blind. On test equipment, EEVblog argues that a working 30-plus-year-old Fluke is almost certainly in spec. Keysight's refurbishment line ships with calibration data. The speakers split on AI versus BoardSort's Fred photo grading, on shipping versus selling locally, and on Fluke versus cheaper meters. [Shark Scrapper — 6XObIp5c91U @ 00:20:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| RAM payout at BoardSort | About $54 per pound | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Storage Unit Scrapper ([4TJbVuWoX3A @ 00:21:03]) |
-| Whole-laptop local scrap price | 15 cents per pound now, down from 98 cents per pound previously | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Storage Unit Scrapper ([4TJbVuWoX3A @ 00:00:19]) |
-| IC chip recovery value | About $15 per pound; roughly 3 lb collected in 8 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Storage Unit Scrapper ([bAvpAOGu8Kw @ 00:09:15]) |
-| Board sorting fee | About 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shark Scrapper ([6XObIp5c91U @ 00:06:47]) |
+| RAM payout at BoardSort | About $54 per pound | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Storage Unit Scrapper — 4TJbVuWoX3A @ 00:21:03] |
+| Whole-laptop local scrap price | 15 cents per pound now, down from 98 cents per pound previously | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Storage Unit Scrapper — 4TJbVuWoX3A @ 00:00:19] |
+| IC chip recovery value | About $15 per pound; roughly 3 lb collected in 8 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Storage Unit Scrapper — bAvpAOGu8Kw @ 00:09:15] |
+| Board sorting fee | About 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shark Scrapper — 6XObIp5c91U @ 00:06:47] |
 
 ## Section 1: The Practitioner Consensus
 

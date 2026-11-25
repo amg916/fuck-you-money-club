@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate-side agents, tax explainers and cash buyers agree on the order of operations for an inherited house: court letters before any contract, a professional date-of-death appraisal to lock the step-up basis, and immediate protection of a vacant asset that burns $3,000 to $6,000 in six months of heir indecision. The step-up math is the headline: Tricia Garcia took a client's projected $180,000 capital gains bill on an $800,000 home to zero, while Cortes Law Firm warns lifetime gifts and irrevocable trusts forfeit it. Street mechanics include the 90% court-confirmation floor, half-mile model-match comps, $500 to $700 neutral appraisals for sibling buyouts, IAEA full authority with a Notice of Proposed Action, and as-is cash formulas. Practitioners split on exit: Ramsey says sell instantly, Michelle Bell maps financed buyouts, and Duc Minh Lam runs 72-hour bidding windows.
+Probate-side agents, tax explainers and cash buyers agree on the order of operations for an inherited house: court letters before any contract, a professional date-of-death appraisal to lock the step-up basis, and immediate protection of a vacant asset that burns $3,000 to $6,000 in six months of heir indecision. The step-up math is the headline: Tricia Garcia took a client's projected $180,000 capital gains bill on an $800,000 home to zero, while Cortes Law Firm warns lifetime gifts and irrevocable trusts forfeit it. Street mechanics include the 90% court-confirmation floor, half-mile model-match comps, $500 to $700 neutral appraisals for sibling buyouts, IAEA full authority with a Notice of Proposed Action, and as-is cash formulas. Practitioners split on exit: Ramsey says sell instantly, Michelle Bell maps financed buyouts, and Duc Minh Lam runs 72-hour bidding windows. [Alix — McUc7Xu_MHo @ 00:02:09]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Step-Up Zero-Gain Sale | $800,000 sale minus $800,000 date-of-death basis = $0 taxable gain (vs. CPA's roughly $180,000 estimate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tricia Garcia Real Estate ([qNeCeQehzRg @ 00:03:15]) |
-| Court-Confirmation Price Floor | 90% of referee value: $800,000 appraisal sets a $720,000 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt McGilvray ([fi8ZbbtnVgM @ 00:02:33]) |
-| Vacant-House Indecision Burn | $3,000 to $6,000 over 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sell That Wreck! With Stephanie Burt ([6xUa7KjeSSY @ 00:04:23]) |
-| Hold-Until-Death Tax Erased | $1,442,169 total added tax avoided | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hans Goldstein: Tax & Exit Planning ([RKZ0VLSjISY @ 00:01:40]) |
+| Step-Up Zero-Gain Sale | $800,000 sale minus $800,000 date-of-death basis = $0 taxable gain (vs. CPA's roughly $180,000 estimate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tricia Garcia Real Estate — qNeCeQehzRg @ 00:03:15] |
+| Court-Confirmation Price Floor | 90% of referee value: $800,000 appraisal sets a $720,000 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt McGilvray — fi8ZbbtnVgM @ 00:02:33] |
+| Vacant-House Indecision Burn | $3,000 to $6,000 over 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sell That Wreck! [With Stephanie Burt — 6xUa7KjeSSY @ 00:04:23] |
+| Hold-Until-Death Tax Erased | $1,442,169 total added tax avoided | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hans Goldstein: Tax & Exit Planning — RKZ0VLSjISY @ 00:01:40] |
 
 ## The Practitioner Consensus
 

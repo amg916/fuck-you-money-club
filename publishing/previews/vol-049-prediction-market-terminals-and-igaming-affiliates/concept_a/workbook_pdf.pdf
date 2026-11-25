@@ -54,7 +54,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3562 >>
+<< /Length 3855 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -63,35 +63,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Document how your prediction-market terminal connects to Kalshi and Polymarket, how it caches, authenticates, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (emulates order types, how any LLM or bot is kept on a dry-run leash, and how every cross-venue pair is verified for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (equivalence, depth, latency, and exit before capital moves.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Complete every field using your live configuration, real stake sizes, and the exact venues you trade today, not the setup) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (you plan to build later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Attach a log excerpt, screenshot, or code reference to each answer so a second operator could reproduce the check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (without asking you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Treat any scanner gap, model recommendation, or quoted spread as unverified until the equivalence, depth, and rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (fields below are filled in.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Record dollar figures, seconds, and cents as numbers, and note the date each figure was last measured so stale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (assumptions are easy to spot.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Revisit this sheet whenever you add a venue, change a data feed, switch models, or raise your per-trade cap above its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (current level.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: venue_split_rationale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Write down which venue holds your regulated, KYC'd, fiat-funded account and which venue supplies) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (crypto-native volume, then explain how a normalization layer will reconcile the IDs, field names, and order-book) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (shapes that the two venues do not share.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Kalshi holds the regulated US account with its free documented API, while Polymarket supplies volume Part) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Time Larry pegs at ten times Kalshi's. A mapping table joins both catalogs, and Predictify groups equivalent markets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (across venues so a single listing opens a wider view of the same question [OngPredicts - HtGMBJ7ynjs @ 00:04:37].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: catalog_cache_policy) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Document how your prediction-market terminal connects to Kalshi and Polymarket, how it caches, authenticates, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (emulates order types, how any LLM or bot is kept on a dry-run leash, and how every cross-venue pair is verified for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (equivalence, depth, latency, and exit before capital moves.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Complete every field using your live configuration, real stake sizes, and the exact venues you trade today, not the setup) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (you plan to build later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Attach a log excerpt, screenshot, or code reference to each answer so a second operator could reproduce the check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (without asking you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Treat any scanner gap, model recommendation, or quoted spread as unverified until the equivalence, depth, and rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (fields below are filled in.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Record dollar figures, seconds, and cents as numbers, and note the date each figure was last measured so stale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (assumptions are easy to spot.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Revisit this sheet whenever you add a venue, change a data feed, switch models, or raise your per-trade cap above its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (current level.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: venue_split_rationale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Write down which venue holds your regulated, KYC'd, fiat-funded account and which venue supplies) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (crypto-native volume, then explain how a normalization layer will reconcile the IDs, field names, and order-book) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (shapes that the two venues do not share.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Kalshi holds the regulated US account with its free documented API, while Polymarket supplies volume Part) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Time Larry pegs at ten times Kalshi's. A mapping table joins both catalogs, and Predictify groups equivalent markets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (across venues so a single listing opens a wider view of the same question [OngPredicts - HtGMBJ7ynjs @ 00:04:37].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: catalog_cache_policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Describe how you page through the full event catalog, how many events each request returns, how long a cold) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (load takes against a cached reload, and the invalidation rule that keeps stale odds from feeding your terminal decisions.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 2 of 84) Tj ET
 endstream
 endobj
@@ -99,53 +100,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5646 >>
+<< /Length 5638 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Describe how you page through the full event catalog, how many events each request returns, how long a cold) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (load takes against a cached reload, and the invalidation rule that keeps stale odds from feeding your terminal decisions.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: The assistant pages roughly 30,000 Kalshi events with nested markets at 200 per request. Cold load took 193) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (seconds; the Streamlit cache decorator cut reloads to 1.5 seconds. Because odds keep moving, the cache now expires on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (a fixed timer, and a forced refresh runs before any order is sent [Part Time Larry - Ib0BEFKAvn0 @ 00:16:21].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: key_storage_and_auth) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Document where your RSA private keys and API secrets live, how the code loads them without ever writing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (them inline, and how bearer tokens are attached to websocket sessions so credentials stay out of version control and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (screenshots.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Keys sit in a .env file outside the repository, loaded at startup, never pasted into scripts; as Robot Traders put) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (it, the keys are separated in an exterior file [Robot Traders - yYjo1lzNoGI @ 00:11:35]. The websocket client attaches) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (a bearer token on connect, and the .env file is listed in the ignore file before the first commit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: order_type_emulation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Explain how your terminal fills urgently on a venue that lacks true market orders, naming the order type, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (aggressive price you set, and the maximum slippage you will tolerate before the order is cancelled rather than resting.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: On Kalshi market orders don't exist per se [Robot Traders - yYjo1lzNoGI @ 00:13:25], so the bot sends) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (fill-or-kill with an aggressive yes price set above the best offer. If depth at that ceiling cannot absorb the full size, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (order dies instead of resting, and the log records the attempted price and the reason for the kill.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: llm_rule_reading_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: For every contract an assistant or bot recommends, record who read the resolution rules, which clause defines) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (the outcome count or threshold, and how malformed structured output from the model is cleaned and validated before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (any order call.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: A three-cut bet lost when the sequence counted as four, so the rules text is now fed to the model alongside) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (each contract [Part Time Larry - Ib0BEFKAvn0 @ 00:13:45]. Perplexity Sonar output works about 90% of the time,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (sometimes dropping the contracts key or wrapping JSON in backticks, so a parser strips backticks and rejects missing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (keys.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: dry_run_log_review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Set out the dry-run period for any LLM-driven or automated bot, the per-trade dollar cap you will hold, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (three log entries you will read on each decision before you allow the bot to send live orders.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: The bot runs in dry-run mode with the $10 cap locked [OngPredicts - kDOrvOpgzjE @ 00:03:22]. Each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (cycle logs the market snapshot, the model's probability estimate, and the trade-or-skip reason. Three Markets watched) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (AI portfolios bleed, so live trading stays off until a week of logs shows skip reasons that match the written rules.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: equivalence_verdict_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: For each cross-venue pair your scanner surfaces, record the equivalence verdict, the resolution sources on both) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (venues, the quoted gap in cents, and whether the venue with the most money traded confirms that price after you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (re-check it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: A 3-cent gap between markets judged not equivalent is logged as no trade [OngPredicts - OEhjqCpa1Uw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: The assistant pages roughly 30,000 Kalshi events with nested markets at 200 per request. Cold load took 193) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (seconds; the Streamlit cache decorator cut reloads to 1.5 seconds. Because odds keep moving, the cache now expires on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (a fixed timer, and a forced refresh runs before any order is sent [Part Time Larry - Ib0BEFKAvn0 @ 00:16:21].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: key_storage_and_auth) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Document where your RSA private keys and API secrets live, how the code loads them without ever writing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (them inline, and how bearer tokens are attached to websocket sessions so credentials stay out of version control and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (screenshots.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Keys sit in a .env file outside the repository, loaded at startup, never pasted into scripts; as Robot Traders put) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (it, the keys are separated in an exterior file [Robot Traders - yYjo1lzNoGI @ 00:11:35]. The websocket client attaches) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (a bearer token on connect, and the .env file is listed in the ignore file before the first commit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: order_type_emulation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Explain how your terminal fills urgently on a venue that lacks true market orders, naming the order type, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (aggressive price you set, and the maximum slippage you will tolerate before the order is cancelled rather than resting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: On Kalshi market orders don't exist per se [Robot Traders - yYjo1lzNoGI @ 00:13:25], so the bot sends) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (fill-or-kill with an aggressive yes price set above the best offer. If depth at that ceiling cannot absorb the full size, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (order dies instead of resting, and the log records the attempted price and the reason for the kill.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: llm_rule_reading_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: For every contract an assistant or bot recommends, record who read the resolution rules, which clause defines) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the outcome count or threshold, and how malformed structured output from the model is cleaned and validated before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (any order call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: A three-cut bet lost when the sequence counted as four, so the rules text is now fed to the model alongside) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (each contract [Part Time Larry - Ib0BEFKAvn0 @ 00:13:45]. Perplexity Sonar output works about 90% of the time,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (sometimes dropping the contracts key or wrapping JSON in backticks, so a parser strips backticks and rejects missing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (keys.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: dry_run_log_review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: Set out the dry-run period for any LLM-driven or automated bot, the per-trade dollar cap you will hold, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (three log entries you will read on each decision before you allow the bot to send live orders.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: The bot runs in dry-run mode with the $10 cap locked [OngPredicts - kDOrvOpgzjE @ 00:03:22]. Each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (cycle logs the market snapshot, the model's probability estimate, and the trade-or-skip reason. Three Markets watched) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (AI portfolios bleed, so live trading stays off until a week of logs shows skip reasons that match the written rules.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: equivalence_verdict_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: For each cross-venue pair your scanner surfaces, record the equivalence verdict, the resolution sources on both) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (venues, the quoted gap in cents, and whether the venue with the most money traded confirms that price after you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (re-check it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: A 3-cent gap between markets judged not equivalent is logged as no trade [OngPredicts - OEhjqCpa1Uw @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (00:04:11]. Taf warns that same-titled markets can resolve totally differently. A 22-cent Dodgers gap on the scanner) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (collapsed to about a third of a cent on the compare tab [OngPredicts - T6thRudYjsg @ 00:02:51], so every row is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (re-priced first.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 3 of 84) Tj ET
 endstream
 endobj
@@ -153,44 +154,40 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4205 >>
+<< /Length 3761 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (00:04:11]. Taf warns that same-titled markets can resolve totally differently. A 22-cent Dodgers gap on the scanner) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (collapsed to about a third of a cent on the compare tab [OngPredicts - T6thRudYjsg @ 00:02:51], so every row is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (re-priced first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: depth_at_size) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Walk the order book on both legs at your intended stake, then record the average fill price, total fees, net) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (profit, and the stake level above which thinning depth starts shrinking the net return on the pair.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Chen Trading's $100 Mark Kelly pair bought about 107.75 shares at a 92.8-cent average and netted an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (estimated $7.75 after roughly 94 cents in fees [Chen Trading - lYFPEQllQOw @ 00:02:35]. Taf's AI-benchmark pair) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (paid about $31 near $205 to $220 and shrank above that because the book was not deep enough [Taf - GLvhRHB7n2U) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (@ 00:09:16].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: feed_latency_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: List every data feed driving live decisions, its measured delay against the venue, its monthly cost, and a written) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (rule stating which feeds are barred from triggering latency trades because faster participants already move prices before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (your signal arrives.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: ESPN Gamecast runs 5 to 15 seconds ahead of TV, yet the ESPN-fed Kalshi bot still lost money because) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Kalshi moved first [Part Time Larry - bA_NUrMJuw4 @ 00:05:01]. Pro feeds run near $5,000 a month, and Whale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Slots puts consumer streams 7 to 30 seconds behind, so free feeds only inform pregame models.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: crossover_exit_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Define when you exit a cross-venue position before resolution, how you detect the lines crossing over, how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (you size the hedge if only one leg fills, and how long you will tolerate capital being locked, measured in weeks.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: The Taylor Swift top Spotify artist market crossed roughly every 2 weeks, so both legs are cashed out at each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (crossover instead of waiting months [Juiced Bets - PaQjSUCZVb0 @ 00:08:30]. If Polymarket fills and the Kalshi side) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (moves, the tool's calculated hedge size goes on Kalshi immediately so no single outcome carries exposure.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (This worksheet is complete only when keys are confirmed outside the code, the catalog cache has a written invalidation) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (rule, the bot has a logged dry run under the $10 cap, and every funded cross-venue pair shows an equivalence verdict, a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (compare-tab re-price, and a depth walk at actual size.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.95 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.72 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: depth_at_size) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Walk the order book on both legs at your intended stake, then record the average fill price, total fees, net) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (profit, and the stake level above which thinning depth starts shrinking the net return on the pair.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Chen Trading's $100 Mark Kelly pair bought about 107.75 shares at a 92.8-cent average and netted an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (estimated $7.75 after roughly 94 cents in fees [Chen Trading - lYFPEQllQOw @ 00:02:35]. Taf's AI-benchmark pair) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (paid about $31 near $205 to $220 and shrank above that because the book was not deep enough [Taf - GLvhRHB7n2U) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (@ 00:09:16].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: feed_latency_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: List every data feed driving live decisions, its measured delay against the venue, its monthly cost, and a written) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (rule stating which feeds are barred from triggering latency trades because faster participants already move prices before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (your signal arrives.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: ESPN Gamecast runs 5 to 15 seconds ahead of TV, yet the ESPN-fed Kalshi bot still lost money because) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Kalshi moved first [Part Time Larry - bA_NUrMJuw4 @ 00:05:01]. Pro feeds run near $5,000 a month, and Whale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Slots puts consumer streams 7 to 30 seconds behind, so free feeds only inform pregame models.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: crossover_exit_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: Define when you exit a cross-venue position before resolution, how you detect the lines crossing over, how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (you size the hedge if only one leg fills, and how long you will tolerate capital being locked, measured in weeks.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: The Taylor Swift top Spotify artist market crossed roughly every 2 weeks, so both legs are cashed out at each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (crossover instead of waiting months [Juiced Bets - PaQjSUCZVb0 @ 00:08:30]. If Polymarket fills and the Kalshi side) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (moves, the tool's calculated hedge size goes on Kalshi immediately so no single outcome carries exposure.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 358.82 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (This worksheet is complete only when keys are confirmed outside the code, the catalog cache has a written invalidation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (rule, the bot has a logged dry run under the $10 cap, and every funded cross-venue pair shows an equivalence verdict, a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (compare-tab re-price, and a depth walk at actual size.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 274.50 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 242.85 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 220.62 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 4 of 84) Tj ET
 endstream
 endobj
@@ -218,7 +215,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3501 >>
+<< /Length 3780 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -227,35 +224,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Measure where your book sits relative to the structural edge that pro desks harvest, decide your maker-versus-taker mix) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (and niche, and route each contract category to the venue whose rules, fees, clearing structure, coupon, and liquidity) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (actually fit the position you intend to hold.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Pull your actual fill history before answering so the longshot, maker, and fee fields reflect real trades rather than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (memory or intention.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Read the full rules document for every venue you route to and record the date, question wording, deadline, and resolver) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (in the rules field.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Price each position as a full round trip, writing out both the hold-to-settlement path and the early-exit path with doubled) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (fees.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Apply the volume floor and closed-information screen before price, so thin or unknowable markets are removed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (regardless of how cheap they look.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Have a second desk member review the live-proof and fee-load fields before any new strategy or trader receives) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (additional capital.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: longshot_exposure_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: Tally how much of your book sits in cheap YES longshots, compare each price bucket against its realized win) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (rate, and state whether you are the emotional buyer or the patient seller harvesting those contracts across many) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (diversified positions.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Across Becker's 72 million Kalshi trades, 5-cent contracts won 4.18% of the time while NO bought at 94) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (cents won 95% [Part Time Larry - vT0qMNgOkxo @ 00:04:34]. Only 22% of markets resolve YES, so the book now) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (favors the boring outcome, spread across a large number of small positions rather than a few loud bets.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Name: maker_taker_mix) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Measure where your book sits relative to the structural edge that pro desks harvest, decide your maker-versus-taker mix) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (and niche, and route each contract category to the venue whose rules, fees, clearing structure, coupon, and liquidity) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (actually fit the position you intend to hold.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Pull your actual fill history before answering so the longshot, maker, and fee fields reflect real trades rather than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (memory or intention.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Read the full rules document for every venue you route to and record the date, question wording, deadline, and resolver) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (in the rules field.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Price each position as a full round trip, writing out both the hold-to-settlement path and the early-exit path with doubled) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (fees.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Apply the volume floor and closed-information screen before price, so thin or unknowable markets are removed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (regardless of how cheap they look.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Have a second desk member review the live-proof and fee-load fields before any new strategy or trader receives) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (additional capital.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: longshot_exposure_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: Tally how much of your book sits in cheap YES longshots, compare each price bucket against its realized win) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (rate, and state whether you are the emotional buyer or the patient seller harvesting those contracts across many) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (diversified positions.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Across Becker's 72 million Kalshi trades, 5-cent contracts won 4.18% of the time while NO bought at 94) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (cents won 95% [Part Time Larry - vT0qMNgOkxo @ 00:04:34]. Only 22% of markets resolve YES, so the book now) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (favors the boring outcome, spread across a large number of small positions rather than a few loud bets.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Name: maker_taker_mix) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Prompt: Record the share of your fills that rest as maker orders versus cross the spread as taker orders, the excess return) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (you measure on each side, and the evidence that justifies keeping any taking activity in your plan.) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 6 of 84) Tj ET
 endstream
 endobj
@@ -263,53 +261,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5279 >>
+<< /Length 5388 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Record the share of your fills that rest as maker orders versus cross the spread as taker orders, the excess return) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (you measure on each side, and the evidence that justifies keeping any taking activity in your plan.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Makers earn about +2.5% per trade and takers about -2.5% on Kalshi, with the same pattern on Polymarket) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm ([Part Time Larry - vT0qMNgOkxo @ 00:05:36]. InGenius by Veritasium puts market makers at $11,831 average profit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (versus $3,243 for skilled winners, yet Steven still earns 7-8% taking against 2-3% making, so taking stays only where) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (measured.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: niche_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Name the illiquid markets or game situations where you plan to quote, explain why other participants misprice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (them, and estimate the per-event profit and lifetime ROI that would justify the manual hours those markets demand) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (from you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: Clay concentrates on end-of-game football because people have no idea what they're doing [Inside Prediction) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Markets - tM5MKtoBoZ0 @ 00:34:37], quoting first-touchdown markets for about $3K per primetime game on a fully) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (manual, 80-85% maker style. Lifetime volume sits near $60M at roughly 10% ROI, which sets the benchmark for any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (new niche.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Name: rules_reading_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Prompt: For every venue and contract you trade, log the date you read the full rules document, the exact question) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (wording, the deadline, the resolver, and any look-alike contract elsewhere that settles on different terms despite a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (similar title.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Example: Steven's $35K NASCAR pole loss came from resolution wording, and Clay lost on a misread cricket line) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm ([Inside Prediction Markets - ieRL4BXtMGA @ 00:38:21]. Inside IBKR, show market rules opens the full 8-page) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (document [TC Trading - MREcV1sLqwc @ 00:04:45], and closeuptrading warns two questions that sound the same) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (can settle differently.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: live_proof_record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Describe how a new strategy or new trader proves results live inside your own system before receiving capital,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (including the minimum live sample, the leakage checks applied to any backtest, and who signs off on promotion.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Joe hit data leakage in an MLB backtest and then took a big downswing, so the desk requires new traders to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (prove results live in its own system [Inside Prediction Markets - xM4qzY2FKFw @ 00:33:14]. Recruiting starts with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (traders already winning on the platform, which the team calls a really good hiring strategy.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Name: fee_load_model) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Prompt: Project your monthly contract volume, multiply it by every per-contract charge from exchanges, brokers, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (multi-venue software, and state the volume level at which tooling fees would consume a meaningful share of the edge) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (you expect.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Example: Multi-venue order-book software at about $0.02 per contract would cost Clay over $10K a month on roughly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm ($5M of volume [Inside Prediction Markets - tM5MKtoBoZ0 @ 00:25:32]. Kalshi routed through IBKR adds $0.02 per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (contract, split between IBKR and the exchange [TC Trading - MREcV1sLqwc @ 00:11:23], so both layers enter the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (monthly model.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Name: round_trip_pricing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Makers earn about +2.5% per trade and takers about -2.5% on Kalshi, with the same pattern on Polymarket) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm ([Part Time Larry - vT0qMNgOkxo @ 00:05:36]. InGenius by Veritasium puts market makers at $11,831 average profit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (versus $3,243 for skilled winners, yet Steven still earns 7-8% taking against 2-3% making, so taking stays only where) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (measured.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: niche_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Name the illiquid markets or game situations where you plan to quote, explain why other participants misprice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (them, and estimate the per-event profit and lifetime ROI that would justify the manual hours those markets demand) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (from you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Clay concentrates on end-of-game football because people have no idea what they're doing [Inside Prediction) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Markets - tM5MKtoBoZ0 @ 00:34:37], quoting first-touchdown markets for about $3K per primetime game on a fully) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (manual, 80-85% maker style. Lifetime volume sits near $60M at roughly 10% ROI, which sets the benchmark for any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (new niche.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: rules_reading_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: For every venue and contract you trade, log the date you read the full rules document, the exact question) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (wording, the deadline, the resolver, and any look-alike contract elsewhere that settles on different terms despite a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (similar title.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Steven's $35K NASCAR pole loss came from resolution wording, and Clay lost on a misread cricket line) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([Inside Prediction Markets - ieRL4BXtMGA @ 00:38:21]. Inside IBKR, show market rules opens the full 8-page) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (document [TC Trading - MREcV1sLqwc @ 00:04:45], and closeuptrading warns two questions that sound the same) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (can settle differently.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: live_proof_record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Describe how a new strategy or new trader proves results live inside your own system before receiving capital,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (including the minimum live sample, the leakage checks applied to any backtest, and who signs off on promotion.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Joe hit data leakage in an MLB backtest and then took a big downswing, so the desk requires new traders to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (prove results live in its own system [Inside Prediction Markets - xM4qzY2FKFw @ 00:33:14]. Recruiting starts with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (traders already winning on the platform, which the team calls a really good hiring strategy.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: fee_load_model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Project your monthly contract volume, multiply it by every per-contract charge from exchanges, brokers, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (multi-venue software, and state the volume level at which tooling fees would consume a meaningful share of the edge) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (you expect.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Multi-venue order-book software at about $0.02 per contract would cost Clay over $10K a month on roughly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm ($5M of volume [Inside Prediction Markets - tM5MKtoBoZ0 @ 00:25:32]. Kalshi routed through IBKR adds $0.02 per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (contract, split between IBKR and the exchange [TC Trading - MREcV1sLqwc @ 00:11:23], so both layers enter the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (monthly model.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: round_trip_pricing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Before entry, price the full round trip for each position, comparing a hold-to-settlement path against an early) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (exit, and record the net exit price after doubled fees so the trade still clears your minimum required margin.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: Settlement is fee-free, but an early exit doubles fees and turns a 48-cent exit into about 46 cents net [TC) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 7 of 84) Tj ET
 endstream
 endobj
@@ -317,47 +315,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4667 >>
+<< /Length 4120 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Before entry, price the full round trip for each position, comparing a hold-to-settlement path against an early) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (exit, and record the net exit price after doubled fees so the trade still clears your minimum required margin.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Settlement is fee-free, but an early exit doubles fees and turns a 48-cent exit into about 46 cents net [TC) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Trading - MREcV1sLqwc @ 00:10:54]. TC Trading stresses this will definitely eat into profits, so each ticket lists both) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (paths, and positions that only work on an early exit are sized down or skipped.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: limit_order_discipline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: State your default order type on thin event-contract books, the maximum spread you will cross, and how the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (paired price of a Yes and a No contract informs where you place each limit order and when you cancel it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: On ForecastEx, Yes at 65 cents plus No at 36 cents already costs $1.01, the half-penny-per-side pairing fee) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm ([closeuptrading - 4_swDdRFYJc @ 00:00:56]. Thin books make a market order pay the full wide spread on top, so) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (every entry rests as a limit order and is cancelled if unfilled after the set window.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: venue_routing_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Map each contract category you trade to its venue, covering macro releases, Fed decisions, sports, elections,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (and culture, and note the clearing structure, fee schedule, and any incentive coupon that tilts routing toward one venue) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (over another.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: CPI and Fed contracts route to ForecastEx or CME, while sports, elections, and culture go to Kalshi.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (ForecastEx pays a 4.33% annualized coupon on the contract mark [Interactive Brokers - rMm-V95moXc @ 00:03:15],) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (and Peterffy calls its US clearinghouse probably safer than Kalshi's foreign guarantor [John Lothian News \(JLN\) -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (GaBqUuuLjrQ @ 00:02:35].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: liquidity_floor_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Set the minimum traded volume a market must show before you enter, list the question types where outcome) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (information is closed to outsiders, and explain how either condition removes a market from your watchlist regardless of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Markets below roughly 10,000 / $40,000 in volume are skipped, and so are closed-information questions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (such as the Pope market that sat at 1% [Schwab Network - ZW18j-a-TuY @ 00:11:36]. Kalshi's COO reports over) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm ($25B per week in volume, so the screen redirects capital toward the deep markets carrying that flow.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (This worksheet is complete only when your longshot and maker-taker figures come from real fills, every routed venue) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (has a dated rules entry, each open position shows a priced round trip with doubled exit fees, and no market below the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (volume floor or with closed outcome information remains on the watchlist.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.27 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Trading - MREcV1sLqwc @ 00:10:54]. TC Trading stresses this will definitely eat into profits, so each ticket lists both) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (paths, and positions that only work on an early exit are sized down or skipped.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: limit_order_discipline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: State your default order type on thin event-contract books, the maximum spread you will cross, and how the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (paired price of a Yes and a No contract informs where you place each limit order and when you cancel it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: On ForecastEx, Yes at 65 cents plus No at 36 cents already costs $1.01, the half-penny-per-side pairing fee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm ([closeuptrading - 4_swDdRFYJc @ 00:00:56]. Thin books make a market order pay the full wide spread on top, so) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (every entry rests as a limit order and is cancelled if unfilled after the set window.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: venue_routing_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Map each contract category you trade to its venue, covering macro releases, Fed decisions, sports, elections,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (and culture, and note the clearing structure, fee schedule, and any incentive coupon that tilts routing toward one venue) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (over another.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: CPI and Fed contracts route to ForecastEx or CME, while sports, elections, and culture go to Kalshi.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (ForecastEx pays a 4.33% annualized coupon on the contract mark [Interactive Brokers - rMm-V95moXc @ 00:03:15],) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (and Peterffy calls its US clearinghouse probably safer than Kalshi's foreign guarantor [John Lothian News \(JLN\) -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (GaBqUuuLjrQ @ 00:02:35].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: liquidity_floor_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Set the minimum traded volume a market must show before you enter, list the question types where outcome) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (information is closed to outsiders, and explain how either condition removes a market from your watchlist regardless of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (price.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Markets below roughly 10,000 / $40,000 in volume are skipped, and so are closed-information questions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (such as the Pope market that sat at 1% [Schwab Network - ZW18j-a-TuY @ 00:11:36]. Kalshi's COO reports over) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm ($25B per week in volume, so the screen redirects capital toward the deep markets carrying that flow.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (This worksheet is complete only when your longshot and maker-taker figures come from real fills, every routed venue) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (has a dated rules entry, each open position shows a priced round trip with doubled exit fees, and no market below the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (volume floor or with closed outcome information remains on the watchlist.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 277.20 30 Td (Page 8 of 84) Tj ET
 endstream
 endobj
@@ -385,7 +379,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3617 >>
+<< /Length 3818 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -394,35 +388,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Screen every position and listing against insider, manipulation, mention-contract, state-litigation, and conflicts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (exposure under the CFTC framework, then prove that the odds feeds, API keys, and site-to-site tunnels behind your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (operation are fresh, trimmed, secret, matched on both peers, and verifiably passing traffic.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Complete the conduct fields before the infrastructure fields, because a clean data pipe does not rescue a trade that is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (barred by insider or manipulation rules.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (List named employers, campaigns, and confidentiality agreements explicitly; vague categories cannot be enforced by a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (block list or reviewed later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (For every odds source, write the refresh interval and cache duration as numbers in seconds, alongside the date you last) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (confirmed them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Capture configuration values for both tunnel peers side by side, and paste the heartbeat, counter, and ping evidence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (rather than summarizing it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Re-run this sheet after any new listing, new state action, new data vendor, firewall change, or HA deployment touching) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (your environment.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 225.27 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Name: insider_exposure_screen) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Prompt: List every contract whose outcome touches your job, your employer, your campaign, or any confidentiality) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (agreement you have signed, and record the hard block that keeps your accounts and automated tools from ever trading) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (those markets.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Example: Miller says a signed confidentiality agreement turns such a trade into misappropriation and the CFTC will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (come after you [NEXTPredict - uh3GgMs9ha8 @ 00:14:13]. A former White House teleprompter operator's roughly 50) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (mention-market trades ended in a $65,000 penalty after disgorging about $100,000 to $107,000, so employer-linked) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (tickers sit on a permanent block list.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Screen every position and listing against insider, manipulation, mention-contract, state-litigation, and conflicts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (exposure under the CFTC framework, then prove that the odds feeds, API keys, and site-to-site tunnels behind your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (operation are fresh, trimmed, secret, matched on both peers, and verifiably passing traffic.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Complete the conduct fields before the infrastructure fields, because a clean data pipe does not rescue a trade that is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (barred by insider or manipulation rules.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (List named employers, campaigns, and confidentiality agreements explicitly; vague categories cannot be enforced by a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (block list or reviewed later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (For every odds source, write the refresh interval and cache duration as numbers in seconds, alongside the date you last) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (confirmed them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Capture configuration values for both tunnel peers side by side, and paste the heartbeat, counter, and ping evidence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (rather than summarizing it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 316.60 Tm (Re-run this sheet after any new listing, new state action, new data vendor, firewall change, or HA deployment touching) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 301.37 Tm (your environment.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 279.15 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Name: insider_exposure_screen) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Prompt: List every contract whose outcome touches your job, your employer, your campaign, or any confidentiality) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (agreement you have signed, and record the hard block that keeps your accounts and automated tools from ever trading) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (those markets.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Example: Miller says a signed confidentiality agreement turns such a trade into misappropriation and the CFTC will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (come after you [NEXTPredict - uh3GgMs9ha8 @ 00:14:13]. A former White House teleprompter operator's roughly 50) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (mention-market trades ended in a $65,000 penalty after disgorging about $100,000 to $107,000, so employer-linked) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (tickers sit on a permanent block list.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Name: manipulation_conduct_rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Prompt: Write the conduct rule that governs public statements, posts, and commentary about markets where you hold) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 10 of 84) Tj ET
 endstream
 endobj
@@ -430,53 +425,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5430 >>
+<< /Length 5448 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: manipulation_conduct_rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Write the conduct rule that governs public statements, posts, and commentary about markets where you hold) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (positions, and describe how you document cooperation and remediation steps should any trading activity ever draw an) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (enforcement inquiry from regulators.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Even when trading your own information, Miller treats public misstatements pushed to move price as market) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (manipulation [NEXTPredict - uh3GgMs9ha8 @ 00:09:44]. No position-holder posts about an open market.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (NEXTPredict notes that cooperating and remediating can earn up to a 25% discount absent extenuating circumstances,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (so a remediation file is kept current.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: mention_contract_controls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Before listing or trading a mention or sports contract, identify who could control the outcome, which known) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (insiders exist, and which position limits, accountability levels, reporting duties, and surveillance steps match the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (concentration of that control.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Potential controllers and known insiders are mapped first, then position limits, accountability, reporting, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (surveillance are calibrated to them [?Profeissor.com?Digital Assets, AI & FinTech - YIkTrxNRVlc @ 00:05:20]. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (CFTC staff advisory flags sports contracts because a small group of athletes can hold concentrated control over) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (outcomes, so player-level contracts carry tighter limits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: state_litigation_exposure) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Identify every state where your products or listings could face a direct state-court suit, explain the federal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (swap-definition and preemption argument you would rely on, and note how losing a first-filing option changes your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (response plan.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Nevada sued Polymarket and Massachusetts sued Kalshi directly in state court, skipping the cease-and-desist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (letter that once let operators file first federally [A Lawyer In Finance Explains 1.1M views - MHeX-gRNpCE @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (00:00:36]. Andrew Kim estimates swaps took roughly 65% of Third Circuit briefing and 90% of air time, so the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (response plan anchors on that definition.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: conflicts_matrix) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: If you operate or partner with affiliated exchange, clearing, brokerage, or market-making entities, draft the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (conflicts matrix and describe how you document equal treatment of every member during incidents so rival complaints) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (can be answered with records.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: An affiliated DCM, FCM, DCO and market maker get a conflicts matrix, and every incident log shows each) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (member treated equally, because complaints from rival FCMs go straight to the CFTC [PredictionNews -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (9aHX4chc8YY @ 00:20:43]. Every registered DCM must also meet 23 core principles covering manipulation, position) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (limits, governance, conflicts, and system safeguards.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: odds_feed_refresh_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Record the refresh interval, uptime figure, and cache duration of every odds source feeding your models or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (dashboards, and state the maximum staleness you accept before a price is excluded from arbitrage or value calculations) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (entirely.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: OddsJam refreshes most markets every five seconds with 99.9 uptime and dismisses five-minute delayed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (feeds as useless when injury news moves lines [OddsJam: Sports Betting Strategy & Education - ZTKIge6SyQI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (positions, and describe how you document cooperation and remediation steps should any trading activity ever draw an) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (enforcement inquiry from regulators.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Even when trading your own information, Miller treats public misstatements pushed to move price as market) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (manipulation [NEXTPredict - uh3GgMs9ha8 @ 00:09:44]. No position-holder posts about an open market.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (NEXTPredict notes that cooperating and remediating can earn up to a 25% discount absent extenuating circumstances,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (so a remediation file is kept current.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: mention_contract_controls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: Before listing or trading a mention or sports contract, identify who could control the outcome, which known) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (insiders exist, and which position limits, accountability levels, reporting duties, and surveillance steps match the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (concentration of that control.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Potential controllers and known insiders are mapped first, then position limits, accountability, reporting, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (surveillance are calibrated to them [?Profeissor.com?Digital Assets, AI & FinTech - YIkTrxNRVlc @ 00:05:20]. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (CFTC staff advisory flags sports contracts because a small group of athletes can hold concentrated control over) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (outcomes, so player-level contracts carry tighter limits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: state_litigation_exposure) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Identify every state where your products or listings could face a direct state-court suit, explain the federal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (swap-definition and preemption argument you would rely on, and note how losing a first-filing option changes your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (response plan.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Nevada sued Polymarket and Massachusetts sued Kalshi directly in state court, skipping the cease-and-desist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (letter that once let operators file first federally [A Lawyer In Finance Explains 1.1M views - MHeX-gRNpCE @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (00:00:36]. Andrew Kim estimates swaps took roughly 65% of Third Circuit briefing and 90% of air time, so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (response plan anchors on that definition.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: conflicts_matrix) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: If you operate or partner with affiliated exchange, clearing, brokerage, or market-making entities, draft the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (conflicts matrix and describe how you document equal treatment of every member during incidents so rival complaints) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (can be answered with records.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: An affiliated DCM, FCM, DCO and market maker get a conflicts matrix, and every incident log shows each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (member treated equally, because complaints from rival FCMs go straight to the CFTC [PredictionNews -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (9aHX4chc8YY @ 00:20:43]. Every registered DCM must also meet 23 core principles covering manipulation, position) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (limits, governance, conflicts, and system safeguards.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: odds_feed_refresh_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Record the refresh interval, uptime figure, and cache duration of every odds source feeding your models or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (dashboards, and state the maximum staleness you accept before a price is excluded from arbitrage or value calculations) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (entirely.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: OddsJam refreshes most markets every five seconds with 99.9 uptime and dismisses five-minute delayed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (feeds as useless when injury news moves lines [OddsJam: Sports Betting Strategy & Education - ZTKIge6SyQI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (00:00:15]. SportsGameOdds caches responses for 30 seconds and refreshes its dashboard on the same cadence, so 30) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (seconds becomes the staleness ceiling.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: api_request_trimming) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 11 of 84) Tj ET
 endstream
 endobj
@@ -484,49 +479,48 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 5086 >>
+<< /Length 4912 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (00:00:15]. SportsGameOdds caches responses for 30 seconds and refreshes its dashboard on the same cadence, so 30) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (seconds becomes the staleness ceiling.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: api_request_trimming) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Show how each odds request is narrowed to only the markets and bookmakers you actually use, which) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (parameters you pass, and how you catch errors when a required region or bookmaker key is missing from the call.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Requests pass trimmed oddIDs and a single bookmakerID, the two levers the official docs name for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (lightning-fast responses [SportsGameOdds API - auctQZC3iOE @ 00:03:50]. The fetcher validates region and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (bookmaker parameters before sending, after Coding with Ado hit a missing regions or bookmakers key error [Coding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (with Ado - MkF4ThP7PRs @ 00:04:31].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: secret_key_handling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Explain where odds API keys are stored, which server-side process attaches them to requests, which header) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (carries them, and how you confirm that no key ever reaches the browser, a client bundle, or a shared spreadsheet.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Keys live in .env.local on the server so they never reach the browser, and a Next.js server route sends them in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (the X-API-Key header [SportsGameOdds API - JXdlRbDVFNY @ 00:01:21]. Before each deploy, the built client) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (bundle is searched for the key string, and any match blocks the release.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: vpn_tunnel_parameter_match) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: For each site-to-site tunnel protecting your odds infrastructure, list both peers' protected subnets, IKE version,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (IPsec lifetime, PFS setting, pre-shared key status, and NAT exemption, confirming every value matches before the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (configuration is deployed to the firewall.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Silesio's tunnel stayed down until PFS was enabled on the FTD, so PFS, IPsec lifetime, IKEv2, and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (pre-shared key are checked side by side on both peers [Silesio Carvalho - 1hYtt8kbt1g @ 00:12:41]. Tunnel traffic is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (exempted from NAT, and pending changes are deployed before any HA pair forms, expecting the Snort restart.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Name: tunnel_traffic_proof) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Prompt: Describe the evidence you require before declaring a tunnel live, covering heartbeat timing, the last disconnect) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (reason, encrypted packet counters, and host-to-host pings, plus the firewall checks you run when the tunnel shows up) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (but pings fail.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Example: Registration completed only proves the tunnel was established in the past; heartbeat send time is compared) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (against receive time [Hexward Labs | Cybersecurity Tools + AI - gsvmpPQY_ak @ 00:03:57]. Show crypto IPsec SA) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (must show encrypted counters climbing, and when pings fail, the tunnel access control setting and the test PC's) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Windows firewall are checked [NET Learners - gd0RJEsarik @ 00:23:54].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 191.35 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (This worksheet is complete only when every employer-linked or campaign-linked contract sits on an enforced block) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.47 Tm (list, each mention or sports listing has calibrated limits and surveillance, every odds source has a numeric staleness) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.25 Tm (ceiling, API keys are proven absent from client code, and each tunnel shows matched parameters, live heartbeats,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.02 Tm (climbing counters, and passing host pings.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Show how each odds request is narrowed to only the markets and bookmakers you actually use, which) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (parameters you pass, and how you catch errors when a required region or bookmaker key is missing from the call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Requests pass trimmed oddIDs and a single bookmakerID, the two levers the official docs name for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (lightning-fast responses [SportsGameOdds API - auctQZC3iOE @ 00:03:50]. The fetcher validates region and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (bookmaker parameters before sending, after Coding with Ado hit a missing regions or bookmakers key error [Coding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (with Ado - MkF4ThP7PRs @ 00:04:31].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: secret_key_handling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Explain where odds API keys are stored, which server-side process attaches them to requests, which header) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (carries them, and how you confirm that no key ever reaches the browser, a client bundle, or a shared spreadsheet.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Keys live in .env.local on the server so they never reach the browser, and a Next.js server route sends them in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (the X-API-Key header [SportsGameOdds API - JXdlRbDVFNY @ 00:01:21]. Before each deploy, the built client) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (bundle is searched for the key string, and any match blocks the release.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: vpn_tunnel_parameter_match) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: For each site-to-site tunnel protecting your odds infrastructure, list both peers' protected subnets, IKE version,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (IPsec lifetime, PFS setting, pre-shared key status, and NAT exemption, confirming every value matches before the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (configuration is deployed to the firewall.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Silesio's tunnel stayed down until PFS was enabled on the FTD, so PFS, IPsec lifetime, IKEv2, and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (pre-shared key are checked side by side on both peers [Silesio Carvalho - 1hYtt8kbt1g @ 00:12:41]. Tunnel traffic is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (exempted from NAT, and pending changes are deployed before any HA pair forms, expecting the Snort restart.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: tunnel_traffic_proof) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Describe the evidence you require before declaring a tunnel live, covering heartbeat timing, the last disconnect) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (reason, encrypted packet counters, and host-to-host pings, plus the firewall checks you run when the tunnel shows up) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (but pings fail.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Registration completed only proves the tunnel was established in the past; heartbeat send time is compared) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (against receive time [Hexward Labs | Cybersecurity Tools + AI - gsvmpPQY_ak @ 00:03:57]. Show crypto IPsec SA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (must show encrypted counters climbing, and when pings fail, the tunnel access control setting and the test PC's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Windows firewall are checked [NET Learners - gd0RJEsarik @ 00:23:54].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (This worksheet is complete only when every employer-linked or campaign-linked contract sits on an enforced block) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (list, each mention or sports listing has calibrated limits and surveillance, every odds source has a numeric staleness) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (ceiling, API keys are proven absent from client code, and each tunnel shows matched parameters, live heartbeats,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 159.70 Tm (climbing counters, and passing host pings.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 137.47 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 105.82 Tm ([ ] Action checklist not supplied.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 12 of 84) Tj ET
 endstream
 endobj
@@ -534,23 +528,20 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 31 0 R >>
 endobj
 31 0 obj
-<< /Length 876 >>
+<< /Length 672 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 684.35 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 662.12 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 639.90 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 468.25 504.00 140.00 re S Q
-0.6 w 62.00 588.25 m 550.00 588.25 l S
-0.6 w 62.00 568.25 m 550.00 568.25 l S
-0.6 w 62.00 548.25 m 550.00 548.25 l S
-0.6 w 62.00 528.25 m 550.00 528.25 l S
-0.6 w 62.00 508.25 m 550.00 508.25 l S
-0.6 w 62.00 488.25 m 550.00 488.25 l S
-BT /F0 10 Tf 1 0 0 1 54.00 453.25 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 431.75 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
+0.6 w 62.00 664.35 m 550.00 664.35 l S
+0.6 w 62.00 644.35 m 550.00 644.35 l S
+0.6 w 62.00 624.35 m 550.00 624.35 l S
+0.6 w 62.00 604.35 m 550.00 604.35 l S
+0.6 w 62.00 584.35 m 550.00 584.35 l S
+0.6 w 62.00 564.35 m 550.00 564.35 l S
+BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 13 of 84) Tj ET
 endstream
 endobj
@@ -558,7 +549,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3775 >>
+<< /Length 3988 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -567,35 +558,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Convert every commission headline into effective per-player value, then pressure-test each operator relationship on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (GEO fit, payments, review integrity and contract terms before a single additional FTD is sent.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Pull the signed contract, not the pitch deck, for every operator you list before filling any field.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Run each revshare offer through the GGR-to-NGR walkdown and each CPA through its qualification rule and cap.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Cite the practitioner benchmark you compared against beside every figure, using the channel, ID and timestamp format.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Mark any field you cannot complete with real numbers as open, and do not send scaled traffic to that operator.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Revisit the ledger monthly, because carryover, EPC and GEO conversion shift without notice.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 316.62 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 284.97 Tm (Name: ngr_definition_walkdown) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Prompt: Take one live revshare offer and walk its contract from a full month of GGR down to NGR. List every) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (deduction the operator applies, including bonuses, tax and processing, then compute the effective percentage of gross) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (you actually receive.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Example: A $1,000 GGR month loses $150 to bonuses, $100 to tax and $50 to processing, leaving $700 NGR. At a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (35% deal that pays $245, an effective 24.5% of gross, which is why a 30% deal can beat it [15M iGaming Media &) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Dealflow Platform - WaWQNIAchz0 @ 00:04:55]. Record each deduction line exactly as the contract names it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Name: cpa_qualification_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Prompt: For every CPA deal under review, write the headline payout, the qualifying deposit and wager rule, any cap,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (and the share of referred players who actually qualify. Divide through to the effective per-player value before you scale) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (any traffic.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Example: Headline CPA $400, requiring a $400 deposit and wager. Only 5% of referred players qualify, so the real) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (value is $20 per player [iGaming Marketing Agency Tips by Christian Strutt - _puyhQJIomQ @ 00:06:35]. Benchmark) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Convert every commission headline into effective per-player value, then pressure-test each operator relationship on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (GEO fit, payments, review integrity and contract terms before a single additional FTD is sent.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Pull the signed contract, not the pitch deck, for every operator you list before filling any field.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Run each revshare offer through the GGR-to-NGR walkdown and each CPA through its qualification rule and cap.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Cite the practitioner benchmark you compared against beside every figure, using the channel, ID and timestamp format.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Mark any field you cannot complete with real numbers as open, and do not send scaled traffic to that operator.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Revisit the ledger monthly, because carryover, EPC and GEO conversion shift without notice.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 370.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Name: ngr_definition_walkdown) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Prompt: Take one live revshare offer and walk its contract from a full month of GGR down to NGR. List every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (deduction the operator applies, including bonuses, tax and processing, then compute the effective percentage of gross) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (you actually receive.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: A $1,000 GGR month loses $150 to bonuses, $100 to tax and $50 to processing, leaving $700 NGR. At a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (35% deal that pays $245, an effective 24.5% of gross, which is why a 30% deal can beat it [15M iGaming Media &) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Dealflow Platform - WaWQNIAchz0 @ 00:04:55]. Record each deduction line exactly as the contract names it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Name: cpa_qualification_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Prompt: For every CPA deal under review, write the headline payout, the qualifying deposit and wager rule, any cap,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (and the share of referred players who actually qualify. Divide through to the effective per-player value before you scale) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (any traffic.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Example: Headline CPA $400, requiring a $400 deposit and wager. Only 5% of referred players qualify, so the real) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (value is $20 per player [iGaming Marketing Agency Tips by Christian Strutt - _puyhQJIomQ @ 00:06:35]. Benchmark) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (against the Track360 tier-1 range of $150-$400 with a $250 median, which the 15M iGaming presenter flags as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (indicative rather than universal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Name: negative_carryover_terms) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 14 of 84) Tj ET
 endstream
 endobj
@@ -603,53 +595,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5254 >>
+<< /Length 5414 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (against the Track360 tier-1 range of $150-$400 with a $250 median, which the 15M iGaming presenter flags as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (indicative rather than universal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: negative_carryover_terms) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Quote the exact negative carryover clause from each contract and state whether balances reset monthly or roll) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (forward indefinitely. Note which operators refused to change the clause and whether you walked away or accepted the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (risk in writing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Operator B uses rolling negative carryover. The case of a player who won about 20,000 and later lost about) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (10,000 is why Strutt calls monthly resets a must [iGaming Marketing Agency Tips by Christian Strutt - 6jlPOcl5CnI @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:14:13]. Requested a monthly reset over Telegram after rejecting the first offer; the deal stays paused until the clause) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (is rewritten.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: cpa_hold_release_rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Define the on-hold rule for CPA conversions in your tracking platform. State how long a conversion stays) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (held, what post-bonus play you check, and the NGR condition that must be met before the payout is released to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (affiliate.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Every CPA conversion lands on-hold. Release only after confirming the player kept playing past the bonus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (and generated positive NGR [Trackdesk - zjkFJJ0rAJ0 @ 00:05:40]. Trackdesk stresses the fix is not a fraud detection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (tool bolted on after the fact [Trackdesk - zjkFJJ0rAJ0 @ 00:04:28]. Hold window: set per operator contract, logged) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (beside the deal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: rtp_and_withdrawal_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Before promoting a project, record the RTP it actually runs on Pragmatic and Playing go titles, its withdrawal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (limits and payout speed, and any combined-wager bonus terms. Flag every number that diverges from what other) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (projects show.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Inspecting network requests on a Playing go slot showed 91% RTP against 96% elsewhere, a short-term RTP) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (play [Traffic Cardinal EN - Affiliate Press - GRpptuPlok4 @ 00:06:31]. Its welcome offer applies x40 to deposit plus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (bonus, effectively x80 and almost unplayable [Traffic Cardinal EN - Affiliate Press - GRpptuPlok4 @ 00:11:00].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Verdict: do not promote until the operator fixes both.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: tracking_link_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: Map one tracking link to each traffic channel you run, then record clicks, depositing players and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (click-to-deposit conversion per link. Mark which channel is scaling now and the signal that will tell you its gap has) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (saturated.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Separate links for SEO pages, Telegram and a streamer partnership show Telegram producing most) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (depositing players, so scale it while it works, because gaps saturate [iGaming Marketing Agency Tips by Christian) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Strutt - 3ZUgO2w5vfU @ 00:13:50]. Strutt treats 1 to 5% click-to-depositor conversion as good [iGaming Marketing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Agency Tips by Christian Strutt - 6jlPOcl5CnI @ 00:07:53]. Follow the money.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Name: portfolio_model_split) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Prompt: Lay out your operator portfolio by commission model: how many brands sit on revshare, hybrid and CPA, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (FTDs each group receives, and the modeled monthly commission per group. Explain why this split suits your cash) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (needs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Quote the exact negative carryover clause from each contract and state whether balances reset monthly or roll) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (forward indefinitely. Note which operators refused to change the clause and whether you walked away or accepted the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (risk in writing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Operator B uses rolling negative carryover. The case of a player who won about 20,000 and later lost about) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (10,000 is why Strutt calls monthly resets a must [iGaming Marketing Agency Tips by Christian Strutt - 6jlPOcl5CnI @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (00:14:13]. Requested a monthly reset over Telegram after rejecting the first offer; the deal stays paused until the clause) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (is rewritten.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: cpa_hold_release_rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Define the on-hold rule for CPA conversions in your tracking platform. State how long a conversion stays) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (held, what post-bonus play you check, and the NGR condition that must be met before the payout is released to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (affiliate.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Every CPA conversion lands on-hold. Release only after confirming the player kept playing past the bonus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (and generated positive NGR [Trackdesk - zjkFJJ0rAJ0 @ 00:05:40]. Trackdesk stresses the fix is not a fraud detection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (tool bolted on after the fact [Trackdesk - zjkFJJ0rAJ0 @ 00:04:28]. Hold window: set per operator contract, logged) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (beside the deal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: rtp_and_withdrawal_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Before promoting a project, record the RTP it actually runs on Pragmatic and Playing go titles, its withdrawal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (limits and payout speed, and any combined-wager bonus terms. Flag every number that diverges from what other) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (projects show.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Inspecting network requests on a Playing go slot showed 91% RTP against 96% elsewhere, a short-term RTP) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (play [Traffic Cardinal EN - Affiliate Press - GRpptuPlok4 @ 00:06:31]. Its welcome offer applies x40 to deposit plus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (bonus, effectively x80 and almost unplayable [Traffic Cardinal EN - Affiliate Press - GRpptuPlok4 @ 00:11:00].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Verdict: do not promote until the operator fixes both.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: tracking_link_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: Map one tracking link to each traffic channel you run, then record clicks, depositing players and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (click-to-deposit conversion per link. Mark which channel is scaling now and the signal that will tell you its gap has) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (saturated.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Separate links for SEO pages, Telegram and a streamer partnership show Telegram producing most) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (depositing players, so scale it while it works, because gaps saturate [iGaming Marketing Agency Tips by Christian) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Strutt - 3ZUgO2w5vfU @ 00:13:50]. Strutt treats 1 to 5% click-to-depositor conversion as good [iGaming Marketing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Agency Tips by Christian Strutt - 6jlPOcl5CnI @ 00:07:53]. Follow the money.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Name: portfolio_model_split) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Prompt: Lay out your operator portfolio by commission model: how many brands sit on revshare, hybrid and CPA, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (FTDs each group receives, and the modeled monthly commission per group. Explain why this split suits your cash) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (needs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Example: Thirty FTDs a month on ?6,000 of player deposits, split across revshare, hybrid and CPA groups of 10) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (casinos each, models ?750, ?900 and ?800, or ?2,450 per site [CASINOAFFMASTERY - JUjTzv8yGw4 @ 00:14:52].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (CPA covers near-term liquidity while revshare builds lifetime upside; hybrids make up about 45% of new tier-1 deals,) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 15 of 84) Tj ET
 endstream
 endobj
@@ -657,48 +649,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 4654 >>
+<< /Length 4187 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Thirty FTDs a month on ?6,000 of player deposits, split across revshare, hybrid and CPA groups of 10) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (casinos each, models ?750, ?900 and ?800, or ?2,450 per site [CASINOAFFMASTERY - JUjTzv8yGw4 @ 00:14:52].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (CPA covers near-term liquidity while revshare builds lifetime upside; hybrids make up about 45% of new tier-1 deals,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (so test one hybrid first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: geo_segmentation_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Segment your traffic by GEO and list, for each, the operators you send it to, their top-converting GEOs, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (the local payment methods available. Estimate what share of your earning potential leaks when segments are mixed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name each GEO explicitly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Morocco, US and LatAm traffic now route separately. Nikoghosyan warns that without GEO segmentation a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (100K-a-month potential becomes 10K earned and 90K burned [Odys Podcast: The High Stakes Growth Show -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (ohEZ5-gHckQ @ 00:20:12]. Canada pages list only Interac-enabled licensed casinos after test deposits as a player [Ace) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Alliance - R-_FHgwDEFQ @ 00:12:03].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: operator_vetting_gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Run each new operator through your vetting gate: months live, payment confirmations from other affiliates,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (defined GEO focus, licensing status, and forum complaints about late payments. Record the pass or fail result and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (evidence behind each line.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Brand X is two months old and pitches 'we work worldwide' with no defined GEO. Fail: new brands can) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (vanish, so wait until other affiliates confirm payment [Odys Podcast: The High Stakes Growth Show - ohEZ5-gHckQ) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (@ 00:12:00], and worldwide pitches pay listing fees, fail to convert and get delisted [Peaky Ads - Marketing Podcasts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (& Interviews - JCr5X66vWg4 @ 00:15:02].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: review_integrity_and_relationship) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Document your review integrity and partner contact rules: how star ratings are set, how operator requests for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (higher scores are handled, how often you speak with each affiliate manager, and which backup traffic sources stay live) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (alongside your main channel.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Stars come from user reviews only, negative reviews stay visible, and requests for a five-star score are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (refused [Ace Alliance - R-_FHgwDEFQ @ 00:23:35]. Weekly calls with each affiliate manager supply) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (forward-looking offer information, and SEO, Telegram and paid social stay live as plan B and plan C [Revpanda Group) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (- qOL8mMQPJyI @ 00:12:42].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Every active operator shows an effective commission figure, a monthly carryover reset or a written risk acceptance, a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (CPA hold rule, a verified RTP and withdrawal check, and a passed vetting gate; any operator missing one of these) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (receives no new traffic.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.82 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (so test one hybrid first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: geo_segmentation_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Segment your traffic by GEO and list, for each, the operators you send it to, their top-converting GEOs, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (the local payment methods available. Estimate what share of your earning potential leaks when segments are mixed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name each GEO explicitly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Morocco, US and LatAm traffic now route separately. Nikoghosyan warns that without GEO segmentation a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (100K-a-month potential becomes 10K earned and 90K burned [Odys Podcast: The High Stakes Growth Show -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (ohEZ5-gHckQ @ 00:20:12]. Canada pages list only Interac-enabled licensed casinos after test deposits as a player [Ace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Alliance - R-_FHgwDEFQ @ 00:12:03].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: operator_vetting_gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Run each new operator through your vetting gate: months live, payment confirmations from other affiliates,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (defined GEO focus, licensing status, and forum complaints about late payments. Record the pass or fail result and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (evidence behind each line.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Brand X is two months old and pitches 'we work worldwide' with no defined GEO. Fail: new brands can) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (vanish, so wait until other affiliates confirm payment [Odys Podcast: The High Stakes Growth Show - ohEZ5-gHckQ) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (@ 00:12:00], and worldwide pitches pay listing fees, fail to convert and get delisted [Peaky Ads - Marketing Podcasts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (& Interviews - JCr5X66vWg4 @ 00:15:02].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: review_integrity_and_relationship) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Document your review integrity and partner contact rules: how star ratings are set, how operator requests for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (higher scores are handled, how often you speak with each affiliate manager, and which backup traffic sources stay live) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (alongside your main channel.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Stars come from user reviews only, negative reviews stay visible, and requests for a five-star score are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (refused [Ace Alliance - R-_FHgwDEFQ @ 00:23:35]. Weekly calls with each affiliate manager supply) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (forward-looking offer information, and SEO, Telegram and paid social stay live as plan B and plan C [Revpanda Group) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (- qOL8mMQPJyI @ 00:12:42].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Every active operator shows an effective commission figure, a monthly carryover reset or a written risk acceptance, a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (CPA hold rule, a verified RTP and withdrawal check, and a passed vetting gate; any operator missing one of these) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (receives no new traffic.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 144.50 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 16 of 84) Tj ET
 endstream
 endobj
@@ -706,20 +695,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 39 0 R >>
 endobj
 39 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 17 of 84) Tj ET
 endstream
 endobj
@@ -727,7 +715,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3531 >>
+<< /Length 3821 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -736,35 +724,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Document the license, payment, KYC, affiliate and advertising controls that keep a launch inside the rules, then codify) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (the sharp-reference, tailing, bankroll and account-longevity rules behind every positive-EV wager.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Treat the license holder as owner of every partner's behavior and write each answer from that position.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Attach evidence for each compliance claim: provider contracts, processor approvals, geofence screenshots or dashboard) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (screen-share notes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (On the betting side, name the sharp book or exchange used as the source of truth for each market before recording any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (edge.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Cite the practitioner benchmark beside each number in channel, ID and timestamp format.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Any market with no sharp price, any unverified partner and any creative without a geofence is logged as blocked until) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (fixed.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 270.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Name: launch_model_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Prompt: Compare white-label and turnkey launch paths for your sportsbook or casino. Record the launch window, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (NGR or GGR share the provider takes, whose license you operate under, and the exposure if a fellow sub-licensee goes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (rogue.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Example: White label: live in 2-6 weeks for a 10-15% NGR share, versus turnkey builds needing their own licenses,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (payment contracts and servers [Metablock iGaming - 3O-jguNKEvw @ 00:06:26]. Risk noted: one rogue sub-licensee) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (could get the master license pulled, taking all operators offline [Metablock iGaming - XyJxTxBFvuw @ 00:16:06].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Provider pitch of zero GGR share flagged for clarification.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Name: payment_processing_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Prompt: Detail your high-risk card processing setup: the MCC you are classified under, expected rates, reserves and) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Document the license, payment, KYC, affiliate and advertising controls that keep a launch inside the rules, then codify) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (the sharp-reference, tailing, bankroll and account-longevity rules behind every positive-EV wager.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Treat the license holder as owner of every partner's behavior and write each answer from that position.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Attach evidence for each compliance claim: provider contracts, processor approvals, geofence screenshots or dashboard) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (screen-share notes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (On the betting side, name the sharp book or exchange used as the source of truth for each market before recording any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (edge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Cite the practitioner benchmark beside each number in channel, ID and timestamp format.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Any market with no sharp price, any unverified partner and any creative without a geofence is logged as blocked until) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (fixed.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 324.82 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Name: launch_model_choice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prompt: Compare white-label and turnkey launch paths for your sportsbook or casino. Record the launch window, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (NGR or GGR share the provider takes, whose license you operate under, and the exposure if a fellow sub-licensee goes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (rogue.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Example: White label: live in 2-6 weeks for a 10-15% NGR share, versus turnkey builds needing their own licenses,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (payment contracts and servers [Metablock iGaming - 3O-jguNKEvw @ 00:06:26]. Risk noted: one rogue sub-licensee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (could get the master license pulled, taking all operators offline [Metablock iGaming - XyJxTxBFvuw @ 00:16:06].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Provider pitch of zero GGR share flagged for clarification.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Name: payment_processing_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Prompt: Detail your high-risk card processing setup: the MCC you are classified under, expected rates, reserves and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (volume caps, the backup processor, the approval timeline, and what players see at a declined deposit. Include the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (verified payout rail.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Example: Card processing runs on MCC 7995 with no 3-D Secure liability shift. Budgeted higher rates, reserves and) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 18 of 84) Tj ET
 endstream
 endobj
@@ -772,53 +761,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5506 >>
+<< /Length 5485 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (volume caps, the backup processor, the approval timeline, and what players see at a declined deposit. Include the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (verified payout rail.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Card processing runs on MCC 7995 with no 3-D Secure liability shift. Budgeted higher rates, reserves and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (volume caps, kept a backup processor, and planned for several weeks of approval [High-Risk Merchant Accounts |) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Adaptiv Payments - jerDG4rTmK8 @ 00:03:15]. Declines show an alternative payment method on the spot, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (payouts go only to verified players via Visa OCT or ACH.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Name: kyc_and_license_file) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Prompt: List every document in your license and KYC file, from founder identity and criminal record checks to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (source-of-wealth proof, and describe player verification at signup. Note which markets demand stronger evidence than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (the one you hold today.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Player signup requires ID upload plus a roughly three-second live selfie face-match; Pennsylvania reports) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (chargebacks down 50% over 10 months after adding it [PA Gaming Control Board - gpGZLcIMERI @ 00:18:34].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Founder file holds passports and criminal records, but source-of-wealth documents accepted in one market may be) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (insufficient in another [License Gentlemen - 4mTaeo1ds6g @ 00:02:07].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: affiliate_licensing_and_liability) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: For each market, record whether performance affiliates need their own license, the fee and withholding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (involved, the penalties for working unlicensed, and whether the operator is liable for partner advertising. State how you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (verify each partner's status.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Bulgaria: CPA, revshare and hybrid affiliates pay about ?6,000 a year plus 10% of commission withheld for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the state, and unlicensed work risks fines up to ?20,000 [3SNET - XUPjmWHBPq4 @ 00:01:32]. The regulator looks) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (at the substance of the deal, not the label [3SNET - XUPjmWHBPq4 @ 00:01:51]. Brazil makes operators liable for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (partner ads.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: affiliate_fraud_controls) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: Describe the controls that stop fake-account CPA farming: the minimum qualifying deposit, how you verify) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (affiliate dashboards, which scammer lists you check, and the behavior that marks a partner as a red flag before any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (payout goes out.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: A ?30 CPA triggered by a ?5 deposit lost ?30,000 on 1,000 fake accounts [License Gentlemen -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (CmKMSqyx4r0 @ 00:03:54]. New rule: qualifying deposits raised, live screen-shares of affiliate dashboards instead of) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (blurry screenshots, and Telegram scammer lists checked before payment [License Gentlemen - CmKMSqyx4r0 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (00:09:00]. Partners who chase aggressively are flagged, because good affiliates do not chase you.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: advertising_geofence_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Log the geofence for every live creative: the licensed region, the location settings checked on YouTube,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Instagram and TV, the date checked, and any complaint received. Name the markets you rate as highest risk for player) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (complaints.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Spring creative restricted to the licensed province; YouTube and Instagram location settings verified, TV buy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (confirmed regional. Ontario, Kahnawake and Alberta treated as riskiest, since sneaky players who know the law file) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (complaints [Ace Alliance - ebby4L0y_P0 @ 00:02:28]. TikTok Lives capped at 60 to 90 minutes, recordings reviewed) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (within the 30-day storage window [Capperway - uMAJwS6tPzw @ 00:18:58].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: sharp_reference_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (volume caps, kept a backup processor, and planned for several weeks of approval [High-Risk Merchant Accounts |) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Adaptiv Payments - jerDG4rTmK8 @ 00:03:15]. Declines show an alternative payment method on the spot, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (payouts go only to verified players via Visa OCT or ACH.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: kyc_and_license_file) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: List every document in your license and KYC file, from founder identity and criminal record checks to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (source-of-wealth proof, and describe player verification at signup. Note which markets demand stronger evidence than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (the one you hold today.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Player signup requires ID upload plus a roughly three-second live selfie face-match; Pennsylvania reports) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (chargebacks down 50% over 10 months after adding it [PA Gaming Control Board - gpGZLcIMERI @ 00:18:34].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Founder file holds passports and criminal records, but source-of-wealth documents accepted in one market may be) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (insufficient in another [License Gentlemen - 4mTaeo1ds6g @ 00:02:07].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: affiliate_licensing_and_liability) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: For each market, record whether performance affiliates need their own license, the fee and withholding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (involved, the penalties for working unlicensed, and whether the operator is liable for partner advertising. State how you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (verify each partner's status.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Bulgaria: CPA, revshare and hybrid affiliates pay about ?6,000 a year plus 10% of commission withheld for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (the state, and unlicensed work risks fines up to ?20,000 [3SNET - XUPjmWHBPq4 @ 00:01:32]. The regulator looks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (at the substance of the deal, not the label [3SNET - XUPjmWHBPq4 @ 00:01:51]. Brazil makes operators liable for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (partner ads.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: affiliate_fraud_controls) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Describe the controls that stop fake-account CPA farming: the minimum qualifying deposit, how you verify) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (affiliate dashboards, which scammer lists you check, and the behavior that marks a partner as a red flag before any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (payout goes out.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: A ?30 CPA triggered by a ?5 deposit lost ?30,000 on 1,000 fake accounts [License Gentlemen -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (CmKMSqyx4r0 @ 00:03:54]. New rule: qualifying deposits raised, live screen-shares of affiliate dashboards instead of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (blurry screenshots, and Telegram scammer lists checked before payment [License Gentlemen - CmKMSqyx4r0 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (00:09:00]. Partners who chase aggressively are flagged, because good affiliates do not chase you.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: advertising_geofence_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: Log the geofence for every live creative: the licensed region, the location settings checked on YouTube,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Instagram and TV, the date checked, and any complaint received. Name the markets you rate as highest risk for player) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (complaints.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Spring creative restricted to the licensed province; YouTube and Instagram location settings verified, TV buy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (confirmed regional. Ontario, Kahnawake and Alberta treated as riskiest, since sneaky players who know the law file) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (complaints [Ace Alliance - ebby4L0y_P0 @ 00:02:28]. TikTok Lives capped at 60 to 90 minutes, recordings reviewed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (within the 30-day storage window [Capperway - uMAJwS6tPzw @ 00:18:58].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: sharp_reference_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: For each market type you bet, name the sharp book or exchange you treat as the source of truth, the devig) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (method you apply, and the soft books you target. Mark any market where no sharp book posts a price.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 19 of 84) Tj ET
 endstream
 endobj
@@ -826,47 +815,44 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4796 >>
+<< /Length 4432 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: For each market type you bet, name the sharp book or exchange you treat as the source of truth, the devig) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (method you apply, and the soft books you target. Mark any market where no sharp book posts a price.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Main lines devig to Pinnacle using worst case, always worst case [OddsJam: Sports Betting Strategy &) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Education - iWi1gqgw35Y @ 00:05:16]. Player props: bet soft books with sharp books as the devig [OddsJam: Sports) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Betting Strategy & Education - iWi1gqgw35Y @ 00:09:52]. MLB player singles have no Pinnacle or Circa line, so a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (1.95% Cal Raleigh edge is killed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: sharp_money_tail_rules) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Write the rules you apply before tailing a large exchange order: minimum size relative to the sharp book limit,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (time window before start, maximum price premium over the sharp bettor, and the check for a hidden arbitrage.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Tail only when Novig or ProphetX size clears the Pinnacle, Circa or BetOnline limit by at least 3x, inside 2) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (hours of start, paying no more than 5 cents above the sharp price [OddsJam: Sports Betting Strategy & Education -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (J3KQ5FaneSs @ 00:07:45]. The offered side is the side the trader does not want, so check for a finishing arbitrage.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: bankroll_strategy_split) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: State your current bankroll and whether it is committed to arbitrage, one-sided positive EV, or both. Record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (volume staked, bets per day and ROI for each strategy over your last full month, and the threshold for switching.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Bankroll $2,400, so arbitrage only until it clears $3,000, because a small roll cannot absorb losing days) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ([OddsJam: Sports Betting Strategy & Education - uxFJJTsfAhc @ 00:05:53]. Benchmark: 10.6% on $84,222 of mostly) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (live arbitrage over 12 days versus about 8.5% on almost $32,000 of pre-match +EV over 13 days [OddsJam: Sports) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Betting Strategy & Education - uxFJJTsfAhc @ 00:02:41].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: account_longevity_playbook) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Describe how you protect new soft-book accounts from early limits: which bets you place first, which device) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (you bet from, how you round stake sizes, and how many sharp-looking bets you allow before an account has aged.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: New Fanatics and BetRivers accounts open with main-market parlays from the parlay tool, since unders and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (arbs can trigger limits within three bets [Billy Collins - AcW1ucJmvQc @ 00:04:29]. All bets go through the mobile) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (app [Billy Collins - AcW1ucJmvQc @ 00:11:41]. Stakes round to zeros and fives, never $50.40 [OddsJam: Sports) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Betting Strategy & Education - bKaCBMQuXgk @ 00:06:52].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 252.25 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (Launch proceeds only when the platform model, processor and backup, KYC file, affiliate licensing, fraud controls and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (geofence log are complete; betting proceeds only when every market has a sharp reference, tailing rules are written, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (the bankroll threshold is met.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Main lines devig to Pinnacle using worst case, always worst case [OddsJam: Sports Betting Strategy &) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Education - iWi1gqgw35Y @ 00:05:16]. Player props: bet soft books with sharp books as the devig [OddsJam: Sports) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Betting Strategy & Education - iWi1gqgw35Y @ 00:09:52]. MLB player singles have no Pinnacle or Circa line, so a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (1.95% Cal Raleigh edge is killed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: sharp_money_tail_rules) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Write the rules you apply before tailing a large exchange order: minimum size relative to the sharp book limit,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (time window before start, maximum price premium over the sharp bettor, and the check for a hidden arbitrage.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Tail only when Novig or ProphetX size clears the Pinnacle, Circa or BetOnline limit by at least 3x, inside 2) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (hours of start, paying no more than 5 cents above the sharp price [OddsJam: Sports Betting Strategy & Education -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (J3KQ5FaneSs @ 00:07:45]. The offered side is the side the trader does not want, so check for a finishing arbitrage.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: bankroll_strategy_split) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: State your current bankroll and whether it is committed to arbitrage, one-sided positive EV, or both. Record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (volume staked, bets per day and ROI for each strategy over your last full month, and the threshold for switching.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Bankroll $2,400, so arbitrage only until it clears $3,000, because a small roll cannot absorb losing days) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ([OddsJam: Sports Betting Strategy & Education - uxFJJTsfAhc @ 00:05:53]. Benchmark: 10.6% on $84,222 of mostly) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (live arbitrage over 12 days versus about 8.5% on almost $32,000 of pre-match +EV over 13 days [OddsJam: Sports) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Betting Strategy & Education - uxFJJTsfAhc @ 00:02:41].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: account_longevity_playbook) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Describe how you protect new soft-book accounts from early limits: which bets you place first, which device) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (you bet from, how you round stake sizes, and how many sharp-looking bets you allow before an account has aged.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: New Fanatics and BetRivers accounts open with main-market parlays from the parlay tool, since unders and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (arbs can trigger limits within three bets [Billy Collins - AcW1ucJmvQc @ 00:04:29]. All bets go through the mobile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (app [Billy Collins - AcW1ucJmvQc @ 00:11:41]. Stakes round to zeros and fives, never $50.40 [OddsJam: Sports) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Betting Strategy & Education - bKaCBMQuXgk @ 00:06:52].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Launch proceeds only when the platform model, processor and backup, KYC file, affiliate licensing, fraud controls and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (geofence log are complete; betting proceeds only when every market has a sharp reference, tailing rules are written, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (the bankroll threshold is met.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 159.72 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 20 of 84) Tj ET
 endstream
 endobj
@@ -874,20 +860,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 21 of 84) Tj ET
 endstream
 endobj
@@ -895,7 +880,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3672 >>
+<< /Length 4044 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -904,35 +889,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Audit the SEO, owned-audience and paid channels that bring depositing players, then confirm that every broker, FCM,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (perpetual venue and automated agent in the trading stack is registered, collateralized and controllable.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Start with technical SEO and indexing status; no link or paid budget is approved until search engines see the content.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Record every acquisition figure as an effective cost per FTD, not a headline CPA or a click count.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Rate each authority-borrowing tactic on core-update risk and keep it away from the money site unless the register says) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (otherwise.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (For every trading counterparty, confirm CFTC registration and NFA membership in NFA BASIC before any transfer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Cite the practitioner benchmark beside each figure in channel, ID and timestamp format, and re-audit after every core) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (update or rule change.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: seo_foundation_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Before buying any link, confirm that search engines actually see your content. Record the technical SEO audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (result, the pre-rendering status, Bing Webmaster Tools setup, and the date each check passed on your main money) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (pages. Note any page still failing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Tech SEO and pre-rendering confirmed on all casino review pages before the first link purchase [Big Pond) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Digital - 0_KHkuMmtVQ @ 00:19:11]. Bing Webmaster Tools set up because ChatGPT draws on Bing; the listicles) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (AI answers cite are being reverse-engineered [Big Pond Digital - 0_KHkuMmtVQ @ 00:33:17]. Link budget stays) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (frozen until both checks pass.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: link_profile_maintenance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Describe how you build and maintain your link profile: the relevance signals each new link must satisfy, your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (anchor text baseline, the annual decay rate you measure, and the recovery process for links that drop out of the index.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Audit the SEO, owned-audience and paid channels that bring depositing players, then confirm that every broker, FCM,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (perpetual venue and automated agent in the trading stack is registered, collateralized and controllable.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Start with technical SEO and indexing status; no link or paid budget is approved until search engines see the content.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Record every acquisition figure as an effective cost per FTD, not a headline CPA or a click count.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Rate each authority-borrowing tactic on core-update risk and keep it away from the money site unless the register says) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (otherwise.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (For every trading counterparty, confirm CFTC registration and NFA membership in NFA BASIC before any transfer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Cite the practitioner benchmark beside each figure in channel, ID and timestamp format, and re-audit after every core) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (update or rule change.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: seo_foundation_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Before buying any link, confirm that search engines actually see your content. Record the technical SEO audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (result, the pre-rendering status, Bing Webmaster Tools setup, and the date each check passed on your main money) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (pages. Note any page still failing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Tech SEO and pre-rendering confirmed on all casino review pages before the first link purchase [Big Pond) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Digital - 0_KHkuMmtVQ @ 00:19:11]. Bing Webmaster Tools set up because ChatGPT draws on Bing; the listicles) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (AI answers cite are being reverse-engineered [Big Pond Digital - 0_KHkuMmtVQ @ 00:33:17]. Link budget stays) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (frozen until both checks pass.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: link_profile_maintenance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Describe how you build and maintain your link profile: the relevance signals each new link must satisfy, your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (anchor text baseline, the annual decay rate you measure, and the recovery process for links that drop out of the index.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Every link must hit at least two of domain, article content and anchor relevance, with brand or naked URL as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (baseline [Odys Podcast: The High Stakes Growth Show - ESj1bVRdO2s @ 00:28:24]. Expect about 7% loss per year;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (export from Majestic, sort by last seen, and submit to Giga Indexer, about 72 hours [Big Pond Digital -) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 22 of 84) Tj ET
 endstream
 endobj
@@ -940,53 +926,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5512 >>
+<< /Length 5439 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Every link must hit at least two of domain, article content and anchor relevance, with brand or naked URL as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (baseline [Odys Podcast: The High Stakes Growth Show - ESj1bVRdO2s @ 00:28:24]. Expect about 7% loss per year;) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (export from Majestic, sort by last seen, and submit to Giga Indexer, about 72 hours [Big Pond Digital -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (0_KHkuMmtVQ @ 00:44:49].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: black_hat_risk_register) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: List every tactic in your SEO plan that borrows authority, such as expired domains, canonical tricks or parasite) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (pages. For each, record the expected ranking gain, the core-update risk, and whether the money site is exposed to any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (penalty.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: An expired-domain play is ranking now, but Strutt reports black hat getting zeroed on core updates and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (EVERNET warns that authority-borrowing tricks tend to get caught. Decision: keep it off the money site. Any agency) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (pitch is vetted for a dated FTD case study and rejected if it offers PBN packages or guaranteed first-page rankings) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm ([Linkee ai - PGdrtjIirPk @ 00:04:04].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: owned_audience_funnel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Map how traffic converts into an owned audience: the capture channels you run, such as app, email or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Telegram, the conversion event you optimize, and your current conversion rate measured against a target. Explain what) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (counts as success.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Target is 20%-plus conversion into a banner click, subscription or add-to-bet-slip, against vanity traffic) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (converting well under 1% [Revpanda Group - OlzqNLFabLI @ 00:14:21]. Add-to-bet-slip is now the number one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (priority [Revpanda Group - OlzqNLFabLI @ 00:54:43]. Telegram and email capture sit on every prediction page,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (reflecting a big belief in owning the audience [Revpanda Group - Xyf6JUN9RFg @ 00:00:13].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: tournament_traffic_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Plan your World Cup 2026 content: the head terms you will skip, the team, match or player-level pages you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (will build instead, when the hubs must be indexed, and how you will handle paid cost spikes at peak moments.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Skipping the World Cup betting head term for local team and match pages plus player-level prediction) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (markets [Revpanda Group - Xyf6JUN9RFg @ 00:01:34]. Ghana-style per-team hubs go live well before the 39-day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (traffic window [Revpanda Group - OlzqNLFabLI @ 00:23:11]. Paid budget assumes CPC rising around 40 to 80%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (during peak moments [Revpanda Group - OlzqNLFabLI @ 00:22:00].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: paid_acquisition_economics) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: For every paid or CPA-guaranteed deal, record the headline CPA, any click-to-FTD guarantee, the clicks) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (actually needed per FTD, and the resulting effective cost. State whether campaigns optimize to FTDs or sign-ups and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (how bots are filtered.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: German deal: ?800-900 headline CPA with a 20% click-to-FTD guarantee; at 10 clicks per FTD the effective) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (cost lands at ?1,600 [Big Pond Digital - jWqa6ck6G3Y @ 00:21:00]. Campaigns optimize to FTDs, not sign-ups, with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (bots filtered, pre-conversion metrics tracked and no fast scaling [Revpanda Group - OlzqNLFabLI @ 00:27:01]. PPC) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (waits for a converting brand.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: tracking_balance_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Audit every tracking link and program balance this month. Record any balance that dropped to zero, links the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (program invalidated, and dead brands still receiving traffic, plus the lifetime value you expect per referred revshare) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (0_KHkuMmtVQ @ 00:44:49].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: black_hat_risk_register) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: List every tactic in your SEO plan that borrows authority, such as expired domains, canonical tricks or parasite) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (pages. For each, record the expected ranking gain, the core-update risk, and whether the money site is exposed to any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (penalty.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: An expired-domain play is ranking now, but Strutt reports black hat getting zeroed on core updates and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (EVERNET warns that authority-borrowing tricks tend to get caught. Decision: keep it off the money site. Any agency) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (pitch is vetted for a dated FTD case study and rejected if it offers PBN packages or guaranteed first-page rankings) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm ([Linkee ai - PGdrtjIirPk @ 00:04:04].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: owned_audience_funnel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Map how traffic converts into an owned audience: the capture channels you run, such as app, email or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Telegram, the conversion event you optimize, and your current conversion rate measured against a target. Explain what) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (counts as success.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Target is 20%-plus conversion into a banner click, subscription or add-to-bet-slip, against vanity traffic) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (converting well under 1% [Revpanda Group - OlzqNLFabLI @ 00:14:21]. Add-to-bet-slip is now the number one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (priority [Revpanda Group - OlzqNLFabLI @ 00:54:43]. Telegram and email capture sit on every prediction page,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (reflecting a big belief in owning the audience [Revpanda Group - Xyf6JUN9RFg @ 00:00:13].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: tournament_traffic_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Plan your World Cup 2026 content: the head terms you will skip, the team, match or player-level pages you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (will build instead, when the hubs must be indexed, and how you will handle paid cost spikes at peak moments.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Skipping the World Cup betting head term for local team and match pages plus player-level prediction) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (markets [Revpanda Group - Xyf6JUN9RFg @ 00:01:34]. Ghana-style per-team hubs go live well before the 39-day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (traffic window [Revpanda Group - OlzqNLFabLI @ 00:23:11]. Paid budget assumes CPC rising around 40 to 80%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (during peak moments [Revpanda Group - OlzqNLFabLI @ 00:22:00].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: paid_acquisition_economics) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: For every paid or CPA-guaranteed deal, record the headline CPA, any click-to-FTD guarantee, the clicks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (actually needed per FTD, and the resulting effective cost. State whether campaigns optimize to FTDs or sign-ups and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (how bots are filtered.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: German deal: ?800-900 headline CPA with a 20% click-to-FTD guarantee; at 10 clicks per FTD the effective) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (cost lands at ?1,600 [Big Pond Digital - jWqa6ck6G3Y @ 00:21:00]. Campaigns optimize to FTDs, not sign-ups, with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (bots filtered, pre-conversion metrics tracked and no fast scaling [Revpanda Group - OlzqNLFabLI @ 00:27:01]. PPC) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (waits for a converting brand.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: tracking_balance_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Audit every tracking link and program balance this month. Record any balance that dropped to zero, links the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (program invalidated, and dead brands still receiving traffic, plus the lifetime value you expect per referred revshare) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (player. Date each finding.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Two program balances dropped to zero and one invalidated link still pointed at a dead brand; all three were) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (rerouted after the audit [Olga Zarr SEO - j9LMpZesI1o @ 00:06:19]. Revshare at 25-50% is valued at $500-$2,000 per) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 23 of 84) Tj ET
 endstream
 endobj
@@ -994,48 +980,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4657 >>
+<< /Length 4264 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (player. Date each finding.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Two program balances dropped to zero and one invalidated link still pointed at a dead brand; all three were) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (rerouted after the audit [Olga Zarr SEO - j9LMpZesI1o @ 00:06:19]. Revshare at 25-50% is valued at $500-$2,000 per) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (player, with one signup reported paying $11,000 a month [Powerhouse Affiliate - pihR_hy7xRU @ 00:00:15].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: broker_registration_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Before wiring funds to any broker, FCM or introducing broker, record the CFTC registration, NFA) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (membership, the NFA BASIC lookup date, any enforcement history, and the leverage limits and capital floor that apply) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (to the account type.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Retail forex dealer confirmed in NFA BASIC with both CFTC registration and NFA membership; if either) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (were missing, walk away [Brokerchampion - CIinXD9tbVo @ 00:06:10]. Leverage capped at 50:1 on seven majors) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (and 20:1 elsewhere, and the RFED must hold at least $20 million in capital [Brokerchampion - CIinXD9tbVo @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (00:02:46]. Enforcement records reviewed: none.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: collateral_and_perpetual_risk) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Describe the collateral and funding risk on any leveraged or perpetual position: how your FCM is vetted, how) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (customer funds are held, the venue's premium math and observation periods, and the worst-case funding cost per day) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (you have modeled.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: FCM vetted with the Vanguard checklist: capital levels, investments limited to top-tier 1.25 securities, audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (and seg-compliance history, custodian rigor [CFTC - yUqRhv7w9Vs @ 02:17:28]. Perpetual funding pays every 8) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (hours, capped near 2% per period and up to 6% per 24 hours, so the position is sized to survive maximum funding) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm ([CFTC - ZEPjpgVSavY @ 00:08:07].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: agent_controls_and_reporting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Document controls for any automated or AI agent that trades on your behalf: where risk limits and audit logs) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (run, how the kill switch is tested, who answers for agent misbehavior, and which compliance report format your firm) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (files.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Risk controls and audit logs run outside the agent harness, backed by hard limits and a kill switch that turns) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (agents off [CFTC - Ckw1w5mSMIQ @ 01:04:27]. The deploying firm is named as accountable. CCO filing is either) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (the unredacted home-regulator report or a full Reg 3.3 report, never a hybrid [A Lawyer In Finance Explains 1.1M) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (views - BO0iMB23sU4 @ 00:04:39].) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Close the worksheet only when indexing is verified, effective FTD cost is known for every paid deal, tracking balances) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (are reconciled, every counterparty passes NFA BASIC, perpetual funding is modeled at the cap, and agent controls run) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 174.92 Tm (outside the harness with a tested kill switch.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 152.70 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 121.05 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 98.82 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (player, with one signup reported paying $11,000 a month [Powerhouse Affiliate - pihR_hy7xRU @ 00:00:15].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: broker_registration_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Before wiring funds to any broker, FCM or introducing broker, record the CFTC registration, NFA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (membership, the NFA BASIC lookup date, any enforcement history, and the leverage limits and capital floor that apply) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (to the account type.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Retail forex dealer confirmed in NFA BASIC with both CFTC registration and NFA membership; if either) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (were missing, walk away [Brokerchampion - CIinXD9tbVo @ 00:06:10]. Leverage capped at 50:1 on seven majors) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (and 20:1 elsewhere, and the RFED must hold at least $20 million in capital [Brokerchampion - CIinXD9tbVo @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:02:46]. Enforcement records reviewed: none.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: collateral_and_perpetual_risk) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Describe the collateral and funding risk on any leveraged or perpetual position: how your FCM is vetted, how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (customer funds are held, the venue's premium math and observation periods, and the worst-case funding cost per day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (you have modeled.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: FCM vetted with the Vanguard checklist: capital levels, investments limited to top-tier 1.25 securities, audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (and seg-compliance history, custodian rigor [CFTC - yUqRhv7w9Vs @ 02:17:28]. Perpetual funding pays every 8) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (hours, capped near 2% per period and up to 6% per 24 hours, so the position is sized to survive maximum funding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm ([CFTC - ZEPjpgVSavY @ 00:08:07].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: agent_controls_and_reporting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Document controls for any automated or AI agent that trades on your behalf: where risk limits and audit logs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (run, how the kill switch is tested, who answers for agent misbehavior, and which compliance report format your firm) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (files.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Risk controls and audit logs run outside the agent harness, backed by hard limits and a kill switch that turns) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (agents off [CFTC - Ckw1w5mSMIQ @ 01:04:27]. The deploying firm is named as accountable. CCO filing is either) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (the unredacted home-regulator report or a full Reg 3.3 report, never a hybrid [A Lawyer In Finance Explains 1.1M) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (views - BO0iMB23sU4 @ 00:04:39].) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Close the worksheet only when indexing is verified, effective FTD cost is known for every paid deal, tracking balances) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (are reconciled, every counterparty passes NFA BASIC, perpetual funding is modeled at the cap, and agent controls run) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (outside the harness with a tested kill switch.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 144.50 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 24 of 84) Tj ET
 endstream
 endobj
@@ -1043,20 +1026,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 55 0 R >>
 endobj
 55 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 274.80 30 Td (Page 25 of 84) Tj ET
 endstream
 endobj
@@ -6071,598 +6053,598 @@ xref
 0000001195 00000 n 
 0000002116 00000 n 
 0000002262 00000 n 
-0000005876 00000 n 
-0000006024 00000 n 
-0000011723 00000 n 
-0000011871 00000 n 
-0000016129 00000 n 
-0000016277 00000 n 
-0000016936 00000 n 
-0000017084 00000 n 
-0000020638 00000 n 
-0000020786 00000 n 
-0000026118 00000 n 
-0000026266 00000 n 
-0000030986 00000 n 
-0000031134 00000 n 
-0000031793 00000 n 
-0000031941 00000 n 
-0000035611 00000 n 
-0000035759 00000 n 
-0000041242 00000 n 
-0000041390 00000 n 
-0000046529 00000 n 
-0000046677 00000 n 
-0000047605 00000 n 
-0000047753 00000 n 
-0000051581 00000 n 
-0000051729 00000 n 
-0000057036 00000 n 
-0000057184 00000 n 
-0000061891 00000 n 
-0000062039 00000 n 
-0000062763 00000 n 
-0000062911 00000 n 
-0000066495 00000 n 
-0000066643 00000 n 
-0000072202 00000 n 
-0000072350 00000 n 
-0000077199 00000 n 
-0000077347 00000 n 
-0000078071 00000 n 
-0000078219 00000 n 
-0000081944 00000 n 
-0000082092 00000 n 
-0000087657 00000 n 
-0000087805 00000 n 
-0000092515 00000 n 
-0000092663 00000 n 
-0000093387 00000 n 
-0000093563 00000 n 
-0000093740 00000 n 
-0000093916 00000 n 
-0000094093 00000 n 
-0000094269 00000 n 
-0000094446 00000 n 
-0000094646 00000 n 
-0000099598 00000 n 
-0000099774 00000 n 
-0000099951 00000 n 
-0000100126 00000 n 
-0000100302 00000 n 
-0000100479 00000 n 
-0000100657 00000 n 
-0000100833 00000 n 
-0000101009 00000 n 
-0000101223 00000 n 
-0000106509 00000 n 
-0000106685 00000 n 
-0000106862 00000 n 
-0000107038 00000 n 
-0000107215 00000 n 
-0000107392 00000 n 
-0000107570 00000 n 
-0000107743 00000 n 
-0000107950 00000 n 
-0000113023 00000 n 
-0000113199 00000 n 
-0000113375 00000 n 
-0000113552 00000 n 
-0000113728 00000 n 
-0000113905 00000 n 
-0000114081 00000 n 
-0000114258 00000 n 
-0000114465 00000 n 
-0000119996 00000 n 
-0000120172 00000 n 
-0000120349 00000 n 
-0000120525 00000 n 
-0000120702 00000 n 
-0000120878 00000 n 
-0000121055 00000 n 
-0000121232 00000 n 
-0000121410 00000 n 
-0000121626 00000 n 
-0000126749 00000 n 
-0000126926 00000 n 
-0000127104 00000 n 
-0000127281 00000 n 
-0000127459 00000 n 
-0000127636 00000 n 
-0000127814 00000 n 
-0000128022 00000 n 
-0000133317 00000 n 
-0000133494 00000 n 
-0000133672 00000 n 
-0000133849 00000 n 
-0000134027 00000 n 
-0000134204 00000 n 
-0000134382 00000 n 
-0000134559 00000 n 
-0000134737 00000 n 
-0000134961 00000 n 
-0000140301 00000 n 
-0000140478 00000 n 
-0000140656 00000 n 
-0000140833 00000 n 
-0000141011 00000 n 
-0000141188 00000 n 
-0000141366 00000 n 
-0000141574 00000 n 
-0000146928 00000 n 
-0000147105 00000 n 
-0000147283 00000 n 
-0000147460 00000 n 
-0000147638 00000 n 
-0000147815 00000 n 
-0000147993 00000 n 
-0000148170 00000 n 
-0000148348 00000 n 
-0000148572 00000 n 
-0000153941 00000 n 
-0000154118 00000 n 
-0000154296 00000 n 
-0000154473 00000 n 
-0000154651 00000 n 
-0000154828 00000 n 
-0000155006 00000 n 
-0000155182 00000 n 
-0000155358 00000 n 
-0000155582 00000 n 
-0000160699 00000 n 
-0000160876 00000 n 
-0000161054 00000 n 
-0000161231 00000 n 
-0000161409 00000 n 
-0000161586 00000 n 
-0000161764 00000 n 
-0000161972 00000 n 
-0000167093 00000 n 
-0000167269 00000 n 
-0000167446 00000 n 
-0000167623 00000 n 
-0000167801 00000 n 
-0000167977 00000 n 
-0000168154 00000 n 
-0000168331 00000 n 
-0000168509 00000 n 
-0000168733 00000 n 
-0000173978 00000 n 
-0000174156 00000 n 
-0000174335 00000 n 
-0000174513 00000 n 
-0000174692 00000 n 
-0000174870 00000 n 
-0000175049 00000 n 
-0000175226 00000 n 
-0000175404 00000 n 
-0000175628 00000 n 
-0000180897 00000 n 
-0000181074 00000 n 
-0000181252 00000 n 
-0000181430 00000 n 
-0000181609 00000 n 
-0000181786 00000 n 
-0000181964 00000 n 
-0000182172 00000 n 
-0000187507 00000 n 
-0000187683 00000 n 
-0000187860 00000 n 
-0000188037 00000 n 
-0000188215 00000 n 
-0000188393 00000 n 
-0000188572 00000 n 
-0000188749 00000 n 
-0000188927 00000 n 
-0000189151 00000 n 
-0000194254 00000 n 
-0000194431 00000 n 
-0000194609 00000 n 
-0000194786 00000 n 
-0000194964 00000 n 
-0000195141 00000 n 
-0000195319 00000 n 
-0000195496 00000 n 
-0000195674 00000 n 
-0000195898 00000 n 
-0000201165 00000 n 
-0000201342 00000 n 
-0000201520 00000 n 
-0000201697 00000 n 
-0000201875 00000 n 
-0000202052 00000 n 
-0000202230 00000 n 
-0000202405 00000 n 
-0000202581 00000 n 
-0000202805 00000 n 
-0000207990 00000 n 
-0000208167 00000 n 
-0000208345 00000 n 
-0000208523 00000 n 
-0000208702 00000 n 
-0000208880 00000 n 
-0000209059 00000 n 
-0000209267 00000 n 
-0000214094 00000 n 
-0000214271 00000 n 
-0000214449 00000 n 
-0000214627 00000 n 
-0000214806 00000 n 
-0000214983 00000 n 
-0000215161 00000 n 
-0000215339 00000 n 
-0000215518 00000 n 
-0000215742 00000 n 
-0000220943 00000 n 
-0000221119 00000 n 
-0000221296 00000 n 
-0000221473 00000 n 
-0000221651 00000 n 
-0000221828 00000 n 
-0000222006 00000 n 
-0000222182 00000 n 
-0000222358 00000 n 
-0000222582 00000 n 
-0000227873 00000 n 
-0000228050 00000 n 
-0000228228 00000 n 
-0000228405 00000 n 
-0000228583 00000 n 
-0000228760 00000 n 
-0000228938 00000 n 
-0000229146 00000 n 
-0000234675 00000 n 
-0000234853 00000 n 
-0000235032 00000 n 
-0000235209 00000 n 
-0000235387 00000 n 
-0000235564 00000 n 
-0000235742 00000 n 
-0000235917 00000 n 
-0000236133 00000 n 
-0000241610 00000 n 
-0000241788 00000 n 
-0000241964 00000 n 
-0000242141 00000 n 
-0000242318 00000 n 
-0000242496 00000 n 
-0000242673 00000 n 
-0000242851 00000 n 
-0000243067 00000 n 
-0000248703 00000 n 
-0000248881 00000 n 
-0000249060 00000 n 
-0000249237 00000 n 
-0000249415 00000 n 
-0000249593 00000 n 
-0000249772 00000 n 
-0000249947 00000 n 
-0000250163 00000 n 
-0000255556 00000 n 
-0000255734 00000 n 
-0000255911 00000 n 
-0000256089 00000 n 
-0000256265 00000 n 
-0000256442 00000 n 
-0000256618 00000 n 
-0000256795 00000 n 
-0000257011 00000 n 
-0000262665 00000 n 
-0000262842 00000 n 
-0000263020 00000 n 
-0000263197 00000 n 
-0000263375 00000 n 
-0000263552 00000 n 
-0000263730 00000 n 
-0000263907 00000 n 
-0000264085 00000 n 
-0000264309 00000 n 
-0000269667 00000 n 
-0000269844 00000 n 
-0000270022 00000 n 
-0000270199 00000 n 
-0000270377 00000 n 
-0000270554 00000 n 
-0000270732 00000 n 
-0000270940 00000 n 
-0000276378 00000 n 
-0000276555 00000 n 
-0000276733 00000 n 
-0000276910 00000 n 
-0000277088 00000 n 
-0000277265 00000 n 
-0000277443 00000 n 
-0000277621 00000 n 
-0000277800 00000 n 
-0000278024 00000 n 
-0000283302 00000 n 
-0000283479 00000 n 
-0000283657 00000 n 
-0000283834 00000 n 
-0000284012 00000 n 
-0000284188 00000 n 
-0000284365 00000 n 
-0000284539 00000 n 
-0000284714 00000 n 
-0000284938 00000 n 
-0000290278 00000 n 
-0000290455 00000 n 
-0000290633 00000 n 
-0000290809 00000 n 
-0000290986 00000 n 
-0000291162 00000 n 
-0000291339 00000 n 
-0000291547 00000 n 
-0000296574 00000 n 
-0000296751 00000 n 
-0000296929 00000 n 
-0000297106 00000 n 
-0000297284 00000 n 
-0000297461 00000 n 
-0000297639 00000 n 
-0000297815 00000 n 
-0000297991 00000 n 
-0000298215 00000 n 
-0000303294 00000 n 
-0000303471 00000 n 
-0000303649 00000 n 
-0000303826 00000 n 
-0000304004 00000 n 
-0000304180 00000 n 
-0000304357 00000 n 
-0000304532 00000 n 
-0000304748 00000 n 
-0000309984 00000 n 
-0000310162 00000 n 
-0000310339 00000 n 
-0000310517 00000 n 
-0000310694 00000 n 
-0000310872 00000 n 
-0000311050 00000 n 
-0000311229 00000 n 
-0000311445 00000 n 
-0000316638 00000 n 
-0000316815 00000 n 
-0000316993 00000 n 
-0000317170 00000 n 
-0000317348 00000 n 
-0000317525 00000 n 
-0000317703 00000 n 
-0000317880 00000 n 
-0000318058 00000 n 
-0000318282 00000 n 
-0000323412 00000 n 
-0000323588 00000 n 
-0000323765 00000 n 
-0000323942 00000 n 
-0000324120 00000 n 
-0000324298 00000 n 
-0000324477 00000 n 
-0000324685 00000 n 
-0000329812 00000 n 
-0000329989 00000 n 
-0000330167 00000 n 
-0000330345 00000 n 
-0000330524 00000 n 
-0000330701 00000 n 
-0000330879 00000 n 
-0000331056 00000 n 
-0000331234 00000 n 
-0000331458 00000 n 
-0000336749 00000 n 
-0000336926 00000 n 
-0000337104 00000 n 
-0000337282 00000 n 
-0000337461 00000 n 
-0000337639 00000 n 
-0000337818 00000 n 
-0000337994 00000 n 
-0000338171 00000 n 
-0000338395 00000 n 
-0000343755 00000 n 
-0000343932 00000 n 
-0000344110 00000 n 
-0000344287 00000 n 
-0000344465 00000 n 
-0000344642 00000 n 
-0000344820 00000 n 
-0000344996 00000 n 
-0000345173 00000 n 
-0000345397 00000 n 
-0000350560 00000 n 
-0000350737 00000 n 
-0000350915 00000 n 
-0000351093 00000 n 
-0000351272 00000 n 
-0000351449 00000 n 
-0000351627 00000 n 
-0000351803 00000 n 
-0000351980 00000 n 
-0000352204 00000 n 
-0000357162 00000 n 
-0000357339 00000 n 
-0000357517 00000 n 
-0000357694 00000 n 
-0000357872 00000 n 
-0000358049 00000 n 
-0000358227 00000 n 
-0000358435 00000 n 
-0000363331 00000 n 
-0000363508 00000 n 
-0000363686 00000 n 
-0000363864 00000 n 
-0000364043 00000 n 
-0000364220 00000 n 
-0000364398 00000 n 
-0000364575 00000 n 
-0000364753 00000 n 
-0000364977 00000 n 
-0000370076 00000 n 
-0000370253 00000 n 
-0000370431 00000 n 
-0000370608 00000 n 
-0000370786 00000 n 
-0000370963 00000 n 
-0000371141 00000 n 
-0000371319 00000 n 
-0000371498 00000 n 
-0000371722 00000 n 
-0000376987 00000 n 
-0000377164 00000 n 
-0000377342 00000 n 
-0000377520 00000 n 
-0000377699 00000 n 
-0000377877 00000 n 
-0000378056 00000 n 
-0000378264 00000 n 
-0000383236 00000 n 
-0000383412 00000 n 
-0000383589 00000 n 
-0000383766 00000 n 
-0000383944 00000 n 
-0000384121 00000 n 
-0000384299 00000 n 
-0000384476 00000 n 
-0000384654 00000 n 
-0000384878 00000 n 
-0000389905 00000 n 
-0000390081 00000 n 
-0000390258 00000 n 
-0000390435 00000 n 
-0000390613 00000 n 
-0000390790 00000 n 
-0000390968 00000 n 
-0000391145 00000 n 
-0000391322 00000 n 
-0000391546 00000 n 
-0000396941 00000 n 
-0000397118 00000 n 
-0000397296 00000 n 
-0000397473 00000 n 
-0000397651 00000 n 
-0000397828 00000 n 
-0000398006 00000 n 
-0000398181 00000 n 
-0000398397 00000 n 
-0000403546 00000 n 
-0000403724 00000 n 
-0000403901 00000 n 
-0000404079 00000 n 
-0000404256 00000 n 
-0000404434 00000 n 
-0000404611 00000 n 
-0000404789 00000 n 
-0000405005 00000 n 
-0000410391 00000 n 
-0000410568 00000 n 
-0000410746 00000 n 
-0000410923 00000 n 
-0000411101 00000 n 
-0000411278 00000 n 
-0000411456 00000 n 
-0000411633 00000 n 
-0000411811 00000 n 
-0000412035 00000 n 
-0000417578 00000 n 
-0000417755 00000 n 
-0000417933 00000 n 
-0000418110 00000 n 
-0000418288 00000 n 
-0000418464 00000 n 
-0000418641 00000 n 
-0000418849 00000 n 
-0000423944 00000 n 
-0000424120 00000 n 
-0000424297 00000 n 
-0000424474 00000 n 
-0000424652 00000 n 
-0000424828 00000 n 
-0000425005 00000 n 
-0000425183 00000 n 
-0000425362 00000 n 
-0000425586 00000 n 
-0000430782 00000 n 
-0000430960 00000 n 
-0000431139 00000 n 
-0000431316 00000 n 
-0000431494 00000 n 
-0000431672 00000 n 
-0000431851 00000 n 
-0000432029 00000 n 
-0000432208 00000 n 
-0000432432 00000 n 
-0000437602 00000 n 
-0000437780 00000 n 
-0000437959 00000 n 
-0000438136 00000 n 
-0000438314 00000 n 
-0000438492 00000 n 
-0000438671 00000 n 
-0000438848 00000 n 
-0000439025 00000 n 
-0000439249 00000 n 
-0000444531 00000 n 
-0000444709 00000 n 
-0000444888 00000 n 
-0000445065 00000 n 
-0000445243 00000 n 
-0000445421 00000 n 
-0000445600 00000 n 
-0000445808 00000 n 
-0000450891 00000 n 
-0000451068 00000 n 
-0000451246 00000 n 
-0000451423 00000 n 
-0000451601 00000 n 
-0000451777 00000 n 
-0000451954 00000 n 
-0000452131 00000 n 
-0000452309 00000 n 
-0000452533 00000 n 
-0000457699 00000 n 
-0000457876 00000 n 
-0000458054 00000 n 
-0000458231 00000 n 
-0000458409 00000 n 
-0000458585 00000 n 
-0000458762 00000 n 
-0000458936 00000 n 
-0000459111 00000 n 
-0000459335 00000 n 
-0000464319 00000 n 
-0000464496 00000 n 
-0000464674 00000 n 
-0000464852 00000 n 
-0000465031 00000 n 
-0000465209 00000 n 
-0000465388 00000 n 
-0000465596 00000 n 
-0000470639 00000 n 
-0000470815 00000 n 
-0000470992 00000 n 
-0000471170 00000 n 
-0000471349 00000 n 
-0000471527 00000 n 
-0000471706 00000 n 
-0000471884 00000 n 
-0000472063 00000 n 
-0000472287 00000 n 
-0000477275 00000 n 
-0000477453 00000 n 
-0000477632 00000 n 
-0000477809 00000 n 
-0000477987 00000 n 
-0000478164 00000 n 
-0000478342 00000 n 
-0000478520 00000 n 
-0000478699 00000 n 
-0000478923 00000 n 
-0000483956 00000 n 
-0000484133 00000 n 
-0000484311 00000 n 
-0000484487 00000 n 
+0000006169 00000 n 
+0000006317 00000 n 
+0000012008 00000 n 
+0000012156 00000 n 
+0000015970 00000 n 
+0000016118 00000 n 
+0000016777 00000 n 
+0000016925 00000 n 
+0000020758 00000 n 
+0000020906 00000 n 
+0000026347 00000 n 
+0000026495 00000 n 
+0000030668 00000 n 
+0000030816 00000 n 
+0000031475 00000 n 
+0000031623 00000 n 
+0000035494 00000 n 
+0000035642 00000 n 
+0000041143 00000 n 
+0000041291 00000 n 
+0000046256 00000 n 
+0000046404 00000 n 
+0000047128 00000 n 
+0000047276 00000 n 
+0000051317 00000 n 
+0000051465 00000 n 
+0000056932 00000 n 
+0000057080 00000 n 
+0000061320 00000 n 
+0000061468 00000 n 
+0000062128 00000 n 
+0000062276 00000 n 
+0000066150 00000 n 
+0000066298 00000 n 
+0000071836 00000 n 
+0000071984 00000 n 
+0000076469 00000 n 
+0000076617 00000 n 
+0000077277 00000 n 
+0000077425 00000 n 
+0000081522 00000 n 
+0000081670 00000 n 
+0000087162 00000 n 
+0000087310 00000 n 
+0000091627 00000 n 
+0000091775 00000 n 
+0000092435 00000 n 
+0000092611 00000 n 
+0000092788 00000 n 
+0000092964 00000 n 
+0000093141 00000 n 
+0000093317 00000 n 
+0000093494 00000 n 
+0000093694 00000 n 
+0000098646 00000 n 
+0000098822 00000 n 
+0000098999 00000 n 
+0000099174 00000 n 
+0000099350 00000 n 
+0000099527 00000 n 
+0000099705 00000 n 
+0000099881 00000 n 
+0000100057 00000 n 
+0000100271 00000 n 
+0000105557 00000 n 
+0000105733 00000 n 
+0000105910 00000 n 
+0000106086 00000 n 
+0000106263 00000 n 
+0000106440 00000 n 
+0000106618 00000 n 
+0000106791 00000 n 
+0000106998 00000 n 
+0000112071 00000 n 
+0000112247 00000 n 
+0000112423 00000 n 
+0000112600 00000 n 
+0000112776 00000 n 
+0000112953 00000 n 
+0000113129 00000 n 
+0000113306 00000 n 
+0000113513 00000 n 
+0000119044 00000 n 
+0000119220 00000 n 
+0000119397 00000 n 
+0000119573 00000 n 
+0000119750 00000 n 
+0000119926 00000 n 
+0000120103 00000 n 
+0000120280 00000 n 
+0000120458 00000 n 
+0000120674 00000 n 
+0000125797 00000 n 
+0000125974 00000 n 
+0000126152 00000 n 
+0000126329 00000 n 
+0000126507 00000 n 
+0000126684 00000 n 
+0000126862 00000 n 
+0000127070 00000 n 
+0000132365 00000 n 
+0000132542 00000 n 
+0000132720 00000 n 
+0000132897 00000 n 
+0000133075 00000 n 
+0000133252 00000 n 
+0000133430 00000 n 
+0000133607 00000 n 
+0000133785 00000 n 
+0000134009 00000 n 
+0000139349 00000 n 
+0000139526 00000 n 
+0000139704 00000 n 
+0000139881 00000 n 
+0000140059 00000 n 
+0000140236 00000 n 
+0000140414 00000 n 
+0000140622 00000 n 
+0000145976 00000 n 
+0000146153 00000 n 
+0000146331 00000 n 
+0000146508 00000 n 
+0000146686 00000 n 
+0000146863 00000 n 
+0000147041 00000 n 
+0000147218 00000 n 
+0000147396 00000 n 
+0000147620 00000 n 
+0000152989 00000 n 
+0000153166 00000 n 
+0000153344 00000 n 
+0000153521 00000 n 
+0000153699 00000 n 
+0000153876 00000 n 
+0000154054 00000 n 
+0000154230 00000 n 
+0000154406 00000 n 
+0000154630 00000 n 
+0000159747 00000 n 
+0000159924 00000 n 
+0000160102 00000 n 
+0000160279 00000 n 
+0000160457 00000 n 
+0000160634 00000 n 
+0000160812 00000 n 
+0000161020 00000 n 
+0000166141 00000 n 
+0000166317 00000 n 
+0000166494 00000 n 
+0000166671 00000 n 
+0000166849 00000 n 
+0000167025 00000 n 
+0000167202 00000 n 
+0000167379 00000 n 
+0000167557 00000 n 
+0000167781 00000 n 
+0000173026 00000 n 
+0000173204 00000 n 
+0000173383 00000 n 
+0000173561 00000 n 
+0000173740 00000 n 
+0000173918 00000 n 
+0000174097 00000 n 
+0000174274 00000 n 
+0000174452 00000 n 
+0000174676 00000 n 
+0000179945 00000 n 
+0000180122 00000 n 
+0000180300 00000 n 
+0000180478 00000 n 
+0000180657 00000 n 
+0000180834 00000 n 
+0000181012 00000 n 
+0000181220 00000 n 
+0000186555 00000 n 
+0000186731 00000 n 
+0000186908 00000 n 
+0000187085 00000 n 
+0000187263 00000 n 
+0000187441 00000 n 
+0000187620 00000 n 
+0000187797 00000 n 
+0000187975 00000 n 
+0000188199 00000 n 
+0000193302 00000 n 
+0000193479 00000 n 
+0000193657 00000 n 
+0000193834 00000 n 
+0000194012 00000 n 
+0000194189 00000 n 
+0000194367 00000 n 
+0000194544 00000 n 
+0000194722 00000 n 
+0000194946 00000 n 
+0000200213 00000 n 
+0000200390 00000 n 
+0000200568 00000 n 
+0000200745 00000 n 
+0000200923 00000 n 
+0000201100 00000 n 
+0000201278 00000 n 
+0000201453 00000 n 
+0000201629 00000 n 
+0000201853 00000 n 
+0000207038 00000 n 
+0000207215 00000 n 
+0000207393 00000 n 
+0000207571 00000 n 
+0000207750 00000 n 
+0000207928 00000 n 
+0000208107 00000 n 
+0000208315 00000 n 
+0000213142 00000 n 
+0000213319 00000 n 
+0000213497 00000 n 
+0000213675 00000 n 
+0000213854 00000 n 
+0000214031 00000 n 
+0000214209 00000 n 
+0000214387 00000 n 
+0000214566 00000 n 
+0000214790 00000 n 
+0000219991 00000 n 
+0000220167 00000 n 
+0000220344 00000 n 
+0000220521 00000 n 
+0000220699 00000 n 
+0000220876 00000 n 
+0000221054 00000 n 
+0000221230 00000 n 
+0000221406 00000 n 
+0000221630 00000 n 
+0000226921 00000 n 
+0000227098 00000 n 
+0000227276 00000 n 
+0000227453 00000 n 
+0000227631 00000 n 
+0000227808 00000 n 
+0000227986 00000 n 
+0000228194 00000 n 
+0000233723 00000 n 
+0000233901 00000 n 
+0000234080 00000 n 
+0000234257 00000 n 
+0000234435 00000 n 
+0000234612 00000 n 
+0000234790 00000 n 
+0000234965 00000 n 
+0000235181 00000 n 
+0000240658 00000 n 
+0000240836 00000 n 
+0000241012 00000 n 
+0000241189 00000 n 
+0000241366 00000 n 
+0000241544 00000 n 
+0000241721 00000 n 
+0000241899 00000 n 
+0000242115 00000 n 
+0000247751 00000 n 
+0000247929 00000 n 
+0000248108 00000 n 
+0000248285 00000 n 
+0000248463 00000 n 
+0000248641 00000 n 
+0000248820 00000 n 
+0000248995 00000 n 
+0000249211 00000 n 
+0000254604 00000 n 
+0000254782 00000 n 
+0000254959 00000 n 
+0000255137 00000 n 
+0000255313 00000 n 
+0000255490 00000 n 
+0000255666 00000 n 
+0000255843 00000 n 
+0000256059 00000 n 
+0000261713 00000 n 
+0000261890 00000 n 
+0000262068 00000 n 
+0000262245 00000 n 
+0000262423 00000 n 
+0000262600 00000 n 
+0000262778 00000 n 
+0000262955 00000 n 
+0000263133 00000 n 
+0000263357 00000 n 
+0000268715 00000 n 
+0000268892 00000 n 
+0000269070 00000 n 
+0000269247 00000 n 
+0000269425 00000 n 
+0000269602 00000 n 
+0000269780 00000 n 
+0000269988 00000 n 
+0000275426 00000 n 
+0000275603 00000 n 
+0000275781 00000 n 
+0000275958 00000 n 
+0000276136 00000 n 
+0000276313 00000 n 
+0000276491 00000 n 
+0000276669 00000 n 
+0000276848 00000 n 
+0000277072 00000 n 
+0000282350 00000 n 
+0000282527 00000 n 
+0000282705 00000 n 
+0000282882 00000 n 
+0000283060 00000 n 
+0000283236 00000 n 
+0000283413 00000 n 
+0000283587 00000 n 
+0000283762 00000 n 
+0000283986 00000 n 
+0000289326 00000 n 
+0000289503 00000 n 
+0000289681 00000 n 
+0000289857 00000 n 
+0000290034 00000 n 
+0000290210 00000 n 
+0000290387 00000 n 
+0000290595 00000 n 
+0000295622 00000 n 
+0000295799 00000 n 
+0000295977 00000 n 
+0000296154 00000 n 
+0000296332 00000 n 
+0000296509 00000 n 
+0000296687 00000 n 
+0000296863 00000 n 
+0000297039 00000 n 
+0000297263 00000 n 
+0000302342 00000 n 
+0000302519 00000 n 
+0000302697 00000 n 
+0000302874 00000 n 
+0000303052 00000 n 
+0000303228 00000 n 
+0000303405 00000 n 
+0000303580 00000 n 
+0000303796 00000 n 
+0000309032 00000 n 
+0000309210 00000 n 
+0000309387 00000 n 
+0000309565 00000 n 
+0000309742 00000 n 
+0000309920 00000 n 
+0000310098 00000 n 
+0000310277 00000 n 
+0000310493 00000 n 
+0000315686 00000 n 
+0000315863 00000 n 
+0000316041 00000 n 
+0000316218 00000 n 
+0000316396 00000 n 
+0000316573 00000 n 
+0000316751 00000 n 
+0000316928 00000 n 
+0000317106 00000 n 
+0000317330 00000 n 
+0000322460 00000 n 
+0000322636 00000 n 
+0000322813 00000 n 
+0000322990 00000 n 
+0000323168 00000 n 
+0000323346 00000 n 
+0000323525 00000 n 
+0000323733 00000 n 
+0000328860 00000 n 
+0000329037 00000 n 
+0000329215 00000 n 
+0000329393 00000 n 
+0000329572 00000 n 
+0000329749 00000 n 
+0000329927 00000 n 
+0000330104 00000 n 
+0000330282 00000 n 
+0000330506 00000 n 
+0000335797 00000 n 
+0000335974 00000 n 
+0000336152 00000 n 
+0000336330 00000 n 
+0000336509 00000 n 
+0000336687 00000 n 
+0000336866 00000 n 
+0000337042 00000 n 
+0000337219 00000 n 
+0000337443 00000 n 
+0000342803 00000 n 
+0000342980 00000 n 
+0000343158 00000 n 
+0000343335 00000 n 
+0000343513 00000 n 
+0000343690 00000 n 
+0000343868 00000 n 
+0000344044 00000 n 
+0000344221 00000 n 
+0000344445 00000 n 
+0000349608 00000 n 
+0000349785 00000 n 
+0000349963 00000 n 
+0000350141 00000 n 
+0000350320 00000 n 
+0000350497 00000 n 
+0000350675 00000 n 
+0000350851 00000 n 
+0000351028 00000 n 
+0000351252 00000 n 
+0000356210 00000 n 
+0000356387 00000 n 
+0000356565 00000 n 
+0000356742 00000 n 
+0000356920 00000 n 
+0000357097 00000 n 
+0000357275 00000 n 
+0000357483 00000 n 
+0000362379 00000 n 
+0000362556 00000 n 
+0000362734 00000 n 
+0000362912 00000 n 
+0000363091 00000 n 
+0000363268 00000 n 
+0000363446 00000 n 
+0000363623 00000 n 
+0000363801 00000 n 
+0000364025 00000 n 
+0000369124 00000 n 
+0000369301 00000 n 
+0000369479 00000 n 
+0000369656 00000 n 
+0000369834 00000 n 
+0000370011 00000 n 
+0000370189 00000 n 
+0000370367 00000 n 
+0000370546 00000 n 
+0000370770 00000 n 
+0000376035 00000 n 
+0000376212 00000 n 
+0000376390 00000 n 
+0000376568 00000 n 
+0000376747 00000 n 
+0000376925 00000 n 
+0000377104 00000 n 
+0000377312 00000 n 
+0000382284 00000 n 
+0000382460 00000 n 
+0000382637 00000 n 
+0000382814 00000 n 
+0000382992 00000 n 
+0000383169 00000 n 
+0000383347 00000 n 
+0000383524 00000 n 
+0000383702 00000 n 
+0000383926 00000 n 
+0000388953 00000 n 
+0000389129 00000 n 
+0000389306 00000 n 
+0000389483 00000 n 
+0000389661 00000 n 
+0000389838 00000 n 
+0000390016 00000 n 
+0000390193 00000 n 
+0000390370 00000 n 
+0000390594 00000 n 
+0000395989 00000 n 
+0000396166 00000 n 
+0000396344 00000 n 
+0000396521 00000 n 
+0000396699 00000 n 
+0000396876 00000 n 
+0000397054 00000 n 
+0000397229 00000 n 
+0000397445 00000 n 
+0000402594 00000 n 
+0000402772 00000 n 
+0000402949 00000 n 
+0000403127 00000 n 
+0000403304 00000 n 
+0000403482 00000 n 
+0000403659 00000 n 
+0000403837 00000 n 
+0000404053 00000 n 
+0000409439 00000 n 
+0000409616 00000 n 
+0000409794 00000 n 
+0000409971 00000 n 
+0000410149 00000 n 
+0000410326 00000 n 
+0000410504 00000 n 
+0000410681 00000 n 
+0000410859 00000 n 
+0000411083 00000 n 
+0000416626 00000 n 
+0000416803 00000 n 
+0000416981 00000 n 
+0000417158 00000 n 
+0000417336 00000 n 
+0000417512 00000 n 
+0000417689 00000 n 
+0000417897 00000 n 
+0000422992 00000 n 
+0000423168 00000 n 
+0000423345 00000 n 
+0000423522 00000 n 
+0000423700 00000 n 
+0000423876 00000 n 
+0000424053 00000 n 
+0000424231 00000 n 
+0000424410 00000 n 
+0000424634 00000 n 
+0000429830 00000 n 
+0000430008 00000 n 
+0000430187 00000 n 
+0000430364 00000 n 
+0000430542 00000 n 
+0000430720 00000 n 
+0000430899 00000 n 
+0000431077 00000 n 
+0000431256 00000 n 
+0000431480 00000 n 
+0000436650 00000 n 
+0000436828 00000 n 
+0000437007 00000 n 
+0000437184 00000 n 
+0000437362 00000 n 
+0000437540 00000 n 
+0000437719 00000 n 
+0000437896 00000 n 
+0000438073 00000 n 
+0000438297 00000 n 
+0000443579 00000 n 
+0000443757 00000 n 
+0000443936 00000 n 
+0000444113 00000 n 
+0000444291 00000 n 
+0000444469 00000 n 
+0000444648 00000 n 
+0000444856 00000 n 
+0000449939 00000 n 
+0000450116 00000 n 
+0000450294 00000 n 
+0000450471 00000 n 
+0000450649 00000 n 
+0000450825 00000 n 
+0000451002 00000 n 
+0000451179 00000 n 
+0000451357 00000 n 
+0000451581 00000 n 
+0000456747 00000 n 
+0000456924 00000 n 
+0000457102 00000 n 
+0000457279 00000 n 
+0000457457 00000 n 
+0000457633 00000 n 
+0000457810 00000 n 
+0000457984 00000 n 
+0000458159 00000 n 
+0000458383 00000 n 
+0000463367 00000 n 
+0000463544 00000 n 
+0000463722 00000 n 
+0000463900 00000 n 
+0000464079 00000 n 
+0000464257 00000 n 
+0000464436 00000 n 
+0000464644 00000 n 
+0000469687 00000 n 
+0000469863 00000 n 
+0000470040 00000 n 
+0000470218 00000 n 
+0000470397 00000 n 
+0000470575 00000 n 
+0000470754 00000 n 
+0000470932 00000 n 
+0000471111 00000 n 
+0000471335 00000 n 
+0000476323 00000 n 
+0000476501 00000 n 
+0000476680 00000 n 
+0000476857 00000 n 
+0000477035 00000 n 
+0000477212 00000 n 
+0000477390 00000 n 
+0000477568 00000 n 
+0000477747 00000 n 
+0000477971 00000 n 
+0000483004 00000 n 
+0000483181 00000 n 
+0000483359 00000 n 
+0000483535 00000 n 
 trailer
 << /Size 600 /Root 1 0 R >>
 startxref
-485682
+484730
 %%EOF

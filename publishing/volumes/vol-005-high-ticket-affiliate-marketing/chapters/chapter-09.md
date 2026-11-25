@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Everflow's trainers and RedTrack's Paulina converge on the same mechanism: store the click identifier and return it when the conversion happens. Daniel connects FirstPromoter commissions to subscription billing, demonstrating 20% monthly until cancellation. LeadByte reports buyer-accepted leads back with revenue, while Isaac's CRM playbook rejects disconnected numbers and duplicates before payouts. Donald connects Everflow, ClickFlare, Meta conversion signals, and advertising costs; Carlos shares Everflow's direct Facebook integration instead. The alternatives differ in setup burden, attribution method, and reporting scope. Pixel Setup GTM Expert demonstrates a Cloudflare purchase worth 1450 Taka, while AffiliateStrat emphasizes Everflow's training and granular reporting. The recurring operational checks are identifier round trips, exact macro formatting, event selection, and visible postback results.
+Everflow's trainers and RedTrack's Paulina converge on the same mechanism: store the click identifier and return it when the conversion happens. Daniel connects FirstPromoter commissions to subscription billing, demonstrating 20% monthly until cancellation. LeadByte reports buyer-accepted leads back with revenue, while Isaac's CRM playbook rejects disconnected numbers and duplicates before payouts. Donald connects Everflow, ClickFlare, Meta conversion signals, and advertising costs; Carlos shares Everflow's direct Facebook integration instead. The alternatives differ in setup burden, attribution method, and reporting scope. Pixel Setup GTM Expert demonstrates a Cloudflare purchase worth 1450 Taka, while AffiliateStrat emphasizes Everflow's training and granular reporting. The recurring operational checks are identifier round trips, exact macro formatting, event selection, and visible postback results. [Daniel | Tech & Data — SWQet1wMMyA @ 00:03:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Task Flow recurring commission | 20% monthly until customer cancels | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daniel \| Tech & Data ([SWQet1wMMyA @ 00:03:03]) |
-| Everflow-managed random tracking domain | $40 per domain per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Everflow - Partner Marketing Platform ([Ni95PXMEMzE @ 00:03:00]) |
-| CRM milestone payout example | $50 for the lead; $200 when the retainer is signed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Everflow - Partner Marketing Platform ([kLc_7B0eexA @ 00:02:24]) |
-| Cloudflare dashboard purchase demonstration | One total sale worth 1450 Taka | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pixel Setup GTM Expert ([HBs0vkiWarc @ 00:06:11]) |
+| Task Flow recurring commission | 20% monthly until customer cancels | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daniel \| [Tech & Data — SWQet1wMMyA @ 00:03:03] |
+| Everflow-managed random tracking domain | $40 per domain per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Everflow - Partner Marketing Platform — Ni95PXMEMzE @ 00:03:00] |
+| CRM milestone payout example | $50 for the lead; $200 when the retainer is signed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Everflow - Partner Marketing Platform — kLc_7B0eexA @ 00:02:24] |
+| Cloudflare dashboard purchase demonstration | One total sale worth 1450 Taka | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pixel Setup GTM Expert — HBs0vkiWarc @ 00:06:11] |
 
 ## The Practitioner Consensus
 

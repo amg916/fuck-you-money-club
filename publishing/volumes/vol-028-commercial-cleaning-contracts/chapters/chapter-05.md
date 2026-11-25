@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Every operator here prices commercial cleaning from labor hours, not square footage. The method is consistent: walk the building, then convert footage and fixture counts into hours using production rates of 2,500 to 4,000 square feet an hour and about 3 minutes per fixture. Load the wage with a 25% payroll burden or itemized liabilities, and add supplies, equipment, and overhead. Then divide by one minus the target margin and multiply by 4.33 weeks. Worked bids run from a 2,400 square foot office at $325 a month to a 30,000 square foot building at $5,165. The disagreements are over margin and minimums. Commercial Cleaning CEO scales margin from 45% down to 35% as weekly hours rise, and Clean Proposals demands at least 30%. Solo Business Systems marks up 25% on cost, and Channel Zero Marketing sets a $65 floor on small visits regardless of what the hourly math says.
+Every operator here prices commercial cleaning from labor hours, not square footage. The method is consistent: walk the building, then convert footage and fixture counts into hours using production rates of 2,500 to 4,000 square feet an hour and about 3 minutes per fixture. Load the wage with a 25% payroll burden or itemized liabilities, and add supplies, equipment, and overhead. Then divide by one minus the target margin and multiply by 4.33 weeks. Worked bids run from a 2,400 square foot office at $325 a month to a 30,000 square foot building at $5,165. The disagreements are over margin and minimums. Commercial Cleaning CEO scales margin from 45% down to 35% as weekly hours rise, and Clean Proposals demands at least 30%. Solo Business Systems marks up 25% on cost, and Channel Zero Marketing sets a $65 floor on small visits regardless of what the hourly math says. [Solo Business Systems — hf0U17FyA58 @ 00:07:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| True Hourly Cost of a $15 Cleaner | $17.71 per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Cleaning CEO ([IMbK5m7qbY0 @ 00:04:42]) |
-| Margin Collapse From One Extra Worker Hour | 25% falls to about 13.4% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bid & Profit Lab ([T-l3Df3Iino @ 00:04:10]) |
-| Annual Revenue Lost Using 4 Weeks Instead of 4.33 | About $516 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Channel Zero Marketing ([Ey7iPjW1uZQ @ 00:13:44]) |
-| 10,000 Sq Ft Five-Night Office Bid | $2,650 cost / 0.75 = about $3,530, rounded to roughly $3,600 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Janitorial Empire ([PmZvMyhPjCM @ 00:03:49]) |
+| True Hourly Cost of a $15 Cleaner | $17.71 per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Cleaning CEO — IMbK5m7qbY0 @ 00:04:42] |
+| Margin Collapse From One Extra Worker Hour | 25% falls to about 13.4% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bid & Profit Lab — T-l3Df3Iino @ 00:04:10] |
+| Annual Revenue Lost Using 4 Weeks Instead of 4.33 | About $516 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Channel Zero Marketing — Ey7iPjW1uZQ @ 00:13:44] |
+| 10,000 Sq Ft Five-Night Office Bid | $2,650 cost / 0.75 = about $3,530, rounded to roughly $3,600 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Janitorial Empire — PmZvMyhPjCM @ 00:03:49] |
 
 ## The Practitioner Consensus
 

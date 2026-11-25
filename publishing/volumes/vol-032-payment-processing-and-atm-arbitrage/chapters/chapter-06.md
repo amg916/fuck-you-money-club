@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across six channels agree that residual income is a markup business. Joe Wagner's tire-shop math turns a 3% charge over 2% interchange into a $10 margin split with the ISO, multiplied across every transaction in the book. James Shepard benchmarks an industry-average 50% split, about $30 monthly residual per account and $275 average upfront. Residual Builders models $300 to $400 per client and a 50-client target for $10,000 monthly. Ryan Anthony pegs accounts at $100 to $500. The sharpest consensus is contractual: Wagner lost a book after 3.5 years over one clause, so vesting, production minimums and termination language outrank split size. Electronic Money Company refuses leases and six-month rate hikes to protect retention, while Rich Norton's Payrock team stacks $250 to $500 upfront bonuses plus $150 lease payouts.
+Practitioners across six channels agree that residual income is a markup business. Joe Wagner's tire-shop math turns a 3% charge over 2% interchange into a $10 margin split with the ISO, multiplied across every transaction in the book. James Shepard benchmarks an industry-average 50% split, about $30 monthly residual per account and $275 average upfront. Residual Builders models $300 to $400 per client and a 50-client target for $10,000 monthly. Ryan Anthony pegs accounts at $100 to $500. The sharpest consensus is contractual: Wagner lost a book after 3.5 years over one clause, so vesting, production minimums and termination language outrank split size. Electronic Money Company refuses leases and six-month rate hikes to protect retention, while Rich Norton's Payrock team stacks $250 to $500 upfront bonuses plus $150 lease payouts. [CCSalesPro — bAuRUu51g3c @ 00:04:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Industry Average Residual Split | About 50% (25% treated as a conservative sub-agent split) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([ruAqtp4NcPA @ 00:03:50]) |
-| Average Monthly Residual Per Account | About $30 per account per month, roughly two months behind the sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([VNId5AUIElE @ 00:05:54]) |
-| Merchants Needed for $10K Monthly Residual | 50 merchants (35 at $400 each plus a 15-client safety buffer) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Residual Builders ([4z4EyZ1Rkbk @ 00:05:05]) |
-| Book Lost to One Agreement Clause | Entire residual book gone after 3.5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Wagner \| Merchant Services & Passive Income ([Em1hM53SuTA @ 00:04:20]) |
+| Industry Average Residual Split | About 50% (25% treated as a conservative sub-agent split) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — ruAqtp4NcPA @ 00:03:50] |
+| Average Monthly Residual Per Account | About $30 per account per month, roughly two months behind the sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — VNId5AUIElE @ 00:05:54] |
+| Merchants Needed for $10K Monthly Residual | 50 merchants (35 at $400 each plus a 15-client safety buffer) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Residual Builders — 4z4EyZ1Rkbk @ 00:05:05] |
+| Book Lost to One Agreement Clause | Entire residual book gone after 3.5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Wagner \| [Merchant Services & Passive Income — Em1hM53SuTA @ 00:04:20] |
 
 ## Section 1: The Practitioner Consensus
 

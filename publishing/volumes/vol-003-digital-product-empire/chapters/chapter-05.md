@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners agree on the central trade: standard Stripe buys control, while a merchant of record takes over tax work for a higher fee. HelperMan values the administrative relief after using both Lemon Squeezy and Paddle; SoloBuild compares their 5% plus 50-cent base pricing with Stripe's layered charges. OCH Platform demonstrates separate Stripe Tax activation, and Stephen S. demonstrates Managed Payments checkout setup with a tax-classification requirement. The disagreements concern coverage, total fees, product fit, and migration timing. TechWealth Hub champions selective Managed Payments, while Captain Vova identifies coverage limits in the version they discuss. Folioquest, heyymilian, and Gaurav Tiwari report Lemon Squeezy's March 31, 2027 shutdown; Gaurav prioritizes license keys, eligibility, and replacement links over promotional pricing.
+The practitioners agree on the central trade: standard Stripe buys control, while a merchant of record takes over tax work for a higher fee. HelperMan values the administrative relief after using both Lemon Squeezy and Paddle; SoloBuild compares their 5% plus 50-cent base pricing with Stripe's layered charges. OCH Platform demonstrates separate Stripe Tax activation, and Stephen S. demonstrates Managed Payments checkout setup with a tax-classification requirement. The disagreements concern coverage, total fees, product fit, and migration timing. TechWealth Hub champions selective Managed Payments, while Captain Vova identifies coverage limits in the version they discuss. Folioquest, heyymilian, and Gaurav Tiwari report Lemon Squeezy's March 31, 2027 shutdown; Gaurav prioritizes license keys, eligibility, and replacement links over promotional pricing. [heyymilian — 0R3CB1EcgKA @ 00:02:37]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Paddle pay-as-you-go base fee | 5% plus $0.50 per checkout transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SoloBuild ([i05UCC3UvNY @ 00:05:19]) |
-| Managed Payments domestic-card estimate | 6.4% plus $0.30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | heyymilian ([0R3CB1EcgKA @ 00:05:11]) |
-| Paddle payout minimum | $100 minimum; monthly payout sent by the fifteenth | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SoloBuild ([i05UCC3UvNY @ 00:05:36]) |
-| Reported Lemon Squeezy processing cutoff | March 31, 2027, including subscription renewals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | heyymilian ([0R3CB1EcgKA @ 00:00:00]) |
+| Paddle pay-as-you-go base fee | 5% plus $0.50 per checkout transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SoloBuild — i05UCC3UvNY @ 00:05:19] |
+| Managed Payments domestic-card estimate | 6.4% plus $0.30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [heyymilian — 0R3CB1EcgKA @ 00:05:11] |
+| Paddle payout minimum | $100 minimum; monthly payout sent by the fifteenth | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SoloBuild — i05UCC3UvNY @ 00:05:36] |
+| Reported Lemon Squeezy processing cutoff | March 31, 2027, including subscription renewals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [heyymilian — 0R3CB1EcgKA @ 00:00:00] |
 
 ## The Practitioner Consensus
 

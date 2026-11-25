@@ -63,7 +63,8 @@
           "detection_metric": "Days of confirmed paid occupancy remaining versus unavoidable rent commitments",
           "fallback": "Obtain written extensions when available, activate landlord-approved alternative occupancy and use reserves or negotiated termination rights without violating tenant protections"
         }
-      ]
+      ],
+      "practitioner_reference": "[Jesse Vasquez — 70ZSuGbTIJo @ 00:04:54]"
     },
     {
       "id": "public_adjuster_appraisal_clause_storm_arbitrage",
@@ -94,7 +95,8 @@
           "detection_metric": "License exceptions and appraisal requests rejected for coverage disputes",
           "fallback": "Pause solicitation and refer coverage disputes to qualified counsel while licensed adjusters handle supported valuations"
         }
-      ]
+      ],
+      "practitioner_reference": "[The CoLiving Insider — RyLyOzBiWEs @ 00:02:42]"
     },
     {
       "id": "municipal_code_violation_trigger_arbitrage",
@@ -124,7 +126,8 @@
           "detection_metric": "Portal HTTP 403/429 rate and zero municipal impersonation complaints",
           "fallback": "Use low-frequency scheduled API/bulk exports and clearly identify all outreach as private commercial contractor/remediation assistance"
         }
-      ]
+      ],
+      "practitioner_reference": "[Real Estate Pros Show — -OpbvAckfkQ @ 00:09:59]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -154,7 +157,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Midterm Rental Consulting — j86lznzD4FU @ 00:09:28]"
     },
     {
       "id": "google_maps_gbp_lead_gen_network",
@@ -184,7 +188,8 @@
           "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
-      ]
+      ],
+      "practitioner_reference": "[BNB Fastlane — SGmMixWY7CA @ 00:03:12]"
     },
     {
       "id": "rank_and_rent_pay_per_call_routing",
@@ -214,7 +219,8 @@
           "detection_metric": "Organic-vs-Maps call split and prepaid Stripe wallet balance per partner",
           "fallback": "Anchor traffic in organic city/calculator pages (immune to GBP suspension), co-verify Maps only with real partner physical addresses, and enforce prepaid auto-refill call wallets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Jesse Vasquez — 70ZSuGbTIJo @ 00:09:39]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -244,7 +250,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Aurelio Licata — Q3hSpjquUTE @ 00:06:28]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -275,7 +282,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Furnished Rental Strategist — iMXOGF4Engc @ 00:03:50]"
     },
     {
       "id": "ego_bait_directory_badge_arbitrage",
@@ -305,7 +313,8 @@
           "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
           "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rafael Loza — J8lQc66Jf6c @ 00:01:07]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -336,7 +345,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Jeremy Werden — kXJgiO6RYaU @ 00:07:22]"
     },
     {
       "id": "free_llc_fintech_bounty_stacking",
@@ -367,7 +377,8 @@
           "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
           "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
         }
-      ]
+      ],
+      "practitioner_reference": "[BNB Fastlane — SGmMixWY7CA @ 00:09:10]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -398,7 +409,8 @@
           "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
-      ]
+      ],
+      "practitioner_reference": "[BNB Fastlane — SGmMixWY7CA @ 00:03:12]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -465,7 +477,7 @@
       "subtitle": "Listing on ALE Solutions, CRS, Sedgwick, and the Temporary Housing Directory; emailing and cold-calling relocation companies; the CRS–Airbnb partnership; and making your home the adjuster's first pick",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree that insurance relocation housing pays because displaced families are otherwise stuck in hotels: Jesse Vasquez replaced a roughly $15,000-a-month two-room Holiday Inn Express bill with an $8,100 house, and Jorge Garcia cites pre-approved budgets of $8,000 to $18,000 a month. The consensus property is a pet-friendly, designer-grade three-to-five-bedroom family home in a safe neighborhood, toured by the family before signing and backed by a company guarantor. Street mechanics run through ALE Solutions and THD database forms that often send no confirmation, weekly or biweekly specialist email blasts, BNI networking, and per-night anchor pricing that lets the agency name a number first. Disagreements are sharp: some speakers describe fat preapproved budgets and 4x rents, while others insist agencies negotiate down, ALE pots run out, and the work is not passive.",
+      "executive_summary": "Practitioners agree that insurance relocation housing pays because displaced families are otherwise stuck in hotels: Jesse Vasquez replaced a roughly $15,000-a-month two-room Holiday Inn Express bill with an $8,100 house, and Jorge Garcia cites pre-approved budgets of $8,000 to $18,000 a month. The consensus property is a pet-friendly, designer-grade three-to-five-bedroom family home in a safe neighborhood, toured by the family before signing and backed by a company guarantor. Street mechanics run through ALE Solutions and THD database forms that often send no confirmation, weekly or biweekly specialist email blasts, BNI networking, and per-night anchor pricing that lets the agency name a number first. Disagreements are sharp: some speakers describe fat preapproved budgets and 4x rents, while others insist agencies negotiate down, ALE pots run out, and the work is not passive. [Jorge Garcia | Roadmap Lodging — tVKu7I7bzh8 @ 00:02:51]",
       "key_metrics": [
         {
           "label": "House Quote vs Hotel Bill",
@@ -473,7 +485,7 @@
           "value": "$8,100/month quoted vs about $15,000/month in hotel rooms",
           "confidence": "attributed_practitioner_claim",
           "context": "Family of seven in two Holiday Inn Express rooms at over $500 a night; Jesse Vasquez quoted $8,100 and it was accepted without pushback.",
-          "source": "Jesse Vasquez ([Ncr7TdF1G34 @ 00:04:12])"
+          "source": "[Jesse Vasquez — Ncr7TdF1G34 @ 00:04:12]"
         },
         {
           "label": "Pre-Approved Monthly Housing Budgets",
@@ -481,7 +493,7 @@
           "value": "$8,000, $12,000, or up to $18,000 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Jorge Garcia lists pre-approved budgets as one of three pricing drivers alongside urgency and the equal-or-better replacement standard.",
-          "source": "Jorge Garcia | Roadmap Lodging ([PJdlrM6k8ks @ 00:03:33])"
+          "source": "Jorge Garcia | [Roadmap Lodging — PJdlrM6k8ks @ 00:03:33]"
         },
         {
           "label": "Arbitrage Cash Flow Per Property",
@@ -489,7 +501,7 @@
           "value": "About $3,000/month on $2,500 rent with $7,500 agency payment",
           "confidence": "attributed_practitioner_claim",
           "context": "All-in monthly cost about $3,300; startup of $20,000 minimum furnishing plus about $6,000 first/last/deposit, roughly $30,000 total.",
-          "source": "Jose Luiz Morales ([5tg19JIMU0o @ 00:31:24])"
+          "source": "[Jose Luiz Morales — 5tg19JIMU0o @ 00:31:24]"
         },
         {
           "label": "Insurance Guest Extension Rate",
@@ -497,7 +509,7 @@
           "value": "About 90% extend",
           "confidence": "attributed_practitioner_claim",
           "context": "Initial terms run three or six months, then convert to month-to-month.",
-          "source": "TurboTenant ([mVLtwRhKCcA @ 00:19:24])"
+          "source": "[TurboTenant — mVLtwRhKCcA @ 00:19:24]"
         }
       ],
       "sections": [
@@ -1118,7 +1130,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "28f85a81d3a87437"
+      "revision": "958d35c0c1c8dbff"
     },
     {
       "id": "Q2",
@@ -1132,7 +1144,7 @@
       "subtitle": "Hosts reporting 3–4x market rent, up-front claim checks, $100K from 15 insurance stays, hybrid STR/insurance strategies, partnering with other Furnished Finder hosts, disaster-relief housing, and where demand is heading beyond nurses and claims",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators running insurance housing agree the money sits in Coverage D, the loss-of-use budget insurers route through relocation firms such as ALE Solutions, CRS, Sedgwick and Alacrity. Ruben Kanya prices off 20-30% of dwelling value and reports Atlanta 4-bedrooms averaging $7,950 a month against $2,000-2,200 long-term. Anya Sher took a 3/2 from roughly $2,000 long-term to a $6,300 insurance contract. KP Akom booked 15 insurance families for more than $100K in one month. The street mechanics are consistent: list in agency databases, run a duplicate 30-day-minimum Airbnb with an open calendar, go pet friendly, and court relocation specialists. The split comes on premium and dependence. Jesse Vasquez targets 1.5-2x long-term rent. Aaron Spreadlin calls 2x unrealistic and refuses to build a strategy on claims or nurses.",
+      "executive_summary": "Operators running insurance housing agree the money sits in Coverage D, the loss-of-use budget insurers route through relocation firms such as ALE Solutions, CRS, Sedgwick and Alacrity. Ruben Kanya prices off 20-30% of dwelling value and reports Atlanta 4-bedrooms averaging $7,950 a month against $2,000-2,200 long-term. Anya Sher took a 3/2 from roughly $2,000 long-term to a $6,300 insurance contract. KP Akom booked 15 insurance families for more than $100K in one month. The street mechanics are consistent: list in agency databases, run a duplicate 30-day-minimum Airbnb with an open calendar, go pet friendly, and court relocation specialists. The split comes on premium and dependence. Jesse Vasquez targets 1.5-2x long-term rent. Aaron Spreadlin calls 2x unrealistic and refuses to build a strategy on claims or nurses. [Real Estate Pros Show — -OpbvAckfkQ @ 00:09:59]",
       "key_metrics": [
         {
           "label": "Atlanta 4BR Insurance MTR Monthly Revenue",
@@ -1140,7 +1152,7 @@
           "value": "$7,950/month average at 100% occupancy (about 4x LTR)",
           "confidence": "attributed_practitioner_claim",
           "context": "Ruben Kanya compared one Atlanta 4-bedroom across three models: LTR at $2,000-2,200, STR at $5K with a $7K peak, and MTR insurance averaging $7,950.",
-          "source": "Rich Somers ([g075AOuQIwk @ 00:29:21])"
+          "source": "[Rich Somers — g075AOuQIwk @ 00:29:21]"
         },
         {
           "label": "First Insurance Contract Rent vs LTR and STR",
@@ -1148,7 +1160,7 @@
           "value": "$6,300/month vs ~$2,000 LTR and ~$4,500 STR average",
           "confidence": "attributed_practitioner_claim",
           "context": "Anya Sher's 1,000 sq ft 3 bed/2 bath in Metro Atlanta, booked through temporary housing agency websites. A 3-month contract extended to 6 months.",
-          "source": "Real Estate Pros Show ([-OpbvAckfkQ @ 00:08:12])"
+          "source": "[Real Estate Pros Show — -OpbvAckfkQ @ 00:08:12]"
         },
         {
           "label": "Smyrna Coverage D Monthly Budget",
@@ -1156,7 +1168,7 @@
           "value": "$432K dwelling x 20% = $86,400; $7,200/month over 12 months or $14,400/month over 6",
           "confidence": "attributed_practitioner_claim",
           "context": "Ruben Kanya's worked example on a $480K Smyrna, GA purchase, with roughly 10% land value stripped out using a cost segregation study.",
-          "source": "Landlord Diaries - The Monthly Rentals Podcast ([vbHlGVZKjvg @ 00:45:27])"
+          "source": "[Landlord Diaries - The Monthly Rentals Podcast — vbHlGVZKjvg @ 00:45:27]"
         },
         {
           "label": "Monthly Insurance Placement Revenue",
@@ -1164,7 +1176,7 @@
           "value": "15 insurance families brought in more than $100K in one month",
           "confidence": "attributed_practitioner_claim",
           "context": "KP Akom's prior month, set against roughly $47K from 46 veterans on government contracts.",
-          "source": "Landlord Diaries - The Monthly Rentals Podcast ([-wmwnisQl4w @ 00:39:40])"
+          "source": "[Landlord Diaries - The Monthly Rentals Podcast — -wmwnisQl4w @ 00:39:40]"
         }
       ],
       "sections": [
@@ -1783,7 +1795,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "96672dc99b3ea55e"
+      "revision": "8b341f9fcb09ce9f"
     },
     {
       "id": "Q3",
@@ -1797,7 +1809,7 @@
       "subtitle": "Additional living expense and loss-of-use coverage, how adjusters handle ALE claims, public adjusters, policyholder tactics for maximizing benefits, and corporate and military relocation programs that place employees in temporary housing",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Payer-side practitioners agree ALE only moves when a covered loss makes the home uninhabitable, and it only pays the increase over normal living costs. United Policyholders shows rent rising from $1,500 to $2,000 paying $500; Kela Trishaan reimburses $50 when a $150 weekly food baseline hits $200. Caps run as 20 to 30 percent of dwelling, such as $90,000 on a $300,000 home, or as Actual Loss Sustained with a usual 12-month clock, while California sets a 24-month floor extendable to 36. Adjusters switch families from hotels to comparable long-term housing after one to two weeks, which is where 30-plus-day corporate housing plugs in. Speakers split on flood as a covered peril, on whether to use furnished-rental vendors, and on how public adjusters should structure their 10 to 20 percent fees.",
+      "executive_summary": "Payer-side practitioners agree ALE only moves when a covered loss makes the home uninhabitable, and it only pays the increase over normal living costs. United Policyholders shows rent rising from $1,500 to $2,000 paying $500; Kela Trishaan reimburses $50 when a $150 weekly food baseline hits $200. Caps run as 20 to 30 percent of dwelling, such as $90,000 on a $300,000 home, or as Actual Loss Sustained with a usual 12-month clock, while California sets a 24-month floor extendable to 36. Adjusters switch families from hotels to comparable long-term housing after one to two weeks, which is where 30-plus-day corporate housing plugs in. Speakers split on flood as a covered peril, on whether to use furnished-rental vendors, and on how public adjusters should structure their 10 to 20 percent fees. [Kela Trishaan — awTD63In04A @ 00:07:29]",
       "key_metrics": [
         {
           "label": "ALE Percentage Cap Example",
@@ -1805,7 +1817,7 @@
           "value": "$90,000 (30% of a $300,000 dwelling limit)",
           "confidence": "attributed_practitioner_claim",
           "context": "Insurance Savvy walks through the limit math for a policy written as a percentage of dwelling coverage.",
-          "source": "Insurance Savvy ([Xnrpk3PKFg4 @ 00:02:33])"
+          "source": "[Insurance Savvy — Xnrpk3PKFg4 @ 00:02:33]"
         },
         {
           "label": "California ALE Duration Floor and Extension",
@@ -1813,7 +1825,7 @@
           "value": "24-month minimum, extendable up to 36 months in 6-month increments",
           "confidence": "attributed_practitioner_claim",
           "context": "United Policyholders cites §2051.5 extensions for good-faith permit, materials or contractor delays, warning the extension is not automatic.",
-          "source": "United Policyholders ([bPQqrGrXfiI @ 00:22:58])"
+          "source": "[United Policyholders — bPQqrGrXfiI @ 00:22:58]"
         },
         {
           "label": "Weekly Meal Excess Reimbursement",
@@ -1821,7 +1833,7 @@
           "value": "$50 per week ($200 spent against a $150 baseline)",
           "confidence": "attributed_practitioner_claim",
           "context": "Kela Trishaan shows adjusters paying only the excess food cost over the household's normal weekly spend.",
-          "source": "Kela Trishaan ([awTD63In04A @ 00:05:33])"
+          "source": "[Kela Trishaan — awTD63In04A @ 00:05:33]"
         },
         {
           "label": "Public Adjuster Fee vs Settlement Uplift",
@@ -1829,7 +1841,7 @@
           "value": "10-20% fee offset by settlements 50 to 100 percent higher",
           "confidence": "attributed_practitioner_claim",
           "context": "Vince Perri frames the contingency fee as the main con, offset by larger represented settlements.",
-          "source": "Public Adjuster Show with Vince Perri ([ZQjrOy75-Ow @ 00:09:02])"
+          "source": "[Public Adjuster Show with Vince Perri — ZQjrOy75-Ow @ 00:09:02]"
         }
       ],
       "sections": [
@@ -2448,7 +2460,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "d9e800febbda8882"
+      "revision": "d72ae0f715a685c8"
     },
     {
       "id": "Q4",
@@ -2462,7 +2474,7 @@
       "subtitle": "Starting and scaling a corporate housing company, word-for-word outreach pitches, landing 90-day contracts, building the business client-first ('backwards'), listing on CHBO, how a 95%-occupancy operator works without Airbnb, and corporate housing versus vacation rentals",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators running corporate housing from two units to 290+ agree the money sits in business-to-business demand: guests whose employer or insurer pays, staying 30 days to six months, at roughly double market rent or 30-40% above unfurnished leases. Angela Healy underwrites only units she expects to rent 80% of the time; Tim Touchette holds about 85-92%; Gabriel Wacker runs about 95%. Street mechanics center on the three-edges location rule (hospitals, highways, hotels), Wi-Fi, blackout curtains, desks and full kitchens, a one-page PDF, domain email, and a short question-led pitch to relocation managers, HR and adjusters. The splits: Healy and Touchette share vacancy with owners under management agreements, while Dr Chau and Wacker arbitrage leases; Noelle Randall starts on Airbnb first, Dr Chau abandons vacation rentals, and Jorge Garcia lines up demand before signing any lease.",
+      "executive_summary": "Operators running corporate housing from two units to 290+ agree the money sits in business-to-business demand: guests whose employer or insurer pays, staying 30 days to six months, at roughly double market rent or 30-40% above unfurnished leases. Angela Healy underwrites only units she expects to rent 80% of the time; Tim Touchette holds about 85-92%; Gabriel Wacker runs about 95%. Street mechanics center on the three-edges location rule (hospitals, highways, hotels), Wi-Fi, blackout curtains, desks and full kitchens, a one-page PDF, domain email, and a short question-led pitch to relocation managers, HR and adjusters. The splits: Healy and Touchette share vacancy with owners under management agreements, while Dr Chau and Wacker arbitrage leases; Noelle Randall starts on Airbnb first, Dr Chau abandons vacation rentals, and Jorge Garcia lines up demand before signing any lease. [Jorge Garcia | Roadmap Lodging — Ewazlh6zOLM @ 00:01:21]",
       "key_metrics": [
         {
           "label": "Average Corporate Housing Stay",
@@ -2470,7 +2482,7 @@
           "value": "86 days industry-wide; 99 days in Avenue West inventory",
           "confidence": "attributed_practitioner_claim",
           "context": "Angela Healy citing Corporate Housing Providers Association statistics against her own franchise inventory",
-          "source": "RPOAM Real Estate Investor Podcast ([f2vS4cnBnoI @ 00:14:00])"
+          "source": "[RPOAM Real Estate Investor Podcast — f2vS4cnBnoI @ 00:14:00]"
         },
         {
           "label": "Mature Operator Occupancy",
@@ -2478,7 +2490,7 @@
           "value": "About 95% occupied",
           "confidence": "attributed_practitioner_claim",
           "context": "Gabriel Wacker of Vicinity describing the occupancy the company traditionally runs using day-to-day inventory strategies",
-          "source": "Vivian Yip ([DNkNK6FNKog @ 00:20:45])"
+          "source": "[Vivian Yip — DNkNK6FNKog @ 00:20:45]"
         },
         {
           "label": "All-In Startup Cost Per Arbitrage Unit",
@@ -2486,7 +2498,7 @@
           "value": "$12,000 ($2,500 rent + $2,500 deposit + $7k furniture), recouped in about 6 months at $2k/month",
           "confidence": "attributed_practitioner_claim",
           "context": "Dr Chau Ong's startup math for one subleased mid-term corporate unit",
-          "source": "Landlord Diaries - The Monthly Rentals Podcast ([yo5DDACarw0 @ 00:25:58])"
+          "source": "[Landlord Diaries - The Monthly Rentals Podcast — yo5DDACarw0 @ 00:25:58]"
         },
         {
           "label": "Owner/Operator Revenue Split",
@@ -2494,7 +2506,7 @@
           "value": "70/30 on about $4,600 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Avenue West management-agreement split between property owner and franchisee, calculated on top-line revenue",
-          "source": "RPOAM Real Estate Investor Podcast ([f2vS4cnBnoI @ 00:18:51])"
+          "source": "[RPOAM Real Estate Investor Podcast — f2vS4cnBnoI @ 00:18:51]"
         }
       ],
       "sections": [
@@ -3129,7 +3141,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "50f58835f3f01a53"
+      "revision": "f5646a44c2fd75dd"
     },
     {
       "id": "Q5",
@@ -3143,7 +3155,7 @@
       "subtitle": "Lessons from pitching 500 landlords, scripts and objection handling, the one thing that makes landlords say yes, cold-calling for midterm arbitrage, margin math, realistic time commitment, and self-funding your first units without a business loan",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Landlord-pitching operators converge on one rule: never lead with “Airbnb.” Aurelio Licata, Jorge Contreras, 360 BNB Solutions and Rafa Loza all pitch a “corporate housing company,” answer the two landlord fears (on-time rent and property condition) with autopay two days early, written damage responsibility and frequent professional cleaning, and push for two-to-three-year leases signed under an LLC. Street math runs on a doubling target: Sean Rakidzich's rule is to charge $3,000 against $2,000 rent, Linda Kim sets nightly rates near 10% of monthly rent, and setup runs $5-15K per unit per Rafa Loza. Free-rent gaps, staggered start dates and total-cash negotiation stretch capital. Disagreements are sharp: clear regulation versus low-regulation markets, apartments versus single-family homes, self-managing versus full automation, and Quentin West abandoning arbitrage while Colin Wright insists it still works.",
+      "executive_summary": "Landlord-pitching operators converge on one rule: never lead with “Airbnb.” Aurelio Licata, Jorge Contreras, 360 BNB Solutions and Rafa Loza all pitch a “corporate housing company,” answer the two landlord fears (on-time rent and property condition) with autopay two days early, written damage responsibility and frequent professional cleaning, and push for two-to-three-year leases signed under an LLC. Street math runs on a doubling target: Sean Rakidzich's rule is to charge $3,000 against $2,000 rent, Linda Kim sets nightly rates near 10% of monthly rent, and setup runs $5-15K per unit per Rafa Loza. Free-rent gaps, staggered start dates and total-cash negotiation stretch capital. Disagreements are sharp: clear regulation versus low-regulation markets, apartments versus single-family homes, self-managing versus full automation, and Quentin West abandoning arbitrage while Colin Wright insists it still works. [Aurelio Licata — Q3hSpjquUTE @ 00:06:28]",
       "key_metrics": [
         {
           "label": "Landlords Pitched to Doors Signed",
@@ -3151,7 +3163,7 @@
           "value": "500+ landlords pitched, 50+ properties, $150,000+ per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Aurelio Licata's five-year pitching record, distilled into 26 lessons on landlord psychology and framing.",
-          "source": "Aurelio Licata ([Q3hSpjquUTE @ 00:00:00])"
+          "source": "[Aurelio Licata — Q3hSpjquUTE @ 00:00:00]"
         },
         {
           "label": "Rent-to-Revenue Target",
@@ -3159,7 +3171,7 @@
           "value": "Pay $2,000 rent, charge $3,000 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Sean Rakidzich's baseline spread rule for apartment arbitrage, built from the Houston lease-term rent ladder.",
-          "source": "Sean Rakidzich ([lGwvDjwR4uU @ 00:00:05])"
+          "source": "[Sean Rakidzich — lGwvDjwR4uU @ 00:00:05]"
         },
         {
           "label": "Per-Unit Startup Capital",
@@ -3167,7 +3179,7 @@
           "value": "$5,000-$15,000 depending on market",
           "confidence": "attributed_practitioner_claim",
           "context": "Rafa Loza's arbitrage entry cost versus roughly $50K-$100K down to buy; Loza started with $6K cash plus a $9K credit card for furniture.",
-          "source": "Rafa Loza ([894g1JF-IuM @ 00:06:40])"
+          "source": "[Rafa Loza — 894g1JF-IuM @ 00:06:40]"
         },
         {
           "label": "Rejections Before First Yes",
@@ -3175,7 +3187,7 @@
           "value": "30+ no's before the first yes, 20+ more before the second",
           "confidence": "attributed_practitioner_claim",
           "context": "Rafa Loza's cold-calling record on apartment complexes, paired with a quota of at least one call a day.",
-          "source": "Joshua Baldovino ([1JRlBob3GhE @ 00:20:58])"
+          "source": "[Joshua Baldovino — 1JRlBob3GhE @ 00:20:58]"
         }
       ],
       "sections": [
@@ -3780,7 +3792,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "082a166034c68d2c"
+      "revision": "26a4e84baafc136a"
     },
     {
       "id": "Q6",
@@ -3794,7 +3806,7 @@
       "subtitle": "Scaling to 60, 76, and 300+ units, automation stacks, remote management, teams and org charts, a Mexico City case study, master-lease failure modes, and why some operators quit arbitrage for co-hosting",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who scaled past 20, 60, even 450 doors agree on the same spine: pitch landlords as corporate housing, underwrite at two to three times rent against 24 months of AirDNA data, and hire a virtual assistant the day the lease is signed. Richie Matthews went from 18 to 35 units in six months after delegating, running an $80-a-month Hospitable-plus-pricing stack and 900 VA protocols. Colin Wright refuses deals without free rent and negotiates one-to-two-month escape clauses. Humza Zafar peaked at 450 units, cleared his 0% APR cards before they reset, and moved to A-class because fixed costs are identical across classes. The fault lines: Wright skips sublease addendums while Brian Fontenot refuses to do anything under the radar, and Milan Sánchez Stiepovic and Jeremy Werden argue co-hosting carries far lower risk than holding leases.",
+      "executive_summary": "Operators who scaled past 20, 60, even 450 doors agree on the same spine: pitch landlords as corporate housing, underwrite at two to three times rent against 24 months of AirDNA data, and hire a virtual assistant the day the lease is signed. Richie Matthews went from 18 to 35 units in six months after delegating, running an $80-a-month Hospitable-plus-pricing stack and 900 VA protocols. Colin Wright refuses deals without free rent and negotiates one-to-two-month escape clauses. Humza Zafar peaked at 450 units, cleared his 0% APR cards before they reset, and moved to A-class because fixed costs are identical across classes. The fault lines: Wright skips sublease addendums while Brian Fontenot refuses to do anything under the radar, and Milan Sánchez Stiepovic and Jeremy Werden argue co-hosting carries far lower risk than holding leases. [Richie Matthews — VtVf0h80q0w @ 00:06:44]",
       "key_metrics": [
         {
           "label": "Delegated Scaling Run",
@@ -3802,7 +3814,7 @@
           "value": "18 to 35 units in 6 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Unit growth after Matthews built his system in March 2021 and delegated operations to VAs",
-          "source": "Richie Matthews ([VtVf0h80q0w @ 00:04:01])"
+          "source": "[Richie Matthews — VtVf0h80q0w @ 00:04:01]"
         },
         {
           "label": "Minimum Net Per Property",
@@ -3810,7 +3822,7 @@
           "value": "$2,000 to $2,500 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Walk-away threshold; any deal netting less gets dropped or renegotiated, with an average of 6 units per building",
-          "source": "Richie Matthews ([VtVf0h80q0w @ 00:06:44])"
+          "source": "[Richie Matthews — VtVf0h80q0w @ 00:06:44]"
         },
         {
           "label": "Peak Portfolio Size",
@@ -3818,7 +3830,7 @@
           "value": "450 units, cut back to 300",
           "confidence": "attributed_practitioner_claim",
           "context": "Zafar trimmed after economy units died to competition and shifted to A-class, where fixed costs leave more margin",
-          "source": "Humza Zafar ([1D3J3ID1ZZM @ 00:06:25])"
+          "source": "[Humza Zafar — 1D3J3ID1ZZM @ 00:06:25]"
         },
         {
           "label": "Automation Stack Cost",
@@ -3826,7 +3838,7 @@
           "value": "$80 per month (Hospitable $40 + dynamic pricing $40)",
           "confidence": "attributed_practitioner_claim",
           "context": "Monthly software cost Matthews quotes for running messaging, calendar sync and pricing per operation",
-          "source": "Richie Matthews ([O4cBKKUBS64 @ 00:13:29])"
+          "source": "[Richie Matthews — O4cBKKUBS64 @ 00:13:29]"
         }
       ],
       "sections": [
@@ -4445,7 +4457,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "42a1ac4168701217"
+      "revision": "cc1443f7e1f6e595"
     },
     {
       "id": "Q7",
@@ -4459,7 +4471,7 @@
       "subtitle": "Leases, deposits, and listings for beginners, pricing strategy, furnishing mistakes that kill occupancy, demand-versus-supply data, market setup in Phoenix, and how Furnished Finder works (listing tips, FAQs, protecting deposits)",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Midterm rental operators agree the play is a furnished, lease-based stay of roughly 28 nights to six months aimed at travel nurses, insurance-displaced families, corporate relocators and remote workers. Crossing the 30-day line moves the unit under landlord-tenant law and out of most STR rules, so leases, deposits and screening become the core product. The numbers cluster tightly: furnishing at $7 to $15 per square foot, rent at 1.5 to 2 times long-term rates or 30 to 65% above them, 80 to 92% occupancy, and furniture paid back in 6 to 12 months. Street mechanics include 28-night default minimums with last-minute step-downs, 72-hour lease deadlines, dedicated deposit accounts and banning Zelle-style payments. The splits: Sean Rakidzich says prioritizing monthly stays unforced is the wrong bias, Midterm Rental Consulting says Airbnb is mandatory, and Furnished Finder pitches its commission-free lead model.",
+      "executive_summary": "Midterm rental operators agree the play is a furnished, lease-based stay of roughly 28 nights to six months aimed at travel nurses, insurance-displaced families, corporate relocators and remote workers. Crossing the 30-day line moves the unit under landlord-tenant law and out of most STR rules, so leases, deposits and screening become the core product. The numbers cluster tightly: furnishing at $7 to $15 per square foot, rent at 1.5 to 2 times long-term rates or 30 to 65% above them, 80 to 92% occupancy, and furniture paid back in 6 to 12 months. Street mechanics include 28-night default minimums with last-minute step-downs, 72-hour lease deadlines, dedicated deposit accounts and banning Zelle-style payments. The splits: Sean Rakidzich says prioritizing monthly stays unforced is the wrong bias, Midterm Rental Consulting says Airbnb is mandatory, and Furnished Finder pitches its commission-free lead model. [The Furnished Rental Strategist — iMXOGF4Engc @ 00:03:50]",
       "key_metrics": [
         {
           "label": "Furnishing Cost Per Square Foot",
@@ -4467,7 +4479,7 @@
           "value": "$10 to $15 per square foot, including assembly labor",
           "confidence": "attributed_practitioner_claim",
           "context": "Bailey Kramer's rule of thumb: a 1,000-square-foot unit runs $10,000 to $15,000, a one-bedroom leans toward $10,000, and doing assembly yourself lowers it.",
-          "source": "Bailey Kramer ([De_DgYIghMo @ 00:03:12])"
+          "source": "[Bailey Kramer — De_DgYIghMo @ 00:03:12]"
         },
         {
           "label": "MTR Base Rent Multiple",
@@ -4475,7 +4487,7 @@
           "value": "1.5x to 2x long-term rates",
           "confidence": "attributed_practitioner_claim",
           "context": "Katie Lion, Furnished Finder marketing director and owner of 13 MTRs, gives this as the base-rent rule of thumb, with deposits at one-third to one-half of a month.",
-          "source": "Furnished Finder ([JG03P3JsuHc @ 00:25:43])"
+          "source": "[Furnished Finder — JG03P3JsuHc @ 00:25:43]"
         },
         {
           "label": "Portfolio Occupancy Rate",
@@ -4483,7 +4495,7 @@
           "value": "92% occupancy, under one week of vacancy between rentals",
           "confidence": "attributed_practitioner_claim",
           "context": "Midterm Rental Consulting reports this across rentals run since 2017, renting 35% above long-term comps on single-family homes and 45% above on condos.",
-          "source": "Midterm Rental Consulting ([GC5LW4scQwo @ 00:00:55])"
+          "source": "[Midterm Rental Consulting — GC5LW4scQwo @ 00:00:55]"
         },
         {
           "label": "Pet-Friendly Revenue Lift",
@@ -4491,7 +4503,7 @@
           "value": "30% revenue increase",
           "confidence": "attributed_practitioner_claim",
           "context": "Dr. Rachel Gainsbrugh, guest of Clint Coons, says flipping to pet-friendly (dogs only) raised revenue 30% after starting non-pet-friendly and leaving money on the table.",
-          "source": "Clint Coons Esq. | Real Estate Asset Protection ([2WVMiZV3TYI @ 00:16:39])"
+          "source": "Clint Coons Esq. | [Real Estate Asset Protection — 2WVMiZV3TYI @ 00:16:39]"
         }
       ],
       "sections": [
@@ -5112,7 +5124,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "ec9bd93c8a9b8f47"
+      "revision": "681e9245f9b3fa3c"
     },
     {
       "id": "Q8",
@@ -5126,7 +5138,7 @@
       "subtitle": "STR-to-MTR and hybrid strategies, co-hosting versus arbitrage versus ownership, rent-sell-or-pivot math, midterm insurance needs, US and New Jersey STR laws and permits, Airbnb's new rules, and IRS treatment (14-day and 7-day rules, Schedule E versus C)",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators pivoting off Airbnb agree the move is a data call, not an escape. Thanks for Visiting, Tim Hubbard, and The Furnished Rental Strategist all run STR, MTR, and LTR numbers on every door, and they pivot when they see falling occupancy, rate pressure, or burnout. Insurance displacement, relocations, crews, and travel nurses fill the monthly lane. Furnished Finder shows roughly 90-day stays and a 40-day booking window. The street math is tight. In John Racine's $3,000-comp scenario, $4,800 of added costs leaves a net gain of only about $1,800, while $6,000 of furniture pays back in about 10 months. The 30-day line reshapes leases, insurance, and local enforcement. The 14-day and 7-day tax rules decide Schedule E versus Schedule C. The practitioners split on unit size, on arbitrage versus co-hosting, and on whether MTR wins on risk-adjusted returns.",
+      "executive_summary": "Operators pivoting off Airbnb agree the move is a data call, not an escape. Thanks for Visiting, Tim Hubbard, and The Furnished Rental Strategist all run STR, MTR, and LTR numbers on every door, and they pivot when they see falling occupancy, rate pressure, or burnout. Insurance displacement, relocations, crews, and travel nurses fill the monthly lane. Furnished Finder shows roughly 90-day stays and a 40-day booking window. The street math is tight. In John Racine's $3,000-comp scenario, $4,800 of added costs leaves a net gain of only about $1,800, while $6,000 of furniture pays back in about 10 months. The 30-day line reshapes leases, insurance, and local enforcement. The 14-day and 7-day tax rules decide Schedule E versus Schedule C. The practitioners split on unit size, on arbitrage versus co-hosting, and on whether MTR wins on risk-adjusted returns. [NickProRealty — JXpAcw_t-CQ @ 00:06:39]",
       "key_metrics": [
         {
           "label": "Furnished Finder Average Stay",
@@ -5134,7 +5146,7 @@
           "value": "90 days average stay, about 4 guests per year, about 40-day book-to-stay window",
           "confidence": "attributed_practitioner_claim",
           "context": "Sarah Karakayan and Annette Grant cite Furnished Finder platform figures to explain why the MTR guest search has to start earlier than the STR search.",
-          "source": "Landlord Diaries - The Monthly Rentals Podcast ([JtRa4_SzshI @ 00:12:47])"
+          "source": "[Landlord Diaries - The Monthly Rentals Podcast — JtRa4_SzshI @ 00:12:47]"
         },
         {
           "label": "MTR Furnishing Payback",
@@ -5142,7 +5154,7 @@
           "value": "$6,000 furnishing cost paid back in a little over 10 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Racine's worked illustration converts a $2,000/mo LTR into a $3,500/mo-comp MTR. Allen Duan's personal benchmark is a 6-month payback.",
-          "source": "John Racine ([iNwc9csMvTA @ 00:09:08])"
+          "source": "[John Racine — iNwc9csMvTA @ 00:09:08]"
         },
         {
           "label": "Co-Hosting Fee Structure",
@@ -5150,7 +5162,7 @@
           "value": "15% monthly plus a $1,500 onboarding fee",
           "confidence": "attributed_practitioner_claim",
           "context": "Allen Duan charges this for mature rental property management across 38 doors and reports that very few owners object to it.",
-          "source": "Allen Duan | Midterm Rental + Co-Hosting Expert ([aDxy2Ei3pfQ @ 00:09:49])"
+          "source": "Allen Duan | [Midterm Rental + Co-Hosting Expert — aDxy2Ei3pfQ @ 00:09:49]"
         },
         {
           "label": "Hotel-Style Self-Employment Tax",
@@ -5158,7 +5170,7 @@
           "value": "15.3% SE tax on Schedule C when the average stay is 7 days or less with hotel-style services",
           "confidence": "attributed_practitioner_claim",
           "context": "Restart Tax Talk says daily maid service, meals, airport rides, and concierge services push a host onto Schedule C. Turnover cleaning and linens do not.",
-          "source": "Restart Tax Talk ([SpF7mXFixD8 @ 00:00:59])"
+          "source": "[Restart Tax Talk — SpF7mXFixD8 @ 00:00:59]"
         }
       ],
       "sections": [
@@ -5442,12 +5454,12 @@
       "pull_quote": "\"In midterm, one bad tenant can cost you months.\" — NickProRealty (JXpAcw_t-CQ @ 00:06:39).",
       "diagram_id": "diag-04-insurance-vs-ltr-str-revenue",
       "action_checklist": [
-        "Calculate trailing 6-12 month net after cleaning, utilities, supplies, management, and maintenance before comparing it against a realistic MTR scenario (The Furnished Rental Strategist, P52IQsnqFe0 @ 00:04:27).",
-        "Run a 60-90 day MTR trial before committing the property permanently (The Furnished Rental Strategist, P52IQsnqFe0 @ 00:06:34).",
-        "Pull Furnished Finder comps, Airbnb monthly pricing, demand drivers, ordinances, and HOA rules, then run the numbers (John Racine, iNwc9csMvTA @ 00:11:23).",
-        "Write an extension-notice deadline and a light mid-stay clean at about two weeks into every MTR lease, and use the clean to check for unauthorized pets (Landlord Diaries - The Monthly Rentals Podcast, n77MirHjIVo @ 00:18:28).",
-        "Keep a material participation log showing 500 hours, or 100 hours and more than anyone else including the cleaner or co-host (Restart Tax Talk, SpF7mXFixD8 @ 00:01:44).",
-        "Start the MTR guest search early, because MTR guests book 30-45 days out against a 15-30 day STR window (Landlord Diaries - The Monthly Rentals Podcast, JtRa4_SzshI @ 00:12:12)."
+        "Calculate trailing 6-12 month net after cleaning, utilities, supplies, management, and maintenance before comparing it against a realistic MTR scenario (The Furnished Rental Strategist, P52IQsnqFe0 @ 00:04:27). [John Racine — iNwc9csMvTA @ 00:08:21]",
+        "Run a 60-90 day MTR trial before committing the property permanently (The Furnished Rental Strategist, P52IQsnqFe0 @ 00:06:34). [John Racine — iNwc9csMvTA @ 00:08:21]",
+        "Pull Furnished Finder comps, Airbnb monthly pricing, demand drivers, ordinances, and HOA rules, then run the numbers (John Racine, iNwc9csMvTA @ 00:11:23). [NickProRealty — JXpAcw_t-CQ @ 00:06:39]",
+        "Write an extension-notice deadline and a light mid-stay clean at about two weeks into every MTR lease, and use the clean to check for unauthorized pets (Landlord Diaries - The Monthly Rentals Podcast, n77MirHjIVo @ 00:18:28). [NickProRealty — JXpAcw_t-CQ @ 00:06:39]",
+        "Keep a material participation log showing 500 hours, or 100 hours and more than anyone else including the cleaner or co-host (Restart Tax Talk, SpF7mXFixD8 @ 00:01:44). [Restart Tax Talk — SpF7mXFixD8 @ 00:00:59]",
+        "Start the MTR guest search early, because MTR guests book 30-45 days out against a 15-30 day STR window (Landlord Diaries - The Monthly Rentals Podcast, JtRa4_SzshI @ 00:12:12). [Restart Tax Talk — SpF7mXFixD8 @ 00:00:59]"
       ],
       "statutory_citations": [
         {
@@ -5761,7 +5773,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "92731066db576653"
+      "revision": "b0b5fad16d115926"
     },
     {
       "id": "Q9",
@@ -5775,7 +5787,7 @@
       "subtitle": "What nurses look for in a furnished rental, shared versus private housing, landlord lessons from renting to nurses, Furnished Finder experiences from both sides, 12–15% cash-on-cash case studies, and co-living for contract workers",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who house travel nurses and contract workers agree on one model. They offer furnished, turnkey units within about 20 minutes of a hospital, listed on Furnished Finder and filled by 13-week contracts that often extend. At that pace a host needs only two to four tenants a year. Mark Reed reports 95-97% occupancy and 12-18% cash-on-cash on ensuite-heavy rehabs one mile from Johns Hopkins. Bailey Kramer prices at roughly double long-term rent. The CoLiving Insider underwrites at 75% occupancy with $100-$150 room turnovers. KeyCheck screening, a signed lease, blackout curtains, fast Wi-Fi, in-unit laundry and a quality bed appear on every serious operator's list. The practitioners split on four questions: whether nurse demand is shrinking, whether two channels or many are needed, whether Zelle and Venmo are safe to accept, and whether to charge a security deposit at all.",
+      "executive_summary": "Operators who house travel nurses and contract workers agree on one model. They offer furnished, turnkey units within about 20 minutes of a hospital, listed on Furnished Finder and filled by 13-week contracts that often extend. At that pace a host needs only two to four tenants a year. Mark Reed reports 95-97% occupancy and 12-18% cash-on-cash on ensuite-heavy rehabs one mile from Johns Hopkins. Bailey Kramer prices at roughly double long-term rent. The CoLiving Insider underwrites at 75% occupancy with $100-$150 room turnovers. KeyCheck screening, a signed lease, blackout curtains, fast Wi-Fi, in-unit laundry and a quality bed appear on every serious operator's list. The practitioners split on four questions: whether nurse demand is shrinking, whether two channels or many are needed, whether Zelle and Venmo are safe to accept, and whether to charge a security deposit at all. [The CoLiving Insider — VbsbBFnJvik @ 00:05:24]",
       "key_metrics": [
         {
           "label": "Cash-on-Cash Return by Unit Type",
@@ -5783,7 +5795,7 @@
           "value": "12% (2BR), 14-15% (3BR), 17-18% (3BR + basement)",
           "confidence": "attributed_practitioner_claim",
           "context": "Mark Reed of Sure Property Management, on ensuite-per-bedroom homes near Johns Hopkins running 95-97% occupancy with a utility cap or tenant-paid utilities",
-          "source": "Landlord Diaries - The Monthly Rentals Podcast ([utDX2blYFMk @ 00:21:36])"
+          "source": "[Landlord Diaries - The Monthly Rentals Podcast — utDX2blYFMk @ 00:21:36]"
         },
         {
           "label": "Underwriting Occupancy for Co-Living Houses",
@@ -5791,7 +5803,7 @@
           "value": "75% occupancy, not 100%; $100-$150 per room turnover",
           "confidence": "attributed_practitioner_claim",
           "context": "Underwriting line for 13-week, high-turnover nurse and contract-worker guests, paired with pursuing more than one guest source",
-          "source": "The CoLiving Insider ([VbsbBFnJvik @ 00:05:42])"
+          "source": "[The CoLiving Insider — VbsbBFnJvik @ 00:05:42]"
         },
         {
           "label": "Furnished Finder Listing Cost",
@@ -5799,7 +5811,7 @@
           "value": "$99 per listing for a 12-month membership, no booking fee",
           "confidence": "attributed_practitioner_claim",
           "context": "Brian Payne, Furnished Finder co-founder and CEO, says one month-long booking pays for the year, and additional units at the same listing get more than a 60% discount",
-          "source": "The House Hacking Podcast ([63S3a8R7kZs @ 00:05:32])"
+          "source": "[The House Hacking Podcast — 63S3a8R7kZs @ 00:05:32]"
         },
         {
           "label": "Room-by-Room Rent Uplift",
@@ -5807,7 +5819,7 @@
           "value": "$2,000-$2,200 whole unit vs. 2 x $1,250 = $2,500 by the room",
           "confidence": "attributed_practitioner_claim",
           "context": "Katie and Kelly compared renting one unit whole against splitting it into rooms; about 20% of Furnished Finder listings rent by the room",
-          "source": "Landlord Diaries - The Monthly Rentals Podcast ([XTn3a_-I1Rg @ 00:12:06])"
+          "source": "[Landlord Diaries - The Monthly Rentals Podcast — XTn3a_-I1Rg @ 00:12:06]"
         }
       ],
       "sections": [
@@ -6410,7 +6422,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "408467daa187db70"
+      "revision": "c9f443392ff96e74"
     },
     {
       "id": "Q10",
@@ -6424,7 +6436,7 @@
       "subtitle": "Residential lease essentials, filling out sublease agreements, subleasing versus assignment, arbitrage lease addenda, getting a corporate lease, midterm entry-and-cleaning clauses, certificates of liability, and requiring renters or tenant liability insurance",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Arbitrage operators, landlords, and insurance specialists converge on one rule: if subleasing and short-stay hosting are not written into the lease or a one-page addendum, the deal does not exist. LoCasa and Short Term Sage report verbal approvals collapsing when landlords or management companies changed, while a midterm landlord publishes a clause voiding any unapproved sublease or Airbnb listing. Street mechanics include under-30-day hosting language, named platforms, a 60-day pandemic or ban opt-out, an addendum-prevails line, and corporate leases signed through an EIN-backed entity with a professional address. Insurance clauses require a liability certificate naming the landlord as additional insured at typically $1 million per occurrence, tenant liability minimums typically at $100,000, and renters insurance averaging about $132 a year. Disagreements center on whether arbitrage tenants help or hurt owners and whether exit clauses need leverage.",
+      "executive_summary": "Arbitrage operators, landlords, and insurance specialists converge on one rule: if subleasing and short-stay hosting are not written into the lease or a one-page addendum, the deal does not exist. LoCasa and Short Term Sage report verbal approvals collapsing when landlords or management companies changed, while a midterm landlord publishes a clause voiding any unapproved sublease or Airbnb listing. Street mechanics include under-30-day hosting language, named platforms, a 60-day pandemic or ban opt-out, an addendum-prevails line, and corporate leases signed through an EIN-backed entity with a professional address. Insurance clauses require a liability certificate naming the landlord as additional insured at typically $1 million per occurrence, tenant liability minimums typically at $100,000, and renters insurance averaging about $132 a year. Disagreements center on whether arbitrage tenants help or hurt owners and whether exit clauses need leverage. [LoCasa — VFt0XueZxpE @ 00:01:13]",
       "key_metrics": [
         {
           "label": "Sublease Rent Spread",
@@ -6432,7 +6444,7 @@
           "value": "$500/month master rent, $700/month sublease, $200/month kept by the sublessor",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked example of a tenant who believes the unit is under-rented, subleases at a markup, and stays bound by the original lease",
-          "source": "The Real Estate Classroom ([5XzcoZ5NWj4 @ 00:05:19])"
+          "source": "[The Real Estate Classroom — 5XzcoZ5NWj4 @ 00:05:19]"
         },
         {
           "label": "Arbitrage Opt-Out Notice Period",
@@ -6440,7 +6452,7 @@
           "value": "60 days notice, no penalty",
           "confidence": "attributed_practitioner_claim",
           "context": "Addendum clause letting the tenant terminate after a government-mandated short-term rental ban, pandemic restrictions, or similar public safety event",
-          "source": "LoCasa ([VFt0XueZxpE @ 00:07:05])"
+          "source": "[LoCasa — VFt0XueZxpE @ 00:07:05]"
         },
         {
           "label": "Required Liability Limit On Certificate",
@@ -6448,7 +6460,7 @@
           "value": "Typically $1,000,000 per occurrence",
           "confidence": "attributed_practitioner_claim",
           "context": "General liability limit a landlord typically wants to see on the tenant's certificate of liability insurance, alongside the additional insured box being checked",
-          "source": "Commercial Real Estate Pro Network ([ZVbVs2WDmLw @ 00:03:16])"
+          "source": "[Commercial Real Estate Pro Network — ZVbVs2WDmLw @ 00:03:16]"
         },
         {
           "label": "Renters Insurance Average Cost",
@@ -6456,7 +6468,7 @@
           "value": "About $132 per year (roughly $11 per month) for a $100,000 coverage limit",
           "confidence": "attributed_practitioner_claim",
           "context": "National average figure landlords can cite when requiring renters insurance on new leases and renewals",
-          "source": "BiggerPockets ([8MMoqEHoIn0 @ 00:03:49])"
+          "source": "[BiggerPockets — 8MMoqEHoIn0 @ 00:03:49]"
         }
       ],
       "sections": [
@@ -7075,7 +7087,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "28be2a4ec58e4d1f"
+      "revision": "baeb2571311f33e5"
     },
     {
       "id": "Q11",
@@ -7089,7 +7101,7 @@
       "subtitle": "Breaking a lease with and without penalty, landlord options when tenants leave early, early-termination clauses, domestic violence and HUD survivor rules, non-renewal notices, void lease clauses, California AB1482 exemptions, and tenant screening",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Landlord attorneys, tenant advocates, and property managers converge on one rule: the lease is a contract, and the exit price is set by its early termination clause, the notice clock, and whether the landlord must re-rent. Street numbers cluster tightly: termination fees of one to three months rent, a two-month buyout as the landlord-side default, Florida capping liquidated damages at two months, and military orders ending a lease 30 days after the next rent date. Habitability failures, quiet-enjoyment breaches, domestic violence documentation, and illegal units can release tenants without penalty. The fight lines are real: tenant-side operators push replacement tenants and sublets as the strongest negotiating chip, while a Florida property manager bans both outright, and California and Ontario protections cannot be waived regardless of what the paper says.",
+      "executive_summary": "Landlord attorneys, tenant advocates, and property managers converge on one rule: the lease is a contract, and the exit price is set by its early termination clause, the notice clock, and whether the landlord must re-rent. Street numbers cluster tightly: termination fees of one to three months rent, a two-month buyout as the landlord-side default, Florida capping liquidated damages at two months, and military orders ending a lease 30 days after the next rent date. Habitability failures, quiet-enjoyment breaches, domestic violence documentation, and illegal units can release tenants without penalty. The fight lines are real: tenant-side operators push replacement tenants and sublets as the strongest negotiating chip, while a Florida property manager bans both outright, and California and Ontario protections cannot be waived regardless of what the paper says. [eForms — 5Q9y-UGaIA8 @ 00:01:10]",
       "key_metrics": [
         {
           "label": "Typical Early Termination Fee Range",
@@ -7097,7 +7109,7 @@
           "value": "1 to 3 months rent",
           "confidence": "attributed_practitioner_claim",
           "context": "Set amount a tenant pays to end the tenancy early, framed as potentially cheaper than paying rent on an unoccupied unit until the lease is up.",
-          "source": "Tenant Law Group, PC ([mXtFESh8Jwc @ 00:01:19])"
+          "source": "[Tenant Law Group, PC — mXtFESh8Jwc @ 00:01:19]"
         },
         {
           "label": "Standard Landlord Buyout Option",
@@ -7105,7 +7117,7 @@
           "value": "Around two months rent",
           "confidence": "attributed_practitioner_claim",
           "context": "Buyout clause landlords add to the lease letting a tenant pay a portion of the remaining lease to terminate early.",
-          "source": "DoorLoop ([DMY8aqSWFmQ @ 00:03:58])"
+          "source": "[DoorLoop — DMY8aqSWFmQ @ 00:03:58]"
         },
         {
           "label": "Florida Lease Default Cap",
@@ -7113,7 +7125,7 @@
           "value": "Up to two months of rent under Florida Statutes 83.595",
           "confidence": "attributed_practitioner_claim",
           "context": "Maximum a Florida landlord can charge for lease default or liquidated damages when the lease lacks its own default section.",
-          "source": "The Listing Real Estate Management ([WU7IqO6I6fk @ 00:02:04])"
+          "source": "[The Listing Real Estate Management — WU7IqO6I6fk @ 00:02:04]"
         },
         {
           "label": "SCRA Lease Termination Clock",
@@ -7121,7 +7133,7 @@
           "value": "Lease ends 30 days after the next rent payment date",
           "confidence": "attributed_practitioner_claim",
           "context": "Applies to permanent change of station or deployment orders of 90 days or more; written notice plus orders, with early termination fees prohibited.",
-          "source": "60SecondLaw ([X_XeyY10oQE @ 00:03:50])"
+          "source": "[60SecondLaw — X_XeyY10oQE @ 00:03:50]"
         }
       ],
       "sections": [
@@ -7740,7 +7752,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "d26edb707c5a0dd1"
+      "revision": "53a05690d81ab28a"
     },
     {
       "id": "Q12",
@@ -7754,7 +7766,7 @@
       "subtitle": "Homeowners versus landlord insurance, lessor's risk only (LRO) coverage, general liability for rented premises, renters liability, insuring co-living houses, flexible rental policies, security deposits, damage waivers, and deposit alternatives",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Every practitioner here lands on the same verdict: once a tenant, guest, or room renter moves in, the homeowner's policy is a dead letter, and the carrier's first claim question is who was living there. The fix is a dwelling fire policy, pushed to DP3 with replacement cost, loss of rent, vandalism, and water coverage, stacked with $500,000 to $1 million of liability and an umbrella. Hannigan prices the switch at about $1,200 a year against an $895 Michigan home policy; Steadily and BiggerPockets peg the landlord premium around 25 percent higher. Scaled operators move to scheduled or monthly reporting policies, with American Modern bundling up to 30 homes on one bill. Splits show up on self-insuring a dozen doors, skipping deposits on Airbnb but charging them on Vrbo, and surety versus true-insurance deposit replacements.",
+      "executive_summary": "Every practitioner here lands on the same verdict: once a tenant, guest, or room renter moves in, the homeowner's policy is a dead letter, and the carrier's first claim question is who was living there. The fix is a dwelling fire policy, pushed to DP3 with replacement cost, loss of rent, vandalism, and water coverage, stacked with $500,000 to $1 million of liability and an umbrella. Hannigan prices the switch at about $1,200 a year against an $895 Michigan home policy; Steadily and BiggerPockets peg the landlord premium around 25 percent higher. Scaled operators move to scheduled or monthly reporting policies, with American Modern bundling up to 30 homes on one bill. Splits show up on self-insuring a dozen doors, skipping deposits on Airbnb but charging them on Vrbo, and surety versus true-insurance deposit replacements. [The CoLiving Insider — RyLyOzBiWEs @ 00:02:42]",
       "key_metrics": [
         {
           "label": "Landlord Policy Annual Premium (Michigan)",
@@ -7762,7 +7774,7 @@
           "value": "$1,200 per year ($100 per month) versus $895 for a typical Michigan home policy",
           "confidence": "attributed_practitioner_claim",
           "context": "Ryan Hannigan's quoted cost of canceling a homeowner policy and rewriting the house as a landlord policy once the owners rent it out instead of selling",
-          "source": "Hannigan Insurance Agency ([aGvo7Dq3gTM @ 00:02:29])"
+          "source": "[Hannigan Insurance Agency — aGvo7Dq3gTM @ 00:02:29]"
         },
         {
           "label": "Landlord vs Homeowner Premium Uplift",
@@ -7770,7 +7782,7 @@
           "value": "About 25 percent more for the same property",
           "confidence": "attributed_practitioner_claim",
           "context": "Steadily's estimate of the premium gap between landlord and homeowner coverage on an identical house, driven by tenant occupancy generating more claims",
-          "source": "Steadily ([8qVhmrP1DZM @ 00:01:22])"
+          "source": "[Steadily — 8qVhmrP1DZM @ 00:01:22]"
         },
         {
           "label": "Rescinded Room-Rental Claim (Lopez v. Allstate)",
@@ -7778,7 +7790,7 @@
           "value": "About $371,000 loss; policy rescinded back to inception",
           "confidence": "attributed_practitioner_claim",
           "context": "Owner described a six-unit, roughly 3,000 sq ft rent-by-the-room house as a 1,600 sq ft one-family home; Allstate canceled from the start, refunded premiums, and won on appeal",
-          "source": "The CoLiving Insider ([RyLyOzBiWEs @ 00:02:42])"
+          "source": "[The CoLiving Insider — RyLyOzBiWEs @ 00:02:42]"
         },
         {
           "label": "Homes Bundled on One Rental Policy",
@@ -7786,7 +7798,7 @@
           "value": "Up to 30 homes, one bill, one renewal date",
           "confidence": "attributed_practitioner_claim",
           "context": "American Modern's rental program for established investors, accepting duplexes and three- and four-family homes on a single consolidated policy",
-          "source": "AmericanModernIns ([fR49bewBEuo @ 00:00:44])"
+          "source": "[AmericanModernIns — fR49bewBEuo @ 00:00:44]"
         }
       ],
       "sections": [
@@ -8409,11 +8421,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "3d06afab1c18e7c3"
+      "revision": "2853d29261913954"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73297,
+  "total_word_count": 73412,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol033_insurance_housing_and_rental_arbitrage_corpus.json.",
-  "updated_at": "2026-11-24T23:07:52Z"
+  "updated_at": "2026-11-25T14:40:57Z"
 }

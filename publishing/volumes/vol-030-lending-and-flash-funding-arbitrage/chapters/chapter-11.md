@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Bridge lenders, brokers, and loan officers agree that a bridge loan is short-term, equity-sized debt underwritten on the exit, sale or refinance, which lenders ask about before almost anything else. Residential buy-before-you-sell bridges cap at roughly 70% to 80% combined LTV over 6 to 12 months, and one program advances 70% of value at 0% interest for a fee of 2.4% or $9,000, whichever is higher. Investor bridges run 12 to 18 months at 70% to 75% leverage, tiered by deal count and FICO. They are priced at 11% to 12%, or 1 to 3 points plus higher rates. Line-of-credit operators preach building capacity before a crisis and paying interest only on draws. The fault lines are three: whether a HELOC, recast, or sale contingency beats bridge debt nine times out of 10; the 70% versus 80% cap; and whether revolving business credit should ever fund real estate.
+Bridge lenders, brokers, and loan officers agree that a bridge loan is short-term, equity-sized debt underwritten on the exit, sale or refinance, which lenders ask about before almost anything else. Residential buy-before-you-sell bridges cap at roughly 70% to 80% combined LTV over 6 to 12 months, and one program advances 70% of value at 0% interest for a fee of 2.4% or $9,000, whichever is higher. Investor bridges run 12 to 18 months at 70% to 75% leverage, tiered by deal count and FICO. They are priced at 11% to 12%, or 1 to 3 points plus higher rates. Line-of-credit operators preach building capacity before a crisis and paying interest only on draws. The fault lines are three: whether a HELOC, recast, or sale contingency beats bridge debt nine times out of 10; the 70% versus 80% cap; and whether revolving business credit should ever fund real estate. [Fast Business Lending — -EPbq7NKBZY @ 00:04:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Zero-Interest Bridge Program Fee | 2.4% or $9,000, whichever is higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Mortgage Man - Steve Ferguson ([AGFnuSOGL68 @ 00:03:38]) |
-| Private Bridge Interest Rate | 11% to 12%, not index-tied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rene Nelson ([VIt86OFRY3Y @ 00:43:19]) |
-| Top-Tier Investor Bridge Leverage | 75% (2+ deals, FICO 620+); 72.5% (1 deal); 70% (new, FICO 650+) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Easy Lending USA ([GcefOZxHIAg @ 00:03:53]) |
-| Cost of a $20K Draw Over 6 Months | About $583 (bank) vs $1,800 to $3,488 (online lenders) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fast Business Lending ([-EPbq7NKBZY @ 00:02:17]) |
+| Zero-Interest Bridge Program Fee | 2.4% or $9,000, whichever is higher | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Mortgage Man - Steve Ferguson — AGFnuSOGL68 @ 00:03:38] |
+| Private Bridge Interest Rate | 11% to 12%, not index-tied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rene Nelson — VIt86OFRY3Y @ 00:43:19] |
+| Top-Tier Investor Bridge Leverage | 75% (2+ deals, FICO 620+); 72.5% (1 deal); 70% (new, FICO 650+) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Easy Lending USA — GcefOZxHIAg @ 00:03:53] |
+| Cost of a $20K Draw Over 6 Months | About $583 (bank) vs $1,800 to $3,488 (online lenders) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fast Business Lending — -EPbq7NKBZY @ 00:02:17] |
 
 ## Section 1: The Practitioner Consensus
 

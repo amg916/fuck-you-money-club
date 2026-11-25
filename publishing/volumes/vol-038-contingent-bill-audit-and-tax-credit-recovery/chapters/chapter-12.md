@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Across sales tax, workers comp, customs, CAM and FedEx contract work, the operators converge on one play: the other side's audit only hunts underpayments, so you run your own look-back to find overpayments and missed money. PM Business Advisors works a three-year statute window on 100% contingency and pushes old open audits back seven to ten years; SMP Consulting Group recovers three years of workers comp overpayments, citing a $190,000 Kentucky win. CAM tenants demand ledgers and invoices before paying a true-up, while one CAM database annualizes July actuals so year-end lands as a small credit. Route Consultant teaches FedEx renegotiation in stops-per-resource language with exact-dollar asks and a 1% early-accept bonus. Splits: MISO 3 versus fixed-pay safety, self-negotiation versus eTruckBiz's never-negotiate-alone rule, and drawback versus CAPE refund timing.
+Across sales tax, workers comp, customs, CAM and FedEx contract work, the operators converge on one play: the other side's audit only hunts underpayments, so you run your own look-back to find overpayments and missed money. PM Business Advisors works a three-year statute window on 100% contingency and pushes old open audits back seven to ten years; SMP Consulting Group recovers three years of workers comp overpayments, citing a $190,000 Kentucky win. CAM tenants demand ledgers and invoices before paying a true-up, while one CAM database annualizes July actuals so year-end lands as a small credit. Route Consultant teaches FedEx renegotiation in stops-per-resource language with exact-dollar asks and a 1% early-accept bonus. Splits: MISO 3 versus fixed-pay safety, self-negotiation versus eTruckBiz's never-negotiate-alone rule, and drawback versus CAPE refund timing. [Greg Walker — sM254iPKhSo @ 00:00:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Sales Tax Reverse Audit Look-Back Window | 3 years in most states, 4 in some; 7 to 10 years when an old audit stays open | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PM Business Advisors ([ePf76grjr8U @ 00:00:30]) |
-| FedEx MISO Early-Acceptance Bonus | 1% of annual revenue ($10,000 on a $1,000,000 contract) if a MISO is picked within 7 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Route Consultant ([-AnzYDP3LQw @ 00:04:13]) |
-| Largest Workers Comp Audit Recovery Cited | $190,000 for a Kentucky fireplace equipment manufacturer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Greg Walker ([sM254iPKhSo @ 00:02:41]) |
-| CAM Reconciliation Workload Per Location | 4 to over 20 hours and 60 to 500 documents per location | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RE BackOffice ([5wJlP07wwrM @ 00:08:45]) |
+| Sales Tax Reverse Audit Look-Back Window | 3 years in most states, 4 in some; 7 to 10 years when an old audit stays open | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PM Business Advisors — ePf76grjr8U @ 00:00:30] |
+| FedEx MISO Early-Acceptance Bonus | 1% of annual revenue ($10,000 on a $1,000,000 contract) if a MISO is picked within 7 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Route Consultant — -AnzYDP3LQw @ 00:04:13] |
+| Largest Workers Comp Audit Recovery Cited | $190,000 for a Kentucky fireplace equipment manufacturer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Greg Walker — sM254iPKhSo @ 00:02:41] |
+| CAM Reconciliation Workload Per Location | 4 to over 20 hours and 60 to 500 documents per location | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RE BackOffice — 5wJlP07wwrM @ 00:08:45] |
 
 ## Section 1: The Practitioner Consensus: The Other Side Only Audits in Its Own Favor
 

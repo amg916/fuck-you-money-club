@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: detection starts with data you already hold, and the hotline is a supplement. Workman Forensics runs monthly tests and macros on bank feeds and warns that hotline-only shops are already behind. GRF CPAs & Advisors reports hotlines up 16% over ten years but says mail-and-fax intake leaves you behind the eight-ball. Mercia's CSS cut a 30-phone Yorkshire case from a six-month manual estimate to 12 minutes. Koegle Law Group pushes outside investigators because in-house HR carries a shadow of bias, while Protect routes UK reporters to the employer first. The noise is loud. FCA here means the UK Financial Conduct Authority. The IRS whistleblower label is claimed by Joe Banister's no-file argument and by SovereignProductions369's Form 211 court filings. Against both stands Sherry Peel Jackson's four-year sentence for willful failure to file.
+Practitioners converge on one rule: detection starts with data you already hold, and the hotline is a supplement. Workman Forensics runs monthly tests and macros on bank feeds and warns that hotline-only shops are already behind. GRF CPAs & Advisors reports hotlines up 16% over ten years but says mail-and-fax intake leaves you behind the eight-ball. Mercia's CSS cut a 30-phone Yorkshire case from a six-month manual estimate to 12 minutes. Koegle Law Group pushes outside investigators because in-house HR carries a shadow of bias, while Protect routes UK reporters to the employer first. The noise is loud. FCA here means the UK Financial Conduct Authority. The IRS whistleblower label is claimed by Joe Banister's no-file argument and by SovereignProductions369's Form 211 court filings. Against both stands Sherry Peel Jackson's four-year sentence for willful failure to file. [Mercia Asset Management PLC — 5LeNkCDistY @ 00:01:35]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Yorkshire 30-Phone Case Processing Time | 12 minutes vs. a six-month manual estimate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mercia Asset Management PLC ([5LeNkCDistY @ 00:01:35]) |
-| Hotline Growth Over 10 Years | 16% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GRF CPAs & Advisors ([bPsS_B4v7Dw @ 00:23:29]) |
-| Fraud Perpetrators With Prior Convictions | 6% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GRF CPAs & Advisors ([bPsS_B4v7Dw @ 00:22:07]) |
-| Audited H&R Block Returns With Adjustments | 99.9% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Brad Weisman Show ([_ehHXyRo6fI @ 00:18:13]) |
+| Yorkshire 30-Phone Case Processing Time | 12 minutes vs. a six-month manual estimate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mercia Asset Management PLC — 5LeNkCDistY @ 00:01:35] |
+| Hotline Growth Over 10 Years | 16% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GRF CPAs & Advisors — bPsS_B4v7Dw @ 00:23:29] |
+| Fraud Perpetrators With Prior Convictions | 6% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GRF CPAs & Advisors — bPsS_B4v7Dw @ 00:22:07] |
+| Audited H&R Block Returns With Adjustments | 99.9% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Brad Weisman Show — _ehHXyRo6fI @ 00:18:13] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -62,7 +62,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[AscendTMS - The Free (and Best) TMS Software — zALRluYUGLI @ 00:01:21]"
     },
     {
       "id": "ego_bait_directory_badge_arbitrage",
@@ -92,7 +93,8 @@
           "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
           "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
         }
-      ]
+      ],
+      "practitioner_reference": "[Keep Loadings — FbcZES6peVA @ 00:02:38]"
     },
     {
       "id": "freight_detention_audit_contingency",
@@ -122,7 +124,8 @@
           "detection_metric": "Claim approval ratio per carrier and % of audit recovery derived from billing/dim-weight errors vs. GSR",
           "fallback": "Pivot audit rules toward non-waivable dimensional-weight, duplicate-charge, LTL freight class, and contract-rate benchmarking recoveries"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Finance Pro — 29d2gRCN8Ng @ 00:16:15]"
     },
     {
       "id": "fmcsa_dot_inspection_trigger_arbitrage",
@@ -152,7 +155,8 @@
           "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
           "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels"
         }
-      ]
+      ],
+      "practitioner_reference": "[FMCSA REGISTRATION dot com — _6EAOmYcoCY @ 00:01:31]"
     },
     {
       "id": "section_321_de_minimis_bonded_tariff_arbitrage",
@@ -183,7 +187,8 @@
           "detection_metric": "Real-time HTS + Country-of-Origin eligibility screen in the WMS before container booking",
           "fallback": "Focus on non-301 origin goods (Vietnam, India, EU, Bangladesh, Cambodia) where high MFN duties (16%–32% on apparel/footwear/textiles) remain 100% Section 321 exempt, and pair with CBP First-Sale Valuation for remaining SKUs"
         }
-      ]
+      ],
+      "practitioner_reference": "[Drayage Academy — fhPReUtDXkI @ 00:04:54]"
     },
     {
       "id": "authorized_distributor_grey_market_diversion_arbitrage",
@@ -214,7 +219,8 @@
           "detection_metric": "Pre-purchase SKU inspection confirming identical UPC/EAN, multi-language compliant labeling, and identical physical formulation",
           "fallback": "Trade strictly in globally identical universal-packaging SKUs (duty-free prestige fragrances, universal OEM consumables) and sell primarily via direct B2B purchase orders to off-price retail chains and regional wholesalers rather than single-account Amazon storefronts"
         }
-      ]
+      ],
+      "practitioner_reference": "[FreightBrokers — HeiPAKWzLsI @ 00:02:14]"
     },
     {
       "id": "customs_first_sale_rule_valuation_arbitrage",
@@ -245,7 +251,8 @@
           "detection_metric": "Annual pre-audit verification of factory commercial invoices, bank wire proofs, and OECD transfer-pricing benchmark studies",
           "fallback": "Store encrypted factory invoices in a confidential customs-broker escrow vault (so the US buyer never sees the middleman's margin, while CBP auditors have full access) and back every program with a formal customs-counsel opinion letter"
         }
-      ]
+      ],
+      "practitioner_reference": "[MillionsExplained — An8HIad4rIg @ 00:04:47]"
     },
     {
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
@@ -276,7 +283,8 @@
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
-      ]
+      ],
+      "practitioner_reference": "[FreightBrokers — Lpq9AHrz7nQ @ 00:03:47]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -341,7 +349,7 @@
       "subtitle": "Why brokerage beats other startups, owner economics and gross margin vs. take-home, business planning, step-by-step training paths, bootcamp reviews, and onboarding a TMS (AscendTMS, Rose Rocket)",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Freight brokerage operators describe the business as a spread trade financed like a bank. You contract the shipper's rate, buy the truck cheaper, and fund the gap between quick-paying carriers and slow-paying shippers. Matt Krause prices authority, bond premium, BOC-3, UCR, LLC, and contingent cargo at roughly $2,500 to $4,500, and runs the whole tech stack near $300 a month. Victor Mason, Drew Taylor, and FreightBrokers agree that no degree or trucking background is required. They also agree that a narrow niche beats competing head-on with C.H. Robinson. Unit economics run $100 to $600 per load at 10 to 20 percent margin. The disagreements center on time to first revenue (weeks versus nine to twelve months), whether to work at a brokerage first, and whether factoring at 1.5 to 5 percent is a lifeline or a margin killer.",
+      "executive_summary": "Freight brokerage operators describe the business as a spread trade financed like a bank. You contract the shipper's rate, buy the truck cheaper, and fund the gap between quick-paying carriers and slow-paying shippers. Matt Krause prices authority, bond premium, BOC-3, UCR, LLC, and contingent cargo at roughly $2,500 to $4,500, and runs the whole tech stack near $300 a month. Victor Mason, Drew Taylor, and FreightBrokers agree that no degree or trucking background is required. They also agree that a narrow niche beats competing head-on with C.H. Robinson. Unit economics run $100 to $600 per load at 10 to 20 percent margin. The disagreements center on time to first revenue (weeks versus nine to twelve months), whether to work at a brokerage first, and whether factoring at 1.5 to 5 percent is a lifeline or a margin killer. [The Finance Pro — 29d2gRCN8Ng @ 00:16:15]",
       "key_metrics": [
         {
           "label": "All-In Authority Startup Cost",
@@ -349,7 +357,7 @@
           "value": "$2,500-$3,500 (up to $3,500-$4,500 with weaker credit)",
           "confidence": "attributed_practitioner_claim",
           "context": "Sum of the $300 FMCSA fee, BMC-84 premium, BOC-3, $46 UCR, LLC, and contingent cargo. Training costs are kept separate.",
-          "source": "Matt Krause ([afV63okbAMs @ 00:07:50])"
+          "source": "[Matt Krause — afV63okbAMs @ 00:07:50]"
         },
         {
           "label": "Monthly Tech Stack Burn",
@@ -357,7 +365,7 @@
           "value": "~$300/month",
           "confidence": "attributed_practitioner_claim",
           "context": "Load board ~$150, vetting tool $50-$100, TMS ~$25 or free, and phone $30. About two loads, or one $400-margin load, covers it.",
-          "source": "Matt Krause ([bP4Dnpd58PE @ 00:11:44])"
+          "source": "[Matt Krause — bP4Dnpd58PE @ 00:11:44]"
         },
         {
           "label": "Blended Brokerage Margin",
@@ -365,7 +373,7 @@
           "value": "12-18% blended; 8-12% dry van; 20-25% specialized",
           "confidence": "attributed_practitioner_claim",
           "context": "Net revenue, or the spread, by freight type. A $50M gross operation equals a $7.5M business.",
-          "source": "MillionsExplained ([An8HIad4rIg @ 00:00:46])"
+          "source": "[MillionsExplained — An8HIad4rIg @ 00:00:46]"
         },
         {
           "label": "One-Shipper Owner Income",
@@ -373,7 +381,7 @@
           "value": "5 loads/week x $200 = $50,000/year in margin",
           "confidence": "attributed_practitioner_claim",
           "context": "Owner formula of loads times margin times weeks. Five such shippers produce $250K of margin, which is not a paycheck.",
-          "source": "Matt Krause ([VD-td9ERDAU @ 00:02:03])"
+          "source": "[Matt Krause — VD-td9ERDAU @ 00:02:03]"
         }
       ],
       "sections": [
@@ -976,7 +984,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "f522261cb8644f03"
+      "revision": "38c153ecbb674591"
     },
     {
       "id": "Q2",
@@ -990,7 +998,7 @@
       "subtitle": "FMCSA authority types, the MC application step by step, the new registration system, 49 CFR 371 financial-responsibility minimums, 49 CFR 371.3 transaction records, enforcement disputes, and the FMCSA transparency proposal from broker and carrier perspectives",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the MC number is the entry ticket: apply through FMCSA's registration system, pay $300 per authority type, post $75,000 in security via a BMC-84 surety bond or BMC-85 trust, and file a BOC-3 process agent. Since January 16, 2026, security dropping below $75,000 can trigger suspension, with 7 business days to restore it. Bond premiums run $900 to $9,000 based on owner credit. On 49 CFR 371.3, carriers and a state DOT cop agree the records rule is weakly enforced and routinely waived; FMCSA's proposal would require electronic, itemized records within 48 hours. Freight 360, ET Transport and Freight Master Resources push back with margin figures of roughly 8 to 15%, while CDL Shorty and Trucking Justice argue carriers should demand the records.",
+      "executive_summary": "Practitioners agree the MC number is the entry ticket: apply through FMCSA's registration system, pay $300 per authority type, post $75,000 in security via a BMC-84 surety bond or BMC-85 trust, and file a BOC-3 process agent. Since January 16, 2026, security dropping below $75,000 can trigger suspension, with 7 business days to restore it. Bond premiums run $900 to $9,000 based on owner credit. On 49 CFR 371.3, carriers and a state DOT cop agree the records rule is weakly enforced and routinely waived; FMCSA's proposal would require electronic, itemized records within 48 hours. Freight 360, ET Transport and Freight Master Resources push back with margin figures of roughly 8 to 15%, while CDL Shorty and Trucking Justice argue carriers should demand the records. [Matt Krause — WsoJiATaDqk @ 00:04:52]",
       "key_metrics": [
         {
           "label": "Broker financial security minimum",
@@ -998,7 +1006,7 @@
           "value": "$75,000 surety bond or trust fund agreement",
           "confidence": "attributed_practitioner_claim",
           "context": "FMCSA states brokers and freight forwarders must have either a surety bond filed by an insurance company or a trust fund agreement filed by a financial institution in the amount of $75,000.",
-          "source": "FMCSA ([qJ2zB-OEb8o @ 00:08:35])"
+          "source": "[FMCSA — qJ2zB-OEb8o @ 00:08:35]"
         },
         {
           "label": "Application fee per authority type",
@@ -1006,7 +1014,7 @@
           "value": "$300 per authority type",
           "confidence": "attributed_practitioner_claim",
           "context": "Fee paid when registering in MOTIS, which replaced the old FMCSA sites in May 2026; applying is not the same as being approved.",
-          "source": "The Broker Intellect ([5TtQ4-VoZuI @ 00:02:25])"
+          "source": "[The Broker Intellect — 5TtQ4-VoZuI @ 00:02:25]"
         },
         {
           "label": "Surety bond premium range",
@@ -1014,7 +1022,7 @@
           "value": "$900 to $9,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Credit-based bond premiums Oscar has seen; every owner signs and the bond works like a fronted loan that is owed back.",
-          "source": "Truckers Authority ([jyVHYDl8PgQ @ 00:17:24])"
+          "source": "[Truckers Authority — jyVHYDl8PgQ @ 00:17:24]"
         },
         {
           "label": "Proposed transaction records turnaround",
@@ -1022,7 +1030,7 @@
           "value": "48 hours",
           "confidence": "attributed_practitioner_claim",
           "context": "The proposal suggested brokers provide requested transaction records within 48 hours, electronically; nothing has officially changed and it is not a final rule.",
-          "source": "thatDOTcop ([9gNEc3GjPKA @ 00:06:41])"
+          "source": "[thatDOTcop — 9gNEc3GjPKA @ 00:06:41]"
         }
       ],
       "sections": [
@@ -1619,7 +1627,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "0fdc3a3b437c92c4"
+      "revision": "da082af5cd2d2edb"
     },
     {
       "id": "Q3",
@@ -1633,7 +1641,7 @@
       "subtitle": "What the bond does and doesn't protect, BMC-84 surety bond vs. BMC-85 trust fund, premium costs by credit with real examples, choosing a surety company, filing through Motus, and the FMCSA bond rule change",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Freight brokers cannot activate authority without $75,000 in FMCSA financial security, and practitioners agree almost nobody posts that in cash: the BMC-84 surety bond costs a credit-driven annual premium, while the BMC-85 trust ties up the full $75,000. Speakers hammer one point repeatedly: the bond protects carriers, not the broker. The surety pays valid claims and claws every dollar back. Street pricing runs from roughly $900 to $975 a year for strong credit, with 1.3% cited as the best rate on the market, up to $8,000 to $10,000 for sub-600 scores. Brandon Scott cut a $3,000 first-year premium to $1,500 by renegotiating at renewal, and Freight Broker TV says to quote the bond before filing authority. The disagreements center on BMC-85 safety, whether rookies can get bonded at all, and whether the seven-day replenishment rule actually protects carriers.",
+      "executive_summary": "Freight brokers cannot activate authority without $75,000 in FMCSA financial security, and practitioners agree almost nobody posts that in cash: the BMC-84 surety bond costs a credit-driven annual premium, while the BMC-85 trust ties up the full $75,000. Speakers hammer one point repeatedly: the bond protects carriers, not the broker. The surety pays valid claims and claws every dollar back. Street pricing runs from roughly $900 to $975 a year for strong credit, with 1.3% cited as the best rate on the market, up to $8,000 to $10,000 for sub-600 scores. Brandon Scott cut a $3,000 first-year premium to $1,500 by renegotiating at renewal, and Freight Broker TV says to quote the bond before filing authority. The disagreements center on BMC-85 safety, whether rookies can get bonded at all, and whether the seven-day replenishment rule actually protects carriers. [FreightBrokers — yiDO9s6ArZU @ 00:02:52]",
       "key_metrics": [
         {
           "label": "Required Broker Financial Security",
@@ -1641,7 +1649,7 @@
           "value": "$75,000 bond amount, paid as a percentage premium rather than in cash",
           "confidence": "attributed_practitioner_claim",
           "context": "Dennis Brown says the biggest beginner mistake is thinking they must write a $75,000 check, when the actual cost is only a percentage of the bond amount.",
-          "source": "FreightBrokers ([yiDO9s6ArZU @ 00:01:01])"
+          "source": "[FreightBrokers — yiDO9s6ArZU @ 00:01:01]"
         },
         {
           "label": "Best Premium Rate On The Market",
@@ -1649,7 +1657,7 @@
           "value": "1.3% rate = $975 per year; poor or limited credit at 4.6% = $3,450",
           "confidence": "attributed_practitioner_claim",
           "context": "Surety Bonds Direct says they routinely see rates from just above 1% to 5%, and calls 1.3% currently the best rate on the market.",
-          "source": "Surety Bonds Direct ([tkM7CbVBoC0 @ 00:01:35])"
+          "source": "[Surety Bonds Direct — tkM7CbVBoC0 @ 00:01:35]"
         },
         {
           "label": "Negotiated Renewal Savings",
@@ -1657,7 +1665,7 @@
           "value": "$3,000 per year ($750 per quarter) cut to $1,500 per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Brandon Scott accepted the first $3,000 quote despite great credit. After paying carriers for a while, they reapplied at the end of the term and negotiated the premium down by half.",
-          "source": "Brandon Scott ([lzC0i5OReRU @ 00:05:18])"
+          "source": "[Brandon Scott — lzC0i5OReRU @ 00:05:18]"
         },
         {
           "label": "Replenishment Window Before Suspension",
@@ -1665,7 +1673,7 @@
           "value": "7 calendar days",
           "confidence": "attributed_practitioner_claim",
           "context": "Truckadium reads the FMCSA rule: if available security falls below $75,000 and is not replenished within seven calendar days, FMCSA suspends the operating authority.",
-          "source": "Truckadium ([1YErjMy4aFQ @ 00:02:02])"
+          "source": "[Truckadium — 1YErjMy4aFQ @ 00:02:02]"
         }
       ],
       "sections": [
@@ -1969,12 +1977,12 @@
       "pull_quote": "\"The bond gets you in the game, but good systems keep you in the game.\" -- FreightBrokers (yiDO9s6ArZU @ 00:02:52).",
       "diagram_id": "diag-03-bond-premium-ladder",
       "action_checklist": [
-        "Square away your personal credit before applying, because with no business credit established the surety prices the bond off your personal score (Brandon Scott, lzC0i5OReRU @ 00:04:05).",
-        "Pull a BMC-84 quote through a bonding company's online form before filing authority; expect a quote back within 24 to 48 hours (Freight Broker TV, wSNSmdThc6A @ 00:05:15).",
-        "Shop the rate across several providers and ask every one for their best yearly price before paying (Freightskills, UfDvLSjdYbE @ 00:05:24).",
-        "Run the filing stack in order: OP-1 with the $300 fee, the $75,000 BMC-84 or BMC-85, the BOC-3 process agent, then unified carrier registration (ZipBonds, wD5QFpyjlRY @ 00:00:58).",
-        "In Motus, verify the regulated entity and create a separate BMC-84 or BMC-85 filing for each authority under the USDOT number (FMCSA, B48yGdlbTbo @ 00:01:22).",
-        "Keep the bond untouched by paying carriers on time, invoicing shippers quickly, using written agreements, and avoiding customers unlikely to pay (FreightBrokers, yiDO9s6ArZU @ 00:02:38)."
+        "Square away your personal credit before applying, because with no business credit established the surety prices the bond off your personal score (Brandon Scott, lzC0i5OReRU @ 00:04:05). [Brandon Scott — lzC0i5OReRU @ 00:05:03]",
+        "Pull a BMC-84 quote through a bonding company's online form before filing authority; expect a quote back within 24 to 48 hours (Freight Broker TV, wSNSmdThc6A @ 00:05:15). [Truckadium — 1YErjMy4aFQ @ 00:02:02]",
+        "Shop the rate across several providers and ask every one for their best yearly price before paying (Freightskills, UfDvLSjdYbE @ 00:05:24). [Truckadium — 1YErjMy4aFQ @ 00:02:02]",
+        "Run the filing stack in order: OP-1 with the $300 fee, the $75,000 BMC-84 or BMC-85, the BOC-3 process agent, then unified carrier registration (ZipBonds, wD5QFpyjlRY @ 00:00:58). [ZipBonds — wD5QFpyjlRY @ 00:01:41]",
+        "In Motus, verify the regulated entity and create a separate BMC-84 or BMC-85 filing for each authority under the USDOT number (FMCSA, B48yGdlbTbo @ 00:01:22). [FMCSA — B48yGdlbTbo @ 00:01:22]",
+        "Keep the bond untouched by paying carriers on time, invoicing shippers quickly, using written agreements, and avoiding customers unlikely to pay (FreightBrokers, yiDO9s6ArZU @ 00:02:38). [FreightBrokers — yiDO9s6ArZU @ 00:02:52]"
       ],
       "statutory_citations": [
         {
@@ -2272,7 +2280,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "e671c6b7c1e5dcd5"
+      "revision": "71e3f312b154c9c0"
     },
     {
       "id": "Q4",
@@ -2286,7 +2294,7 @@
       "subtitle": "Choosing the first path, becoming an agent with no MC, commission splits and 100%-commission models, cradle-to-grave realities, the grit test, and agent success stories including a $500K/month build",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Freight agents and brokers split the same load differently. Practitioners agree the broker holds MC authority, the $75K bond, the back office and the credit risk. The agent is the front-end salesperson, paid a share of margin and never of gross. Splits cluster at 50 to 70%: new agents sit near 50%, while agents who bring shippers or volume reach 60 to 70%. In Matt Krause's math, a $300 margin pays an agent $180. Five shippers pay an agent $4,500 a week against $7,500 for an owner, but the owner carries $2,500 to $3,500 in startup costs plus factoring, insurance and receivables that can stretch to 65 days. Dennis Brown pegs top-100 broker margins at 14.99%. The disagreements center on book ownership, non-competes, Eagle Express's 100% commission with a 5% gross fee, and whether new brokers should ever recruit agents.",
+      "executive_summary": "Freight agents and brokers split the same load differently. Practitioners agree the broker holds MC authority, the $75K bond, the back office and the credit risk. The agent is the front-end salesperson, paid a share of margin and never of gross. Splits cluster at 50 to 70%: new agents sit near 50%, while agents who bring shippers or volume reach 60 to 70%. In Matt Krause's math, a $300 margin pays an agent $180. Five shippers pay an agent $4,500 a week against $7,500 for an owner, but the owner carries $2,500 to $3,500 in startup costs plus factoring, insurance and receivables that can stretch to 65 days. Dennis Brown pegs top-100 broker margins at 14.99%. The disagreements center on book ownership, non-competes, Eagle Express's 100% commission with a 5% gross fee, and whether new brokers should ever recruit agents. [Matt Krause — hhT4X32MspU @ 00:03:28]",
       "key_metrics": [
         {
           "label": "Agent Take on a $300 Margin",
@@ -2294,7 +2302,7 @@
           "value": "$180 to the agent, $120 to the brokerage at a 60% split",
           "confidence": "attributed_practitioner_claim",
           "context": "Shipper pays $2,000 and the carrier gets $1,700. The split is always taken from margin, never from gross.",
-          "source": "Matt Krause ([hhT4X32MspU @ 00:01:29])"
+          "source": "[Matt Krause — hhT4X32MspU @ 00:01:29]"
         },
         {
           "label": "Top-100 Brokerage Average Margin",
@@ -2302,7 +2310,7 @@
           "value": "14.99%",
           "confidence": "attributed_practitioner_claim",
           "context": "Dennis Brown's analysis of $70B in 2024 freight spend across the top 100 brokerages.",
-          "source": "FreightBrokers ([6bYvpf5qJSY @ 00:10:08])"
+          "source": "[FreightBrokers — 6bYvpf5qJSY @ 00:10:08]"
         },
         {
           "label": "Owner Startup Cost vs Agent Startup Cost",
@@ -2310,7 +2318,7 @@
           "value": "$2,500 to $3,500 for an owner vs roughly $0 for an agent",
           "confidence": "attributed_practitioner_claim",
           "context": "Owner total includes the $300 federal filing and a $20 to $100 process agent. An agent may only need a background check.",
-          "source": "Matt Krause ([hhT4X32MspU @ 00:08:29])"
+          "source": "[Matt Krause — hhT4X32MspU @ 00:08:29]"
         },
         {
           "label": "Veteran Agent Split",
@@ -2318,7 +2326,7 @@
           "value": "About 67% of profit",
           "confidence": "attributed_practitioner_claim",
           "context": "Connor Harutyunyan, an ALG agent. New agents typically start near 50%, some brokerages pay 40%, and tenured high-volume agents reach 60 to 70%.",
-          "source": "FreightBrokers ([jgNUpO0VPws @ 01:04:08])"
+          "source": "[FreightBrokers — jgNUpO0VPws @ 01:04:08]"
         }
       ],
       "sections": [
@@ -2921,7 +2929,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "8f2d23d9fb02b02d"
+      "revision": "4b1c201f40f3c8de"
     },
     {
       "id": "Q5",
@@ -2935,7 +2943,7 @@
       "subtitle": "Free lead sources and 30,000-lead lists, the \"one shipper away\" concept, 10–20 daily touches without cold calling, what shippers really want, saturation vs. weak pitches, and live Q&A coaching on landing first freight",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Dennis Brown (Freight Broker Boot Camp, $200M+ brokered 2003-2016), Matt Krause, and Victor Mason converge on one thesis: brokerage is a sales business first, and a startup wins by niching down, building a tight prospect list, and asking for the hardest freight rather than cutting rates. Brown's math says 5-10 small-to-midsize shippers produce six figures; Krause pegs one shipper at 5 loads/week x $200 at $1,000/week and roughly 300 touches per month per yes. The stack is free Apollo, Keychain.com, LinkedIn People tabs, and Lusha for emails, worked through phone, email, LinkedIn, and face-to-face with 8-12 touches to close. They split on volume: Brown pushes 50-75 quality touches daily and 90%+ of time prospecting, while Krause runs 10-20 nightly touches after burning out at 100 a day.",
+      "executive_summary": "Dennis Brown (Freight Broker Boot Camp, $200M+ brokered 2003-2016), Matt Krause, and Victor Mason converge on one thesis: brokerage is a sales business first, and a startup wins by niching down, building a tight prospect list, and asking for the hardest freight rather than cutting rates. Brown's math says 5-10 small-to-midsize shippers produce six figures; Krause pegs one shipper at 5 loads/week x $200 at $1,000/week and roughly 300 touches per month per yes. The stack is free Apollo, Keychain.com, LinkedIn People tabs, and Lusha for emails, worked through phone, email, LinkedIn, and face-to-face with 8-12 touches to close. They split on volume: Brown pushes 50-75 quality touches daily and 90%+ of time prospecting, while Krause runs 10-20 nightly touches after burning out at 100 a day. [Matt Krause — NF0itNMuQvY @ 00:01:48]",
       "key_metrics": [
         {
           "label": "Shippers Needed for a Six-Figure Book",
@@ -2943,7 +2951,7 @@
           "value": "5-10 active small-to-midsize shippers",
           "confidence": "attributed_practitioner_claim",
           "context": "Brown contrasts brokerage with real estate, insurance, or a restaurant, which need thousands of customers; a handful of active shippers produces six figures in profit.",
-          "source": "FreightBrokers ([kc6-g1EZ0Fk @ 00:07:05])"
+          "source": "[FreightBrokers — kc6-g1EZ0Fk @ 00:07:05]"
         },
         {
           "label": "Touches to Close a Shipper",
@@ -2951,7 +2959,7 @@
           "value": "8-12 touches (B2B norm); 6-8 reasonable",
           "confidence": "attributed_practitioner_claim",
           "context": "Brown says a shipper close never happens on the first call and follow-up across channels carries the deal.",
-          "source": "FreightBrokers ([kc6-g1EZ0Fk @ 00:35:58])"
+          "source": "[FreightBrokers — kc6-g1EZ0Fk @ 00:35:58]"
         },
         {
           "label": "Startup Margin Target and Floor",
@@ -2959,7 +2967,7 @@
           "value": "10-15% target; $100 minimum per load",
           "confidence": "attributed_practitioner_claim",
           "context": "Brown puts full-truckload margins at 10-20% and tells new brokers to aim for 10-15% with a $100-per-load minimum.",
-          "source": "FreightBrokers ([dciVQpw-BWM @ 00:25:57])"
+          "source": "[FreightBrokers — dciVQpw-BWM @ 00:25:57]"
         },
         {
           "label": "Touches per Shipper Yes",
@@ -2967,7 +2975,7 @@
           "value": "About 300 touches/month for one yes",
           "confidence": "attributed_practitioner_claim",
           "context": "Krause pairs this with one shipper at 5 loads/week x $200 = $1,000/week, and five shippers = $5,000/week.",
-          "source": "Matt Krause ([NF0itNMuQvY @ 00:02:21])"
+          "source": "[Matt Krause — NF0itNMuQvY @ 00:02:21]"
         }
       ],
       "sections": [
@@ -3648,7 +3656,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "87aa4a5042f6a292"
+      "revision": "e881340cfc7dde03"
     },
     {
       "id": "Q6",
@@ -3662,7 +3670,7 @@
       "subtitle": "Scripts and 6-step call structure, lessons from 23,000 cold calls, tone and pacing, \"we don't use brokers\" and other objections, live call breakdowns, post-first-load follow-up scripts, and how cold calls plus service built a $50M brokerage",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Phone-built freight brokers agree on the fundamentals: dial daily (Dennis Brown sets 50 calls as the floor), sell reliability and trust instead of the lowest rate, listen far more than you talk, stand up, and rehearse by recording yourself. The street mechanics are precise. Brown opens with \"you're most likely going to hate me, I'm a freight broker,\" while Matt Krause asks for help and cites Gong data showing \"did I catch you at a bad time\" books under 1%. Objections get scripted answers, pauses, and diagnostic questions; one \"we don't use brokers\" prospect became a $150 test load and roughly $20,000 a year in profit. Practitioners split on the close: Krause asks only for a saved backup number, Freight 360 asks for the business on call one, and Sales Scripter books a second meeting.",
+      "executive_summary": "Phone-built freight brokers agree on the fundamentals: dial daily (Dennis Brown sets 50 calls as the floor), sell reliability and trust instead of the lowest rate, listen far more than you talk, stand up, and rehearse by recording yourself. The street mechanics are precise. Brown opens with \"you're most likely going to hate me, I'm a freight broker,\" while Matt Krause asks for help and cites Gong data showing \"did I catch you at a bad time\" books under 1%. Objections get scripted answers, pauses, and diagnostic questions; one \"we don't use brokers\" prospect became a $150 test load and roughly $20,000 a year in profit. Practitioners split on the close: Krause asks only for a saved backup number, Freight 360 asks for the business on call one, and Sales Scripter books a second meeting. [Sales Scripter — 6W1ym-1hlkc @ 00:03:54]",
       "key_metrics": [
         {
           "label": "Minimum daily prospecting calls",
@@ -3670,7 +3678,7 @@
           "value": "50 calls per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Dennis Brown's baseline for brokers; those who stop prospecting stop growing",
-          "source": "FreightBrokers ([BCLv7SfCxIo @ 00:33:36])"
+          "source": "[FreightBrokers — BCLv7SfCxIo @ 00:33:36]"
         },
         {
           "label": "Booking rate of the 'bad time' opener",
@@ -3678,7 +3686,7 @@
           "value": "Under 1%, 40% worse than average",
           "confidence": "attributed_practitioner_claim",
           "context": "Krause cites Gong data on the opener \"did I catch you at a bad time\"",
-          "source": "Matt Krause ([r0gf3CDabxw @ 00:09:19])"
+          "source": "[Matt Krause — r0gf3CDabxw @ 00:09:19]"
         },
         {
           "label": "Test load to lifetime account value",
@@ -3686,7 +3694,7 @@
           "value": "$150 first-load gross profit; about $20,000/year and over $100,000 across 5+ years",
           "confidence": "attributed_practitioner_claim",
           "context": "Pet food shipper who opened with \"we don't use brokers\" and was won with one test load",
-          "source": "FreightBrokers ([knW5LzcUJIw @ 00:04:45])"
+          "source": "[FreightBrokers — knW5LzcUJIw @ 00:04:45]"
         },
         {
           "label": "Mentee Fortune 500 win",
@@ -3694,7 +3702,7 @@
           "value": "10 shipments a week at a 20% margin",
           "confidence": "attributed_practitioner_claim",
           "context": "Krause's mentee Daniel landed a Fortune 500 manufacturer and had several steady clients within 6 months",
-          "source": "Matt Krause ([LNT0OaH1J8s @ 00:25:59])"
+          "source": "[Matt Krause — LNT0OaH1J8s @ 00:25:59]"
         }
       ],
       "sections": [
@@ -4313,7 +4321,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "2e171e11bf1d5e94"
+      "revision": "d8e2a1838988a18d"
     },
     {
       "id": "Q7",
@@ -4327,7 +4335,7 @@
       "subtitle": "The four key numbers for pricing a first load, DAT/Truckstop rate data, freight pricing AI, how brokers think on rate calls, TMS operations workflows, invoicing and margin, quick pay vs. factoring",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Brokers price from the truck up. They collect every load detail, pull DAT and FreightWaves lane data from several sources, fix an expected buy rate, and only then add margin. ShipLeague quotes about $1,850 on a lane where the truck should take about $1,700 and calls 15% standard. FreightBrokers works four numbers ($1,300 buy, $250 target, $1,550 sell, $1,350 ceiling) and books the truck at $1,325. Every money-side speaker separates gross from net and profit from cash: a $300 gross becomes $225 net, and 30-to-90-day terms force a choice. Quick pay costs 1-5% and covers one broker's loads. Factoring costs roughly 3-5% and advances 80-90% inside 24 hours. Practitioners split on quick pay versus factoring, on which AscendTMS perks are free, and on whether factoring rescues a thin operation or just helps it lose money faster.",
+      "executive_summary": "Brokers price from the truck up. They collect every load detail, pull DAT and FreightWaves lane data from several sources, fix an expected buy rate, and only then add margin. ShipLeague quotes about $1,850 on a lane where the truck should take about $1,700 and calls 15% standard. FreightBrokers works four numbers ($1,300 buy, $250 target, $1,550 sell, $1,350 ceiling) and books the truck at $1,325. Every money-side speaker separates gross from net and profit from cash: a $300 gross becomes $225 net, and 30-to-90-day terms force a choice. Quick pay costs 1-5% and covers one broker's loads. Factoring costs roughly 3-5% and advances 80-90% inside 24 hours. Practitioners split on quick pay versus factoring, on which AscendTMS perks are free, and on whether factoring rescues a thin operation or just helps it lose money faster. [FreightBrokers — Lpq9AHrz7nQ @ 00:03:47]",
       "key_metrics": [
         {
           "label": "Standard Broker Margin on a Quoted Lane",
@@ -4335,7 +4343,7 @@
           "value": "15% (about $1,850 quoted against about $1,700 expected truck pay)",
           "confidence": "attributed_practitioner_claim",
           "context": "Margin applied on a 766-mile Atlanta, GA to Vineland, NJ van lane priced off DAT RateView 30-day and 7-day data",
-          "source": "ShipLeague ([rMpa5pbBWtI @ 00:04:10])"
+          "source": "[ShipLeague — rMpa5pbBWtI @ 00:04:10]"
         },
         {
           "label": "Net Profit Kept From a $300 Gross Margin",
@@ -4343,7 +4351,7 @@
           "value": "$225 net after about $75 of expenses",
           "confidence": "attributed_practitioner_claim",
           "context": "A $2,100 shipper rate and an $1,800 carrier rate, less load board, TMS, insurance, bond, phones, accounting and factoring costs",
-          "source": "FreightBrokers ([Lpq9AHrz7nQ @ 00:05:20])"
+          "source": "[FreightBrokers — Lpq9AHrz7nQ @ 00:05:20]"
         },
         {
           "label": "Broker Quick Pay Fee and Speed",
@@ -4351,7 +4359,7 @@
           "value": "1-5% fee for payment in 2-7 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Quick pay replaces standard 30-60 day terms but only applies to that one broker's loads",
-          "source": "Porter Capital ([iJE2rZFL57E @ 00:00:13])"
+          "source": "[Porter Capital — iJE2rZFL57E @ 00:00:13]"
         },
         {
           "label": "Factoring Advance Rate and Funding Window",
@@ -4359,7 +4367,7 @@
           "value": "About 80-90% advanced, usually within 24 hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Factor advances most of the invoice, collects from the customer, deducts its fee and remits the remainder",
-          "source": "Porter Capital ([R4i90VgyHqk @ 00:00:00])"
+          "source": "[Porter Capital — R4i90VgyHqk @ 00:00:00]"
         }
       ],
       "sections": [
@@ -4962,7 +4970,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "767187a2d568f82c"
+      "revision": "797d797ca098bc78"
     },
     {
       "id": "Q8",
@@ -4976,7 +4984,7 @@
       "subtitle": "Spot vs. contract rates, tender rejection rates, weekly DAT hot-market and lane updates, diesel and truck-capacity shifts, and DAT vs. Truckstop by equipment type",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners reading the freight market run one loop: pull national averages, read tender rejections and load-to-truck ratios, then verify every hot map by searching real loads. Trucking Made Successful shows rejected contract freight hits the spot board in three to five days, so SONAR rejection maps work as a short-range rate forecast. Bobby Loads sets targets above DAT averages, at $3.40-$3.50 for dry van and $4-plus for flatbed, and chases $1,600-$2,000 days through short runs between hot markets like Chicago, Memphis, and the South, while dodging the West Coast and New England. Logistics Today reports 14% rejections and $6.35 diesel squeezing capacity. The splits come on contract versus spot, where Guy in a Truck weighs a $2.25 all-miles nursery contract against spot upside, and on DAT versus Truckstop, where operators disagree over analytics, specialized loads, and price.",
+      "executive_summary": "Practitioners reading the freight market run one loop: pull national averages, read tender rejections and load-to-truck ratios, then verify every hot map by searching real loads. Trucking Made Successful shows rejected contract freight hits the spot board in three to five days, so SONAR rejection maps work as a short-range rate forecast. Bobby Loads sets targets above DAT averages, at $3.40-$3.50 for dry van and $4-plus for flatbed, and chases $1,600-$2,000 days through short runs between hot markets like Chicago, Memphis, and the South, while dodging the West Coast and New England. Logistics Today reports 14% rejections and $6.35 diesel squeezing capacity. The splits come on contract versus spot, where Guy in a Truck weighs a $2.25 all-miles nursery contract against spot upside, and on DAT versus Truckstop, where operators disagree over analytics, specialized loads, and price. [Logistics Today — 5cyp2cCCUiA @ 00:01:10]",
       "key_metrics": [
         {
           "label": "Rejected Freight Lag to the Spot Board",
@@ -4984,7 +4992,7 @@
           "value": "3 to 5 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Miranda reports that rejected contract tenders reach the spot market in three to five days, which turns the SONAR rejection map into a short-range forecast.",
-          "source": "Trucking Made Successful ([ZlWGSiCM45c @ 00:08:43])"
+          "source": "[Trucking Made Successful — ZlWGSiCM45c @ 00:08:43]"
         },
         {
           "label": "Tender Rejection Rate in the Q4 2026 Squeeze",
@@ -4992,7 +5000,7 @@
           "value": "About 14%; contract rates up 18%; backup carriers about 22% more",
           "confidence": "attributed_practitioner_claim",
           "context": "SONAR rejection and contract-rate readings during the $6.35 diesel period, summarized as contracts catching up.",
-          "source": "Logistics Today ([5cyp2cCCUiA @ 00:02:10])"
+          "source": "[Logistics Today — 5cyp2cCCUiA @ 00:02:10]"
         },
         {
           "label": "Dry Van Target Above the National Average",
@@ -5000,7 +5008,7 @@
           "value": "$3.40-$3.50/mile against a $3.03 national average",
           "confidence": "attributed_practitioner_claim",
           "context": "DAT national dry van average compared with the rate Bobby Loads expects in good markets; flatbed target about $4 against $3.66.",
-          "source": "Bobby Loads ([Gz22R2KL_e4 @ 00:00:23])"
+          "source": "[Bobby Loads — Gz22R2KL_e4 @ 00:00:23]"
         },
         {
           "label": "Dry Van Daily Gross Target",
@@ -5008,7 +5016,7 @@
           "value": "$1,600-$2,000 or more per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Daily gross goal reached by running short hops between good markets instead of big miles into weak areas.",
-          "source": "Bobby Loads ([2vUXF3RIbqg @ 00:05:20])"
+          "source": "[Bobby Loads — 2vUXF3RIbqg @ 00:05:20]"
         }
       ],
       "sections": [
@@ -5585,7 +5593,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "157ade9bf75b3b82"
+      "revision": "74ed4aed8f1643ce"
     },
     {
       "id": "Q9",
@@ -5599,7 +5607,7 @@
       "subtitle": "Reefer basics for new brokers, booking differences by trailer type, oversize/heavy-haul pay, container drayage from port pickup to empty return, intermodal lane bidding, and load-board search walkthroughs",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators working van, reefer, flatbed, heavy haul and drayage agree that dry van is the weakest seat and that margin sits in equipment and paperwork most operators avoid. Chief Carriers reports a 15-truck heavy-haul carrier near $8 million in revenue, almost double a regular flatbed operation. Reefer and flatbed are priced like van but booked off tighter checklists covering commodity, temperature, dimensions and securement. Load-board operators grade posts on true rate over all miles, deadhead and broker pay history, with Cole Fairbrook calling $2.35 a mile a loss. Drayage runs on SCAC, UIIA, TWIC, last free dates and empty returns, and one live intermodal bid landed at $1,450 on 600 round-trip miles plus accessorials. Disagreements cover what a SCAC costs and whether brokers strictly need one, LoadMatch's value, and whether to bid high or anchor to recent runs.",
+      "executive_summary": "Operators working van, reefer, flatbed, heavy haul and drayage agree that dry van is the weakest seat and that margin sits in equipment and paperwork most operators avoid. Chief Carriers reports a 15-truck heavy-haul carrier near $8 million in revenue, almost double a regular flatbed operation. Reefer and flatbed are priced like van but booked off tighter checklists covering commodity, temperature, dimensions and securement. Load-board operators grade posts on true rate over all miles, deadhead and broker pay history, with Cole Fairbrook calling $2.35 a mile a loss. Drayage runs on SCAC, UIIA, TWIC, last free dates and empty returns, and one live intermodal bid landed at $1,450 on 600 round-trip miles plus accessorials. Disagreements cover what a SCAC costs and whether brokers strictly need one, LoadMatch's value, and whether to bid high or anchor to recent runs. [Dispatch Desk USA — w4fpPCLZG_I @ 00:07:18]",
       "key_metrics": [
         {
           "label": "Heavy-haul carrier revenue on 15 trucks",
@@ -5607,7 +5615,7 @@
           "value": "About $8 million in one year",
           "confidence": "attributed_practitioner_claim",
           "context": "Owner who grew from one night-shift truck to 15 trucks; Chief Carriers says that is almost double what a regular flatbed carrier does",
-          "source": "Chief Carriers ([7kg1eMOTev8 @ 00:06:08])"
+          "source": "[Chief Carriers — 7kg1eMOTev8 @ 00:06:08]"
         },
         {
           "label": "Live intermodal bid, Houston port to Wylie TX",
@@ -5615,7 +5623,7 @@
           "value": "$1,450 linehaul on 600 round-trip miles",
           "confidence": "attributed_practitioner_claim",
           "context": "Market math of 600 x $2.80 = $1,680 judged too high; bid anchored to a nearby Grapevine run at about $1,400 less than two weeks earlier",
-          "source": "Dispatching & Intermodal Training ([SvfUq9Udy60 @ 00:06:30])"
+          "source": "[Dispatching & Intermodal Training — SvfUq9Udy60 @ 00:06:30]"
         },
         {
           "label": "CMA reefer demurrage exposure, NY/NJ",
@@ -5623,7 +5631,7 @@
           "value": "About $13,000 over 14 days",
           "confidence": "attributed_practitioner_claim",
           "context": "3 free days, then $690/day, then $895, then $1,040 per day on a reefer container",
-          "source": "Victor Mason ([o2G4zRoNHt4 @ 01:16:57])"
+          "source": "[Victor Mason — o2G4zRoNHt4 @ 01:16:57]"
         },
         {
           "label": "Dry van break-even floor",
@@ -5631,7 +5639,7 @@
           "value": "$2.35/mi is pretty much a loss; must be over 250",
           "confidence": "attributed_practitioner_claim",
           "context": "Rate floor applied while screening DAT and Truckstop posts out of Birmingham; 263 called barely above break-even",
-          "source": "Cole Fairbrook ([bEWh0t-c_5o @ 00:20:05])"
+          "source": "[Cole Fairbrook — bEWh0t-c_5o @ 00:20:05]"
         }
       ],
       "sections": [
@@ -6250,7 +6258,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "985116af4d9de7da"
+      "revision": "77972abccc2452ce"
     },
     {
       "id": "Q10",
@@ -6264,7 +6272,7 @@
       "subtitle": "Definitions and differences, carrier tactics for getting paid, broker obligations and policies, rate disputes, dispatcher responsibility, and how brokers profit from or lose on accessorials",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Carriers, dispatchers and brokers converge on one rule: if detention, layover and TONU terms are not in the rate confirmation or broker-carrier agreement before the truck rolls, the money is mostly gone. The street baseline is two free hours, then roughly $30-$75 per hour, with $50 cited most often by brokers. TONU clusters at $150-$200, and layover runs anywhere from $100 per night to $500 or more. Collection is a documentation game: timestamped arrival emails, warnings before free time expires, in/out times on the bill of lading, and invoices chased until paid. The fights are over who eats the cost when the shipper refuses. Some brokers pay from their own pocket, others pay only what the customer approves. The other split is whether brokers should pass accessorials through at cost or mark them up for margin.",
+      "executive_summary": "Carriers, dispatchers and brokers converge on one rule: if detention, layover and TONU terms are not in the rate confirmation or broker-carrier agreement before the truck rolls, the money is mostly gone. The street baseline is two free hours, then roughly $30-$75 per hour, with $50 cited most often by brokers. TONU clusters at $150-$200, and layover runs anywhere from $100 per night to $500 or more. Collection is a documentation game: timestamped arrival emails, warnings before free time expires, in/out times on the bill of lading, and invoices chased until paid. The fights are over who eats the cost when the shipper refuses. Some brokers pay from their own pocket, others pay only what the customer approves. The other split is whether brokers should pass accessorials through at cost or mark them up for margin. [Think Trucking — uHIZpxSLN-c @ 00:09:27]",
       "key_metrics": [
         {
           "label": "Industry-Standard Detention Policy",
@@ -6272,7 +6280,7 @@
           "value": "$50 per hour after 2 hours free",
           "confidence": "attributed_practitioner_claim",
           "context": "A broker's stated view of the typical, fair detention policy that brokers should adopt and carriers should demand on the rate con",
-          "source": "ShipLeague ([OzmQFxT30NM @ 00:03:56])"
+          "source": "[ShipLeague — OzmQFxT30NM @ 00:03:56]"
         },
         {
           "label": "Published Detention Rate Band",
@@ -6280,7 +6288,7 @@
           "value": "$30 to $75 per hour",
           "confidence": "attributed_practitioner_claim",
           "context": "Standard hourly detention band, paid in half-hour or hourly increments after two free hours",
-          "source": "Think Trucking ([uHIZpxSLN-c @ 00:00:52])"
+          "source": "[Think Trucking — uHIZpxSLN-c @ 00:00:52]"
         },
         {
           "label": "Common-Practice TONU",
@@ -6288,7 +6296,7 @@
           "value": "$150 flat",
           "confidence": "attributed_practitioner_claim",
           "context": "Typical truck-order-not-used payment regardless of whether the driver deadheaded two miles or 200 miles to the pickup",
-          "source": "Never Stop Trucking ([tvnlRLMXRJ4 @ 00:07:20])"
+          "source": "[Never Stop Trucking — tvnlRLMXRJ4 @ 00:07:20]"
         },
         {
           "label": "Negotiated TONU Win",
@@ -6296,7 +6304,7 @@
           "value": "$540",
           "confidence": "attributed_practitioner_claim",
           "context": "TONU a dispatcher collected after flagging cancellation risk when the broker moved the pickup, versus the $150 default offer",
-          "source": "Pauline Nabacwa ([fpu1Fhdo9Vs @ 00:09:13])"
+          "source": "[Pauline Nabacwa — fpu1Fhdo9Vs @ 00:09:13]"
         }
       ],
       "sections": [
@@ -6899,7 +6907,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "9ee34c5ffb51c96d"
+      "revision": "d01b5f54313204ff"
     },
     {
       "id": "Q11",
@@ -6913,7 +6921,7 @@
       "subtitle": "How double brokering evolved, warning signs, carrier vetting with Highway, RMIS and Truckstop MFA, Carrier411 policy changes, attorney-led prevention, and new federal rules targeting fraudulent brokers",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Double Broker Bounty Hunter, Freight 360, Highway, Overdrive's Hank Seaton and ThinkFreight converge on one thesis: double brokering is now an identity-theft game, run through phished load board logins, look-alike email domains, dark-web DOT PINs and bought MC numbers, usually by one operator posing as both carrier and broker. Defense mechanics are concrete: Highway-style association insights that expose shared addresses, phones and equipment; a 20% off-market rate trigger; corporate-office callbacks on load number and lane; withheld PO numbers released only after geofenced photo checks; and carrier names on the bill of lading. Numbers frame the stakes: $2 to $3 billion in 2024 losses, a $75,000 bond that paid Convoy carriers under 10 cents on the dollar, and a 7-day bond replenishment rule enforced from January 16, 2026. Speakers split on rebrokering chain depth and Carrier411 reporting.",
+      "executive_summary": "Practitioners from Double Broker Bounty Hunter, Freight 360, Highway, Overdrive's Hank Seaton and ThinkFreight converge on one thesis: double brokering is now an identity-theft game, run through phished load board logins, look-alike email domains, dark-web DOT PINs and bought MC numbers, usually by one operator posing as both carrier and broker. Defense mechanics are concrete: Highway-style association insights that expose shared addresses, phones and equipment; a 20% off-market rate trigger; corporate-office callbacks on load number and lane; withheld PO numbers released only after geofenced photo checks; and carrier names on the bill of lading. Numbers frame the stakes: $2 to $3 billion in 2024 losses, a $75,000 bond that paid Convoy carriers under 10 cents on the dollar, and a 7-day bond replenishment rule enforced from January 16, 2026. Speakers split on rebrokering chain depth and Carrier411 reporting. [Highway — b-vDBH9GpuA @ 00:01:33]",
       "key_metrics": [
         {
           "label": "Annual Double Brokering Cost (2024 Estimate)",
@@ -6921,7 +6929,7 @@
           "value": "$2 to $3 billion per year",
           "confidence": "attributed_practitioner_claim",
           "context": "John Cana cites 2024 estimates of economic damage from double brokering alone, up from a half billion dollars in 2023 per FreightWaves and Triumph Pay, excluding stolen or ransomed cargo.",
-          "source": "Double Broker Bounty Hunter ([J96nZa6x_Ek @ 00:10:19])"
+          "source": "[Double Broker Bounty Hunter — J96nZa6x_Ek @ 00:10:19]"
         },
         {
           "label": "Off-Market Rate Trigger",
@@ -6929,7 +6937,7 @@
           "value": "20% above or below market triggers digging; 30% above is most likely a scam",
           "confidence": "attributed_practitioner_claim",
           "context": "Cana's personal rate rule for deciding when to investigate the broker behind a posted load, regardless of which brokerage name appears on it.",
-          "source": "Double Broker Bounty Hunter ([3dI5z6SHDPc @ 00:14:19])"
+          "source": "[Double Broker Bounty Hunter — 3dI5z6SHDPc @ 00:14:19]"
         },
         {
           "label": "Shipments Picked Up Without Carrier Name",
@@ -6937,7 +6945,7 @@
           "value": "Two-thirds to three-quarters of truckload shipments",
           "confidence": "attributed_practitioner_claim",
           "context": "Hank Seaton's estimate of truckload shipments picked up and delivered without the name of the pickup or delivery carrier on the paperwork, the gap his bill of lading protocol targets.",
-          "source": "Overdrive ([jnoJihiGSEA @ 00:25:28])"
+          "source": "[Overdrive — jnoJihiGSEA @ 00:25:28]"
         },
         {
           "label": "Broker Bond Replenishment Window",
@@ -6945,7 +6953,7 @@
           "value": "7 calendar days to restore $75,000 or face immediate suspension",
           "confidence": "attributed_practitioner_claim",
           "context": "ThinkFreight reports that from January 16, 2026, FMCSA can immediately suspend a broker or freight forwarder whose bond or trust drops below $75,000 and is not replenished within seven calendar days.",
-          "source": "ThinkFreight ([s-qzw5ZxjmU @ 00:01:41])"
+          "source": "[ThinkFreight — s-qzw5ZxjmU @ 00:01:41]"
         }
       ],
       "sections": [
@@ -7564,7 +7572,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "550087586c1cfa35"
+      "revision": "813a39d7393c62fe"
     },
     {
       "id": "Q12",
@@ -7578,7 +7586,7 @@
       "subtitle": "Carmack Amendment and why it doesn't apply to brokers, carrier limits of liability, cargo vs. contingent cargo coverage and its gaps, contingent auto pricing, policy evidence requirements, and step-by-step claim filing",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Freight brokerage practitioners agree on the liability map. Under the Carmack Amendment the motor carrier is automatically liable. Brokers sit outside Carmack and are governed by contract. A broker's contingent cargo policy only ever matches what the carrier already carries, and Freight 360 reports one contingent payout, $17,000, in 45 years at Peerless Road Warrior Logistics. The street mechanics are documentary: a written claim with a dollar figure and commercial invoice, the 30-day acknowledgment and 120-day disposition clocks, agent-emailed confirmation that excluded commodities are covered, and CIF-plus-10% valuation on international cargo. Carrier liability is a floor, and Cargolinked shows a $300,000 container returning about $22,000. The disagreements are over three questions: whether contingent is 'fake insurance' or a product that has come a long way, how long claimants really have to file, and whether shippers must prove carrier negligence.",
+      "executive_summary": "Freight brokerage practitioners agree on the liability map. Under the Carmack Amendment the motor carrier is automatically liable. Brokers sit outside Carmack and are governed by contract. A broker's contingent cargo policy only ever matches what the carrier already carries, and Freight 360 reports one contingent payout, $17,000, in 45 years at Peerless Road Warrior Logistics. The street mechanics are documentary: a written claim with a dollar figure and commercial invoice, the 30-day acknowledgment and 120-day disposition clocks, agent-emailed confirmation that excluded commodities are covered, and CIF-plus-10% valuation on international cargo. Carrier liability is a floor, and Cargolinked shows a $300,000 container returning about $22,000. The disagreements are over three questions: whether contingent is 'fake insurance' or a product that has come a long way, how long claimants really have to file, and whether shippers must prove carrier negligence. [Freight 360 — qTcDOmwZMjI @ 00:14:27]",
       "key_metrics": [
         {
           "label": "Contingent cargo payouts in 45 years",
@@ -7586,7 +7594,7 @@
           "value": "1 claim paid, $17,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Freight 360 host reports that Peerless Road Warrior Logistics, in business 45 years, has had exactly one contingent cargo claim pay out.",
-          "source": "Freight 360 ([qTcDOmwZMjI @ 00:14:27])"
+          "source": "[Freight 360 — qTcDOmwZMjI @ 00:14:27]"
         },
         {
           "label": "Federal claim processing clock",
@@ -7594,7 +7602,7 @@
           "value": "30 days to acknowledge, 120 days to pay, deny, or compromise",
           "confidence": "attributed_practitioner_claim",
           "context": "Cassandra Gaines tells brokers to use these regulatory deadlines when motor carriers stop responding to cargo claims.",
-          "source": "LOGISTICS RISK EXPERT by Cassandra Gaines ([Ig6sI3O1a14 @ 00:05:11])"
+          "source": "[LOGISTICS RISK EXPERT by Cassandra Gaines — Ig6sI3O1a14 @ 00:05:11]"
         },
         {
           "label": "Carrier payout on a $300,000 ocean container loss",
@@ -7602,7 +7610,7 @@
           "value": "About $22,000, roughly 7%",
           "confidence": "attributed_practitioner_claim",
           "context": "Under the usual sea rules carrier liability is capped by weight or package rather than value, so a container lost overboard returns a fraction of its worth.",
-          "source": "Cargolinked ([rbmdGEpBKCI @ 00:00:01])"
+          "source": "[Cargolinked — rbmdGEpBKCI @ 00:00:01]"
         },
         {
           "label": "Theft response window",
@@ -7610,7 +7618,7 @@
           "value": "24 to 48 hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Jared Palmer says that once a theft is known, victims have about 24 to 48 hours to act before the freight is probably heading toward the port and overseas.",
-          "source": "CargoRex ([xQYjaYAvyms @ 00:13:43])"
+          "source": "[CargoRex — xQYjaYAvyms @ 00:13:43]"
         }
       ],
       "sections": [
@@ -8229,11 +8237,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "1fcff992a5b15227"
+      "revision": "97eeb9c03705256f"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72899,
+  "total_word_count": 73001,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol025_freight_brokerage_corpus.json.",
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:42Z"
 }

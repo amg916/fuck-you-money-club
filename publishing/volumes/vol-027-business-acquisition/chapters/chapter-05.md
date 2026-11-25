@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Lenders, brokers, CPAs and SBA policy staff converge on one message: SOP 50 10 8.1 makes historical cash flow the ceiling on acquisition debt. The DSCR floor moves from 1.15x to 1.25x on historical financials. The 10% injection on initial acquisitions cannot be reduced, and full-standby seller debt can cover at most half of it, which kills the old zero-cash structure. A lender-commissioned or vendor-reviewed QoE is mandatory at a $3M business purchase price, with quotes running $5,000 to $30,000. In one worked example, a $1M deal closes with roughly $57,500 of buyer cash. In another, a target earning $185K fails a 1.25x test that requires $196.2K. Practitioners split on three points: whether a buyer QoE can be reused, which deal costs count as equity, and how the $3M trigger is measured.
+Lenders, brokers, CPAs and SBA policy staff converge on one message: SOP 50 10 8.1 makes historical cash flow the ceiling on acquisition debt. The DSCR floor moves from 1.15x to 1.25x on historical financials. The 10% injection on initial acquisitions cannot be reduced, and full-standby seller debt can cover at most half of it, which kills the old zero-cash structure. A lender-commissioned or vendor-reviewed QoE is mandatory at a $3M business purchase price, with quotes running $5,000 to $30,000. In one worked example, a $1M deal closes with roughly $57,500 of buyer cash. In another, a target earning $185K fails a 1.25x test that requires $196.2K. Practitioners split on three points: whether a buyer QoE can be reused, which deal costs count as equity, and how the $3M trigger is measured. [Exit Ready Valuation — Tt3Ae9PDn8A @ 00:01:32]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Minimum Acquisition DSCR | 1.25x on historical financials (up from 1.15x, which could use projections) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pioneer Capital Advisory LLC ([WF2-6ODNQms @ 00:06:24]) |
-| QoE Trigger on Business Purchase Price | $3M or more (PSA price minus appraised owner-occupied real estate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lion Business Advisors ([orHTcAJcuAM @ 00:07:05]) |
-| Buyer Cash on a $1M Acquisition | $57,500 buyer cash plus $57,500 seller full-standby note on a $1.15M project | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Exit Ready Valuation ([Tt3Ae9PDn8A @ 00:00:54]) |
-| Quoted QoE Engagement Cost | $5,000 to $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pioneer Capital Advisory LLC ([WF2-6ODNQms @ 00:32:42]) |
+| Minimum Acquisition DSCR | 1.25x on historical financials (up from 1.15x, which could use projections) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pioneer Capital Advisory LLC — WF2-6ODNQms @ 00:06:24] |
+| QoE Trigger on Business Purchase Price | $3M or more (PSA price minus appraised owner-occupied real estate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Lion Business Advisors — orHTcAJcuAM @ 00:07:05] |
+| Buyer Cash on a $1M Acquisition | $57,500 buyer cash plus $57,500 seller full-standby note on a $1.15M project | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Exit Ready Valuation — Tt3Ae9PDn8A @ 00:00:54] |
+| Quoted QoE Engagement Cost | $5,000 to $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pioneer Capital Advisory LLC — WF2-6ODNQms @ 00:32:42] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -61,7 +61,7 @@
   "title": "MASS-TORT CASE ACQUISITION, HITECH RECORD TRIAGE & LAW-FIRM MSOS",
   "subtitle": "Pick the tort by timing, sign only records-backed claimants, price every source on cost per retained case, demand digital charts at the $6.50 HITECH cap, and wrap the firm in a fixed-fee or cost-plus MSO that keeps case selection and settlement with lawyers",
   "chapter_count": 12,
-  "total_word_count": 71989,
+  "total_word_count": 72163,
   "expert_youtube_link_count": 206,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:22Z",
+  "provenance_verification": {
+    "volume_id": "vol-046-mass-tort-intake-hitech-triage-and-law-firm-msos",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "ce0c2663019c62f2d62630799438c139d952941499697f49f2f7e558f9589fda",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is ",
+        "references": [
+          {
+            "channel": "Randell C. Roberts",
+            "video_id": "ErJCmvkCs0o",
+            "cited_sec": 41,
+            "ceil_bound": 174,
+            "lexical_overlap": 44
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "MDL creation threshold 20 to 50 cases, with some MDLs created on fewer than 20 Case count Searcy Law looks for before th",
+        "references": [
+          {
+            "channel": "Searcy Law Video",
+            "video_id": "yIQ0NYXRsmQ",
+            "cited_sec": 72,
+            "ceil_bound": 395,
+            "lexical_overlap": 24
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Bellwether pool size 50 to 100 claims, maybe a few more Number of claims Dolman Law Group says gets pulled from a docket",
+        "references": [
+          {
+            "channel": "Dolman Law Group",
+            "video_id": "qGQGuFYFCF8",
+            "cited_sec": 33,
+            "ceil_bound": 111,
+            "lexical_overlap": 19
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "MDL leadership committee size Executive committee of 4-5; steering committee of 2-3 up to 20 in bigger litigations Struc",
+        "references": [
+          {
+            "channel": "Searcy Law Video",
+            "video_id": "yIQ0NYXRsmQ",
+            "cited_sec": 201,
+            "ceil_bound": 395,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Class action small-harm math 1,000,000 people x $3 overcharge = $3,000,000 netted Brandi Law Firm example of a phone bil",
+        "references": [
+          {
+            "channel": "The Brandi Law Firm",
+            "video_id": "luVb2J9MsQk",
+            "cited_sec": 86,
+            "ceil_bound": 133,
+            "lexical_overlap": 16
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the registration stack is sequential and free: Login.gov sign-in, SAM.gov entity validation for a 12-character UEI, then a five-character CAGE code that DLA assigns after submission, never something the operator requests or buys. Kizzy Parks pulled a UEI roughly three minutes into the flow and pushes speed over perfection: one NAICS such as 541611, a $1 receipts placeholder, personal checking if no business account, and yes to credit cards, disaster response, and DoD work, then fix everything once the CAGE lands. Neil McDonnell treats the UEI as a mask for the EIN and expects DLA to take three days to three weeks. Disagreements center on virtual addresses, paid registration help, and whether HUBZone status is worth chasing when governmentwide HUBZone spend reportedly sat at 0.44%.
+Practitioners agree the registration stack is sequential and free: Login.gov sign-in, SAM.gov entity validation for a 12-character UEI, then a five-character CAGE code that DLA assigns after submission, never something the operator requests or buys. Kizzy Parks pulled a UEI roughly three minutes into the flow and pushes speed over perfection: one NAICS such as 541611, a $1 receipts placeholder, personal checking if no business account, and yes to credit cards, disaster response, and DoD work, then fix everything once the CAGE lands. Neil McDonnell treats the UEI as a mask for the EIN and expects DLA to take three days to three weeks. Disagreements center on virtual addresses, paid registration help, and whether HUBZone status is worth chasing when governmentwide HUBZone spend reportedly sat at 0.44%. [FedOpp — 2Bp78kNCVGI @ 00:04:20]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| UEI Turnaround Inside SAM.gov | Roughly 3 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kizzy Parks ([FWfV2m3K4jY @ 00:05:56]) |
-| CAGE Assignment Lag After IRS Verification | About a week or two | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SEMSCIO ([rRWCLLWqrV0 @ 00:00:50]) |
-| Deadline To Answer The DLA Follow-Up Email | 3 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kizzy Parks ([FWfV2m3K4jY @ 00:23:47]) |
-| SAM.gov Registration Renewal Cycle | Every 365 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FedOpp ([2Bp78kNCVGI @ 00:04:47]) |
+| UEI Turnaround Inside SAM.gov | Roughly 3 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — FWfV2m3K4jY @ 00:05:56] |
+| CAGE Assignment Lag After IRS Verification | About a week or two | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SEMSCIO — rRWCLLWqrV0 @ 00:00:50] |
+| Deadline To Answer The DLA Follow-Up Email | 3 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — FWfV2m3K4jY @ 00:23:47] |
+| SAM.gov Registration Renewal Cycle | Every 365 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FedOpp — 2Bp78kNCVGI @ 00:04:47] |
 
 ## The Practitioner Consensus: The Registration Stack Every Broker Must Clear
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Cleaning operators, accountants, staffing veterans, and insurance agents converge on one rule: classification is decided by control, not by the label or the form. The IRS behavioral, financial, and relationship tests catch owners who hand 1099 cleaners schedules, supplies, uniforms, and training, and audits typically start when a released worker files for unemployment or an injured one claims workers comp. Street numbers are concrete: janitorial dishonesty bonds run about $100 to $171 a year at the $10,000 to $25,000 level, $328 for a $50,000 bond with 10 employees, and general liability costs $30 to $100 a month for $1 million aggregate. The split is strategic: Commercial Cleaning CEO goes W2 for brand control and retention, Jon Margalit runs an all-1099 network, and Janitorial Coaching Hub subcontracts to survive slow-paying clients.
+Cleaning operators, accountants, staffing veterans, and insurance agents converge on one rule: classification is decided by control, not by the label or the form. The IRS behavioral, financial, and relationship tests catch owners who hand 1099 cleaners schedules, supplies, uniforms, and training, and audits typically start when a released worker files for unemployment or an injured one claims workers comp. Street numbers are concrete: janitorial dishonesty bonds run about $100 to $171 a year at the $10,000 to $25,000 level, $328 for a $50,000 bond with 10 employees, and general liability costs $30 to $100 a month for $1 million aggregate. The split is strategic: Commercial Cleaning CEO goes W2 for brand control and retention, Jon Margalit runs an all-1099 network, and Janitorial Coaching Hub subcontracts to survive slow-paying clients. [Jon Margalit — 8gbn-TCd4l4 @ 00:04:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Residential Janitorial Bond Premium (5 Employees) | $150 per year for a $15,000 bond; $171 per year for a $25,000 bond | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surety Bonds Direct ([uMW_ZJMW0ZU @ 00:03:46]) |
-| Commercial Janitorial Bond Premium (10 Employees) | $328 per year for a $50,000 bond; $547 per year for a $150,000 bond | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surety Bonds Direct ([uMW_ZJMW0ZU @ 00:04:12]) |
-| Starter General Liability Coverage and Cost | $1,000,000 aggregate / $500,000 per occurrence at $30 to $100 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Professional Cleaner ([DDLzG49aDvU @ 00:03:20]) |
-| New York Janitorial Workers Comp Base Rates | $12.31 down to $3.03 (2022, class codes 9026, 9027, 9028) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Coyle Group - Business Insurance ([HSh0vcHYmUI @ 00:00:56]) |
+| Residential Janitorial Bond Premium (5 Employees) | $150 per year for a $15,000 bond; $171 per year for a $25,000 bond | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surety Bonds Direct — uMW_ZJMW0ZU @ 00:03:46] |
+| Commercial Janitorial Bond Premium (10 Employees) | $328 per year for a $50,000 bond; $547 per year for a $150,000 bond | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surety Bonds Direct — uMW_ZJMW0ZU @ 00:04:12] |
+| Starter General Liability Coverage and Cost | $1,000,000 aggregate / $500,000 per occurrence at $30 to $100 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Professional Cleaner — DDLzG49aDvU @ 00:03:20] |
+| New York Janitorial Workers Comp Base Rates | $12.31 down to $3.03 (2022, class codes 9026, 9027, 9028) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Coyle Group - Business Insurance — HSh0vcHYmUI @ 00:00:56] |
 
 ## 1. The Practitioner Consensus
 

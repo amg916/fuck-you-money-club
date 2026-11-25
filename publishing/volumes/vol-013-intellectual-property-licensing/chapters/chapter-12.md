@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners licensing digital IP, AI data and software converge on one rule: you license copies, never the asset, and every category of data, output, embedding and model must be named in the contract. Jason Varner and the micro1 team describe a manifest-driven AI-data pipeline that prices anonymized operational records like tickets and Slack exports at $100K to $3M-plus, closing in two to three weeks with payout around 60 days out. Gait Gain prices creative assets on an exclusive-premium versus non-exclusive-volume axis and warns stock sites take 50 to 80%. Software operators at NVIDIA, CAM Logic and 3HTi teach lease, token-pool and subscription mechanics. Disagreement centers on exclusivity versus selling to multiple labs, and on whether infringement sits at training or output.
+Practitioners licensing digital IP, AI data and software converge on one rule: you license copies, never the asset, and every category of data, output, embedding and model must be named in the contract. Jason Varner and the micro1 team describe a manifest-driven AI-data pipeline that prices anonymized operational records like tickets and Slack exports at $100K to $3M-plus, closing in two to three weeks with payout around 60 days out. Gait Gain prices creative assets on an exclusive-premium versus non-exclusive-volume axis and warns stock sites take 50 to 80%. Software operators at NVIDIA, CAM Logic and 3HTi teach lease, token-pool and subscription mechanics. Disagreement centers on exclusivity versus selling to multiple labs, and on whether infringement sits at training or output. [Jason Varner — 0ZCFBJ3aOOA @ 00:08:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| AI Data License Payout Range | $100K to $3M+ (with a $10M deal heard of) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jason Varner ([nKuxu_x-s6o @ 00:01:44]) |
-| Datasets Carrying Commercial Risk | 65% of 221 datasets studied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Linux Foundation ([bii4_gwgoBY @ 00:16:50]) |
-| Stock Marketplace Commission | 50-80% of each sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gait Gain ([lvsa9U4qZJA @ 00:10:33]) |
-| Interest-to-Completion Timeline | 2-3 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | micro1 ([Sya3mBgQK7Q @ 00:11:30]) |
+| AI Data License Payout Range | $100K to $3M+ (with a $10M deal heard of) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jason Varner — nKuxu_x-s6o @ 00:01:44] |
+| Datasets Carrying Commercial Risk | 65% of 221 datasets studied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Linux Foundation — bii4_gwgoBY @ 00:16:50] |
+| Stock Marketplace Commission | 50-80% of each sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Gait Gain — lvsa9U4qZJA @ 00:10:33] |
+| Interest-to-Completion Timeline | 2-3 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [micro1 — Sya3mBgQK7Q @ 00:11:30] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the seller's permit and the resale certificate are separate tools: the permit authorizes you to collect and remit sales tax, and the certificate lets you buy inventory tax-free because the tax is supposed to land once, on the end consumer. James Baker CPA puts the stakes at $70,000 on $1 million of inventory at 7%, and Santiago Cueto pegs Florida wholesale purchases at 7 to 7.5% once county surtax is added. The street mechanics center on Florida's DR-1 online application, the DR-13 annual certificate that dies every December 31, and the SST and MTC multistate forms, which LedgerGurus says cover 35 of 45 sales-tax states without registering there. The split is over risk: Jack Hagwell avoids gray-zone retailers after a three-year blacklist, while Lester John stockpiles 50 printed copies for in-store arbitrage. Every registration also carries filing duties, including zero-sales returns.
+Practitioners agree the seller's permit and the resale certificate are separate tools: the permit authorizes you to collect and remit sales tax, and the certificate lets you buy inventory tax-free because the tax is supposed to land once, on the end consumer. James Baker CPA puts the stakes at $70,000 on $1 million of inventory at 7%, and Santiago Cueto pegs Florida wholesale purchases at 7 to 7.5% once county surtax is added. The street mechanics center on Florida's DR-1 online application, the DR-13 annual certificate that dies every December 31, and the SST and MTC multistate forms, which LedgerGurus says cover 35 of 45 sales-tax states without registering there. The split is over risk: Jack Hagwell avoids gray-zone retailers after a three-year blacklist, while Lester John stockpiles 50 printed copies for in-store arbitrage. Every registration also carries filing duties, including zero-sales returns. [Hands Off Sales Tax (HOST) — InXP0n0EggQ @ 00:01:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Sales Tax Overpaid Without a Certificate | $70,000 on $1,000,000 of inventory at 7% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | James Baker CPA ([CiHy9lcx3x4 @ 00:01:26]) |
-| Florida Effective Rate on Wholesale Buys | 6% state + 1% Miami-Dade surtax, up to 1.5% in Hillsborough (7% to 7.5%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Santiago Cueto \| Miami Business Litigation Lawyer ([K5oBesJVonE @ 00:01:39]) |
-| Multistate Form Coverage | 35 of 45 sales-tax states via SST or MTC; about 10 states require registration | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LedgerGurus: Ecommerce Accounting Experts ([It-VnUi3x58 @ 00:01:49]) |
-| California Certificate Misuse Penalty | Tax due plus a penalty of 10% of the tax or $500, whichever is more, per purchase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sokol Business ([vwdB1U0_hGs @ 00:04:28]) |
+| Sales Tax Overpaid Without a Certificate | $70,000 on $1,000,000 of inventory at 7% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [James Baker CPA — CiHy9lcx3x4 @ 00:01:26] |
+| Florida Effective Rate on Wholesale Buys | 6% state + 1% Miami-Dade surtax, up to 1.5% in Hillsborough (7% to 7.5%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Santiago Cueto \| [Miami Business Litigation Lawyer — K5oBesJVonE @ 00:01:39] |
+| Multistate Form Coverage | 35 of 45 sales-tax states via SST or MTC; about 10 states require registration | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LedgerGurus: Ecommerce Accounting Experts — It-VnUi3x58 @ 00:01:49] |
+| California Certificate Misuse Penalty | Tax due plus a penalty of 10% of the tax or $500, whichever is more, per purchase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sokol Business — vwdB1U0_hGs @ 00:04:28] |
 
 ## Section 1: The Practitioner Consensus
 

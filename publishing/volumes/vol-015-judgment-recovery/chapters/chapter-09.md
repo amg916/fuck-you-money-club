@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Claims-trading practitioners agree the game is played on general unsecured, vendor and customer claims, bought from sellers who need cash now rather than a slow, uncertain distribution later. Buyers range from $4B funds to high-net-worth individuals and crypto traders, chasing either a distribution above the price paid or control of votes and plans. Street numbers anchor the trade: Joe Sarachek's firm bought FTX claims at 9 cents in a case that traded at 10 cents and now sits at 150%; a classic trade claim is bought at 50 hoping for 70; a seller weighs $5K today against a $20K claim paid over seven years. The bar date (about 70 days, 180 for government) kills late claims outright. Panelists split on who holds the information edge, whether 99% of sellers keep claim risk, and whether infirmities travel with the claim or are severed by a sale.
+Claims-trading practitioners agree the game is played on general unsecured, vendor and customer claims, bought from sellers who need cash now rather than a slow, uncertain distribution later. Buyers range from $4B funds to high-net-worth individuals and crypto traders, chasing either a distribution above the price paid or control of votes and plans. Street numbers anchor the trade: Joe Sarachek's firm bought FTX claims at 9 cents in a case that traded at 10 cents and now sits at 150%; a classic trade claim is bought at 50 hoping for 70; a seller weighs $5K today against a $20K claim paid over seven years. The bar date (about 70 days, 180 for government) kills late claims outright. Panelists split on who holds the information edge, whether 99% of sellers keep claim risk, and whether infirmities travel with the claim or are severed by a sale. [The National Law Review — dGbPfDmUGhk @ 00:43:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| FTX Claim Entry Price | 9 cents on the dollar | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The National Law Review ([dGbPfDmUGhk @ 00:11:14]) |
-| Trade Claim Spread Target | Buy at 50, hope for a 70 recovery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The National Law Review ([aQwpKSW3PEA @ 00:01:51]) |
-| Unfiled Claims Leakage | 3% of eligible claims filed, more than $2M missed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | G2 Risk Solutions ([1PpzRRYapuA @ 00:14:58]) |
-| Proof of Claim Bar Date Window | About 70 days non-government, up to 180 days government | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fairmax Law , a Debt Relief Law Firm ([2eXm6HnwE1g @ 00:00:49]) |
+| FTX Claim Entry Price | 9 cents on the dollar | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The National Law Review — dGbPfDmUGhk @ 00:11:14] |
+| Trade Claim Spread Target | Buy at 50, hope for a 70 recovery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The National Law Review — aQwpKSW3PEA @ 00:01:51] |
+| Unfiled Claims Leakage | 3% of eligible claims filed, more than $2M missed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [G2 Risk Solutions — 1PpzRRYapuA @ 00:14:58] |
+| Proof of Claim Bar Date Window | About 70 days non-government, up to 180 days government | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fairmax Law , a Debt Relief Law Firm — 2eXm6HnwE1g @ 00:00:49] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: credit converted to cash or points only pays when a buyer, exit, or repayment plan is locked before the swipe. Taylor of QCGC buys promo-sourced gift cards at set rates (Walmart at 91.5% against a 25% Amex offer, a 16.5% margin) and warns against buying without a buyer lined up. Liquidators charge 5-6% (Alex Barajas) or 6%+ (Naam Wynn), while invoice and PayPal routes run about 2-3%. Balance-transfer checks cost 3-5%. Frequent Miler catalogs taxes, bill-pay, Gift of College, Kiva and money orders, noting many Serve/Bluebird shutdowns. Splits are sharp: Kai Gibson pushes gift-card-to-money-order flows and tells viewers to unfollow critics, while Naam rejects that route and Make Manage Grow Money calls cash-from-card arbitrage very risky.
+Practitioners converge on one rule: credit converted to cash or points only pays when a buyer, exit, or repayment plan is locked before the swipe. Taylor of QCGC buys promo-sourced gift cards at set rates (Walmart at 91.5% against a 25% Amex offer, a 16.5% margin) and warns against buying without a buyer lined up. Liquidators charge 5-6% (Alex Barajas) or 6%+ (Naam Wynn), while invoice and PayPal routes run about 2-3%. Balance-transfer checks cost 3-5%. Frequent Miler catalogs taxes, bill-pay, Gift of College, Kiva and money orders, noting many Serve/Bluebird shutdowns. Splits are sharp: Kai Gibson pushes gift-card-to-money-order flows and tells viewers to unfollow critics, while Naam rejects that route and Make Manage Grow Money calls cash-from-card arbitrage very risky. [Naam Wynn — AsYTdszcmx8 @ 00:05:53]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Walmart Amex-Offer Gift Card Buy Rate | 91.5% of face value, a 16.5% margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Geobreeze Travel ([QTa7eNv00k4 @ 00:21:49]) |
-| Credit Card Liquidator Fee | 5% to 6% of the amount liquidated, 5-10 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex Barajas ([MrvMwsC_ZOg @ 00:01:54]) |
-| Net Liquidation Cost After Rewards | About 4% (6% liquidator fee minus 2% card rewards) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Naam Wynn ([AsYTdszcmx8 @ 00:10:07]) |
-| Form 1099-K Reporting Threshold | $5,000 for calendar year 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | James Baker CPA ([w7-zxRnNOSo @ 00:00:58]) |
+| Walmart Amex-Offer Gift Card Buy Rate | 91.5% of face value, a 16.5% margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Geobreeze Travel — QTa7eNv00k4 @ 00:21:49] |
+| Credit Card Liquidator Fee | 5% to 6% of the amount liquidated, 5-10 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Barajas — MrvMwsC_ZOg @ 00:01:54] |
+| Net Liquidation Cost After Rewards | About 4% (6% liquidator fee minus 2% card rewards) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Naam Wynn — AsYTdszcmx8 @ 00:10:07] |
+| Form 1099-K Reporting Threshold | $5,000 for calendar year 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [James Baker CPA — w7-zxRnNOSo @ 00:00:58] |
 
 ## 1. The Practitioner Consensus
 

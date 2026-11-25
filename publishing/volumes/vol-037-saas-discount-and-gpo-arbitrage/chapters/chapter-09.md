@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that leadership underestimates its SaaS estate by two to four times, that shadow IT makes up 15 to 30% of real spend, and that roughly a third of spend is waste, with Zylo measuring 44% of licenses idle in any 30-day window. The street build order is money first (12 months of ERP, invoice and Concur data), identity second (SSO, Entra ID, Okta, HRIS), then cost per active user and a three-band triage that cancels sub-20% tools, right-sizes the middle 90 days before renewal and negotiates the rest. Reclaim runs on Airtable forms, YouAttest manager campaigns, Flexera E5-to-E1 downgrades and help desk ticket mining that saved a MetrixData 360 client over $250K a year. The split: platform vendors sell automation, while Mike Austin insists tools do not equal transformation and Adobe-style assignment history can bite back.
+Practitioners agree that leadership underestimates its SaaS estate by two to four times, that shadow IT makes up 15 to 30% of real spend, and that roughly a third of spend is waste, with Zylo measuring 44% of licenses idle in any 30-day window. The street build order is money first (12 months of ERP, invoice and Concur data), identity second (SSO, Entra ID, Okta, HRIS), then cost per active user and a three-band triage that cancels sub-20% tools, right-sizes the middle 90 days before renewal and negotiates the rest. Reclaim runs on Airtable forms, YouAttest manager campaigns, Flexera E5-to-E1 downgrades and help desk ticket mining that saved a MetrixData 360 client over $250K a year. The split: platform vendors sell automation, while Mike Austin insists tools do not equal transformation and Adobe-style assignment history can bite back. [CloudEagle — M0ICfl_2HyY @ 00:03:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Vendor Count Underestimate | 2-4x the 40-70 vendors leaders estimate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SaaS Procurement Insider ([udHdwtjP7yM @ 00:00:00]) |
-| Licenses Wasted per 30-Day Period | 44% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SAP Concur ([ARjBgExQ3oQ @ 00:09:33]) |
-| Shadow IT Share of Actual Spend | 15-30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SaaS Procurement Insider ([udHdwtjP7yM @ 00:03:10]) |
-| Help Desk Ticket Reclaim Savings | Over $250K per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MetrixData 360 ([lB5ThkY4hMA @ 00:26:16]) |
+| Vendor Count Underestimate | 2-4x the 40-70 vendors leaders estimate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SaaS Procurement Insider — udHdwtjP7yM @ 00:00:00] |
+| Licenses Wasted per 30-Day Period | 44% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SAP Concur — ARjBgExQ3oQ @ 00:09:33] |
+| Shadow IT Share of Actual Spend | 15-30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SaaS Procurement Insider — udHdwtjP7yM @ 00:03:10] |
+| Help Desk Ticket Reclaim Savings | Over $250K per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MetrixData 360 — lB5ThkY4hMA @ 00:26:16] |
 
 ## The Practitioner Consensus
 

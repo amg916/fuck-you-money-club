@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, not the land, and that it is priced as a multiple of annual rent. Tower Genius pegs average deals at 16 to 17.5 times, rising to 19 times for clean leases with 3% annual escalators, revenue share, and no right of first refusal; Acquisition Insider sees aggregator offers between 8 and 15 times and 18 times for competitively shopped multi-carrier leases. Tower Genius warns that ROFR, confidentiality, and consent language crush bidding, and that a handful of money sources sit behind roughly 20 buyout brands. Buyers discount at 8 to 12% and model termination risk, highlighted by Dish halting rent on about 25,000 sites. Practitioners split on timing: sell now and transfer obsolescence risk, or wait to renegotiate at renewal.
+Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, not the land, and that it is priced as a multiple of annual rent. Tower Genius pegs average deals at 16 to 17.5 times, rising to 19 times for clean leases with 3% annual escalators, revenue share, and no right of first refusal; Acquisition Insider sees aggregator offers between 8 and 15 times and 18 times for competitively shopped multi-carrier leases. Tower Genius warns that ROFR, confidentiality, and consent language crush bidding, and that a handful of money sources sit behind roughly 20 buyout brands. Buyers discount at 8 to 12% and model termination risk, highlighted by Dish halting rent on about 25,000 sites. Practitioners split on timing: sell now and transfer obsolescence risk, or wait to renegotiate at renewal. [Acquisition Insider — MtWLazzJb9Y @ 00:02:09]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average Buyout Multiple of Annual Rent | Roughly 16 to 17.5 times annual cell site rent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tower Genius ([pSGbaA0AbTo @ 00:00:32]) |
-| Aggregator Offer Range vs Shopped Multiple | 8 to 15 times (aggregator offers); about 18 times (competitively shopped multi-carrier lease) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Acquisition Insider ([MtWLazzJb9Y @ 00:02:09]) |
-| Buyer vs Owner Discount Rates | 8 to 12% (aggregators) vs 4 to 6% (owner-side valuations) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Acquisition Insider ([MtWLazzJb9Y @ 00:02:26]) |
-| Right of First Refusal Price Penalty | About $200,000 less on a $2,223,000 rooftop buyout | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tower Genius ([pSGbaA0AbTo @ 00:07:14]) |
+| Average Buyout Multiple of Annual Rent | Roughly 16 to 17.5 times annual cell site rent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — pSGbaA0AbTo @ 00:00:32] |
+| Aggregator Offer Range vs Shopped Multiple | 8 to 15 times (aggregator offers); about 18 times (competitively shopped multi-carrier lease) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acquisition Insider — MtWLazzJb9Y @ 00:02:09] |
+| Buyer vs Owner Discount Rates | 8 to 12% (aggregators) vs 4 to 6% (owner-side valuations) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acquisition Insider — MtWLazzJb9Y @ 00:02:26] |
+| Right of First Refusal Price Penalty | About $200,000 less on a $2,223,000 rooftop buyout | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — pSGbaA0AbTo @ 00:07:14] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land operators and septic pros agree that on any parcel without sewer, the soil decides whether a house can go there, so the perc or site evaluation has to run inside the due diligence window, never after closing. Apke Brothers screen overlays for slope, access, wetlands and flood in five to ten minutes, buy at 40 to 45% of market value, and cap standard diligence at 48 hours. The tests are timed water drops or soil-morphology reads, and the money spread is wide: $150 to $1,500 for a county perc, roughly $5,000 to $20,000 for conventional systems, and $15,000 to $60,000 for mounds, treatment units and drip. Practitioners split on risk: REtipster's Seth has skipped perc on sub-$1,000 lots and has never been burnt, while Mason Dixon Acres skipped it and hit car-sized rock.
+Land operators and septic pros agree that on any parcel without sewer, the soil decides whether a house can go there, so the perc or site evaluation has to run inside the due diligence window, never after closing. Apke Brothers screen overlays for slope, access, wetlands and flood in five to ten minutes, buy at 40 to 45% of market value, and cap standard diligence at 48 hours. The tests are timed water drops or soil-morphology reads, and the money spread is wide: $150 to $1,500 for a county perc, roughly $5,000 to $20,000 for conventional systems, and $15,000 to $60,000 for mounds, treatment units and drip. Practitioners split on risk: REtipster's Seth has skipped perc on sub-$1,000 lots and has never been burnt, while Mason Dixon Acres skipped it and hit car-sized rock. [Florida Land Facts — zWTn3NY8wqc @ 00:02:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Standard land due diligence window | 48 hours max | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Apke Brothers ([j3-xqUjgb7k @ 00:29:06]) |
-| County perc test cost range | $150 to $1,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REtipster ([yp6qPMTkjgE @ 00:02:04]) |
-| Florida conventional septic install | $10,000 to $15,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Florida Land Facts ([zWTn3NY8wqc @ 00:02:34]) |
-| Survey boundary mismatch rate | 25 to 30% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REtipster ([w08yc3MEaGE @ 00:10:54]) |
+| Standard land due diligence window | 48 hours max | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Apke Brothers — j3-xqUjgb7k @ 00:29:06] |
+| County perc test cost range | $150 to $1,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — yp6qPMTkjgE @ 00:02:04] |
+| Florida conventional septic install | $10,000 to $15,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Florida Land Facts — zWTn3NY8wqc @ 00:02:34] |
+| Survey boundary mismatch rate | 25 to 30% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REtipster — w08yc3MEaGE @ 00:10:54] |
 
 ## Section 1: The Practitioner Consensus
 

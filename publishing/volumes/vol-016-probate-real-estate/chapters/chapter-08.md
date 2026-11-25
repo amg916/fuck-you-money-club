@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate practitioners agree attorneys are a referral channel agents barely work: ethics rules bar attorneys from cold calling, one 15-year attorney says no agents ever reach out, and that attorney puts real estate in 80 to 90 percent of probates. The consensus playbook is value before any ask, understated volume promises, in-person contact over email or mail, and a nurture runway of roughly a year and about 10 visits before the first lead. Street mechanics are cheap and specific: $250 lunch sponsorships, $600-per-quarter probate lunches reaching 150-plus attorneys, bar-directory list building, attorney interviews instead of paid video, and biweekly property updates. Splits exist on drop-ins versus appointment-only outreach, cookies versus branded flyers, and whether attorneys prefer probate urgency or faster estate-planning and trust referrals.
+Probate practitioners agree attorneys are a referral channel agents barely work: ethics rules bar attorneys from cold calling, one 15-year attorney says no agents ever reach out, and that attorney puts real estate in 80 to 90 percent of probates. The consensus playbook is value before any ask, understated volume promises, in-person contact over email or mail, and a nurture runway of roughly a year and about 10 visits before the first lead. Street mechanics are cheap and specific: $250 lunch sponsorships, $600-per-quarter probate lunches reaching 150-plus attorneys, bar-directory list building, attorney interviews instead of paid video, and biweekly property updates. Splits exist on drop-ins versus appointment-only outreach, cookies versus branded flyers, and whether attorneys prefer probate urgency or faster estate-planning and trust referrals. [Probate Mastery — kOa87jAYRNs @ 00:24:40]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Probates Involving Real Estate | 80-90% (attorney goes as far as 90%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brandon Mulrenin ([tHKQUQ1PDts @ 00:20:37]) |
-| Attorney Nurture Runway | About 1 year; roughly 10 visits before the first lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([evd32pAim5s @ 00:27:30]) |
-| Quarterly Probate Lunch Sponsorship | $600 per quarter for 5 minutes in front of 150+ attorneys | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([hBucLBjJpwg @ 00:33:23]) |
-| Single-Attorney Deal Flow | 6 deals worth over $100K from one attorney | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([hBucLBjJpwg @ 00:22:46]) |
+| Probates Involving Real Estate | 80-90% (attorney goes as far as 90%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brandon Mulrenin — tHKQUQ1PDts @ 00:20:37] |
+| Attorney Nurture Runway | About 1 year; roughly 10 visits before the first lead | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — evd32pAim5s @ 00:27:30] |
+| Quarterly Probate Lunch Sponsorship | $600 per quarter for 5 minutes in front of 150+ attorneys | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — hBucLBjJpwg @ 00:33:23] |
+| Single-Attorney Deal Flow | 6 deals worth over $100K from one attorney | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — hBucLBjJpwg @ 00:22:46] |
 
 ## The Practitioner Consensus: Value First, Long Nurture, and Attorneys Who Cannot Prospect for Themselves
 

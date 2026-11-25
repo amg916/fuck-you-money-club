@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one point: the contract, not the mop, is the business, and unit franchisees rent it rather than own it. Ex-franchisees AJ Simmons, Mike Mak and Winter, plus franchisor founder Ben Bragg of Clean For A Dream, describe royalty, admin, insurance and finder fees stacking to 15 to 40 percent of billing. They add 3x to 4x finder fees financed as debt, and underbid accounts that push real pay toward $7 an hour. The master side tells a different story: Stratus and Vetted Biz frame master operators as sales-and-support businesses that never clean. Remote-model operators split too. Mike Mak calls laptop residential cleaning a roughly $30-per-job grind and steers toward $3,000 to $5,000 commercial contracts. Logan Robison and MaidThis franchisee Dan run remote turnover operations at 52 percent gross profit and $40K monthly revenue.
+Practitioners converge on one point: the contract, not the mop, is the business, and unit franchisees rent it rather than own it. Ex-franchisees AJ Simmons, Mike Mak and Winter, plus franchisor founder Ben Bragg of Clean For A Dream, describe royalty, admin, insurance and finder fees stacking to 15 to 40 percent of billing. They add 3x to 4x finder fees financed as debt, and underbid accounts that push real pay toward $7 an hour. The master side tells a different story: Stratus and Vetted Biz frame master operators as sales-and-support businesses that never clean. Remote-model operators split too. Mike Mak calls laptop residential cleaning a roughly $30-per-job grind and steers toward $3,000 to $5,000 commercial contracts. Logan Robison and MaidThis franchisee Dan run remote turnover operations at 52 percent gross profit and $40K monthly revenue. [AJ SIMMONS — Bbay8f0-XFM @ 00:03:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Unit franchise total fee drag | 20 to 35 percent of billing, sometimes 40 percent ($1,000 billed nets $600 to $800) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Cleaning CEO ([xqw9zag57Uk @ 00:05:18]) |
-| Finder fee per new account | 4x monthly account value ($40,000 on a $10K-per-month account) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike Mak ([6MDrTK46_8g @ 00:04:31]) |
-| Effective franchisee hourly wage | About $7 per hour (roughly 100 hours worked for a $705 payout) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Clean For A Dream ([fs86ZhCBfJ8 @ 00:51:00]) |
-| Remote residential owner take per job | About $30 per job on a $225 clean | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike Mak ([kbRmM3sctgA @ 00:03:13]) |
+| Unit franchise total fee drag | 20 to 35 percent of billing, sometimes 40 percent ($1,000 billed nets $600 to $800) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Cleaning CEO — xqw9zag57Uk @ 00:05:18] |
+| Finder fee per new account | 4x monthly account value ($40,000 on a $10K-per-month account) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mike Mak — 6MDrTK46_8g @ 00:04:31] |
+| Effective franchisee hourly wage | About $7 per hour (roughly 100 hours worked for a $705 payout) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Clean For A Dream — fs86ZhCBfJ8 @ 00:51:00] |
+| Remote residential owner take per job | About $30 per job on a $225 clean | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mike Mak — kbRmM3sctgA @ 00:03:13] |
 
 ## Section 1: The Practitioner Consensus
 

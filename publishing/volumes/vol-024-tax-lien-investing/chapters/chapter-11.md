@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree Tyler v. Hennepin (9–0, May 2023) turned surplus retention into a Fifth Amendment taking: a roughly $2,300 bill grew to $15,000, the condo sold for $40,000, and Hennepin kept about $25,000. The rule is federal, reaches heirs, and per Matt Christ likely reaches tax lien buyers too. Street mechanics center on Illinois' 9%-to-0% interest auctions with 12–30 month redemptions, new court forms asking about equity, tolled certificates, and certified-mail surplus demands logged with dates. Pung (June 2026) pegs compensation to the auction price, $76,008 against a $194,000 assessment. Bankruptcy freezes sales instantly but never erases property taxes. Disagreement is sharp: Lynette Lowitz would not buy certificates now, Nebraska investors argue equity claims belong against the county, and John Bursch says shortfalls occur 90–95% of the time.
+Practitioners agree Tyler v. Hennepin (9–0, May 2023) turned surplus retention into a Fifth Amendment taking: a roughly $2,300 bill grew to $15,000, the condo sold for $40,000, and Hennepin kept about $25,000. The rule is federal, reaches heirs, and per Matt Christ likely reaches tax lien buyers too. Street mechanics center on Illinois' 9%-to-0% interest auctions with 12–30 month redemptions, new court forms asking about equity, tolled certificates, and certified-mail surplus demands logged with dates. Pung (June 2026) pegs compensation to the auction price, $76,008 against a $194,000 assessment. Bankruptcy freezes sales instantly but never erases property taxes. Disagreement is sharp: Lynette Lowitz would not buy certificates now, Nebraska investors argue equity claims belong against the county, and John Bursch says shortfalls occur 90–95% of the time. [Community Living HQ — NZlx21J6n-c @ 00:08:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tyler Surplus Kept by County | About $25,000 kept from a $40,000 sale on roughly $15,000 owed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Deed \| Real Estate ([sb6T0Xe5siY @ 00:01:27]) |
-| Equity Stripped 2014–2021 | At least 8,600 homes and $780M+ in equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | precedent ([9zlCqzr7-EA @ 00:03:33]) |
-| Illinois Tax Sale Bid Range | 9% ceiling bid down to 0% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Devine Law Group ([qAoyeFTuxms @ 00:02:57]) |
-| Pung Auction Price vs Assessed Value | $76,008 auction price against about $194,000 assessed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | precedent ([9zlCqzr7-EA @ 00:09:08]) |
+| Tyler Surplus Kept by County | About $25,000 kept from a $40,000 sale on roughly $15,000 owed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Deed \| [Real Estate — sb6T0Xe5siY @ 00:01:27] |
+| Equity Stripped 2014–2021 | At least 8,600 homes and $780M+ in equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [precedent — 9zlCqzr7-EA @ 00:03:33] |
+| Illinois Tax Sale Bid Range | 9% ceiling bid down to 0% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Devine Law Group — qAoyeFTuxms @ 00:02:57] |
+| Pung Auction Price vs Assessed Value | $76,008 auction price against about $194,000 assessed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [precedent — 9zlCqzr7-EA @ 00:09:08] |
 
 ## Section 1: The Practitioner Consensus
 

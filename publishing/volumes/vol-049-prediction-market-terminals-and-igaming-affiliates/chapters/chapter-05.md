@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across the CFTC bench, the defense bar, and the exchange side converge on one operating rule: event contracts are swaps or futures, so anything offered to US retail must list on a registered DCM that polices insider trading, manipulation, and contract design itself. Street mechanics are concrete: binary contracts priced 1 to 99 cents, fully collateralized $100 notionals that won Railbird reporting relief, self-certifications that now need heightened manipulation showings, rulebooks around 100 pages, and enforcement that priced a former White House teleprompter operator's roughly 50 mention-market trades at a $65,000 penalty under the up-to-25% cooperation tier. The fault line is jurisdiction: the prediction-market side rides the broad swap definition and federal preemption, while Nevada, Massachusetts, and tribal-gaming advocates in Congress argue sports wagering never left state control, and states now sue directly in state court.
+Practitioners across the CFTC bench, the defense bar, and the exchange side converge on one operating rule: event contracts are swaps or futures, so anything offered to US retail must list on a registered DCM that polices insider trading, manipulation, and contract design itself. Street mechanics are concrete: binary contracts priced 1 to 99 cents, fully collateralized $100 notionals that won Railbird reporting relief, self-certifications that now need heightened manipulation showings, rulebooks around 100 pages, and enforcement that priced a former White House teleprompter operator's roughly 50 mention-market trades at a $65,000 penalty under the up-to-25% cooperation tier. The fault line is jurisdiction: the prediction-market side rides the broad swap definition and federal preemption, while Nevada, Massachusetts, and tribal-gaming advocates in Congress argue sports wagering never left state control, and states now sue directly in state court. [🎓Profeissor.com🚀Digital Assets, AI & FinTech — YIkTrxNRVlc @ 00:03:18]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Aggregate Prediction-Market Trading Volume | $64 billion in 2025; projected to exceed $300 billion in 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 🎓Profeissor.com🚀Digital Assets, AI & FinTech ([G-sfCPFFZ5o @ 00:02:09]) |
-| Sports Share of Prediction-Market Volume | About 90% of volume, policed by an enforcement division reported at under 100 people | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CNBC Television ([oEiVp7yDA6s @ 00:02:23]) |
-| Teleprompter Operator Mention-Market Penalty | $65,000 penalty on roughly 50 trades, after disgorging a gain of about $100,000 to $107,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | NEXTPredict ([uh3GgMs9ha8 @ 00:19:18]) |
-| DCM Statutory Core Principles | 23 core principles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 🎓Profeissor.com🚀Digital Assets, AI & FinTech ([G-sfCPFFZ5o @ 00:05:19]) |
+| Aggregate Prediction-Market Trading Volume | $64 billion in 2025; projected to exceed $300 billion in 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 🎓Profeissor.com🚀[Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:02:09] |
+| Sports Share of Prediction-Market Volume | About 90% of volume, policed by an enforcement division reported at under 100 people | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CNBC Television — oEiVp7yDA6s @ 00:02:23] |
+| Teleprompter Operator Mention-Market Penalty | $65,000 penalty on roughly 50 trades, after disgorging a gain of about $100,000 to $107,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [NEXTPredict — uh3GgMs9ha8 @ 00:19:18] |
+| DCM Statutory Core Principles | 23 core principles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 🎓Profeissor.com🚀[Digital Assets, AI & FinTech — G-sfCPFFZ5o @ 00:05:19] |
 
 ## Section 1: The Practitioner Consensus
 

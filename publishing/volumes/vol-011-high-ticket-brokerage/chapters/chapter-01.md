@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-High-ticket sales means closing $3K-$25K coaching, course, and service offers over Zoom for commission, with no base pay. Greyson's Daily, Asher Shaw, and Hudson Cosper converge on the split: setters at roughly 5-7% of cash collected, closers at 10-15%, self-setters at 15%, and affiliates at 30-45%. The street math is consistent: 5-10 calls a day, 30-45 minute diagnostic calls, and a 30-40% close rate as the bar. Daniel Botero and Daniel Coutts teach pain-first discovery before any pitch. Landing a seat is itself a sales process, run on 100 DMs a day and 60-second Looms. The fault lines: Paul Vu says skill beats the offer, while Frankie Isaac and Colby Lyman say to vet the offer hard. Lyman caps realistic income near $30-40K a month and calls closing a glorified job, which Cosper dismisses as cope.
+High-ticket sales means closing $3K-$25K coaching, course, and service offers over Zoom for commission, with no base pay. Greyson's Daily, Asher Shaw, and Hudson Cosper converge on the split: setters at roughly 5-7% of cash collected, closers at 10-15%, self-setters at 15%, and affiliates at 30-45%. The street math is consistent: 5-10 calls a day, 30-45 minute diagnostic calls, and a 30-40% close rate as the bar. Daniel Botero and Daniel Coutts teach pain-first discovery before any pitch. Landing a seat is itself a sales process, run on 100 DMs a day and 60-second Looms. The fault lines: Paul Vu says skill beats the offer, while Frankie Isaac and Colby Lyman say to vet the offer hard. Lyman caps realistic income near $30-40K a month and calls closing a glorified job, which Cosper dismisses as cope. [Asher Shaw — aFs-x6HJabU @ 00:05:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Standard Commission Split | 10% closer / 5% setter / 15% self-set | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hudson Cosper ([4HgyBCSnkLE @ 00:07:25]) |
-| Weekly Funnel to One Buyer | ~170 visitors -> 8-9 applications -> 5 bookings -> 3-4 calls -> 1 buyer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scale Like ZK ([uBQvqV_-nz0 @ 00:01:09]) |
-| Closer Close-Rate Bar | 30-40% minimum, 70-80% target | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hudson Cosper ([4HgyBCSnkLE @ 00:15:12]) |
-| Loom-to-Interview Conversion | 9 interviews from 30 Looms | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Frankie Isaac ([_ZU2OAxnSMI @ 00:25:32]) |
+| Standard Commission Split | 10% closer / 5% setter / 15% self-set | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hudson Cosper — 4HgyBCSnkLE @ 00:07:25] |
+| Weekly Funnel to One Buyer | ~170 visitors -> 8-9 applications -> 5 bookings -> 3-4 calls -> 1 buyer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scale Like ZK — uBQvqV_-nz0 @ 00:01:09] |
+| Closer Close-Rate Bar | 30-40% minimum, 70-80% target | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hudson Cosper — 4HgyBCSnkLE @ 00:15:12] |
+| Loom-to-Interview Conversion | 9 interviews from 30 Looms | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Frankie Isaac — _ZU2OAxnSMI @ 00:25:32] |
 
 ## Section 1: The Practitioner Consensus
 

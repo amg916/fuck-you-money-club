@@ -61,7 +61,7 @@
   "title": "UBER & COMMERCIAL FLEET ARBITRAGE",
   "subtitle": "Uber Fleet Partner SUVs at $600 a Week, Black-Car Private Clienteles at $100 an Hour, $350-$450 Weekly Gig Rentals, Co-Hosting Off the Gross, and the Plate, Insurance, Kill-Switch, and Booking-Software Gates That Guard the Margin",
   "chapter_count": 12,
-  "total_word_count": 72580,
+  "total_word_count": 72656,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T22:21:29Z"
+  "updated_at": "2026-11-25T14:40:53Z",
+  "provenance_verification": {
+    "volume_id": "vol-031-uber-and-commercial-fleet-arbitrage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "ec0886b9c587a48330b187acf4133c6f1364c0353e1e90c5d91493ad973bd8a2",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app tha",
+        "references": [
+          {
+            "channel": "Owners Risk",
+            "video_id": "oDmpBy9CTek",
+            "cited_sec": 522,
+            "ceil_bound": 955,
+            "lexical_overlap": 45
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Weekly Suburban lease rate $600 per week (Cadillacs $100 more, Sienna $450) Rideshare Professor's own weekly pricing, se",
+        "references": [
+          {
+            "channel": "Rideshare Professor",
+            "video_id": "7e3yD_HEDec",
+            "cited_sec": 88,
+            "ceil_bound": 535,
+            "lexical_overlap": 18
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Vehicle payoff horizon Fully paid in 15 months; profit from month 16 onward Target for an auction-bought fleet vehicle p",
+        "references": [
+          {
+            "channel": "Rideshare Professor",
+            "video_id": "4Y5_eWf85tM",
+            "cited_sec": 351,
+            "ceil_bound": 907,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Houston permit stickers per SUV $794 per SUV City permit cost bought once for every SUV in a Houston Uber Black fleet, o",
+        "references": [
+          {
+            "channel": "TJackk",
+            "video_id": "9mwQox6xtqw",
+            "cited_sec": 176,
+            "ceil_bound": 748,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Owner net per vehicle per week $225 per vehicle (about $4,500 per month across five cars) Small-fleet model: $1,500 gros",
+        "references": [
+          {
+            "channel": "Owners Risk",
+            "video_id": "oDmpBy9CTek",
+            "cited_sec": 447,
+            "ceil_bound": 955,
+            "lexical_overlap": 19
+          }
+        ]
+      }
+    ]
+  }
 }

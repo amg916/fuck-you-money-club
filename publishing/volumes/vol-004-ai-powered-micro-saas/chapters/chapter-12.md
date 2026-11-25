@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-RonBuilds separates deliberate cancellations from failed-card losses, then checks activation, engagement, and acquisition channel before choosing a fix. Hormozi pushes hands-on onboarding; Dan Martell adds cohort instrumentation and at-risk monitoring. CSM Practice balances outcomes with relationships, while Gamify Data tests prediction against existing rules. Churnkey, Dodo, GoHighLevel, and Freemius combine retries with payment-update messages; Churnkey adds in-app recovery walls. Recurly reports 47% median recovery for one-to-seven-day windows versus 57.7% for fifteen-to-twenty-one-day windows. The approaches diverge: Gravy emphasizes dedicated human follow-up, while Churnkey promotes automated recovery. Vasco Aires builds a multistep cancellation sequence; Raaft emphasizes reason-matched offers and fixing broken cancellation paths. Ask a VC keeps gross losses visible even when account expansion makes net churn look better.
+RonBuilds separates deliberate cancellations from failed-card losses, then checks activation, engagement, and acquisition channel before choosing a fix. Hormozi pushes hands-on onboarding; Dan Martell adds cohort instrumentation and at-risk monitoring. CSM Practice balances outcomes with relationships, while Gamify Data tests prediction against existing rules. Churnkey, Dodo, GoHighLevel, and Freemius combine retries with payment-update messages; Churnkey adds in-app recovery walls. Recurly reports 47% median recovery for one-to-seven-day windows versus 57.7% for fifteen-to-twenty-one-day windows. The approaches diverge: Gravy emphasizes dedicated human follow-up, while Churnkey promotes automated recovery. Vasco Aires builds a multistep cancellation sequence; Raaft emphasizes reason-matched offers and fixing broken cancellation paths. Ask a VC keeps gross losses visible even when account expansion makes net churn look better. [Churnkey — vp4SwMY-QrM @ 00:02:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Initial video activation | Around 50% in the first week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Business Beast Mode ([iGqudu6WmHs @ 00:00:51]) |
-| Churnkey multichannel payment recovery | Up to 89% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Churnkey ([vp4SwMY-QrM @ 00:02:21]) |
-| Gravy failed-revenue recovery | Average 51% within 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gravy ([7MuS7PqfUyo @ 00:01:20]) |
-| Recurly recovery by dunning window | 47% at 1–7 days; 57.7% at 15–21 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Recurly ([eBy7DfSz09g @ 00:00:21]) |
+| Initial video activation | Around 50% in the first week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Business Beast Mode — iGqudu6WmHs @ 00:00:51] |
+| Churnkey multichannel payment recovery | Up to 89% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Churnkey — vp4SwMY-QrM @ 00:02:21] |
+| Gravy failed-revenue recovery | Average 51% within 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Gravy — 7MuS7PqfUyo @ 00:01:20] |
+| Recurly recovery by dunning window | 47% at 1–7 days; 57.7% at 15–21 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Recurly — eBy7DfSz09g @ 00:00:21] |
 
 ## The Practitioner Consensus
 

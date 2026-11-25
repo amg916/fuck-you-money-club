@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Stephen Key, Andrew Krauss, Gateway's outreach team and Mark Reyland converge on one model: build a fit-checked list of 20 to 30 licensees, reach them through permission-based LinkedIn, email and phone outreach rather than portals, and arrive with a filed provisional, a works-like prototype and a one-sentence benefit. The numbers are concrete: ten connections per company, five companies in 30 minutes, follow-ups every five days with success at six to seven touches, provisionals near $60 to $65, and royalties of 5 to 8 percent on wholesale, with Reyland citing an 8 percent average. Disagreements are real: Krauss says many companies still hold at 5 percent, Key skips NDAs once a provisional is filed while Reyland asks companies to sign the inventor's own, and phone has dropped from first to last even as Chad insists on picking up the phone.
+Stephen Key, Andrew Krauss, Gateway's outreach team and Mark Reyland converge on one model: build a fit-checked list of 20 to 30 licensees, reach them through permission-based LinkedIn, email and phone outreach rather than portals, and arrive with a filed provisional, a works-like prototype and a one-sentence benefit. The numbers are concrete: ten connections per company, five companies in 30 minutes, follow-ups every five days with success at six to seven touches, provisionals near $60 to $65, and royalties of 5 to 8 percent on wholesale, with Reyland citing an 8 percent average. Disagreements are real: Krauss says many companies still hold at 5 percent, Key skips NDAs once a provisional is filed while Reyland asks companies to sign the inventor's own, and phone has dropped from first to last even as Chad insists on picking up the phone. [Patent Attorney Worldwide — B-E0dIbeMfg @ 00:01:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Companies Contacted Per Deal | 20 to 30 companies | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([IMLF0c7wOQI @ 00:00:51]) |
-| Follow-Ups Before Success | 6 to 7 follow-ups, spaced every 5 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([1w_iTE7ZNso @ 00:27:54]) |
-| Touches To Reach 52 Companies | 500 to 1,000 touches | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([LO-vI8icz70 @ 00:30:34]) |
-| Average Royalty Rate | 8 percent average; most deals near 6 percent; ceiling 10 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mark Reyland ([71FE9YR_9no @ 00:32:03]) |
+| Companies Contacted Per Deal | 20 to 30 companies | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — IMLF0c7wOQI @ 00:00:51] |
+| Follow-Ups Before Success | 6 to 7 follow-ups, spaced every 5 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — 1w_iTE7ZNso @ 00:27:54] |
+| Touches To Reach 52 Companies | 500 to 1,000 touches | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — LO-vI8icz70 @ 00:30:34] |
+| Average Royalty Rate | 8 percent average; most deals near 6 percent; ceiling 10 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mark Reyland — 71FE9YR_9no @ 00:32:03] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ Before signing, run the unit math the way these operators do. Reyland sets the p
 
 ## Action Checklist
 
-- [ ] Build a hit list of at least 20 companies from your Walmart aisle, package 800 numbers and trade-show exhibitor lists, then contact about 10 first and refine (inventRightTV, mljygoL-peE @ 00:01:06).
-- [ ] Connect with about 10 people per company on LinkedIn with no message, covering 5 companies in 30 minutes (inventRightTV, 1w_iTE7ZNso @ 00:20:54).
-- [ ] Send a two-sentence pitch stating IP status, the product and the benefit, then offer a sell sheet or one-minute video and ask for a referral (inventRightTV, 1w_iTE7ZNso @ 00:26:10).
-- [ ] Dictate every feature into an AI tool, ask for 10 one-sentence benefit statements, and tailor the winner to each audience (inventRightTV, KOR6yXD1nTQ @ 00:05:17).
-- [ ] When a contact goes quiet, use the “I'm concerned, is everything okay” message and switch channels to voicemail, LinkedIn and email (inventRightTV, LO-vI8icz70 @ 00:04:20).
-- [ ] After every meeting, send a thank-you recap email as a paper trail and let time tick before replying to gain leverage (inventRightTV, zdIFauqdSt8 @ 00:31:37).
+- [ ] Build a hit list of at least 20 companies from your Walmart aisle, package 800 numbers and trade-show exhibitor lists, then contact about 10 first and refine (inventRightTV, mljygoL-peE @ 00:01:06). [inventRightTV — mljygoL-peE @ 00:02:25]
+- [ ] Connect with about 10 people per company on LinkedIn with no message, covering 5 companies in 30 minutes (inventRightTV, 1w_iTE7ZNso @ 00:20:54). [inventRightTV — 1w_iTE7ZNso @ 00:26:10]
+- [ ] Send a two-sentence pitch stating IP status, the product and the benefit, then offer a sell sheet or one-minute video and ask for a referral (inventRightTV, 1w_iTE7ZNso @ 00:26:10). [inventRightTV — 1w_iTE7ZNso @ 00:26:10]
+- [ ] Dictate every feature into an AI tool, ask for 10 one-sentence benefit statements, and tailor the winner to each audience (inventRightTV, KOR6yXD1nTQ @ 00:05:17). [inventRightTV — KOR6yXD1nTQ @ 00:05:17]
+- [ ] When a contact goes quiet, use the “I'm concerned, is everything okay” message and switch channels to voicemail, LinkedIn and email (inventRightTV, LO-vI8icz70 @ 00:04:20). [inventRightTV — LO-vI8icz70 @ 00:04:54]
+- [ ] After every meeting, send a thank-you recap email as a paper trail and let time tick before replying to gain leverage (inventRightTV, zdIFauqdSt8 @ 00:31:37). [inventRightTV — zdIFauqdSt8 @ 00:38:47]
 
 ## Statutory & Primary Authorities
 

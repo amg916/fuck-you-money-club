@@ -6,15 +6,15 @@
 
 ## Executive Summary
 
-The recurring practitioner position is straightforward: explain the relationship, put the explanation beside the recommendation, and support the claims being sold. Erika Kullberg demonstrates commission language beside YouTube links; Michael Ostheimer identifies 'paid link' as a two-word option and matches disclosures to visual and audio endorsements. Carmen layers Amazon identification with individual post disclosures. Placement remains contested: Cheryl Phan and Alston Godbolt describe bottom-of-content approaches, while other presenters reject buried notices. Hustle Audit reports a $15.2 million Teami judgment partially suspended to a $1 million payment. On brand advertising, Grow My Ads favors direct contact over escalation; Analytics Playbook separates competitor keywords from visible ad copy and warns about higher click costs and automated name insertion.
+The recurring practitioner position is straightforward: explain the relationship, put the explanation beside the recommendation, and support the claims being sold. Erika Kullberg demonstrates commission language beside YouTube links; Michael Ostheimer identifies 'paid link' as a two-word option and matches disclosures to visual and audio endorsements. Carmen layers Amazon identification with individual post disclosures. Placement remains contested: Cheryl Phan and Alston Godbolt describe bottom-of-content approaches, while other presenters reject buried notices. Hustle Audit reports a $15.2 million Teami judgment partially suspended to a $1 million payment. On brand advertising, Grow My Ads favors direct contact over escalation; Analytics Playbook separates competitor keywords from visible ad copy and warns about higher click costs and automated name insertion. [Hustle Audit — 3FcVWGZ_SGY @ 00:04:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Compact affiliate-link disclosure | 2 words: paid link | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Find Your Influence ([Hq1UDKzazVQ @ 00:28:18]) |
-| Influencer and brand reminder letters | 90 letters | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brian Heidelberger ([1g3rmmIH9VM @ 00:00:54]) |
-| Teami judgment and payment | $15.2 million judgment; $1 million payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hustle Audit ([3FcVWGZ_SGY @ 00:04:12]) |
+| Compact affiliate-link disclosure | 2 words: paid link | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Find Your Influence — Hq1UDKzazVQ @ 00:28:18] |
+| Influencer and brand reminder letters | 90 letters | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brian Heidelberger — 1g3rmmIH9VM @ 00:00:54] |
+| Teami judgment and payment | $15.2 million judgment; $1 million payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hustle Audit — 3FcVWGZ_SGY @ 00:04:12] |
 
 ## The Practitioner Consensus
 

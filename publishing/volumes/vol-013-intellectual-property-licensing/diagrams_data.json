@@ -8,7 +8,7 @@
       "subtitle": "The five-step fork practitioners walk before pitching a single licensee",
       "caption": "Licensing wins the consensus for inventors who want the licensee's money, staff and shelf space; inventRightTV contrasts an instant 20,000-store footprint with at least $250,000 floated to venture alone.",
       "assumptions_note": "Step order follows the operator gates cited for Chapter Q1. Royalty bands are attributed claims (2 to 10% of wholesale per Patent Question, 3 to 5% and up to 10% per Patent pc, 5 to 20% per UpCounsel) and vary by industry.",
-      "note": "Attributed to The Sourcing Gals, Patent Question, inventRightTV, UpCounsel, Patent pc, Licensing Consulting Group, Kauffman FoundersSchool and Michigan Engineering.",
+      "note": "Attributed to The Sourcing Gals, Patent Question, inventRightTV, UpCounsel, Patent pc, Licensing Consulting Group, Kauffman FoundersSchool and Michigan Engineering. [Eric Hanscom (ICIP) — yUPS-UISPnQ @ 00:05:39]",
       "stages": [
         {
           "step": "01",
@@ -50,7 +50,7 @@
       "subtitle": "From office economics to the rare million-dollar invention",
       "caption": "Nelsen calls tech transfer a lottery where only a dozen US offices make money at any time; Salk's director says two or three inventions drive 80-90% of revenue.",
       "assumptions_note": "Each stage is a separately reported percentage with its own population (offices, research dollars, or disclosed inventions). Stages are ordered by size to show narrowing odds, not as one cohort passing through.",
-      "note": "Attributed to Columbia TechVentures (Herschwitz), the MIT Technology Licensing Office (Millar-Nicholson) and OSU Center for Clinical and Translational Science.",
+      "note": "Attributed to Columbia TechVentures (Herschwitz), the MIT Technology Licensing Office (Millar-Nicholson) and OSU Center for Clinical and Translational Science. [Salk Institute — 3iEjObMZnZo @ 00:07:18]",
       "stages": [
         {
           "label": "Offices losing money gross",
@@ -97,7 +97,7 @@
       "subtitle": "From Disney-level brand rates to the high-volume consumable floor",
       "caption": "Stephen Key and Andrew Krauss see about 5% most often, seven or eight when CAD, testing or tooling is done, over 10% only for Disney-level brands, and toward three for high-volume consumables.",
       "assumptions_note": "Over 10% is plotted at 10 and seven-or-eight at 8; step sizes are the differences between the rates Key and Krauss reported. UpCounsel's 3 to 6% of gross sales sits inside the same band.",
-      "note": "Attributed to inventRightTV (Stephen Key and Andrew Krauss), with the 3 to 6% band from UpCounsel.",
+      "note": "Attributed to inventRightTV (Stephen Key and Andrew Krauss), with the 3 to 6% band from UpCounsel. [inventRightTV — 5pNsi_2H-J4 @ 00:04:38]",
       "bars": [
         {
           "label": "Disney-level brand rate",
@@ -146,7 +146,7 @@
       "unit": "USD",
       "caption": "inventRightTV reports 99% of its students over 15 years licensed without a patent, buying perceived ownership with a $65 micro entity provisional and pushing the licensee to fund the non-provisional.",
       "assumptions_note": "Single quoted fees are plotted with min, max and typical equal. For the nonprovisional and attorney ranges no typical figure was given, so the typical marker sits at the low end of the quoted range.",
-      "note": "Attributed to USPTOvideo for the fee tiers and attorney range, and inventRightTV for the $65 micro entity rate (income under $150k a year).",
+      "note": "Attributed to USPTOvideo for the fee tiers and attorney range, and inventRightTV for the $65 micro entity rate (income under $150k a year). [inventRightTV — CS31715RNQk @ 00:05:12]",
       "bars": [
         {
           "label": "Provisional fee, micro entity",
@@ -193,7 +193,7 @@
       "subtitle": "Scope, performance, indexation and reversion checks",
       "caption": "Operators lock the commercial skeleton in a short term sheet, then fight over scope, money and exit triggers; royalties typically land at 3 to 7% with 5% as the anchor.",
       "assumptions_note": "Term sheets are treated as non-binding except for exclusivity, no-shop and confidentiality. Industry royalty bands run 0.1 to 25% per UpCounsel, so the 5% anchor moves with category, leverage and market proof.",
-      "note": "Attributed to Ayers Law TV (Andrew M. Ayers), J.D. Houvener of Bold Patents Law Firm, Bao Tran, BaxterIPAttorneys, a Boardgame Publisher and Licensing Basics (Ryan Stewart).",
+      "note": "Attributed to Ayers Law TV (Andrew M. Ayers), J.D. Houvener of Bold Patents Law Firm, Bao Tran, BaxterIPAttorneys, a Boardgame Publisher and Licensing Basics (Ryan Stewart). [UpCounsel — Lpv4Uq-cOLA @ 00:01:19]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "subtitle": "Routes from a compounding catalog to the buyer",
       "caption": "Michael Elsner models a climb from roughly $2,000 in year one to $75,000-$100,000 by year five as 20 songs a year multiply into stems, instrumentals and edits.",
       "assumptions_note": "Cut sizes are practitioner estimates and depend on the route chosen; operators split on exclusivity and on pitching supervisors directly.",
-      "note": "Attributed to Elite Music Coaching (Michael Elsner), Randy McGravey Music, ClintMusic and Majeston.",
+      "note": "Attributed to Elite Music Coaching (Michael Elsner), Randy McGravey Music, ClintMusic and Majeston. [Majeston — 7t871xx-ysc @ 00:03:23]",
       "center": {
         "role": "Catalog-building composer",
         "headcount": "Solo creator writing 20 songs a year",
@@ -267,7 +267,7 @@
       "total_range": "2.5% to 10% of wholesale",
       "caption": "Stephen Key estimates 20 to 30 companies per deal, with success at six to seven follow-ups spaced every five days; the royalty a pitch lands depends on the channel and the licensee.",
       "assumptions_note": "Bucket edges are the rates named by Mark Reyland and Andrew Krauss; Reyland cites the National Royalty Guide average. Single-point figures are plotted with equal low and high.",
-      "note": "Attributed to Mark Reyland and inventRightTV (Andrew Krauss, Stephen Key).",
+      "note": "Attributed to Mark Reyland and inventRightTV (Andrew Krauss, Stephen Key). [inventRightTV — IMLF0c7wOQI @ 00:00:51]",
       "buckets": [
         {
           "label": "As Seen On TV deals",
@@ -303,7 +303,7 @@
       "subtitle": "License copies, never the asset, and name every category",
       "caption": "Jason Varner quotes $100K to $3M-plus payouts for anonymized operational records, and micro1 reports two to three weeks from owner interest to a completed license with payout around 60 days out.",
       "assumptions_note": "Week labels sequence the reported steps; the only durations practitioners gave are 2-3 weeks to completion and payout around 60 days out. Payouts are driven by exclusivity.",
-      "note": "Attributed to Jason Varner, micro1, Archive Trove, OneHourProfessor and Mayer Brown.",
+      "note": "Attributed to Jason Varner, micro1, Archive Trove, OneHourProfessor and Mayer Brown. [micro1 — Sya3mBgQK7Q @ 00:12:51]",
       "weeks": [
         {
           "week": "Week 1",

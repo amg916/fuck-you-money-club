@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators sharing GPUs on Kubernetes converge on one stack: the NVIDIA GPU operator for drivers, device plugin and DCGM, then a sharing layer chosen by workload. Time slicing advertises phantom replicas (Rafay flips an A10 between 2, 6 and 10 via a node label; vCluster runs 4 replicas on an RTX 5070 Ti) but gives no memory isolation, and Kubex watched a leaky classifier OOM-kill a neighbor LLM on a 24 GB L4. MIG carves an A100 into up to seven 1g.5gb slices with fault isolation, at the cost of static sizing. MPS, benchmarked by Klues and Chen, roughly doubles light-load utilization and, capped at 10% for low-priority work, holds near-dedicated performance. The split is throughput versus latency: Emmanuel Corels measured A100 throughput rising from 0.76 to 1.0 requests/s under MIG while time sharing kept mean latency lower.
+Operators sharing GPUs on Kubernetes converge on one stack: the NVIDIA GPU operator for drivers, device plugin and DCGM, then a sharing layer chosen by workload. Time slicing advertises phantom replicas (Rafay flips an A10 between 2, 6 and 10 via a node label; vCluster runs 4 replicas on an RTX 5070 Ti) but gives no memory isolation, and Kubex watched a leaky classifier OOM-kill a neighbor LLM on a 24 GB L4. MIG carves an A100 into up to seven 1g.5gb slices with fault isolation, at the cost of static sizing. MPS, benchmarked by Klues and Chen, roughly doubles light-load utilization and, capped at 10% for low-priority work, holds near-dedicated performance. The split is throughput versus latency: Emmanuel Corels measured A100 throughput rising from 0.76 to 1.0 requests/s under MIG while time sharing kept mean latency lower. [The Code Architect — TwICQ_zP8Ys @ 00:06:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Time-Slice Replica Resize Speed | 10 replicas reduced to 6 in a few seconds after a node label edit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafay Systems ([n-O8p7y9Z5A @ 00:02:13]) |
-| HAMi-core Memory Cap Conversion | 0.35 GPU fraction converted to an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CNCF ([Vw7DTM1SV60 @ 00:14:00]) |
-| MIG Throughput at 50 Users on A100 | 0.76 to 1.0 requests/s per GPU | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Emmanuel Corels Academy ([sRtvITK_o8I @ 00:03:35]) |
-| Quota Plus MIG Utilization Gain | Overall GPU utilization roughly doubles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Core Concept Learning ([56JbSXiXhhE @ 00:01:58]) |
+| Time-Slice Replica Resize Speed | 10 replicas reduced to 6 in a few seconds after a node label edit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rafay Systems — n-O8p7y9Z5A @ 00:02:13] |
+| HAMi-core Memory Cap Conversion | 0.35 GPU fraction converted to an 8,061 MB CUDA_DEVICE_MEMORY_LIMIT | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CNCF — Vw7DTM1SV60 @ 00:14:00] |
+| MIG Throughput at 50 Users on A100 | 0.76 to 1.0 requests/s per GPU | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Emmanuel Corels Academy — sRtvITK_o8I @ 00:03:35] |
+| Quota Plus MIG Utilization Gain | Overall GPU utilization roughly doubles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Core Concept Learning — 56JbSXiXhhE @ 00:01:58] |
 
 ## Section 1: The Practitioner Consensus
 

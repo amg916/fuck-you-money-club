@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Judgment recovery operators agree on the opening: courts award money but never enforce it, and roughly 79 to 80 percent of judgments go unpaid. The model is assignment plus contingency, with the operator taking ownership of the judgment, fronting enforcement costs, and keeping one-third to one-half of collections, with 50 percent quoted as standard on small claims. Cross the River, Find the Treasure pitches 100 letters producing about $8,000 to the operator; Rich Meyer of Default Investor Association builds monthly payment streams by locating bank accounts first, garnishing for $188, and trading writ dismissal for $500 down plus $100 to $200 a month. Evan Ross reports eight-week collections and six months to first revenue. Cynthia Schmidt rates only 70 percent of judgments collectible, and Sean Bougie argues debtors wait judgments out while new consumer laws make garnishment harder.
+Judgment recovery operators agree on the opening: courts award money but never enforce it, and roughly 79 to 80 percent of judgments go unpaid. The model is assignment plus contingency, with the operator taking ownership of the judgment, fronting enforcement costs, and keeping one-third to one-half of collections, with 50 percent quoted as standard on small claims. Cross the River, Find the Treasure pitches 100 letters producing about $8,000 to the operator; Rich Meyer of Default Investor Association builds monthly payment streams by locating bank accounts first, garnishing for $188, and trading writ dismissal for $500 down plus $100 to $200 a month. Evan Ross reports eight-week collections and six months to first revenue. Cynthia Schmidt rates only 70 percent of judgments collectible, and Sean Bougie argues debtors wait judgments out while new consumer laws make garnishment harder. [Hard Hat Economics — -FdK6kbQiio @ 00:02:16]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Operator Share Per 100-Letter Batch | About $8,000 plus accrued interest and enforcement costs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cross the River, Find the Treasure ([TiGcICs90xE @ 00:01:58]) |
-| Settlement Stream From Ten Files A Month | About $3,000 per month by the third month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Default Investor Association ([fjA8sRRh0ZI @ 00:22:13]) |
-| Direct Hours Per Judgment | One to two hours across an average eight-week collection | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Franchise Brokers Association ([YqjXCyNkUZ8 @ 00:05:38]) |
-| Collectible Share Of Unpaid Judgments | About 70 percent of 19 billion dollars in old unpaid judgments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Collect Back Rent Training Course ([5T2nU_IZTXs @ 00:00:43]) |
+| Operator Share Per 100-Letter Batch | About $8,000 plus accrued interest and enforcement costs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cross the River, Find the Treasure — TiGcICs90xE @ 00:01:58] |
+| Settlement Stream From Ten Files A Month | About $3,000 per month by the third month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Default Investor Association — fjA8sRRh0ZI @ 00:22:13] |
+| Direct Hours Per Judgment | One to two hours across an average eight-week collection | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Franchise Brokers Association — YqjXCyNkUZ8 @ 00:05:38] |
+| Collectible Share Of Unpaid Judgments | About 70 percent of 19 billion dollars in old unpaid judgments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Collect Back Rent Training Course — 5T2nU_IZTXs @ 00:00:43] |
 
 ## 1. The Practitioner Consensus
 

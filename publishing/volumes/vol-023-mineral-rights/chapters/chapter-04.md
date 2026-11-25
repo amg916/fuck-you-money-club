@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Landmen and mineral owners working these numbers agree on one spine: before a lease the mineral owner holds 100% working interest and 100% net revenue interest; after the lease the lessee takes 100% of the WI and the lessor keeps only the royalty fraction. From there every division-order decimal is built by multiplication: royalty times mineral interest times tract acres over unit acres. Matt Sands turns 16 net acres in a 1,280-acre DSU at a 15% royalty into .001875 and a roughly $937 three-month check estimate. Alyce Hoge and the Land Training drills show 1/8 leaving the operator 0.875 and 3/16 leaving 0.8125, with overrides and NPRIs carved out further. UHD's instructor insists on a lease-level check-and-balance, while Land Training leans on Excel fill-down and summing back to the tract share.
+Landmen and mineral owners working these numbers agree on one spine: before a lease the mineral owner holds 100% working interest and 100% net revenue interest; after the lease the lessee takes 100% of the WI and the lessor keeps only the royalty fraction. From there every division-order decimal is built by multiplication: royalty times mineral interest times tract acres over unit acres. Matt Sands turns 16 net acres in a 1,280-acre DSU at a 15% royalty into .001875 and a roughly $937 three-month check estimate. Alyce Hoge and the Land Training drills show 1/8 leaving the operator 0.875 and 3/16 leaving 0.8125, with overrides and NPRIs carved out further. UHD's instructor insists on a lease-level check-and-balance, while Land Training leans on Excel fill-down and summing back to the tract share. [Matt Sands — Yy7az5T7_vs @ 00:11:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Owner NRI in Bakken DSU example | .001875 (0.1875% of oil and gas sold) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([Yy7az5T7_vs @ 00:12:22]) |
-| Estimated three-month oil royalty | About $937 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([Yy7az5T7_vs @ 00:15:38]) |
-| Going-rate well cost carried by the lessee | About $6 million per well | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Land Training www.landtraining.net ([eZU5hvGcngg @ 00:05:34]) |
-| Sunrise lease-level take and unit NRI | 82.5 cents per dollar; 0.20625 unit NRI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UHD Continuing and Professional Education ([oHKF06pFkh0 @ 00:05:22]) |
+| Owner NRI in Bakken DSU example | .001875 (0.1875% of oil and gas sold) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — Yy7az5T7_vs @ 00:12:22] |
+| Estimated three-month oil royalty | About $937 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — Yy7az5T7_vs @ 00:15:38] |
+| Going-rate well cost carried by the lessee | About $6 million per well | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Land Training www.landtraining.net — eZU5hvGcngg @ 00:05:34] |
+| Sunrise lease-level take and unit NRI | 82.5 cents per dollar; 0.20625 unit NRI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UHD Continuing and Professional Education — oHKF06pFkh0 @ 00:05:22] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -61,7 +61,7 @@
   "title": "AI DATA-CENTER POWERED LAND, SUBSTATION HEADROOM & BESS SITE OPTIONING",
   "subtitle": "Power Is the Site: Megawatt-First Land Control, Paper-Queue Haircuts, Hosting-Capacity Ceilings, Long-Lead Gear Locks, Behind-the-Meter Bridges, Grid-Forming BESS and Community-Proofed Siting for AI Campuses",
   "chapter_count": 12,
-  "total_word_count": 73693,
+  "total_word_count": 73775,
   "expert_youtube_link_count": 215,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:24Z",
+  "provenance_verification": {
+    "volume_id": "vol-047-ai-data-center-powered-land-and-bess-optioning",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "1adc73e9de8f536534a1aa905ff803c5ca660b37bbd05b7790935b4262c0a193",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners from Thor Equities, datacenterHawk, CBRE, LandBridge, Foley & Lardner and Zego converge on one rule: power",
+        "references": [
+          {
+            "channel": "US Energy Weekly",
+            "video_id": "JwCWz91cMQc",
+            "cited_sec": 161,
+            "ceil_bound": 349,
+            "lexical_overlap": 30
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Powered vs Unpowered Land Price Gap About 4x to 5x datacenterHawk's reported price difference between unpowered land and",
+        "references": [
+          {
+            "channel": "datacenterHawk",
+            "video_id": "dTHn2ejpXvM",
+            "cited_sec": 1131,
+            "ceil_bound": 1594,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "AI Data Center Acreage Rule 1MW per acre, 100-acre minimum Franklin Andrew Cruz's qualification floor: below 100 acres, ",
+        "references": [
+          {
+            "channel": "Franklin Andrew Cruz",
+            "video_id": "YrpzmGX0-YM",
+            "cited_sec": 47,
+            "ceil_bound": 335,
+            "lexical_overlap": 11
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Power and Fiber Run-Out Cost $20M per mile (power), $2M per mile (fiber) Mike Embry's cost to extend power once you pull",
+        "references": [
+          {
+            "channel": "Advanta IRA",
+            "video_id": "3rM3iGzRRUA",
+            "cited_sec": 507,
+            "ceil_bound": 3029,
+            "lexical_overlap": 9
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Permian Data Center Ground Lease About $4,000 per acre plus 5% of net power margin LandBridge's first data center lease,",
+        "references": [
+          {
+            "channel": "Cool Vector",
+            "video_id": "rab11GilV3g",
+            "cited_sec": 500,
+            "ceil_bound": 1918,
+            "lexical_overlap": 13
+          }
+        ]
+      }
+    ]
+  }
 }

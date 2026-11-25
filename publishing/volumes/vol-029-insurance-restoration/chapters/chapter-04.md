@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Roofing supplement practitioners agree the first carrier estimate is short and must be rebuilt line by line against evidence: measurement reports, tear-off photos, code citations, and bolded notes on every changed line. Estimate Mastery took a $21,027 RCV file to $47,192 with O&P. Roof Sales Mastery pegs the real average supplement at $4,000 to $4,500 and sells a 100-plus item master list, macros, and homeowner letters it says win O&P 75 to 80% of the time. Chad Michael submits before the build and over the field adjuster's head, concedes small items for rapport, and reports 40%-plus increases. Dustin Taylor writes full redecks from attic photos to stay in the conversation. American Roof Supplements pushes back on maximization, aiming for the most accurate, supportable estimate and charging $50 per estimate and $150 per supplement.
+Roofing supplement practitioners agree the first carrier estimate is short and must be rebuilt line by line against evidence: measurement reports, tear-off photos, code citations, and bolded notes on every changed line. Estimate Mastery took a $21,027 RCV file to $47,192 with O&P. Roof Sales Mastery pegs the real average supplement at $4,000 to $4,500 and sells a 100-plus item master list, macros, and homeowner letters it says win O&P 75 to 80% of the time. Chad Michael submits before the build and over the field adjuster's head, concedes small items for rapport, and reports 40%-plus increases. Dustin Taylor writes full redecks from attic photos to stay in the conversation. American Roof Supplements pushes back on maximization, aiming for the most accurate, supportable estimate and charging $50 per estimate and $150 per supplement. [American Roof Supplements — TkCEjbO6vQs @ 00:09:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Single-file supplement lift | $21,027 RCV original to $47,192 RCV with O&P, about a $26,000 difference | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Estimate Mastery ([q6R8Iom5Uz8 @ 00:19:04]) |
-| Average approved supplement | $2,500 advertised; $4,000 to $4,500 'real'; some users average $5,000 to $7,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Roof Sales Mastery ([sICOGLUjsao @ 00:20:09]) |
-| Supplement increase and close-out speed | 40%+ increases, closed out in two weeks or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chad Michael - The Practitioner ([bVX2IRINNSM @ 00:56:56]) |
-| Outsourced supplement pricing | $50 per estimate, $150 per supplement, first one free, no percentage or monthly fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Roof Supplements ([HpoMhPz1KfU @ 00:10:23]) |
+| Single-file supplement lift | $21,027 RCV original to $47,192 RCV with O&P, about a $26,000 difference | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Estimate Mastery — q6R8Iom5Uz8 @ 00:19:04] |
+| Average approved supplement | $2,500 advertised; $4,000 to $4,500 'real'; some users average $5,000 to $7,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Roof Sales Mastery — sICOGLUjsao @ 00:20:09] |
+| Supplement increase and close-out speed | 40%+ increases, closed out in two weeks or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chad Michael - The Practitioner — bVX2IRINNSM @ 00:56:56] |
+| Outsourced supplement pricing | $50 per estimate, $150 per supplement, first one free, no percentage or monthly fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [American Roof Supplements — HpoMhPz1KfU @ 00:10:23] |
 
 ## The Practitioner Consensus
 

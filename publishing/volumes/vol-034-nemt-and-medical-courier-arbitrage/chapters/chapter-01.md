@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one launch sequence for medical courier work: land the contract before buying the vehicle, carry HIPAA and bloodborne pathogen training, and run commercial insurance under a business entity. Miles & Money and Diamond Hunter Enterprises push LLC, EIN and business banking first, while Sarah Davis says that order is a lie at levels one and two, where a name, SSN and 1099 status got them hired. Street numbers span $200 per day from third parties, $25 per hour on a US Pack vet-specimen route, $800 to $1,500 weekly in a sedan and $4,000 to $8,000 in a non-CDL box truck. Giganomic Era exposes the spread: drivers paid $10 per stop while clients pay $20 to $50. Medical Courier Connection warns of 90-day first checks and demands three months of reserves.
+Practitioners converge on one launch sequence for medical courier work: land the contract before buying the vehicle, carry HIPAA and bloodborne pathogen training, and run commercial insurance under a business entity. Miles & Money and Diamond Hunter Enterprises push LLC, EIN and business banking first, while Sarah Davis says that order is a lie at levels one and two, where a name, SSN and 1099 status got them hired. Street numbers span $200 per day from third parties, $25 per hour on a US Pack vet-specimen route, $800 to $1,500 weekly in a sedan and $4,000 to $8,000 in a non-CDL box truck. Giganomic Era exposes the spread: drivers paid $10 per stop while clients pay $20 to $50. Medical Courier Connection warns of 90-day first checks and demands three months of reserves. [Giganomic Era — 2w9s8G4Gx9Q @ 00:00:41]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average third-party medical courier day rate | About $200 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LearnCargo ([TkA2pcOAGoQ @ 00:01:58]) |
-| Non-CDL box truck weekly income | $4,000 to $8,000 per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | JT Automations ([gpeFpvbyWg4 @ 00:04:02]) |
-| Large-company per-stop spread | $10 per stop to driver vs. $20 to $50 per stop billed to client | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Giganomic Era ([YewfRfz9eUI @ 00:01:26]) |
-| Operating cash reserve | 3 months of operating expenses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Medical Courier Connection ([o1VRiVMJTpY @ 00:14:00]) |
+| Average third-party medical courier day rate | About $200 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LearnCargo — TkA2pcOAGoQ @ 00:01:58] |
+| Non-CDL box truck weekly income | $4,000 to $8,000 per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [JT Automations — gpeFpvbyWg4 @ 00:04:02] |
+| Large-company per-stop spread | $10 per stop to driver vs. $20 to $50 per stop billed to client | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Giganomic Era — YewfRfz9eUI @ 00:01:26] |
+| Operating cash reserve | 3 months of operating expenses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Medical Courier Connection — o1VRiVMJTpY @ 00:14:00] |
 
 ## Section 1: The Practitioner Consensus
 

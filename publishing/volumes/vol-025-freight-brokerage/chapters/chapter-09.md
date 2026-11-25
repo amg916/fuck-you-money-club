@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators working van, reefer, flatbed, heavy haul and drayage agree that dry van is the weakest seat and that margin sits in equipment and paperwork most operators avoid. Chief Carriers reports a 15-truck heavy-haul carrier near $8 million in revenue, almost double a regular flatbed operation. Reefer and flatbed are priced like van but booked off tighter checklists covering commodity, temperature, dimensions and securement. Load-board operators grade posts on true rate over all miles, deadhead and broker pay history, with Cole Fairbrook calling $2.35 a mile a loss. Drayage runs on SCAC, UIIA, TWIC, last free dates and empty returns, and one live intermodal bid landed at $1,450 on 600 round-trip miles plus accessorials. Disagreements cover what a SCAC costs and whether brokers strictly need one, LoadMatch's value, and whether to bid high or anchor to recent runs.
+Operators working van, reefer, flatbed, heavy haul and drayage agree that dry van is the weakest seat and that margin sits in equipment and paperwork most operators avoid. Chief Carriers reports a 15-truck heavy-haul carrier near $8 million in revenue, almost double a regular flatbed operation. Reefer and flatbed are priced like van but booked off tighter checklists covering commodity, temperature, dimensions and securement. Load-board operators grade posts on true rate over all miles, deadhead and broker pay history, with Cole Fairbrook calling $2.35 a mile a loss. Drayage runs on SCAC, UIIA, TWIC, last free dates and empty returns, and one live intermodal bid landed at $1,450 on 600 round-trip miles plus accessorials. Disagreements cover what a SCAC costs and whether brokers strictly need one, LoadMatch's value, and whether to bid high or anchor to recent runs. [Dispatch Desk USA — w4fpPCLZG_I @ 00:07:18]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Heavy-haul carrier revenue on 15 trucks | About $8 million in one year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chief Carriers ([7kg1eMOTev8 @ 00:06:08]) |
-| Live intermodal bid, Houston port to Wylie TX | $1,450 linehaul on 600 round-trip miles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dispatching & Intermodal Training ([SvfUq9Udy60 @ 00:06:30]) |
-| CMA reefer demurrage exposure, NY/NJ | About $13,000 over 14 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Victor Mason ([o2G4zRoNHt4 @ 01:16:57]) |
-| Dry van break-even floor | $2.35/mi is pretty much a loss; must be over 250 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cole Fairbrook ([bEWh0t-c_5o @ 00:20:05]) |
+| Heavy-haul carrier revenue on 15 trucks | About $8 million in one year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chief Carriers — 7kg1eMOTev8 @ 00:06:08] |
+| Live intermodal bid, Houston port to Wylie TX | $1,450 linehaul on 600 round-trip miles | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dispatching & Intermodal Training — SvfUq9Udy60 @ 00:06:30] |
+| CMA reefer demurrage exposure, NY/NJ | About $13,000 over 14 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Victor Mason — o2G4zRoNHt4 @ 01:16:57] |
+| Dry van break-even floor | $2.35/mi is pretty much a loss; must be over 250 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cole Fairbrook — bEWh0t-c_5o @ 00:20:05] |
 
 ## Section 1: The Practitioner Consensus
 

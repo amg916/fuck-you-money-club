@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one model: RCM is a front-to-back line from scheduling to a zero balance, not a billing function, and the front desk is where it breaks first. RCMOpsPro claims over 80% of denials originate in registration. The AMA ties unresolved denials to an average $5M annual loss, about 5% of net patient revenue, with initial denial rates climbing from 9% to 12%. The street mechanics are concrete: verify the night before, scrub per payer, drop claims within 24 to 48 hours, post to the deposit date, skip claims under three weeks old on AR calls, and work 40 to 60 accounts a day. The disagreements are sharp. PayerWatch's Ryan O'Hara calls AR days a silly benchmark and fights only winnable denials, while Amazing Charts chases $10 claims. Vendors also split on outsourcing versus keeping an in-house biller.
+Practitioners converge on one model: RCM is a front-to-back line from scheduling to a zero balance, not a billing function, and the front desk is where it breaks first. RCMOpsPro claims over 80% of denials originate in registration. The AMA ties unresolved denials to an average $5M annual loss, about 5% of net patient revenue, with initial denial rates climbing from 9% to 12%. The street mechanics are concrete: verify the night before, scrub per payer, drop claims within 24 to 48 hours, post to the deposit date, skip claims under three weeks old on AR calls, and work 40 to 60 accounts a day. The disagreements are sharp. PayerWatch's Ryan O'Hara calls AR days a silly benchmark and fights only winnable denials, while Amazing Charts chases $10 claims. Vendors also split on outsourcing versus keeping an in-house biller. [MedConsults — YlcvgGZT9eQ @ 00:04:18]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Front-End Share of Claim Denials | Over 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RCMOpsPro ([RddJn-tA3OM @ 00:00:40]) |
-| Average Annual Loss From Unresolved Denials | $5M per year, about 5% of net patient revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Medical Association (AMA) ([Ie5ARcGEY1g @ 00:20:23]) |
-| Cash Flow Gap Between 30 and 70 AR Days | $328M on $3B annual revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([rqdWr9ynZ_o @ 00:12:07]) |
-| Collections Lift After Vendor Takeover | 15-20% within the first months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amazing Charts ([eKRUeJa5ZzQ @ 00:14:57]) |
+| Front-End Share of Claim Denials | Over 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RCMOpsPro — RddJn-tA3OM @ 00:00:40] |
+| Average Annual Loss From Unresolved Denials | $5M per year, about 5% of net patient revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Medical Association (AMA) ([Practitioner — Ie5ARcGEY1g @ 00:20:23]) |
+| Cash Flow Gap Between 30 and 70 AR Days | $328M on $3B annual revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — rqdWr9ynZ_o @ 00:12:07] |
+| Collections Lift After Vendor Takeover | 15-20% within the first months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amazing Charts — eKRUeJa5ZzQ @ 00:14:57] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -123,7 +123,7 @@ The economics checks start with three numbers that PayerWatch keeps apart. Ryan 
 > **OPERATOR GATE — Four Checks Before You Trust the Cash Line**
 > 
 > Each gate below comes from a loss, clawback, or blind spot the practitioners reported firsthand. Clear all four before scaling volume or signing a vendor.
-> - Read the AR report monthly against expected volume, because Chen's office lost many thousands of dollars before the AR lag exposed the payer-matrix shortcut and silent charge-offs [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:16:47].
+> - Read the AR report monthly against expected volume, because Chen's office lost many thousands of dollars before the AR lag exposed the payer-matrix shortcut and silent charge-offs [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:06:11] [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:16:51].
 > - Block all AR follow-up calls until payment posting is current to the EFT or bank-deposit date and reconciled with the bookkeeper [Inlera University — RvLjKE1S1eU @ 00:25:58].
 > - Never treat a paid claim as compliant; review modifier 25, high-volume, and high-dollar patterns because payers can audit and take the money back [Contempo Coding — pG2R1NwUlro @ 00:09:31].
 > - Report gross, net, and cash separately and model payer-mix shifts, because the IHS flu season sent gross revenue off the charts while net revenue plummeted [PayerWatch — cePrn8Rhav8 @ 00:26:11].

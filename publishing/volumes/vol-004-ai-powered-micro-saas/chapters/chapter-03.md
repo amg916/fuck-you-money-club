@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Mikey No Code, Fomin Unscripted, Greg Isenberg, and Money University converge on one narrow problem, a recognizable audience, and a useful result rather than a sprawling platform. Their execution paths include Base44, AI-assisted coding, audience building, and charging for repeated value. Architecture specialists explain tenant isolation and shared-resource trade-offs; gateway reviewers contrast managed model access with self-hosted routing, keys, and budgets. The Bridge Dev demonstrates $9 subscriptions plus metered overages. Taylor Haren reports improving acquisition from 5,000 to 643 emails per signup. The disagreements matter: Tally grew with generous free usage rather than immediate payment, gateway reviewers contradict one another, and founder-written outreach beat a standardized template. Support overload, abuse, costly outliers, and broken checkout expose the operating work behind launch.
+Mikey No Code, Fomin Unscripted, Greg Isenberg, and Money University converge on one narrow problem, a recognizable audience, and a useful result rather than a sprawling platform. Their execution paths include Base44, AI-assisted coding, audience building, and charging for repeated value. Architecture specialists explain tenant isolation and shared-resource trade-offs; gateway reviewers contrast managed model access with self-hosted routing, keys, and budgets. The Bridge Dev demonstrates $9 subscriptions plus metered overages. Taylor Haren reports improving acquisition from 5,000 to 643 emails per signup. The disagreements matter: Tally grew with generous free usage rather than immediate payment, gateway reviewers contradict one another, and founder-written outreach beat a standardized template. Support overload, abuse, costly outliers, and broken checkout expose the operating work behind launch. [Mikey No Code — aQZkra1kEcg @ 00:01:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Invoice converter subscription tiers | $19 / $49 / $99 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mikey No Code ([aQZkra1kEcg @ 00:23:04]) |
-| Tally free-to-Pro conversion | Around 3% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MicroConf ([Dt6HAEuwEug @ 00:25:04]) |
-| Fixer AI emails per signup | 5,000 down to 643 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Taylor Haren ([oQqDkHrdI48 @ 00:09:14]) |
-| Self-hosted gateway spending crossover | About $3,600 per month in model spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bryan Software ([SDB5hKMHUA8 @ 00:00:53]) |
+| Invoice converter subscription tiers | $19 / $49 / $99 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mikey No Code — aQZkra1kEcg @ 00:23:04] |
+| Tally free-to-Pro conversion | Around 3% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MicroConf — Dt6HAEuwEug @ 00:25:04] |
+| Fixer AI emails per signup | 5,000 down to 643 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Taylor Haren — oQqDkHrdI48 @ 00:09:14] |
+| Self-hosted gateway spending crossover | About $3,600 per month in model spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bryan Software — SDB5hKMHUA8 @ 00:00:53] |
 
 ## The Practitioner Consensus
 

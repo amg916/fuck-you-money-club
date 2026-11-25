@@ -62,7 +62,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[NOVA Real Estate Solutions — JG6VKzYq_uA @ 00:10:59]"
     },
     {
       "id": "public_filing_trigger_mail_arbitrage",
@@ -92,7 +93,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Accidental Executor — JsLnTFCaOUQ @ 00:01:50]"
     },
     {
       "id": "rank_and_rent_pay_per_call_routing",
@@ -122,7 +124,8 @@
           "detection_metric": "Organic-vs-Maps call split and prepaid Stripe wallet balance per partner",
           "fallback": "Anchor traffic in organic city/calculator pages (immune to GBP suspension), co-verify Maps only with real partner physical addresses, and enforce prepaid auto-refill call wallets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Finance Brief — LPs1XDGVnWs @ 00:15:08]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -152,7 +155,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rick Ginn — C9alsmfSoC4 @ 00:14:00]"
     },
     {
       "id": "probate_docket_inheritance_arbitrage",
@@ -182,7 +186,8 @@
           "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
           "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bill Gross, the LA Probate Expert — sy23pOWuMEU @ 00:56:52]"
     },
     {
       "id": "municipal_code_violation_trigger_arbitrage",
@@ -212,7 +217,8 @@
           "detection_metric": "Portal HTTP 403/429 rate and zero municipal impersonation complaints",
           "fallback": "Use low-frequency scheduled API/bulk exports and clearly identify all outreach as private commercial contractor/remediation assistance"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bill Gross, the LA Probate Expert — ElclT4cyYws @ 00:03:58]"
     },
     {
       "id": "property_tax_assessment_appeal_contingency",
@@ -242,7 +248,8 @@
           "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
           "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing"
         }
-      ]
+      ],
+      "practitioner_reference": "[PRINTgenie — FfQ1DIK5kHE @ 00:16:42]"
     },
     {
       "id": "google_maps_gbp_lead_gen_network",
@@ -272,7 +279,8 @@
           "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
-      ]
+      ],
+      "practitioner_reference": "[Bill Gross, the LA Probate Expert — ElclT4cyYws @ 00:03:58]"
     },
     {
       "id": "hoa_super_lien_tax_deed_redemption_arbitrage",
@@ -303,7 +311,8 @@
           "detection_metric": "Unresolved title exceptions and notice defects per acquisition",
           "fallback": "Suspend bidding, seek available statutory refunds, and limit acquisitions to counsel-cleared interests"
         }
-      ]
+      ],
+      "practitioner_reference": "[Sell That Wreck! With Stephanie Burt — 6xUa7KjeSSY @ 00:04:23]"
     },
     {
       "id": "gis_landlocked_parcel_easement_assemblage",
@@ -334,7 +343,8 @@
           "detection_metric": "Survey and title exceptions per shortlisted parcel",
           "fallback": "Exercise diligence contingencies and offer survey-backed voluntary access services instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[Duc Minh Lam — dQOLpmObWhY @ 00:01:54]"
     },
     {
       "id": "fractional_heir_share_partition_forcing",
@@ -365,7 +375,8 @@
           "detection_metric": "Unresolved heirs and statutory buyout conditions per property",
           "fallback": "Renegotiate voluntary exits or retain the interest without threatening unavailable remedies"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Accidental Executor — JsLnTFCaOUQ @ 00:01:50]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -426,7 +437,7 @@
       "subtitle": "Probate defined, petitions and first court steps, letters testamentary and letters of administration, Independent Administration of Estates Act (IAEA) authority, state walkthroughs (California, Texas, Tennessee, Virginia, North Carolina), and how long probate takes",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate practitioners, including realtors, estate attorneys, and probate software operators, converge on one hard rule: nothing moves on an estate property until the court issues letters. A will names the executor, but only the court appoints. Banks, title companies, and insurers stonewall death certificates and wills alike. The street sequence is consistent: file in the decedent's county of domicile with the original will, certified death certificate, petition and fee; notify heirs and publish; clear the hearing; pull certified letters; grab an EIN and open an estate account. Cited numbers range from two-to-six-week letters in straightforward cases to a nine-month floor and a year-to-year-and-a-half average in California. Practitioners split on independent administration leverage, DIY filing versus hiring counsel, and how strictly to wall off the decedent's own accounts.",
+      "executive_summary": "Probate practitioners, including realtors, estate attorneys, and probate software operators, converge on one hard rule: nothing moves on an estate property until the court issues letters. A will names the executor, but only the court appoints. Banks, title companies, and insurers stonewall death certificates and wills alike. The street sequence is consistent: file in the decedent's county of domicile with the original will, certified death certificate, petition and fee; notify heirs and publish; clear the hearing; pull certified letters; grab an EIN and open an estate account. Cited numbers range from two-to-six-week letters in straightforward cases to a nine-month floor and a year-to-year-and-a-half average in California. Practitioners split on independent administration leverage, DIY filing versus hiring counsel, and how strictly to wall off the decedent's own accounts. [The Executor's Guide — HPpVk5fp1No @ 00:04:14]",
       "key_metrics": [
         {
           "label": "Letters issuance window (straightforward cases)",
@@ -434,7 +445,7 @@
           "value": "2 to 6 weeks from filing; several months for busy courts or contested cases",
           "confidence": "attributed_practitioner_claim",
           "context": "SwiftProbate's answer to how long it takes to get letters testamentary, varying by state and court backlog",
-          "source": "SwiftProbate ([lAC-1ovhHAo @ 00:03:49])"
+          "source": "[SwiftProbate — lAC-1ovhHAo @ 00:03:49]"
         },
         {
           "label": "Certified copies of letters to order",
@@ -442,7 +453,7 @@
           "value": "At least 5 to 10 certified copies",
           "confidence": "attributed_practitioner_claim",
           "context": "Ordered at issuance because some institutions keep the copy they receive and requesting more later is harder",
-          "source": "SwiftProbate ([lAC-1ovhHAo @ 00:02:45])"
+          "source": "[SwiftProbate — lAC-1ovhHAo @ 00:02:45]"
         },
         {
           "label": "Realistic California probate timeline",
@@ -450,7 +461,7 @@
           "value": "Never quoted shorter than 9 months; 1 to 1.5 years average to distribution",
           "confidence": "attributed_practitioner_claim",
           "context": "Renee Speakerman's timeline across RLS Law Corporation probates, driven by the 4-month creditor period running from letters",
-          "source": "RLS Law Corporation ([lNaVAVnUZTE @ 00:03:28])"
+          "source": "[RLS Law Corporation — lNaVAVnUZTE @ 00:03:28]"
         },
         {
           "label": "California probate referee fee",
@@ -458,7 +469,7 @@
           "value": "0.1% of total asset values, $75 minimum",
           "confidence": "attributed_practitioner_claim",
           "context": "Referee values assets for the DE160 and DE161 inventory and appraisal filed within the first 120 days of letters",
-          "source": "California Probate Real Estate Made Simple ([lrpGu0nZK1E @ 00:07:41])"
+          "source": "[California Probate Real Estate Made Simple — lrpGu0nZK1E @ 00:07:41]"
         }
       ],
       "sections": [
@@ -1077,7 +1088,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "19472c71f8daee84"
+      "revision": "02c71613fb3f4804"
     },
     {
       "id": "Q2",
@@ -1091,7 +1102,7 @@
       "subtitle": "Full-authority sale pitfalls, sales without court confirmation, the court confirmation process, overbid rules and deposits, heir objections, probate auctions, and live courtroom overbid results from Los Angeles and Las Vegas",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "California probate practitioners agree that limited authority sales, roughly 5 to 10 percent of estates, must survive a court confirmation hearing that doubles as a live auction. Full authority sales close like regular listings unless an heir objects. The opening overbid is the accepted price plus 10 percent of the first $10,000 and 5 percent of the balance, so a $500,000 contract opens at $525,500. Bidders need cashier's checks for 10 percent and lose every contingency once the judge signs. Bill Gross tracked 1 in 6 Los Angeles confirmations getting overbid at a $47,500 median. The Brendan Mohr team counters that properly marketed homes rarely draw bidders. Gross also teaches three moves: 3 percent deposits raised to 10 percent at contingency waiver, escrow-payable checks, and an uncut overbid commission for the overbidder's agent.",
+      "executive_summary": "California probate practitioners agree that limited authority sales, roughly 5 to 10 percent of estates, must survive a court confirmation hearing that doubles as a live auction. Full authority sales close like regular listings unless an heir objects. The opening overbid is the accepted price plus 10 percent of the first $10,000 and 5 percent of the balance, so a $500,000 contract opens at $525,500. Bidders need cashier's checks for 10 percent and lose every contingency once the judge signs. Bill Gross tracked 1 in 6 Los Angeles confirmations getting overbid at a $47,500 median. The Brendan Mohr team counters that properly marketed homes rarely draw bidders. Gross also teaches three moves: 3 percent deposits raised to 10 percent at contingency waiver, escrow-payable checks, and an uncut overbid commission for the overbidder's agent. [Win-Win Realtors TV — nenCgIcDQpw @ 00:01:59]",
       "key_metrics": [
         {
           "label": "Los Angeles Court Confirmation Overbid Rate",
@@ -1099,7 +1110,7 @@
           "value": "1 in 6 (43 of 275 verified sales closed above the court-confirmed contract amount)",
           "confidence": "attributed_practitioner_claim",
           "context": "Bill Gross matched court confirmation sales from his Excel tracking against MLS closings across 2020 and 2025-2026 data sets.",
-          "source": "Bill Gross, the LA Probate Expert ([ih5FQvZZVck @ 00:03:52])"
+          "source": "[Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:03:52]"
         },
         {
           "label": "Median Overbid Amount",
@@ -1107,7 +1118,7 @@
           "value": "$47,500, or 6.7% over the accepted offer (median $322,000 on properties over $1 million)",
           "confidence": "attributed_practitioner_claim",
           "context": "Gross argues that 1 in 6 times roughly $48,000 works out to about $8,000 of expected value per estate for following proper overbid procedure.",
-          "source": "Bill Gross, the LA Probate Expert ([ih5FQvZZVck @ 00:04:10])"
+          "source": "[Bill Gross, the LA Probate Expert — ih5FQvZZVck @ 00:04:10]"
         },
         {
           "label": "Share of Probates With Full Authority",
@@ -1115,7 +1126,7 @@
           "value": "90 to 95 percent; full authority escrows commonly run 18 to 30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Bill Heyman of the Brendan Mohr team estimates how often the personal representative gets full authority versus limited authority.",
-          "source": "Sell a House in Probate California | Brendan Mohr ([G-_4Dz5R2z8 @ 00:01:33])"
+          "source": "Sell a House in Probate California | [Brendan Mohr — G-_4Dz5R2z8 @ 00:01:33]"
         },
         {
           "label": "Las Vegas February 10 Confirmation Calendar",
@@ -1123,7 +1134,7 @@
           "value": "8 of 10 confirmed without overbids; 2 overbid by about $15,000 and $19,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Mario Joyner reported 11 properties ranging from $170,000 to $750,000; one overbid stayed with the original buyer and one went to the overbidder.",
-          "source": "Mario Joyner- Las Vegas RE - Probate & Commercial ([Eysvzbieyro @ 00:01:24])"
+          "source": "[Mario Joyner- Las Vegas RE - Probate & Commercial — Eysvzbieyro @ 00:01:24]"
         }
       ],
       "sections": [
@@ -1744,7 +1755,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "08c26353df7164a7"
+      "revision": "85282402a0593ed6"
     },
     {
       "id": "Q3",
@@ -1758,7 +1769,7 @@
       "subtitle": "First steps after inheriting, executor pre-sale checklists, as-is sales, sibling buyouts, step-up in basis and capital gains, probate value vs. market value, setting the asking price, carrying costs of sitting on the market, and managing California probate sales",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate-side agents, tax explainers and cash buyers agree on the order of operations for an inherited house: court letters before any contract, a professional date-of-death appraisal to lock the step-up basis, and immediate protection of a vacant asset that burns $3,000 to $6,000 in six months of heir indecision. The step-up math is the headline: Tricia Garcia took a client's projected $180,000 capital gains bill on an $800,000 home to zero, while Cortes Law Firm warns lifetime gifts and irrevocable trusts forfeit it. Street mechanics include the 90% court-confirmation floor, half-mile model-match comps, $500 to $700 neutral appraisals for sibling buyouts, IAEA full authority with a Notice of Proposed Action, and as-is cash formulas. Practitioners split on exit: Ramsey says sell instantly, Michelle Bell maps financed buyouts, and Duc Minh Lam runs 72-hour bidding windows.",
+      "executive_summary": "Probate-side agents, tax explainers and cash buyers agree on the order of operations for an inherited house: court letters before any contract, a professional date-of-death appraisal to lock the step-up basis, and immediate protection of a vacant asset that burns $3,000 to $6,000 in six months of heir indecision. The step-up math is the headline: Tricia Garcia took a client's projected $180,000 capital gains bill on an $800,000 home to zero, while Cortes Law Firm warns lifetime gifts and irrevocable trusts forfeit it. Street mechanics include the 90% court-confirmation floor, half-mile model-match comps, $500 to $700 neutral appraisals for sibling buyouts, IAEA full authority with a Notice of Proposed Action, and as-is cash formulas. Practitioners split on exit: Ramsey says sell instantly, Michelle Bell maps financed buyouts, and Duc Minh Lam runs 72-hour bidding windows. [Alix — McUc7Xu_MHo @ 00:02:09]",
       "key_metrics": [
         {
           "label": "Step-Up Zero-Gain Sale",
@@ -1766,7 +1777,7 @@
           "value": "$800,000 sale minus $800,000 date-of-death basis = $0 taxable gain (vs. CPA's roughly $180,000 estimate)",
           "confidence": "attributed_practitioner_claim",
           "context": "Ventura County client inherited parents' home bought for about $200,000; basis reset to date-of-death value erased the projected capital gains bill.",
-          "source": "Tricia Garcia Real Estate ([qNeCeQehzRg @ 00:03:15])"
+          "source": "[Tricia Garcia Real Estate — qNeCeQehzRg @ 00:03:15]"
         },
         {
           "label": "Court-Confirmation Price Floor",
@@ -1774,7 +1785,7 @@
           "value": "90% of referee value: $800,000 appraisal sets a $720,000 minimum",
           "confidence": "attributed_practitioner_claim",
           "context": "California probate sales requiring court confirmation generally cannot be approved below 90% of the probate referee's appraised value.",
-          "source": "Matt McGilvray ([fi8ZbbtnVgM @ 00:02:33])"
+          "source": "[Matt McGilvray — fi8ZbbtnVgM @ 00:02:33]"
         },
         {
           "label": "Vacant-House Indecision Burn",
@@ -1782,7 +1793,7 @@
           "value": "$3,000 to $6,000 over 6 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Six months of property taxes, utilities, insurance and basic maintenance on a vacant house while heirs debate, before deferred-maintenance damage begins.",
-          "source": "Sell That Wreck! With Stephanie Burt ([6xUa7KjeSSY @ 00:04:23])"
+          "source": "Sell That Wreck! [With Stephanie Burt — 6xUa7KjeSSY @ 00:04:23]"
         },
         {
           "label": "Hold-Until-Death Tax Erased",
@@ -1790,7 +1801,7 @@
           "value": "$1,442,169 total added tax avoided",
           "confidence": "attributed_practitioner_claim",
           "context": "California married couple selling $5 million land with $1 million basis in 2026 versus heirs inheriting at a $5 million stepped-up basis.",
-          "source": "Hans Goldstein: Tax & Exit Planning ([RKZ0VLSjISY @ 00:01:40])"
+          "source": "[Hans Goldstein: Tax & Exit Planning — RKZ0VLSjISY @ 00:01:40]"
         }
       ],
       "sections": [
@@ -2409,7 +2420,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "86f076793a422ae6"
+      "revision": "b153dcdf7af045d6"
     },
     {
       "id": "Q4",
@@ -2423,7 +2434,7 @@
       "subtitle": "Estate planning basics and myths, attorney client-acquisition and firm-building, wealth protection for families and business owners, Medicaid estate recovery and Lady Bird/TOD deeds, reverse mortgage eligibility and what happens at death, and the heirs' property trap",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate operators working Medicaid-encumbered, reverse-mortgaged, and fractured-title houses get a consistent playbook from these practitioners. The consensus: states recover long-term care costs from the estates of recipients 55 and older after death, the paid-off house is the target, and a surviving spouse, a minor or disabled child, a two-year caregiver child, or an undue hardship waiver can stop or delay the claim. Street mechanics include demanding an itemized claim statement before pricing a house, filing hardship waivers inside 30-to-60-day windows, building 24-month caregiver proof files, Lady Bird and transfer on death deeds, and the HECM four-checkpoint screen. Disagreements center on deed strategy: Lady Bird deeds versus irrevocable trusts, DIY deeds versus attorney-drafted ones, and whether title changes even escape recovery in broader-estate states like Virginia.",
+      "executive_summary": "Probate operators working Medicaid-encumbered, reverse-mortgaged, and fractured-title houses get a consistent playbook from these practitioners. The consensus: states recover long-term care costs from the estates of recipients 55 and older after death, the paid-off house is the target, and a surviving spouse, a minor or disabled child, a two-year caregiver child, or an undue hardship waiver can stop or delay the claim. Street mechanics include demanding an itemized claim statement before pricing a house, filing hardship waivers inside 30-to-60-day windows, building 24-month caregiver proof files, Lady Bird and transfer on death deeds, and the HECM four-checkpoint screen. Disagreements center on deed strategy: Lady Bird deeds versus irrevocable trusts, DIY deeds versus attorney-drafted ones, and whether title changes even escape recovery in broader-estate states like Virginia. [MarcCormier — t0-A8dVrr1o @ 00:04:01]",
       "key_metrics": [
         {
           "label": "Hardship Waiver Response Window",
@@ -2431,7 +2442,7 @@
           "value": "30 to 60 days after the recovery notice lands",
           "confidence": "attributed_practitioner_claim",
           "context": "Walter Hayes reports that in many states the undue hardship waiver window closes 30 to 60 days after the recovery notice, and silence is read as consent so the claim stands.",
-          "source": "นพดล เกิดยิ้ม ([X-vkv-PR3pY @ 00:12:21])"
+          "source": "นพดล เกิดยิ้ม ([Practitioner — X-vkv-PR3pY @ 00:12:21])"
         },
         {
           "label": "Long-Term Care Medicaid Home Equity Cap From January 1, 2028",
@@ -2439,7 +2450,7 @@
           "value": "$1 million with no inflation increases (today $752,000 in Maryland and Virginia, $1.13 million in DC)",
           "confidence": "attributed_practitioner_claim",
           "context": "Marc Cormier reports home equity must sit under the limit to qualify for long-term care Medicaid unless a spouse or minor or disabled child lives there; DC's limit drops under the 2028 cap.",
-          "source": "MarcCormier ([t0-A8dVrr1o @ 00:05:09])"
+          "source": "[MarcCormier — t0-A8dVrr1o @ 00:05:09]"
         },
         {
           "label": "Florida Minimum Probate Spend",
@@ -2447,7 +2458,7 @@
           "value": "$3,500 to $4,500 minimum; same assets quoted at $5,000 or $30,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Rosenthal quotes Florida clients a probate floor of $3,500 to $4,500, notes the percentage statute drives the higher $30,000 figure, and says probate takes six months to a year minimum.",
-          "source": "National Referral Network ([pryGLjB9I8k @ 00:04:00])"
+          "source": "[National Referral Network — pryGLjB9I8k @ 00:04:00]"
         },
         {
           "label": "Heirs Property Partition Buy-In",
@@ -2455,7 +2466,7 @@
           "value": "A 2% share bought for a few hundred dollars",
           "confidence": "attributed_practitioner_claim",
           "context": "The Accidental Executor reports investors locate a distant heir, buy a 2% share for a few hundred dollars, then file partition to force an auction sale of land worth hundreds of thousands.",
-          "source": "The Accidental Executor ([JsLnTFCaOUQ @ 00:01:50])"
+          "source": "[The Accidental Executor — JsLnTFCaOUQ @ 00:01:50]"
         }
       ],
       "sections": [
@@ -3044,7 +3055,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "9304d4c67f8bed9f"
+      "revision": "a89a7d5287e5c9d3"
     },
     {
       "id": "Q5",
@@ -3058,7 +3069,7 @@
       "subtitle": "When cleanout can start before probate, dos and don'ts for executors, DIY estate sales, hiring and vetting estate sale companies, starting an estate sale or cleanout business, pricing junk-removal jobs, EstateSail inventory software, and property preservation work",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate realtors, junk haulers, liquidators and preservation contractors converge on one sequence: secure the house, confirm who holds signing authority, photograph everything, and throw nothing away until a professional has looked. Jody Whitehurst prices estate sale companies at a base minimum plus 25-50% or more of proceeds. Sam and Spencer of Smile Abroad skipped the company and turned $400 in expenses into more than $10,000 in one weekend. JM Junk Removers quotes cleanouts as load price plus a labor allocation of 4 man-hours per load, which added $400-500 on slow jobs. JunkRemovalWeb publishes $1,000-$2,500 for a 3BR. The fault lines are DIY sale versus hired liquidator, buyouts that move fast but pay pennies on the dollar, and whether the hauler belongs before or after the estate sale.",
+      "executive_summary": "Probate realtors, junk haulers, liquidators and preservation contractors converge on one sequence: secure the house, confirm who holds signing authority, photograph everything, and throw nothing away until a professional has looked. Jody Whitehurst prices estate sale companies at a base minimum plus 25-50% or more of proceeds. Sam and Spencer of Smile Abroad skipped the company and turned $400 in expenses into more than $10,000 in one weekend. JM Junk Removers quotes cleanouts as load price plus a labor allocation of 4 man-hours per load, which added $400-500 on slow jobs. JunkRemovalWeb publishes $1,000-$2,500 for a 3BR. The fault lines are DIY sale versus hired liquidator, buyouts that move fast but pay pennies on the dollar, and whether the hauler belongs before or after the estate sale. [Cesar Espinoza - Houston Probate Realtor — l68yR0_4B4g @ 00:06:08]",
       "key_metrics": [
         {
           "label": "Estate Sale Company Fee Structure",
@@ -3066,7 +3077,7 @@
           "value": "Base minimum plus 25-50% or more of proceeds",
           "confidence": "attributed_practitioner_claim",
           "context": "Jody Whitehurst's read on hired estate sale fees: lower for high-value sales, higher for hoarder estates.",
-          "source": "At Home with Jody ([eQ9rTXDlJQM @ 00:08:32])"
+          "source": "[At Home with Jody — eQ9rTXDlJQM @ 00:08:32]"
         },
         {
           "label": "DIY Estate Sale Weekend Return",
@@ -3074,7 +3085,7 @@
           "value": "$400 in expenses turned into well over $10,000 in profit",
           "confidence": "attributed_practitioner_claim",
           "context": "Sam and Spencer ran their own estate sale without a company, and the proceeds funded their move abroad.",
-          "source": "Smile Abroad with Sam & Spencer ([q0NbvHAFXsA @ 00:15:03])"
+          "source": "[Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:15:03]"
         },
         {
           "label": "Labor Allocation Per Trailer Load",
@@ -3082,7 +3093,7 @@
           "value": "4 man-hours per full load (2 hours for 2 people, 1h20m for 3 people)",
           "confidence": "attributed_practitioner_claim",
           "context": "Josh's estate cleanout quoting model: load price plus a labor allocation, with 8 man-hours for two loads and 2 for a half load.",
-          "source": "JM Junk Removers ([0dYqJW59Zxg @ 00:06:56])"
+          "source": "[JM Junk Removers — 0dYqJW59Zxg @ 00:06:56]"
         },
         {
           "label": "Hoarder Home Valuables Recovered",
@@ -3090,7 +3101,7 @@
           "value": "$5,000 in jewelry and nearly $30,000 in cash",
           "confidence": "attributed_practitioner_claim",
           "context": "A sort lasting more than a week in an out-of-state daughter's hoarder home turned up the valuables, and the ethical company returned them.",
-          "source": "Illinois Probate Solutions ([dHEXFlygm_8 @ 00:02:07])"
+          "source": "[Illinois Probate Solutions — dHEXFlygm_8 @ 00:02:07]"
         }
       ],
       "sections": [
@@ -3677,7 +3688,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "ce0e43fbae402d3f"
+      "revision": "38ef20ee013b9954"
     },
     {
       "id": "Q6",
@@ -3691,7 +3702,7 @@
       "subtitle": "12-step probate process for agents, Probate 101 for Realtors, courthouse 'gun and bullets' research, court visits, MLS limited-authority listings, targeting economic shifts, competing in crowded markets, and real specialist deal examples",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate specialists working the listing side agree on one core truth: estates in probate produce listing inventory that does not care about rates, and the agent who learns the process wins it. Carolynn Castillo reports counties throwing 20 to 40 leads a week and about 70% of probate leads selling; The Aaron Novello Podcast claims 20% of 2025 California sales were probate. The street mechanics are blunt: control the lead at the courthouse or buy it, skip trace the personal representative, call before you mail, and turn put-offs into permission to send resources. Probate Mastery's backward math needs 480 pipeline people for 24 closings, budgets $61 per resistant PR over 6 to 8 months, and warns three touches fail. Practitioners split on courthouse versus vendor data, mail-heavy versus call-forward models, and signing listing agreements before letters issue.",
+      "executive_summary": "Probate specialists working the listing side agree on one core truth: estates in probate produce listing inventory that does not care about rates, and the agent who learns the process wins it. Carolynn Castillo reports counties throwing 20 to 40 leads a week and about 70% of probate leads selling; The Aaron Novello Podcast claims 20% of 2025 California sales were probate. The street mechanics are blunt: control the lead at the courthouse or buy it, skip trace the personal representative, call before you mail, and turn put-offs into permission to send resources. Probate Mastery's backward math needs 480 pipeline people for 24 closings, budgets $61 per resistant PR over 6 to 8 months, and warns three touches fail. Practitioners split on courthouse versus vendor data, mail-heavy versus call-forward models, and signing listing agreements before letters issue. [Carolynn Castillo — ewbkVPWFtKM @ 00:08:58]",
       "key_metrics": [
         {
           "label": "Weekly county probate lead flow",
@@ -3699,7 +3710,7 @@
           "value": "20 to 40 leads a week per county, about 1 to 2 hours of calling",
           "confidence": "attributed_practitioner_claim",
           "context": "Castillo's estimate of what most counties produce in probate leads each week and the dialing time needed to work them.",
-          "source": "Carolynn Castillo ([RR9l10XmnC4 @ 00:16:12])"
+          "source": "[Carolynn Castillo — RR9l10XmnC4 @ 00:16:12]"
         },
         {
           "label": "Backward pipeline math for 24 closings",
@@ -3707,7 +3718,7 @@
           "value": "480 pipeline people a year at a 20% or better conversion rate",
           "confidence": "attributed_practitioner_claim",
           "context": "Goal of 24 closings worked backward, assuming every pipeline person comes from the list with zero attorney referrals.",
-          "source": "Probate Mastery ([dzqHqDnAl_E @ 00:01:53])"
+          "source": "[Probate Mastery — dzqHqDnAl_E @ 00:01:53]"
         },
         {
           "label": "Follow-up budget per resistant PR",
@@ -3715,7 +3726,7 @@
           "value": "$61 per resistant PR over 6 to 8 months (about 8 pieces)",
           "confidence": "attributed_practitioner_claim",
           "context": "Bruce's nurture spend on personal representatives who hold the agent off on the first conversation.",
-          "source": "Probate Mastery ([kvSTArlGoMU @ 00:54:45])"
+          "source": "[Probate Mastery — kvSTArlGoMU @ 00:54:45]"
         },
         {
           "label": "Florida probate filers selling real estate by year",
@@ -3723,7 +3734,7 @@
           "value": "25% in year 1, 45% cumulative by year 2, about 10% more in each of years 3 and 4",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of Florida probate filers who sell the real estate, used to justify multi-year lead prioritization and follow-up.",
-          "source": "Probate Mastery ([7xCfSyqYEys @ 01:25:19])"
+          "source": "[Probate Mastery — 7xCfSyqYEys @ 01:25:19]"
         }
       ],
       "sections": [
@@ -4328,7 +4339,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "b380a2f57de8c4d4"
+      "revision": "0168cdf38e215e1c"
     },
     {
       "id": "Q7",
@@ -4342,7 +4353,7 @@
       "subtitle": "Developing a probate strategy, building credibility and reputation, ending feast-or-famine income, deciding whether to make probate your main focus, becoming the go-to specialist, coaching wins, and Chad Corbett interviews on the Magnum Opus Project model",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate Mastery founder Chad Corbett, LA agent Bill Gross, and North Carolina operator Bruce Hill converge on a two-prong probate business: direct outreach to families plus a referral network of attorneys and senior-care professionals, built on a value-first, multi-option offer instead of a one-sided lowball. Street numbers are specific: Chad held a 6% close rate on cold probate lists, Bruce pays $32 per lead and runs ISAs, two mailhouses and a VA scrub, and Chad's campaign calculator prices a county at $813 a month recurring. Execution runs through a vendor bench, one reply-all email to heirs, and tiered or concierge listing fees. Disagreements center on expected conversion (6% personal versus 2-3% coached), when probate earns full-time focus, and whether the numbers-game mindset belongs anywhere in this niche.",
+      "executive_summary": "Probate Mastery founder Chad Corbett, LA agent Bill Gross, and North Carolina operator Bruce Hill converge on a two-prong probate business: direct outreach to families plus a referral network of attorneys and senior-care professionals, built on a value-first, multi-option offer instead of a one-sided lowball. Street numbers are specific: Chad held a 6% close rate on cold probate lists, Bruce pays $32 per lead and runs ISAs, two mailhouses and a VA scrub, and Chad's campaign calculator prices a county at $813 a month recurring. Execution runs through a vendor bench, one reply-all email to heirs, and tiered or concierge listing fees. Disagreements center on expected conversion (6% personal versus 2-3% coached), when probate earns full-time focus, and whether the numbers-game mindset belongs anywhere in this niche. [Probate Mastery — MVcNiQpnI5c @ 00:01:13]",
       "key_metrics": [
         {
           "label": "Cold probate list close rate",
@@ -4350,7 +4361,7 @@
           "value": "6% (100 leads to 6 deals per quarter)",
           "confidence": "attributed_practitioner_claim",
           "context": "Chad Corbett's personal close rate running a consultation instead of a 'we buy houses' pitch on cold probate lists",
-          "source": "Beau Eckstein, Business Ownership Coach ([cbWbIqZ3KnU @ 00:04:48])"
+          "source": "[Beau Eckstein, Business Ownership Coach — cbWbIqZ3KnU @ 00:04:48]"
         },
         {
           "label": "Cost per probate lead",
@@ -4358,7 +4369,7 @@
           "value": "$32 per lead (market norm $10-$20)",
           "confidence": "attributed_practitioner_claim",
           "context": "Bruce Hill's fully loaded lead cost including list builders, ISAs, mailhouses and follow-up agents; about $2,800 a month on roughly 90 Fayetteville filings",
-          "source": "Probate Mastery ([7FoxQuVXm2k @ 00:47:04])"
+          "source": "[Probate Mastery — 7FoxQuVXm2k @ 00:47:04]"
         },
         {
           "label": "Per-county campaign budget",
@@ -4366,7 +4377,7 @@
           "value": "$813 a month recurring plus $700 one-time",
           "confidence": "attributed_practitioner_claim",
           "context": "Chad Corbett's calculator defaults: 89 leads, $362 leads, $401 mail, $50 website; 267 leads over three months for about $3,000 total",
-          "source": "Bill Gross, the LA Probate Expert ([4hp5f-_boUM @ 00:51:47])"
+          "source": "[Bill Gross, the LA Probate Expert — 4hp5f-_boUM @ 00:51:47]"
         },
         {
           "label": "Probate-only brokerage closings",
@@ -4374,7 +4385,7 @@
           "value": "52 in year one, 72 in year two, about 105 in year three",
           "confidence": "attributed_practitioner_claim",
           "context": "Chad Corbett's brokerage built on a single probate revenue stream with one admin, while marketing spend fell from $8,000 to under $1,100 a month",
-          "source": "Bill Gross, the LA Probate Expert ([sy23pOWuMEU @ 00:13:27])"
+          "source": "[Bill Gross, the LA Probate Expert — sy23pOWuMEU @ 00:13:27]"
         }
       ],
       "sections": [
@@ -4961,7 +4972,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "4acb7c3dadb943eb"
+      "revision": "59d564d2bcb77c76"
     },
     {
       "id": "Q8",
@@ -4975,7 +4986,7 @@
       "subtitle": "Securing estate attorney partnerships, what to bring and say in attorney meetings, four-step referral plans, probate vs. estate-planning referrals, timing and nurture, helping overloaded attorneys, why attorneys work with investors, divorce referrals, and referral networking ideas",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate practitioners agree attorneys are a referral channel agents barely work: ethics rules bar attorneys from cold calling, one 15-year attorney says no agents ever reach out, and that attorney puts real estate in 80 to 90 percent of probates. The consensus playbook is value before any ask, understated volume promises, in-person contact over email or mail, and a nurture runway of roughly a year and about 10 visits before the first lead. Street mechanics are cheap and specific: $250 lunch sponsorships, $600-per-quarter probate lunches reaching 150-plus attorneys, bar-directory list building, attorney interviews instead of paid video, and biweekly property updates. Splits exist on drop-ins versus appointment-only outreach, cookies versus branded flyers, and whether attorneys prefer probate urgency or faster estate-planning and trust referrals.",
+      "executive_summary": "Probate practitioners agree attorneys are a referral channel agents barely work: ethics rules bar attorneys from cold calling, one 15-year attorney says no agents ever reach out, and that attorney puts real estate in 80 to 90 percent of probates. The consensus playbook is value before any ask, understated volume promises, in-person contact over email or mail, and a nurture runway of roughly a year and about 10 visits before the first lead. Street mechanics are cheap and specific: $250 lunch sponsorships, $600-per-quarter probate lunches reaching 150-plus attorneys, bar-directory list building, attorney interviews instead of paid video, and biweekly property updates. Splits exist on drop-ins versus appointment-only outreach, cookies versus branded flyers, and whether attorneys prefer probate urgency or faster estate-planning and trust referrals. [Probate Mastery — kOa87jAYRNs @ 00:24:40]",
       "key_metrics": [
         {
           "label": "Probates Involving Real Estate",
@@ -4983,7 +4994,7 @@
           "value": "80-90% (attorney goes as far as 90%)",
           "confidence": "attributed_practitioner_claim",
           "context": "Mike Rutkowski, a 15-year probate attorney, estimating the share of probate files that include real property an agent can list.",
-          "source": "Brandon Mulrenin ([tHKQUQ1PDts @ 00:20:37])"
+          "source": "[Brandon Mulrenin — tHKQUQ1PDts @ 00:20:37]"
         },
         {
           "label": "Attorney Nurture Runway",
@@ -4991,7 +5002,7 @@
           "value": "About 1 year; roughly 10 visits before the first lead",
           "confidence": "attributed_practitioner_claim",
           "context": "Bruce's expectation for how long agents must nurture probate attorneys before referrals start flowing.",
-          "source": "Probate Mastery ([evd32pAim5s @ 00:27:30])"
+          "source": "[Probate Mastery — evd32pAim5s @ 00:27:30]"
         },
         {
           "label": "Quarterly Probate Lunch Sponsorship",
@@ -4999,7 +5010,7 @@
           "value": "$600 per quarter for 5 minutes in front of 150+ attorneys",
           "confidence": "attributed_practitioner_claim",
           "context": "Dave Panel's recurring sponsorship cost for direct stage time with a large probate attorney audience in Dallas-Fort Worth.",
-          "source": "Probate Mastery ([hBucLBjJpwg @ 00:33:23])"
+          "source": "[Probate Mastery — hBucLBjJpwg @ 00:33:23]"
         },
         {
           "label": "Single-Attorney Deal Flow",
@@ -5007,7 +5018,7 @@
           "value": "6 deals worth over $100K from one attorney",
           "confidence": "attributed_practitioner_claim",
           "context": "Dave Panel's reported production from one attorney relationship, used to project 40 deals from attorneys at scale.",
-          "source": "Probate Mastery ([hBucLBjJpwg @ 00:22:46])"
+          "source": "[Probate Mastery — hBucLBjJpwg @ 00:22:46]"
         }
       ],
       "sections": [
@@ -5628,7 +5639,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "a285371e262e21ea"
+      "revision": "d64a9c065f915cd6"
     },
     {
       "id": "Q9",
@@ -5642,7 +5653,7 @@
       "subtitle": "Pulling the county probate list, data sources and list providers, pre-probate and inheritance leads, the cost of scrubbing leads, heir research and mass texting, direct mail foundations and automation, touch packages and callback letters, and follow-up campaigns",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate mail operators converge on three rules: hit the lead first, stay in front of it for five to six touches or longer, and open with help rather than condolences. The numbers they cite are specific. PRINTgenie's beta logged 8.9% first-touch response against a 0.7-2% industry norm. Hand-addressed greeting-card envelopes pull about 2% versus under 1% for #10 envelopes and postcards. A full first-class drip runs about $5 per recipient. One Dallas-Fort Worth operator pays $2,200 a month for 1,100 records and mines the out-of-state heirs. The fights are just as concrete: postcards as dead weight versus acceptable later touches, scrubbing non-real-estate leads versus calling every one, one optional follow-up letter versus two years of letters, and outbound pre-probate mail versus inbound-only Facebook audiences.",
+      "executive_summary": "Probate mail operators converge on three rules: hit the lead first, stay in front of it for five to six touches or longer, and open with help rather than condolences. The numbers they cite are specific. PRINTgenie's beta logged 8.9% first-touch response against a 0.7-2% industry norm. Hand-addressed greeting-card envelopes pull about 2% versus under 1% for #10 envelopes and postcards. A full first-class drip runs about $5 per recipient. One Dallas-Fort Worth operator pays $2,200 a month for 1,100 records and mines the out-of-state heirs. The fights are just as concrete: postcards as dead weight versus acceptable later touches, scrubbing non-real-estate leads versus calling every one, one optional follow-up letter versus two years of letters, and outbound pre-probate mail versus inbound-only Facebook audiences. [All The Leads — 6iVpjQj9wjc @ 00:02:48]",
       "key_metrics": [
         {
           "label": "First-Touch Response on Event-Triggered Mail",
@@ -5650,7 +5661,7 @@
           "value": "8.9% (about 9%) versus an industry standard of 0.7% to 2%",
           "confidence": "attributed_practitioner_claim",
           "context": "PRINTgenie beta test of automated, trigger-event postcards measured on the first touch only",
-          "source": "PRINTgenie ([FfQ1DIK5kHE @ 00:05:57])"
+          "source": "[PRINTgenie — FfQ1DIK5kHE @ 00:05:57]"
         },
         {
           "label": "Greeting-Card Envelope Response Rate",
@@ -5658,7 +5669,7 @@
           "value": "About 2%, versus under 1% for #10 envelopes and postcards",
           "confidence": "attributed_practitioner_claim",
           "context": "Hand-addressed greeting-card envelopes in blue ink with a live first-class stamp, mailed to probate leads",
-          "source": "All The Leads ([6iVpjQj9wjc @ 00:02:48])"
+          "source": "[All The Leads — 6iVpjQj9wjc @ 00:02:48]"
         },
         {
           "label": "Probate List Spend and Volume",
@@ -5666,7 +5677,7 @@
           "value": "$2,200 per month for 1,100 records across 13 counties",
           "confidence": "attributed_practitioner_claim",
           "context": "David's Dallas-Fort Worth probate list, called well worth it, worked by isolating 30-40 out-of-state representatives",
-          "source": "Probate Mastery ([pgW-G0oZoa4 @ 00:02:44])"
+          "source": "[Probate Mastery — pgW-G0oZoa4 @ 00:02:44]"
         },
         {
           "label": "Full Probate Drip Cost per Recipient",
@@ -5674,7 +5685,7 @@
           "value": "About $5 per recipient over roughly 112 days, first class",
           "confidence": "attributed_practitioner_claim",
           "context": "Andy's PRINTgenie campaign math; 217 names times 5 pieces came to about $1,000, billed per drop",
-          "source": "Probate Mastery ([IRtAt7-sQHc @ 00:28:01])"
+          "source": "[Probate Mastery — IRtAt7-sQHc @ 00:28:01]"
         }
       ],
       "sections": [
@@ -6295,7 +6306,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "f2015f9224e925d1"
+      "revision": "1271ee13710af714"
     },
     {
       "id": "Q10",
@@ -6309,7 +6320,7 @@
       "subtitle": "Probate cold-call scripts, live role plays, inbound call handling, calling surviving spouses, cold calling vs. mailing letters, rapport and winning heirs' trust, resource packages and VA follow-up, working leads before they need to sell, and multi-option offer structuring at appointments",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate callers across Probate Mastery, All The Leads, and the wholesale camp converge on one playbook: dial first, lead with the family's hardest problem, and sell the relationship rather than the house. Kevin Ward says one-shot sell calls miss 95 to 99 percent of opportunities, while Bruce Hill's call-first math produces about 50 conversations per 100 leads for roughly $400 of ISA cost versus $900 for 600 mailers. The street mechanics are specific: an offshore VA scrubbing 25 prospects a day, three dials on day one, a resource package as the ask, follow-up inside 15 minutes, and no more than 50 calls per number per day before carriers flag it. The splits are sharp: concierge versus direct-to-sell openers, mail-first versus call-first, and Rick's 'half a mile from you' cover line versus full investor disclosure from Ward.",
+      "executive_summary": "Probate callers across Probate Mastery, All The Leads, and the wholesale camp converge on one playbook: dial first, lead with the family's hardest problem, and sell the relationship rather than the house. Kevin Ward says one-shot sell calls miss 95 to 99 percent of opportunities, while Bruce Hill's call-first math produces about 50 conversations per 100 leads for roughly $400 of ISA cost versus $900 for 600 mailers. The street mechanics are specific: an offshore VA scrubbing 25 prospects a day, three dials on day one, a resource package as the ask, follow-up inside 15 minutes, and no more than 50 calls per number per day before carriers flag it. The splits are sharp: concierge versus direct-to-sell openers, mail-first versus call-first, and Rick's 'half a mile from you' cover line versus full investor disclosure from Ward. [Probate Mastery — 6EHNu72T83s @ 01:04:04]",
       "key_metrics": [
         {
           "label": "Live Contact Rate on Cold Probate Dials",
@@ -6317,7 +6328,7 @@
           "value": "About 10% of calls reach a person",
           "confidence": "attributed_practitioner_claim",
           "context": "Dave Pinel's expectation for agents starting phones-first on probate lists: 'You're going to get a hold of 10% of the calls you make.'",
-          "source": "Probate Mastery ([URZzrpQSKmU @ 00:55:44])"
+          "source": "[Probate Mastery — URZzrpQSKmU @ 00:55:44]"
         },
         {
           "label": "Call-First Conversations per 100 Leads",
@@ -6325,7 +6336,7 @@
           "value": "About 50 conversations for roughly $400 ISA cost vs. $900 for 600 mailers",
           "confidence": "attributed_practitioner_claim",
           "context": "Bruce's month-one answer rate per 100 probate leads compared with a six-month mail campaign at $1.50 per piece that pulls inbound calls from about 5%.",
-          "source": "Probate Mastery ([y1TInRM-Flc @ 00:00:43])"
+          "source": "[Probate Mastery — y1TInRM-Flc @ 00:00:43]"
         },
         {
           "label": "Expired Rate on Estate Listings",
@@ -6333,7 +6344,7 @@
           "value": "77% of probate listings expired in the local MLS",
           "confidence": "attributed_practitioner_claim",
           "context": "Chad Corbett's tracking of inherited-home listings, used to justify calling as a duty because families lost six to twelve months on failed listings.",
-          "source": "Bill Gross, the LA Probate Expert ([-ZhpzThVK5o @ 00:01:39])"
+          "source": "[Bill Gross, the LA Probate Expert — -ZhpzThVK5o @ 00:01:39]"
         },
         {
           "label": "Raw Leads to Closed Deals",
@@ -6341,7 +6352,7 @@
           "value": "100 raw leads (about 70 with real estate) yield about 1.5 deals",
           "confidence": "attributed_practitioner_claim",
           "context": "Bruce Hill's funnel: 20 to 25% of pipeline leads reach an appointment and about 15 to 20% close.",
-          "source": "Probate Mastery ([3UwWnM4igSY @ 00:22:52])"
+          "source": "[Probate Mastery — 3UwWnM4igSY @ 00:22:52]"
         }
       ],
       "sections": [
@@ -6944,7 +6955,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "da949e3936e24fb7"
+      "revision": "2618f0b3a0f37871"
     },
     {
       "id": "Q11",
@@ -6958,7 +6969,7 @@
       "subtitle": "Step-by-step probate wholesaling, buying probate property cheap, wholesaling on the MLS, Rick Ginn's courses and $50K/month model, the biggest wholesaling mistakes, whether probate suits beginners, fast cash offers and wholesaling ethics, and subject-to strategies with probate foreclosures",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate wholesalers converge on one play: reach the personal representative within 30 days of the court filing, before inheritance-list buyers arrive, and contract to buy the house before probate completes. Flip With Rick reports 300-plus pre-completion sales and an average probate profit near $47,000, while Rick Ginn pegs probate spreads at 3 to 3.5 times a normal assignment. The street mechanics are cheap: courthouse or XLeads pulls, a hand-addressed letter at about a dollar each, warm calls run at 80/20 or 90/10 listening, no price on the first call, and a price-deposit-terms anchor locked with the PR before any lawyer sees a state-approved contract. The fault lines are sharp: Flip With Rick bypasses probate attorneys as billable-hour blockers, attorney Al Nicoletti treats them as closing partners, and Virtual Wholesaling Made Simple calls probate one of the worst first lists.",
+      "executive_summary": "Probate wholesalers converge on one play: reach the personal representative within 30 days of the court filing, before inheritance-list buyers arrive, and contract to buy the house before probate completes. Flip With Rick reports 300-plus pre-completion sales and an average probate profit near $47,000, while Rick Ginn pegs probate spreads at 3 to 3.5 times a normal assignment. The street mechanics are cheap: courthouse or XLeads pulls, a hand-addressed letter at about a dollar each, warm calls run at 80/20 or 90/10 listening, no price on the first call, and a price-deposit-terms anchor locked with the PR before any lawyer sees a state-approved contract. The fault lines are sharp: Flip With Rick bypasses probate attorneys as billable-hour blockers, attorney Al Nicoletti treats them as closing partners, and Virtual Wholesaling Made Simple calls probate one of the worst first lists. [Real Estate Skills — M9iyZc2j_uQ @ 01:19:00]",
       "key_metrics": [
         {
           "label": "Average Probate Wholesale Profit",
@@ -6966,7 +6977,7 @@
           "value": "About $47,000 per probate deal",
           "confidence": "attributed_practitioner_claim",
           "context": "Stated average profit across 200-plus probate deals bought before probate completion; the speaker calls $50k a month 'a joke'.",
-          "source": "Flip With Rick ([4-UlN2iP-_c @ 00:19:48])"
+          "source": "[Flip With Rick — 4-UlN2iP-_c @ 00:19:48]"
         },
         {
           "label": "Probate Spread vs. Normal Assignment",
@@ -6974,7 +6985,7 @@
           "value": "3 to 3.5 times a normal assignment; about $36k average on small homes",
           "confidence": "attributed_practitioner_claim",
           "context": "Average probate deal size on small homes compared against a standard assignment contract.",
-          "source": "Rick Ginn ([WU_DwL7k5ZE @ 00:57:30])"
+          "source": "[Rick Ginn — WU_DwL7k5ZE @ 00:57:30]"
         },
         {
           "label": "Direct-Mail Response Rate",
@@ -6982,7 +6993,7 @@
           "value": "1 to 2 calls per 100 pieces mailed",
           "confidence": "attributed_practitioner_claim",
           "context": "Expected inbound call rate on probate letters; 3 to 4 months without a deal is described as normal and most people quit at 45 days.",
-          "source": "Rick Ginn ([WU_DwL7k5ZE @ 00:38:32])"
+          "source": "[Rick Ginn — WU_DwL7k5ZE @ 00:38:32]"
         },
         {
           "label": "Pre-Completion Probate Sales Executed",
@@ -6990,7 +7001,7 @@
           "value": "300-plus sales before probate completed",
           "confidence": "attributed_practitioner_claim",
           "context": "Count of probate properties sold prior to the probate being complete via a motion to liquidate.",
-          "source": "Flip With Rick ([e3YN7RJaj6U @ 02:05:09])"
+          "source": "[Flip With Rick — e3YN7RJaj6U @ 02:05:09]"
         }
       ],
       "sections": [
@@ -7290,12 +7301,12 @@
       "pull_quote": "\"Certainty is what is my most profitable thing I sell when it comes to wholesaling any wholesale deal.\" — Flip With Rick (e3YN7RJaj6U @ 02:09:10).",
       "diagram_id": "diag-06-probate-wholesale-architecture",
       "action_checklist": [
-        "Pull the last 30 days of probate filings at the courthouse, capture the deceased's name and the PR, and cross-check the property appraiser site because about half the list owns no property (Rick Ginn, C9alsmfSoC4 @ 00:13:04).",
-        "Skip trace the PR and warm call, backed by an 8.5x11 letter rather than a postcard (Rick Ginn, LqNx0dBk2f8 @ 00:34:43).",
-        "Lead with the hook that the property can be sold prior to the probate being completed, which Rick reports gets a yes from 9 of 10 (Rick Ginn, C9alsmfSoC4 @ 00:17:12).",
-        "Never discuss price on the first call and plan on 5-6 calls to reach a contract (Rick Ginn, OMiXHCnv8tU @ 00:03:05).",
-        "Build the probate attorney fee into the offer, for example $110,000 with the investor paying the probate attorney, to anchor the seller to the deal (Brent Daniels - Wholesaling Inc, wmbh_a5UnqI @ 00:34:53).",
-        "Have a locksmith rekey the house for $50-75, install a lockbox, and run cash buyers through it to close in about 30 days (Flip With Rick, e3YN7RJaj6U @ 02:40:26)."
+        "Pull the last 30 days of probate filings at the courthouse, capture the deceased's name and the PR, and cross-check the property appraiser site because about half the list owns no property (Rick Ginn, C9alsmfSoC4 @ 00:13:04). [Rick Ginn — C9alsmfSoC4 @ 00:14:00]",
+        "Skip trace the PR and warm call, backed by an 8.5x11 letter rather than a postcard (Rick Ginn, LqNx0dBk2f8 @ 00:34:43). [Rick Ginn — C9alsmfSoC4 @ 00:14:00]",
+        "Lead with the hook that the property can be sold prior to the probate being completed, which Rick reports gets a yes from 9 of 10 (Rick Ginn, C9alsmfSoC4 @ 00:17:12). [Rick Ginn — WU_DwL7k5ZE @ 00:36:55]",
+        "Never discuss price on the first call and plan on 5-6 calls to reach a contract (Rick Ginn, OMiXHCnv8tU @ 00:03:05). [Rick Ginn — OMiXHCnv8tU @ 00:02:41]",
+        "Build the probate attorney fee into the offer, for example $110,000 with the investor paying the probate attorney, to anchor the seller to the deal (Brent Daniels - Wholesaling Inc, wmbh_a5UnqI @ 00:34:53). [Flipping Mastery TV — K_L_G6jbyAE @ 00:11:25]",
+        "Have a locksmith rekey the house for $50-75, install a lockbox, and run cash buyers through it to close in about 30 days (Flip With Rick, e3YN7RJaj6U @ 02:40:26). [Real Estate Skills — M9iyZc2j_uQ @ 01:19:00]"
       ],
       "statutory_citations": [
         {
@@ -7593,7 +7604,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "506ba850467d685d"
+      "revision": "eb629fc2e6821871"
     },
     {
       "id": "Q12",
@@ -7607,7 +7618,7 @@
       "subtitle": "Guiding seniors into assisted living, selling a senior's home, starting residential assisted living homes, rental property and real estate business economics, agent career basics, expanding from probate into investing, developer case studies, and four options for selling a home",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Senior-transition agents and assisted living operators converge on one sequence: secure legal authority first, then move the house, then put the capital to work. Florida agent Sheri Coleman reports the process can run as short as six weeks from family meeting to closing once a power of attorney and a single family contact are in place, while Dale Corpus prices Bay Area assisted living and memory care at $5,000 to $12,000-plus per month, often funded by the home sale. On the operator side, Ariana Jay targets $3,000 to $10,000 per client per month, Residential Assisted Living Academy puts salaries at 40% of expenses, and Brett Chotkevys clears zoning with a $240 rough site plan. The split: Jay calls property-first shopping a costly mistake, while Chotkevys tells beginners to walk properties before their ducks are in a row. Chad Corbett's coaching group adds credit-line tactics for redeploying commissions.",
+      "executive_summary": "Senior-transition agents and assisted living operators converge on one sequence: secure legal authority first, then move the house, then put the capital to work. Florida agent Sheri Coleman reports the process can run as short as six weeks from family meeting to closing once a power of attorney and a single family contact are in place, while Dale Corpus prices Bay Area assisted living and memory care at $5,000 to $12,000-plus per month, often funded by the home sale. On the operator side, Ariana Jay targets $3,000 to $10,000 per client per month, Residential Assisted Living Academy puts salaries at 40% of expenses, and Brett Chotkevys clears zoning with a $240 rough site plan. The split: Jay calls property-first shopping a costly mistake, while Chotkevys tells beginners to walk properties before their ducks are in a row. Chad Corbett's coaching group adds credit-line tactics for redeploying commissions. [Florida Realtors YouTube — yyvDp4R_T84 @ 00:02:35]",
       "key_metrics": [
         {
           "label": "Residential Assisted Living Revenue Per Client",
@@ -7615,7 +7626,7 @@
           "value": "$3,000 to $10,000 per month per client",
           "confidence": "attributed_practitioner_claim",
           "context": "Target monthly revenue per resident for a licensed residential assisted living home serving private pay or state funded clients, once licensing clears and marketing starts.",
-          "source": "Ariana Jay ([cxcqaoT1cxQ @ 00:01:55])"
+          "source": "[Ariana Jay — cxcqaoT1cxQ @ 00:01:55]"
         },
         {
           "label": "Bay Area Assisted Living and Memory Care Monthly Cost",
@@ -7623,7 +7634,7 @@
           "value": "$5,000 to $12,000-plus per month",
           "confidence": "attributed_practitioner_claim",
           "context": "What families in the San Francisco Bay Area pay for assisted living or memory care, frequently funded with proceeds from selling the senior's home.",
-          "source": "Simplify Senior Transitions with Dale Corpus ([S5zYm8kcrug @ 00:02:35])"
+          "source": "[Simplify Senior Transitions with Dale Corpus — S5zYm8kcrug @ 00:02:35]"
         },
         {
           "label": "Family Meeting to Closing Timeline",
@@ -7631,7 +7642,7 @@
           "value": "As short as 6 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Fastest senior-transition sale cycle in Vero Beach, from the first family meeting to closing, depending on asking price and finding the right buyer.",
-          "source": "Florida Realtors YouTube ([yyvDp4R_T84 @ 00:01:01])"
+          "source": "[Florida Realtors YouTube — yyvDp4R_T84 @ 00:01:01]"
         },
         {
           "label": "Private Pay Runway Before Medicaid",
@@ -7639,7 +7650,7 @@
           "value": "2 years of private pay saved",
           "confidence": "attributed_practitioner_claim",
           "context": "Savings a family needs for a senior community in order to stay under Medicaid, alongside financial and medical power of attorney and a will or trust.",
-          "source": "Discover Colorado - The Cobb Home Team ([1kkoh35VCho @ 00:00:36])"
+          "source": "[Discover Colorado - The Cobb Home Team — 1kkoh35VCho @ 00:00:36]"
         }
       ],
       "sections": [
@@ -8260,11 +8271,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "e8ea92081fd42f81"
+      "revision": "d06f8060600adab2"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75408,
+  "total_word_count": 75525,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol016_probate_real_estate_corpus.json.",
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:26Z"
 }

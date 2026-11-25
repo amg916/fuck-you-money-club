@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Home-service practitioners agree that the Google Maps three-pack is the highest-intent, lowest-cost lead source an operator can own. The top three results take 90%+ of calls, proximity limits each profile to a few miles, and fresh photo reviews beat stale review totals. Steve Hunsaker valued five months of free Maps traffic at about $28K. Surge Digital Marketing reports LSA leads at $30-40, against $80-150 for shared Angi leads, as LSA migrates into Google Ads with target-CPL bidding. The street mechanics are tap cards plus CRM review automation, specific-primary-category builds, 60-second lead response, and satellite offices at $300-500 a month with DBAs and separate phone numbers. Practitioners split sharply on multiple profiles: some call them legitimate, some call them 'a little bit black hat,' and one runs them on fabricated addresses. They also split on Meta versus LSA as the better paid channel.
+Home-service practitioners agree that the Google Maps three-pack is the highest-intent, lowest-cost lead source an operator can own. The top three results take 90%+ of calls, proximity limits each profile to a few miles, and fresh photo reviews beat stale review totals. Steve Hunsaker valued five months of free Maps traffic at about $28K. Surge Digital Marketing reports LSA leads at $30-40, against $80-150 for shared Angi leads, as LSA migrates into Google Ads with target-CPL bidding. The street mechanics are tap cards plus CRM review automation, specific-primary-category builds, 60-second lead response, and satellite offices at $300-500 a month with DBAs and separate phone numbers. Practitioners split sharply on multiple profiles: some call them legitimate, some call them 'a little bit black hat,' and one runs them on fabricated addresses. They also split on Meta versus LSA as the better paid channel. [Surge Digital Marketing — pZ9P9Hmof3g @ 00:10:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Free Maps Traffic Value Over Five Months | About $28K (53,466 views, 1,957 interactions, 168 calls, 1,192 website clicks, Aug-Dec 2025) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steve Hunsaker \| Home Service Accelerator ([PlZ43ZKMk34 @ 00:13:53]) |
-| LSA Cost Per Lead Versus Shared Leads | $30-40 per LSA lead vs $80-150 shared on Angi; fence client paid $34 per lead across 236 leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surge Digital Marketing ([pZ9P9Hmof3g @ 00:03:04]) |
-| Multiple Profile Revenue Lift | 3 additional profiles added $120K in 60 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Austin Parker ([BVNOmeAp7mg @ 00:00:24]) |
-| True Cost Of A Shared Lead | $60 lead sold to 4 companies effectively costs $240 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brayden Bass ([QnqQKoCeYa8 @ 00:01:05]) |
+| Free Maps Traffic Value Over Five Months | About $28K (53,466 views, 1,957 interactions, 168 calls, 1,192 website clicks, Aug-Dec 2025) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steve Hunsaker \| [Home Service Accelerator — PlZ43ZKMk34 @ 00:13:53] |
+| LSA Cost Per Lead Versus Shared Leads | $30-40 per LSA lead vs $80-150 shared on Angi; fence client paid $34 per lead across 236 leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surge Digital Marketing — pZ9P9Hmof3g @ 00:03:04] |
+| Multiple Profile Revenue Lift | 3 additional profiles added $120K in 60 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Austin Parker — BVNOmeAp7mg @ 00:00:24] |
+| True Cost Of A Shared Lead | $60 lead sold to 4 companies effectively costs $240 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brayden Bass — QnqQKoCeYa8 @ 00:01:05] |
 
 ## Section 1: The Practitioner Consensus
 

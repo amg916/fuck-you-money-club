@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Private rental operators who left Turo converge on one model: cheap cash-bought economy cars rented weekly to Uber, Lyft and DoorDash drivers who hold them for months, not days. Kel King prices $350-450 per week on $3K-4K cars and demands a 90-day payback; King of Rentals nets about $1,000 per car monthly versus roughly $500 on Turo; Alex Auto runs 50+ cars at 40-50% margins. Leads come from Facebook Marketplace posts titled 'cars for rideshare,' Google Business profiles and $10/day Messenger ads, screened by $3-5/hr overseas VAs, with Spireon GoldStar trackers and kill switches enforcing payment. The fault lines are insurance and payments: Kel pitches personal policies with permissible-driver framing while Demario Mccowan's guest Mo calls that suicide, runs commercial cover, files zero collision claims and takes only Cash App, Zelle and cash.
+Private rental operators who left Turo converge on one model: cheap cash-bought economy cars rented weekly to Uber, Lyft and DoorDash drivers who hold them for months, not days. Kel King prices $350-450 per week on $3K-4K cars and demands a 90-day payback; King of Rentals nets about $1,000 per car monthly versus roughly $500 on Turo; Alex Auto runs 50+ cars at 40-50% margins. Leads come from Facebook Marketplace posts titled 'cars for rideshare,' Google Business profiles and $10/day Messenger ads, screened by $3-5/hr overseas VAs, with Spireon GoldStar trackers and kill switches enforcing payment. The fault lines are insurance and payments: Kel pitches personal policies with permissible-driver framing while Demario Mccowan's guest Mo calls that suicide, runs commercial cover, files zero collision claims and takes only Cash App, Zelle and cash. [Kel King — BD6Xfj5F-Fk @ 00:13:53]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Weekly Rate on a Cash Economy Car | $350-$450 per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kel King ([BD6Xfj5F-Fk @ 00:11:47]) |
-| Net Profit Per Car Per Month, Private vs Turo | $1,000 net private vs roughly $500 on Turo | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | King of Rentals ([DOrgMXhPDXs @ 00:07:36]) |
-| Average Rental Duration, Gig Driver vs Turo Guest | 60 days vs 3 days (20x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | King of Rentals ([DOrgMXhPDXs @ 00:04:23]) |
-| Payback Target Per Car | 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kel King ([7l7A5buuie0 @ 00:41:31]) |
+| Weekly Rate on a Cash Economy Car | $350-$450 per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kel King — BD6Xfj5F-Fk @ 00:11:47] |
+| Net Profit Per Car Per Month, Private vs Turo | $1,000 net private vs roughly $500 on Turo | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — DOrgMXhPDXs @ 00:07:36] |
+| Average Rental Duration, Gig Driver vs Turo Guest | 60 days vs 3 days (20x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — DOrgMXhPDXs @ 00:04:23] |
+| Payback Target Per Car | 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kel King — 7l7A5buuie0 @ 00:41:31] |
 
 ## Section 1: The Practitioner Consensus
 

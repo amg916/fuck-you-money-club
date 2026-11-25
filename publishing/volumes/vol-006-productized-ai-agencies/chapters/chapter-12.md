@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The operators converge on explicit boundaries: define the shipped outcome, make requirements observable, separate extra work from the original fee, and control sensitive data before sending it onward. Augusto Digital reports shipping a human-reviewed quoting workflow in six weeks; neomanex reports 36 requirements passing after five testing rounds. Bryan Taylor's customer incurred $30,000 in first-month costs after giving away video storage and usage. Privacy approaches diverge: Micah Johnson favors the API for sensitive business work, Matt Williams demonstrates local Ollama models, and Protecto separates training, retention, and residency rather than treating any one promise as complete protection. ProtaSystem presses for priced change orders and an aggregate liability cap. SecureCyberGates makes retention and deletion verification explicit, while Cognitive Capital emphasizes testing redaction against actual business data.
+The operators converge on explicit boundaries: define the shipped outcome, make requirements observable, separate extra work from the original fee, and control sensitive data before sending it onward. Augusto Digital reports shipping a human-reviewed quoting workflow in six weeks; neomanex reports 36 requirements passing after five testing rounds. Bryan Taylor's customer incurred $30,000 in first-month costs after giving away video storage and usage. Privacy approaches diverge: Micah Johnson favors the API for sensitive business work, Matt Williams demonstrates local Ollama models, and Protecto separates training, retention, and residency rather than treating any one promise as complete protection. ProtaSystem presses for priced change orders and an aggregate liability cap. SecureCyberGates makes retention and deletion verification explicit, while Cognitive Capital emphasizes testing redaction against actual business data. [Augusto Digital — VzBpfD_Dcq8 @ 00:07:01]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| First-month video-service cost | $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bryan Taylor ([yLxvwa45vR8 @ 00:03:17]) |
-| Frozen requirements passing | 36 out of 36 in round five | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | neomanex ([wOkT9r5iVME @ 00:07:01]) |
-| Human-reviewed quoting launch | 6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Augusto Digital ([VzBpfD_Dcq8 @ 00:08:05]) |
-| Example deletion review interval | 35 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SecureCyberGates ([TcAbiyEqBFM @ 00:04:39]) |
+| First-month video-service cost | $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bryan Taylor — yLxvwa45vR8 @ 00:03:17] |
+| Frozen requirements passing | 36 out of 36 in round five | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [neomanex — wOkT9r5iVME @ 00:07:01] |
+| Human-reviewed quoting launch | 6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Augusto Digital — VzBpfD_Dcq8 @ 00:08:05] |
+| Example deletion review interval | 35 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SecureCyberGates — TcAbiyEqBFM @ 00:04:39] |
 
 ## The Practitioner Consensus
 

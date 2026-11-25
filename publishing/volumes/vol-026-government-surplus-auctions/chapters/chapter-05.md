@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners who have bought, hauled, and wrenched on GovPlanet Humvees agree on the core loop: get approved to bid, buy semi sight unseen off detailed photos and a limited function check, clear an end-use certificate that runs from 12 weeks to half a year, and insist on an SF-97 for street legal paperwork. The street mechanics are hard numbers: priority bids climb in $100 steps, five-minute closes double or triple prices, and 30-second overtimes pushed one buyer from $9,500 to $12,500. A $10,200 win invoiced at $12,290.40, and broker shipping ran $850 from Georgia to Missouri. Screening keys on 6.5 overdrive trucks, zero blow-by, and wear on pedals and switches. The split: Kevin24Seven now leans toward Facebook Marketplace after watching GovPlanet trucks clear $35,000 to $50,000, while Rasmussen Equipment pulled a near-new non-runner that only needed batteries.
+Practitioners who have bought, hauled, and wrenched on GovPlanet Humvees agree on the core loop: get approved to bid, buy semi sight unseen off detailed photos and a limited function check, clear an end-use certificate that runs from 12 weeks to half a year, and insist on an SF-97 for street legal paperwork. The street mechanics are hard numbers: priority bids climb in $100 steps, five-minute closes double or triple prices, and 30-second overtimes pushed one buyer from $9,500 to $12,500. A $10,200 win invoiced at $12,290.40, and broker shipping ran $850 from Georgia to Missouri. Screening keys on 6.5 overdrive trucks, zero blow-by, and wear on pedals and switches. The split: Kevin24Seven now leans toward Facebook Marketplace after watching GovPlanet trucks clear $35,000 to $50,000, while Rasmussen Equipment pulled a near-new non-runner that only needed batteries. [Kevin24Seven — TLQhxsY7JoE @ 00:04:26]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| All-In Invoice On A $10,200 Win | $12,290.40 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kevin24Seven ([gXjTPh7cGHU @ 00:09:22]) |
-| Overtime Extension Price Creep | $9,500 to $12,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kevin24Seven ([F0AkAibFp2g @ 00:09:46]) |
-| End-Use Certificate Clearance Wait | Up to 12 weeks (all 12 used, October to January) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Split Builds ([CkfJvTDwa2w @ 00:01:49]) |
-| Broker Transport Cost | $850 Albany, Georgia to St. Louis, Missouri | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kevin24Seven ([F0AkAibFp2g @ 00:12:07]) |
+| All-In Invoice On A $10,200 Win | $12,290.40 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kevin24Seven — gXjTPh7cGHU @ 00:09:22] |
+| Overtime Extension Price Creep | $9,500 to $12,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kevin24Seven — F0AkAibFp2g @ 00:09:46] |
+| End-Use Certificate Clearance Wait | Up to 12 weeks (all 12 used, October to January) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Split Builds — CkfJvTDwa2w @ 00:01:49] |
+| Broker Transport Cost | $850 Albany, Georgia to St. Louis, Missouri | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kevin24Seven — F0AkAibFp2g @ 00:12:07] |
 
 ## 1. The Practitioner Consensus
 

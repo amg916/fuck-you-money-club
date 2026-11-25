@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: ABM is a joint sales-and-marketing operating system aimed at a short, tiered account list, not a lead-volume campaign. TK Kader, AdConversion and Fullfunnel io all gate entry on deal size, with floors cited at roughly $20,000 ACV, CFO sign-off, or 30K ACV, and flag a thousand-account list or a $1M-in-30-days expectation as red flags. The street mechanics run ICP, messaging, a Dream 100, personalization, then sales outbound under paid and organic air cover, tracked in weekly account-level meetings. Reported numbers include terminus's 124% demo-to-close lift, Snowflake's 2-3% account-ad click-through against 0.09% display, and a 994-day enterprise journey. Practitioners split on automation: GrowthSpree pushes Claude-driven outreach to 100 contacts, while Fullfunnel io warns that volume beyond capacity kills the program.
+Practitioners converge on one rule: ABM is a joint sales-and-marketing operating system aimed at a short, tiered account list, not a lead-volume campaign. TK Kader, AdConversion and Fullfunnel io all gate entry on deal size, with floors cited at roughly $20,000 ACV, CFO sign-off, or 30K ACV, and flag a thousand-account list or a $1M-in-30-days expectation as red flags. The street mechanics run ICP, messaging, a Dream 100, personalization, then sales outbound under paid and organic air cover, tracked in weekly account-level meetings. Reported numbers include terminus's 124% demo-to-close lift, Snowflake's 2-3% account-ad click-through against 0.09% display, and a 994-day enterprise journey. Practitioners split on automation: GrowthSpree pushes Claude-driven outreach to 100 contacts, while Fullfunnel io warns that volume beyond capacity kills the program. [Prospeo — OqdXhRy5QNY @ 00:02:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Demo-to-Closed-Won Conversion Lift After ABM | +124% conversion, +35% ACV, 20-day shorter sales cycle | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LinkedIn for Marketing ([Co22pd-mVlk @ 00:06:52]) |
-| Account-Based Ad Click-Through Rate | 2-3% versus 0.09% typical display | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LinkedIn for Marketing ([Co22pd-mVlk @ 01:46:43]) |
-| Minimum ACV for ABM Qualification | About $20,000 ACV, or any contract requiring CFO sign-off | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AdConversion ([FPPnVM3_KPk @ 00:18:13]) |
-| Enterprise Journey Length to Engagement | 994 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fullfunnel io ([glV72-awJAU @ 00:37:06]) |
+| Demo-to-Closed-Won Conversion Lift After ABM | +124% conversion, +35% ACV, 20-day shorter sales cycle | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LinkedIn for Marketing — Co22pd-mVlk @ 00:06:52] |
+| Account-Based Ad Click-Through Rate | 2-3% versus 0.09% typical display | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LinkedIn for Marketing — Co22pd-mVlk @ 01:46:43] |
+| Minimum ACV for ABM Qualification | About $20,000 ACV, or any contract requiring CFO sign-off | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AdConversion — FPPnVM3_KPk @ 00:18:13] |
+| Enterprise Journey Length to Engagement | 994 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fullfunnel io — glV72-awJAU @ 00:37:06] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The ugliest failures happen at the moment of contact. TK Kader warns that skippi
 
 ## Action Checklist
 
-- [ ] Run a closed-won analysis of your highest-ACV and fastest deals, plus lost deals for disqualification criteria, before picking a single account (Fullfunnel io, glV72-awJAU @ 00:24:14).
-- [ ] Split the list into could buy and likely to buy now, and start with the smaller in-market list of 10 to 20 companies (AdConversion, LbEgZ7SpArs @ 00:01:00).
-- [ ] Tier accounts with Tier 1 enterprise getting deep personalization from top reps, Tier 2 mid-market getting structured outreach, and Tier 3 small businesses getting automation (Prospeo, OqdXhRy5QNY @ 00:00:50).
-- [ ] Set leading KPIs (are accounts seeing ads, engaging, progressing) and lagging KPIs (meetings, pipeline, conversion against baseline) in a CRM report or Looker before launch (AdConversion, LbEgZ7SpArs @ 00:05:58).
-- [ ] Run pre-SDR campaigns 2 days to 2 weeks before outreach so marketing and SDRs hit target accounts together and lift connect rates and meetings (LinkedIn for Marketing, Co22pd-mVlk @ 01:00:37).
-- [ ] Hold a Monday sales and marketing metrics meeting, check ICP then messaging then channel, and double down on the one channel that crushes it (TK Kader, rH2rc9-LY00 @ 00:14:21).
+- [ ] Run a closed-won analysis of your highest-ACV and fastest deals, plus lost deals for disqualification criteria, before picking a single account (Fullfunnel io, glV72-awJAU @ 00:24:14). [Aqil Jannaty — sYgF5NyLeo8 @ 00:07:18]
+- [ ] Split the list into could buy and likely to buy now, and start with the smaller in-market list of 10 to 20 companies (AdConversion, LbEgZ7SpArs @ 00:01:00). [Prospeo — OqdXhRy5QNY @ 00:02:08]
+- [ ] Tier accounts with Tier 1 enterprise getting deep personalization from top reps, Tier 2 mid-market getting structured outreach, and Tier 3 small businesses getting automation (Prospeo, OqdXhRy5QNY @ 00:00:50). [Prospeo — OqdXhRy5QNY @ 00:02:08]
+- [ ] Set leading KPIs (are accounts seeing ads, engaging, progressing) and lagging KPIs (meetings, pipeline, conversion against baseline) in a CRM report or Looker before launch (AdConversion, LbEgZ7SpArs @ 00:05:58). [AdConversion — LbEgZ7SpArs @ 00:09:30]
+- [ ] Run pre-SDR campaigns 2 days to 2 weeks before outreach so marketing and SDRs hit target accounts together and lift connect rates and meetings (LinkedIn for Marketing, Co22pd-mVlk @ 01:00:37). [LinkedIn for Marketing — Co22pd-mVlk @ 01:03:22]
+- [ ] Hold a Monday sales and marketing metrics meeting, check ICP then messaging then channel, and double down on the one channel that crushes it (TK Kader, rH2rc9-LY00 @ 00:14:21). [UrbanSpell — bSYYUhXxy4Y @ 00:01:07]
 
 ## Statutory & Primary Authorities
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Undercarriage and fluids are where used tracked machines hide the most money, and the practitioners agree on how to expose it. Volvo's inspector puts undercarriage replacement at 12,000 to upwards of 70 grand, while C&C Equipment and dealer technicians from Cat and Komatsu measure link height, bushings, pitch, grousers, idlers, rollers and sprockets against OEM or ITR wear charts instead of trusting a seller's percentage. C&C scored a 4,700-hour Komatsu at 31 percent worn and warns wear accelerates past 40 to 50 percent. On oil, Carter Machinery, WearCheck, Caterpillar and Chevron's Shelly Eckert push clean, warm, well-labeled samples trended over time, with Carter recommending every 250 hours. Shelly quotes under 10 dollars per engine sample and 24 to 48 hour turnaround. They split on tooling: ultrasonic gauges and software versus straight edges, calipers and a trained eye.
+Undercarriage and fluids are where used tracked machines hide the most money, and the practitioners agree on how to expose it. Volvo's inspector puts undercarriage replacement at 12,000 to upwards of 70 grand, while C&C Equipment and dealer technicians from Cat and Komatsu measure link height, bushings, pitch, grousers, idlers, rollers and sprockets against OEM or ITR wear charts instead of trusting a seller's percentage. C&C scored a 4,700-hour Komatsu at 31 percent worn and warns wear accelerates past 40 to 50 percent. On oil, Carter Machinery, WearCheck, Caterpillar and Chevron's Shelly Eckert push clean, warm, well-labeled samples trended over time, with Carter recommending every 250 hours. Shelly quotes under 10 dollars per engine sample and 24 to 48 hour turnaround. They split on tooling: ultrasonic gauges and software versus straight edges, calipers and a trained eye. [C&C Equipment — Hif9qgd9EEI @ 00:11:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Undercarriage Replacement Cost | 12,000 to upwards of 70 grand depending on machine size | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Volvo Construction Equipment – North America ([L3kAdkTSgI4 @ 00:00:01]) |
-| Measured Excavator Undercarriage Score | 1,010 of 3,200 points = 31 percent worn, 69 percent remaining | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | C&C Equipment ([Hif9qgd9EEI @ 00:11:05]) |
-| Engine Oil Sample Cost | Less than 10 dollars typical; less than 20 dollars on the high side | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | EquipmentWorld ([QYimn88ydQI @ 00:07:11]) |
-| Oil Lab Turnaround Time | 24 to 48 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | EquipmentWorld ([QYimn88ydQI @ 00:05:07]) |
+| Undercarriage Replacement Cost | 12,000 to upwards of 70 grand depending on machine size | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Volvo Construction Equipment – [North America — L3kAdkTSgI4 @ 00:00:01] |
+| Measured Excavator Undercarriage Score | 1,010 of 3,200 points = 31 percent worn, 69 percent remaining | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [C&C Equipment — Hif9qgd9EEI @ 00:11:05] |
+| Engine Oil Sample Cost | Less than 10 dollars typical; less than 20 dollars on the high side | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [EquipmentWorld — QYimn88ydQI @ 00:07:11] |
+| Oil Lab Turnaround Time | 24 to 48 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [EquipmentWorld — QYimn88ydQI @ 00:05:07] |
 
 ## Section 1: The Practitioner Consensus
 

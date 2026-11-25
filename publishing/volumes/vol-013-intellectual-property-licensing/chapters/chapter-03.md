@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that licensing means renting your rights to a company that already owns manufacturing and distribution, then collecting royalties without running a business. The rate band is tight. UpCounsel cites 3 to 6% of gross sales. Stephen Key and Andrew Krauss see about 5% most often, seven or eight when CAD, testing, or tooling is done, and over 10% only for Disney-level brands. The street mechanics are cheap: a $25 Kinko's prototype produced a contract in three days and $100,000 in first-year royalties, a three-hour toy built from shop parts generated about $10 million, and Key files provisional applications for $65. They split on tactics. Sef Chang lets the company crunch its numbers before naming a percentage. J.D. Houvener walks in with written walk-away terms. Jeff Schell trades royalty points for licensee-funded enforcement.
+Practitioners agree that licensing means renting your rights to a company that already owns manufacturing and distribution, then collecting royalties without running a business. The rate band is tight. UpCounsel cites 3 to 6% of gross sales. Stephen Key and Andrew Krauss see about 5% most often, seven or eight when CAD, testing, or tooling is done, and over 10% only for Disney-level brands. The street mechanics are cheap: a $25 Kinko's prototype produced a contract in three days and $100,000 in first-year royalties, a three-hour toy built from shop parts generated about $10 million, and Key files provisional applications for $65. They split on tactics. Sef Chang lets the company crunch its numbers before naming a percentage. J.D. Houvener walks in with written walk-away terms. Jeff Schell trades royalty points for licensee-funded enforcement. [inventRightTV — 5pNsi_2H-J4 @ 00:04:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Most Common Consumer-Product Royalty Rate | About 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([5pNsi_2H-J4 @ 00:04:38]) |
-| Typical Patent Royalty Range | 3 to 6% of gross sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UpCounsel ([mtxmo_OkhSw @ 00:00:30]) |
-| Light Chaser Lifetime Royalties | About $10 million, one third to the agent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([WEVVJ111b8o @ 00:04:33]) |
-| Spin Label Annual Minimum Guarantees | $250,000 to $750,000 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | inventRightTV ([Se-TzTVqhfY @ 00:02:18]) |
+| Most Common Consumer-Product Royalty Rate | About 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — 5pNsi_2H-J4 @ 00:04:38] |
+| Typical Patent Royalty Range | 3 to 6% of gross sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UpCounsel — mtxmo_OkhSw @ 00:00:30] |
+| Light Chaser Lifetime Royalties | About $10 million, one third to the agent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — WEVVJ111b8o @ 00:04:33] |
+| Spin Label Annual Minimum Guarantees | $250,000 to $750,000 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [inventRightTV — Se-TzTVqhfY @ 00:02:18] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators converge on one rule: never bid off the county list alone. Pull the parcel number, run it through the free county GIS or parcel viewer, and verify the structure still exists with dated Street View and historical aerials. Tax Sale Secrets frames research as elimination scaled to cost, a $300 lien is not a $30,000 deed, and warns counties never refund. The hard numbers: avoid parcels under 0.1 acre, pay 10 cents on the dollar or less for over-the-counter land, screen opening bids at 10 to 15 percent of assessed value, and value within plus or minus 10 percent using the cheapest comps. The split is over imagery and tooling: Ted Thomas distrusts five-to-ten-year-old Street View while onlinetaxsales rates Google Maps accurate within one to two years.
+Operators converge on one rule: never bid off the county list alone. Pull the parcel number, run it through the free county GIS or parcel viewer, and verify the structure still exists with dated Street View and historical aerials. Tax Sale Secrets frames research as elimination scaled to cost, a $300 lien is not a $30,000 deed, and warns counties never refund. The hard numbers: avoid parcels under 0.1 acre, pay 10 cents on the dollar or less for over-the-counter land, screen opening bids at 10 to 15 percent of assessed value, and value within plus or minus 10 percent using the cheapest comps. The split is over imagery and tooling: Ted Thomas distrusts five-to-ten-year-old Street View while onlinetaxsales rates Google Maps accurate within one to two years. [onlinetaxsales — OU-LqZt4nCs @ 00:49:04]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Minimum Parcel Size and Land Price Ceiling | Avoid parcels under 0.1 acre; pay 10 cents on the dollar or less for over-the-counter land | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Secrets ([GxMaS0YFT1Y @ 00:46:21]) |
-| Valuation Accuracy Tolerance | Within plus or minus 10%; 1,800 sq ft home with $105k-$110k comps = $55-$62 per sq ft | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Secrets ([GxMaS0YFT1Y @ 00:34:52]) |
-| County GIS Availability | About 50% of counties run a GIS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Academy ([2B3hCb362oA @ 00:04:44]) |
-| Quick Glance Opening Bid Screen | Opening bid at 10-15% of assessed value, up to 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | onlinetaxsales ([OU-LqZt4nCs @ 00:47:15]) |
+| Minimum Parcel Size and Land Price Ceiling | Avoid parcels under 0.1 acre; pay 10 cents on the dollar or less for over-the-counter land | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Secrets — GxMaS0YFT1Y @ 00:46:21] |
+| Valuation Accuracy Tolerance | Within plus or minus 10%; 1,800 sq ft home with $105k-$110k comps = $55-$62 per sq ft | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Secrets — GxMaS0YFT1Y @ 00:34:52] |
+| County GIS Availability | About 50% of counties run a GIS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Academy — 2B3hCb362oA @ 00:04:44] |
+| Quick Glance Opening Bid Screen | Opening bid at 10-15% of assessed value, up to 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [onlinetaxsales — OU-LqZt4nCs @ 00:47:15] |
 
 ## The Practitioner Consensus
 

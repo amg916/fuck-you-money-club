@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Judgment-recovery and debt-defense operators agree that judgments outlive the debts behind them. The Business Guy puts typical lifespans at 10 to 20 years, and renewable states like Oklahoma allow indefinite five-year renewals. Weston Legal and Steve Richardson stress that once a suit is filed, the statute of limitations stops running. Stephen A Williams documents collectors buying dormant judgments and reviving them, often past state revival deadlines that unrepresented debtors never check. On defense, John Skiba reports that 95% of sued consumers default. Skiba turns AAA arbitration economics, roughly $200 for the consumer versus $2,500 to $5,000 for the creditor, into dismissals. Former IRS agent Mike Sullivan and Bob Jablonsky map the IRS 10-year collection clock and its tolling events. The split is over posture: offshore trusts and asset shielding versus answering, arbitrating, settling, or filing bankruptcy.
+Judgment-recovery and debt-defense operators agree that judgments outlive the debts behind them. The Business Guy puts typical lifespans at 10 to 20 years, and renewable states like Oklahoma allow indefinite five-year renewals. Weston Legal and Steve Richardson stress that once a suit is filed, the statute of limitations stops running. Stephen A Williams documents collectors buying dormant judgments and reviving them, often past state revival deadlines that unrepresented debtors never check. On defense, John Skiba reports that 95% of sued consumers default. Skiba turns AAA arbitration economics, roughly $200 for the consumer versus $2,500 to $5,000 for the creditor, into dismissals. Former IRS agent Mike Sullivan and Bob Jablonsky map the IRS 10-year collection clock and its tolling events. The split is over posture: offshore trusts and asset shielding versus answering, arbitrating, settling, or filing bankruptcy. [The Credit Repair Shop — 4Mctc4AuqWA @ 00:10:05]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Typical Judgment Lifespan | 10 to 20 years, with some states allowing judgments to last for the rest of the debtor's life | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Business Guy \| Asset Protection Planners ([nbtlIEi4we0 @ 00:00:00]) |
-| Debt Lawsuit Default Rate | About 95% of people sued by a debt collector never file an answer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Consumer Warrior ([fWHpyqQu_5M @ 00:01:13]) |
-| AAA Arbitration Fee Asymmetry | About $200 consumer filing fee vs $2,500 to $5,000 upfront for the creditor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Consumer Warrior ([fWHpyqQu_5M @ 00:07:45]) |
-| IRS Collection Statute Ceiling | 10 years from assessment, stretchable to roughly 12 years by long offers or bankruptcies | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Former IRS Agent Representation   4.2M Views ([0jHEJqFcgLA @ 00:02:18]) |
+| Typical Judgment Lifespan | 10 to 20 years, with some states allowing judgments to last for the rest of the debtor's life | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Business Guy \| [Asset Protection Planners — nbtlIEi4we0 @ 00:00:00] |
+| Debt Lawsuit Default Rate | About 95% of people sued by a debt collector never file an answer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Consumer Warrior — fWHpyqQu_5M @ 00:01:13] |
+| AAA Arbitration Fee Asymmetry | About $200 consumer filing fee vs $2,500 to $5,000 upfront for the creditor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Consumer Warrior — fWHpyqQu_5M @ 00:07:45] |
+| IRS Collection Statute Ceiling | 10 years from assessment, stretchable to roughly 12 years by long offers or bankruptcies | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Former IRS Agent Representation   4.2M Views — 0jHEJqFcgLA @ 00:02:18] |
 
 ## The Practitioner Consensus: Judgments Outlive the Debt, and the Clock Only Helps People Who Track It
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the statutory rate is only a ceiling and the auction format decides the real yield. Florida and Arizona bid interest down from 18% and 16%; New Jersey runs 18% to 0% and then flips into dollar premiums at 0% interest; Colorado and other overbid states fix the rate and auction the premium; Louisiana and Utah bid down ownership percentage instead. Institutional money and online platforms grind popular counties toward zero, yet a 0.25% Florida bid still collects a 5% penalty on fast redemption, Colorado pays about 13%, and Arizona proxy engines can award the full 16% to a lone bidder. Operators split on whether quarter-point fast-five plays and 1% ownership bids are smart bets or traps when liens sit unredeemed for years, and on whether to fight New Jersey institutions or pivot elsewhere.
+Practitioners agree the statutory rate is only a ceiling and the auction format decides the real yield. Florida and Arizona bid interest down from 18% and 16%; New Jersey runs 18% to 0% and then flips into dollar premiums at 0% interest; Colorado and other overbid states fix the rate and auction the premium; Louisiana and Utah bid down ownership percentage instead. Institutional money and online platforms grind popular counties toward zero, yet a 0.25% Florida bid still collects a 5% penalty on fast redemption, Colorado pays about 13%, and Arizona proxy engines can award the full 16% to a lone bidder. Operators split on whether quarter-point fast-five plays and 1% ownership bids are smart bets or traps when liens sit unredeemed for years, and on whether to fight New Jersey institutions or pivot elsewhere. [Smart Capital — TL6AIsoe5m0 @ 00:35:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Florida quarter-point penalty floor | 5% penalty collected even on a 0.25% winning bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Resources ([XbThUArmcIE @ 00:01:24]) |
-| Colorado redemption payoff | About 13% in 2026 (9% above the federal discount rate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Secrets ([stFlmSmpP3Q @ 00:01:09]) |
-| Arizona proxy-bid win rate | 16% maximum awarded when a lone 5% bid wins under proxy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Realauction ([cleRXY7vybQ @ 00:02:20]) |
-| Louisiana redemption rate under ownership bid-down | 95% to 97% of liens redeem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Resources ([3thEKo1DOwU @ 00:03:36]) |
+| Florida quarter-point penalty floor | 5% penalty collected even on a 0.25% winning bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Resources — XbThUArmcIE @ 00:01:24] |
+| Colorado redemption payoff | About 13% in 2026 (9% above the federal discount rate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Secrets — stFlmSmpP3Q @ 00:01:09] |
+| Arizona proxy-bid win rate | 16% maximum awarded when a lone 5% bid wins under proxy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Realauction — cleRXY7vybQ @ 00:02:20] |
+| Louisiana redemption rate under ownership bid-down | 95% to 97% of liens redeem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Resources — 3thEKo1DOwU @ 00:03:36] |
 
 ## Section 1: The Practitioner Consensus
 

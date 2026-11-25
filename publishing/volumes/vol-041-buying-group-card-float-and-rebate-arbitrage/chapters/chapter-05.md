@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Amex financial reviews freeze every personal and business card plus Membership Rewards until you document income, usually inside a 14-day window. CardRight, Colin Matthew, RJ Financial, AskSebby and Cal Barton converge on the same triggers: sudden spend velocity, returned payments, repeated spending power checks, limit cycling, cash-like purchases and stated income you cannot prove. Cal Barton's case reviews put high-velocity spending behind 65% of 20 data points and half of 40 cases, while two-thirds of reviewed cases asked for two months of bank statements or two pay stubs. The response playbook is unanimous: call the same day, send exactly what is asked, and submit even if your numbers are off. Disagreement centers on whether a clean, high-income profile protects you, with Cal Barton documenting decades-long members shut down by system flags, and on whether a tax transcript is mandatory or negotiable.
+Amex financial reviews freeze every personal and business card plus Membership Rewards until you document income, usually inside a 14-day window. CardRight, Colin Matthew, RJ Financial, AskSebby and Cal Barton converge on the same triggers: sudden spend velocity, returned payments, repeated spending power checks, limit cycling, cash-like purchases and stated income you cannot prove. Cal Barton's case reviews put high-velocity spending behind 65% of 20 data points and half of 40 cases, while two-thirds of reviewed cases asked for two months of bank statements or two pay stubs. The response playbook is unanimous: call the same day, send exactly what is asked, and submit even if your numbers are off. Disagreement centers on whether a clean, high-income profile protects you, with Cal Barton documenting decades-long members shut down by system flags, and on whether a tax transcript is mandatory or negotiable. [Colin Matthew — xZwOSYlOyVc @ 00:13:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Reviews Caused by High-Velocity Spending | 65% of financial review cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cal Barton ([0pnnp262mLg @ 00:12:07]) |
-| Spending Spikes in 40-Case Sample | 20 of 40 cases (50%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cal Barton ([3dq0zRBwn8E @ 00:10:17]) |
-| Cardholders Keeping Accounts After Review | 25 of 28 reported decisions (about 90%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cal Barton ([3dq0zRBwn8E @ 00:11:51]) |
-| Document Submission Deadline | 14 days from the date of the letter | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RJ Financial ([vfXgcEGNVuM @ 00:04:13]) |
+| Reviews Caused by High-Velocity Spending | 65% of financial review cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Barton — 0pnnp262mLg @ 00:12:07] |
+| Spending Spikes in 40-Case Sample | 20 of 40 cases (50%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Barton — 3dq0zRBwn8E @ 00:10:17] |
+| Cardholders Keeping Accounts After Review | 25 of 28 reported decisions (about 90%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cal Barton — 3dq0zRBwn8E @ 00:11:51] |
+| Document Submission Deadline | 14 days from the date of the letter | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RJ Financial — vfXgcEGNVuM @ 00:04:13] |
 
 ## Section 1: The Practitioner Consensus
 

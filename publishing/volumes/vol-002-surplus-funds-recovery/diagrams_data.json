@@ -7,7 +7,7 @@
       "subtitle": "Connect the sale, the available funds, the entitled claimant, and the holding office's requirements.",
       "caption": "Ted Thomas describes narrowing auction results to excess proceeds. Eric Richardson of Money Making Juggernaut emphasizes county procedures, while Bob Diamond emphasizes identity and agreements.",
       "assumptions_note": "Richardson's accessible-county approach requires knowing the local claim process. Diamond's agreement examples are not universal filing requirements.",
-      "note": "SurplusFundsRiches warns that old balances may already be claimed. Diamond identifies signing the wrong person as a recurring failure.",
+      "note": "SurplusFundsRiches warns that old balances may already be claimed. Diamond identifies signing the wrong person as a recurring failure. [Overage Acquisition — q2gk3WmK5xs @ 00:04:46]",
       "chart_type": "process_flow",
       "stages": [
         {
@@ -49,7 +49,7 @@
       "subtitle": "Danielle reports $97,000 reduced to $87,000 before negotiating a 20% fee.",
       "caption": "Danielle, appearing on Money Making Juggernaut, describes an overseas recovery using WhatsApp, Google Translate, and translated notarizations.",
       "assumptions_note": "Danielle reports a balance reduction, not a lead-conversion funnel. The $87,000 repeated through contact, documentation, and agreement is the same after-tax reference balance, not a separately measured balance at each milestone.",
-      "note": "Danielle's 20% is a negotiated fee, not a conversion rate. The $87,000 is not the owner's net receipt after that fee. Contact and documentation milestones do not establish an exact chronology for every exchange.",
+      "note": "Danielle's 20% is a negotiated fee, not a conversion rate. The $87,000 is not the owner's net receipt after that fee. Contact and documentation milestones do not establish an exact chronology for every exchange. [Money Making Juggernaut — WEohyFOyk2M @ 00:02:19]",
       "chart_type": "funnel",
       "stages": [
         {
@@ -96,7 +96,7 @@
       "subtitle": "Separate sale proceeds from the debt being collected, then investigate whether additional deductions remain.",
       "caption": "Nicole of Next Level VA reports the Tarrant reconstruction. Overage Acquisition supplies a separate introductory tax-sale illustration.",
       "assumptions_note": "Nicole's Tarrant figures and Overage Acquisition's illustration are independent examples. Each sale total begins a separate calculation; neither result establishes a claimant's final payout.",
-      "note": "Nicole groups unpaid taxes, penalties, interest, and attorney fees in the reported deduction. Mark of Texas FundFinding warns that additional taxes can reduce preliminary proceeds.",
+      "note": "Nicole groups unpaid taxes, penalties, interest, and attorney fees in the reported deduction. Mark of Texas FundFinding warns that additional taxes can reduce preliminary proceeds. [Texas FundFinding — 8UHfSY8oKfQ @ 00:08:14]",
       "chart_type": "waterfall",
       "bars": [
         {
@@ -144,7 +144,7 @@
       "subtitle": "Reported mailing, document, notarization, and judicial-work expenses have different purchase units.",
       "caption": "Eric Richardson's student on Money Making Juggernaut reports mailing costs. Greg of Overage Acquisition reports a deed-copy cost, Nick Fullmer reports remote notarization, and Bob Diamond reports a judicial-work budget.",
       "assumptions_note": "Each entry is a quoted point amount, so its bounds and reference value are identical. These are not market distributions or independently established typical prices. Approximate quotes remain approximate.",
-      "note": "Richardson's student's letter and campaign figures describe the same mailing economics at different quantities and must not be added together. Diamond's legal budget is not a list-purchase cost.",
+      "note": "Richardson's student's letter and campaign figures describe the same mailing economics at different quantities and must not be added together. Diamond's legal budget is not a list-purchase cost. [Alfred Taren — 8-8koApqnYA @ 00:05:58]",
       "chart_type": "horizontal_bars",
       "unit": "USD per stated purchase or budget",
       "bars": [
@@ -192,7 +192,7 @@
       "subtitle": "A sale-price gap does not establish available funds, claimant priority, or a complete filing.",
       "caption": "Eric Richardson of Money Making Juggernaut checks actual debt, trustee disbursements, and prior claims. Friscia & Associates describes service and authority checks for a New Jersey motion.",
       "assumptions_note": "Richardson distinguishes county-held judicial funds from trustee-held nonjudicial funds. Friscia & Associates' motion requirements describe the New Jersey procedure discussed, not a universal filing packet.",
-      "note": "Sternberg Law Group distinguishes a third-party winning bid from a bank-owned outcome. Richardson warns that an opening bid may not represent the amount actually owed.",
+      "note": "Sternberg Law Group distinguishes a third-party winning bid from a bank-owned outcome. Richardson warns that an opening bid may not represent the amount actually owed. [Friscia & Associates, LLC — i8-qVMepHe8 @ 00:01:05]",
       "chart_type": "decision_tree",
       "nodes": [
         {
@@ -228,7 +228,7 @@
       "subtitle": "Coordinate availability research, claimant authority, fund-specific documentation, and payment tracking.",
       "caption": "Scott White begins with availability and entitlement. Eric Richardson of Money Making Juggernaut explains bankruptcy research and entity authority. David Wilkerson and Pierce Law Group describe state-funds agreement requirements.",
       "assumptions_note": "These responsibilities do not establish a reported team size or require separate hires. Unclaimed CEO recommends proving the process repeatedly before delegating it to a virtual assistant.",
-      "note": "Richardson's bankruptcy guest distinguishes four filings from one payout. A filed or accepted case is not collected revenue, and state-property requirements do not substitute for court requirements.",
+      "note": "Richardson's bankruptcy guest distinguishes four filings from one payout. A filed or accepted case is not collected revenue, and state-property requirements do not substitute for court requirements. [Spring Solutions, LLC — mZSZf1u7A70 @ 00:03:53]",
       "chart_type": "org_architecture",
       "center": {
         "role": "Recovery operator",
@@ -265,7 +265,7 @@
       "subtitle": "Alfred Taren's worked example reduces $180,000 to $55,000 after competing debt.",
       "caption": "Alfred Taren illustrates a $95,000 second mortgage, $8,000 HOA debt, and $22,000 judgment against a $180,000 listed surplus.",
       "assumptions_note": "Taren gives fixed illustrative amounts, not low and high estimates. Equal bounds preserve those amounts without introducing an unsupported range.",
-      "note": "Taren advises checking what the actual case or sale file has already paid and keeping owner-facing amounts estimated. The $55,000 remainder is not a promised payment or a stated net amount after recovery fees.",
+      "note": "Taren advises checking what the actual case or sale file has already paid and keeping owner-facing amounts estimated. The $55,000 remainder is not a promised payment or a stated net amount after recovery fees. [Alfred Taren — SzfjJzM76ls @ 00:04:17]",
       "chart_type": "stacked_comparison",
       "total_range": "$180,000 illustrated listed surplus",
       "buckets": [
@@ -302,7 +302,7 @@
       "subtitle": "Choose a market, verify the opportunity, prepare the conversation, and maintain a documented handoff.",
       "caption": "Eric Richardson of Money Making Juggernaut, Spencer Vann, Surplus Funds List, and Surplus Systems emphasize repeatable execution, follow-up, case status, and operating references.",
       "assumptions_note": "The weekly cadence is a planning framework, not a four-week completion or payout schedule reported by these practitioners. Advance only when each verification gate is satisfied.",
-      "note": "Richardson cautions against leaving employment before the pipeline can support delayed payments. Full Circle on Surplus Funds Secrets checks client information before a paid attorney handoff because a bad case can still incur the retainer.",
+      "note": "Richardson cautions against leaving employment before the pipeline can support delayed payments. Full Circle on Surplus Funds Secrets checks client information before a paid attorney handoff because a bad case can still incur the retainer. [Money Making Juggernaut — pZt-fAltsNk @ 00:02:51]",
       "chart_type": "timeline_roadmap",
       "weeks": [
         {

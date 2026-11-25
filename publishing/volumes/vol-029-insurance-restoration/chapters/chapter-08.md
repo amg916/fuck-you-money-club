@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Plumbers are the front door to water work. Jon Schoen calls them the number one referral source. Rowdy Legs of Homeway averaged six to ten jobs a week almost entirely from plumbers on the way to $11M, and Shane O'Dazier says the top companies dominate plumbers. The shared mechanic is discovery before pitch: find out what each service plumber wants, profile them in a CRM by fee band, and grow a referral tree to at least three jobs in 90 days. Street tools include the customer-posed shadow-plumber script, the $100-plus-$100-weekly slow-leak card, free dry-outs held to a 4:1 conversion ratio, CallRail whispers, and sub-60-minute arrival promises with 3-to-5-minute callbacks. The practitioners split hard on cash. Restorex pays percentage referral fees within a day, while Marketing Ninjas and Shane argue that cash builds no loyalty.
+Plumbers are the front door to water work. Jon Schoen calls them the number one referral source. Rowdy Legs of Homeway averaged six to ten jobs a week almost entirely from plumbers on the way to $11M, and Shane O'Dazier says the top companies dominate plumbers. The shared mechanic is discovery before pitch: find out what each service plumber wants, profile them in a CRM by fee band, and grow a referral tree to at least three jobs in 90 days. Street tools include the customer-posed shadow-plumber script, the $100-plus-$100-weekly slow-leak card, free dry-outs held to a 4:1 conversion ratio, CallRail whispers, and sub-60-minute arrival promises with 3-to-5-minute callbacks. The practitioners split hard on cash. Restorex pays percentage referral fees within a day, while Marketing Ninjas and Shane argue that cash builds no loyalty. [Marketing Ninjas — n7ECptsaJTQ @ 00:03:26]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Free Dry-Out Conversion Ratio | 4:1 converted claims per free dry-out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| RestorationProfits ([D4BavFC6d1E @ 00:12:00]) |
-| Referral Tree Threshold | At least 3 jobs within 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| RestorationProfits ([xXe9Z763dDc @ 00:12:23]) |
-| 136 Method Annual Run-Rate | 3 jobs/week x $6,000 x 52 weeks = $936,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| RestorationProfits ([xXe9Z763dDc @ 00:16:34]) |
-| Target Lead Close Rate | 75-80% (under 70% means a missing system) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Restoration Success Strategies \| Albi ([mq8qI2hag0I @ 00:00:22]) |
+| Free Dry-Out Conversion Ratio | 4:1 converted claims per free dry-out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — D4BavFC6d1E @ 00:12:00] |
+| Referral Tree Threshold | At least 3 jobs within 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — xXe9Z763dDc @ 00:12:23] |
+| 136 Method Annual Run-Rate | 3 jobs/week x $6,000 x 52 weeks = $936,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — xXe9Z763dDc @ 00:16:34] |
+| Target Lead Close Rate | 75-80% (under 70% means a missing system) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Restoration Success Strategies \| [Albi — mq8qI2hag0I @ 00:00:22] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Founders building from zero toward seven figures agree on a lean sequence: learn the work hands-on, price for the labor you will eventually hire, and win recurring contracts through reputation and fast follow-up. AJ Simmons runs a sub-$1,000 launch built on a $99 CBN membership, a $200 LLC budget, a $25 domain and 400 cold calls in week one, deferring insurance and supplies until a deal closes. DJ The Boss landed a first lead for $1.75 in Google Ads that grew into roughly $500K over seven years, then burned $6K on the same campaign. UpFlip's operator runs 60% labor and nets 15-20%. Practitioners split on whether owners must clean first or whether inexperience is an advantage, and on paperwork: Nicole Thomas holds seven commercial buildings without an LLC, EIN, insurance or website.
+Founders building from zero toward seven figures agree on a lean sequence: learn the work hands-on, price for the labor you will eventually hire, and win recurring contracts through reputation and fast follow-up. AJ Simmons runs a sub-$1,000 launch built on a $99 CBN membership, a $200 LLC budget, a $25 domain and 400 cold calls in week one, deferring insurance and supplies until a deal closes. DJ The Boss landed a first lead for $1.75 in Google Ads that grew into roughly $500K over seven years, then burned $6K on the same campaign. UpFlip's operator runs 60% labor and nets 15-20%. Practitioners split on whether owners must clean first or whether inexperience is an advantage, and on paperwork: Nicole Thomas holds seven commercial buildings without an LLC, EIN, insurance or website. [Clean Ops Guide — IgZO8_dFaeU @ 00:02:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cost of First Google Ads Lead | $1.75 of ad spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | DJ The Boss ([ZVDOV6jG8Dw @ 00:06:17]) |
-| Lifetime Revenue From First Contract | About $500K over 7 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | DJ The Boss ([ZVDOV6jG8Dw @ 00:11:22]) |
-| Cold-Call Funnel Yield | 400 calls -> 1-4 walkthroughs in week one; 1,500 more -> 1-4 contracts, about $2K/month recurring | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AJ SIMMONS ([VrlDbQP4iQI @ 00:14:20]) |
-| Cleaning Business Cost Structure | Labor 60%, supplies 10%, marketing/ops 10%, net 15-20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | UpFlip ([d4Iip7BHXwg @ 00:08:13]) |
+| Cost of First Google Ads Lead | $1.75 of ad spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [DJ The Boss — ZVDOV6jG8Dw @ 00:06:17] |
+| Lifetime Revenue From First Contract | About $500K over 7 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [DJ The Boss — ZVDOV6jG8Dw @ 00:11:22] |
+| Cold-Call Funnel Yield | 400 calls -> 1-4 walkthroughs in week one; 1,500 more -> 1-4 contracts, about $2K/month recurring | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AJ SIMMONS — VrlDbQP4iQI @ 00:14:20] |
+| Cleaning Business Cost Structure | Labor 60%, supplies 10%, marketing/ops 10%, net 15-20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [UpFlip — d4Iip7BHXwg @ 00:08:13] |
 
 ## The Practitioner Consensus
 

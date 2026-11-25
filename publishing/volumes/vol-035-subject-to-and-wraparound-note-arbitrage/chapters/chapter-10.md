@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Note operators and servicers converge on one rule: board every note with a licensed servicer, because the servicer is the compliance shield, the fraud preventer, and the payment record that makes paper sellable. Sohail Badruddin sees at least a couple of noncompliant notes a week and rejects or forces reclosing on the blatant ones, while the servicing desk Scott Horne and Sohail walk through runs a fixed waterfall: four-day check hold, underlying lien first, escrow into trust, fee, then remainder to the investor. Street pricing runs $15 to $35 per loan per month for performing paper, roughly $90 plus contingency for full-service collections, and $350 to $700 for attorney-reviewed closing packages. The split comes on control: FIXnotes and Rick of Paperstac keep loss mitigation in-house, while full-service shops can bill a point on UPB when a loan reperforms.
+Note operators and servicers converge on one rule: board every note with a licensed servicer, because the servicer is the compliance shield, the fraud preventer, and the payment record that makes paper sellable. Sohail Badruddin sees at least a couple of noncompliant notes a week and rejects or forces reclosing on the blatant ones, while the servicing desk Scott Horne and Sohail walk through runs a fixed waterfall: four-day check hold, underlying lien first, escrow into trust, fee, then remainder to the investor. Street pricing runs $15 to $35 per loan per month for performing paper, roughly $90 plus contingency for full-service collections, and $350 to $700 for attorney-reviewed closing packages. The split comes on control: FIXnotes and Rick of Paperstac keep loss mitigation in-house, while full-service shops can bill a point on UPB when a loan reperforms. [Scott Horne's Owner Finance Network — adTW0EyLeRk @ 00:09:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Full-Service Collections Servicing Cost | About $90 per loan per month plus a contingency fee on collected deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FIXnotes \| Non-Performing Note Investing ([5H6jVWw2QK0 @ 00:00:00]) |
-| Standard Client-Managed Servicing Fee | $30 per loan per month standard; as low as $15 with bare-bones servicers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FIXnotes \| Non-Performing Note Investing ([5H6jVWw2QK0 @ 00:04:06]) |
-| Attorney-Reviewed Closing Document Package | $350 to $400 for a standard note and deed of trust package; $600 to $700 for a wrapped note | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Note Investing & Seller Financing - JKP Holdings ([uKK5_EVlvus @ 00:12:47]) |
-| Borrower Check Clearing Hold | 4 days before funds are disbursed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scott Horne's Owner Finance Network ([adTW0EyLeRk @ 00:09:42]) |
+| Full-Service Collections Servicing Cost | About $90 per loan per month plus a contingency fee on collected deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FIXnotes \| [Non-Performing Note Investing — 5H6jVWw2QK0 @ 00:00:00] |
+| Standard Client-Managed Servicing Fee | $30 per loan per month standard; as low as $15 with bare-bones servicers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FIXnotes \| [Non-Performing Note Investing — 5H6jVWw2QK0 @ 00:04:06] |
+| Attorney-Reviewed Closing Document Package | $350 to $400 for a standard note and deed of trust package; $600 to $700 for a wrapped note | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Note Investing & Seller Financing - JKP Holdings — uKK5_EVlvus @ 00:12:47] |
+| Borrower Check Clearing Hold | 4 days before funds are disbursed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scott Horne's Owner Finance Network — adTW0EyLeRk @ 00:09:42] |
 
 ## The Practitioner Consensus
 

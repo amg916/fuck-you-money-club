@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Jet, yacht, commodity and real estate closers agree on one rule: lock the fee in writing before the deal gets exposed. That means a listing, an off-market exclusive, a one-page commission agreement naming the buyer, or a non-circumvention clause. Then strip tail and serial numbers so nobody can go around you, and treat closing-day wires as the main point of loss. The numbers are blunt. Aircraft fees run 1% to 10%. A 10% yacht commission nets the working broker about 2.5% after splits. Charter margins swing from 5% to 30% per trip, and a clean disbursement form pays in 24 hours. The disagreements center on the spread. Jet brokers teach net-price and intermediary resale structures, while MarginCallMedia calls the undisclosed markup a conflict that drains clients and squeezes operators. Residential agents instead fund buyer-paid fees through rate credits and seller concessions.
+Jet, yacht, commodity and real estate closers agree on one rule: lock the fee in writing before the deal gets exposed. That means a listing, an off-market exclusive, a one-page commission agreement naming the buyer, or a non-circumvention clause. Then strip tail and serial numbers so nobody can go around you, and treat closing-day wires as the main point of loss. The numbers are blunt. Aircraft fees run 1% to 10%. A 10% yacht commission nets the working broker about 2.5% after splits. Charter margins swing from 5% to 30% per trip, and a clean disbursement form pays in 24 hours. The disagreements center on the spread. Jet brokers teach net-price and intermediary resale structures, while MarginCallMedia calls the undisclosed markup a conflict that drains clients and squeezes operators. Residential agents instead fund buyer-paid fees through rate credits and seller concessions. [MarginCallMedia — PWGk1rSbFhA @ 00:04:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Net Yacht Broker Take After Splits | 10% gross commission nets about 2.5% of sale price per working broker | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Yacht Experts LLC - Brokerage &  Extended Warranty ([NUVwWnSq3A0 @ 00:01:59]) |
-| Charter Broker Cut Per Trip | 5% to 30% of total trip cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MarginCallMedia ([PWGk1rSbFhA @ 00:01:25]) |
-| Commission Payout Speed After Clean Form | Direct deposit within 24 hours on regular business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Equity Real Estate ([mVFdzEqW2M4 @ 00:01:21]) |
-| Wire Fraud Reversal Window | Usually within 72 hours via the FBI fraud kill chain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Family Split Strategy ([DZe5D7_TCDA @ 00:10:24]) |
+| Net Yacht Broker Take After Splits | 10% gross commission nets about 2.5% of sale price per working broker | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Yacht Experts LLC - Brokerage &  Extended Warranty — NUVwWnSq3A0 @ 00:01:59] |
+| Charter Broker Cut Per Trip | 5% to 30% of total trip cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MarginCallMedia — PWGk1rSbFhA @ 00:01:25] |
+| Commission Payout Speed After Clean Form | Direct deposit within 24 hours on regular business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equity Real Estate — mVFdzEqW2M4 @ 00:01:21] |
+| Wire Fraud Reversal Window | Usually within 72 hours via the FBI fraud kill chain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Family Split Strategy — DZe5D7_TCDA @ 00:10:24] |
 
 ## Section 1: The Practitioner Consensus
 

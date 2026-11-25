@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators across healthcare, private-sector, and public-sector GPOs agree on one engine: pool member volume, negotiate tiered pricing nobody could win alone, and get paid by suppliers. Una pitches free membership funded by a small slice of the supplier admin fee, with food savings averaging 18 to 22 percent; Educationleaves cites 20 to 25 percent average savings. Eric Bricker pegs the supplier-paid admin fee at 1.5 to 3 percent of sales and calls it a commission, while Mark Copeland calls the 3 percent the vig. Angelique Beslic breaks down the contract levers: binding letters of commitment at 70 to 90 percent compliance, flexible letters of participation, clinically documented carve-outs, and a 10 to 20 percent sandbox. The split: Una and OMNIA sell second-generation value, while PBM Insider, Beslic, and Copeland warn the fee stream makes the middleman the real winner.
+Operators across healthcare, private-sector, and public-sector GPOs agree on one engine: pool member volume, negotiate tiered pricing nobody could win alone, and get paid by suppliers. Una pitches free membership funded by a small slice of the supplier admin fee, with food savings averaging 18 to 22 percent; Educationleaves cites 20 to 25 percent average savings. Eric Bricker pegs the supplier-paid admin fee at 1.5 to 3 percent of sales and calls it a commission, while Mark Copeland calls the 3 percent the vig. Angelique Beslic breaks down the contract levers: binding letters of commitment at 70 to 90 percent compliance, flexible letters of participation, clinically documented carve-outs, and a 10 to 20 percent sandbox. The split: Una and OMNIA sell second-generation value, while PBM Insider, Beslic, and Copeland warn the fee stream makes the middleman the real winner. [Una — wRrnU1fw7P0 @ 00:00:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Supplier-paid GPO administrative fee | About 1.5 to 3 percent of manufacturer sales to member hospitals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([N0B0bUjLrUE @ 00:01:05]) |
-| Average food-category savings through Una | 18 to 22 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Una ([vXeviFgIR1I @ 00:00:24]) |
-| PBM-affiliated GPO fees collected in 2022 | $7.6 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PBM Insider ([uyVsmq0w3FM @ 00:01:24]) |
-| Typical GPO commitment compliance band | 80 to 90 percent compliance, leaving 10 to 20 percent wiggle room | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Healthcare Supply Chain Hub: Angelique W. Beslic ([K2Slgt-y1wo @ 00:03:39]) |
+| Supplier-paid GPO administrative fee | About 1.5 to 3 percent of manufacturer sales to member hospitals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — N0B0bUjLrUE @ 00:01:05] |
+| Average food-category savings through Una | 18 to 22 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Una — vXeviFgIR1I @ 00:00:24] |
+| PBM-affiliated GPO fees collected in 2022 | $7.6 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PBM Insider — uyVsmq0w3FM @ 00:01:24] |
+| Typical GPO commitment compliance band | 80 to 90 percent compliance, leaving 10 to 20 percent wiggle room | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Healthcare Supply Chain Hub: Angelique W. Beslic — K2Slgt-y1wo @ 00:03:39] |
 
 ## Section 1: The Practitioner Consensus
 

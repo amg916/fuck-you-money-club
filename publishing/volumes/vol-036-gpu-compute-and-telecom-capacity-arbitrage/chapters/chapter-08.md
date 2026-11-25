@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators tuning inference engines agree that decode is memory-bound: every token streams every weight, so tokens per GPU come from packing more concurrent sequences behind each weight read. PagedAttention and continuous batching are the baseline; KodeKloud lifted KV utilization from about 20% to roughly 95% with 16-token pages, and DataMListic credits continuous batching with an order of magnitude in throughput. The street mechanics are a handful of knobs: max-model-len, max-num-batched-tokens, max-num-seqs, KV pool fraction, FP8 or 4-bit quantization, and chunked prefill budgets that trade time to first token against inter-token latency. The split is engine choice: vLLM for independent requests, dense models, and very large clusters; SGLang once shared-prefix tokens pass 40%, with 2 times or more throughput above 70%. Benchmarks conflict, with Lukasz Gawenda measuring vLLM ahead on TTFT and end-to-end latency while SGLang won TPOT.
+Operators tuning inference engines agree that decode is memory-bound: every token streams every weight, so tokens per GPU come from packing more concurrent sequences behind each weight read. PagedAttention and continuous batching are the baseline; KodeKloud lifted KV utilization from about 20% to roughly 95% with 16-token pages, and DataMListic credits continuous batching with an order of magnitude in throughput. The street mechanics are a handful of knobs: max-model-len, max-num-batched-tokens, max-num-seqs, KV pool fraction, FP8 or 4-bit quantization, and chunked prefill budgets that trade time to first token against inter-token latency. The split is engine choice: vLLM for independent requests, dense models, and very large clusters; SGLang once shared-prefix tokens pass 40%, with 2 times or more throughput above 70%. Benchmarks conflict, with Lukasz Gawenda measuring vLLM ahead on TTFT and end-to-end latency while SGLang won TPOT. [IBM Technology — McLdlg5Gc9s @ 00:02:23]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| PagedAttention KV Utilization Lift | About 20% to about 95% utilization; 4 to 5 times more users | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | KodeKloud ([qdPkA5mxLhg @ 00:08:00]) |
-| Continuous Batching Throughput Gain | An order of magnitude in throughput | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | DataMListic ([X8CwAqYxH1E @ 00:03:23]) |
-| SGLang Shared-Token Throughput Threshold | Above 70% shared tokens: 2 times or more throughput | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neural AI Flair ([18AkpuX3vkY @ 00:06:19]) |
-| Quantization Decode Throughput Ladder | 54 GB to 27 GB to 14 GB; about 60 to 120 to 240 tok/s | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AI WITH Rithesh ([lasG5MsR-gE @ 00:11:12]) |
+| PagedAttention KV Utilization Lift | About 20% to about 95% utilization; 4 to 5 times more users | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [KodeKloud — qdPkA5mxLhg @ 00:08:00] |
+| Continuous Batching Throughput Gain | An order of magnitude in throughput | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [DataMListic — X8CwAqYxH1E @ 00:03:23] |
+| SGLang Shared-Token Throughput Threshold | Above 70% shared tokens: 2 times or more throughput | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Neural AI Flair — 18AkpuX3vkY @ 00:06:19] |
+| Quantization Decode Throughput Ladder | 54 GB to 27 GB to 14 GB; about 60 to 120 to 240 tok/s | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AI WITH Rithesh — lasG5MsR-gE @ 00:11:12] |
 
 ## The Practitioner Consensus
 

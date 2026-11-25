@@ -61,7 +61,7 @@
   "title": "SPECIALTY FINANCE BROKERAGE",
   "subtitle": "Score the File, Match the One Lender Whose Credit Box Fits, and Get Paid at Funding: Points and Packaging Deposits, Dealer-Channel Equipment Deals, Lifetime Factoring Residuals, SBA and DSCR Underwriting Math, MCA Takeout Ladders, and Capital-Stack Placement",
   "chapter_count": 12,
-  "total_word_count": 75454,
+  "total_word_count": 75593,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:23Z",
+  "provenance_verification": {
+    "volume_id": "vol-014-specialty-finance-brokerage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "7fa0a9321bff36c1ae5924764b7f5150619d88955c49a86a7bec5db7f60c40c6",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners converge on one model: the commercial loan broker never lends a dollar of their own money, matches borrowe",
+        "references": [
+          {
+            "channel": "Commercial Loan Broker Institute",
+            "video_id": "v3GnrXphwvM",
+            "cited_sec": 117,
+            "ceil_bound": 765,
+            "lexical_overlap": 36
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Typical broker fee range across most products 1% to 6% of the total loan amount, up to 15% in certain cases Shane Walton",
+        "references": [
+          {
+            "channel": "Commercial Loan Broker Institute",
+            "video_id": "3V8HTzwHS90",
+            "cited_sec": 218,
+            "ceil_bound": 759,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Commission on a $2 million commercial loan at 1.5 points $30,000 on one deal Walton contrasts this with a $400,000 resid",
+        "references": [
+          {
+            "channel": "Commercial Loan Broker Institute",
+            "video_id": "v3GnrXphwvM",
+            "cited_sec": 250,
+            "ceil_bound": 765,
+            "lexical_overlap": 11
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Factoring brokerage residual 10% to 15% of the monthly factor fees Paid whenever the client pulls on the factor line, so",
+        "references": [
+          {
+            "channel": "Commercial Loan Broker Institute",
+            "video_id": "3V8HTzwHS90",
+            "cited_sec": 458,
+            "ceil_bound": 759,
+            "lexical_overlap": 19
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Per-deal and monthly closing target 2 to 5 closed deals a month at $5,000 to $10,000 per deal John Neufer's personal ben",
+        "references": [
+          {
+            "channel": "John Neufer",
+            "video_id": "uqs40-CCDSc",
+            "cited_sec": 638,
+            "ceil_bound": 777,
+            "lexical_overlap": 13
+          }
+        ]
+      }
+    ]
+  }
 }

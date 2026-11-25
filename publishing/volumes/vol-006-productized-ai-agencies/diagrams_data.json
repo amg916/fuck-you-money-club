@@ -7,7 +7,7 @@
       "subtitle": "Find a paying business problem, bound the package, customize delivery, and prove the result.",
       "caption": "Nate Herk emphasizes time, money, and focus; Noah Epstein collects payment before building; Mikey No Code defines the package and demonstrates its business result.",
       "assumptions_note": "Nate Herk, Noah Epstein, and Mikey No Code describe complementary approaches, not a jointly reported engagement. Mikey's commercial terms are an example offer, not receipts.",
-      "note": "Nate Herk — SAerRtQLD0I at 00:01:33 and 00:04:08; Noah Epstein — fMdUS6amki0 at 00:02:14; Mikey No Code — i4z0kCcByY8 at 00:29:31, 00:29:51, 00:33:46, and 00:38:08.",
+      "note": "Nate Herk — SAerRtQLD0I at 00:01:33 and 00:04:08; Noah Epstein — fMdUS6amki0 at 00:02:14; Mikey No Code — i4z0kCcByY8 at 00:29:31, 00:29:51, 00:33:46, and 00:38:08. [Nate Herk | AI Automation — SAerRtQLD0I @ 00:01:33]",
       "chart_type": "process_flow",
       "stages": [
         {
@@ -49,7 +49,7 @@
       "subtitle": "Keep sent counts, acceptance rates, message counts, response rates, and advertising engagement distinct.",
       "caption": "Jack reports workspace connection and messaging results; Adam Holmgren separately gives a cold thought-leader advertising engagement benchmark.",
       "assumptions_note": "Jack's counts and percentages are different measures, not five comparable cohort counts. Adam Holmgren's benchmark belongs to a separate advertising approach. Numeric widths must not imply a continuous conversion funnel or comparable magnitude across these mixed units.",
-      "note": "Jack — 4RYnbUHayhM at 00:01:24, 00:02:18, and 00:02:32; Adam Holmgren — qy4FW_qglNo at 00:06:20. No accepted-contact count, reply count, or sales count is inferred.",
+      "note": "Jack — 4RYnbUHayhM at 00:01:24, 00:02:18, and 00:02:32; Adam Holmgren — qy4FW_qglNo at 00:06:20. No accepted-contact count, reply count, or sales count is inferred. [Expandi — IqCv6BL9r6o @ 00:04:42]",
       "chart_type": "funnel",
       "stages": [
         {
@@ -96,7 +96,7 @@
       "subtitle": "Separate entry prices, larger engagements, and the cost of delivering an initial free audit.",
       "caption": "Antonio on Belt Course describes bronze audit pricing; Andrew Dunn describes larger engagements; Liam Ottley reports initial delivery expenditure and a later engagement.",
       "assumptions_note": "Antonio's and Andrew Dunn's amounts are range endpoints, not sequential revenue movements. Liam Ottley's $30,000 is delivery expenditure, while $60,000 is a separate engagement. Every bar is an independent total; these amounts do not establish a profit waterfall.",
-      "note": "Antonio on Belt Course — YaFtlj9qXQc at 00:04:30; Andrew Dunn | AI Consulting describes $5,000–$15,000 engagements; Liam Ottley — noivN2hIXLY at 00:03:53 for the initial free audit's $30,000 delivery cost. Liam also reports progressing to a $60,000 engagement.",
+      "note": "Antonio on Belt Course — YaFtlj9qXQc at 00:04:30; Andrew Dunn | AI Consulting describes $5,000–$15,000 engagements; Liam Ottley — noivN2hIXLY at 00:03:53 for the initial free audit's $30,000 delivery cost. Liam also reports progressing to a $60,000 engagement. [Milan Tahliani — 2goNKtgnIKg @ 00:16:08]",
       "chart_type": "waterfall",
       "bars": [
         {
@@ -144,7 +144,7 @@
       "subtitle": "Distinguish operating costs, launch pricing, package pricing, and a teaching target.",
       "caption": "Brett Williams reports Designjoy's tool cost and package price; Harry Roper reports their launch price. Starter Story also presents a $500-versus-$5,000 client contrast.",
       "assumptions_note": "Brett Williams's $25,000 monthly figure is a teaching target, not a promised result. Harry Roper's launch price is a separate business example. Each equal minimum, maximum, and typical value represents a quoted point, not a measured distribution. The $500 client contrast has no stated billing cadence.",
-      "note": "Brett Williams on Starter Story — dXKzST0FE-A at 00:04:54; Creative Crew with Brad Hussey — o-UR3rkPgJ4 at 00:01:36; The Futur — 8vwgUwgH2Js at 00:43:19; Harry Roper — rO0i7sGwhCU at 00:00:00; Starter Story — vedkm3ZmHIE at 00:05:33. Williams separately identifies payment fees and taxes.",
+      "note": "Brett Williams on Starter Story — dXKzST0FE-A at 00:04:54; Creative Crew with Brad Hussey — o-UR3rkPgJ4 at 00:01:36; The Futur — 8vwgUwgH2Js at 00:43:19; Harry Roper — rO0i7sGwhCU at 00:00:00; Starter Story — vedkm3ZmHIE at 00:05:33. Williams separately identifies payment fees and taxes. [Starter Story — dXKzST0FE-A @ 00:04:54]",
       "chart_type": "horizontal_bars",
       "unit": "USD; billing cadence and economic meaning shown per bar",
       "bars": [
@@ -192,7 +192,7 @@
       "subtitle": "Verify the problem, prove outreach, distinguish pipeline events, and inspect the delivered result.",
       "caption": "Tom Gaddis verifies audit findings; Marcus on Carson Reed requires a personal outreach baseline; Aaron Shepherd separates bookings from projections; Aletto checks results.",
       "assumptions_note": "Tom Gaddis, Marcus on Carson Reed, Aaron Shepherd, and Aletto supply separate operating checks. Their examples do not establish a shared sales conversion rate.",
-      "note": "Tom Gaddis | Smart AI Operators — Z3ZaxxexqYE at 00:16:04; Marcus on Carson Reed — L1LsEN_iuIc at 00:38:12; Aaron Shepherd | GrowthFlare — RQg5jgraVg8 at 00:19:17; Aletto — IfS3QohXxG8 at 00:21:55.",
+      "note": "Tom Gaddis | Smart AI Operators — Z3ZaxxexqYE at 00:16:04; Marcus on Carson Reed — L1LsEN_iuIc at 00:38:12; Aaron Shepherd | GrowthFlare — RQg5jgraVg8 at 00:19:17; Aletto — IfS3QohXxG8 at 00:21:55. [Tom Gaddis | Smart AI Operators — Z3ZaxxexqYE @ 00:16:04]",
       "chart_type": "decision_tree",
       "nodes": [
         {
@@ -228,7 +228,7 @@
       "subtitle": "Coordinate installation, migration, support, and priced scope changes around explicit accountability.",
       "caption": "Scott Bartnick assigns onboarding owners; Austin Reed checks production installation; Nate Herk distinguishes migration from credential setup; Automate AI Consulting bounds support; Quiet Client prepares reviewed add-ons.",
       "assumptions_note": "Scott Bartnick calls for named owners, not a specified staffing count. Austin Reed, Nate Herk, Automate AI Consulting, and Quiet Client describe responsibilities that need not correspond to separate employees.",
-      "note": "Scott Bartnick — d9zqCrUn7mY at 00:06:07 and 00:08:30; Austin Reed — mw1V2GoYHsk at 00:04:05; Nate Herk | AI Automation — t1PTmpas0bg at 00:03:55 and 00:08:56; Automate AI Consulting — 91lw5ubtLMc at 00:04:45; Quiet Client — csELc0aBrp4 at 00:03:42; The Contractor AI — J5BBjGKyoUE at 00:26:06.",
+      "note": "Scott Bartnick — d9zqCrUn7mY at 00:06:07 and 00:08:30; Austin Reed — mw1V2GoYHsk at 00:04:05; Nate Herk | AI Automation — t1PTmpas0bg at 00:03:55 and 00:08:56; Automate AI Consulting — 91lw5ubtLMc at 00:04:45; Quiet Client — csELc0aBrp4 at 00:03:42; The Contractor AI — J5BBjGKyoUE at 00:26:06. [Kelsey Hastie — cqaukVEOmJ4 @ 00:06:27]",
       "chart_type": "org_architecture",
       "center": {
         "role": "Named delivery accountability",
@@ -265,7 +265,7 @@
       "subtitle": "Compare quoted commercial components while keeping setup fees separate from recurring service.",
       "caption": "Sean Standberry proposes an avatar and conversion-system package; Agency Stack Guide illustrates a managed newsletter; Brett Malinowski describes a bounded design subscription.",
       "assumptions_note": "Sean Standberry's setup and monthly fees belong to the same example package. Agency Stack Guide and Brett Malinowski describe separate offers. Equal endpoints preserve quoted amounts, not estimated ranges. These buckets are not additive costs or a shared revenue mix.",
-      "note": "Sean Standberry — 5558JLgLk50 at 00:11:13; Agency Stack Guide — raRxPWQp8ao, including newsletter quality checks at 00:04:59; Brett Malinowski — vBXCdVHBK3o at 00:00:48. Liam Ottley separately recommends estimating maintenance labor before pricing — kgE01J875dY at 00:18:22.",
+      "note": "Sean Standberry — 5558JLgLk50 at 00:11:13; Agency Stack Guide — raRxPWQp8ao, including newsletter quality checks at 00:04:59; Brett Malinowski — vBXCdVHBK3o at 00:00:48. Liam Ottley separately recommends estimating maintenance labor before pricing — kgE01J875dY at 00:18:22. [Liam Ottley — kgE01J875dY @ 00:18:22]",
       "chart_type": "stacked_comparison",
       "total_range": "Separate USD quotes; one-time and monthly amounts must not be stacked into a shared total.",
       "buckets": [
@@ -302,7 +302,7 @@
       "subtitle": "Organize boundary checks before treating the work as ready for acceptance.",
       "caption": "Augusto Digital defines the shipped outcome; ProtaSystem bounds changes and liability; Protecto and Cognitive Capital separate privacy checks; Bryan Taylor exposes usage costs; neomanex verifies observable requirements.",
       "assumptions_note": "The weekly sequence is a planning arrangement, not a practitioner-reported four-week delivery promise. Augusto Digital reports a six-week launch. SecureCyberGates's 35-day deletion review is a contract-dependent example, not a Week 4 deadline.",
-      "note": "Augusto Digital — VzBpfD_Dcq8 at 00:07:01 and 00:08:05; ProtaSystem — 6l0a6If9Oyk at 00:02:38 and 00:03:49; Protecto — e8kcLoVVX_A at 00:01:54; Cognitive Capital — j2Bqq0VTv0o at 00:03:38; Bryan Taylor — yLxvwa45vR8 at 00:03:04 and 00:03:17; neomanex — wOkT9r5iVME at 00:02:25, 00:06:42, and 00:07:01; SecureCyberGates — TcAbiyEqBFM at 00:04:39.",
+      "note": "Augusto Digital — VzBpfD_Dcq8 at 00:07:01 and 00:08:05; ProtaSystem — 6l0a6If9Oyk at 00:02:38 and 00:03:49; Protecto — e8kcLoVVX_A at 00:01:54; Cognitive Capital — j2Bqq0VTv0o at 00:03:38; Bryan Taylor — yLxvwa45vR8 at 00:03:04 and 00:03:17; neomanex — wOkT9r5iVME at 00:02:25, 00:06:42, and 00:07:01; SecureCyberGates — TcAbiyEqBFM at 00:04:39. [SecureCyberGates — TcAbiyEqBFM @ 00:03:55]",
       "chart_type": "timeline_roadmap",
       "weeks": [
         {

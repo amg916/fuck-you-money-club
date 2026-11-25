@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-State unclaimed funds operators agree the pool is enormous, estimated at 49 to 80-plus billion depending on the speaker, and that registration is usually a light lift of ID, paperwork, and sometimes a background check. The consensus launch order is: read the state's fee cap and claim-package rules, pick one niche and one or two states, set up a visible business footprint, and prospect daily with follow-up. Street mechanics center on downloading or buying state lists, filtering for big claims, with David Church refusing anything under 10,000 dollars at a 10% cap, skip tracing for free or roughly 14 to 15 dollars per 100 leads, loaded-opener scripts, and notarized agreements. The sharpest split is outreach: Wilkerson and Church lean on cold calls and follow-up, while Joe Green largely rejects cold calling and skip tracing for inbound social-media lead flow.
+State unclaimed funds operators agree the pool is enormous, estimated at 49 to 80-plus billion depending on the speaker, and that registration is usually a light lift of ID, paperwork, and sometimes a background check. The consensus launch order is: read the state's fee cap and claim-package rules, pick one niche and one or two states, set up a visible business footprint, and prospect daily with follow-up. Street mechanics center on downloading or buying state lists, filtering for big claims, with David Church refusing anything under 10,000 dollars at a 10% cap, skip tracing for free or roughly 14 to 15 dollars per 100 leads, loaded-opener scripts, and notarized agreements. The sharpest split is outreach: Wilkerson and Church lean on cold calls and follow-up, while Joe Green largely rejects cold calling and skip tracing for inbound social-media lead flow. [Surplus Institute / David Church / Unclaimed Funds — IIBKDdChS-k @ 00:02:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Locator Payout at a 10% State Cap | 20,000 dollar claim pays 2,000 to the locator and 18,000 to the client | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([IIBKDdChS-k @ 00:01:43]) |
-| Minimum Claim Size Worth Working | Nothing under 10,000 dollars; start with a roughly 10,000 dollar claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([RjCjrBjQF7Y @ 00:07:42]) |
-| Sales Closed on Later Contacts | 80% of sales made on the 5th to 12th contact; 48% of salespeople never follow up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Funds 101 ([qyRWV76TgwE @ 00:07:19]) |
-| Batch Skip Tracing Cost | About 14 to 15 dollars per 100 leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([_vsvjD8JvgU @ 00:02:55]) |
+| Locator Payout at a 10% State Cap | 20,000 dollar claim pays 2,000 to the locator and 18,000 to the client | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — IIBKDdChS-k @ 00:01:43] |
+| Minimum Claim Size Worth Working | Nothing under 10,000 dollars; start with a roughly 10,000 dollar claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — RjCjrBjQF7Y @ 00:07:42] |
+| Sales Closed on Later Contacts | 80% of sales made on the 5th to 12th contact; 48% of salespeople never follow up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Funds 101 — qyRWV76TgwE @ 00:07:19] |
+| Batch Skip Tracing Cost | About 14 to 15 dollars per 100 leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — _vsvjD8JvgU @ 00:02:55] |
 
 ## The Practitioner Consensus: A Deep Market, an Easy Door, and a Narrow Lane
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from StubHub's front office to street-level brokers agree the Super Bowl resale market runs on supply and demand. Face-value seats are routed through teams and the league, so most buyers pay resale, and StubHub takes an average 25% commission on those trades. Matchup, fan travel and buyer geography move the curve. In a Patriots-fatigue year, a New York broker was left holding a backpack of slow-moving tickets. In a year driven by Philadelphia buyers, StubHub sales ran 30 to 40% ahead. The street numbers are specific: a $950 face-value floor against a $4,950 cheapest resale listing, tiers from about $4,500 to get in up to $40,000-plus near the 50, and a 58% one-week collapse before kickoff. The split is on timing. One camp buys 48 to 72 hours out or waits for game-day dumps; another warns that last-minute desperation pushes prices back up.
+Practitioners from StubHub's front office to street-level brokers agree the Super Bowl resale market runs on supply and demand. Face-value seats are routed through teams and the league, so most buyers pay resale, and StubHub takes an average 25% commission on those trades. Matchup, fan travel and buyer geography move the curve. In a Patriots-fatigue year, a New York broker was left holding a backpack of slow-moving tickets. In a year driven by Philadelphia buyers, StubHub sales ran 30 to 40% ahead. The street numbers are specific: a $950 face-value floor against a $4,950 cheapest resale listing, tiers from about $4,500 to get in up to $40,000-plus near the 50, and a 58% one-week collapse before kickoff. The split is on timing. One camp buys 48 to 72 hours out or waits for game-day dumps; another warns that last-minute desperation pushes prices back up. [NBC10 Boston — -GwKaOFdk_M @ 00:01:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| StubHub Average Commission | 25% average commission | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CBS Mornings ([RGn3Hcnvklg @ 00:02:26]) |
-| Face Value vs Cheapest Resale | $950 cheapest face value vs about $4,950 cheapest resale listing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Overtime Economics ([C_QtPWHCo_U @ 00:01:58]) |
-| Resale Buying Sweet Spot | 48 to 72 hours before the event | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | NBC10 Boston ([-GwKaOFdk_M @ 00:01:24]) |
-| One-Week Price Collapse | 58% drop in one week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Valuetainment Short Clips ([jQCA_9sgdpM @ 00:00:52]) |
+| StubHub Average Commission | 25% average commission | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CBS Mornings — RGn3Hcnvklg @ 00:02:26] |
+| Face Value vs Cheapest Resale | $950 cheapest face value vs about $4,950 cheapest resale listing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Overtime Economics — C_QtPWHCo_U @ 00:01:58] |
+| Resale Buying Sweet Spot | 48 to 72 hours before the event | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [NBC10 Boston — -GwKaOFdk_M @ 00:01:24] |
+| One-Week Price Collapse | 58% drop in one week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Valuetainment Short Clips — jQCA_9sgdpM @ 00:00:52] |
 
 ## 1. The Practitioner Consensus
 

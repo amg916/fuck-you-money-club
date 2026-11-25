@@ -61,7 +61,7 @@
   "title": "CUSTOMS DUTY DRAWBACK, TARIFF REFUND & ANTITRUST CLAIM RECOVERY",
   "subtitle": "Claim the 99% drawback refund most importers leave unclaimed, file clean CAPE declarations for IEEPA refunds, protest inside 180 days, size bonds at 10% of duties, and file for antitrust settlement money that only 4% of eligible consumers claim",
   "chapter_count": 12,
-  "total_word_count": 72534,
+  "total_word_count": 72609,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:18Z",
+  "provenance_verification": {
+    "volume_id": "vol-044-customs-duty-drawback-and-tariff-refund-recovery",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "e84f8467f4c7d1a9525a9a38ecd6b70f850655b0a4e4bf99d0ea45658ff7d13f",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Licensed brokers, drawback specialists, and KPMG's trade group converge on one pitch: Customs refunds 99% of duties, tax",
+        "references": [
+          {
+            "channel": "Evana",
+            "video_id": "6bp1bi4-zH4",
+            "cited_sec": 186,
+            "ceil_bound": 285,
+            "lexical_overlap": 57
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Refund Ceiling on Eligible Duties, Taxes and Fees 99% refunded; Customs keeps 1% Jay Charco of International Tariff Mana",
+        "references": [
+          {
+            "channel": "Connecticut District Export Council",
+            "video_id": "bOFLeOBOaF0",
+            "cited_sec": 401,
+            "ceil_bound": 3338,
+            "lexical_overlap": 23
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Share of Eligible Drawback Left Unclaimed 70-80% annually; $10-12 billion unclaimed against about $33 billion processed ",
+        "references": [
+          {
+            "channel": "USA Customs Clearance",
+            "video_id": "QX8vx-rrO4A",
+            "cited_sec": 52,
+            "ceil_bound": 316,
+            "lexical_overlap": 19
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Accelerated Payment Turnaround About 30 days from filing; approval can take Customs 120 days Tony Nogueiras of Alliance ",
+        "references": [
+          {
+            "channel": "International Trade Council",
+            "video_id": "O5a8FOALaXk",
+            "cited_sec": 2722,
+            "ceil_bound": 3724,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Drawback Specialist Fee Benchmark About 10% of recovery as a starting point Nogueiras says the vast majority of drawback",
+        "references": [
+          {
+            "channel": "International Trade Council",
+            "video_id": "O5a8FOALaXk",
+            "cited_sec": 3562,
+            "ceil_bound": 3724,
+            "lexical_overlap": 15
+          }
+        ]
+      }
+    ]
+  }
 }

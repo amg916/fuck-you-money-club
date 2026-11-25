@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators running lead and call distribution converge on one machine: capture the lead, route it in seconds to the buyer or tenant who pays most, and follow up before a competitor does. boberdoo.com walks through ping post, where a partial-data ping collects bids from every eligible buyer, a margin is carved out, and the full lead posts to the winner, with 15-second ping and 30-second post timeouts. Local SEO Made Easy prices pay-per-call at $100 per call and qualifies calls by duration thresholds such as 90 seconds, while Jason Grossman fires a voice AI callback within 60 seconds and runs a three-step SMS sequence. Lead Prosper shows the field-mapping grind behind every buyer integration. Disagreement centers on rev-share inside ping post, all-at-once ring modes, and whether to add ad platforms before fixing LTV.
+Operators running lead and call distribution converge on one machine: capture the lead, route it in seconds to the buyer or tenant who pays most, and follow up before a competitor does. boberdoo.com walks through ping post, where a partial-data ping collects bids from every eligible buyer, a margin is carved out, and the full lead posts to the winner, with 15-second ping and 30-second post timeouts. Local SEO Made Easy prices pay-per-call at $100 per call and qualifies calls by duration thresholds such as 90 seconds, while Jason Grossman fires a voice AI callback within 60 seconds and runs a three-step SMS sequence. Lead Prosper shows the field-mapping grind behind every buyer integration. Disagreement centers on rev-share inside ping post, all-at-once ring modes, and whether to add ad platforms before fixing LTV. [boberdoo.com — DSbDVWpyXUI @ 00:33:30]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Pay-Per-Call Price | $100 per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Local SEO Made Easy ([Bu_9XhXpDSs @ 00:02:33]) |
-| Ping/Post Timeout Windows | 15 seconds ping / 30 seconds post | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | boberdoo.com ([DSbDVWpyXUI @ 00:15:43]) |
-| Voice AI Speed-To-Lead | Within 60 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jason Grossman ([Ot93upK_YX4 @ 00:52:38]) |
-| Buyer Refund Cap | 15% over the past 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | boberdoo.com ([DSbDVWpyXUI @ 00:22:43]) |
+| Pay-Per-Call Price | $100 per call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Local SEO Made Easy — Bu_9XhXpDSs @ 00:02:33] |
+| Ping/Post Timeout Windows | 15 seconds ping / 30 seconds post | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [boberdoo.com — DSbDVWpyXUI @ 00:15:43] |
+| Voice AI Speed-To-Lead | Within 60 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jason Grossman — Ot93upK_YX4 @ 00:52:38] |
+| Buyer Refund Cap | 15% over the past 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [boberdoo.com — DSbDVWpyXUI @ 00:22:43] |
 
 ## Section 1: The Practitioner Consensus
 

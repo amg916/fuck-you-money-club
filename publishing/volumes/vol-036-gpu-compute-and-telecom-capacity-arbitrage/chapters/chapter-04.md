@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-GPU operators choosing between colocation and a DIY warehouse face one dominant variable: power. Alec Glover ran 1,000 GPUs in a warehouse for about $25,000 a month, modeling $50 per kW-month against a colocation floor of $150 per kW-month billed on provisioned circuits, but admits the build was underspent and choked growth. IPTP Networks breaks colo quotes into six cost areas, pricing cross-connects at $500 to $1,500 install plus $100 to $300 monthly and remote hands at $150 to $350 an hour. Techno Tim found retail quotes of $350 to $900 a month and joined a split-cost rack instead. Lawrence Systems' Deft tour and Colovore stress redundancy and 20 kW density, while Null0 Labs shows GRE-tunneled BGP as a workaround when a building cannot get transit directly. Practitioners split on how much redundancy is worth paying for.
+GPU operators choosing between colocation and a DIY warehouse face one dominant variable: power. Alec Glover ran 1,000 GPUs in a warehouse for about $25,000 a month, modeling $50 per kW-month against a colocation floor of $150 per kW-month billed on provisioned circuits, but admits the build was underspent and choked growth. IPTP Networks breaks colo quotes into six cost areas, pricing cross-connects at $500 to $1,500 install plus $100 to $300 monthly and remote hands at $150 to $350 an hour. Techno Tim found retail quotes of $350 to $900 a month and joined a split-cost rack instead. Lawrence Systems' Deft tour and Colovore stress redundancy and 20 kW density, while Null0 Labs shows GRE-tunneled BGP as a workaround when a building cannot get transit directly. Practitioners split on how much redundancy is worth paying for. [IPTP Networks — 3EnjHW-36GI @ 00:02:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Warehouse GPU Operating Cost | $25,000 per month for 1,000 GPUs over almost three years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alec Glover ([TZp1yBea0o4 @ 00:00:00]) |
-| Colocation vs DIY Power Price | $150+ per kW per month colo vs $50 or less per kW per month DIY | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alec Glover ([TZp1yBea0o4 @ 00:01:49]) |
-| Cross-Connect Cost Per Link | $500 to $1,500 install plus $100 to $300 monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | IPTP Networks ([3EnjHW-36GI @ 00:02:34]) |
-| GPU Server Power Draw | 5 to 15 kW per GPU server vs under 0.5 kW for a standard server | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | IPTP Networks ([3EnjHW-36GI @ 00:01:36]) |
+| Warehouse GPU Operating Cost | $25,000 per month for 1,000 GPUs over almost three years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alec Glover — TZp1yBea0o4 @ 00:00:00] |
+| Colocation vs DIY Power Price | $150+ per kW per month colo vs $50 or less per kW per month DIY | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alec Glover — TZp1yBea0o4 @ 00:01:49] |
+| Cross-Connect Cost Per Link | $500 to $1,500 install plus $100 to $300 monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [IPTP Networks — 3EnjHW-36GI @ 00:02:34] |
+| GPU Server Power Draw | 5 to 15 kW per GPU server vs under 0.5 kW for a standard server | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [IPTP Networks — 3EnjHW-36GI @ 00:01:36] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The recurring bill is where colo budgets leak. IPTP Networks puts every cross-co
 
 ## Action Checklist
 
-- [ ] Call several facilities for quotes and compare rack space, bandwidth, IPs, and one-time fees line by line before committing to a shared or full rack (Techno Tim, zbkqRPIUYAo @ 00:00:50).
-- [ ] Ask every provider the same set of questions across all six cost areas so quotes become directly comparable (IPTP Networks, 3EnjHW-36GI @ 00:03:17).
-- [ ] Wire three-phase power from the start and put UPS between the transformer and the rack PDUs before calling a warehouse a data center (Alec Glover, TZp1yBea0o4 @ 00:03:21).
-- [ ] Size air conditioning with many smaller units at N+1 or better so any single failure still leaves cooling running in every zone (Alec Glover, TZp1yBea0o4 @ 00:08:24).
-- [ ] If the building ISP will not offer BGP, run a GRE tunnel to your own router in a transit-rich rack elsewhere and peer from there (Null0 Labs, Pr9psxw4Z_o @ 01:02:09).
-- [ ] Open an ARIN account and point of contact now, and budget $550 for the initial ASN plus $150 a year in maintenance (Jeremy Cioara, 5WW8432TcR4 @ 00:03:15).
+- [ ] Call several facilities for quotes and compare rack space, bandwidth, IPs, and one-time fees line by line before committing to a shared or full rack (Techno Tim, zbkqRPIUYAo @ 00:00:50). [IPTP Networks — 3EnjHW-36GI @ 00:02:34]
+- [ ] Ask every provider the same set of questions across all six cost areas so quotes become directly comparable (IPTP Networks, 3EnjHW-36GI @ 00:03:17). [IPTP Networks — 3EnjHW-36GI @ 00:02:34]
+- [ ] Wire three-phase power from the start and put UPS between the transformer and the rack PDUs before calling a warehouse a data center (Alec Glover, TZp1yBea0o4 @ 00:03:21). [Cakka | Cybersecurity — psGPevLhvpI @ 00:00:38]
+- [ ] Size air conditioning with many smaller units at N+1 or better so any single failure still leaves cooling running in every zone (Alec Glover, TZp1yBea0o4 @ 00:08:24). [Alec Glover — TZp1yBea0o4 @ 00:10:48]
+- [ ] If the building ISP will not offer BGP, run a GRE tunnel to your own router in a transit-rich rack elsewhere and peer from there (Null0 Labs, Pr9psxw4Z_o @ 01:02:09). [Null0 Labs — Pr9psxw4Z_o @ 00:02:11]
+- [ ] Open an ARIN account and point of contact now, and budget $550 for the initial ASN plus $150 a year in maintenance (Jeremy Cioara, 5WW8432TcR4 @ 00:03:15). [Jeremy Cioara — 5WW8432TcR4 @ 00:03:15]
 
 ## Statutory & Primary Authorities
 

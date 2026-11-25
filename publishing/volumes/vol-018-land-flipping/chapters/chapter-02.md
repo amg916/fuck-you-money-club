@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land flippers running mail at scale converge on one engine: priced offers sent to scrubbed county lists, mailed consistently at roughly 58 to 69 cents a piece. Apke Brothers model one deal per 2,500 mailers and $1,500 of marketing per deal against roughly $18,500 net, while Sumner Healey reports members earning $30K to $50K per deal at 8x to 23x return on ad spend. The street mechanics center on filter stacking for landlocked, flood, wetland, and HOA parcels, hand-comped acreage anchors, acreage-band pricing, and hard mailing deadlines. The live disagreements are offer depth, from 20-30% of value up to 40-70%, blind versus neutral versus range letters, and whether automated pricing tools like Prycd gut yields. Consistency through slow early drops is the recurring survival rule.
+Land flippers running mail at scale converge on one engine: priced offers sent to scrubbed county lists, mailed consistently at roughly 58 to 69 cents a piece. Apke Brothers model one deal per 2,500 mailers and $1,500 of marketing per deal against roughly $18,500 net, while Sumner Healey reports members earning $30K to $50K per deal at 8x to 23x return on ad spend. The street mechanics center on filter stacking for landlocked, flood, wetland, and HOA parcels, hand-comped acreage anchors, acreage-band pricing, and hard mailing deadlines. The live disagreements are offer depth, from 20-30% of value up to 40-70%, blind versus neutral versus range letters, and whether automated pricing tools like Prycd gut yields. Consistency through slow early drops is the recurring survival rule. [Apke Brothers — JRIbKp3FaEs @ 00:04:01]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Mailers and Marketing Spend Per Deal | 1 deal per 2,500 mailers; about $1,500 marketing per deal; about $18,500 net per deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Apke Brothers ([U4C3AVYK9M4 @ 00:01:03]) |
-| Return on Ad Spend for Blind-Offer Mailers | About 23x (14,000 letters, over $200K netted); new members 8-10x, seasoned members 10-20x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sumner Healey ([R4icAmTE4WI @ 00:04:49]) |
-| All-In Cost Per Mail Piece | $0.69 all-in, no minimum, same price for 1 or 10,000 pieces | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Apke Brothers ([cFfiZJm0txo @ 00:30:07]) |
-| Weekly Volume to Deal Output | 2,000 letters/week for about $1,200; 10-20 responses; about 5 deals at $20,000 profit each | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RocketPrint and Mail ([xY-aEaO4M98 @ 00:01:06]) |
+| Mailers and Marketing Spend Per Deal | 1 deal per 2,500 mailers; about $1,500 marketing per deal; about $18,500 net per deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Apke Brothers — U4C3AVYK9M4 @ 00:01:03] |
+| Return on Ad Spend for Blind-Offer Mailers | About 23x (14,000 letters, over $200K netted); new members 8-10x, seasoned members 10-20x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sumner Healey — R4icAmTE4WI @ 00:04:49] |
+| All-In Cost Per Mail Piece | $0.69 all-in, no minimum, same price for 1 or 10,000 pieces | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Apke Brothers — cFfiZJm0txo @ 00:30:07] |
+| Weekly Volume to Deal Output | 2,000 letters/week for about $1,200; 10-20 responses; about 5 deals at $20,000 profit each | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RocketPrint and Mail — xY-aEaO4M98 @ 00:01:06] |
 
 ## The Practitioner Consensus
 

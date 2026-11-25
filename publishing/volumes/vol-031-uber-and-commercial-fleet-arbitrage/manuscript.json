@@ -63,7 +63,8 @@
           "detection_metric": "Weekly unpaid authorized charges and settlement reconciliation exceptions per active vehicle",
           "fallback": "Suspend unsupported deductions, reconcile driver balances and use lawful disclosed invoicing or voluntary vehicle reassignment"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rideshare Professor — tKKCFcEvdl4 @ 00:05:29]"
     },
     {
       "id": "commercial_tlc_tcp_plate_shift_dispatch",
@@ -94,7 +95,8 @@
           "detection_metric": "Upcoming credential expirations, uncovered-trip exceptions and duty-limit violations",
           "fallback": "Remove the affected vehicle or driver from dispatch and fulfill bookings through independently verified licensed and insured backup operators"
         }
-      ]
+      ],
+      "practitioner_reference": "[NutriVera — vSUUOYMrXjw @ 00:01:06]"
     },
     {
       "id": "zero_metal_vehicle_cohost_consignment",
@@ -125,7 +127,8 @@
           "detection_metric": "Unverified coverage periods, unauthorized device access and rejected unsafe immobilization attempts",
           "fallback": "Disable remote immobilization, pause affected placements and arrange insurer-approved service or lawful professional recovery after safety review"
         }
-      ]
+      ],
+      "practitioner_reference": "[Etienne Elsaesser — ILKICEKUl_A @ 00:19:04]"
     },
     {
       "id": "fmcsa_dot_inspection_trigger_arbitrage",
@@ -155,7 +158,8 @@
           "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
           "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels"
         }
-      ]
+      ],
+      "practitioner_reference": "[AutoMarketplace — 8QnFsW_-2_0 @ 00:12:35]"
     },
     {
       "id": "google_maps_gbp_lead_gen_network",
@@ -185,7 +189,8 @@
           "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
-      ]
+      ],
+      "practitioner_reference": "[How To Mr — reD8ApAoQBQ @ 00:01:24]"
     },
     {
       "id": "rank_and_rent_pay_per_call_routing",
@@ -215,7 +220,8 @@
           "detection_metric": "Organic-vs-Maps call split and prepaid Stripe wallet balance per partner",
           "fallback": "Anchor traffic in organic city/calculator pages (immune to GBP suspension), co-verify Maps only with real partner physical addresses, and enforce prepaid auto-refill call wallets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Camber Hazard — Z973kfjFqdY @ 00:04:38]"
     },
     {
       "id": "free_llc_fintech_bounty_stacking",
@@ -246,7 +252,8 @@
           "detection_metric": "30-day funded-account activation rate (%) and average initial deposit balance across referred LLCs",
           "fallback": "Gate free operating-agreement and bookkeeping templates behind verified bank-account funding and pre-qualify founders on 30-day operating revenue intent"
         }
-      ]
+      ],
+      "practitioner_reference": "[Etienne Elsaesser — APhEXHTB4uU @ 00:05:22]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -277,7 +284,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[Limo Anywhere: Livery Software & Training — 8ejH3mv4ka8 @ 00:01:08]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -308,7 +316,8 @@
           "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
-      ]
+      ],
+      "practitioner_reference": "[Camber Hazard — Z973kfjFqdY @ 00:04:38]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -338,7 +347,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Demario Mccowan — -HtlfCgxxtg @ 01:37:06]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -402,7 +412,7 @@
       "subtitle": "Fleet account sign-up and business setup, adding drivers in the Fleet app, renting cars through the Fleet Partner Program, the ROI formula and per-car economics, vetting renters before hiring drivers, and eight-month owner truths on who should and shouldn't start an Uber Black fleet",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app that routes driver earnings into the owner's account, maps active cars, and feeds inbound renter leads. Rideshare Professor claims 58 vehicles and high six figures yearly; TJackk runs three Uber Black SUVs in Houston and warns finding drivers is 90% of the business. Street mechanics converge on starting with one vehicle, holding commercial insurance yourself, buying large black SUVs, and charging weekly: $450 to $800 per week flat, or a 50/50 earnings split. Payback claims range from moe.capital's five months on a $10,000 car to Rideshare Professor's 15 to 18 months on auction SUVs, while Owners Risk models just $225 net per car weekly and warns Uber's algorithm controls the margin.",
+      "executive_summary": "Operators who run Uber Fleet agree the program is the cheapest back office in the game: a free web dashboard and app that routes driver earnings into the owner's account, maps active cars, and feeds inbound renter leads. Rideshare Professor claims 58 vehicles and high six figures yearly; TJackk runs three Uber Black SUVs in Houston and warns finding drivers is 90% of the business. Street mechanics converge on starting with one vehicle, holding commercial insurance yourself, buying large black SUVs, and charging weekly: $450 to $800 per week flat, or a 50/50 earnings split. Payback claims range from moe.capital's five months on a $10,000 car to Rideshare Professor's 15 to 18 months on auction SUVs, while Owners Risk models just $225 net per car weekly and warns Uber's algorithm controls the margin. [Owners Risk — oDmpBy9CTek @ 00:08:42]",
       "key_metrics": [
         {
           "label": "Weekly Suburban lease rate",
@@ -410,7 +420,7 @@
           "value": "$600 per week (Cadillacs $100 more, Sienna $450)",
           "confidence": "attributed_practitioner_claim",
           "context": "Rideshare Professor's own weekly pricing, set against a competitor asking $800 per week for a Suburban.",
-          "source": "Rideshare Professor ([7e3yD_HEDec @ 00:01:28])"
+          "source": "[Rideshare Professor — 7e3yD_HEDec @ 00:01:28]"
         },
         {
           "label": "Vehicle payoff horizon",
@@ -418,7 +428,7 @@
           "value": "Fully paid in 15 months; profit from month 16 onward",
           "confidence": "attributed_practitioner_claim",
           "context": "Target for an auction-bought fleet vehicle purchased $10,000 to $15,000 under dealer price.",
-          "source": "Rideshare Professor ([4Y5_eWf85tM @ 00:05:51])"
+          "source": "[Rideshare Professor — 4Y5_eWf85tM @ 00:05:51]"
         },
         {
           "label": "Houston permit stickers per SUV",
@@ -426,7 +436,7 @@
           "value": "$794 per SUV",
           "confidence": "attributed_practitioner_claim",
           "context": "City permit cost bought once for every SUV in a Houston Uber Black fleet, on top of a $75 limo license.",
-          "source": "TJackk ([9mwQox6xtqw @ 00:02:56])"
+          "source": "[TJackk — 9mwQox6xtqw @ 00:02:56]"
         },
         {
           "label": "Owner net per vehicle per week",
@@ -434,7 +444,7 @@
           "value": "$225 per vehicle (about $4,500 per month across five cars)",
           "confidence": "attributed_practitioner_claim",
           "context": "Small-fleet model: $1,500 gross weekly fares, 25% Uber commission, $900 kept by the driver.",
-          "source": "Owners Risk ([oDmpBy9CTek @ 00:07:27])"
+          "source": "[Owners Risk — oDmpBy9CTek @ 00:07:27]"
         }
       ],
       "sections": [
@@ -1015,7 +1025,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "3cebd8a6fb005588"
+      "revision": "c70e3bcbe9c69193"
     },
     {
       "id": "Q2",
@@ -1029,7 +1039,7 @@
       "subtitle": "Uber Black SUV qualification rules, black-on-black buying criteria, Escalade and $125K SUV payment math, Suburban test drives, why Ford Expeditions underperform, top-ranked rideshare cars and hybrids, cargo van picks and zero-down leasing for Amazon Relay, and the benefits of owning luxury fleet SUVs",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Black-car, hybrid and cargo-van operators agree that the job picks the vehicle. TJackk calls a five-seat SUV a capped mistake and splits seven-seaters into shortback tier-one units near $40,000 to $50,000 and XL tier-two units that add Uber XXL and private-family work. ESCAPE THE MATRIX runs a 100 percent financed $125,000 Lincoln Navigator at $1,733 a month and $3,000 to $3,300 all in, trading 20 UberX rides for five to 10 Black rides at similar money and far bigger upside. Yusuf Benallal shows a 620 credit score turning a 2025 Escalade into a $3,500-a-month trap. rideXserve and The Rideshare CEO push Toyota hybrids for low cost per mile but split on Prius versus RAV4. Mr. RTB warns that Sprinter vans sit near the bottom of logistics, while Your Solvent Uncle ranks zero-down lease programs led by Ryder.",
+      "executive_summary": "Black-car, hybrid and cargo-van operators agree that the job picks the vehicle. TJackk calls a five-seat SUV a capped mistake and splits seven-seaters into shortback tier-one units near $40,000 to $50,000 and XL tier-two units that add Uber XXL and private-family work. ESCAPE THE MATRIX runs a 100 percent financed $125,000 Lincoln Navigator at $1,733 a month and $3,000 to $3,300 all in, trading 20 UberX rides for five to 10 Black rides at similar money and far bigger upside. Yusuf Benallal shows a 620 credit score turning a 2025 Escalade into a $3,500-a-month trap. rideXserve and The Rideshare CEO push Toyota hybrids for low cost per mile but split on Prius versus RAV4. Mr. RTB warns that Sprinter vans sit near the bottom of logistics, while Your Solvent Uncle ranks zero-down lease programs led by Ryder. [ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:05:15]",
       "key_metrics": [
         {
           "label": "All-In Navigator Purchase, 100 Percent Financed",
@@ -1037,7 +1047,7 @@
           "value": "$125,000 total at 0% APR, $1,733 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "2024 Lincoln Navigator for NYC Uber Black: about $110,000 car, about $5,000 to $6,000 bumper-to-bumper warranty for 5 years or 100,000 miles, about $9,000 taxes, zero down, all of it financed.",
-          "source": "ESCAPE THE MATRIX ([fPh6slkW9Tk @ 00:05:15])"
+          "source": "[ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:05:15]"
         },
         {
           "label": "Monthly Cost To Run A Black SUV In NYC",
@@ -1045,7 +1055,7 @@
           "value": "$3,000 to $3,300 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "$1,733 car note plus $370 commercial liability insurance plus $900 to $1,200 gas at about 13 mpg, filling up two to three times a week; maintenance dealer-covered through about 28,000 miles.",
-          "source": "ESCAPE THE MATRIX ([fPh6slkW9Tk @ 00:06:08])"
+          "source": "[ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:06:08]"
         },
         {
           "label": "Daily Floor With Five Ride Types On A QX80",
@@ -1053,7 +1063,7 @@
           "value": "About $300 minimum per day; $250 to $400 range",
           "confidence": "attributed_practitioner_claim",
           "context": "Infiniti QX80 unlocked X, Comfort, XL, Black and Black SUV; one Black SUV ride can be $150 for an hour. The two-car household averaged $250 to $400 per day switching between the QX80 and Range Rover.",
-          "source": "TJackk ([E0a86uKzcuk @ 00:03:08])"
+          "source": "[TJackk — E0a86uKzcuk @ 00:03:08]"
         },
         {
           "label": "2025 Escalade Cost At A 620 Credit Score",
@@ -1061,7 +1071,7 @@
           "value": "$2,993.81 note, about $3,500 per month with insurance",
           "confidence": "attributed_practitioner_claim",
           "context": "Caller earning $7,000 to $8,000 a month, owing $40,000 on a 2019 Escalade with 140,000 miles, facing roughly 17 to 22 percent interest; dealer advised canceling the deposit and aiming for 680 and above.",
-          "source": "Yusuf Benallal ([xrJ-xGav6Xo @ 00:03:19])"
+          "source": "[Yusuf Benallal — xrJ-xGav6Xo @ 00:03:19]"
         }
       ],
       "sections": [
@@ -1648,7 +1658,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "073112fb76a3542c"
+      "revision": "1e2184f8d730ce18"
     },
     {
       "id": "Q3",
@@ -1662,7 +1672,7 @@
       "subtitle": "Day-one and slow-day Uber Black results, 15-hour Black SUV shifts in San Francisco, $300–$500-a-day tactics, converting app trips into direct cash fares, the Detroit airport pickup ban, NYC driver pay, why Black drivers don't return to UberX, and Uber Black vs Blacklane, Opoli, Uber Exec, and private chauffeur pricing",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Uber Black operators across Dallas, Houston, NYC, San Francisco, Los Angeles and London converge on one point: the premium tier pays roughly three times UberX, but only drivers who carry commercial insurance, permits and a disciplined ride filter keep the margin. Real shift logs land between $268 and $550 gross, with Houston fleet drivers reporting $300-400 floors and a $1,200 record day. Street mechanics center on dollars-per-mile screening, airport queue discipline, used-vehicle buying under the seven-year age limit, and converting app riders into $180-$500 private cash trips. Practitioners split on sedan versus SUV, on whether Uber-only Black is worth the mileage, and on Blacklane's monthly pay versus Opoli's weekly pay. A London head-to-head showed a multi-platform chauffeur out-earning an Uber Exec driver roughly £255 to £150-160 over ten hours.",
+      "executive_summary": "Uber Black operators across Dallas, Houston, NYC, San Francisco, Los Angeles and London converge on one point: the premium tier pays roughly three times UberX, but only drivers who carry commercial insurance, permits and a disciplined ride filter keep the margin. Real shift logs land between $268 and $550 gross, with Houston fleet drivers reporting $300-400 floors and a $1,200 record day. Street mechanics center on dollars-per-mile screening, airport queue discipline, used-vehicle buying under the seven-year age limit, and converting app riders into $180-$500 private cash trips. Practitioners split on sedan versus SUV, on whether Uber-only Black is worth the mileage, and on Blacklane's monthly pay versus Opoli's weekly pay. A London head-to-head showed a multi-platform chauffeur out-earning an Uber Exec driver roughly £255 to £150-160 over ten hours. [TJackk — iCdSnX4vLHI @ 00:08:43]",
       "key_metrics": [
         {
           "label": "Uber Black Rate Card",
@@ -1670,7 +1680,7 @@
           "value": "$2.90/mi, $0.71/min, $15.75 minimum (UberX: $0.80/mi, $0.28/min, $6.50 minimum)",
           "confidence": "attributed_practitioner_claim",
           "context": "Side-by-side per-mile, per-minute and minimum fare comparison between Uber Black and UberX",
-          "source": "The Startup Hub ([aykNFM9361U @ 00:02:11])"
+          "source": "[The Startup Hub — aykNFM9361U @ 00:02:11]"
         },
         {
           "label": "Day-One Uber Black Earnings",
@@ -1678,7 +1688,7 @@
           "value": "$544 from 18 trips in 12h online / 6h active ($45/hr online, $90/hr active)",
           "confidence": "attributed_practitioner_claim",
           "context": "First full Uber Black shift in a rented 2016 Suburban LS costing $600 per week",
-          "source": "Khushnud Numonov ([-SDfxVQEXXs @ 00:03:09])"
+          "source": "[Khushnud Numonov — -SDfxVQEXXs @ 00:03:09]"
         },
         {
           "label": "San Francisco 15-Hour Black SUV Shift",
@@ -1686,7 +1696,7 @@
           "value": "$550 gross over 15 hours, about $36.67/hr, against an $800 target",
           "confidence": "attributed_practitioner_claim",
           "context": "Shift run across Uber Black, Lyft Black and Blacklane with $6.29 gas and an $8.50 Bay Bridge toll",
-          "source": "GigCalifornia ([OMCcnT_Aer8 @ 00:06:30])"
+          "source": "[GigCalifornia — OMCcnT_Aer8 @ 00:06:30]"
         },
         {
           "label": "LA Multi-Platform Weekly Floor",
@@ -1694,7 +1704,7 @@
           "value": "At least $3,000 per week, down from about $1,100 per day two years earlier",
           "confidence": "attributed_practitioner_claim",
           "context": "Mostly Uber with some Lyft, private clients and other companies, working LAX on 60+ hour weeks",
-          "source": "Khushnud Numonov ([uhkmLcXXwMk @ 00:04:52])"
+          "source": "[Khushnud Numonov — uhkmLcXXwMk @ 00:04:52]"
         }
       ],
       "sections": [
@@ -2315,7 +2325,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "0b2096c6c15a2290"
+      "revision": "4cf27200f5fdc9cf"
     },
     {
       "id": "Q4",
@@ -2329,7 +2339,7 @@
       "subtitle": "Obtaining and renting out TLC/FHV plates, plate storage rules, the for-hire vehicle cap, TLC license steps and exam questions, NYC TLC leasing-company business models, filing a TCP permit online, TCP vehicle requirements, and common TCP application pitfalls",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Two plate regimes, one playbook: control the scarce credential and rent or operate around it. In NYC, the for-hire cap keeps plates scarce, so holders rent whole cars at $250+ a week or lease the plate alone at $250-$500 a month, while FastTrack locks plate-plus-insurance at $289 a week for 56 weeks against a $1,000 deposit. In California, BusinessRocket's Alex and Khushnud Numonov agree the TCP belongs inside an LLC or corporation. It runs $1,000 for Class B or $1,500 for Class A, and it dies on sequencing errors: no commercial registration, a blocking lienholder, or insurance bought before a pending TCP number exists. Fleet operators disagree hard on economics. I Touch claims roughly 10% margins, Michael calls that too optimistic, and Emil says plates are worthless next to cash flow.",
+      "executive_summary": "Two plate regimes, one playbook: control the scarce credential and rent or operate around it. In NYC, the for-hire cap keeps plates scarce, so holders rent whole cars at $250+ a week or lease the plate alone at $250-$500 a month, while FastTrack locks plate-plus-insurance at $289 a week for 56 weeks against a $1,000 deposit. In California, BusinessRocket's Alex and Khushnud Numonov agree the TCP belongs inside an LLC or corporation. It runs $1,000 for Class B or $1,500 for Class A, and it dies on sequencing errors: no commercial registration, a blocking lienholder, or insurance bought before a pending TCP number exists. Fleet operators disagree hard on economics. I Touch claims roughly 10% margins, Michael calls that too optimistic, and Emil says plates are worthless next to cash flow. [AutoMarketplace — DiLCf_drK0E @ 00:12:28]",
       "key_metrics": [
         {
           "label": "California TCP Filing Fee by Class",
@@ -2337,7 +2347,7 @@
           "value": "$1,000 (Class B, 125-mile limit) / $1,500 (Class A, unlimited)",
           "confidence": "attributed_practitioner_claim",
           "context": "Fees Khushnud Numonov paid and walked through in the TCP portal. Class B caps trips at 125 miles pickup-to-drop-off; Class A covers routine LA-to-SF runs.",
-          "source": "Khushnud Numonov ([67saVKNzHxc @ 00:10:24])"
+          "source": "[Khushnud Numonov — 67saVKNzHxc @ 00:10:24]"
         },
         {
           "label": "FastTrack NYC Plate + Insurance Weekly Rate",
@@ -2345,7 +2355,7 @@
           "value": "$289/week ($115 plate + $174 insurance), locked for 56 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "FastTrack's plate-only rental to drivers who own their cars, with its own policy outside American Transit, Hereford, or Maya. Backed by a $1,000 deposit.",
-          "source": "AutoMarketplace ([DiLCf_drK0E @ 00:08:31])"
+          "source": "[AutoMarketplace — DiLCf_drK0E @ 00:08:31]"
         },
         {
           "label": "NYC Leasing Fleet Operating Margin",
@@ -2353,7 +2363,7 @@
           "value": "5% (Michael, 2023), ~10% (I Touch), 6-7% (Emil)",
           "confidence": "attributed_practitioner_claim",
           "context": "Margins reported by three NYC fleet owners running roughly 200-400 cars each on weekly driver rentals. I Touch attributes the higher margin to owning a repair shop.",
-          "source": "AutoMarketplace ([kuB7bxLZKa0 @ 00:37:10])"
+          "source": "[AutoMarketplace — kuB7bxLZKa0 @ 00:37:10]"
         },
         {
           "label": "NYC TLC Plate Application + DMV Pickup Cost",
@@ -2361,7 +2371,7 @@
           "value": "~$650 TLC application + ~$425-$450 at the DMV within 20 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Costs to plate your own car once the Uber base letter and the FH-1 from a TLC insurer are in hand. The TLC turnaround is about two weeks.",
-          "source": "Soniclove21 ([TwvZcpkzAxo @ 00:03:13])"
+          "source": "[Soniclove21 — TwvZcpkzAxo @ 00:03:13]"
         }
       ],
       "sections": [
@@ -2964,7 +2974,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "f2b007635569dcbb"
+      "revision": "cc1020c285bc13d5"
     },
     {
       "id": "Q5",
@@ -2978,7 +2988,7 @@
       "subtitle": "Chauffeur-to-CEO blueprints, a $15K first month with a non-owned SUV, lessons learned before launch, black car vs rideshare service standards, escaping the Uber-only mindset, going private in Jacksonville, TCP basics for beginners, and Limo Anywhere reservations, dispatch, airport zone pricing, and scaling webinars",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who moved from Uber Black to private work agree the app is a launchpad, not a business. Fares and Frustrations says Uber Black gets you 80 percent of the way but private keeps 100 percent, while TJackk watched the platform take 50 percent within two months. Black Truck Mick grossed $15,070 in month one on a rented SUV costing $1,250 a week, moving from $75 to $100 an hour direct, with affiliates paying $80. The service layer, not the driving, wins repeat clients, and hotel concierges, event planners and corporate assistants feed referrals. Limo Anywhere anchors dispatch, from FAA flight tracking to review-routing surveys, hotel portals and dynamic LQC pricing. Disagreements center on the platform cut, reported anywhere from 10 to 20 percent up to 50 to 70 percent, and on startup cost, which Your Solvent Uncle pegs at $100K to $3M.",
+      "executive_summary": "Operators who moved from Uber Black to private work agree the app is a launchpad, not a business. Fares and Frustrations says Uber Black gets you 80 percent of the way but private keeps 100 percent, while TJackk watched the platform take 50 percent within two months. Black Truck Mick grossed $15,070 in month one on a rented SUV costing $1,250 a week, moving from $75 to $100 an hour direct, with affiliates paying $80. The service layer, not the driving, wins repeat clients, and hotel concierges, event planners and corporate assistants feed referrals. Limo Anywhere anchors dispatch, from FAA flight tracking to review-routing surveys, hotel portals and dynamic LQC pricing. Disagreements center on the platform cut, reported anywhere from 10 to 20 percent up to 50 to 70 percent, and on startup cost, which Your Solvent Uncle pegs at $100K to $3M. [My Chauffeur Life — Y-1AudoR8JA @ 00:05:13]",
       "key_metrics": [
         {
           "label": "First-month gross on a rented luxury SUV",
@@ -2986,7 +2996,7 @@
           "value": "$15,070",
           "confidence": "attributed_practitioner_claim",
           "context": "Black Truck Mick's first-month revenue on one SUV they did not own, with most of it coming from non-app work including private airports, an NFL player and F1 week.",
-          "source": "Black Truck Mick ([uODRGjORQF4 @ 00:00:00])"
+          "source": "[Black Truck Mick — uODRGjORQF4 @ 00:00:00]"
         },
         {
           "label": "Direct hourly rate vs affiliate rate",
@@ -2994,7 +3004,7 @@
           "value": "$100/hr direct; $80/hr affiliates; $75/hr on multi-hour affiliate jobs",
           "confidence": "attributed_practitioner_claim",
           "context": "Rate card after raising prices from an early six-hour job billed at $75 an hour for $450; the smoking fee also rose from $100 to $150.",
-          "source": "Black Truck Mick ([uODRGjORQF4 @ 00:14:11])"
+          "source": "[Black Truck Mick — uODRGjORQF4 @ 00:14:11]"
         },
         {
           "label": "Blended weekly floor from app plus private clients",
@@ -3002,7 +3012,7 @@
           "value": "$3,000-$4,000 per week minimum",
           "confidence": "attributed_practitioner_claim",
           "context": "TJackk's Houston earnings when running Uber Black and a private clientele built from airports, hotels and restaurants together.",
-          "source": "TJackk ([o8EUtCEWMzY @ 00:03:55])"
+          "source": "[TJackk — o8EUtCEWMzY @ 00:03:55]"
         },
         {
           "label": "Share of the business Uber Black delivers",
@@ -3010,7 +3020,7 @@
           "value": "80% of the way on Uber Black vs 100% of the fare kept private",
           "confidence": "attributed_practitioner_claim",
           "context": "Fares and Frustrations' Jacksonville framing for why they launched a private black car service after Uber Black; one private client can be worth more than a full app day.",
-          "source": "Fares and Frustrations ([TxZA7z6wXLg @ 00:00:54])"
+          "source": "[Fares and Frustrations — TxZA7z6wXLg @ 00:00:54]"
         }
       ],
       "sections": [
@@ -3625,7 +3635,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "de8dea8ae1f24135"
+      "revision": "4e5834b5e2a69d1d"
     },
     {
       "id": "Q6",
@@ -3639,7 +3649,7 @@
       "subtitle": "Buying $3K–$6K Corollas and Marketplace cars, $350–$450 weekly rent pricing, rental agreements and renter screening, the real math and rules, why gig drivers pay more than Turo guests, Turo vs gig-rental returns, the Ride to Rentals webinar, and the reality of renting to gig workers",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators running weekly gig-driver rentals converge on one formula: buy a paid-off $3,000 to $6,000 economy car (Camry, Corolla, Civic, Prius, Fusion), rent it at $350 to $450 per week paid upfront, and protect it with a hardwired tracker plus kill switch. Alex Auto, Kel King, and Yanni pitch a three-to-four-month payback on $1,600 monthly gross, while King of Rentals scaled to 300+ Teslas at a $425 average after Turo delisted its fleet. Etienne Elsaesser strips the influencer math down to about $700 net per car after $300 insurance, $200 maintenance, and a $200 total-loss reserve. The sharpest splits: RevHostHQ warns Uber demands approved-partner rentals or deactivation while private operators sell multi-platform access, Kel King's Marketplace offer skips deposits while Elsaesser requires them, and self-insuring collision leaves every total loss on the owner.",
+      "executive_summary": "Operators running weekly gig-driver rentals converge on one formula: buy a paid-off $3,000 to $6,000 economy car (Camry, Corolla, Civic, Prius, Fusion), rent it at $350 to $450 per week paid upfront, and protect it with a hardwired tracker plus kill switch. Alex Auto, Kel King, and Yanni pitch a three-to-four-month payback on $1,600 monthly gross, while King of Rentals scaled to 300+ Teslas at a $425 average after Turo delisted its fleet. Etienne Elsaesser strips the influencer math down to about $700 net per car after $300 insurance, $200 maintenance, and a $200 total-loss reserve. The sharpest splits: RevHostHQ warns Uber demands approved-partner rentals or deactivation while private operators sell multi-platform access, Kel King's Marketplace offer skips deposits while Elsaesser requires them, and self-insuring collision leaves every total loss on the owner. [Etienne Elsaesser — APhEXHTB4uU @ 00:05:22]",
       "key_metrics": [
         {
           "label": "Weekly Gig Rental Rate",
@@ -3647,7 +3657,7 @@
           "value": "$350 to $450 per week",
           "confidence": "attributed_practitioner_claim",
           "context": "Market rate for a Corolla bought for $3,000 to $6,000 and rented to gig drivers",
-          "source": "Etienne Elsaesser ([l8b3Oi2g48I @ 00:00:00])"
+          "source": "[Etienne Elsaesser — l8b3Oi2g48I @ 00:00:00]"
         },
         {
           "label": "Real Net Per Car Per Month",
@@ -3655,7 +3665,7 @@
           "value": "About $700",
           "confidence": "attributed_practitioner_claim",
           "context": "$1,600 gross minus $300+ insurance, about $200 maintenance, processing and cleaning costs, and a $200 total-loss reserve",
-          "source": "Etienne Elsaesser ([amfsF8yd5hg @ 00:06:15])"
+          "source": "[Etienne Elsaesser — amfsF8yd5hg @ 00:06:15]"
         },
         {
           "label": "Rideshare Fleet Utilization",
@@ -3663,7 +3673,7 @@
           "value": "93% busy season, 78% summer",
           "confidence": "attributed_practitioner_claim",
           "context": "Utilization on a 300+ car rideshare fleet after pivoting off Turo",
-          "source": "King of Rentals ([qwQ8yQbhunw @ 00:11:27])"
+          "source": "[King of Rentals — qwQ8yQbhunw @ 00:11:27]"
         },
         {
           "label": "Average Rental Duration",
@@ -3671,7 +3681,7 @@
           "value": "3.5 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Average gig-driver rental length, with $400+ per week yielding a $1,600 monthly minimum",
-          "source": "Alex Auto ([Sukdr8-ecMM @ 00:05:14])"
+          "source": "[Alex Auto — Sukdr8-ecMM @ 00:05:14]"
         }
       ],
       "sections": [
@@ -4276,7 +4286,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "240672eb298b5a2c"
+      "revision": "4fb63435fe1b4983"
     },
     {
       "id": "Q7",
@@ -4290,7 +4300,7 @@
       "subtitle": "Switching from Turo to private rentals, $1,500-per-car monthly models, 10 cars in 30 days, 500-car and 70-car fleet case studies, consignment cars with zero capital, B2B rental contracts, scaling to 50 cars, step-by-step 2026 roadmaps, and launching a local rental business",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Private rental operators who left Turo converge on one model: cheap cash-bought economy cars rented weekly to Uber, Lyft and DoorDash drivers who hold them for months, not days. Kel King prices $350-450 per week on $3K-4K cars and demands a 90-day payback; King of Rentals nets about $1,000 per car monthly versus roughly $500 on Turo; Alex Auto runs 50+ cars at 40-50% margins. Leads come from Facebook Marketplace posts titled 'cars for rideshare,' Google Business profiles and $10/day Messenger ads, screened by $3-5/hr overseas VAs, with Spireon GoldStar trackers and kill switches enforcing payment. The fault lines are insurance and payments: Kel pitches personal policies with permissible-driver framing while Demario Mccowan's guest Mo calls that suicide, runs commercial cover, files zero collision claims and takes only Cash App, Zelle and cash.",
+      "executive_summary": "Private rental operators who left Turo converge on one model: cheap cash-bought economy cars rented weekly to Uber, Lyft and DoorDash drivers who hold them for months, not days. Kel King prices $350-450 per week on $3K-4K cars and demands a 90-day payback; King of Rentals nets about $1,000 per car monthly versus roughly $500 on Turo; Alex Auto runs 50+ cars at 40-50% margins. Leads come from Facebook Marketplace posts titled 'cars for rideshare,' Google Business profiles and $10/day Messenger ads, screened by $3-5/hr overseas VAs, with Spireon GoldStar trackers and kill switches enforcing payment. The fault lines are insurance and payments: Kel pitches personal policies with permissible-driver framing while Demario Mccowan's guest Mo calls that suicide, runs commercial cover, files zero collision claims and takes only Cash App, Zelle and cash. [Kel King — BD6Xfj5F-Fk @ 00:13:53]",
       "key_metrics": [
         {
           "label": "Weekly Rate on a Cash Economy Car",
@@ -4298,7 +4308,7 @@
           "value": "$350-$450 per week",
           "confidence": "attributed_practitioner_claim",
           "context": "Kel King's pricing band for rideshare renters on cars bought for $3K-4K, capped at $6,000 all-in",
-          "source": "Kel King ([BD6Xfj5F-Fk @ 00:11:47])"
+          "source": "[Kel King — BD6Xfj5F-Fk @ 00:11:47]"
         },
         {
           "label": "Net Profit Per Car Per Month, Private vs Turo",
@@ -4306,7 +4316,7 @@
           "value": "$1,000 net private vs roughly $500 on Turo",
           "confidence": "attributed_practitioner_claim",
           "context": "King of Rentals unit math: $1,500 monthly revenue minus about $500 in costs on a rideshare rental",
-          "source": "King of Rentals ([DOrgMXhPDXs @ 00:07:36])"
+          "source": "[King of Rentals — DOrgMXhPDXs @ 00:07:36]"
         },
         {
           "label": "Average Rental Duration, Gig Driver vs Turo Guest",
@@ -4314,7 +4324,7 @@
           "value": "60 days vs 3 days (20x)",
           "confidence": "attributed_practitioner_claim",
           "context": "Rideshare renters stay about 20 times longer, cutting cleaning from seven turns a month to a fraction of one",
-          "source": "King of Rentals ([DOrgMXhPDXs @ 00:04:23])"
+          "source": "[King of Rentals — DOrgMXhPDXs @ 00:04:23]"
         },
         {
           "label": "Payback Target Per Car",
@@ -4322,7 +4332,7 @@
           "value": "90 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Called 'the golden rule for this business' on Kel King's operator panel; each car must return its purchase price within 90 days",
-          "source": "Kel King ([7l7A5buuie0 @ 00:41:31])"
+          "source": "[Kel King — 7l7A5buuie0 @ 00:41:31]"
         }
       ],
       "sections": [
@@ -4941,7 +4951,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "0d5f40be70919b5f"
+      "revision": "e4ca9ff53f395117"
     },
     {
       "id": "Q8",
@@ -4955,7 +4965,7 @@
       "subtitle": "Co-hosting with zero cars or credit, recruiting passive car-owner investors, revenue splits, shipping partner cars in, the three partners needed to run a fleet, systems for managing 99 cars, lessons from 100–400+ car hosts, and co-hosting 101 Q&As",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Turo operators who scaled to 100-plus cars agree co-hosting is property management for cars: owners supply vehicles and pay expenses, the operator runs trips, claims, cleaning and guests, then splits revenue. Operator cuts run from Fleeteer's 15% fee and Delano Green's 30% to Max's tiered 35-45% and Demario Mccowan's 40%, with Brandon Bartron charging 30% of gross or $400, whichever is higher. Mccowan and Bartron insist the cut comes off gross, in a signed written agreement, never a handshake. The proof numbers are large: Green clears about $100k monthly profit near 99 cars, Alvin manages 90+ owner cars, and Peak Auto Academy shows a Yukon owner earning a 23% annualized return. The fights are over promising owners profit, which protection plan to run, and whether scale adds profit at all; Green warns more cars does not mean more profit.",
+      "executive_summary": "Turo operators who scaled to 100-plus cars agree co-hosting is property management for cars: owners supply vehicles and pay expenses, the operator runs trips, claims, cleaning and guests, then splits revenue. Operator cuts run from Fleeteer's 15% fee and Delano Green's 30% to Max's tiered 35-45% and Demario Mccowan's 40%, with Brandon Bartron charging 30% of gross or $400, whichever is higher. Mccowan and Bartron insist the cut comes off gross, in a signed written agreement, never a handshake. The proof numbers are large: Green clears about $100k monthly profit near 99 cars, Alvin manages 90+ owner cars, and Peak Auto Academy shows a Yukon owner earning a 23% annualized return. The fights are over promising owners profit, which protection plan to run, and whether scale adds profit at all; Green warns more cars does not mean more profit. [Demario Mccowan — b4HG8nxaQlU @ 00:06:17]",
       "key_metrics": [
         {
           "label": "Co-Hosted Car Break-Even Cost",
@@ -4963,7 +4973,7 @@
           "value": "$398 per car per month ($200 payroll + $198 lease, lights and internet)",
           "confidence": "attributed_practitioner_claim",
           "context": "Brandon Bartron's per-car operating cost with 7 employees, used to justify a $400 monthly fee floor on co-hosted cars.",
-          "source": "King of Rentals ([xCgsQFz-kOM @ 00:02:46])"
+          "source": "[King of Rentals — xCgsQFz-kOM @ 00:02:46]"
         },
         {
           "label": "Owner Annualized Return on a Co-Hosted Yukon",
@@ -4971,7 +4981,7 @@
           "value": "23% annualized ($6,770 owner share on $44,680 invested)",
           "confidence": "attributed_practitioner_claim",
           "context": "A 2022 GMC Yukon grossed $14.5k over 8 months, netted $9,672, and paid the owner 70% of net under a 70/30 split.",
-          "source": "Peak Auto Academy ([3kqux9OEEfY @ 00:02:47])"
+          "source": "[Peak Auto Academy — 3kqux9OEEfY @ 00:02:47]"
         },
         {
           "label": "Monthly Profit at Roughly 99 Cars",
@@ -4979,7 +4989,7 @@
           "value": "Over $100k profit per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Delano Green's Martha's Vineyard operation after employees and vehicle partners were paid, mostly on co-hosted cars.",
-          "source": "Delano Green ([SPoQzQlFhXg @ 00:08:53])"
+          "source": "[Delano Green — SPoQzQlFhXg @ 00:08:53]"
         },
         {
           "label": "Claim Arbitrage Spread",
@@ -4987,7 +4997,7 @@
           "value": "$8,000 estimate, $5,500 Turo payout, about $3,500 actual repair",
           "confidence": "attributed_practitioner_claim",
           "context": "Alvin reports about 2% of rentals have accidents and runs repairs through his own channel below the payout.",
-          "source": "Car Sharing Jho ([uOTjoNGAa7w @ 00:14:03])"
+          "source": "[Car Sharing Jho — uOTjoNGAa7w @ 00:14:03]"
         }
       ],
       "sections": [
@@ -5590,7 +5600,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "8d11cd0f77279a15"
+      "revision": "97bb5edbbb5f099d"
     },
     {
       "id": "Q9",
@@ -5604,7 +5614,7 @@
       "subtitle": "Rideshare endorsement vs commercial insurance, comparing quotes, Uber Black commercial policy costs, Period X and HyreCar coverage, LLC side-hustle commercial auto, rental fleet and Turo/private commercial policies, supplemental liability gaps, how many vehicles make a fleet, insurance tax splits, and Graves Amendment liability cases",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the personal auto policy that gets a driver or host onboarded collapses once the car earns money. Rideshare drivers face a Period 1 gap with thin platform limits and no collision, while Turo and HyreCar hosts lose coverage the moment the rental ends. The fix ladder is concrete: rideshare endorsements at $15 to $40 a month, all-in rideshare insurance at $50 to $200 a month, commercial at $2,500 to $5,500 a year for a rideshare fleet, and roughly $8,161 a year for an Uber Black sedan. Rental operators split between Period X gap cover, Lula fleet policies near $130 per car monthly, and cheap commercial liability paired with renter-paid damage waivers at $15 to $30 a day. Speakers disagree on whether full-coverage commercial is worth it, given reports of carriers dropping small fleets after a single claim.",
+      "executive_summary": "Practitioners agree the personal auto policy that gets a driver or host onboarded collapses once the car earns money. Rideshare drivers face a Period 1 gap with thin platform limits and no collision, while Turo and HyreCar hosts lose coverage the moment the rental ends. The fix ladder is concrete: rideshare endorsements at $15 to $40 a month, all-in rideshare insurance at $50 to $200 a month, commercial at $2,500 to $5,500 a year for a rideshare fleet, and roughly $8,161 a year for an Uber Black sedan. Rental operators split between Period X gap cover, Lula fleet policies near $130 per car monthly, and cheap commercial liability paired with renter-paid damage waivers at $15 to $30 a day. Speakers disagree on whether full-coverage commercial is worth it, given reports of carriers dropping small fleets after a single claim. [Fin Saint — kyXtImFfyxA @ 00:01:21]",
       "key_metrics": [
         {
           "label": "Rideshare endorsement monthly cost",
@@ -5612,7 +5622,7 @@
           "value": "$15 to $40 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Add-on to an existing personal policy that extends coverage into Period 1; one example driver paid an extra $340 a year on a $1,480 base premium.",
-          "source": "Freelancer's Wealth Blueprint ([Hxl9pLAo8c0 @ 00:02:17])"
+          "source": "[Freelancer's Wealth Blueprint — Hxl9pLAo8c0 @ 00:02:17]"
         },
         {
           "label": "Uber Black sedan commercial premium",
@@ -5620,7 +5630,7 @@
           "value": "$8,161 per year cash price, $2,155 down",
           "confidence": "attributed_practitioner_claim",
           "context": "Lancer Insurance quote through a referred agent; the financed balance carried a 23.8 percent APR and $611 in finance charges.",
-          "source": "Khushnud Numonov ([IqvMzwtwzrI @ 00:05:26])"
+          "source": "[Khushnud Numonov — IqvMzwtwzrI @ 00:05:26]"
         },
         {
           "label": "Lula commercial fleet price per car",
@@ -5628,7 +5638,7 @@
           "value": "About $130 per car per month at two cars; under $100 at six to seven cars",
           "confidence": "attributed_practitioner_claim",
           "context": "Commercial fleet policy for private rentals and business errands, with a $1,000 collision and $3,000 comprehensive deductible.",
-          "source": "Mike_Thebusinessman ([XGJGK0LyMno @ 00:13:30])"
+          "source": "Mike_[Thebusinessman — XGJGK0LyMno @ 00:13:30]"
         },
         {
           "label": "Platform contingent physical damage deductible",
@@ -5636,7 +5646,7 @@
           "value": "$2,500",
           "confidence": "attributed_practitioner_claim",
           "context": "Uber and Lyft contingent damage cover for the driver's own car in Periods 2 and 3 applies only if the driver carries comprehensive and collision.",
-          "source": "Fin Saint ([kyXtImFfyxA @ 00:01:38])"
+          "source": "[Fin Saint — kyXtImFfyxA @ 00:01:38]"
         }
       ],
       "sections": [
@@ -6241,7 +6251,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "526d9e886c2e967b"
+      "revision": "ac2256eb89300f44"
     },
     {
       "id": "Q10",
@@ -6255,7 +6265,7 @@
       "subtitle": "Bouncie OBD2 tracker setup, reviews, and drawbacks, wired MooveTrax, TrackMate, Goldstar, and Trackhawk kill-switch installs, drop-in no-start kill switches, choosing the right tracker for rental cars, and the broader software, tracker, and automation toolkit",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Rental and fleet operators agree that no car leaves without a tracker, and that a bare OBD2 plug-in like Bouncie is the easiest to install and the easiest for a thief or renter to yank. King of Rentals hides Bouncie behind a $12 splitter with a false-front port, while Alex Auto and Pitstop to Profits run hardwired Gold Star units with starter-cut kill switches. The hardwire job is three wires (constant 12V, ignition sense, chassis ground) found with a multimeter, plus a relay spliced into the starter wire. Street numbers: $40 to $150 devices, $100 to $200 installs, $8 to $30 monthly, Gold Star at roughly $600 for five. The split is over necessity: King of Rentals says a 2010 Prius on Turo needs no kill switch, while Alex Auto calls it non-negotiable.",
+      "executive_summary": "Rental and fleet operators agree that no car leaves without a tracker, and that a bare OBD2 plug-in like Bouncie is the easiest to install and the easiest for a thief or renter to yank. King of Rentals hides Bouncie behind a $12 splitter with a false-front port, while Alex Auto and Pitstop to Profits run hardwired Gold Star units with starter-cut kill switches. The hardwire job is three wires (constant 12V, ignition sense, chassis ground) found with a multimeter, plus a relay spliced into the starter wire. Street numbers: $40 to $150 devices, $100 to $200 installs, $8 to $30 monthly, Gold Star at roughly $600 for five. The split is over necessity: King of Rentals says a 2010 Prius on Turo needs no kill switch, while Alex Auto calls it non-negotiable. [Pitstop to Profits — x4wy8hXqVbk @ 00:10:05]",
       "key_metrics": [
         {
           "label": "Hardwired Tracker Install Cost Per Device",
@@ -6263,7 +6273,7 @@
           "value": "$100 to $200 per device",
           "confidence": "attributed_practitioner_claim",
           "context": "King of Rentals' range for a hardware install, against device costs of $40 to $150 and no install fee for an OBD2 splitter setup.",
-          "source": "King of Rentals ([294HBi50ud8 @ 00:06:17])"
+          "source": "[King of Rentals — 294HBi50ud8 @ 00:06:17]"
         },
         {
           "label": "Monthly Tracker Service Range",
@@ -6271,7 +6281,7 @@
           "value": "$8 to $30 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "The cheapest monthly rate King of Rentals has paid, against the most he has seen a device cost per month.",
-          "source": "King of Rentals ([294HBi50ud8 @ 00:06:32])"
+          "source": "[King of Rentals — 294HBi50ud8 @ 00:06:32]"
         },
         {
           "label": "Gold Star Bulk Order Price",
@@ -6279,7 +6289,7 @@
           "value": "About $600 for five units",
           "confidence": "attributed_practitioner_claim",
           "context": "Alex Auto's bulk price for Gold Star tracker and kill switch units, with bigger discounts at 10 or 20 units.",
-          "source": "Alex Auto ([6_-L6DOOZog @ 00:19:18])"
+          "source": "[Alex Auto — 6_-L6DOOZog @ 00:19:18]"
         },
         {
           "label": "Bouncie Device Street Price",
@@ -6287,7 +6297,7 @@
           "value": "$89 new; $60 to $70 used",
           "confidence": "attributed_practitioner_claim",
           "context": "King of Rentals' online price for the Bouncie plug-in tracker that runs in every one of his gas cars.",
-          "source": "King of Rentals ([QpyPtquGmrk @ 00:00:11])"
+          "source": "[King of Rentals — QpyPtquGmrk @ 00:00:11]"
         }
       ],
       "sections": [
@@ -6922,7 +6932,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "9f30cac370c91f34"
+      "revision": "fe6a1d0bfb9b8295"
     },
     {
       "id": "Q11",
@@ -6936,7 +6946,7 @@
       "subtitle": "Running your own rental software off Turo, Fleetwire and FleetBold booking websites, RENTALL, HQ Rental, RentWorks Plus, Weekly Car Rental, and 6amMart demos and reviews, Turo revoking CarSync and Fleetwire access, and Limo Anywhere payments, mobile dispatch, batch edit, and real-time flight tracking",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators building off-Turo stacks converge on one rule: own the booking pipe. Alex Auto warns Turo-only hosts crash out, and Fleet Brothers confirmed Turo revoked the unofficial API access Fleetwire and CarSync relied on, leaving calendar sync exposed. The consensus stack automates contracts, payment links, e-signatures, double-booking blocks, and a direct website. Street numbers: Fleetwire from about $20 a month for five cars (Alex Auto) versus a $34 entry plan (Brandon Duff); Fleet Finesse at $69 unlimited or $197 with a custom domain; HQ Rentals near $90 plus a $450 to $500 setup fee. Mike_Thebusinessman holds deposits on Stripe to dodge 2.7 to 2.8 percent fees but captures them on long rentals because holds drop on day seven. Disagreement centers on HQ Rentals: Nina rates it five stars, while Mike left over car caps and a steep staff learning curve.",
+      "executive_summary": "Operators building off-Turo stacks converge on one rule: own the booking pipe. Alex Auto warns Turo-only hosts crash out, and Fleet Brothers confirmed Turo revoked the unofficial API access Fleetwire and CarSync relied on, leaving calendar sync exposed. The consensus stack automates contracts, payment links, e-signatures, double-booking blocks, and a direct website. Street numbers: Fleetwire from about $20 a month for five cars (Alex Auto) versus a $34 entry plan (Brandon Duff); Fleet Finesse at $69 unlimited or $197 with a custom domain; HQ Rentals near $90 plus a $450 to $500 setup fee. Mike_Thebusinessman holds deposits on Stripe to dodge 2.7 to 2.8 percent fees but captures them on long rentals because holds drop on day seven. Disagreement centers on HQ Rentals: Nina rates it five stars, while Mike left over car caps and a steep staff learning curve. [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:06:27]",
       "key_metrics": [
         {
           "label": "Fleetwire Entry-to-Scale Pricing",
@@ -6944,7 +6954,7 @@
           "value": "About $20/month for 5 cars, up to roughly $240-$250/month at 150 cars",
           "confidence": "attributed_practitioner_claim",
           "context": "Alex Auto's cheapest-tier recommendation for operators under five cars, including two staff accounts and payment links",
-          "source": "Alex Auto ([0Q8BZGkkigM @ 00:01:39])"
+          "source": "[Alex Auto — 0Q8BZGkkigM @ 00:01:39]"
         },
         {
           "label": "Fleet Finesse Plan Pricing",
@@ -6952,7 +6962,7 @@
           "value": "$69/month standard (no setup fee, no car caps); $197/month deluxe with custom domain",
           "confidence": "attributed_practitioner_claim",
           "context": "Mike_Thebusinessman's breakdown after migrating their own operation off HQ Rentals",
-          "source": "Mike_Thebusinessman ([1Va2FwAMf2A @ 00:05:18])"
+          "source": "Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:05:18]"
         },
         {
           "label": "Stripe Deposit Hold Economics",
@@ -6960,7 +6970,7 @@
           "value": "2.7%-2.8% merchant fee avoided by holding; hold falls off on day 7",
           "confidence": "attributed_practitioner_claim",
           "context": "Why Mike_Thebusinessman freezes short-rental deposits but captures or takes cash on month-long rentals",
-          "source": "Mike_Thebusinessman ([1Va2FwAMf2A @ 00:16:47])"
+          "source": "Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:16:47]"
         },
         {
           "label": "Fleetwire Turo Dependency Share",
@@ -6968,7 +6978,7 @@
           "value": "About 5% Turo-only accounts; about 25% hybrid Turo-plus-direct accounts",
           "confidence": "attributed_practitioner_claim",
           "context": "Fleetwire owner Chad sizing exposure after Turo revoked unofficial API access",
-          "source": "Fleet Brothers ([VCL-xD3r5VU @ 00:01:39])"
+          "source": "[Fleet Brothers — VCL-xD3r5VU @ 00:01:39]"
         }
       ],
       "sections": [
@@ -7571,7 +7581,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "3b7334e23d8e6e88"
+      "revision": "f3582df1ed14161b"
     },
     {
       "id": "Q12",
@@ -7585,7 +7595,7 @@
       "subtitle": "Day-in-the-life of six- and seven-figure operators, hands-off rental teams, remote-CEO scaling to 15 cars, growing past 100 and 300 cars, exotic fleets across 3 cities, rental fleet economics, depreciation and tax write-offs, Turo settings and host bans, and the mistakes behind failed 40-car fleets",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators running 15 to 300+ cars agree that scale only works once systems exist: adding cars to a broken process adds fuel to the fire, revenue is not profit, and Turo is not an operating system. The street mechanics are concrete: per-job 1099 vendors instead of employees, timestamped check-in and check-out evidence, kill-switch trackers, lockboxes, and minimum discount settings. The numbers are blunt. A modeled 100-car fleet earns about $240K operating profit at a 12% margin, and the gap between a good and a bad resale year exceeds $1M. King of Rentals hit 84% average utilization after pivoting to direct rideshare rentals versus 65-70% on Turo. Disagreements center on when to leave Turo, whether to own cars or scale through consignment and other people's cars, and whether delivery and private rentals are worth the added risk.",
+      "executive_summary": "Operators running 15 to 300+ cars agree that scale only works once systems exist: adding cars to a broken process adds fuel to the fire, revenue is not profit, and Turo is not an operating system. The street mechanics are concrete: per-job 1099 vendors instead of employees, timestamped check-in and check-out evidence, kill-switch trackers, lockboxes, and minimum discount settings. The numbers are blunt. A modeled 100-car fleet earns about $240K operating profit at a 12% margin, and the gap between a good and a bad resale year exceeds $1M. King of Rentals hit 84% average utilization after pivoting to direct rideshare rentals versus 65-70% on Turo. Disagreements center on when to leave Turo, whether to own cars or scale through consignment and other people's cars, and whether delivery and private rentals are worth the added risk. [King of Rentals — 706e4cdleYQ @ 00:00:22]",
       "key_metrics": [
         {
           "label": "100-Car Modeled Operating Profit",
@@ -7593,7 +7603,7 @@
           "value": "$240K operating profit (12% margin) on about $2M revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked model: 100 cars at $28K, 80% financed at 6%, 75% utilization at $55/day plus $18/day extras, about $1.76M in costs before a $230K resale loss.",
-          "source": "Money Prism ([tNUrWA8I5bI @ 00:19:23])"
+          "source": "[Money Prism — tNUrWA8I5bI @ 00:19:23]"
         },
         {
           "label": "Direct Rideshare Utilization vs. Turo",
@@ -7601,7 +7611,7 @@
           "value": "84% average, 93% peak vs. 65-70% on Turo",
           "confidence": "attributed_practitioner_claim",
           "context": "Utilization across a 300-car Phoenix and LA fleet after shifting from short Turo trips to roughly 60-day rideshare rentals.",
-          "source": "King of Rentals ([NQzlTWjz8a0 @ 00:06:38])"
+          "source": "[King of Rentals — NQzlTWjz8a0 @ 00:06:38]"
         },
         {
           "label": "Hands-Off Team Revenue and Margin",
@@ -7609,7 +7619,7 @@
           "value": "$150K per month at 30-35% margin",
           "confidence": "attributed_practitioner_claim",
           "context": "Reached after cutting 60 cars to about half, then rebuilding past 100 cars, mostly on consignment, with no owner paycheck for 6 months.",
-          "source": "Etienne Elsaesser ([VUKM00PHEmI @ 00:13:18])"
+          "source": "[Etienne Elsaesser — VUKM00PHEmI @ 00:13:18]"
         },
         {
           "label": "Lot Overhead Per Car at Scale",
@@ -7617,7 +7627,7 @@
           "value": "$50/car/month at 20 cars vs. $35/car/month at 280 cars",
           "confidence": "attributed_practitioner_claim",
           "context": "A $1,000/month LA lot holding 20 cars versus a $10K/month main site spread over 280 cars; staff runs about $50/car.",
-          "source": "King of Rentals ([by_FGx_s0B0 @ 00:04:58])"
+          "source": "[King of Rentals — by_FGx_s0B0 @ 00:04:58]"
         }
       ],
       "sections": [
@@ -8236,11 +8246,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "a87201aba0dc5ff3"
+      "revision": "8a2ea99cd5f4ac03"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72580,
+  "total_word_count": 72656,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol031_uber_and_commercial_fleet_arbitrage_corpus.json.",
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:53Z"
 }

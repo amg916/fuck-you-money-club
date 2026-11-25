@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Recurring revenue becomes readable when the headline splits into customer movements, retention, acquisition cost, and cash recovery. The Startup CFO, ChartMogul, and Vickery Finance separate recurring subscriptions from cash receipts and explain why growth needs a revenue walk. Slidebean and Hustle Audit show how churn can flatten acquisition-driven growth. Web Summit and VCPete emphasize expansion, while ChartMogul prefers gross retention for exposing losses. CodeLucky teaches a 3:1 LTV-to-CAC baseline; Eric Andrews and One Minute Finance differ over payback's priority and the meaning of unusually high ratios. LayerGryph supplies the spreadsheet workflow. Dan Martell explains the hosted subscription proposition; Simon Høiberg, Fireship, and Applied Wizardry challenge its durability as AI cheapens production, pressures seats, and strengthens alternatives to perpetual renting.
+Recurring revenue becomes readable when the headline splits into customer movements, retention, acquisition cost, and cash recovery. The Startup CFO, ChartMogul, and Vickery Finance separate recurring subscriptions from cash receipts and explain why growth needs a revenue walk. Slidebean and Hustle Audit show how churn can flatten acquisition-driven growth. Web Summit and VCPete emphasize expansion, while ChartMogul prefers gross retention for exposing losses. CodeLucky teaches a 3:1 LTV-to-CAC baseline; Eric Andrews and One Minute Finance differ over payback's priority and the meaning of unusually high ratios. LayerGryph supplies the spreadsheet workflow. Dan Martell explains the hosted subscription proposition; Simon Høiberg, Fireship, and Applied Wizardry challenge its durability as AI cheapens production, pressures seats, and strengthens alternatives to perpetual renting. [One Minute Finance — Xpw9vNbYna0 @ 00:06:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Illustrative monthly recurring revenue | $9,900 MRR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CodeLucky ([hyC9WOKzUMc @ 00:00:54]) |
-| Growth plan base revenue | $12,324 from 156 customers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vickery Finance ([mt0peG4dE4w @ 00:01:00]) |
-| HubSpot channel economics contrast | 1.5:1 versus 5:1 LTV to CAC | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Web Summit ([5RR6M_d6eKc @ 00:19:11]) |
-| Gross-profit acquisition payback | 15 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | One Minute Finance ([Xpw9vNbYna0 @ 00:06:48]) |
+| Illustrative monthly recurring revenue | $9,900 MRR | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CodeLucky — hyC9WOKzUMc @ 00:00:54] |
+| Growth plan base revenue | $12,324 from 156 customers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vickery Finance — mt0peG4dE4w @ 00:01:00] |
+| HubSpot channel economics contrast | 1.5:1 versus 5:1 LTV to CAC | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Web Summit — 5RR6M_d6eKc @ 00:19:11] |
+| Gross-profit acquisition payback | 15 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [One Minute Finance — Xpw9vNbYna0 @ 00:06:48] |
 
 ## The Practitioner Consensus
 

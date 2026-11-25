@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The working closers all run the same spine: the buyer funds escrow first, funds get verified, and only then does the domain move. Escrow.com dominates the stack, and Matt Barrie sizes it at roughly $400-600M a year. Afternic, Efty/Dan, DaaZ and Escrow.com domain holding turn lease-to-own into a sales lever. The mechanics are concrete. Afternic's 14-month lander term carries a 5% discount. Dan runs 2-60 month plans. Escrow.com holding deals run up to 5 years 11 months with a 5-business-day default cure. DNH reports about 3,000 deals averaging about $230K at a 3.6% default rate. The disagreements center on term length, lease-only versus lease-to-own, and Escrow.com's service. Drew Rosner says price doubled while service slipped. Make Money Anthony had $3,600 frozen for a month when a seller went silent.
+The working closers all run the same spine: the buyer funds escrow first, funds get verified, and only then does the domain move. Escrow.com dominates the stack, and Matt Barrie sizes it at roughly $400-600M a year. Afternic, Efty/Dan, DaaZ and Escrow.com domain holding turn lease-to-own into a sales lever. The mechanics are concrete. Afternic's 14-month lander term carries a 5% discount. Dan runs 2-60 month plans. Escrow.com holding deals run up to 5 years 11 months with a 5-business-day default cure. DNH reports about 3,000 deals averaging about $230K at a 3.6% default rate. The disagreements center on term length, lease-only versus lease-to-own, and Escrow.com's service. Drew Rosner says price doubled while service slipped. Make Money Anthony had $3,600 frozen for a month when a seller went silent. [domainsherpa — Y1dwwAJKRdg @ 01:05:33]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Afternic 14-Month Lease-to-Own Discount | 5% discount at a 14-month custom term | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GoDaddy Domain Academy ([Osg5qiW8qYI @ 00:01:24]) |
-| DNH Lease-to-Own Default Rate | About 3.6% default rate with roughly 0% loss | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | domainsherpa ([Y1dwwAJKRdg @ 01:05:33]) |
-| Escrow.com Fee Floor | As low as 0.89% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | kickstartcommerce ([IJ9lx010Yps @ 00:36:35]) |
-| Escrow.com Default Cure Period | 5 business days, adjustable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | kickstartcommerce ([IJ9lx010Yps @ 00:24:58]) |
+| Afternic 14-Month Lease-to-Own Discount | 5% discount at a 14-month custom term | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GoDaddy Domain Academy — Osg5qiW8qYI @ 00:01:24] |
+| DNH Lease-to-Own Default Rate | About 3.6% default rate with roughly 0% loss | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [domainsherpa — Y1dwwAJKRdg @ 01:05:33] |
+| Escrow.com Fee Floor | As low as 0.89% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [kickstartcommerce — IJ9lx010Yps @ 00:36:35] |
+| Escrow.com Default Cure Period | 5 business days, adjustable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [kickstartcommerce — IJ9lx010Yps @ 00:24:58] |
 
 ## The Practitioner Consensus
 

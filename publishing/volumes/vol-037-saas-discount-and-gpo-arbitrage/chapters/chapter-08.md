@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Contingency cost-reduction shops and telecom expense management (TEM) auditors converge on one pitch: nobody pays until savings land, vendors usually stay in place, and the money hides in auto-paid invoices nobody reads. Auditel pulled an $8,100 back-billing refund off a single $1,200-a-month account and a $165,000 credit on a go-behind audit; brightfin recouped roughly $56,000 from a switch left live in a closed office. Street mechanics run on a 12-month general ledger, rate benchmarking that cut some contract rates by more than 50%, disconnecting zero-usage lines, and policing carrier orders until they bill correctly. Calero MDSL extends the playbook to Zoom and Teams license reclamation. Practitioners split on outsourcing versus internal audits (15-40% versus 3-5% reductions), on fee models from contingency share to retainer and hourly, and on whether to swap suppliers or squeeze incumbents.
+Contingency cost-reduction shops and telecom expense management (TEM) auditors converge on one pitch: nobody pays until savings land, vendors usually stay in place, and the money hides in auto-paid invoices nobody reads. Auditel pulled an $8,100 back-billing refund off a single $1,200-a-month account and a $165,000 credit on a go-behind audit; brightfin recouped roughly $56,000 from a switch left live in a closed office. Street mechanics run on a 12-month general ledger, rate benchmarking that cut some contract rates by more than 50%, disconnecting zero-usage lines, and policing carrier orders until they bill correctly. Calero MDSL extends the playbook to Zoom and Teams license reclamation. Practitioners split on outsourcing versus internal audits (15-40% versus 3-5% reductions), on fee models from contingency share to retainer and hourly, and on whether to swap suppliers or squeeze incumbents. [Auditel, Inc. Telecom Expense Management — F00NVfaC6Tk @ 00:01:18]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Single-Account Forward Savings | $68,000/month bill cut to just under $36,000/month (a little under $33,000/month saved) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Auditel, Inc. Telecom Expense Management ([F00NVfaC6Tk @ 00:02:21]) |
-| Outsourced vs Internal Audit Reduction | 15% to 40% outsourced versus 3% to 5% internal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | singlesourcetelecom ([GcLqzAGpP2s @ 00:02:19]) |
-| Go-Behind Audit Credit | $165,000 credit on a single account | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Auditel, Inc. Telecom Expense Management ([YAHf-FXxBCM @ 00:01:35]) |
-| Contingency Client Average Savings | In excess of 20% per year, savings found for 100% of clients | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Expense Consulting ([o2wyRpIYL0w @ 00:01:34]) |
+| Single-Account Forward Savings | $68,000/month bill cut to just under $36,000/month (a little under $33,000/month saved) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Auditel, Inc. Telecom Expense Management — F00NVfaC6Tk @ 00:02:21] |
+| Outsourced vs Internal Audit Reduction | 15% to 40% outsourced versus 3% to 5% internal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [singlesourcetelecom — GcLqzAGpP2s @ 00:02:19] |
+| Go-Behind Audit Credit | $165,000 credit on a single account | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Auditel, Inc. Telecom Expense Management — YAHf-FXxBCM @ 00:01:35] |
+| Contingency Client Average Savings | In excess of 20% per year, savings found for 100% of clients | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Expense Consulting — o2wyRpIYL0w @ 00:01:34] |
 
 ## The Practitioner Consensus
 

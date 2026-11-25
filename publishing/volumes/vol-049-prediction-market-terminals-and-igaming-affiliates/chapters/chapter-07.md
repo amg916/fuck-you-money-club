@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Trackdesk, Christian Strutt, CASINOAFFMASTERY, 15M iGaming and Anton Konvertov converge on one rule: the headline commission rate means nothing until the contract's NGR definition, admin fees, negative carryover and qualification terms are run through the math. Benchmarks on the table: tier-1 CPA of $150-$400 with a $250 median, revshare of 25-45% of NGR with a 30% median, and hybrids making up about 45% of new tier-1 deals. A $1,000 GGR month walks down to $700 NGR and a $245 payout at 35%, an effective 24.5% of gross. Strutt shows a $400 CPA collapsing to $20 when only 5% of players qualify. Splits remain: Crestani and Strutt chase lifetime revshare upside, CPA buys faster liquidity, and Konvertov and Puolakka insist retention, RTP and withdrawal policy at the operator decide whether any model pays.
+Practitioners from Trackdesk, Christian Strutt, CASINOAFFMASTERY, 15M iGaming and Anton Konvertov converge on one rule: the headline commission rate means nothing until the contract's NGR definition, admin fees, negative carryover and qualification terms are run through the math. Benchmarks on the table: tier-1 CPA of $150-$400 with a $250 median, revshare of 25-45% of NGR with a 30% median, and hybrids making up about 45% of new tier-1 deals. A $1,000 GGR month walks down to $700 NGR and a $245 payout at 35%, an effective 24.5% of gross. Strutt shows a $400 CPA collapsing to $20 when only 5% of players qualify. Splits remain: Crestani and Strutt chase lifetime revshare upside, CPA buys faster liquidity, and Konvertov and Puolakka insist retention, RTP and withdrawal policy at the operator decide whether any model pays. [Trackdesk — zjkFJJ0rAJ0 @ 00:01:09]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tier-1 CPA Median | $250 (range $150-$400) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 15M iGaming Media & Dealflow Platform ([WaWQNIAchz0 @ 00:02:27]) |
-| Effective Revshare After NGR Deductions | 24.5% of GGR ($245 on $1,000 GGR at a 35% deal) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 15M iGaming Media & Dealflow Platform ([WaWQNIAchz0 @ 00:04:55]) |
-| CPA Qualification Erosion | $400 CPA becomes an effective $20 CPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | iGaming Marketing Agency Tips by Christian Strutt ([_puyhQJIomQ @ 00:06:35]) |
-| Modeled Monthly Commission Per Site | €2,450 on €6,000 of player deposits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CASINOAFFMASTERY ([JUjTzv8yGw4 @ 00:14:52]) |
+| Tier-1 CPA Median | $250 (range $150-$400) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [15M iGaming Media & Dealflow Platform — WaWQNIAchz0 @ 00:02:27] |
+| Effective Revshare After NGR Deductions | 24.5% of GGR ($245 on $1,000 GGR at a 35% deal) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [15M iGaming Media & Dealflow Platform — WaWQNIAchz0 @ 00:04:55] |
+| CPA Qualification Erosion | $400 CPA becomes an effective $20 CPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [iGaming Marketing Agency Tips by Christian Strutt — _puyhQJIomQ @ 00:06:35] |
+| Modeled Monthly Commission Per Site | €2,450 on €6,000 of player deposits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CASINOAFFMASTERY — JUjTzv8yGw4 @ 00:14:52] |
 
 ## Section 1: The Practitioner Consensus
 

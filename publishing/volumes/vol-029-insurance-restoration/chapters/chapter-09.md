@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Restoration operators launching in 2026 converge on a narrow wedge: emergency water mitigation sold under a signed work authorization, fed by Google Local Services Ads and controlled PPC, and priced off margin rather than markup. Albi pegs startup purchasing power at $50-200K and mitigation gross margins above 70%, pushing rebuilds to a GC for a 10% kickback until $3-5M. Vinnie Mac reports LSA leads at $400-500 in CA, FL, NY and TX versus $120-220 in IL, MO, OK and LA, with the August 2026 migration into Performance Max wiping visibility history. Shane O'Dazier builds paper around 20% termination fees and three-day equipment minimums, while Florida counsel Hans Kennan steers toward direction-to-pay after the AOB ban. Splits remain on service-area width, the keyword 'cheap', AOB use, and whether Xactimate and dry logs matter at launch.
+Restoration operators launching in 2026 converge on a narrow wedge: emergency water mitigation sold under a signed work authorization, fed by Google Local Services Ads and controlled PPC, and priced off margin rather than markup. Albi pegs startup purchasing power at $50-200K and mitigation gross margins above 70%, pushing rebuilds to a GC for a 10% kickback until $3-5M. Vinnie Mac reports LSA leads at $400-500 in CA, FL, NY and TX versus $120-220 in IL, MO, OK and LA, with the August 2026 migration into Performance Max wiping visibility history. Shane O'Dazier builds paper around 20% termination fees and three-day equipment minimums, while Florida counsel Hans Kennan steers toward direction-to-pay after the AOB ban. Splits remain on service-area width, the keyword 'cheap', AOB use, and whether Xactimate and dry logs matter at launch. [Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:03:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Startup Purchasing Power | $50-200K including loans, not cash, plus one referral source | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Restoration Success Strategies \| Albi ([3PlUwHvZkxE @ 00:00:00]) |
-| Emergency Mitigation Gross Margin | 70%+ gross margins | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Restoration Success Strategies \| Albi ([3PlUwHvZkxE @ 00:03:12]) |
-| LSA Cost Per Lead in Top-Cost States | $400-500 per lead in CA/FL/NY/TX; $120, $200 or $60 elsewhere; one client pays $40-60 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Water Damage Restoration Marketing - Vinnie Mac ([2akNGTmJry8 @ 00:32:17]) |
-| Markup Required for a 30% Margin | 43% markup, or $3,440 on an $8,000 job | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Roofing Insights ([ppn4akh1gPo @ 00:02:55]) |
+| Startup Purchasing Power | $50-200K including loans, not cash, plus one referral source | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Restoration Success Strategies \| [Albi — 3PlUwHvZkxE @ 00:00:00] |
+| Emergency Mitigation Gross Margin | 70%+ gross margins | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Restoration Success Strategies \| [Albi — 3PlUwHvZkxE @ 00:03:12] |
+| LSA Cost Per Lead in Top-Cost States | $400-500 per lead in CA/FL/NY/TX; $120, $200 or $60 elsewhere; one client pays $40-60 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Water Damage Restoration Marketing - Vinnie Mac — 2akNGTmJry8 @ 00:32:17] |
+| Markup Required for a 30% Margin | 43% markup, or $3,440 on an $8,000 job | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Roofing Insights — ppn4akh1gPo @ 00:02:55] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators entering the Microsoft channel converge on one route: register a Partner Center account under a domain email and primary Entra tenant, clear business verification, join the free AI Cloud Partner Program, then link an MPN ID to an indirect provider such as Ingram Micro, Pax8, TD Synnex or Sherweb. More than 90% of partners run indirect because direct bill now demands $1M trailing revenue, a designation and paid support. License margin is thin, 8-15% or $18 cost against $20 MSRP, so practitioners bundle services and chase back-end incentives that stack to 25.75% on M365, 26% on Azure and 34.75% on Dynamics, paid 60% rebate and 40% co-op. Benefits packages run $345 to $4,730 a year. Disagreements center on who owns first-line support, whether indirect layers add cost, and package pricing.
+Operators entering the Microsoft channel converge on one route: register a Partner Center account under a domain email and primary Entra tenant, clear business verification, join the free AI Cloud Partner Program, then link an MPN ID to an indirect provider such as Ingram Micro, Pax8, TD Synnex or Sherweb. More than 90% of partners run indirect because direct bill now demands $1M trailing revenue, a designation and paid support. License margin is thin, 8-15% or $18 cost against $20 MSRP, so practitioners bundle services and chase back-end incentives that stack to 25.75% on M365, 26% on Azure and 34.75% on Dynamics, paid 60% rebate and 40% co-op. Benefits packages run $345 to $4,730 a year. Disagreements center on who owns first-line support, whether indirect layers add cost, and package pricing. [m365 Show | M365, Azure Cloud, Power Platform & AI — rD2YxxfsOa4 @ 00:03:23]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Direct Bill Revenue Threshold | $1,000,000 per year (up from roughly $300,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pax8 APAC ([Xywyds1IfvM @ 00:04:31]) |
-| CSP License Margin | 8-15% on the license | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | m365 Show \| M365, Azure Cloud, Power Platform & AI ([LGgw20GtaDQ @ 00:03:47]) |
-| Stacked M365 Incentive Ceiling | Up to 25.75% stacked | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Inside Microsoft AI Cloud Partner Program ([jz1cE7UYBO4 @ 00:15:48]) |
-| NCE Monthly-Term Premium | 20% ($100 seat becomes $120) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | m365 Show \| M365, Azure Cloud, Power Platform & AI ([LGgw20GtaDQ @ 00:04:45]) |
+| Direct Bill Revenue Threshold | $1,000,000 per year (up from roughly $300,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pax8 APAC — Xywyds1IfvM @ 00:04:31] |
+| CSP License Margin | 8-15% on the license | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:03:47] |
+| Stacked M365 Incentive Ceiling | Up to 25.75% stacked | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Inside Microsoft AI Cloud Partner Program — jz1cE7UYBO4 @ 00:15:48] |
+| NCE Monthly-Term Premium | 20% ($100 seat becomes $120) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | m365 Show \| [M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:45] |
 
 ## Section 1: The Practitioner Consensus
 

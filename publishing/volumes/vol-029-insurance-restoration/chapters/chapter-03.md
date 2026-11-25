@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Xactimate is the working language of insurance restoration. Overhead And Profit puts carrier adoption above 80%, and Verisk reprices it every month. Practitioners agree on three things: the sketch drives quantities, Click-for-Detail hides money (an extra $225 on one window line), and commonly missed items belong on every file. Those items include detach-and-reset appliances, project management, anti-microbial and haul-off. The street mechanics are exact. Drying equipment bills per 24-hour unit-day. Dallas project management runs about $80 an hour commercial and $70 residential. A ceiling patch of 32 equals one 4x8 sheet. The May 2026 update lifted a one-zone mini-split from $1,500 to $4,200. The split between practitioners is posture. Chad Michael starts from the highest position and stacks code reasons. Carrier-side Canei Adjusting defaults to cheaper floor protection, standard insulation and one coat on white ceilings.
+Xactimate is the working language of insurance restoration. Overhead And Profit puts carrier adoption above 80%, and Verisk reprices it every month. Practitioners agree on three things: the sketch drives quantities, Click-for-Detail hides money (an extra $225 on one window line), and commonly missed items belong on every file. Those items include detach-and-reset appliances, project management, anti-microbial and haul-off. The street mechanics are exact. Drying equipment bills per 24-hour unit-day. Dallas project management runs about $80 an hour commercial and $70 residential. A ceiling patch of 32 equals one 4x8 sheet. The May 2026 update lifted a one-zone mini-split from $1,500 to $4,200. The split between practitioners is posture. Chad Michael starts from the highest position and stacks code reasons. Carrier-side Canei Adjusting defaults to cheaper floor protection, standard insulation and one coat on white ceilings. [Adjuster TV — dtHSqRxkHLA @ 00:03:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Carrier Share Running Xactware | Over 80% of carriers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Overhead And Profit ([A7SLk2mjCXU @ 00:00:00]) |
-| One-Zone Mini-Split Price Jump | $1,500 in April to $4,200 in May 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Actionable ([s4xCprLX1Yw @ 00:18:33]) |
-| Repricing Gain On Open Estimate | $2,688.91 added | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Overhead And Profit ([A7SLk2mjCXU @ 00:03:14]) |
-| Money Left Off One Window Line | $225 per line item | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Estimate Mastery ([WNR0K0ubIoI @ 00:01:06]) |
+| Carrier Share Running Xactware | Over 80% of carriers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Overhead And Profit — A7SLk2mjCXU @ 00:00:00] |
+| One-Zone Mini-Split Price Jump | $1,500 in April to $4,200 in May 2026 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Actionable — s4xCprLX1Yw @ 00:18:33] |
+| Repricing Gain On Open Estimate | $2,688.91 added | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Overhead And Profit — A7SLk2mjCXU @ 00:03:14] |
+| Money Left Off One Window Line | $225 per line item | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Estimate Mastery — WNR0K0ubIoI @ 00:01:06] |
 
 ## Section 1: The Practitioner Consensus
 

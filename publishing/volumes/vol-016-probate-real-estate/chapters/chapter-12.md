@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Senior-transition agents and assisted living operators converge on one sequence: secure legal authority first, then move the house, then put the capital to work. Florida agent Sheri Coleman reports the process can run as short as six weeks from family meeting to closing once a power of attorney and a single family contact are in place, while Dale Corpus prices Bay Area assisted living and memory care at $5,000 to $12,000-plus per month, often funded by the home sale. On the operator side, Ariana Jay targets $3,000 to $10,000 per client per month, Residential Assisted Living Academy puts salaries at 40% of expenses, and Brett Chotkevys clears zoning with a $240 rough site plan. The split: Jay calls property-first shopping a costly mistake, while Chotkevys tells beginners to walk properties before their ducks are in a row. Chad Corbett's coaching group adds credit-line tactics for redeploying commissions.
+Senior-transition agents and assisted living operators converge on one sequence: secure legal authority first, then move the house, then put the capital to work. Florida agent Sheri Coleman reports the process can run as short as six weeks from family meeting to closing once a power of attorney and a single family contact are in place, while Dale Corpus prices Bay Area assisted living and memory care at $5,000 to $12,000-plus per month, often funded by the home sale. On the operator side, Ariana Jay targets $3,000 to $10,000 per client per month, Residential Assisted Living Academy puts salaries at 40% of expenses, and Brett Chotkevys clears zoning with a $240 rough site plan. The split: Jay calls property-first shopping a costly mistake, while Chotkevys tells beginners to walk properties before their ducks are in a row. Chad Corbett's coaching group adds credit-line tactics for redeploying commissions. [Florida Realtors YouTube — yyvDp4R_T84 @ 00:02:35]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Residential Assisted Living Revenue Per Client | $3,000 to $10,000 per month per client | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ariana Jay ([cxcqaoT1cxQ @ 00:01:55]) |
-| Bay Area Assisted Living and Memory Care Monthly Cost | $5,000 to $12,000-plus per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Simplify Senior Transitions with Dale Corpus ([S5zYm8kcrug @ 00:02:35]) |
-| Family Meeting to Closing Timeline | As short as 6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Florida Realtors YouTube ([yyvDp4R_T84 @ 00:01:01]) |
-| Private Pay Runway Before Medicaid | 2 years of private pay saved | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Discover Colorado - The Cobb Home Team ([1kkoh35VCho @ 00:00:36]) |
+| Residential Assisted Living Revenue Per Client | $3,000 to $10,000 per month per client | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ariana Jay — cxcqaoT1cxQ @ 00:01:55] |
+| Bay Area Assisted Living and Memory Care Monthly Cost | $5,000 to $12,000-plus per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Simplify Senior Transitions with Dale Corpus — S5zYm8kcrug @ 00:02:35] |
+| Family Meeting to Closing Timeline | As short as 6 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Florida Realtors YouTube — yyvDp4R_T84 @ 00:01:01] |
+| Private Pay Runway Before Medicaid | 2 years of private pay saved | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Discover Colorado - The Cobb Home Team — 1kkoh35VCho @ 00:00:36] |
 
 ## The Practitioner Consensus
 

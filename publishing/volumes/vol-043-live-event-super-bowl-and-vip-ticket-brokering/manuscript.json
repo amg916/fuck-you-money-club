@@ -63,7 +63,8 @@
         "2. Underwrite each package using achievable transaction prices, channel-specific fees, conservative sell-through, residual-seat liquidation values, cancellation reserves, and the financing cost of delayed settlement; prefer refundable holds or consignment where available.",
         "3. Publish only confirmed transferable components with explicit inclusions, seat locations, guest-name deadlines, substitution terms, and refund treatment; match corporate orders to the suite manifest and contracted hotel and transport capacity.",
         "4. Reprice remaining inventory at predetermined demand checkpoints, complete permitted ticket and hospitality delivery, reconcile supplier performance and marketplace payouts, and release reserves only after the relevant refund and dispute exposure ends."
-      ]
+      ],
+      "practitioner_reference": "[Morning Brew — ow9KXpcvvEg @ 00:04:42]"
     },
     {
       "id": "nfl_nba_ssl_season_strip_playoff_option_arbitrage",
@@ -94,7 +95,8 @@
         "2. Test whether conservative net marquee-game proceeds can recover 90%–105% of regular-season face basis, then deduct the remaining portfolio costs and stress-test missed playoffs, weak opponents, late schedule changes, and reduced resale demand.",
         "3. Acquire qualifying strips or execute documented consignment mandates, list each seat through one authoritative inventory ledger, and reserve enough cleared cash for mandatory postseason purchases and potential refunds.",
         "4. Monetize marquee games against the recovery plan, mark down weaker games before liquidity deteriorates, exercise only supported and economically justified optional allocations, and reconcile every game's net payout against the full-season basis."
-      ]
+      ],
+      "practitioner_reference": "[THE MARKUP FILES — rT4gQkoEVDI @ 00:13:14]"
     },
     {
       "id": "multi_exchange_pos_broadcast_drop_curve_arbitrage",
@@ -125,7 +127,8 @@
         "2. Broadcast confirmed inventory with channel-specific fee-adjusted prices; on the first actionable order signal, place an immediate internal hold, request removal elsewhere, and monitor acknowledgments because exchange updates are not atomic.",
         "3. Apply scheduled and demand-triggered markdowns as the event approaches, enforcing net-recovery floors and bounded price changes; isolate stale feeds and require an explicit operator decision before any below-floor liquidation.",
         "4. Fulfill through the issuer's permitted transfer process, monitor acceptance and delivery deadlines, reconcile exchange settlements, and maintain cancellation and replacement reserves until the applicable exposure has ended."
-      ]
+      ],
+      "practitioner_reference": "[GigaBits — 7KU-5HUqmzA @ 00:02:58]"
     },
     {
       "id": "verified_fan_ticketing_and_drop_allocation_farming",
@@ -156,7 +159,8 @@
           "detection_metric": "Post-checkout order survival rate (%) and queue-score tier telemetry",
           "fallback": "Maintain genuine distributed buyer consortiums with unique residential addresses, distinct bank BINs, and pre-sold wholesale buyer commitments before checkout"
         }
-      ]
+      ],
+      "practitioner_reference": "[Dot Detective — 7SSPFtppfGE @ 00:01:19]"
     },
     {
       "id": "wholesale_buying_group_card_float_cycling",
@@ -187,7 +191,8 @@
         "2. Calculate landed margin after tax, shipping, reward exclusions, returns and financing costs; size purchases to available cash repayment capacity and issuer-approved limits rather than assuming all cards provide uncapped rewards or 60-day float.",
         "3. Purchase approved merchandise and ship to the specifically authorized DE, NH or OR warehouse with chain-of-custody evidence, recording title transfer, acceptance events and the exact event that starts Net-3 settlement.",
         "4. Reconcile accepted units and cleared ACH proceeds, reserve for returns or reversals, pay the statement by its actual due date and fund subsequent genuine orders only within verified counterparty and issuer limits."
-      ]
+      ],
+      "practitioner_reference": "[THE MARKUP FILES — rT4gQkoEVDI @ 00:13:14]"
     },
     {
       "id": "b2b_commercial_vcc_interchange_rebate_arbitrage",
@@ -218,7 +223,8 @@
           "detection_metric": "Automated Level-2/Level-3 data-enrichment pass rate and per-vendor surcharge detection",
           "fallback": "Automatically inject Level-3 line-item invoice metadata at card creation, offer dynamic early-pay ACH discounts (1.5%–2% 10-day net) for card-averse vendors, and focus on fragmented long-tail vendor bases"
         }
-      ]
+      ],
+      "practitioner_reference": "[Dot Detective — 7SSPFtppfGE @ 00:01:19]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -249,7 +255,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[The Credit Nerd — JS9sO0Fx9A0 @ 00:04:19]"
     },
     {
       "id": "aged_shelf_corp_tradeline_credit_stacking",
@@ -280,7 +287,8 @@
           "detection_metric": "Underwriting discrepancies and stressed repayment coverage",
           "fallback": "Halt applications, correct disclosures, and use a transparent term facility or reduce financed spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[THE MARKUP FILES — rT4gQkoEVDI @ 00:13:14]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -310,7 +318,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Why It Costs — tH7bLaJI6ZE @ 00:08:16]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -341,7 +350,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[Profit Mechanics — p8peX6mgbrw @ 00:05:07]"
     },
     {
       "id": "competitor_intent_comparison_hijacking",
@@ -371,7 +381,8 @@
           "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
           "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
         }
-      ]
+      ],
+      "practitioner_reference": "[2 Minute Expert — 1m8cAjtjH5A @ 00:01:41]"
     },
     {
       "id": "telegram_channel_signal_scraping",
@@ -401,7 +412,8 @@
           "detection_metric": "Telegram FloodWaitError seconds per hour and session disconnect rate",
           "fallback": "Restrict ingestion to passive read-only public broadcast listeners and capture prospects inbound via official Bot API utility bots"
         }
-      ]
+      ],
+      "practitioner_reference": "[Profit Mechanics — p8peX6mgbrw @ 00:05:07]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -465,7 +477,7 @@
       "subtitle": "StubHub and resale-site price snapshots, average vs. get-in prices, week-of price drops, total trip cost breakdowns, face value from $12 to $950, and how NFL ticket prices became expensive",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from StubHub's front office to street-level brokers agree the Super Bowl resale market runs on supply and demand. Face-value seats are routed through teams and the league, so most buyers pay resale, and StubHub takes an average 25% commission on those trades. Matchup, fan travel and buyer geography move the curve. In a Patriots-fatigue year, a New York broker was left holding a backpack of slow-moving tickets. In a year driven by Philadelphia buyers, StubHub sales ran 30 to 40% ahead. The street numbers are specific: a $950 face-value floor against a $4,950 cheapest resale listing, tiers from about $4,500 to get in up to $40,000-plus near the 50, and a 58% one-week collapse before kickoff. The split is on timing. One camp buys 48 to 72 hours out or waits for game-day dumps; another warns that last-minute desperation pushes prices back up.",
+      "executive_summary": "Practitioners from StubHub's front office to street-level brokers agree the Super Bowl resale market runs on supply and demand. Face-value seats are routed through teams and the league, so most buyers pay resale, and StubHub takes an average 25% commission on those trades. Matchup, fan travel and buyer geography move the curve. In a Patriots-fatigue year, a New York broker was left holding a backpack of slow-moving tickets. In a year driven by Philadelphia buyers, StubHub sales ran 30 to 40% ahead. The street numbers are specific: a $950 face-value floor against a $4,950 cheapest resale listing, tiers from about $4,500 to get in up to $40,000-plus near the 50, and a 58% one-week collapse before kickoff. The split is on timing. One camp buys 48 to 72 hours out or waits for game-day dumps; another warns that last-minute desperation pushes prices back up. [NBC10 Boston — -GwKaOFdk_M @ 00:01:24]",
       "key_metrics": [
         {
           "label": "StubHub Average Commission",
@@ -473,7 +485,7 @@
           "value": "25% average commission",
           "confidence": "attributed_practitioner_claim",
           "context": "StubHub's average take on secondary-market trades, with interim president Noah Goldberg estimating 10 to 15% of the Super Bowl stadium crowd buys through the site",
-          "source": "CBS Mornings ([RGn3Hcnvklg @ 00:02:26])"
+          "source": "[CBS Mornings — RGn3Hcnvklg @ 00:02:26]"
         },
         {
           "label": "Face Value vs Cheapest Resale",
@@ -481,7 +493,7 @@
           "value": "$950 cheapest face value vs about $4,950 cheapest resale listing",
           "confidence": "attributed_practitioner_claim",
           "context": "Face-value seats go through teams and the league rather than the public; game-day resale listings averaged about $8,100",
-          "source": "Overtime Economics ([C_QtPWHCo_U @ 00:01:58])"
+          "source": "[Overtime Economics — C_QtPWHCo_U @ 00:01:58]"
         },
         {
           "label": "Resale Buying Sweet Spot",
@@ -489,7 +501,7 @@
           "value": "48 to 72 hours before the event",
           "confidence": "attributed_practitioner_claim",
           "context": "Prices dip leading up to the game, then pop on game day as a surge of last-minute purchases hits the market",
-          "source": "NBC10 Boston ([-GwKaOFdk_M @ 00:01:24])"
+          "source": "[NBC10 Boston — -GwKaOFdk_M @ 00:01:24]"
         },
         {
           "label": "One-Week Price Collapse",
@@ -497,7 +509,7 @@
           "value": "58% drop in one week",
           "confidence": "attributed_practitioner_claim",
           "context": "50-yard-line seats fell from $56,000 to $23,000 and the cheapest tickets fell from $6,400 to $4,600 in the week before the game",
-          "source": "Valuetainment Short Clips ([jQCA_9sgdpM @ 00:00:52])"
+          "source": "[Valuetainment Short Clips — jQCA_9sgdpM @ 00:00:52]"
         }
       ],
       "sections": [
@@ -1116,7 +1128,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "1391b2caf28f480a"
+      "revision": "8ad4fb0dcd499f04"
     },
     {
       "id": "Q2",
@@ -1130,7 +1142,7 @@
       "subtitle": "Avoiding fraud and street scalpers, TickPick buying, face-value paths, player and coach resale despite the NFL ban, team travel packages, beating the average resale price, trade-up challenges, charter flight logistics, and whether a $5,000 ticket is worth it",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Super Bowl seats come from a tightly carved allocation. Each competing team gets 17.5 percent, the host about 5 percent, and the other 29 clubs 1.2 percent each. The NFL routes the remaining 25.2 percent to hospitality partners such as NFL On Location and Prime Sport, which sell at market value. Face value starts near $950, but buyers can only reach it through season-holder raffles, roster allotments, sponsors, or contests. Brokers fill their boards from players, coaches, agents and team front-door deals, sometimes peeling seats off with $2,500 cash at pre-game parties. Reported resale floors ran from $3,500 to $4,500, with Ticketmaster listings up to $16,000 and other sites up to $30,000. Practitioners agree on two rules: stay on digital rails and distrust below-face offers. They split on whether prices sag toward kickoff, and on whether packages or a home couch deliver better value.",
+      "executive_summary": "Super Bowl seats come from a tightly carved allocation. Each competing team gets 17.5 percent, the host about 5 percent, and the other 29 clubs 1.2 percent each. The NFL routes the remaining 25.2 percent to hospitality partners such as NFL On Location and Prime Sport, which sell at market value. Face value starts near $950, but buyers can only reach it through season-holder raffles, roster allotments, sponsors, or contests. Brokers fill their boards from players, coaches, agents and team front-door deals, sometimes peeling seats off with $2,500 cash at pre-game parties. Reported resale floors ran from $3,500 to $4,500, with Ticketmaster listings up to $16,000 and other sites up to $30,000. Practitioners agree on two rules: stay on digital rails and distrust below-face offers. They split on whether prices sag toward kickoff, and on whether packages or a home couch deliver better value. [thumbsuprun — O-Sq4DDGKAY @ 00:04:02]",
       "key_metrics": [
         {
           "label": "Per-Team Super Bowl Allocation",
@@ -1138,7 +1150,7 @@
           "value": "17.5 percent per team, about 11,375 seats on a 65,000-ticket assumption",
           "confidence": "attributed_practitioner_claim",
           "context": "Shiraz walked the allocation math for Raymond James Stadium. Players and coaches get two seats each plus the option to buy up to 13 more at face value, and nearly a thousand seats go to roster and staff before season seat holders draw.",
-          "source": "thumbsuprun ([O-Sq4DDGKAY @ 00:00:27])"
+          "source": "[thumbsuprun — O-Sq4DDGKAY @ 00:00:27]"
         },
         {
           "label": "Broker Inventory Sourced From Players, Coaches and Agents",
@@ -1146,7 +1158,7 @@
           "value": "About 80 percent, with prices starting at $3,500 apiece",
           "confidence": "attributed_practitioner_claim",
           "context": "An anonymous broker told USA Today Sports that most of the seats listed that week came directly from players, coaches and their agents, even though the NFL bans the practice.",
-          "source": "24H SPORT ([pAU7eEVgp1A @ 00:00:40])"
+          "source": "[24H SPORT — pAU7eEVgp1A @ 00:00:40]"
         },
         {
           "label": "Face Value Versus Secondary Price",
@@ -1154,7 +1166,7 @@
           "value": "$950 face (players often hold $1,250 seats) versus about $4,000 on StubHub and TickPick",
           "confidence": "attributed_practitioner_claim",
           "context": "Seats in the players' price band were listed on secondary market sites for roughly three to four times face value.",
-          "source": "24H SPORT ([pAU7eEVgp1A @ 00:01:17])"
+          "source": "[24H SPORT — pAU7eEVgp1A @ 00:01:17]"
         },
         {
           "label": "Early-Season Seat-Rights Gamble",
@@ -1162,7 +1174,7 @@
           "value": "Nearly $4,300 for the rights; $11,300 total for two seats trading above $12,000 apiece",
           "confidence": "attributed_practitioner_claim",
           "context": "Ray Pena bought rights to two seats through Sports Illustrated early in the season and would have lost the money if the 49ers missed the game. Average resale was then above $9,000.",
-          "source": "ABC7 News Bay Area ([YZ3TuDNRcvw @ 00:00:54])"
+          "source": "[ABC7 News Bay Area — YZ3TuDNRcvw @ 00:00:54]"
         }
       ],
       "sections": [
@@ -1751,7 +1763,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "64a025061f6e89b3"
+      "revision": "2ce7a498f0a70a9f"
     },
     {
       "id": "Q3",
@@ -1765,7 +1777,7 @@
       "subtitle": "On Location VIP packages, the $2.5M all-access experience, Super Bowl suite contents, NFL London suites, hotel-style stadium design, fewer-but-pricier suites, entertainment tax deductions, and premium season seats at Allegiant and NBA arenas",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Super Bowl premium hospitality is sold as access, not seats. On Location president Paul Caine reports Super Bowl LX premium hospitality launched in May and sold out long before game week, with a thousand guests taken onto the field after the trophy ceremony, while the rest of the market reprices once the teams are set. Bloomberg ties price to matchup and venue, citing Super Bowl 58's average ticket of more than $9,000. GQ's Allegiant walkthrough brackets the ladder: $20,000 to $50,000 lower-bowl seats, $300,000 to $2.5 million suites and a $700,000 Wynn Field Club table. Forbes, Sportico and Morning Brew describe fewer, tiered suites kept as retained team revenue. Power Raider and Dave Chung run PSL and resale math around 10% fees, while MMG calls the Super Bowl one of the worst games to attend because the crowd is not die-hard.",
+      "executive_summary": "Super Bowl premium hospitality is sold as access, not seats. On Location president Paul Caine reports Super Bowl LX premium hospitality launched in May and sold out long before game week, with a thousand guests taken onto the field after the trophy ceremony, while the rest of the market reprices once the teams are set. Bloomberg ties price to matchup and venue, citing Super Bowl 58's average ticket of more than $9,000. GQ's Allegiant walkthrough brackets the ladder: $20,000 to $50,000 lower-bowl seats, $300,000 to $2.5 million suites and a $700,000 Wynn Field Club table. Forbes, Sportico and Morning Brew describe fewer, tiered suites kept as retained team revenue. Power Raider and Dave Chung run PSL and resale math around 10% fees, while MMG calls the Super Bowl one of the worst games to attend because the crowd is not die-hard. [Front Office Sports News — 6ufb5u4PcIQ @ 00:05:16]",
       "key_metrics": [
         {
           "label": "Super Bowl suite price range at Allegiant Stadium",
@@ -1773,7 +1785,7 @@
           "value": "$300,000 to $2.5 million",
           "confidence": "attributed_practitioner_claim",
           "context": "GQ host Clay Skipper's quoted range for a suite on Super Bowl Sunday at the 2024 Las Vegas Super Bowl.",
-          "source": "GQ ([nT-DpxVmqC0 @ 00:07:04])"
+          "source": "[GQ — nT-DpxVmqC0 @ 00:07:04]"
         },
         {
           "label": "Super Bowl 58 average ticket price",
@@ -1781,7 +1793,7 @@
           "value": "Over $9,000 average; $12,000 secondary; $5,000 to $7,000 cheapest",
           "confidence": "attributed_practitioner_claim",
           "context": "Rhonda Williams on the record-priced Las Vegas Super Bowl, which tripled the roughly $3,000 minimum of recent years.",
-          "source": "Bloomberg Television ([zXgujuB9yXw @ 00:01:31])"
+          "source": "[Bloomberg Television — zXgujuB9yXw @ 00:01:31]"
         },
         {
           "label": "Allegiant Stadium secondary PSL transaction fee",
@@ -1789,7 +1801,7 @@
           "value": "10% of the negotiated PSL price",
           "confidence": "attributed_practitioner_claim",
           "context": "Four seats at $16,000 each ($64,000) carry a $6,400 transaction fee on the secondary PSL marketplace.",
-          "source": "Power Raider ([o_WpoJl9phM @ 00:04:19])"
+          "source": "[Power Raider — o_WpoJl9phM @ 00:04:19]"
         },
         {
           "label": "SoFi terrace suite versus top-section ticket",
@@ -1797,7 +1809,7 @@
           "value": "$41,000 per game suite (no alcohol) = 221 tickets at $185",
           "confidence": "attributed_practitioner_claim",
           "context": "Per-game terrace suite price for the same week as a $185 top-section ticket against the 49ers.",
-          "source": "Morning Brew ([ow9KXpcvvEg @ 00:04:56])"
+          "source": "[Morning Brew — ow9KXpcvvEg @ 00:04:56]"
         }
       ],
       "sections": [
@@ -2416,7 +2428,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "05cfacc87a9dee02"
+      "revision": "6ce00232be162aea"
     },
     {
       "id": "Q4",
@@ -2430,7 +2442,7 @@
       "subtitle": "Paddock Club pricing and access across Singapore, Qatar, Silverstone, Abu Dhabi, Las Vegas, Melbourne and Montreal, team hospitality programs, pit-lane upgrades, Masters Club Magnolia, and merging travel with VIP event packages",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "F1 Paddock Club and its peers are sponsor-funded corporate rooms first and retail tickets second. Practitioners agree the buyer is the corporate host: Pit Stop Lab puts seats at up to $15,000 per weekend with most guests company-paid, and Kayvan Goes estimates about 30% of the room pays nothing. The baseline package is consistent everywhere: escorted garage tour, pit lane walk, all-inclusive catering over the pit lane. Street mechanics turn on race selection and timing, from €10,000-€20,000 Paddock tickets and €25,000 drive-in tiers to Melbourne's $600 Champions Club versus $6,000 Red Bull Pit Lane, plus queuing 35-40 minutes early and booking travel in one transaction. The sharpest disagreement is value: Mercedes-AMG PETRONAS sells hospitality as partner retention, while Kayvan Goes scores networking 1 out of 10 and would pay €200 at most.",
+      "executive_summary": "F1 Paddock Club and its peers are sponsor-funded corporate rooms first and retail tickets second. Practitioners agree the buyer is the corporate host: Pit Stop Lab puts seats at up to $15,000 per weekend with most guests company-paid, and Kayvan Goes estimates about 30% of the room pays nothing. The baseline package is consistent everywhere: escorted garage tour, pit lane walk, all-inclusive catering over the pit lane. Street mechanics turn on race selection and timing, from €10,000-€20,000 Paddock tickets and €25,000 drive-in tiers to Melbourne's $600 Champions Club versus $6,000 Red Bull Pit Lane, plus queuing 35-40 minutes early and booking travel in one transaction. The sharpest disagreement is value: Mercedes-AMG PETRONAS sells hospitality as partner retention, while Kayvan Goes scores networking 1 out of 10 and would pay €200 at most. [Pit Stop Lab — qjr3BHunOxo @ 00:01:54]",
       "key_metrics": [
         {
           "label": "Paddock Club seat price ceiling",
@@ -2438,7 +2450,7 @@
           "value": "Up to $15,000 per single race weekend",
           "confidence": "attributed_practitioner_claim",
           "context": "Pit Stop Lab's figure for a Paddock Club seat, alongside 65,000 guests and over $450M in revenue.",
-          "source": "Pit Stop Lab ([qjr3BHunOxo @ 00:00:00])"
+          "source": "[Pit Stop Lab — qjr3BHunOxo @ 00:00:00]"
         },
         {
           "label": "Networking score out of 10",
@@ -2446,7 +2458,7 @@
           "value": "1 out of 10 (68/100 overall)",
           "confidence": "attributed_practitioner_claim",
           "context": "Kayvan Goes scored the Paddock Club across 10 categories; networking was the lowest at 1.",
-          "source": "Kayvan Goes ([2UDtC8EP8GA @ 00:24:42])"
+          "source": "[Kayvan Goes — 2UDtC8EP8GA @ 00:24:42]"
         },
         {
           "label": "Share of guests who do not pay",
@@ -2454,7 +2466,7 @@
           "value": "About 30%",
           "confidence": "attributed_practitioner_claim",
           "context": "Kayvan Goes's estimate of Paddock Club guests attending without paying for their ticket.",
-          "source": "Kayvan Goes ([2UDtC8EP8GA @ 00:21:38])"
+          "source": "[Kayvan Goes — 2UDtC8EP8GA @ 00:21:38]"
         },
         {
           "label": "Cross-border ticket arbitrage spread",
@@ -2462,7 +2474,7 @@
           "value": "$5,000 in the US vs about $1,000 in Paris (5x)",
           "confidence": "attributed_practitioner_claim",
           "context": "John Allen's Taylor Swift example of US prices running five times European prices.",
-          "source": "Tickets To Travel Podcast ([pugjl3jzpWU @ 00:11:14])"
+          "source": "[Tickets To Travel Podcast — pugjl3jzpWU @ 00:11:14]"
         }
       ],
       "sections": [
@@ -3081,7 +3093,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "24f3a8e149341a80"
+      "revision": "e657deeb4887b48b"
     },
     {
       "id": "Q5",
@@ -3095,7 +3107,7 @@
       "subtitle": "Masters ballot vs. packages and the secondary-resale ban, Wimbledon debentures, US Open ticket tiers, UFC On Location VIP and first-event buying tips, Coachella sell-outs, CFP championship pricing, and championship ticket-stub collecting",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners covering the Masters, UFC, US Open, Wimbledon, Coachella and the CFP title game agree on one split. Augusta is an official-channel-only lockbox. Everything else runs on resale and premium hospitality. Stated Masters ballot odds range from under 1% (Sports Travel Tom) to 3-5% (Gameday Guides). The ballot allows one application per household inside a June 1-20 window. Brokers still rent tournament badges for up to four grand a day, even as Augusta voids tickets at the gate with RFID tracking. College final listings topped $3,000 in the nosebleeds, yet an IU economist says nine times out of ten prices fall near game time. UFC VIP buyers report three-minute entry, free food and fighter access. Those packages range from Prodigy Slots' break-even math to PowerBombClub's invite-only $80,000 Elite Plus pairs. Disagreements center on face value, when to buy, and whether expensive tennis seats are worth anything.",
+      "executive_summary": "Practitioners covering the Masters, UFC, US Open, Wimbledon, Coachella and the CFP title game agree on one split. Augusta is an official-channel-only lockbox. Everything else runs on resale and premium hospitality. Stated Masters ballot odds range from under 1% (Sports Travel Tom) to 3-5% (Gameday Guides). The ballot allows one application per household inside a June 1-20 window. Brokers still rent tournament badges for up to four grand a day, even as Augusta voids tickets at the gate with RFID tracking. College final listings topped $3,000 in the nosebleeds, yet an IU economist says nine times out of ten prices fall near game time. UFC VIP buyers report three-minute entry, free food and fighter access. Those packages range from Prodigy Slots' break-even math to PowerBombClub's invite-only $80,000 Elite Plus pairs. Disagreements center on face value, when to buy, and whether expensive tennis seats are worth anything. [Gameday Guides — LtTBm2wHjoE @ 00:01:59]",
       "key_metrics": [
         {
           "label": "Masters ballot success odds",
@@ -3103,7 +3115,7 @@
           "value": "Less than 1% chance of success",
           "confidence": "attributed_practitioner_claim",
           "context": "Sports Travel Tom's stated odds of winning the Masters ballot, given the volume of applicants.",
-          "source": "Sports Travel Tom ([iKAz6YJRTXI @ 00:01:43])"
+          "source": "[Sports Travel Tom — iKAz6YJRTXI @ 00:01:43]"
         },
         {
           "label": "Wimbledon Center Court debenture price",
@@ -3111,7 +3123,7 @@
           "value": "More than $275,000 for 2026-2030, a 75% profit on previous prices",
           "confidence": "attributed_practitioner_claim",
           "context": "The cost of a five-year guaranteed Center Court seat package, which buyers now treat as a tradable asset.",
-          "source": "Firstpost ([R9QNsXzjvxU @ 00:02:22])"
+          "source": "[Firstpost — R9QNsXzjvxU @ 00:02:22]"
         },
         {
           "label": "CFP title game nosebleed floor price",
@@ -3119,7 +3131,7 @@
           "value": "More than $3,000 starting price; up to $20,000 at the 50-yard line",
           "confidence": "attributed_practitioner_claim",
           "context": "Resale listings across StubHub, Ticketmaster and SeatGeek for the IU vs Miami national championship.",
-          "source": "WTHR ([OSa-CK_qebs @ 00:00:01])"
+          "source": "[WTHR — OSa-CK_qebs @ 00:00:01]"
         },
         {
           "label": "UFC front-row VIP pair cost",
@@ -3127,7 +3139,7 @@
           "value": "46,747.22 Canadian (roughly $35,000 American) for two tickets",
           "confidence": "attributed_practitioner_claim",
           "context": "Troydan's front-row cage-side VIP package, with weigh-in stage access and private transportation, at T-Mobile Arena.",
-          "source": "Troydan ([0jqhQFvHHcc @ 00:00:32])"
+          "source": "[Troydan — 0jqhQFvHHcc @ 00:00:32]"
         }
       ],
       "sections": [
@@ -3746,7 +3758,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "e3da98be953da399"
+      "revision": "ad81898ba0772bfc"
     },
     {
       "id": "Q6",
@@ -3760,7 +3772,7 @@
       "subtitle": "PSL mechanics and pricing ($500 to $50,000) for the Broncos, Browns, Bills, Commanders, Vikings, Rams, Bears and Falcons, the case against PSLs, PSL secondary marketplaces, and season-ticket waitlists",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree a personal seat license buys zero tickets. It is a one-time fee for the right, and the obligation, to buy season tickets for one specific seat, and it is forfeited if renewals stop. Teams favor PSLs because the cash arrives during construction and escapes the NFL's 34% ticket-revenue share, and 21 to 22 NFL teams now use them. Buffalo sold over 53,000 licenses priced from $750 to $50,000 for roughly $262 million gross. On the street, TicketWire buyers skip 20-plus-year waitlists by using team-linked marketplaces, pslsource.com, and Facebook groups, and their lowball offers saved $3,000 to $4,000. The economics hinge on 10% ten-year financing, 12%-per-side resale fees, and recouping costs by selling individual games. Practitioners split on whether licenses behave like appreciating real estate or a one-way bet where the team's downside is capped at zero.",
+      "executive_summary": "Practitioners agree a personal seat license buys zero tickets. It is a one-time fee for the right, and the obligation, to buy season tickets for one specific seat, and it is forfeited if renewals stop. Teams favor PSLs because the cash arrives during construction and escapes the NFL's 34% ticket-revenue share, and 21 to 22 NFL teams now use them. Buffalo sold over 53,000 licenses priced from $750 to $50,000 for roughly $262 million gross. On the street, TicketWire buyers skip 20-plus-year waitlists by using team-linked marketplaces, pslsource.com, and Facebook groups, and their lowball offers saved $3,000 to $4,000. The economics hinge on 10% ten-year financing, 12%-per-side resale fees, and recouping costs by selling individual games. Practitioners split on whether licenses behave like appreciating real estate or a one-way bet where the team's downside is capped at zero. [JCFB — Dl5FeuC7tUA @ 00:03:05]",
       "key_metrics": [
         {
           "label": "Bills PSL Gross Proceeds",
@@ -3768,7 +3780,7 @@
           "value": "Approximately $262 million gross, roughly $259 million net, across over 53,000 licenses",
           "confidence": "attributed_practitioner_claim",
           "context": "Buffalo sold out its entire offered PSL inventory by December 2025. Quarterly reports to the state showed the gross figure, which beat the team's original $225 million target.",
-          "source": "THE MARKUP FILES ([rT4gQkoEVDI @ 00:01:40])"
+          "source": "[THE MARKUP FILES — rT4gQkoEVDI @ 00:01:40]"
         },
         {
           "label": "Raiders PSL Resale Fee Load",
@@ -3776,7 +3788,7 @@
           "value": "12% seller fee plus 12% buyer fee, $250 minimum; a $10,000 sale nets the seller $8,800 and costs the buyer $11,200",
           "confidence": "attributed_practitioner_claim",
           "context": "Fee structure from the Raiders' official marketplace FAQ. It works out to almost $2,400 in combined fees on a single $10,000 transaction.",
-          "source": "THE MARKUP FILES ([rT4gQkoEVDI @ 00:12:53])"
+          "source": "[THE MARKUP FILES — rT4gQkoEVDI @ 00:12:53]"
         },
         {
           "label": "Unshared NFL Ticket Revenue Advantage",
@@ -3784,7 +3796,7 @@
           "value": "34% of each team's ticket revenue is shared with other teams; PSL revenue is not",
           "confidence": "attributed_practitioner_claim",
           "context": "Sports economist Victor Matheson explains why owners sell PSLs instead of raising ticket prices: the money comes in early and does not go to the league.",
-          "source": "9NEWS ([s4p8gnL-WFw @ 00:01:12])"
+          "source": "[9NEWS — s4p8gnL-WFw @ 00:01:12]"
         },
         {
           "label": "Offer-Route Savings on Resale PSLs",
@@ -3792,7 +3804,7 @@
           "value": "About $3,000 to $4,000 saved by making an offer instead of paying asking price",
           "confidence": "attributed_practitioner_claim",
           "context": "Shawn put a lowball offer on resale club-seat licenses through a seat license marketplace, and the seller accepted it.",
-          "source": "TicketWire ([M80btlo7xJc @ 00:01:48])"
+          "source": "[TicketWire — M80btlo7xJc @ 00:01:48]"
         }
       ],
       "sections": [
@@ -4427,7 +4439,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "6747ad2be46058f9"
+      "revision": "eb9306b7a0400579"
     },
     {
       "id": "Q7",
@@ -4441,7 +4453,7 @@
       "subtitle": "Broker views on World Cup pricing, FIFA hospitality and Pavilion vs. general admission, secondary-market frustrations and invalid tickets, scalping in Qatar, SeatGeek tips, scam avoidance, tournament price escalation, and Inter Miami/Messi price spikes",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Brokers, platform staff, street sellers and hospitality buyers agree that World Cup pricing is set match by match: Portugal, Argentina, Mexico and Messi fixtures command the premium, while San Francisco and some Kansas City games offer sub-$300 openings. The Houston broker treats the tournament like a Super Bowl, says buy now, and undercuts StubHub-style sites that skim 15 to 20 percent from buyer and seller. In Doha, a reseller flipped 62-to-250-euro Argentina tickets for 700 to 900 euros despite fines of up to ten times face value. Delivery is the failure point, with StubHub and Viagogo buyers stranded outside stadiums. Hospitality runs from $1,400 entry packages to $100,000 seats. Buyers praise the unlimited food and two-hour post-match lounges, but the AwayDays host found an oversold $2,000 Champions Club with guests eating off bins. Senior Travel World frames hospitality as a predictable-cost upgrade.",
+      "executive_summary": "Brokers, platform staff, street sellers and hospitality buyers agree that World Cup pricing is set match by match: Portugal, Argentina, Mexico and Messi fixtures command the premium, while San Francisco and some Kansas City games offer sub-$300 openings. The Houston broker treats the tournament like a Super Bowl, says buy now, and undercuts StubHub-style sites that skim 15 to 20 percent from buyer and seller. In Doha, a reseller flipped 62-to-250-euro Argentina tickets for 700 to 900 euros despite fines of up to ten times face value. Delivery is the failure point, with StubHub and Viagogo buyers stranded outside stadiums. Hospitality runs from $1,400 entry packages to $100,000 seats. Buyers praise the unlimited food and two-hour post-match lounges, but the AwayDays host found an oversold $2,000 Champions Club with guests eating off bins. Senior Travel World frames hospitality as a predictable-cost upgrade. [Reuters — 2mMyznWPgpc @ 00:02:10]",
       "key_metrics": [
         {
           "label": "Secondary Site Fee Load",
@@ -4449,7 +4461,7 @@
           "value": "About 15 to 20 percent, charged to both buyer and seller",
           "confidence": "attributed_practitioner_claim",
           "context": "The Houston broker said StubHub and other secondary sites charge fees on both sides, and pitched local broker inventory as the way to save the client those fees.",
-          "source": "KPRC 2 Click2Houston ([UVUOSv2U_BM @ 00:05:31])"
+          "source": "[KPRC 2 Click2Houston — UVUOSv2U_BM @ 00:05:31]"
         },
         {
           "label": "Hospitality Entry Price",
@@ -4457,7 +4469,7 @@
           "value": "Packages start at $1,400",
           "confidence": "attributed_practitioner_claim",
           "context": "The starting price for ticket-inclusive hospitality packages across all three host nations, covering premium seating, food and beverage.",
-          "source": "Adventure & Sports ([qSTxMUdp-ro @ 00:00:16])"
+          "source": "[Adventure & Sports — qSTxMUdp-ro @ 00:00:16]"
         },
         {
           "label": "Doha Street Flip Spread",
@@ -4465,7 +4477,7 @@
           "value": "Bought at 62 to 250 euros, resold at 700 to 900 euros",
           "confidence": "attributed_practitioner_claim",
           "context": "An anonymous French reseller told Reuters how much they made flipping an Argentina match ticket on the Qatar black market.",
-          "source": "Reuters ([2mMyznWPgpc @ 00:02:10])"
+          "source": "[Reuters — 2mMyznWPgpc @ 00:02:10]"
         },
         {
           "label": "Final Secondary Sale Average",
@@ -4473,7 +4485,7 @@
           "value": "SeatGeek seven-day average final sale price above $11,000",
           "confidence": "attributed_practitioner_claim",
           "context": "A final-week market snapshot, with average active listings above $18,000 and a few FIFA-platform listings near $32,000.",
-          "source": "Lessons Untold ([Je00xGIU3m0 @ 00:00:22])"
+          "source": "[Lessons Untold — Je00xGIU3m0 @ 00:00:22]"
         }
       ],
       "sections": [
@@ -5070,7 +5082,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "77fe3948598a621f"
+      "revision": "a7e8426e6b953e14"
     },
     {
       "id": "Q8",
@@ -5084,7 +5096,7 @@
       "subtitle": "Ticketmaster vs. StubHub vs. SeatGeek, legitimacy checks for resale sites, SafeTix rotating barcodes, Apple Wallet adds and transfers, barcode fixes, phone-to-phone transfers, and refund policies for cancelled and postponed events",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Ticketmaster is the custody layer: Nexustech, Patchwave and thumbsuprun all treat the account, not Apple Wallet, as the real ticket, and even StubHub-bought BTS seats arrive as Ticketmaster transfers. The street flow is My Events, Transfer, select seats, OTP check, recipient email or phone, then the buyer clicks accept and the sender's barcodes die. Numbers that matter: SafeTix codes rotate every 15 seconds, barcodes surface 24 to 48 hours out, transfer deadlines typically sit at 72 hours, and Ticketmaster's refund plan offered up to 150% concert cash, 60-day postponement triggers and 30-day processing. Practitioners split on whether Apple Wallet sharing can move a ticket at all, on website versus app for bulk sends, and on refunds: direct Ticketmaster buyers got cash for postponed shows while StubHub offered vouchers and Vivid Seats called sales final.",
+      "executive_summary": "Ticketmaster is the custody layer: Nexustech, Patchwave and thumbsuprun all treat the account, not Apple Wallet, as the real ticket, and even StubHub-bought BTS seats arrive as Ticketmaster transfers. The street flow is My Events, Transfer, select seats, OTP check, recipient email or phone, then the buyer clicks accept and the sender's barcodes die. Numbers that matter: SafeTix codes rotate every 15 seconds, barcodes surface 24 to 48 hours out, transfer deadlines typically sit at 72 hours, and Ticketmaster's refund plan offered up to 150% concert cash, 60-day postponement triggers and 30-day processing. Practitioners split on whether Apple Wallet sharing can move a ticket at all, on website versus app for bulk sends, and on refunds: direct Ticketmaster buyers got cash for postponed shows while StubHub offered vouchers and Vivid Seats called sales final. [Gadget Tune — 8yXxF_U1uek @ 00:01:13]",
       "key_metrics": [
         {
           "label": "SafeTix Barcode Rotation Interval",
@@ -5092,7 +5104,7 @@
           "value": "Dynamic code changes every 15 seconds",
           "confidence": "attributed_practitioner_claim",
           "context": "Security measure rolled out after cloning and fraud complaints, including the Bad Bunny entry failure where buyers got a full refund plus 20% compensation.",
-          "source": "Paso a paso ([EwQdnuSrWAo @ 00:00:18])"
+          "source": "[Paso a paso — EwQdnuSrWAo @ 00:00:18]"
         },
         {
           "label": "Barcode Release Window",
@@ -5100,7 +5112,7 @@
           "value": "24 to 48 hours before the event",
           "confidence": "attributed_practitioner_claim",
           "context": "Barcodes for some events are withheld until close to the date to prevent ticket fraud; My Events shows a notice when this applies.",
-          "source": "Helpful Solutions ([hNlTOy1daSA @ 00:00:19])"
+          "source": "[Helpful Solutions — hNlTOy1daSA @ 00:00:19]"
         },
         {
           "label": "Typical Transfer Deadline",
@@ -5108,7 +5120,7 @@
           "value": "72 hours before the event starts",
           "confidence": "attributed_practitioner_claim",
           "context": "Many events now set transfer cutoffs, and dynamically priced tickets may carry transfer restrictions aimed at scalping.",
-          "source": "Gadget Tune ([8yXxF_U1uek @ 00:01:13])"
+          "source": "[Gadget Tune — 8yXxF_U1uek @ 00:01:13]"
         },
         {
           "label": "Concert Cash Credit Ceiling",
@@ -5116,7 +5128,7 @@
           "value": "Up to 150% of the ticket price",
           "confidence": "attributed_practitioner_claim",
           "context": "Offered as an alternative to a cash refund on cancelled events under Ticketmaster's revised refund program; unclear whether fees were included.",
-          "source": "thumbsuprun ([s9mNdqH694I @ 00:03:09])"
+          "source": "[thumbsuprun — s9mNdqH694I @ 00:03:09]"
         }
       ],
       "sections": [
@@ -5735,7 +5747,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "357bd4f3d2314a31"
+      "revision": "999b73823d3d1ae6"
     },
     {
       "id": "Q9",
@@ -5749,7 +5761,7 @@
       "subtitle": "AXS app fixes, missing tickets and delivery methods, AXS-to-SeatGeek and Ticketmaster transfers, PromoTix event setup, Logitix event detail pages, Fastweigh repricing, s-ticket box office, and support-ticket and bulk order intake",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds.",
+      "executive_summary": "AXS and back-office ticketing operators converge on hard rules: the phone app holds the entry credential, the purchase email controls whether inventory appears, and any trustworthy transfer voids the old QR code. AXS cannot push tickets straight into Ticketmaster, so practitioners list on StubHub or SeatGeek or sell and rebuy, and delivery-method changes go only through live chat. PromoTix runs shared inventory caps, daisy-chained price tiers, will-call comps, and a 5% or 10% organizer fee hidden inside the service fee line. Logitix One pushes inventory to marketplaces through mass edit, mass apply, and one-click activation, while s-ticket and Zippykind cover door scans, refunds, and 1,000-row imports. The split: Guide Gurus describes an AXS-to-SeatGeek claim-code transfer, while AidensGotGuides treats cross-platform moves as resale workarounds. [AidensGotGuides — xEM0K5YLBZk @ 00:02:09]",
       "key_metrics": [
         {
           "label": "Organizer Add-On Fee Bundled Into Service Fees",
@@ -5757,7 +5769,7 @@
           "value": "5% or 10% on top of ticket price",
           "confidence": "attributed_practitioner_claim",
           "context": "PromoTix lets organizers add their own percentage that buyers see only as part of one service fees line item, so a $20 ticket clears above face value.",
-          "source": "PromoTix ([IdHpcPxQTfU @ 00:10:46])"
+          "source": "[PromoTix — IdHpcPxQTfU @ 00:10:46]"
         },
         {
           "label": "Automatic Confirmation Email Resend Window",
@@ -5765,7 +5777,7 @@
           "value": "24 hours before event start",
           "confidence": "attributed_practitioner_claim",
           "context": "PromoTix re-sends every previously issued confirmation email so buyers stop flooding the organizer with lost-ticket requests in the final hour.",
-          "source": "PromoTix ([IdHpcPxQTfU @ 00:17:15])"
+          "source": "[PromoTix — IdHpcPxQTfU @ 00:17:15]"
         },
         {
           "label": "Bulk Ticket Import Row Cap Per File",
@@ -5773,7 +5785,7 @@
           "value": "Up to 1,000 rows per file",
           "confidence": "attributed_practitioner_claim",
           "context": "Zippykind's Data Importer auto-maps spreadsheet columns, saves mapping templates, and holds tickets off the map for a minute or two while coordinates generate.",
-          "source": "Zippykind ([OaCa2-zmCe8 @ 00:00:51])"
+          "source": "[Zippykind — OaCa2-zmCe8 @ 00:00:51]"
         },
         {
           "label": "AXS Tickets App Footprint",
@@ -5781,7 +5793,7 @@
           "value": "Over 10 million downloads, 3.9-star rating",
           "confidence": "attributed_practitioner_claim",
           "context": "Web Mind cites the AXS Tickets app install base and store rating while walking through concert and sports booking on mobile.",
-          "source": "Web Mind ([RDQeHkadlqk @ 00:00:16])"
+          "source": "[Web Mind — RDQeHkadlqk @ 00:00:16]"
         }
       ],
       "sections": [
@@ -6386,7 +6398,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "fab6b62fab341f9f"
+      "revision": "786c84a4b7f533de"
     },
     {
       "id": "Q10",
@@ -6400,7 +6412,7 @@
       "subtitle": "BOTS Act grey zones, the DOJ/FTC case over 1,300 accounts, FTC suits against Live Nation/Ticketmaster and resellers, fee disclosure rules, California's AB1720 price cap, the Massachusetts resale law, refund disputes, BBB industry insight, and a local broker collapse",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one line: reselling, even at steep markups, is broadly legal, but defeating a posted purchase limit is what the 2016 BOTS Act punishes, with civil penalties now above $53,000 per violation. Enforcement sat idle until January 2021, when three New York brokers drew a $31 million judgment and paid about $3.7 million. The new wave targets account armies, not just software: Key Investment Group allegedly used 49 accounts for 273 Eras Tour tickets against a six-ticket cap, and REPS allegedly ran up to 40 accounts per name, proxies, multi-session browsers and an error bible to spend $1.3 billion and clear $120.8 million. The live fight is whether real humans on real accounts count as circumvention, while California's AB 1720 debate splits venues and artists against StubHub and a fraud criminologist over 10% resale caps.",
+      "executive_summary": "Practitioners converge on one line: reselling, even at steep markups, is broadly legal, but defeating a posted purchase limit is what the 2016 BOTS Act punishes, with civil penalties now above $53,000 per violation. Enforcement sat idle until January 2021, when three New York brokers drew a $31 million judgment and paid about $3.7 million. The new wave targets account armies, not just software: Key Investment Group allegedly used 49 accounts for 273 Eras Tour tickets against a six-ticket cap, and REPS allegedly ran up to 40 accounts per name, proxies, multi-session browsers and an error bible to spend $1.3 billion and clear $120.8 million. The live fight is whether real humans on real accounts count as circumvention, while California's AB 1720 debate splits venues and artists against StubHub and a fraud criminologist over 10% resale caps. [Hustle Audit — NOBp14Qcy_8 @ 00:05:59]",
       "key_metrics": [
         {
           "label": "REPS Alleged Ticket Spend And Profit Since 2022",
@@ -6408,7 +6420,7 @@
           "value": "$1.3 billion spent on 18.5 million tickets; at least $120.8 million profit",
           "confidence": "attributed_practitioner_claim",
           "context": "DOJ complaint filed October 15 on an FTC referral against San Diego broker Reps and Company, as walked through by Dot Detective; REPS denies it and no court has ruled.",
-          "source": "Dot Detective ([7SSPFtppfGE @ 00:00:17])"
+          "source": "[Dot Detective — 7SSPFtppfGE @ 00:00:17]"
         },
         {
           "label": "BOTS Act Civil Penalty Per Violation",
@@ -6416,7 +6428,7 @@
           "value": "Started around $16,000; now above $53,000 per violation",
           "confidence": "attributed_practitioner_claim",
           "context": "Violations are treated as unfair or deceptive acts under the FTC Act, with the penalty inflation-adjusted upward since the 2016 signing.",
-          "source": "Hustle Audit ([NOBp14Qcy_8 @ 00:02:51])"
+          "source": "[Hustle Audit — NOBp14Qcy_8 @ 00:02:51]"
         },
         {
           "label": "First-Ever BOTS Act Judgment Versus Cash Collected",
@@ -6424,7 +6436,7 @@
           "value": "More than $31 million judged; about $3.7 million actually paid",
           "confidence": "attributed_practitioner_claim",
           "context": "January 2021 FTC cases against three New York brokers accused of grabbing more than 150,000 tickets; most of the penalty was suspended on inability to pay.",
-          "source": "Hustle Audit ([NOBp14Qcy_8 @ 00:03:44])"
+          "source": "[Hustle Audit — NOBp14Qcy_8 @ 00:03:44]"
         },
         {
           "label": "Key Investment Group Eras Tour Account Swarm",
@@ -6432,7 +6444,7 @@
           "value": "49 accounts, 273 tickets against a six-per-person limit",
           "confidence": "attributed_practitioner_claim",
           "context": "FTC allegation against the Maryland broker trading as Epic Seats, which says it used no bots and so did not violate the act.",
-          "source": "Hustle Audit ([NOBp14Qcy_8 @ 00:05:27])"
+          "source": "[Hustle Audit — NOBp14Qcy_8 @ 00:05:27]"
         }
       ],
       "sections": [
@@ -7053,7 +7065,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "c6f58a8ec5cc04f9"
+      "revision": "895d01ca83593d4d"
     },
     {
       "id": "Q11",
@@ -7067,7 +7079,7 @@
       "subtitle": "Pollstar tour grosses, artist share, 9-second sell-outs, dynamic and Official Platinum pricing, Eras Tour and Cowboy Carter case studies, the Ticketmaster crash, fee stacks after face value, and promoter resale cuts",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the concert price war is fought over the gap between polite face value and what the market will bear. More than half of major-event inventory never reaches public sale, brokers historically captured markups averaging 49%, and Live Nation CEO Michael Rapino openly tells artists to price the house better. Artists sign off on dynamic and Official Platinum pricing, which now converts pre-sale seats mid-checkout, turning a $299 floor seat into $799. Fees stack separately: a 27% average primary fee in GAO's sample, 40% to 82% in artist testimony, scaling with ticket price and rebated to venues. The disagreements center on blame and mechanism. Ticketmaster denies algorithmic surge pricing, while promoters and buyers describe millisecond repricing. Brokers also face fee drag on every resale and outright losses when demand collapses, as Beyonce's $35 resale floor showed.",
+      "executive_summary": "Practitioners agree the concert price war is fought over the gap between polite face value and what the market will bear. More than half of major-event inventory never reaches public sale, brokers historically captured markups averaging 49%, and Live Nation CEO Michael Rapino openly tells artists to price the house better. Artists sign off on dynamic and Official Platinum pricing, which now converts pre-sale seats mid-checkout, turning a $299 floor seat into $799. Fees stack separately: a 27% average primary fee in GAO's sample, 40% to 82% in artist testimony, scaling with ticket price and rebated to venues. The disagreements center on blame and mechanism. Ticketmaster denies algorithmic surge pricing, while promoters and buyers describe millisecond repricing. Brokers also face fee drag on every resale and outright losses when demand collapses, as Beyonce's $35 resale floor showed. [Follow The Why — cmeE4rZAlVk @ 00:05:54]",
       "key_metrics": [
         {
           "label": "Major-event tickets that never reach the public sale",
@@ -7075,7 +7087,7 @@
           "value": "54% (16% insider holds + 38% pre-sales)",
           "confidence": "attributed_practitioner_claim",
           "context": "New York Attorney General three-year investigation average across major events; pre-sales alone consumed up to 70% at some top shows",
-          "source": "Follow The Why ([cmeE4rZAlVk @ 00:00:52])"
+          "source": "[Follow The Why — cmeE4rZAlVk @ 00:00:52]"
         },
         {
           "label": "Platinum share and average price on the 2022 Springsteen tour",
@@ -7083,7 +7095,7 @@
           "value": "About 11% platinum; $262 average ticket; some platinum seats at $5,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Ticketmaster's own defense of platinum pricing when Springsteen seats hit $5,000",
-          "source": "Follow The Why ([cmeE4rZAlVk @ 00:05:54])"
+          "source": "[Follow The Why — cmeE4rZAlVk @ 00:05:54]"
         },
         {
           "label": "Promoter margin on concert revenue",
@@ -7091,7 +7103,7 @@
           "value": "1% to 5% of all show revenue; artists take 85% to 90% on bigger shows",
           "confidence": "attributed_practitioner_claim",
           "context": "Independent promoter's account of show-level economics at Live Nation and for promoters generally",
-          "source": "Making It Network ([zwZDxD4dEpY @ 00:08:44])"
+          "source": "[Making It Network — zwZDxD4dEpY @ 00:08:44]"
         },
         {
           "label": "Ticketmaster fee add-on reported by a touring band",
@@ -7099,7 +7111,7 @@
           "value": "Typically 40% to 50% on top of base price; one show hit 82%",
           "confidence": "attributed_practitioner_claim",
           "context": "Clyde Lawrence's Senate testimony, replayed and analyzed; the band does not know the fee until on-sale",
-          "source": "Scott Cramer ([kFsH01UthzA @ 00:08:46])"
+          "source": "[Scott Cramer — kFsH01UthzA @ 00:08:46]"
         }
       ],
       "sections": [
@@ -7704,7 +7716,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "7832687c9dfa57c3"
+      "revision": "4256afb91485d357"
     },
     {
       "id": "Q12",
@@ -7718,7 +7730,7 @@
       "subtitle": "Predicting profitability before buying, venue-based and sell-through-based event selection, getting more tickets past queues, Amex/Citi presale access, scaling to five-figure months, reselling season tickets four ways, buying and cancelling season tickets, and futures odds for playoff demand",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Ticket flippers converge on one rule: buy where demand outruns seats. Ticket Flipping and Emmanuel Ak both steer operators away from headline stadium acts toward small venues, weekend dates and hometown shows. They screen those events with Spotify listeners and live inventory counts, and both work off a 25% margin benchmark or better. The street mechanics are concrete: buy just behind Ticketmaster price breaks, set Flare drop and price alerts, divide remaining tickets by capacity, and check StubHub while seats sit in the cart. Amex and Citi card presales open early access; 850 Club Credit turned $150 floor seats into roughly $390 resales. Season-ticket holder thumbsuprun says the playoffs are where the real money is made. The split is on timing: Ticket Flipping buys late on confirmed scarcity, while Emmanuel Ak buys at release in volume across roughly 70 proxied accounts.",
+      "executive_summary": "Ticket flippers converge on one rule: buy where demand outruns seats. Ticket Flipping and Emmanuel Ak both steer operators away from headline stadium acts toward small venues, weekend dates and hometown shows. They screen those events with Spotify listeners and live inventory counts, and both work off a 25% margin benchmark or better. The street mechanics are concrete: buy just behind Ticketmaster price breaks, set Flare drop and price alerts, divide remaining tickets by capacity, and check StubHub while seats sit in the cart. Amex and Citi card presales open early access; 850 Club Credit turned $150 floor seats into roughly $390 resales. Season-ticket holder thumbsuprun says the playoffs are where the real money is made. The split is on timing: Ticket Flipping buys late on confirmed scarcity, while Emmanuel Ak buys at release in volume across roughly 70 proxied accounts. [Ticket Flipping — hw92haJDs9Y @ 00:02:23]",
       "key_metrics": [
         {
           "label": "Per-Ticket Margin Benchmark",
@@ -7726,7 +7738,7 @@
           "value": "25% on every ticket, aiming for 9 of 10 tickets selling well",
           "confidence": "attributed_practitioner_claim",
           "context": "Ticket Flipping calls 25% a conservative target and says hitting it on every buy is not rocket science.",
-          "source": "Ticket Flipping ([JwHo6if-9Wo @ 00:09:05])"
+          "source": "[Ticket Flipping — JwHo6if-9Wo @ 00:09:05]"
         },
         {
           "label": "Rush Cart-to-StubHub Spread",
@@ -7734,7 +7746,7 @@
           "value": "About $300 cost vs about $570 listed = $270 profit per ticket",
           "confidence": "attributed_practitioner_claim",
           "context": "Emmanuel Ak checked StubHub while the Rush seats were still sitting in his cart, before he paid.",
-          "source": "Emmanuel Ak ([RsyNgibgVJY @ 00:24:33])"
+          "source": "[Emmanuel Ak — RsyNgibgVJY @ 00:24:33]"
         },
         {
           "label": "Amex Presale Floor Flip",
@@ -7742,7 +7754,7 @@
           "value": "4 floor seats at about $150 each; 2 resold at about $390 each",
           "confidence": "attributed_practitioner_claim",
           "context": "Calvin Russell bought through an Amex presale for a Drake and Migos show, kept two seats and sold two.",
-          "source": "850 Club Credit ([p8CMjg4a_CI @ 00:04:17])"
+          "source": "[850 Club Credit — p8CMjg4a_CI @ 00:04:17]"
         },
         {
           "label": "Playoff Upper-Bowl Resale",
@@ -7750,7 +7762,7 @@
           "value": "About $180 cost resold for over $1,500 by Game 6",
           "confidence": "attributed_practitioner_claim",
           "context": "thumbsuprun reported resale of Bucks Finals upper-bowl season seats.",
-          "source": "thumbsuprun ([sQtHQZ6UoRM @ 00:08:00])"
+          "source": "[thumbsuprun — sQtHQZ6UoRM @ 00:08:00]"
         }
       ],
       "sections": [
@@ -8050,12 +8062,12 @@
       "pull_quote": "\"The price break seats are always going to make more money and let you make more profit than the seats in front of them.\" — Ticket Flipping (GORTWFnPPt0 @ 00:04:44).",
       "diagram_id": "diag-08-reseller-four-week-roadmap",
       "action_checklist": [
-        "Turn on the seat heat map and buy just behind the price break, such as $89 seats listed at $110 to $115 (Ticket Flipping, GORTWFnPPt0 @ 00:03:18).",
-        "Filter for 30 to 500 tickets left, Spotify popularity above 49 and an onsale at least a month old before buying (Ticket Flipping, hw92haJDs9Y @ 00:04:48).",
-        "Check Spotify monthly listeners and top cities against venue capacity before committing capital (Emmanuel Ak, RsyNgibgVJY @ 00:06:57).",
-        "Set drop alerts on sold-out sections and secondary price alerts below the current market price (Ticket Flipping, NGFBVOXqxpA @ 00:04:28).",
-        "Cross-list through Listed, and sell in WhatsApp or Facebook groups only when they are vouched (Emmanuel Ak, ETQnblEeP94 @ 00:16:42).",
-        "Build a repeat client list, send it renewal pricing and games, and work those warm leads at playoff time (thumbsuprun, sQtHQZ6UoRM @ 00:02:34)."
+        "Turn on the seat heat map and buy just behind the price break, such as $89 seats listed at $110 to $115 (Ticket Flipping, GORTWFnPPt0 @ 00:03:18). [Ticket Flipping — GORTWFnPPt0 @ 00:04:44]",
+        "Filter for 30 to 500 tickets left, Spotify popularity above 49 and an onsale at least a month old before buying (Ticket Flipping, hw92haJDs9Y @ 00:04:48). [Ticket Flipping — hw92haJDs9Y @ 00:02:23]",
+        "Check Spotify monthly listeners and top cities against venue capacity before committing capital (Emmanuel Ak, RsyNgibgVJY @ 00:06:57). [Ticket Flipping — ajoRfqew338 @ 00:05:12]",
+        "Set drop alerts on sold-out sections and secondary price alerts below the current market price (Ticket Flipping, NGFBVOXqxpA @ 00:04:28). [Ticket Flipping — NGFBVOXqxpA @ 00:04:09]",
+        "Cross-list through Listed, and sell in WhatsApp or Facebook groups only when they are vouched (Emmanuel Ak, ETQnblEeP94 @ 00:16:42). [Emmanuel Ak — ETQnblEeP94 @ 00:32:36]",
+        "Build a repeat client list, send it renewal pricing and games, and work those warm leads at playoff time (thumbsuprun, sQtHQZ6UoRM @ 00:02:34). [Ticket Flipping — ajoRfqew338 @ 00:05:12]"
       ],
       "statutory_citations": [
         {
@@ -8369,11 +8381,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "d25dd69183c52159"
+      "revision": "6d9089cf29145472"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74955,
+  "total_word_count": 75063,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol043_live_event_super_bowl_and_vip_ticket_brokering_corpus.json.",
-  "updated_at": "2026-11-24T23:55:17Z"
+  "updated_at": "2026-11-25T14:41:16Z"
 }

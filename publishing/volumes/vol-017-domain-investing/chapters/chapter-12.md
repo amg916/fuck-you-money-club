@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Andrew Rosener's eight-figure domain brokerage to GoDaddy's $500 challenge converge on one spine: .com first, generic terms over trademarks, cheap sourcing from expiring and closeout inventory, and an annual sell-through of roughly 1-3% where one or two names carry the year. The mechanics are specific: Mike Zigger hunts $1-$50 GoDaddy closeouts, Manic Millionaire runs a three-bucket ladder from $30 buys listed at $299 up to $50K-$500K holds, Andrew Allemann logs 21 of 25 sales through Afternic plus $5-7K monthly lease-to-own income, and Rosener leases names at 0.5-1 point per month. Disagreements run hot: Peter Askew overbids 2-3x flippers because he develops, Manic says sell any offer above cost, Mike Zigger rejects tagging buyers on UDRP exposure, and parking is either dead or displaced by lease-to-own.
+Practitioners from Andrew Rosener's eight-figure domain brokerage to GoDaddy's $500 challenge converge on one spine: .com first, generic terms over trademarks, cheap sourcing from expiring and closeout inventory, and an annual sell-through of roughly 1-3% where one or two names carry the year. The mechanics are specific: Mike Zigger hunts $1-$50 GoDaddy closeouts, Manic Millionaire runs a three-bucket ladder from $30 buys listed at $299 up to $50K-$500K holds, Andrew Allemann logs 21 of 25 sales through Afternic plus $5-7K monthly lease-to-own income, and Rosener leases names at 0.5-1 point per month. Disagreements run hot: Peter Askew overbids 2-3x flippers because he develops, Manic says sell any offer above cost, Mike Zigger rejects tagging buyers on UDRP exposure, and parking is either dead or displaced by lease-to-own. [Manic Millionaire — rMXyBJCRlDQ @ 00:14:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Annual Portfolio Sell-Through Rate | 1-3% of a portfolio per year (roughly 2 of every 100 names) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ownerly ([xPtTNJU_OGE @ 00:02:01]) |
-| Afternic Share of Annual Sales | 21 of 25 sales; about 60% of revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Andrew Allemann ([E4jnQONuo6E @ 00:15:21]) |
-| Domain Lease Pricing | 5-10% option fee credited to strike; 0.5-1 point per month lease, not credited | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tim Ferriss ([ApCGeST90RA @ 01:03:55]) |
-| Challenge Starting Capital | $500 per investor, one-year contest, only cash from sales counts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GoDaddy Domain Academy ([d1VjM9-Tyig @ 00:00:00]) |
+| Annual Portfolio Sell-Through Rate | 1-3% of a portfolio per year (roughly 2 of every 100 names) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ownerly — xPtTNJU_OGE @ 00:02:01] |
+| Afternic Share of Annual Sales | 21 of 25 sales; about 60% of revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Andrew Allemann — E4jnQONuo6E @ 00:15:21] |
+| Domain Lease Pricing | 5-10% option fee credited to strike; 0.5-1 point per month lease, not credited | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tim Ferriss — ApCGeST90RA @ 01:03:55] |
+| Challenge Starting Capital | $500 per investor, one-year contest, only cash from sales counts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GoDaddy Domain Academy — d1VjM9-Tyig @ 00:00:00] |
 
 ## The Practitioner Consensus
 

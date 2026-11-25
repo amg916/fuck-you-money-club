@@ -61,7 +61,7 @@
   "title": "DATA-MINED QUI TAM, SEC & IRS WHISTLEBLOWER ANALYTICS",
   "subtitle": "Silence, Seal Discipline, and First-to-File Speed: How Relators, Data Miners, and Bounty Counsel Turn Lawfully Held Evidence Into 15 to 30 Percent Awards Across the False Claims Act, SEC, CFTC, and IRS Form 211 Programs",
   "chapter_count": 12,
-  "total_word_count": 75245,
+  "total_word_count": 75343,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:26Z",
+  "provenance_verification": {
+    "volume_id": "vol-048-qui-tam-sec-and-irs-whistleblower-analytics",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "2df7f30d40be9b53e20697c06853fa0b9ae0bed4398ce5fd13bdb6b0b81f6c4c",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners across fourteen channels converge on a single engine: a lie connected to a federal dollar, enforced throug",
+        "references": [
+          {
+            "channel": "Andrew Jonathan Hillman",
+            "video_id": "AcMsQCQm5QI",
+            "cited_sec": 114,
+            "ceil_bound": 430,
+            "lexical_overlap": 31
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Relator Share of Government Recovery 15% to 30% of whatever the government recovers Hamilton and Newman state the whistl",
+        "references": [
+          {
+            "channel": "Justia",
+            "video_id": "HocnawRgrAA",
+            "cited_sec": 311,
+            "ceil_bound": 3958,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Per-Claim Penalty on Top of Treble Damages $13,000 to $27,000 per claim plus 3x the claim value Penalty stack quoted by ",
+        "references": [
+          {
+            "channel": "Justia",
+            "video_id": "HocnawRgrAA",
+            "cited_sec": 1437,
+            "ceil_bound": 3958,
+            "lexical_overlap": 26
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "DOJ Intervention Decision Time About 11 months across all cases Current average time for intervention decisions reported",
+        "references": [
+          {
+            "channel": "Phillips & Cohen LLP",
+            "video_id": "5-ptDaAQkvI",
+            "cited_sec": 2247,
+            "ceil_bound": 5353,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "FY2025 FCA Recoveries and Filings $6.8B recovered, over $5.7B from healthcare, 1,297 qui tam suits filed Andrew Jonathan",
+        "references": [
+          {
+            "channel": "Andrew Jonathan Hillman",
+            "video_id": "AcMsQCQm5QI",
+            "cited_sec": 58,
+            "ceil_bound": 430,
+            "lexical_overlap": 16
+          }
+        ]
+      }
+    ]
+  }
 }

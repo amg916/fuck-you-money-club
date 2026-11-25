@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Licensed recovery operators agree on two gates before any state claim pays: a fee ceiling and a license or registration. Texas investigators Sharalyn Criswell and Michelle, along with David Church working California's investigator agreement, all operate under a 10% cap. ShadowAnyone's Larry Kay warns that charging above a state's cap can count as unlicensed investigative work and bar a PI license for life. California registration is an emailed packet that is usually approved within days. Texas requires a DPS background check, fingerprinting, and PI sponsorship at $295 per year, or three years of experience plus an in-person exam to run an agency. The street mechanics are clean agreements, ID, SSN and address proof, self-built checklists, and tracked shipping. Church reports checks of $1,400 to $1,600 on mid-size claims. Operators split on workarounds: some push direct family deals and pre-escheat agreements, while Michelle relies on volume instead.
+Licensed recovery operators agree on two gates before any state claim pays: a fee ceiling and a license or registration. Texas investigators Sharalyn Criswell and Michelle, along with David Church working California's investigator agreement, all operate under a 10% cap. ShadowAnyone's Larry Kay warns that charging above a state's cap can count as unlicensed investigative work and bar a PI license for life. California registration is an emailed packet that is usually approved within days. Texas requires a DPS background check, fingerprinting, and PI sponsorship at $295 per year, or three years of experience plus an in-person exam to run an agency. The street mechanics are clean agreements, ID, SSN and address proof, self-built checklists, and tracked shipping. Church reports checks of $1,400 to $1,600 on mid-size claims. Operators split on workarounds: some push direct family deals and pre-escheat agreements, while Michelle relies on volume instead. [GardenShop.Pro — dhZB_jSn2Qg @ 00:05:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Texas Licensed PI Fee Cap | 10% of the claim amount | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Texas Licensed Private Investigator ([yiH-ZfQj-oc @ 00:04:31]) |
-| Texas PI Sponsorship Fee | $295 per year, renewed annually | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([vp2uuB23fww @ 00:12:09]) |
-| California Investigator Agreement Term | 12 months from claimant signature (previously 6 months) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([D3Fcqm3xaco @ 00:06:55]) |
-| California Notarization Trigger | Claim affirmation form must be notarized when value exceeds $1,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Unclaimed CEO ([2SYC3A6apHk @ 00:04:34]) |
+| Texas Licensed PI Fee Cap | 10% of the claim amount | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Texas Licensed Private Investigator — yiH-ZfQj-oc @ 00:04:31] |
+| Texas PI Sponsorship Fee | $295 per year, renewed annually | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — vp2uuB23fww @ 00:12:09] |
+| California Investigator Agreement Term | 12 months from claimant signature (previously 6 months) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — D3Fcqm3xaco @ 00:06:55] |
+| California Notarization Trigger | Claim affirmation form must be notarized when value exceeds $1,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Unclaimed CEO — 2SYC3A6apHk @ 00:04:34] |
 
 ## Section 1: The Practitioner Consensus
 

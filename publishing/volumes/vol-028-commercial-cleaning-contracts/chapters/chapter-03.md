@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners selling commercial cleaning contracts agree the first touch opens a door rather than closes a deal: the ask is a walkthrough or permission to follow up, never a price over the phone, and the money arrives across 5 to 8 touches. Volume is the baseline, with owners at 20-50 dials a day against trained setters at 240-400, and Carolyn Arellano's funnel turning 100 calls into 1-2 walkthroughs. Street mechanics include Lemlist plus D7 Lead Finder email sequences, Prosp.ai LinkedIn cadences, saved Google Maps door routes, and Google Ads that Clicks Geek ran at $95 per conversion and a 24% conversion rate. Disagreements center on who should dial, whether to ask for a meet-and-greet or a walkthrough, and whether property managers can be reached cold, with The Profitable Cleaner's property-manager guest pointing to trade groups like IFMA.
+Practitioners selling commercial cleaning contracts agree the first touch opens a door rather than closes a deal: the ask is a walkthrough or permission to follow up, never a price over the phone, and the money arrives across 5 to 8 touches. Volume is the baseline, with owners at 20-50 dials a day against trained setters at 240-400, and Carolyn Arellano's funnel turning 100 calls into 1-2 walkthroughs. Street mechanics include Lemlist plus D7 Lead Finder email sequences, Prosp.ai LinkedIn cadences, saved Google Maps door routes, and Google Ads that Clicks Geek ran at $95 per conversion and a 24% conversion rate. Disagreements center on who should dial, whether to ask for a meet-and-greet or a walkthrough, and whether property managers can be reached cold, with The Profitable Cleaner's property-manager guest pointing to trade groups like IFMA. [Carolyn Arellano — xJ6TUBTc4Qo @ 00:01:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Google Ads Cost Per Conversion | $95 per conversion at a 24% conversion rate (target $60-70 per conversion, 20-25% rate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Clicks Geek ([EuwGlvViI4w @ 00:01:28]) |
-| Walkthroughs Per 100 Cold Calls | 1-2 walkthroughs from 100 calls | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Carolyn Arellano ([xJ6TUBTc4Qo @ 00:03:26]) |
-| Professional Setter Daily Dials | 250-400 dials per agent per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Anton Pantio ([-1k_o5iWj8w @ 00:08:12]) |
-| Property Manager Cold Email Positive Replies | 8 positive replies between November 12 and December 3 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Constantin Schröck ([Q5K2zTuisJc @ 00:00:00]) |
+| Google Ads Cost Per Conversion | $95 per conversion at a 24% conversion rate (target $60-70 per conversion, 20-25% rate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Clicks Geek — EuwGlvViI4w @ 00:01:28] |
+| Walkthroughs Per 100 Cold Calls | 1-2 walkthroughs from 100 calls | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Carolyn Arellano — xJ6TUBTc4Qo @ 00:03:26] |
+| Professional Setter Daily Dials | 250-400 dials per agent per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Anton Pantio — -1k_o5iWj8w @ 00:08:12] |
+| Property Manager Cold Email Positive Replies | 8 positive replies between November 12 and December 3 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Constantin Schrö[ck — Q5K2zTuisJc @ 00:00:00] |
 
 ## Section 1: The Practitioner Consensus
 

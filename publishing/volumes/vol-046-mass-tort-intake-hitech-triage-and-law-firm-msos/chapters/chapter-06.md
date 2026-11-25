@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Mass-tort operators agree that the signed retainer is the wrong finish line. The number that matters is cost per retained, settlement-ready case, and timing, audience size, filter alignment and the call center set it more than raw lead price does. Blue Sky Legal reports signed cases ranging from $300 early to six grand or more on crowded torts like Camp Lejeune. Devin Downey warns that a fully vetted $3,000 case is not the reality and that attrition runs 20-40%. John Casto works 3-4% raw-lead-to-retainer conversion against payouts swinging from $1,000 to $2,500, and JP Diaz runs SMS at $3-4 EPC. The disagreements are about three things: broad funnels versus narrow inverted funnels, buying vendor leads versus owning the ad account, and how strict brand and diagnosis criteria should be before signing.
+Mass-tort operators agree that the signed retainer is the wrong finish line. The number that matters is cost per retained, settlement-ready case, and timing, audience size, filter alignment and the call center set it more than raw lead price does. Blue Sky Legal reports signed cases ranging from $300 early to six grand or more on crowded torts like Camp Lejeune. Devin Downey warns that a fully vetted $3,000 case is not the reality and that attrition runs 20-40%. John Casto works 3-4% raw-lead-to-retainer conversion against payouts swinging from $1,000 to $2,500, and JP Diaz runs SMS at $3-4 EPC. The disagreements are about three things: broad funnels versus narrow inverted funnels, buying vendor leads versus owning the ad account, and how strict brand and diagnosis criteria should be before signing. [Blue Sky Legal — n9AQhSIMkNg @ 00:01:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Signed Mass-Tort Case CPA Spread | $300 to six grand or more for the same signed case | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Blue Sky Legal ([n9AQhSIMkNg @ 00:00:00]) |
-| Normal Mass-Tort Client Attrition Range | 20-40% normal; about 30% from 2020 to 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Case Works ([My_I0OLHPXc @ 00:03:23]) |
-| Raw Lead To Retainer Conversion | 3-4% typical; 16% on one niche tort | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Advanced Affiliate ([Tt2FvNxVuCs @ 00:14:53]) |
-| Mass-Tort SMS Earnings Per Click | $3-4 EPC | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OfferVault ([dlxuHtoqmYw @ 00:10:18]) |
+| Signed Mass-Tort Case CPA Spread | $300 to six grand or more for the same signed case | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Blue Sky Legal — n9AQhSIMkNg @ 00:00:00] |
+| Normal Mass-Tort Client Attrition Range | 20-40% normal; about 30% from 2020 to 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Case Works — My_I0OLHPXc @ 00:03:23] |
+| Raw Lead To Retainer Conversion | 3-4% typical; 16% on one niche tort | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Advanced Affiliate — Tt2FvNxVuCs @ 00:14:53] |
+| Mass-Tort SMS Earnings Per Click | $3-4 EPC | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OfferVault — dlxuHtoqmYw @ 00:10:18] |
 
 ## Section 1: The Practitioner Consensus
 

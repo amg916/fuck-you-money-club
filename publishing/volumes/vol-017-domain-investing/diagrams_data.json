@@ -40,7 +40,7 @@
       ],
       "caption": "KT Blogger turned a fresh $10 hand-registration into a $1,500 sale, while Andrey Verevko bought at $10, renewed at 15, sold at 20, and ended five bucks in the hole.",
       "assumptions_note": "Step order follows the loop described across sixteen Q1 operators; all prices and commission rates are as stated by the named practitioners, not independently verified.",
-      "note": "Sources Thinking Blueprint (12ohlClK0g8 @ 00:02:27), Make Money with Stacy La (SuiwtFN2AO8 @ 00:04:48), David Utke (A6-lVEeaHEs @ 00:05:02 and 00:10:27), DomainRacer Hindi (eDmh_k07UEg @ 00:03:18), Andrey Verevko (bVQnMN-Qrd8 @ 00:09:05)."
+      "note": "Sources Thinking Blueprint (12ohlClK0g8 @ 00:02:27), Make Money with Stacy La (SuiwtFN2AO8 @ 00:04:48), David Utke (A6-lVEeaHEs @ 00:05:02 and 00:10:27), DomainRacer Hindi (eDmh_k07UEg @ 00:03:18), Andrey Verevko (bVQnMN-Qrd8 @ 00:09:05). [Andrey Verevko — bVQnMN-Qrd8 @ 00:07:32]"
     },
     {
       "diagram_id": "diag-02-buy-ceiling-funnel",
@@ -87,7 +87,7 @@
       ],
       "caption": "Profit is set on the buy. Rosener pays at most 10% of expected resale for illiquid names and 30-50% for liquid ones, and bid about $30-35K on a $100-150K retail name.",
       "assumptions_note": "The $75K, $45K and $15K stages are arithmetic, applying Rosener's stated percentages to the $150K top of his Diagnose.com range; the retail range and the $30-35K bid are his reported figures.",
-      "note": "Sources domainsherpa Valuation Room with Drew Rosener (KZqosumnXfg @ 01:09:57) and the 10x ask rule (cb-n0okmiuw @ 00:17:23)."
+      "note": "Sources domainsherpa Valuation Room with Drew Rosener (KZqosumnXfg @ 01:09:57) and the 10x ask rule (cb-n0okmiuw @ 00:17:23). [domainsherpa — KZqosumnXfg @ 01:09:57]"
     },
     {
       "diagram_id": "diag-03-closeout-price-decay",
@@ -135,7 +135,7 @@
       ],
       "caption": "GoDaddy's Closeout buy-now starts at $11, drops $1 a day, then sits at $5 on the final day, after the 10-day auction that opens on day 26 of the expiry cycle.",
       "assumptions_note": "Daily steps assume the 5-day Closeout window starting day 36 as mapped by the GoDaddy panel; the $3 final-day drop is the gap between the day 4 price and the stated $5 floor.",
-      "note": "Sources GoDaddy (0f-o9p0h6u8 @ 00:09:23) for the closeout pricing and GoDaddy (OM_5VESPepY @ 00:22:17) for the drop-cycle timing."
+      "note": "Sources GoDaddy (0f-o9p0h6u8 @ 00:09:23) for the closeout pricing and GoDaddy (OM_5VESPepY @ 00:22:17) for the drop-cycle timing. [GoDaddy — 0f-o9p0h6u8 @ 00:09:23]"
     },
     {
       "diagram_id": "diag-04-com-registrar-pricing",
@@ -183,7 +183,7 @@
       ],
       "caption": "The cheapest published .com figures sit within about three dollars of each other, while a 1-cent host offer that secretly charges $40 shows why renewal price decides.",
       "assumptions_note": "Typical values use the renewal or at-cost figure where a register-versus-renew split was reported; prices are as quoted by each practitioner at recording time.",
-      "note": "Sources Design Guy (mMGvtO-bkPI @ 00:00:59), SEARCHLIGHT HQ (RClpPcLHviU @ 00:00:30), David Utke (UkMYRY9wDN0 @ 00:10:42), Create a Pro Website (08Ekqe45IH0 @ 00:00:14)."
+      "note": "Sources Design Guy (mMGvtO-bkPI @ 00:00:59), SEARCHLIGHT HQ (RClpPcLHviU @ 00:00:30), David Utke (UkMYRY9wDN0 @ 00:10:42), Create a Pro Website (08Ekqe45IH0 @ 00:00:14). [Design Guy — mMGvtO-bkPI @ 00:03:01]"
     },
     {
       "diagram_id": "diag-05-emd-acquisition-gates",
@@ -219,7 +219,7 @@
       ],
       "caption": "Rosener values generic .coms from exact-match volume above 1,000 monthly searches and an 85% top-organic click share; Gargiulo paid $1M for vpn.com after nearly 4 years.",
       "assumptions_note": "Gate order is an organizing sequence across Q5 practitioners; whether EMDs still carry SEO benefit is disputed, with PPC Better saying none since 2012.",
-      "note": "Sources domainsherpa with Andrew Rosener (HfWOYwPZ1HU @ 00:11:38), Launch with Bryan (ASaM7hIMKVI @ 00:03:28), LLMrefs AI SEO (XEh3aA3iqtI @ 00:00:55), VPN.com (nwlWrMSMdUU @ 00:01:14), domainsherpa with Michael Gargiulo (J6_UP-VNOco @ 00:31:50)."
+      "note": "Sources domainsherpa with Andrew Rosener (HfWOYwPZ1HU @ 00:11:38), Launch with Bryan (ASaM7hIMKVI @ 00:03:28), LLMrefs AI SEO (XEh3aA3iqtI @ 00:00:55), VPN.com (nwlWrMSMdUU @ 00:01:14), domainsherpa with Michael Gargiulo (J6_UP-VNOco @ 00:31:50). [domainsherpa — HfWOYwPZ1HU @ 00:07:40]"
     },
     {
       "diagram_id": "diag-06-trademark-defense-architecture",
@@ -256,7 +256,7 @@
       ],
       "caption": "A typical UDRP lands in about 60 days versus 259 for an ACPA final judgment, and a complainant's run costs about $5,000 in lawyer fees plus a $1,500 filing fee.",
       "assumptions_note": "Timelines and costs are as reported by Doug Isenberg and NDDCamp panelists; Steven Rinehart separately quotes 34 to 44 days for a UDRP.",
-      "note": "Sources GigaLaw with Doug Isenberg (GI9Us2WWsAo @ 00:06:31), live NDDCamp (PdwE4T9wmMo @ 00:04:24 and 00:33:12), Steven Rinehart (BL9pY270FpM @ 00:02:37), domainsherpa (4lvZ-LZJ3Sc @ 00:19:19), ICANN (ubAwLfPKk6s @ 00:02:48)."
+      "note": "Sources GigaLaw with Doug Isenberg (GI9Us2WWsAo @ 00:06:31), live NDDCamp (PdwE4T9wmMo @ 00:04:24 and 00:33:12), Steven Rinehart (BL9pY270FpM @ 00:02:37), domainsherpa (4lvZ-LZJ3Sc @ 00:19:19), ICANN (ubAwLfPKk6s @ 00:02:48). [Dotup ICANN Accreditation Consulting — UVaTuGEfJF8 @ 00:05:23]"
     },
     {
       "diagram_id": "diag-07-backlink-count-spread",
@@ -293,7 +293,7 @@
       ],
       "caption": "Edvido ran one site through 11 free backlink checkers and got a roughly 4x spread; when third party tools and Google disagree, Google always wins.",
       "assumptions_note": "Four of the 11 tools are shown, as named by Edvido; low and high are equal because each tool returned a single count.",
-      "note": "Source Edvido (XjoQwN4FcDU @ 00:01:32 and 00:08:19); page-level checks per SearchGAPMethod (UXycltw74Bw @ 00:05:05), where only 15 of 49 entries passed all six."
+      "note": "Source Edvido (XjoQwN4FcDU @ 00:01:32 and 00:08:19); page-level checks per SearchGAPMethod (UXycltw74Bw @ 00:05:05), where only 15 of 49 entries passed all six. [SearchGAPMethod — UXycltw74Bw @ 00:01:33]"
     },
     {
       "diagram_id": "diag-08-first-month-portfolio-roadmap",
@@ -329,7 +329,7 @@
       ],
       "caption": "Annual sell-through runs roughly 1-3% of a portfolio, so one or two names carry the year; Allemann logged 8 of 25 sales as lease-to-own deals.",
       "assumptions_note": "The four-week sequence is an organizing frame; the practitioners did not prescribe a weekly schedule, and all dollar and rate figures are as they reported them.",
-      "note": "Sources Ownerly (xPtTNJU_OGE @ 00:17:49), POWERS Pod (S9SNhuYObsA @ 00:30:09), GoDaddy Domain Academy (d1VjM9-Tyig @ 00:41:30), Chris Koerner on The Koerner Office Podcast (aba_NmtzK1I @ 00:08:07), Andrew Allemann (E4jnQONuo6E @ 00:24:00), Tim Ferriss (ApCGeST90RA @ 01:03:55)."
+      "note": "Sources Ownerly (xPtTNJU_OGE @ 00:17:49), POWERS Pod (S9SNhuYObsA @ 00:30:09), GoDaddy Domain Academy (d1VjM9-Tyig @ 00:41:30), Chris Koerner on The Koerner Office Podcast (aba_NmtzK1I @ 00:08:07), Andrew Allemann (E4jnQONuo6E @ 00:24:00), Tim Ferriss (ApCGeST90RA @ 01:03:55). [Andrew Allemann — E4jnQONuo6E @ 00:18:19]"
     }
   ]
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Judgment-recovery practitioners agree the judgment is only a license to hunt. The creditor has to locate a job or a bank account and fire the state's collection machinery personally. Wage garnishment is the ongoing workhorse, running check after check under an order of continuing lien. A bank levy is a one-shot freeze that needs a fresh writ to repeat. The numbers swing by state: 25% of wages in Knoxville and Georgia practice, 10% of net in Arizona, and a federal ceiling tied to 30 times minimum wage. Operators widen the net. Mr. Grey levies four major banks at once, Maryland creditors request writs for every bank in a region, and creditors pressure debtors through subpoenas and asset disclosure. The friction points are that exemptions are reactive and debtor-claimed, Arizona's 10% cap can lose to 30% interest, and a bankruptcy filing freezes everything instantly.
+Judgment-recovery practitioners agree the judgment is only a license to hunt. The creditor has to locate a job or a bank account and fire the state's collection machinery personally. Wage garnishment is the ongoing workhorse, running check after check under an order of continuing lien. A bank levy is a one-shot freeze that needs a fresh writ to repeat. The numbers swing by state: 25% of wages in Knoxville and Georgia practice, 10% of net in Arizona, and a federal ceiling tied to 30 times minimum wage. Operators widen the net. Mr. Grey levies four major banks at once, Maryland creditors request writs for every bank in a region, and creditors pressure debtors through subpoenas and asset disclosure. The friction points are that exemptions are reactive and debtor-claimed, Arizona's 10% cap can lose to 30% interest, and a bankruptcy filing freezes everything instantly. [Verdict — aWnv0AR52jY @ 00:17:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Wage garnishment take per paycheck | Up to 25 percent of wages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jedidiah “Jed” McKeehan ([0Kq_0NfOnMo @ 00:01:13]) |
-| Arizona wage garnishment cap | 10% of net wages (down from 25% a few years ago) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Consumer Warrior ([YmCEqLCbD3s @ 00:02:53]) |
-| Simultaneous bank levies | 4 major banks at once | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mr. Grey Judgment Enforcement ([CLxNTh8V1qQ @ 00:00:01]) |
-| Garnishee bank response window (California) | 10 statutory days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bobby Benjy ([a13Ojjc6ruw @ 00:03:26]) |
+| Wage garnishment take per paycheck | Up to 25 percent of wages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jedidiah “Jed” [McKeehan — 0Kq_0NfOnMo @ 00:01:13] |
+| Arizona wage garnishment cap | 10% of net wages (down from 25% a few years ago) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Consumer Warrior — YmCEqLCbD3s @ 00:02:53] |
+| Simultaneous bank levies | 4 major banks at once | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mr. Grey Judgment Enforcement — CLxNTh8V1qQ @ 00:00:01] |
+| Garnishee bank response window (California) | 10 statutory days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bobby Benjy — a13Ojjc6ruw @ 00:03:26] |
 
 ## Section 1: The Practitioner Consensus
 

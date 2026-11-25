@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-FedEx and UPS guarantee time-definite delivery, and practitioners from Refund Retriever, Empact Parcel, and Compete Consulting Group agree a package delivered even a minute late earns a full refund the carriers will never flag. The shared playbook: take online billing credentials, auto-download every invoice, audit 40 to 44 points per shipment, file inside the 15-day window, and bill only on contingency, from Cerasis's 30 percent model to Refund Retriever's 50 percent starting split. Scarbrough Global and Refund Retriever both say the money sits in follow-up, with resubmission loops and live phone agents beating automatic denials, including FedEx rejecting GSR claims on already-paid invoices. Practitioners split on refund honesty, speed benchmarks, and minimums: Share a Refund bills only refunds it acted on and reads check refunds as a slow audit, while Cerasis argues tiny shippers cannot justify manual auditing.
+FedEx and UPS guarantee time-definite delivery, and practitioners from Refund Retriever, Empact Parcel, and Compete Consulting Group agree a package delivered even a minute late earns a full refund the carriers will never flag. The shared playbook: take online billing credentials, auto-download every invoice, audit 40 to 44 points per shipment, file inside the 15-day window, and bill only on contingency, from Cerasis's 30 percent model to Refund Retriever's 50 percent starting split. Scarbrough Global and Refund Retriever both say the money sits in follow-up, with resubmission loops and live phone agents beating automatic denials, including FedEx rejecting GSR claims on already-paid invoices. Practitioners split on refund honesty, speed benchmarks, and minimums: Share a Refund bills only refunds it acted on and reads check refunds as a slow audit, while Cerasis argues tiny shippers cannot justify manual auditing. [Share a Refund — PheSsrwvW9c @ 00:02:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| GSR Late-Delivery Trigger | 60 seconds late | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Refund Retriever ([JeLyjRF9HEk @ 00:00:00]) |
-| Late-Package Claim Window | 15 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Refund Retriever ([JeLyjRF9HEk @ 00:01:06]) |
-| Contingency Starting Fee | 50% of savings ($25 fee on $50 recovered) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Refund Retriever ([vOX4irOA_Tk @ 00:05:11]) |
-| Phone-Escalation Recovery on One Invoice | $98.42 on a $4,253.53 invoice (2.3%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Refund Retriever ([JeLyjRF9HEk @ 00:01:42]) |
+| GSR Late-Delivery Trigger | 60 seconds late | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Refund Retriever — JeLyjRF9HEk @ 00:00:00] |
+| Late-Package Claim Window | 15 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Refund Retriever — JeLyjRF9HEk @ 00:01:06] |
+| Contingency Starting Fee | 50% of savings ($25 fee on $50 recovered) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Refund Retriever — vOX4irOA_Tk @ 00:05:11] |
+| Phone-Escalation Recovery on One Invoice | $98.42 on a $4,253.53 invoice (2.3%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Refund Retriever — JeLyjRF9HEk @ 00:01:42] |
 
 ## Section 1: The Practitioner Consensus
 

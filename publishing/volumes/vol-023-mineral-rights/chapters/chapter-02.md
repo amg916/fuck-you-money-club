@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the first job is knowing exactly what you own: pull the legal description from the source deed, plot it on a free state GIS, and log every tract in one spreadsheet with interest type, net acres, lease status, and provenance. Mineral title runs on a separate chain from the surface, and a royalty check never cures a recorded gap. Street mechanics are state-specific: the Texas RRC viewer with 8-digit API entry, Oklahoma's OCC map plus OkTAP PUN severance records, and North Dakota's $50-a-year Basic paywall, which Matt Sands sidesteps with WellDatabase's free tier. Paid help runs about $600 a day for a landman and $3,000 for a limited title search. Sands and Justin Williams push AI for run sheets but demand spot-checks, while Dave of titlesearch.com insists only a dedicated mineral search exposes split-off rights.
+Practitioners agree the first job is knowing exactly what you own: pull the legal description from the source deed, plot it on a free state GIS, and log every tract in one spreadsheet with interest type, net acres, lease status, and provenance. Mineral title runs on a separate chain from the surface, and a royalty check never cures a recorded gap. Street mechanics are state-specific: the Texas RRC viewer with 8-digit API entry, Oklahoma's OCC map plus OkTAP PUN severance records, and North Dakota's $50-a-year Basic paywall, which Matt Sands sidesteps with WellDatabase's free tier. Paid help runs about $600 a day for a landman and $3,000 for a limited title search. Sands and Justin Williams push AI for run sheets but demand spot-checks, while Dave of titlesearch.com insists only a dedicated mineral search exposes split-off rights. [Matt Sands — u4xA0UNrxQs @ 00:19:10]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Landman Day Rate | About $600 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([u4xA0UNrxQs @ 00:19:10]) |
-| Limited Title Search Cost | About $3,000 and roughly one week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([u4xA0UNrxQs @ 00:19:39]) |
-| WellDatabase Essential Plan | $250 per month per user, exporting up to 10,000 wells | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([EDD6HaFdEzE @ 00:22:08]) |
-| North Dakota DMR Basic Subscription | $50 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([1HDBzjGoDdc @ 00:16:47]) |
+| Landman Day Rate | About $600 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — u4xA0UNrxQs @ 00:19:10] |
+| Limited Title Search Cost | About $3,000 and roughly one week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — u4xA0UNrxQs @ 00:19:39] |
+| WellDatabase Essential Plan | $250 per month per user, exporting up to 10,000 wells | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — EDD6HaFdEzE @ 00:22:08] |
+| North Dakota DMR Basic Subscription | $50 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — 1HDBzjGoDdc @ 00:16:47] |
 
 ## The Practitioner Consensus
 

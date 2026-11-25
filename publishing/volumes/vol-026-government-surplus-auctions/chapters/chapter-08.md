@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-School districts, cities, police departments, state agencies and universities sell surplus on a regular schedule. They use GovDeals, live auctioneers and preview-day sales, and starting prices run from $5 to $100. Hammer prices often land far below original cost: iMacs at $100, a 3D printer at $500, a Tesla Model 3 near $6,000. The operators agree on the rules. Know your exit price before you bid. Inspect in person. Buy within pickup range. Skip low-margin categories. The working numbers are concrete: zero-turn mowers bought at $2,000 to $3,000 and flipped for $4,000 to $5,000, a 20 to 25 percent all-in cost target, and a 3-item cap on new GovDeals accounts. Results split hard. 2plot ai cleared about $1,500 after four months and called the model not sustainable. Resale Rabbit and Liquidation Motivation report $75 and $200 pallets turning into four-figure returns.
+School districts, cities, police departments, state agencies and universities sell surplus on a regular schedule. They use GovDeals, live auctioneers and preview-day sales, and starting prices run from $5 to $100. Hammer prices often land far below original cost: iMacs at $100, a 3D printer at $500, a Tesla Model 3 near $6,000. The operators agree on the rules. Know your exit price before you bid. Inspect in person. Buy within pickup range. Skip low-margin categories. The working numbers are concrete: zero-turn mowers bought at $2,000 to $3,000 and flipped for $4,000 to $5,000, a 20 to 25 percent all-in cost target, and a 3-item cap on new GovDeals accounts. Results split hard. 2plot ai cleared about $1,500 after four months and called the model not sustainable. Resale Rabbit and Liquidation Motivation report $75 and $200 pallets turning into four-figure returns. [Shannon Jean — u0nFlfog1Y0 @ 00:11:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Mower Flip Spread | Bought at $2,000-$3,000, resold at $4,000-$5,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Side Stacks ([JwkoiixPFmM @ 00:00:49]) |
-| All-In Cost Target | 20-25% of retail, always below 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shannon Jean ([i3yWMCnu2ac @ 00:12:13]) |
-| GovDeals Flip Net Profit | About $1,500 on $1,400 spent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 2plot ai ([R8bNgZVNLAk @ 00:09:01]) |
-| Pallet Landed Cost Stack | £190 hammer becomes £375 landed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shifting Stock \| Matthew Wright ([Oe4lvXbQ80I @ 00:00:24]) |
+| Mower Flip Spread | Bought at $2,000-$3,000, resold at $4,000-$5,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Side Stacks — JwkoiixPFmM @ 00:00:49] |
+| All-In Cost Target | 20-25% of retail, always below 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Shannon Jean — i3yWMCnu2ac @ 00:12:13] |
+| GovDeals Flip Net Profit | About $1,500 on $1,400 spent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [2plot ai — R8bNgZVNLAk @ 00:09:01] |
+| Pallet Landed Cost Stack | £190 hammer becomes £375 landed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shifting Stock \| [Matthew Wright — Oe4lvXbQ80I @ 00:00:24] |
 
 ## Section 1: The Practitioner Consensus
 

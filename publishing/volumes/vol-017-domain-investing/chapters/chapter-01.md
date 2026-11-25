@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Across sixteen operators, the buy-low, sell-high domain flip runs on one loop: register or snipe a cheap name, verify it against comparable sales, list it wide, and survive the renewal bill. Consensus is tight on name quality: short, memorable, .com first with .ai and .io as the hot alternates, no hyphens, numbers, odd spellings, or dates. Street numbers cluster around $6 to $10 registrations, $20 to $50 per-name caps, and exits from $20 to $1,500 for beginners, with outlier sales like Girlfriend.ai at $274,610 used as proof of the ceiling. Mechanics center on ExpiredDomains.net, NameBio, GoDaddy appraisals, Afternic nameserver pointing, and Namecheap's marketplace. The splits are real: expired names with backlinks versus fresh hand-registrations, bulk portfolios of 20 versus one or two starter names, and AI appraisals that some operators trust while others discount as highball.
+Across sixteen operators, the buy-low, sell-high domain flip runs on one loop: register or snipe a cheap name, verify it against comparable sales, list it wide, and survive the renewal bill. Consensus is tight on name quality: short, memorable, .com first with .ai and .io as the hot alternates, no hyphens, numbers, odd spellings, or dates. Street numbers cluster around $6 to $10 registrations, $20 to $50 per-name caps, and exits from $20 to $1,500 for beginners, with outlier sales like Girlfriend.ai at $274,610 used as proof of the ceiling. Mechanics center on ExpiredDomains.net, NameBio, GoDaddy appraisals, Afternic nameserver pointing, and Namecheap's marketplace. The splits are real: expired names with backlinks versus fresh hand-registrations, bulk portfolios of 20 versus one or two starter names, and AI appraisals that some operators trust while others discount as highball. [Rare Capital — MLCZYgIwlww @ 00:04:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| .com Share of All Domain Sales | About 75% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Thinking Blueprint ([12ohlClK0g8 @ 00:02:27]) |
-| Beginner Portfolio Hit Rate | 2 to 3 winners out of 20 domains | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Thinking Blueprint ([12ohlClK0g8 @ 00:05:29]) |
-| Afternic Commission With Afternic Nameservers | 25% reduced to 15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | David Utke ([A6-lVEeaHEs @ 00:10:27]) |
-| Fresh Hand-Registration Flip | $10 cost to $1,500 sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | KT Blogger ([yz0jUQvunAI @ 00:02:42]) |
+| .com Share of All Domain Sales | About 75% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Thinking Blueprint — 12ohlClK0g8 @ 00:02:27] |
+| Beginner Portfolio Hit Rate | 2 to 3 winners out of 20 domains | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Thinking Blueprint — 12ohlClK0g8 @ 00:05:29] |
+| Afternic Commission With Afternic Nameservers | 25% reduced to 15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Utke — A6-lVEeaHEs @ 00:10:27] |
+| Fresh Hand-Registration Flip | $10 cost to $1,500 sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [KT Blogger — yz0jUQvunAI @ 00:02:42] |
 
 ## Section 1: The Practitioner Consensus
 

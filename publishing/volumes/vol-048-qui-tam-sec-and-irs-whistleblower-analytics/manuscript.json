@@ -63,7 +63,8 @@
         "2. Build a transaction-level evidence matrix linking alleged conduct to identifiable claims, statements, actors, dates, knowledge indicators, and materiality; have counsel test Rule 9(b) particularity under the governing circuit and assess FCA public-disclosure and original-source issues before characterizing a matter as actionable.",
         "3. Deliver the paid forensic report and reproducible workpapers independently of any award outcome; counsel selects the appropriate pathway, including an FCA complaint initially filed under seal with statutory government disclosures, an SEC TCR submission, or an IRS Form 211, rather than treating the programs as interchangeable.",
         "4. Maintain controlled litigation support, evidence updates, and a docket of counsel-managed deadlines; respect the FCA's initial statutory seal period of at least 60 days and any court-granted extensions, which can extend for years, while forecasting operations from collected retainers rather than expected awards."
-      ]
+      ],
+      "practitioner_reference": "[Andrew Jonathan Hillman — AcMsQCQm5QI @ 00:01:54]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -93,7 +94,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Melissa Green Law Group — Lbcq9qvdJtE @ 00:02:53]"
     },
     {
       "id": "sec_edgar_8k_vendor_trigger_arbitrage",
@@ -123,7 +125,8 @@
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Dallas-Fort Worth Hospital Council — _1_drZryqm4 @ 00:48:58]"
     },
     {
       "id": "customs_first_sale_rule_valuation_arbitrage",
@@ -154,7 +157,8 @@
           "detection_metric": "Annual pre-audit verification of factory commercial invoices, bank wire proofs, and OECD transfer-pricing benchmark studies",
           "fallback": "Store encrypted factory invoices in a confidential customs-broker escrow vault (so the US buyer never sees the middleman's margin, while CBP auditors have full access) and back every program with a formal customs-counsel opinion letter"
         }
-      ]
+      ],
+      "practitioner_reference": "[Tycko & Zavareei LLP — A2nRu5da_9k @ 00:12:34]"
     },
     {
       "id": "gsa_municipal_set_aside_facility_ghost_brokering",
@@ -185,7 +189,8 @@
           "detection_metric": "Unverified certifications and subcontracted work share versus permitted limits",
           "fallback": "Withdraw noncompliant bids and operate as a disclosed subcontractor on unrestricted work"
         }
-      ]
+      ],
+      "practitioner_reference": "[Seyfarth Shaw LLP — QLVKZRh_ArE @ 00:46:37]"
     },
     {
       "id": "government_rfp_subcontractor_brokerage",
@@ -215,7 +220,8 @@
           "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
           "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6"
         }
-      ]
+      ],
+      "practitioner_reference": "[Gary Martin Hays, LLC — 64dIGOXUwoc @ 00:05:05]"
     },
     {
       "id": "hospital_lien_medical_receivables_arbitrage",
@@ -245,7 +251,8 @@
           "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
           "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed"
         }
-      ]
+      ],
+      "practitioner_reference": "[Nellie Miranda — b8VkfUJZguw @ 00:04:44]"
     },
     {
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
@@ -276,7 +283,8 @@
           "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
           "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
         }
-      ]
+      ],
+      "practitioner_reference": "[Nellie Miranda — b8VkfUJZguw @ 00:04:44]"
     },
     {
       "id": "free_tier_api_waterfall_multiplexing",
@@ -307,7 +315,8 @@
           "detection_metric": "Real-time HTTP 429/402 error rate per upstream provider and remaining monthly free-pool runway",
           "fallback": "Maintain 40+ interchangeable upstream adapters, prioritize local graph cache hits, and fall back to direct public-web/DNS/MX extraction when free quotas tighten"
         }
-      ]
+      ],
+      "practitioner_reference": "[Quimbee — 1SUxz8N7UU8 @ 00:00:56]"
     },
     {
       "id": "cloud_ai_startup_credit_aggregation_arbitrage",
@@ -338,7 +347,8 @@
           "detection_metric": "Zero raw API key proxying; 100% application-layer value-add and isolated corporate/banking governance per product",
           "fallback": "Operate genuine standalone vertical SaaS products per entity, never resell raw API keys, and maintain local open-weight (Llama/vLLM/DeepSeek) failover nodes for zero-downtime migration"
         }
-      ]
+      ],
+      "practitioner_reference": "[Shipping Solutions — EIHwzCe4zZM @ 00:03:09]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -369,7 +379,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[HJ Collection Investors – Independent Community — 4O3914yuhv0 @ 00:02:16]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -431,7 +442,7 @@
       "subtitle": "Civil War and wartime-fraud roots, materiality and knowledge standards, treble damages and per-claim penalties, the 15–30% relator share, and plain-English primers on qui tam, Stark, and anti-kickback liability",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across fourteen channels converge on a single engine: a lie connected to a federal dollar, enforced through treble damages, per-claim penalties, and a private relator who keeps 15 to 30 percent of the recovery. Insiders with documents win; outsiders mining PPP data collect closer to 10 percent. Street mechanics center on the sealed complaint, a written disclosure served before filing, a pleading front-loaded with evidence, and a seal that runs 60 days on paper but about 2.5 years in practice, with DOJ averaging 11 months to decide intervention. Recoveries hit $6.8B in FY2025 alongside a record 1,297 qui tam filings. Practitioners split on the knowledge standard, how harshly first-to-file cuts out later relators, per-claim penalty figures, and whether policy-driven false certifications belong in the Act at all.",
+      "executive_summary": "Practitioners across fourteen channels converge on a single engine: a lie connected to a federal dollar, enforced through treble damages, per-claim penalties, and a private relator who keeps 15 to 30 percent of the recovery. Insiders with documents win; outsiders mining PPP data collect closer to 10 percent. Street mechanics center on the sealed complaint, a written disclosure served before filing, a pleading front-loaded with evidence, and a seal that runs 60 days on paper but about 2.5 years in practice, with DOJ averaging 11 months to decide intervention. Recoveries hit $6.8B in FY2025 alongside a record 1,297 qui tam filings. Practitioners split on the knowledge standard, how harshly first-to-file cuts out later relators, per-claim penalty figures, and whether policy-driven false certifications belong in the Act at all. [Andrew Jonathan Hillman — AcMsQCQm5QI @ 00:01:54]",
       "key_metrics": [
         {
           "label": "Relator Share of Government Recovery",
@@ -439,7 +450,7 @@
           "value": "15% to 30% of whatever the government recovers",
           "confidence": "attributed_practitioner_claim",
           "context": "Hamilton and Newman state the whistleblower is entitled to 15 to 30 percent of recovery through settlement or judgment; public-information outsider cases such as PPP data mining pay about 10 percent.",
-          "source": "Justia ([HocnawRgrAA @ 00:05:11])"
+          "source": "[Justia — HocnawRgrAA @ 00:05:11]"
         },
         {
           "label": "Per-Claim Penalty on Top of Treble Damages",
@@ -447,7 +458,7 @@
           "value": "$13,000 to $27,000 per claim plus 3x the claim value",
           "confidence": "attributed_practitioner_claim",
           "context": "Penalty stack quoted by Hamilton and Newman; courts reject excessive-fines defenses, and an 11th Circuit urine-testing case turned single-digit-thousand losses into about $1M on appeal.",
-          "source": "Justia ([HocnawRgrAA @ 00:23:57])"
+          "source": "[Justia — HocnawRgrAA @ 00:23:57]"
         },
         {
           "label": "DOJ Intervention Decision Time",
@@ -455,7 +466,7 @@
           "value": "About 11 months across all cases",
           "confidence": "attributed_practitioner_claim",
           "context": "Current average time for intervention decisions reported on the Phillips & Cohen panel, against a statutory seal that starts at 60 days.",
-          "source": "Phillips & Cohen LLP ([5-ptDaAQkvI @ 00:37:27])"
+          "source": "[Phillips & Cohen LLP — 5-ptDaAQkvI @ 00:37:27]"
         },
         {
           "label": "FY2025 FCA Recoveries and Filings",
@@ -463,7 +474,7 @@
           "value": "$6.8B recovered, over $5.7B from healthcare, 1,297 qui tam suits filed",
           "confidence": "attributed_practitioner_claim",
           "context": "Andrew Jonathan Hillman reports DOJ called FY2025 the highest year ever, with a record 1,297 qui tam filings.",
-          "source": "Andrew Jonathan Hillman ([AcMsQCQm5QI @ 00:00:58])"
+          "source": "[Andrew Jonathan Hillman — AcMsQCQm5QI @ 00:00:58]"
         }
       ],
       "sections": [
@@ -1082,7 +1093,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "6f9d4bc3630e484a"
+      "revision": "b68912935e2bdb80"
     },
     {
       "id": "Q2",
@@ -1096,7 +1107,7 @@
       "subtitle": "How firms screen cases, non-employee and participant relators, first-to-file and public-disclosure traps, evidence gathering mistakes, contingency fees, sealed complaints and partial seal lifts, and how to report Medicare and customs fraud to counsel first",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Qui tam intake practitioners converge on one operating rule: stay silent, get to experienced counsel, and file first. Levin Papantonio and Brown, LLC warn that going public forfeits original-source status and invites a rival filer to block the line. Beasley Allen, Sanford Heisler Sharp McKnight, and Chapman Law Group require firsthand, verifiable knowledge pleaded with who, what, when, where, and how. Brown, LLC underwrites cases above $10 million in actual pre-trebling damages on a sliding scale against proof strength, rejects difficult clients, and scrutinizes outsider data-mining cases built from ProPublica PPP records or competitor customs intelligence harder than insider cases. Relator shares run 15 to 30 percent, fees are contingent, and seals renew 6 months at a time, with Stephen Teller reporting many cases closing two or three years after filing. Teller also warns against running documents through AI before calling counsel.",
+      "executive_summary": "Qui tam intake practitioners converge on one operating rule: stay silent, get to experienced counsel, and file first. Levin Papantonio and Brown, LLC warn that going public forfeits original-source status and invites a rival filer to block the line. Beasley Allen, Sanford Heisler Sharp McKnight, and Chapman Law Group require firsthand, verifiable knowledge pleaded with who, what, when, where, and how. Brown, LLC underwrites cases above $10 million in actual pre-trebling damages on a sliding scale against proof strength, rejects difficult clients, and scrutinizes outsider data-mining cases built from ProPublica PPP records or competitor customs intelligence harder than insider cases. Relator shares run 15 to 30 percent, fees are contingent, and seals renew 6 months at a time, with Stephen Teller reporting many cases closing two or three years after filing. Teller also warns against running documents through AI before calling counsel. [Brown, LLC - A Premier Whistleblower Law Firm — Hb6Ogl9Fm8I @ 00:02:58]",
       "key_metrics": [
         {
           "label": "Case Acceptance Damages Floor",
@@ -1104,7 +1115,7 @@
           "value": "$10 million in actual damages, pre-trebling",
           "confidence": "attributed_practitioner_claim",
           "context": "Brown, LLC's general rule for fraud size against the government, applied on a sliding scale against liability strength and defendant solvency",
-          "source": "Brown, LLC - A Premier Whistleblower Law Firm ([Hb6Ogl9Fm8I @ 00:02:58])"
+          "source": "[Brown, LLC - A Premier Whistleblower Law Firm — Hb6Ogl9Fm8I @ 00:02:58]"
         },
         {
           "label": "Relator Award Share",
@@ -1112,7 +1123,7 @@
           "value": "15 to 30 percent of the government's recovery",
           "confidence": "attributed_practitioner_claim",
           "context": "Ron Chapman's stated range for a successful relator, shared with the relator's attorney",
-          "source": "Chapman Law Group: Health Care Attorneys ([4cRTBx7ikiY @ 00:01:09])"
+          "source": "[Chapman Law Group: Health Care Attorneys — 4cRTBx7ikiY @ 00:01:09]"
         },
         {
           "label": "Seal Extension Cadence",
@@ -1120,7 +1131,7 @@
           "value": "6 months at a time; total of 8 months, 14 months, or a couple of years",
           "confidence": "attributed_practitioner_claim",
           "context": "Stephen Teller's typical seal period while the government investigates, with many cases finishing two or three years after filing",
-          "source": "Stephen Teller - Teller Law ([SiATzxJHy2Y @ 00:08:23])"
+          "source": "[Stephen Teller - Teller Law — SiATzxJHy2Y @ 00:08:23]"
         },
         {
           "label": "Incident-To Billing Spread",
@@ -1128,7 +1139,7 @@
           "value": "100 percent billed versus 85 percent normal reimbursement",
           "confidence": "attributed_practitioner_claim",
           "context": "Ron Chapman's example of the extra 15 percent a physician captures by billing nurse practitioner or PA services incident-to, which requires physician presence in the office",
-          "source": "Chapman Law Group: Health Care Attorneys ([4cRTBx7ikiY @ 00:03:41])"
+          "source": "[Chapman Law Group: Health Care Attorneys — 4cRTBx7ikiY @ 00:03:41]"
         }
       ],
       "sections": [
@@ -1749,7 +1760,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "bc0cbde127b61375"
+      "revision": "722ffa44ff3fc51d"
     },
     {
       "id": "Q3",
@@ -1763,7 +1774,7 @@
       "subtitle": "Post-Escobar materiality fights, recurring litigation issues, ethics of relator investigations and interviews, multi-relator and competitor/analyst/Doe relators, settlement negotiation, the spike in government 4731(c)(2)(A) dismissals, constitutionality challenges, and the USIS dumping case study",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the qui tam lifecycle is won or lost under seal. The 60-to-90-day statutory window routinely stretches past 120 days and sometimes to about five years. DOJ intervenes in only 21 to 24 percent of cases, and a declination reflects cost rather than merits. Street mechanics center on a privilege screen before any document reaches the government, targeted evidence instead of folder grabs, and 'boxed fruit' packages of evidence, draft subpoenas, and org charts. The numbers are concrete: $11,665 to $22,331 per claim on top of treble damages, 15 to 30 percent relator shares, and DOJ dismissals climbing from about 6 to about 25 a year. Mediators settle release scope before money and keep fees out of lump-sum offers. Relator counsel split roughly 50/50 on whether to negotiate fees alongside the merits.",
+      "executive_summary": "Practitioners agree the qui tam lifecycle is won or lost under seal. The 60-to-90-day statutory window routinely stretches past 120 days and sometimes to about five years. DOJ intervenes in only 21 to 24 percent of cases, and a declination reflects cost rather than merits. Street mechanics center on a privilege screen before any document reaches the government, targeted evidence instead of folder grabs, and 'boxed fruit' packages of evidence, draft subpoenas, and org charts. The numbers are concrete: $11,665 to $22,331 per claim on top of treble damages, 15 to 30 percent relator shares, and DOJ dismissals climbing from about 6 to about 25 a year. Mediators settle release scope before money and keep fees out of lump-sum offers. Relator counsel split roughly 50/50 on whether to negotiate fees alongside the merits. [ABA Criminal Justice Section — JN4iipJiHZM @ 00:47:43]",
       "key_metrics": [
         {
           "label": "DOJ Qui Tam Dismissals Per Year",
@@ -1771,7 +1782,7 @@
           "value": "About 6 per year rising to about 25 last year",
           "confidence": "attributed_practitioner_claim",
           "context": "Husch Blackwell's Jonathan Porter and Tanner Cook tracked the spike in DOJ motions to dismiss relator suits",
-          "source": "Husch Blackwell ([XAVzMsuvKNE @ 00:00:18])"
+          "source": "[Husch Blackwell — XAVzMsuvKNE @ 00:00:18]"
         },
         {
           "label": "DOJ Intervention Rate",
@@ -1779,7 +1790,7 @@
           "value": "21 to 24 percent of qui tam cases",
           "confidence": "attributed_practitioner_claim",
           "context": "McGuireWoods FCA Insider team's figure for how often the government joins a relator's case",
-          "source": "McGuireWoods LLP ([J3hHvouRce8 @ 00:09:07])"
+          "source": "[McGuireWoods LLP — J3hHvouRce8 @ 00:09:07]"
         },
         {
           "label": "Real-World Seal Duration",
@@ -1787,7 +1798,7 @@
           "value": "Never less than 120 days; one seal ran about 5 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Mary Ann Hamilton compared the 90-day statutory seal with the seals she has seen in relator practice",
-          "source": "Against The Fraud ([H0ay64A0XXA @ 00:09:43])"
+          "source": "[Against The Fraud — H0ay64A0XXA @ 00:09:43]"
         },
         {
           "label": "USIS Relator Payout",
@@ -1795,7 +1806,7 @@
           "value": "20 percent of an about $30M settlement, about $6M",
           "confidence": "attributed_practitioner_claim",
           "context": "Blake Percival's share of the intervened USIS dumping settlement, inside a 10-to-30 percent range",
-          "source": "Whistleblower Heroes ([FopC1sCa2y8 @ 00:56:47])"
+          "source": "[Whistleblower Heroes — FopC1sCa2y8 @ 00:56:47]"
         }
       ],
       "sections": [
@@ -2410,7 +2421,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "a59ddf77643b3c1c"
+      "revision": "9f4240a6aa32ab0a"
     },
     {
       "id": "Q4",
@@ -2424,7 +2435,7 @@
       "subtitle": "Claims-data mining and statistical sampling, DOJ's National Fraud Enforcement Division and early seizures, the DOJ–HHS FCA task force and national healthcare fraud takedown, Medicare Advantage risk-adjustment cases, COVID-relief fraud, and annual FCA enforcement trend reviews",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Foley & Lardner, Seyfarth Shaw, Epstein Becker Green, Reed Smith and Analysis Group converge on one picture: DOJ is centralizing FCA enforcement, healthcare dominates the money, and data miners now drive a large slice of the docket. FY2025 recoveries topped $6.8B, with $5.7B from healthcare, roughly 1,300 qui tams filed, and data miners behind more than 45% of qui tams since FY2024. The street mechanics are concrete: the FOCUS initiative demands correlations tethered to falsity and scienter, Rule 9(b) is the first motion-to-dismiss weapon against algorithmic complaints, CID signatures reveal case value, and a civil self-disclosure pilot prices repayment at 1.25-1.6x. Disagreement centers on filing counts, cyber recovery totals, relator share ranges, and whether DOJ will actually use its dismissal power against weak declined cases.",
+      "executive_summary": "Practitioners from Foley & Lardner, Seyfarth Shaw, Epstein Becker Green, Reed Smith and Analysis Group converge on one picture: DOJ is centralizing FCA enforcement, healthcare dominates the money, and data miners now drive a large slice of the docket. FY2025 recoveries topped $6.8B, with $5.7B from healthcare, roughly 1,300 qui tams filed, and data miners behind more than 45% of qui tams since FY2024. The street mechanics are concrete: the FOCUS initiative demands correlations tethered to falsity and scienter, Rule 9(b) is the first motion-to-dismiss weapon against algorithmic complaints, CID signatures reveal case value, and a civil self-disclosure pilot prices repayment at 1.25-1.6x. Disagreement centers on filing counts, cyber recovery totals, relator share ranges, and whether DOJ will actually use its dismissal power against weak declined cases. [HB Litigation News — mNX2NY20ks0 @ 00:16:16]",
       "key_metrics": [
         {
           "label": "FY2025 Total FCA Recoveries",
@@ -2432,7 +2443,7 @@
           "value": "More than $6.8B, with $5.7B+ from healthcare",
           "confidence": "attributed_practitioner_claim",
           "context": "Foley & Lardner panel called it the highest amount recovered in a single year in the history of the statute.",
-          "source": "Foley & Lardner LLP ([J1-aE0W1Eu8 @ 00:02:11])"
+          "source": "[Foley & Lardner LLP — J1-aE0W1Eu8 @ 00:02:11]"
         },
         {
           "label": "Data-Miner Share of Qui Tam Filings",
@@ -2440,7 +2451,7 @@
           "value": "More than 45% of qui tams since FY2024",
           "confidence": "attributed_practitioner_claim",
           "context": "Epstein Becker Green reported data-miner relators as a dominant filing class alongside the FOCUS Initiative launch.",
-          "source": "Epstein Becker Green ([rxUll524o5w @ 00:16:24])"
+          "source": "[Epstein Becker Green — rxUll524o5w @ 00:16:24]"
         },
         {
           "label": "2025 Qui Tam Filings vs Prior Record",
@@ -2448,7 +2459,7 @@
           "value": "1,297 filings against a prior record of 979",
           "confidence": "attributed_practitioner_claim",
           "context": "Robert Salcido described a huge uptick in qui tam actions and said recoveries more than doubled.",
-          "source": "American Health Law Association ([U_YfcwE9PJk @ 00:28:50])"
+          "source": "[American Health Law Association — U_YfcwE9PJk @ 00:28:50]"
         },
         {
           "label": "Civil Self-Disclosure Pilot Repayment Multiplier",
@@ -2456,7 +2467,7 @@
           "value": "1.25-1.6x, deadline April 22, 2027",
           "confidence": "attributed_practitioner_claim",
           "context": "Tori Young contrasted the pilot with typical FCA settlements running about 2x, and noted no factual admissions, CIA, CMPs, or revocations.",
-          "source": "Seyfarth Shaw LLP ([QLVKZRh_ArE @ 00:30:43])"
+          "source": "[Seyfarth Shaw LLP — QLVKZRh_ArE @ 00:30:43]"
         }
       ],
       "sections": [
@@ -3077,7 +3088,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "d9174c63e4473ad1"
+      "revision": "0c64f4e9ebeff2bb"
     },
     {
       "id": "Q5",
@@ -3091,7 +3102,7 @@
       "subtitle": "Improper billing vs. FCA liability, upcoding and illegal coding, DME fraud, impossible-hours telehealth billing, sham storefronts, patient-initiated whistleblowers, long-term-care exposure, physician risk, Senior Medicare Patrol prevention, and what happens after you report",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Whistleblower counsel, defense lawyers, investigators, and fraud educators converge on one playbook: systemic billing fraud by providers, not a neighbor misusing benefits, is what pays under the False Claims Act, and the deciding element is knowing conduct, including reckless disregard and deliberate ignorance. Insiders win cases because the government already holds the claims data but lacks state of mind, and emails are the top proof. Street numbers: relators take 15 to 30 percent; intervened cases average about $13 million versus $3 million declined; damages run up to treble plus per-claim penalties. Schemes run as assembly lines: call centers selling signed prescriptions, signers paid $12 to $15 per file, labs billing $463 million. Practitioners split on whether to report internally, on per-claim penalty ranges, and on how much the government finds fraud through data analytics without any relator.",
+      "executive_summary": "Whistleblower counsel, defense lawyers, investigators, and fraud educators converge on one playbook: systemic billing fraud by providers, not a neighbor misusing benefits, is what pays under the False Claims Act, and the deciding element is knowing conduct, including reckless disregard and deliberate ignorance. Insiders win cases because the government already holds the claims data but lacks state of mind, and emails are the top proof. Street numbers: relators take 15 to 30 percent; intervened cases average about $13 million versus $3 million declined; damages run up to treble plus per-claim penalties. Schemes run as assembly lines: call centers selling signed prescriptions, signers paid $12 to $15 per file, labs billing $463 million. Practitioners split on whether to report internally, on per-claim penalty ranges, and on how much the government finds fraud through data analytics without any relator. [Brown, LLC - A Premier Whistleblower Law Firm — faQOCnnY-QI @ 00:07:11]",
       "key_metrics": [
         {
           "label": "Relator Award Range",
@@ -3099,7 +3110,7 @@
           "value": "15% to 30% of funds recovered by the government",
           "confidence": "attributed_practitioner_claim",
           "context": "Jason T. Brown states False Claims Act whistleblowers are eligible for 15 to 30 percent of recoveries, which in large Medicare cases can mean millions.",
-          "source": "Brown, LLC - A Premier Whistleblower Law Firm ([faQOCnnY-QI @ 00:07:25])"
+          "source": "[Brown, LLC - A Premier Whistleblower Law Firm — faQOCnnY-QI @ 00:07:25]"
         },
         {
           "label": "Average Settlement: Intervened vs. Declined",
@@ -3107,7 +3118,7 @@
           "value": "About $13 million intervened vs. about $3 million non-intervened",
           "confidence": "attributed_practitioner_claim",
           "context": "Brown argues a smaller 25 percent share of an intervened case beats a larger share of a declined one: a smaller percentage of a bigger pie.",
-          "source": "Brown, LLC - A Premier Whistleblower Law Firm ([faQOCnnY-QI @ 00:07:11])"
+          "source": "[Brown, LLC - A Premier Whistleblower Law Firm — faQOCnnY-QI @ 00:07:11]"
         },
         {
           "label": "Annual DME Fraud Waste",
@@ -3115,7 +3126,7 @@
           "value": "At least $700 million of $6.7 billion in yearly DME spend",
           "confidence": "attributed_practitioner_claim",
           "context": "Senior Medicare Patrol volunteer reports Medicare spends $6.7 billion a year on durable medical equipment with at least $700 million estimated waste due to fraud.",
-          "source": "Senior Medicare Patrol National Resource Center ([ZkOLz_FNG3c @ 00:00:48])"
+          "source": "[Senior Medicare Patrol National Resource Center — ZkOLz_FNG3c @ 00:00:48]"
         },
         {
           "label": "Per-Claim Civil Penalty",
@@ -3123,7 +3134,7 @@
           "value": "Between $11,000 and $23,000 per false claim, adjusted from time to time",
           "confidence": "attributed_practitioner_claim",
           "context": "Tom Barnard explains penalties attach to each claim, so 100,000 claims generate penalties before actual damages and the multiplier are applied.",
-          "source": "Baker Donelson ([-Vss5I_7dHM @ 00:30:25])"
+          "source": "[Baker Donelson — -Vss5I_7dHM @ 00:30:25]"
         }
       ],
       "sections": [
@@ -3742,7 +3753,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "7ed9eabdeb843b3e"
+      "revision": "0bfafb3064166f83"
     },
     {
       "id": "Q6",
@@ -3756,7 +3767,7 @@
       "subtitle": "Stark vs. AKS differences, OIG's AKS essentials, fair market value and commercial reasonableness, safe harbors and exceptions, the final value-based enterprise rules, health care real estate leases, and compliance-leader guidance",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from K&L Gates, OIG, Holland & Hart, Hall Render, and specialist healthcare firms agree that Stark (civil, strict liability) and the Anti-Kickback Statute (criminal, one-purpose intent) both feed False Claims Act liability, and that remuneration means anything of value flowing in either direction. The street mechanics come from settled files. Wheeling Hospital paid physicians a percentage of net revenue tracked by 'physician impact reports' and settled for $50 million, with $10 million going to a former-executive relator. Catholic Medical Center gave a referring cardiologist free call coverage that other cardiologists were paid $10,000 per weekend to provide, and settled at $3.8 million. Penalty math runs $25,820 per Stark claim and treble damages plus $11,000 per FCA claim. Disagreements center on statutory penalty figures, how much Stark compliance covers kickback risk, and whether AKS-based FCA claims require but-for causation.",
+      "executive_summary": "Practitioners from K&L Gates, OIG, Holland & Hart, Hall Render, and specialist healthcare firms agree that Stark (civil, strict liability) and the Anti-Kickback Statute (criminal, one-purpose intent) both feed False Claims Act liability, and that remuneration means anything of value flowing in either direction. The street mechanics come from settled files. Wheeling Hospital paid physicians a percentage of net revenue tracked by 'physician impact reports' and settled for $50 million, with $10 million going to a former-executive relator. Catholic Medical Center gave a referring cardiologist free call coverage that other cardiologists were paid $10,000 per weekend to provide, and settled at $3.8 million. Penalty math runs $25,820 per Stark claim and treble damages plus $11,000 per FCA claim. Disagreements center on statutory penalty figures, how much Stark compliance covers kickback risk, and whether AKS-based FCA claims require but-for causation. [KLGatesLaw — MMcEwUD0PNo @ 00:19:36]",
       "key_metrics": [
         {
           "label": "Wheeling Hospital Settlement and Relator Share",
@@ -3764,7 +3775,7 @@
           "value": "$50M settlement; $10M to the whistleblower",
           "confidence": "attributed_practitioner_claim",
           "context": "Outside management firm paid physicians a percentage of net revenue or income and tracked technical fees in 'physician impact reports'; motion to dismiss denied; relator was a former executive.",
-          "source": "KLGatesLaw ([MMcEwUD0PNo @ 00:06:05])"
+          "source": "[KLGatesLaw — MMcEwUD0PNo @ 00:06:05]"
         },
         {
           "label": "Catholic Medical Center Free Call Coverage Settlement",
@@ -3772,7 +3783,7 @@
           "value": "$3.8M settlement; market rate $10,000/weekend and $3,000/night",
           "confidence": "attributed_practitioner_claim",
           "context": "Hospital gave a referring sole-practitioner cardiologist free weekend and holiday call coverage while paying other cardiologists for the same work; bona fide employee safe harbor did not apply.",
-          "source": "KLGatesLaw ([MMcEwUD0PNo @ 00:12:18])"
+          "source": "[KLGatesLaw — MMcEwUD0PNo @ 00:12:18]"
         },
         {
           "label": "Stark Penalty Per Claim",
@@ -3780,7 +3791,7 @@
           "value": "$25,820 per claim, adjusted for inflation",
           "confidence": "attributed_practitioner_claim",
           "context": "Holland & Hart warns the per-claim figure 'can add up really quickly,' with exclusion, FCA treble damages, and qui tam suits layered on top.",
-          "source": "Holland & Hart LLP ([wODno0XW8l4 @ 00:07:02])"
+          "source": "[Holland & Hart LLP — wODno0XW8l4 @ 00:07:02]"
         },
         {
           "label": "False Claims Act Exposure Per Claim",
@@ -3788,7 +3799,7 @@
           "value": "Three times the program's loss plus $11,000 per claim",
           "confidence": "attributed_practitioner_claim",
           "context": "OIG attorney Meredith Williams on the civil side of kickback exposure, alongside exclusion and civil monetary penalties.",
-          "source": "OIGatHHS ([a4KhqqeAaUg @ 00:02:30])"
+          "source": "[OIGatHHS — a4KhqqeAaUg @ 00:02:30]"
         }
       ],
       "sections": [
@@ -4391,7 +4402,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "a86f0d82f6b4854b"
+      "revision": "acb8b9eb1827c43f"
     },
     {
       "id": "Q7",
@@ -4405,7 +4416,7 @@
       "subtitle": "DOJ's Civil Cyber-Fraud Initiative, CMMC and NIST attestation risk, whistleblower triggers in defense contracting, GSA procurement-integrity and leaked-pricing cases, common contract FCA scenarios, risk prevention, defense counsel strategy, and UAP-program FCA theories",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Relator counsel, a former EDVA U.S. Attorney, a DOJ fraud-section alumna and contractor-side defense firms converge on one point: since DOJ's October 2021 Civil Cyber-Fraud Initiative, a cybersecurity gap stops being a fixable contract defect and becomes a knowing false claim the moment an invoice goes out. Three theories drive the cases: deficient cyber products or services, misrepresented controls such as NIST 800-171 and SPRS certifications, and late incident reporting. The economics are brutal: treble damages, per-claim penalties quoted from about $11,665 to $28,619, relator shares of 15-30%, and settlements ranging from Georgia Tech's roughly $1M to Aerojet Rocketdyne's $9M. The pipeline is insider-fed, led by overworked security officers who say nobody listened. Practitioners split on whether a misrepresented security posture is automatically material, whether a breach is needed to prove materiality, and how hard relator counsel should push the government during the seal period.",
+      "executive_summary": "Relator counsel, a former EDVA U.S. Attorney, a DOJ fraud-section alumna and contractor-side defense firms converge on one point: since DOJ's October 2021 Civil Cyber-Fraud Initiative, a cybersecurity gap stops being a fixable contract defect and becomes a knowing false claim the moment an invoice goes out. Three theories drive the cases: deficient cyber products or services, misrepresented controls such as NIST 800-171 and SPRS certifications, and late incident reporting. The economics are brutal: treble damages, per-claim penalties quoted from about $11,665 to $28,619, relator shares of 15-30%, and settlements ranging from Georgia Tech's roughly $1M to Aerojet Rocketdyne's $9M. The pipeline is insider-fed, led by overworked security officers who say nobody listened. Practitioners split on whether a misrepresented security posture is automatically material, whether a breach is needed to prove materiality, and how hard relator counsel should push the government during the seal period. [Jones Day — ah8GhXnbe-8 @ 00:02:39]",
       "key_metrics": [
         {
           "label": "Relator Share of Government Recovery",
@@ -4413,7 +4424,7 @@
           "value": "15% to 30%",
           "confidence": "attributed_practitioner_claim",
           "context": "Julie Bracker's stated range for the whistleblower's cut; even at one-third, the government still nets double damages and the defendant also pays attorney's fees.",
-          "source": "ClearanceJobs ([j_QEFJG-ON4 @ 00:05:12])"
+          "source": "[ClearanceJobs — j_QEFJG-ON4 @ 00:05:12]"
         },
         {
           "label": "Per-Claim Civil Penalty (July 2025)",
@@ -4421,7 +4432,7 @@
           "value": "$14,308 to $28,619 per claim",
           "confidence": "attributed_practitioner_claim",
           "context": "Inflation-adjusted penalty range stacked on top of treble damages, applied to each false claim submitted.",
-          "source": "UAP Legion ([Y9DOny35SW0 @ 00:03:15])"
+          "source": "[UAP Legion — Y9DOny35SW0 @ 00:03:15]"
         },
         {
           "label": "Aerojet Rocketdyne Cyber Settlement",
@@ -4429,7 +4440,7 @@
           "value": "$9M",
           "confidence": "attributed_practitioner_claim",
           "context": "DOJ declined to intervene; the relator case settled in April 2022 after summary judgment was denied.",
-          "source": "Thompson Coburn LLP ([CNlX3Qfdluw @ 00:31:43])"
+          "source": "[Thompson Coburn LLP — CNlX3Qfdluw @ 00:31:43]"
         },
         {
           "label": "Average Qui Tam Lifecycle",
@@ -4437,7 +4448,7 @@
           "value": "2 to 3 years from filing to resolution",
           "confidence": "attributed_practitioner_claim",
           "context": "Bracker's average across relator-side cases, against a 60-day statutory investigation window; the longest seal ran over 10 years.",
-          "source": "ClearanceJobs ([j_QEFJG-ON4 @ 00:15:32])"
+          "source": "[ClearanceJobs — j_QEFJG-ON4 @ 00:15:32]"
         }
       ],
       "sections": [
@@ -5058,7 +5069,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "2e442bd7aa940cbe"
+      "revision": "ed659a494796762c"
     },
     {
       "id": "Q8",
@@ -5072,7 +5083,7 @@
       "subtitle": "Tariff and antidumping evasion via country-of-origin and undervaluation schemes, importer risk, PPP and disaster-loan fraud, research-grant exposure, financial-fraud qui tams, the $25M federal-funds reward program, rising state FCA enforcement, recovery statistics, and case studies",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Customs-fraud qui tam practitioners agree the False Claims Act squarely reaches tariff evasion, and that the attack surface is CBP Form 7501: origin, HTS code, description, and declared value. Tycko & Zavareei's Jon Tycko maps the schemes: undervaluation via dual invoicing, misclassification, transshipment, sham substantial transformation, omitted assists, and de minimis structuring. These run against Section 301 tariffs of 25% and AD/CVD orders reaching hundreds of percent, with only 1-2% of containers inspected. The street math: $2M evaded across 25 shipments becomes roughly $6.5M in liability, relators collect 15-30% (about 17-18% typical), seals average 18 months, and wins take 2.5-3 years. Beyond customs, PPP affiliate concealment, grant charging, and state FCAs paying up to 50% widen the field. Disagreement runs on scienter, intervention odds, and whether state policy enforcement belongs under the FCA.",
+      "executive_summary": "Customs-fraud qui tam practitioners agree the False Claims Act squarely reaches tariff evasion, and that the attack surface is CBP Form 7501: origin, HTS code, description, and declared value. Tycko & Zavareei's Jon Tycko maps the schemes: undervaluation via dual invoicing, misclassification, transshipment, sham substantial transformation, omitted assists, and de minimis structuring. These run against Section 301 tariffs of 25% and AD/CVD orders reaching hundreds of percent, with only 1-2% of containers inspected. The street math: $2M evaded across 25 shipments becomes roughly $6.5M in liability, relators collect 15-30% (about 17-18% typical), seals average 18 months, and wins take 2.5-3 years. Beyond customs, PPP affiliate concealment, grant charging, and state FCAs paying up to 50% widen the field. Disagreement runs on scienter, intervention odds, and whether state policy enforcement belongs under the FCA. [Tycko & Zavareei LLP — A2nRu5da_9k @ 00:12:34]",
       "key_metrics": [
         {
           "label": "Customs Evasion Liability Multiplier",
@@ -5080,7 +5091,7 @@
           "value": "$2M evaded across 25 shipments -> about $6.5M liability",
           "confidence": "attributed_practitioner_claim",
           "context": "Jon Tycko's worked example of how evaded duty converts into FCA exposure once damages and per-shipment penalties apply.",
-          "source": "Tycko & Zavareei LLP ([A2nRu5da_9k @ 00:25:04])"
+          "source": "[Tycko & Zavareei LLP — A2nRu5da_9k @ 00:25:04]"
         },
         {
           "label": "Container Inspection Rate",
@@ -5088,7 +5099,7 @@
           "value": "About 1% to 2% of containers",
           "confidence": "attributed_practitioner_claim",
           "context": "John Tio's cited statistic on physical inspection coverage, used to explain why customs fraud depends on whistleblowers.",
-          "source": "Fraud in America ([MTKHmo8s-kc @ 00:21:23])"
+          "source": "[Fraud in America — MTKHmo8s-kc @ 00:21:23]"
         },
         {
           "label": "Typical Customs Relator Award",
@@ -5096,7 +5107,7 @@
           "value": "About 17% (15-25% range; above 20% hard to get)",
           "confidence": "attributed_practitioner_claim",
           "context": "Steve Teller's field experience on what relators actually receive from customs FCA recoveries.",
-          "source": "Stephen Teller - Teller Law ([QNzd1e6e8UE @ 00:12:30])"
+          "source": "[Stephen Teller - Teller Law — QNzd1e6e8UE @ 00:12:30]"
         },
         {
           "label": "California Non-Intervened Relator Share",
@@ -5104,7 +5115,7 @@
           "value": "Up to 50% (vs. 25-30% federally)",
           "confidence": "attributed_practitioner_claim",
           "context": "Rebecca Ferdick's comparison of state FCA relator shares against the federal declined-case range.",
-          "source": "Husch Blackwell ([_n3NJXxKz_8 @ 00:03:13])"
+          "source": "[Husch Blackwell — _n3NJXxKz_8 @ 00:03:13]"
         }
       ],
       "sections": [
@@ -5723,7 +5734,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "0e052c654c6b9c87"
+      "revision": "c3765e5bfe971e65"
     },
     {
       "id": "Q9",
@@ -5737,7 +5748,7 @@
       "subtitle": "Dodd-Frank origins, original information and award thresholds, types of securities fraud worth reporting, anonymous filing through counsel, the 31 back-to-back denials, the record $279M bounty, program reform proposals, and corporate implications of the rules",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "SEC whistleblower practitioners agree on the core gate: voluntarily hand over original information that drives sanctions above $1 million and collect 10 to 30 percent. They also agree insiders need counsel and an SEC-first route: anonymity requires an attorney, Digital Realty strips Dodd-Frank retaliation protection from anyone who reports only internally, and internal hotlines can expose the insider first. The mechanics run on Form TCR, a 120-day window after internal or other-agency reports, heavy ongoing assistance, and a self-policed claim after the notice of covered action posts. The funnel is brutal: 68 awards from over 18,000 fiscal 2023 tips, then 31 straight denials. Practitioners split on internal reporting, which earns a plus factor under the award rules per Andrew Feller, while Brown, LLC warns compliance lines get insiders fired.",
+      "executive_summary": "SEC whistleblower practitioners agree on the core gate: voluntarily hand over original information that drives sanctions above $1 million and collect 10 to 30 percent. They also agree insiders need counsel and an SEC-first route: anonymity requires an attorney, Digital Realty strips Dodd-Frank retaliation protection from anyone who reports only internally, and internal hotlines can expose the insider first. The mechanics run on Form TCR, a 120-day window after internal or other-agency reports, heavy ongoing assistance, and a self-policed claim after the notice of covered action posts. The funnel is brutal: 68 awards from over 18,000 fiscal 2023 tips, then 31 straight denials. Practitioners split on internal reporting, which earns a plus factor under the award rules per Andrew Feller, while Brown, LLC warns compliance lines get insiders fired. [Brown, LLC - A Premier Whistleblower Law Firm — 0_sJP-wJPRc @ 00:02:25]",
       "key_metrics": [
         {
           "label": "FY2023 Award Conversion Rate",
@@ -5745,7 +5756,7 @@
           "value": "68 awards from 18,000+ tips; roughly 1 award per 265 tips",
           "confidence": "attributed_practitioner_claim",
           "context": "Jason T. Brown measured fiscal 2023 payouts against total tip volume, finding fewer than four of every thousand submissions led to a payout.",
-          "source": "Brown, LLC - A Premier Whistleblower Law Firm ([0_sJP-wJPRc @ 00:03:35])"
+          "source": "[Brown, LLC - A Premier Whistleblower Law Firm — 0_sJP-wJPRc @ 00:03:35]"
         },
         {
           "label": "Record Single SEC Award",
@@ -5753,7 +5764,7 @@
           "value": "$279 million",
           "confidence": "attributed_practitioner_claim",
           "context": "Record-breaking award paid to a still-anonymous insider who exposed malfeasance inside a regulated financial company.",
-          "source": "Brown, LLC - A Premier Whistleblower Law Firm ([b9I9BCtPjzw @ 00:00:21])"
+          "source": "[Brown, LLC - A Premier Whistleblower Law Firm — b9I9BCtPjzw @ 00:00:21]"
         },
         {
           "label": "Consecutive Award Denials",
@@ -5761,7 +5772,7 @@
           "value": "31 denials in a row; about 1 in 2.1 billion on coin-flip odds",
           "confidence": "attributed_practitioner_claim",
           "context": "Thirty-one enforcement actions where the SEC refused to credit the whistleblower, which Brown frames as a razor-thin margin for technical error.",
-          "source": "Brown, LLC - A Premier Whistleblower Law Firm ([0_sJP-wJPRc @ 00:03:54])"
+          "source": "[Brown, LLC - A Premier Whistleblower Law Firm — 0_sJP-wJPRc @ 00:03:54]"
         },
         {
           "label": "Cumulative Program Payouts",
@@ -5769,7 +5780,7 @@
           "value": "153 whistleblowers paid a combined $816 million",
           "confidence": "attributed_practitioner_claim",
           "context": "Sean McKessy, first chief of the SEC whistleblower office, tallied total award recipients and dollars paid since the 2011 rules took effect.",
-          "source": "Phillips & Cohen LLP ([j2GyHTrfNTE @ 00:14:51])"
+          "source": "[Phillips & Cohen LLP — j2GyHTrfNTE @ 00:14:51]"
         }
       ],
       "sections": [
@@ -6372,7 +6383,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "f4345a5cdcab6065"
+      "revision": "8768ecef41ee7013"
     },
     {
       "id": "Q10",
@@ -6386,7 +6397,7 @@
       "subtitle": "SOX and Dodd-Frank anti-retaliation, the SEC's first retaliation action, CFTC derivatives-fraud rewards, AML/sanctions whistleblower awards and FinCEN's proposed rules, DOJ's corporate whistleblower incentive pilot, and Treasury's $30,000 tip rewards",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Bounty lawyers, former agency insiders and defense counsel converge on one formula. Voluntary, original information that leads to more than $1 million in sanctions pays 10 to 30 percent across the SEC, CFTC and AML programs, and related-action awards stack on top. CFTC whistleblower office director Raagnee Beri reports that roughly 42 percent of FY2024 CFTC enforcement matters involved whistleblowers. The street mechanics turn on clocks and channels: a 120-day window for compliance staff, Sarbanes-Oxley's 180-day retaliation deadline versus Dodd-Frank's six years, anonymity only through counsel, and a FinCEN maximum-award presumption proposed at $15 million. Newer lanes include DOJ's tiered pilot and Treasury's flat $30,000 fraud portal. Practitioners split on reporting internally first, on company counter-incentives, on Treasury's discretionary payouts, and on FinCEN's confidentiality and bankruptcy loopholes.",
+      "executive_summary": "Bounty lawyers, former agency insiders and defense counsel converge on one formula. Voluntary, original information that leads to more than $1 million in sanctions pays 10 to 30 percent across the SEC, CFTC and AML programs, and related-action awards stack on top. CFTC whistleblower office director Raagnee Beri reports that roughly 42 percent of FY2024 CFTC enforcement matters involved whistleblowers. The street mechanics turn on clocks and channels: a 120-day window for compliance staff, Sarbanes-Oxley's 180-day retaliation deadline versus Dodd-Frank's six years, anonymity only through counsel, and a FinCEN maximum-award presumption proposed at $15 million. Newer lanes include DOJ's tiered pilot and Treasury's flat $30,000 fraud portal. Practitioners split on reporting internally first, on company counter-incentives, on Treasury's discretionary payouts, and on FinCEN's confidentiality and bankruptcy loopholes. [Mahany Law — BueLAsaxhHM @ 00:03:40]",
       "key_metrics": [
         {
           "label": "CFTC award band and collection floor",
@@ -6394,7 +6405,7 @@
           "value": "10% to 30% of collections exceeding $1 million",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of government collections paid to a CFTC whistleblower whose information drives the recovery; collections from the wrongdoer must exceed $1 million.",
-          "source": "Whistleblowers International ([nGZvKSKSh-Y @ 00:01:48])"
+          "source": "[Whistleblowers International — nGZvKSKSh-Y @ 00:01:48]"
         },
         {
           "label": "Whistleblower share of CFTC enforcement matters",
@@ -6402,7 +6413,7 @@
           "value": "About 42% in fiscal year 2024",
           "confidence": "attributed_practitioner_claim",
           "context": "The CFTC whistleblower office director reported that about 42 percent of all FY2024 CFTC enforcement matters involved whistleblowers, and that one third of FY2025 enforcement leads came from tips.",
-          "source": "National Whistleblower Center ([OVyUfacfmsk @ 00:01:24])"
+          "source": "[National Whistleblower Center — OVyUfacfmsk @ 00:01:24]"
         },
         {
           "label": "Retaliation filing window, SOX versus Dodd-Frank",
@@ -6410,7 +6421,7 @@
           "value": "180 days (SOX) versus up to 6 years (Dodd-Frank)",
           "confidence": "attributed_practitioner_claim",
           "context": "Time an employee has to file a retaliation complaint. Dodd-Frank also offers potentially double damages, but only when the concern was reported directly to the SEC.",
-          "source": "Garrison, Levin-Epstein, Fitzgerald & Pirrotti ([ft81gWsFd2M @ 00:01:46])"
+          "source": "[Garrison, Levin-Epstein, Fitzgerald & Pirrotti — ft81gWsFd2M @ 00:01:46]"
         },
         {
           "label": "FinCEN maximum-award presumption threshold",
@@ -6418,7 +6429,7 @@
           "value": "$15 million (versus $5 million at the SEC)",
           "confidence": "attributed_practitioner_claim",
           "context": "FinCEN's proposed presumption of the maximum 30 percent award. The CFTC estimated that roughly 80 percent of its historic awards would have fallen under its similar proposal.",
-          "source": "Fraud in America ([R3h4J-EAtro @ 00:12:18])"
+          "source": "[Fraud in America — R3h4J-EAtro @ 00:12:18]"
         }
       ],
       "sections": [
@@ -7021,7 +7032,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "8ba43ac8e9464576"
+      "revision": "efecb446485ea02a"
     },
     {
       "id": "Q11",
@@ -7035,7 +7046,7 @@
       "subtitle": "Section 7623(b) thresholds and award percentages, Form 211 vs. Form 3949-A, a line-by-line Form 211 walkthrough, the start-to-finish process, offshore-account cases, IRS agent whistleblowers, and practitioner debate over whether the program works",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Former IRS agents, whistleblower counsel and tax controversy litigators agree on the core deal: Form 211 is the only route to an award, payouts run 15 to 30 percent of proceeds actually collected, and nothing pays until the target exhausts every appeal. The working floor is more than $2 million in tax in dispute plus $200,000 of gross income for individual targets, but Brown says the IRS rarely moves below a likely $10 million collection. Winning files are insider-sourced, documented, current and packaged as a narrative memo with enabling-party, witness and document appendices. Timelines run seven to ten years, longer if litigated. The split: Brown and Sullivan want big splashes, while Green and Skarlatos say their billion-dollar claims never paid and the sweet spot is $10 million to $50 million of simple tax evasion.",
+      "executive_summary": "Former IRS agents, whistleblower counsel and tax controversy litigators agree on the core deal: Form 211 is the only route to an award, payouts run 15 to 30 percent of proceeds actually collected, and nothing pays until the target exhausts every appeal. The working floor is more than $2 million in tax in dispute plus $200,000 of gross income for individual targets, but Brown says the IRS rarely moves below a likely $10 million collection. Winning files are insider-sourced, documented, current and packaged as a narrative memo with enabling-party, witness and document appendices. Timelines run seven to ten years, longer if litigated. The split: Brown and Sullivan want big splashes, while Green and Skarlatos say their billion-dollar claims never paid and the sweet spot is $10 million to $50 million of simple tax evasion. [Brown, LLC - A Premier Whistleblower Law Firm — tQIkb01vCTw @ 00:07:20]",
       "key_metrics": [
         {
           "label": "Mandatory award band",
@@ -7043,7 +7054,7 @@
           "value": "15% to 30% of collected proceeds",
           "confidence": "attributed_practitioner_claim",
           "context": "Emily Stibil of Phillips and Cohen states the program mandates eligible whistleblowers receive 15 to 30 percent of proceeds the IRS collects, with the final amount set by the Whistleblower Office.",
-          "source": "The Anti-Fraud Coalition ([fQss6bE5tKc @ 00:00:34])"
+          "source": "[The Anti-Fraud Coalition — fQss6bE5tKc @ 00:00:34]"
         },
         {
           "label": "Mandatory-award eligibility floor",
@@ -7051,7 +7062,7 @@
           "value": "More than $2,000,000 in dispute; more than $200,000 gross income for individual targets",
           "confidence": "attributed_practitioner_claim",
           "context": "Tax, penalties, interest, additions to tax and other proceeds in dispute must exceed $2 million, and an individual target must have income over $200,000 in at least one year at issue.",
-          "source": "The Anti-Fraud Coalition ([fQss6bE5tKc @ 00:01:27])"
+          "source": "[The Anti-Fraud Coalition — fQss6bE5tKc @ 00:01:27]"
         },
         {
           "label": "Average time to a paid claim",
@@ -7059,7 +7070,7 @@
           "value": "About 10 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Jason T. Brown puts the average time for a successful IRS whistleblower claim at about a decade, with yearly updates that are mostly vague.",
-          "source": "Brown, LLC - A Premier Whistleblower Law Firm ([tQIkb01vCTw @ 00:07:20])"
+          "source": "[Brown, LLC - A Premier Whistleblower Law Firm — tQIkb01vCTw @ 00:07:20]"
         },
         {
           "label": "Whistleblower Office intake load",
@@ -7067,7 +7078,7 @@
           "value": "About 1,000 claims per month against 32 reviewers",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Green reports the office receives roughly a thousand cases a month with 32 reviewers, about 30 to 35 new files each per month, so claims that do not grab attention go nowhere.",
-          "source": "Where IRS Problems Get Solved ([ruRW_hNSDYk @ 00:07:31])"
+          "source": "[Where IRS Problems Get Solved — ruRW_hNSDYk @ 00:07:31]"
         }
       ],
       "sections": [
@@ -7686,7 +7697,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "8625a8c06985cbd5"
+      "revision": "c5fd06d6c04d2e31"
     },
     {
       "id": "Q12",
@@ -7700,7 +7711,7 @@
       "subtitle": "Building an internal whistleblower hotline, forensic analytics software, proactive investigations without waiting for a tipster, avoiding bias in workplace investigations, UK protected disclosures and the UK Financial Conduct Authority, data-harvesting whistleblowing, and tax-protester Form 211 and IRS-insider narratives",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one rule: detection starts with data you already hold, and the hotline is a supplement. Workman Forensics runs monthly tests and macros on bank feeds and warns that hotline-only shops are already behind. GRF CPAs & Advisors reports hotlines up 16% over ten years but says mail-and-fax intake leaves you behind the eight-ball. Mercia's CSS cut a 30-phone Yorkshire case from a six-month manual estimate to 12 minutes. Koegle Law Group pushes outside investigators because in-house HR carries a shadow of bias, while Protect routes UK reporters to the employer first. The noise is loud. FCA here means the UK Financial Conduct Authority. The IRS whistleblower label is claimed by Joe Banister's no-file argument and by SovereignProductions369's Form 211 court filings. Against both stands Sherry Peel Jackson's four-year sentence for willful failure to file.",
+      "executive_summary": "Practitioners converge on one rule: detection starts with data you already hold, and the hotline is a supplement. Workman Forensics runs monthly tests and macros on bank feeds and warns that hotline-only shops are already behind. GRF CPAs & Advisors reports hotlines up 16% over ten years but says mail-and-fax intake leaves you behind the eight-ball. Mercia's CSS cut a 30-phone Yorkshire case from a six-month manual estimate to 12 minutes. Koegle Law Group pushes outside investigators because in-house HR carries a shadow of bias, while Protect routes UK reporters to the employer first. The noise is loud. FCA here means the UK Financial Conduct Authority. The IRS whistleblower label is claimed by Joe Banister's no-file argument and by SovereignProductions369's Form 211 court filings. Against both stands Sherry Peel Jackson's four-year sentence for willful failure to file. [Mercia Asset Management PLC — 5LeNkCDistY @ 00:01:35]",
       "key_metrics": [
         {
           "label": "Yorkshire 30-Phone Case Processing Time",
@@ -7708,7 +7719,7 @@
           "value": "12 minutes vs. a six-month manual estimate",
           "confidence": "attributed_practitioner_claim",
           "context": "Mercia's CSS software processed a 30-phone Yorkshire conspiracy case that was estimated at six months of manual work.",
-          "source": "Mercia Asset Management PLC ([5LeNkCDistY @ 00:01:35])"
+          "source": "[Mercia Asset Management PLC — 5LeNkCDistY @ 00:01:35]"
         },
         {
           "label": "Hotline Growth Over 10 Years",
@@ -7716,7 +7727,7 @@
           "value": "16%",
           "confidence": "attributed_practitioner_claim",
           "context": "GRF reports that hotline usage rose 16% over a ten-year span as organizations built out reporting programs.",
-          "source": "GRF CPAs & Advisors ([bPsS_B4v7Dw @ 00:23:29])"
+          "source": "[GRF CPAs & Advisors — bPsS_B4v7Dw @ 00:23:29]"
         },
         {
           "label": "Fraud Perpetrators With Prior Convictions",
@@ -7724,7 +7735,7 @@
           "value": "6%",
           "confidence": "attributed_practitioner_claim",
           "context": "GRF states that only 6% of fraud perpetrators had prior convictions.",
-          "source": "GRF CPAs & Advisors ([bPsS_B4v7Dw @ 00:22:07])"
+          "source": "[GRF CPAs & Advisors — bPsS_B4v7Dw @ 00:22:07]"
         },
         {
           "label": "Audited H&R Block Returns With Adjustments",
@@ -7732,7 +7743,7 @@
           "value": "99.9%",
           "confidence": "attributed_practitioner_claim",
           "context": "Former IRS field agent Sherry Peel Jackson says 99.9% of the H&R Block returns she audited had adjustments, and names round-number expenses as the biggest red flag.",
-          "source": "The Brad Weisman Show ([_ehHXyRo6fI @ 00:18:13])"
+          "source": "[The Brad Weisman Show — _ehHXyRo6fI @ 00:18:13]"
         }
       ],
       "sections": [
@@ -8345,11 +8356,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "c8fa29cab1d08589"
+      "revision": "7d87795170bc12e8"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 75245,
+  "total_word_count": 75343,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol048_qui_tam_sec_and_irs_whistleblower_analytics_corpus.json.",
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:26Z"
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Carrier-side trainers and parcel auditors agree that invoices are priced on billable weight, which is the greater of scale weight and dimensional weight. They also agree that surcharges, not base rates, now drive spend: Intelligent Audit's Joe Wilkinson puts base rate in the high 20s to 30 percent of total cost. The street mechanics hinge on exact thresholds. Additional handling triggers sit at 48 inches, 30 inches and 50 pounds. Oversize lines sit at 96 inches and 130 inches length plus girth, with a 90-pound minimum. UPS's new 8,640-cubic-inch rule, per iDrive's Glenn Gooding, inflates one 20x20x22 box by 190 percent. Experidium's line-by-line rerate surfaced 2.38 percent of audited spend. Practitioners split on DIM divisors (139, 166, 194, custom 250) and on rounding rules. They also differ on whether to fight fees through discounts, definition variances, repackaging, or carrier diversification.
+Carrier-side trainers and parcel auditors agree that invoices are priced on billable weight, which is the greater of scale weight and dimensional weight. They also agree that surcharges, not base rates, now drive spend: Intelligent Audit's Joe Wilkinson puts base rate in the high 20s to 30 percent of total cost. The street mechanics hinge on exact thresholds. Additional handling triggers sit at 48 inches, 30 inches and 50 pounds. Oversize lines sit at 96 inches and 130 inches length plus girth, with a 90-pound minimum. UPS's new 8,640-cubic-inch rule, per iDrive's Glenn Gooding, inflates one 20x20x22 box by 190 percent. Experidium's line-by-line rerate surfaced 2.38 percent of audited spend. Practitioners split on DIM divisors (139, 166, 194, custom 250) and on rounding rules. They also differ on whether to fight fees through discounts, definition variances, repackaging, or carrier diversification. [Refund Retriever — v9AT9Omrd5c @ 00:00:57]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| UPS 5-Cubic-Foot Additional Handling Cost Jump | 190% increase ($19.69 to $57.18 on one zone 5 parcel) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | iDrive Logistics ([H64bWcLI0O8 @ 00:08:56]) |
-| Line-by-Line Rerate Recovery Yield | 2.38% of audited spend; 42 findings worth $11,414 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Experidium ([8-Sguow2LDM @ 00:02:37]) |
-| Base Rate Share of Total Parcel Spend | High 20s to 30 percent; 50 percent would be extremely high | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amware Fulfillment ([d3jQIelSHJM @ 00:24:20]) |
-| Negotiated Discount on FedEx Oversize Charges | 15 to 75 percent off | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Refund Retriever ([iizNycveRfc @ 00:01:47]) |
+| UPS 5-Cubic-Foot Additional Handling Cost Jump | 190% increase ($19.69 to $57.18 on one zone 5 parcel) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [iDrive Logistics — H64bWcLI0O8 @ 00:08:56] |
+| Line-by-Line Rerate Recovery Yield | 2.38% of audited spend; 42 findings worth $11,414 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Experidium — 8-Sguow2LDM @ 00:02:37] |
+| Base Rate Share of Total Parcel Spend | High 20s to 30 percent; 50 percent would be extremely high | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Amware Fulfillment — d3jQIelSHJM @ 00:24:20] |
+| Negotiated Discount on FedEx Oversize Charges | 15 to 75 percent off | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Refund Retriever — iizNycveRfc @ 00:01:47] |
 
 ## 1. The Practitioner Consensus
 

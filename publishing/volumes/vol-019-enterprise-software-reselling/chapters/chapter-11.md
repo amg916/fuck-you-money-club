@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Public sector resellers win on contract vehicles, not relationships. Clovity and Carahsoft frame commercial selling as relationship-driven and public sector selling as efficiency-driven, with vehicles able to 'quadruple' efficiency. GSA trainers agree the MAS schedule is self-funded by a 0.75% Industrial Funding Fee embedded in price, and more than 60% of schedule holders log zero sales. The street mechanics include AWS Marketplace private partner offers with 1-60 month terms, up to 60 payments, and 'naso' or bid terms swapped in for commercial terms. They also include CALC rate benchmarking, tiered labor categories, and a $25,000 annual sales minimum. The disagreements are sharp. GovClose calls GSA optional and a 6-12 month pain. An exposé alleges Carahsoft bought at 40% discounts and sold at list. Vendor-risk practitioners insist you can outsource the function but never the risk.
+Public sector resellers win on contract vehicles, not relationships. Clovity and Carahsoft frame commercial selling as relationship-driven and public sector selling as efficiency-driven, with vehicles able to 'quadruple' efficiency. GSA trainers agree the MAS schedule is self-funded by a 0.75% Industrial Funding Fee embedded in price, and more than 60% of schedule holders log zero sales. The street mechanics include AWS Marketplace private partner offers with 1-60 month terms, up to 60 payments, and 'naso' or bid terms swapped in for commercial terms. They also include CALC rate benchmarking, tiered labor categories, and a $25,000 annual sales minimum. The disagreements are sharp. GovClose calls GSA optional and a 6-12 month pain. An exposé alleges Carahsoft bought at 40% discounts and sold at list. Vendor-risk practitioners insist you can outsource the function but never the risk. [AWS Public Sector — F4gkR0s1Blw @ 00:03:26]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| GSA Industrial Funding Fee | 0.75% of each transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GSA (General Services Administration) ([NVfgGOTkm4Q @ 00:02:34]) |
-| Schedule Holders With Zero Sales | 60%+ of roughly 18-20k holders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | How To Sell To & Win Federal Government Contracts ([p3DsAuDE32c @ 00:10:31]) |
-| Procurement Cycle Time GSA vs Open Market | About 10 days vs about 270 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GSA (General Services Administration) ([NVfgGOTkm4Q @ 00:08:51]) |
-| AWS Private Partner Offer Payment Flexibility | Up to 60 payments over 5 years; 1-60 month terms | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AWS Public Sector ([F4gkR0s1Blw @ 00:02:10]) |
+| GSA Industrial Funding Fee | 0.75% of each transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GSA (General Services Administration) ([Practitioner — NVfgGOTkm4Q @ 00:02:34]) |
+| Schedule Holders With Zero Sales | 60%+ of roughly 18-20k holders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [How To Sell To & Win Federal Government Contracts — p3DsAuDE32c @ 00:10:31] |
+| Procurement Cycle Time GSA vs Open Market | About 10 days vs about 270 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GSA (General Services Administration) ([Practitioner — NVfgGOTkm4Q @ 00:08:51]) |
+| AWS Private Partner Offer Payment Flexibility | Up to 60 payments over 5 years; 1-60 month terms | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AWS Public Sector — F4gkR0s1Blw @ 00:02:10] |
 
 ## Section 1: The Practitioner Consensus
 

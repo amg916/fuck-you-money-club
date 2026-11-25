@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Dennis Brown (Freight Broker Boot Camp, $200M+ brokered 2003-2016), Matt Krause, and Victor Mason converge on one thesis: brokerage is a sales business first, and a startup wins by niching down, building a tight prospect list, and asking for the hardest freight rather than cutting rates. Brown's math says 5-10 small-to-midsize shippers produce six figures; Krause pegs one shipper at 5 loads/week x $200 at $1,000/week and roughly 300 touches per month per yes. The stack is free Apollo, Keychain.com, LinkedIn People tabs, and Lusha for emails, worked through phone, email, LinkedIn, and face-to-face with 8-12 touches to close. They split on volume: Brown pushes 50-75 quality touches daily and 90%+ of time prospecting, while Krause runs 10-20 nightly touches after burning out at 100 a day.
+Dennis Brown (Freight Broker Boot Camp, $200M+ brokered 2003-2016), Matt Krause, and Victor Mason converge on one thesis: brokerage is a sales business first, and a startup wins by niching down, building a tight prospect list, and asking for the hardest freight rather than cutting rates. Brown's math says 5-10 small-to-midsize shippers produce six figures; Krause pegs one shipper at 5 loads/week x $200 at $1,000/week and roughly 300 touches per month per yes. The stack is free Apollo, Keychain.com, LinkedIn People tabs, and Lusha for emails, worked through phone, email, LinkedIn, and face-to-face with 8-12 touches to close. They split on volume: Brown pushes 50-75 quality touches daily and 90%+ of time prospecting, while Krause runs 10-20 nightly touches after burning out at 100 a day. [Matt Krause — NF0itNMuQvY @ 00:01:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Shippers Needed for a Six-Figure Book | 5-10 active small-to-midsize shippers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FreightBrokers ([kc6-g1EZ0Fk @ 00:07:05]) |
-| Touches to Close a Shipper | 8-12 touches (B2B norm); 6-8 reasonable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FreightBrokers ([kc6-g1EZ0Fk @ 00:35:58]) |
-| Startup Margin Target and Floor | 10-15% target; $100 minimum per load | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FreightBrokers ([dciVQpw-BWM @ 00:25:57]) |
-| Touches per Shipper Yes | About 300 touches/month for one yes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Krause ([NF0itNMuQvY @ 00:02:21]) |
+| Shippers Needed for a Six-Figure Book | 5-10 active small-to-midsize shippers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FreightBrokers — kc6-g1EZ0Fk @ 00:07:05] |
+| Touches to Close a Shipper | 8-12 touches (B2B norm); 6-8 reasonable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FreightBrokers — kc6-g1EZ0Fk @ 00:35:58] |
+| Startup Margin Target and Floor | 10-15% target; $100 minimum per load | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FreightBrokers — dciVQpw-BWM @ 00:25:57] |
+| Touches per Shipper Yes | About 300 touches/month for one yes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Krause — NF0itNMuQvY @ 00:02:21] |
 
 ## Section 1: The Practitioner Consensus
 

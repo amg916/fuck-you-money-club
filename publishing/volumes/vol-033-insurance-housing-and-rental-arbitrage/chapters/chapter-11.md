@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Landlord attorneys, tenant advocates, and property managers converge on one rule: the lease is a contract, and the exit price is set by its early termination clause, the notice clock, and whether the landlord must re-rent. Street numbers cluster tightly: termination fees of one to three months rent, a two-month buyout as the landlord-side default, Florida capping liquidated damages at two months, and military orders ending a lease 30 days after the next rent date. Habitability failures, quiet-enjoyment breaches, domestic violence documentation, and illegal units can release tenants without penalty. The fight lines are real: tenant-side operators push replacement tenants and sublets as the strongest negotiating chip, while a Florida property manager bans both outright, and California and Ontario protections cannot be waived regardless of what the paper says.
+Landlord attorneys, tenant advocates, and property managers converge on one rule: the lease is a contract, and the exit price is set by its early termination clause, the notice clock, and whether the landlord must re-rent. Street numbers cluster tightly: termination fees of one to three months rent, a two-month buyout as the landlord-side default, Florida capping liquidated damages at two months, and military orders ending a lease 30 days after the next rent date. Habitability failures, quiet-enjoyment breaches, domestic violence documentation, and illegal units can release tenants without penalty. The fight lines are real: tenant-side operators push replacement tenants and sublets as the strongest negotiating chip, while a Florida property manager bans both outright, and California and Ontario protections cannot be waived regardless of what the paper says. [eForms — 5Q9y-UGaIA8 @ 00:01:10]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Typical Early Termination Fee Range | 1 to 3 months rent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tenant Law Group, PC ([mXtFESh8Jwc @ 00:01:19]) |
-| Standard Landlord Buyout Option | Around two months rent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | DoorLoop ([DMY8aqSWFmQ @ 00:03:58]) |
-| Florida Lease Default Cap | Up to two months of rent under Florida Statutes 83.595 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Listing Real Estate Management ([WU7IqO6I6fk @ 00:02:04]) |
-| SCRA Lease Termination Clock | Lease ends 30 days after the next rent payment date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 60SecondLaw ([X_XeyY10oQE @ 00:03:50]) |
+| Typical Early Termination Fee Range | 1 to 3 months rent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tenant Law Group, PC — mXtFESh8Jwc @ 00:01:19] |
+| Standard Landlord Buyout Option | Around two months rent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [DoorLoop — DMY8aqSWFmQ @ 00:03:58] |
+| Florida Lease Default Cap | Up to two months of rent under Florida Statutes 83.595 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Listing Real Estate Management — WU7IqO6I6fk @ 00:02:04] |
+| SCRA Lease Termination Clock | Lease ends 30 days after the next rent payment date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [60SecondLaw — X_XeyY10oQE @ 00:03:50] |
 
 ## Section 1: The Practitioner Consensus
 

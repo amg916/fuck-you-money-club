@@ -26,13 +26,13 @@
     "low": 87,
     "high": 93
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Greg Isenberg — 9T1yWEq5kP0 @ 00:13:12].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 23/25. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod.",
-    "profit_margin_potential": "Profit Margin Potential: 22/25. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod.",
-    "team_efficiency": "Team Efficiency: 19/20. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod.",
-    "startup_accessibility": "Startup Accessibility: 12/15. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod.",
-    "automation_potential": "Automation Potential: 14/15. Vertical B2B AI wedges with hybrid seat + token metering and cloud-credit stacks compound high-margin ARR on a 3-person pod."
+    "revenue_potential": "Revenue Potential: 23/25. Retained fee band $50,000–$700,000 USD/yr (gross $50,000–$700,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 22/25. Net margin band 15–45% (15–45% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 3 (1 FT + 2 contractors).",
+    "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $10,000–$100,000 USD with 2–9 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 14/15. Modeled workflow automation coverage 92%."
   },
   "economics": {
     "gross_revenue_range": "$50,000–$700,000 USD annually",
@@ -570,7 +570,7 @@
       "id": "sportsbook_promo_ev_matched_betting_syndicates",
       "track_id": "track_2",
       "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
       "inputs": [
         "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
         "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -583,7 +583,7 @@
         "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
       ],
       "metrics": [
-        "Net risk-free cash extracted ($) per full state book rotation",
+        "Net hedged cash extracted ($) per full state book rotation",
         "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
         "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
       ],

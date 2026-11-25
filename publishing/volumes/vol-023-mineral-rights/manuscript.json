@@ -63,7 +63,8 @@
           "detection_metric": "Unverified order changes and days remaining to election",
           "fallback": "Stop acquisitions pending counsel review and choose only timely, fully understood permitted elections"
         }
-      ]
+      ],
+      "practitioner_reference": "[behoge13 — le24nqd0H0M @ 00:35:49]"
     },
     {
       "id": "fractional_heir_share_partition_forcing",
@@ -94,7 +95,8 @@
           "detection_metric": "Unresolved heirs and statutory buyout conditions per property",
           "fallback": "Renegotiate voluntary exits or retain the interest without threatening unavailable remedies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Steven Hatcher | Minerals Guy — I-uVEypiL9w @ 00:04:36]"
     },
     {
       "id": "cell_tower_billboard_easement_strip_out",
@@ -125,7 +127,8 @@
           "detection_metric": "Unresolved consent conditions and residual appraisal discount",
           "fallback": "Retain the lease or negotiate a narrower term-limited assignment with all required approvals"
         }
-      ]
+      ],
+      "practitioner_reference": "[Steven Hatcher | Minerals Guy — H6l9yCZoYDQ @ 00:06:05]"
     },
     {
       "id": "ferc_grid_interconnection_queue_land_speculation",
@@ -156,7 +159,8 @@
           "detection_metric": "Study cost revisions and unresolved interconnection milestones",
           "fallback": "Let contingent options lapse or reposition land for independently viable uses without claiming secured power"
         }
-      ]
+      ],
+      "practitioner_reference": "[GeoFins — xL3_8adbQ4Q @ 00:02:17]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -187,7 +191,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Matt Sands — sB8BNPnN_Os @ 00:22:57]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -251,7 +256,7 @@
       "subtitle": "Severance from the surface, mineral vs. royalty ownership, net mineral acres vs. net royalty acres, gross vs. net acreage, fixed vs. floating NPRIs, overriding royalty interests, and conveying royalties vs. mineral interests",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Matt Sands to Steven Hatcher, LMJ Land Services, PetroPeak Investments, and the Energy Law Professor agree on the core map: minerals are real property severed by deed, the mineral owner holds the executive right to lease and collect bonus, and every carve-out below that strips rights. Royalty and NPRI holders get production but no lease, bonus, or rentals; the ORRI is carved from the working interest and dies with the lease. Street math runs on three numbers: net mineral acres, royalty decimal, and net royalty acres, with Sands showing a $6,000 per NMA offer is only $3,000 per NRA at 25%. The fights are over wording: fixed versus floating NPRIs, where Van Dyke put about $44 million on one reading, and whether a small royalty beats a mineral interest with future-development upside.",
+      "executive_summary": "Practitioners from Matt Sands to Steven Hatcher, LMJ Land Services, PetroPeak Investments, and the Energy Law Professor agree on the core map: minerals are real property severed by deed, the mineral owner holds the executive right to lease and collect bonus, and every carve-out below that strips rights. Royalty and NPRI holders get production but no lease, bonus, or rentals; the ORRI is carved from the working interest and dies with the lease. Street math runs on three numbers: net mineral acres, royalty decimal, and net royalty acres, with Sands showing a $6,000 per NMA offer is only $3,000 per NRA at 25%. The fights are over wording: fixed versus floating NPRIs, where Van Dyke put about $44 million on one reading, and whether a small royalty beats a mineral interest with future-development upside. [LMJ Land Services — IBxLIQjDNto @ 00:02:02]",
       "key_metrics": [
         {
           "label": "Lease Royalty Range",
@@ -259,7 +264,7 @@
           "value": "12.5% to 25% of gross well revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "Hatcher's stated range for the royalty a mineral owner receives, paid monthly for 10 to 50-plus years while the well produces.",
-          "source": "Steven Hatcher | Minerals Guy ([WZxmCcTgeWk @ 00:00:49])"
+          "source": "Steven Hatcher | [Minerals Guy — WZxmCcTgeWk @ 00:00:49]"
         },
         {
           "label": "Royalty Cash Flow Decline on a 35.5 NMA Deal",
@@ -267,7 +272,7 @@
           "value": "About $600,000 in Year 1, about $250,000 in Year 2, about $20,000 by Year 10",
           "confidence": "attributed_practitioner_claim",
           "context": "35.5 NMA at a 25% royalty with 6 new wells planned; Hatcher uses it to show a declining stream that returns most capital fast.",
-          "source": "Steven Hatcher | Minerals Guy ([WZxmCcTgeWk @ 00:02:58])"
+          "source": "Steven Hatcher | [Minerals Guy — WZxmCcTgeWk @ 00:02:58]"
         },
         {
           "label": "Disguised Per-Acre Offer",
@@ -275,7 +280,7 @@
           "value": "$6,000/NMA ($96,000 total) equals only $3,000/NRA",
           "confidence": "attributed_practitioner_claim",
           "context": "16 NMA under a 25% royalty converts to 32 NRA, so the headline per-NMA offer halves once normalized to the 1/8 standard.",
-          "source": "Matt Sands ([iVFjOPF8JW0 @ 00:09:06])"
+          "source": "[Matt Sands — iVFjOPF8JW0 @ 00:09:06]"
         },
         {
           "label": "Fixed vs Floating NPRI Stakes in Van Dyke",
@@ -283,7 +288,7 @@
           "value": "About $44 million",
           "confidence": "attributed_practitioner_claim",
           "context": "Lower courts read the NPRI as a fixed 1/16; the Texas Supreme Court read it as a floating 1/2 of the royalty.",
-          "source": "Oliva Gibbs ([QPk4GTvt5YU @ 00:12:22])"
+          "source": "[Oliva Gibbs — QPk4GTvt5YU @ 00:12:22]"
         }
       ],
       "sections": [
@@ -906,7 +911,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "a1cc6e7ada48f168"
+      "revision": "ccaced9f121fd8a6"
     },
     {
       "id": "Q2",
@@ -920,7 +925,7 @@
       "subtitle": "Mapping tracts and legal descriptions, Texas RRC, Oklahoma Corporation Commission and North Dakota data sites, WellDatabase, Enverus spacing tools, mineral title searches, AI-built deed inventories, and organizing a mineral legacy",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the first job is knowing exactly what you own: pull the legal description from the source deed, plot it on a free state GIS, and log every tract in one spreadsheet with interest type, net acres, lease status, and provenance. Mineral title runs on a separate chain from the surface, and a royalty check never cures a recorded gap. Street mechanics are state-specific: the Texas RRC viewer with 8-digit API entry, Oklahoma's OCC map plus OkTAP PUN severance records, and North Dakota's $50-a-year Basic paywall, which Matt Sands sidesteps with WellDatabase's free tier. Paid help runs about $600 a day for a landman and $3,000 for a limited title search. Sands and Justin Williams push AI for run sheets but demand spot-checks, while Dave of titlesearch.com insists only a dedicated mineral search exposes split-off rights.",
+      "executive_summary": "Practitioners agree the first job is knowing exactly what you own: pull the legal description from the source deed, plot it on a free state GIS, and log every tract in one spreadsheet with interest type, net acres, lease status, and provenance. Mineral title runs on a separate chain from the surface, and a royalty check never cures a recorded gap. Street mechanics are state-specific: the Texas RRC viewer with 8-digit API entry, Oklahoma's OCC map plus OkTAP PUN severance records, and North Dakota's $50-a-year Basic paywall, which Matt Sands sidesteps with WellDatabase's free tier. Paid help runs about $600 a day for a landman and $3,000 for a limited title search. Sands and Justin Williams push AI for run sheets but demand spot-checks, while Dave of titlesearch.com insists only a dedicated mineral search exposes split-off rights. [Matt Sands — u4xA0UNrxQs @ 00:19:10]",
       "key_metrics": [
         {
           "label": "Landman Day Rate",
@@ -928,7 +933,7 @@
           "value": "About $600 per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Average beginning starting point for hiring a landman to run county title work",
-          "source": "Matt Sands ([u4xA0UNrxQs @ 00:19:10])"
+          "source": "[Matt Sands — u4xA0UNrxQs @ 00:19:10]"
         },
         {
           "label": "Limited Title Search Cost",
@@ -936,7 +941,7 @@
           "value": "About $3,000 and roughly one week",
           "confidence": "attributed_practitioner_claim",
           "context": "Typical time and cost for a limited landman title search on an inherited tract",
-          "source": "Matt Sands ([u4xA0UNrxQs @ 00:19:39])"
+          "source": "[Matt Sands — u4xA0UNrxQs @ 00:19:39]"
         },
         {
           "label": "WellDatabase Essential Plan",
@@ -944,7 +949,7 @@
           "value": "$250 per month per user, exporting up to 10,000 wells",
           "confidence": "attributed_practitioner_claim",
           "context": "Paid for one month for decline curve analysis, then downgraded to free, replacing a $600 to $800 consultant",
-          "source": "Matt Sands ([EDD6HaFdEzE @ 00:22:08])"
+          "source": "[Matt Sands — EDD6HaFdEzE @ 00:22:08]"
         },
         {
           "label": "North Dakota DMR Basic Subscription",
@@ -952,7 +957,7 @@
           "value": "$50 per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Unlocks permits, plats, well files, and production data on the paywalled North Dakota oil and gas site",
-          "source": "Matt Sands ([1HDBzjGoDdc @ 00:16:47])"
+          "source": "[Matt Sands — 1HDBzjGoDdc @ 00:16:47]"
         }
       ],
       "sections": [
@@ -1555,7 +1560,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "199dbedb99be108a"
+      "revision": "968b7dd3d4a836b8"
     },
     {
       "id": "Q3",
@@ -1569,7 +1574,7 @@
       "subtitle": "Granting clause, royalty rate, shut-in and constructive production, cessation, dry-hole and continuous-operations clauses, Pugh clauses, pooling and unitization mechanics, landowner bargaining power, and listener Q&A on lease management",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one rule: the lease is negotiated before signing or not at all. No standard form exists, leases run for decades, and royalty terms outweigh the bonus. Matt Sands prices a fair bonus at mineral value divided by 2 or 3 and calls trading royalty rate for bonus short-sighted, while the Energy Law Professor treats a zero or low bonus as a sign the operator is not serious about drilling. Leverage scales with acreage: Steven Hatcher's 5,000-acre owners command 1/4 cost-free royalties, while 5-acre owners in 1,280-acre units get pooled or excluded. Street mechanics cover tract participation math, 300% force-pool penalties, $300-per-acre deemed leases and Pugh audits. The sharpest split: holding out for better terms versus Hatcher's Haynesville holdouts who lost multi-million-dollar offers.",
+      "executive_summary": "Practitioners converge on one rule: the lease is negotiated before signing or not at all. No standard form exists, leases run for decades, and royalty terms outweigh the bonus. Matt Sands prices a fair bonus at mineral value divided by 2 or 3 and calls trading royalty rate for bonus short-sighted, while the Energy Law Professor treats a zero or low bonus as a sign the operator is not serious about drilling. Leverage scales with acreage: Steven Hatcher's 5,000-acre owners command 1/4 cost-free royalties, while 5-acre owners in 1,280-acre units get pooled or excluded. Street mechanics cover tract participation math, 300% force-pool penalties, $300-per-acre deemed leases and Pugh audits. The sharpest split: holding out for better terms versus Hatcher's Haynesville holdouts who lost multi-million-dollar offers. [Steven Hatcher | Minerals Guy — hZZNvuvGfkc @ 00:02:04]",
       "key_metrics": [
         {
           "label": "Fair Lease Bonus Rule of Thumb",
@@ -1577,7 +1582,7 @@
           "value": "Mineral value divided by 2 or 3 ($3,000/NMA minerals supports about $1,000/acre bonus)",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Sands' benchmark for judging a lease bonus offer, given while answering a Nacogdoches County Haynesville offer of $300/NMA on 14.3 net mineral acres.",
-          "source": "Matt Sands ([xiP5PiaaYKE @ 00:06:17])"
+          "source": "[Matt Sands — xiP5PiaaYKE @ 00:06:17]"
         },
         {
           "label": "Force-Pooling Risk Penalty",
@@ -1585,7 +1590,7 @@
           "value": "300% ($18M of production on a $6M well before payout)",
           "confidence": "attributed_practitioner_claim",
           "context": "Alice Hog's second election option for a force-pooled owner; reworks reset the penalty, and the default if no election is made is a deemed lease at $300/acre and 1/8.",
-          "source": "behoge13 ([le24nqd0H0M @ 00:35:49])"
+          "source": "[behoge13 — le24nqd0H0M @ 00:35:49]"
         },
         {
           "label": "Small-Tract Pooled Royalty Dilution",
@@ -1593,7 +1598,7 @@
           "value": "3/16 x 5/40 = .0234375 ('really 2% rather than 18%')",
           "confidence": "attributed_practitioner_claim",
           "context": "Allocation math showing what a 3/16 royalty owner with 5 acres in a 40-acre pooled unit actually receives.",
-          "source": "behoge13 ([le24nqd0H0M @ 00:13:55])"
+          "source": "[behoge13 — le24nqd0H0M @ 00:13:55]"
         },
         {
           "label": "Haynesville Peak Lease Bonus",
@@ -1601,7 +1606,7 @@
           "value": "$20,000 per acre across six parishes",
           "confidence": "attributed_practitioner_claim",
           "context": "Steven Hatcher's example of bonus levels during the Haynesville rush, where some holdouts lost multi-million-dollar offers after delineation drilling proved their acreage worthless.",
-          "source": "Steven Hatcher | Minerals Guy ([hZZNvuvGfkc @ 00:02:04])"
+          "source": "Steven Hatcher | [Minerals Guy — hZZNvuvGfkc @ 00:02:04]"
         }
       ],
       "sections": [
@@ -2222,7 +2227,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "d1704cec857c6944"
+      "revision": "4dd46219a585eb06"
     },
     {
       "id": "Q4",
@@ -2236,7 +2241,7 @@
       "subtitle": "Three-step NRI calculation, gross working interest, operator NRI after royalties and overrides, AAPL study-guide situations with NPRIs, pooled-unit acreage problems, and undivided co-tenant interests with different royalties",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Landmen and mineral owners working these numbers agree on one spine: before a lease the mineral owner holds 100% working interest and 100% net revenue interest; after the lease the lessee takes 100% of the WI and the lessor keeps only the royalty fraction. From there every division-order decimal is built by multiplication: royalty times mineral interest times tract acres over unit acres. Matt Sands turns 16 net acres in a 1,280-acre DSU at a 15% royalty into .001875 and a roughly $937 three-month check estimate. Alyce Hoge and the Land Training drills show 1/8 leaving the operator 0.875 and 3/16 leaving 0.8125, with overrides and NPRIs carved out further. UHD's instructor insists on a lease-level check-and-balance, while Land Training leans on Excel fill-down and summing back to the tract share.",
+      "executive_summary": "Landmen and mineral owners working these numbers agree on one spine: before a lease the mineral owner holds 100% working interest and 100% net revenue interest; after the lease the lessee takes 100% of the WI and the lessor keeps only the royalty fraction. From there every division-order decimal is built by multiplication: royalty times mineral interest times tract acres over unit acres. Matt Sands turns 16 net acres in a 1,280-acre DSU at a 15% royalty into .001875 and a roughly $937 three-month check estimate. Alyce Hoge and the Land Training drills show 1/8 leaving the operator 0.875 and 3/16 leaving 0.8125, with overrides and NPRIs carved out further. UHD's instructor insists on a lease-level check-and-balance, while Land Training leans on Excel fill-down and summing back to the tract share. [Matt Sands — Yy7az5T7_vs @ 00:11:24]",
       "key_metrics": [
         {
           "label": "Owner NRI in Bakken DSU example",
@@ -2244,7 +2249,7 @@
           "value": ".001875 (0.1875% of oil and gas sold)",
           "confidence": "attributed_practitioner_claim",
           "context": "16 net mineral acres divided by a 1,280-acre drilling spacing unit, multiplied by a 15% lease royalty; this decimal must match the division order.",
-          "source": "Matt Sands ([Yy7az5T7_vs @ 00:12:22])"
+          "source": "[Matt Sands — Yy7az5T7_vs @ 00:12:22]"
         },
         {
           "label": "Estimated three-month oil royalty",
@@ -2252,7 +2257,7 @@
           "value": "About $937",
           "confidence": "attributed_practitioner_claim",
           "context": "10,000 barrels in the first three months, based on averaging nearby Bakken wells, at $50 per barrel times the .001875 NRI.",
-          "source": "Matt Sands ([Yy7az5T7_vs @ 00:15:38])"
+          "source": "[Matt Sands — Yy7az5T7_vs @ 00:15:38]"
         },
         {
           "label": "Going-rate well cost carried by the lessee",
@@ -2260,7 +2265,7 @@
           "value": "About $6 million per well",
           "confidence": "attributed_practitioner_claim",
           "context": "Hoge's justification for the grand bargain: the oil company pays for a dry hole, the royalty owner pays nothing.",
-          "source": "Land Training www.landtraining.net ([eZU5hvGcngg @ 00:05:34])"
+          "source": "[Land Training www.landtraining.net — eZU5hvGcngg @ 00:05:34]"
         },
         {
           "label": "Sunrise lease-level take and unit NRI",
@@ -2268,7 +2273,7 @@
           "value": "82.5 cents per dollar; 0.20625 unit NRI",
           "confidence": "attributed_practitioner_claim",
           "context": "100% WI lease burdened by a 12.5% royalty and 5% geologist override, then pooled as 80 acres into a 320-acre unit.",
-          "source": "UHD Continuing and Professional Education ([oHKF06pFkh0 @ 00:05:22])"
+          "source": "[UHD Continuing and Professional Education — oHKF06pFkh0 @ 00:05:22]"
         }
       ],
       "sections": [
@@ -2887,7 +2892,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "fbaea9280c0fadc9"
+      "revision": "da9745462ab5c180"
     },
     {
       "id": "Q5",
@@ -2901,7 +2906,7 @@
       "subtitle": "What division orders may contain and what you can strike (Texas and Oklahoma), checking the decimal before signing, converting royalty fractions to decimals, the money decimal, and barrel-to-check royalty math",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Mineral-rights practitioners treat the division order as the operator's statement of your decimal interest, not a lease amendment, and agree that the decimal gets rebuilt before anything is signed: net mineral acres divided by unit acres times lease royalty rate. Matt Sands runs 160/1280 x 18.75% to 0.0234375; Royalty Clerk, NARO, Steven Hatcher and Mineral View run parallel checks and tell owners to demand the operator's working in writing when numbers diverge. The W-9 goes back no matter what to dodge roughly 28% backup withholding. The split is over the paper itself: Blue Mesa Minerals swaps in the NADOA model form, which nearly all of about 130 operators accept, while Oklahoma attorney Richard Winblad says never sign even that form, citing Hull v. Sun Refining, attorney fees, and 12% compounded interest on late pay.",
+      "executive_summary": "Mineral-rights practitioners treat the division order as the operator's statement of your decimal interest, not a lease amendment, and agree that the decimal gets rebuilt before anything is signed: net mineral acres divided by unit acres times lease royalty rate. Matt Sands runs 160/1280 x 18.75% to 0.0234375; Royalty Clerk, NARO, Steven Hatcher and Mineral View run parallel checks and tell owners to demand the operator's working in writing when numbers diverge. The W-9 goes back no matter what to dodge roughly 28% backup withholding. The split is over the paper itself: Blue Mesa Minerals swaps in the NADOA model form, which nearly all of about 130 operators accept, while Oklahoma attorney Richard Winblad says never sign even that form, citing Hull v. Sun Refining, attorney fees, and 12% compounded interest on late pay. [Royalty Clerk — blbomhUd0sA @ 00:02:22]",
       "key_metrics": [
         {
           "label": "Pooled-Unit Decimal Benchmark",
@@ -2909,7 +2914,7 @@
           "value": "0.0234375 (160 net mineral acres / 1,280-acre unit x 18.75% royalty)",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked example of the exact number that should appear on the division order for every well in a two-section horizontal spacing unit under a 3/16 lease.",
-          "source": "Matt Sands ([tJr4jiz31fw @ 00:15:50])"
+          "source": "[Matt Sands — tJr4jiz31fw @ 00:15:50]"
         },
         {
           "label": "Cost of a Half-Size Decimal",
@@ -2917,7 +2922,7 @@
           "value": "$781.25 per month, $9,375 per year, $187,500 over 20 years",
           "confidence": "attributed_practitioner_claim",
           "context": "On a well generating $100,000 a month, the gap between a correct 0.015625 decimal and an order showing 0.0078125, in a simplified 20-year illustration.",
-          "source": "Mineral View ([KYu7M4t5LAk @ 00:02:08])"
+          "source": "[Mineral View — KYu7M4t5LAk @ 00:02:08]"
         },
         {
           "label": "NADOA Model Form Acceptance Rate",
@@ -2925,7 +2930,7 @@
           "value": "Problems with maybe 2 of about 130 operators",
           "confidence": "attributed_practitioner_claim",
           "context": "Firsthand record of substituting the NADOA model division order for operator forms carrying objectionable language such as cost-deduction terms.",
-          "source": "Blue Mesa Minerals ([SfX6ycoYg24 @ 00:06:26])"
+          "source": "[Blue Mesa Minerals — SfX6ycoYg24 @ 00:06:26]"
         },
         {
           "label": "Oklahoma Late-Payment Interest",
@@ -2933,7 +2938,7 @@
           "value": "12 percent, compounded annually",
           "confidence": "attributed_practitioner_claim",
           "context": "Interest owed under Oklahoma law when royalty payments are not made timely, including when an operator withholds over an unreturned division order.",
-          "source": "Richard Winblad ([iD4uCjptCXM @ 00:09:58])"
+          "source": "[Richard Winblad — iD4uCjptCXM @ 00:09:58]"
         }
       ],
       "sections": [
@@ -3552,7 +3557,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "47307d7b21897163"
+      "revision": "5ba10a73a0229e0d"
     },
     {
       "id": "Q6",
@@ -3566,7 +3571,7 @@
       "subtitle": "A day in the life of a real landman, career levels and expectations vs. TV reality, AAPL career path, courthouse and digital landman tools, basic title and deed-chain exercises, Louisiana ownership, ethics in negotiation, title defects, curative measures and title shortcuts",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one job: run title from the patent or sovereignty forward, lease every owner in the unit, and cure defects so royalties get paid, because without confirmed rights an operator is trespassing. Trainers demand precision: never guess, work in fractions, watch for \"of my interest,\" and expect Oklahoma payouts to the sixth decimal. The numbers: Courthouse Direct searches at $20 plus $0.10 per record, File Viewer at $100 for 300 views, title runs of 1-2 weeks clean and 3-5 weeks complex, and simple probates of $3,000-4,000 that can swamp a 0.1 net-acre interest. Practitioners split on how much a landman owes the other side, Jessup limiting it to truthful answers without interpretive analysis while McGuire calls for all the sound advice, and on whether contract land work or mineral buying is the better lane.",
+      "executive_summary": "Practitioners converge on one job: run title from the patent or sovereignty forward, lease every owner in the unit, and cure defects so royalties get paid, because without confirmed rights an operator is trespassing. Trainers demand precision: never guess, work in fractions, watch for \"of my interest,\" and expect Oklahoma payouts to the sixth decimal. The numbers: Courthouse Direct searches at $20 plus $0.10 per record, File Viewer at $100 for 300 views, title runs of 1-2 weeks clean and 3-5 weeks complex, and simple probates of $3,000-4,000 that can swamp a 0.1 net-acre interest. Practitioners split on how much a landman owes the other side, Jessup limiting it to truthful answers without interpretive analysis while McGuire calls for all the sound advice, and on whether contract land work or mineral buying is the better lane. [Steven Hatcher | Minerals Guy — ifwy0MQE0b4 @ 00:00:21]",
       "key_metrics": [
         {
           "label": "Courthouse Direct legal-description search cost",
@@ -3574,7 +3579,7 @@
           "value": "$63.90 for 439 results ($20 base plus $0.10 per record)",
           "confidence": "attributed_practitioner_claim",
           "context": "Paul Cones ran a live Reeves County legal-description search on the Courthouse Direct platform and read out the charge.",
-          "source": "CourthouseAcademy ([822U1_i8V5Q @ 00:21:12])"
+          "source": "[CourthouseAcademy — 822U1_i8V5Q @ 00:21:12]"
         },
         {
           "label": "Simple probate cost versus small interests",
@@ -3582,7 +3587,7 @@
           "value": "About $3,000-4,000 per simple probate",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Sands and Justin Williams note this cost can exceed the value of a 0.1 net-acre mineral interest, which is why affidavits of heirship get used.",
-          "source": "Matt Sands ([sB8BNPnN_Os @ 00:14:16])"
+          "source": "[Matt Sands — sB8BNPnN_Os @ 00:14:16]"
         },
         {
           "label": "Title run turnaround time",
@@ -3590,7 +3595,7 @@
           "value": "1-2 weeks clean; 3-5 weeks complex; 2-4 week ballpark",
           "confidence": "attributed_practitioner_claim",
           "context": "Clint Gust's estimate for chains reaching back to the early 1900s, with courthouse dispatch adding time.",
-          "source": "Matt Sands ([zoP-dgL5D7M @ 00:11:42])"
+          "source": "[Matt Sands — zoP-dgL5D7M @ 00:11:42]"
         },
         {
           "label": "Cost of a guessed title call",
@@ -3598,7 +3603,7 @@
           "value": "$400,000 to $500,000 mistakes",
           "confidence": "attributed_practitioner_claim",
           "context": "The Landman Class instructor cites mistakes of this size and says one guess can lose the client and the whole firm's jobs.",
-          "source": "Landman Class ([ibeQr-rDmZ4 @ 00:35:50])"
+          "source": "[Landman Class — ibeQr-rDmZ4 @ 00:35:50]"
         }
       ],
       "sections": [
@@ -4211,7 +4216,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "39d0cd754912b559"
+      "revision": "9652e894fced03f3"
     },
     {
       "id": "Q7",
@@ -4225,7 +4230,7 @@
       "subtitle": "Vertical, deviated, directional and horizontal wells, the annulus, horizontal drilling and frac stimulation, options for depleted wells, high build-rate Marcellus wells, gas EOR in the Permian, and the Utica, Marcellus and Permian Basin plays",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators across Expand Energy, Chesapeake, Range Resources and the British Columbia Energy Regulator describe the same drilling sequence: conductor, surface casing set below the deepest fresh water, a vertical section stopped a few hundred feet above the shale, a gradual build curve steered by an adjustable-bend motor or rotary steerable system, then a cemented production string and plug-and-perf stimulation. The numbers are specific: 21 to 28 rig days, laterals up to 28,000 ft, one pad replacing 32 vertical wells on 1,280 acres with 90% less surface disturbance. Play-level data shows Utica laterals doubling since 2017 and Marcellus pads costing up to $70 million. Disagreements surface over conductor depths, lateral lengths, mud versus air intervals, and whether geology or technology deserves credit for the shale boom.",
+      "executive_summary": "Operators across Expand Energy, Chesapeake, Range Resources and the British Columbia Energy Regulator describe the same drilling sequence: conductor, surface casing set below the deepest fresh water, a vertical section stopped a few hundred feet above the shale, a gradual build curve steered by an adjustable-bend motor or rotary steerable system, then a cemented production string and plug-and-perf stimulation. The numbers are specific: 21 to 28 rig days, laterals up to 28,000 ft, one pad replacing 32 vertical wells on 1,280 acres with 90% less surface disturbance. Play-level data shows Utica laterals doubling since 2017 and Marcellus pads costing up to $70 million. Disagreements surface over conductor depths, lateral lengths, mud versus air intervals, and whether geology or technology deserves credit for the shale boom. [Expand Energy — zhTs0NrEVgE @ 00:03:57]",
       "key_metrics": [
         {
           "label": "Continuous Rig Time Per Well",
@@ -4233,7 +4238,7 @@
           "value": "24 hours a day, 7 days a week for approximately 21 to 28 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Expand Energy's stated rig duration for drilling a typical horizontal natural gas well from spud to total depth.",
-          "source": "Expand Energy ([zhTs0NrEVgE @ 00:00:16])"
+          "source": "[Expand Energy — zhTs0NrEVgE @ 00:00:16]"
         },
         {
           "label": "Pad Consolidation on a 1,280-Acre Tract",
@@ -4241,7 +4246,7 @@
           "value": "Up to 32 vertical wells on separate pads replaced by one multi-well horizontal pad, 90% less surface disturbance",
           "confidence": "attributed_practitioner_claim",
           "context": "Chesapeake field comparison of vertical versus horizontal development recovering the same natural gas reserves.",
-          "source": "Oil & Gas Industry VDA ([7tXxUXv528A @ 00:05:10])"
+          "source": "[Oil & Gas Industry VDA — 7tXxUXv528A @ 00:05:10]"
         },
         {
           "label": "Utica Lateral Length Benchmark",
@@ -4249,7 +4254,7 @@
           "value": "Nearly 9 out of 10 wells drilled in 2025 had laterals longer than 12,500 ft",
           "confidence": "attributed_practitioner_claim",
           "context": "Mark Roach's account of Utica laterals roughly doubling since 2017 and growing about 40% since 2020.",
-          "source": "FutureWise Energy ([nbj7-lPJ59w @ 00:11:46])"
+          "source": "[FutureWise Energy — nbj7-lPJ59w @ 00:11:46]"
         },
         {
           "label": "Upfront Capital Per Marcellus Pad",
@@ -4257,7 +4262,7 @@
           "value": "Upwards of $60 million, maybe even $70 million",
           "confidence": "attributed_practitioner_claim",
           "context": "Range Resources' stated upfront investment for a single drilling pad before a blade of grass is moved.",
-          "source": "Range Resources Corporation ([8M30VzyjEpk @ 00:01:53])"
+          "source": "[Range Resources Corporation — 8M30VzyjEpk @ 00:01:53]"
         }
       ],
       "sections": [
@@ -4876,7 +4881,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "23c31f42f7477461"
+      "revision": "6f651584292fceb1"
     },
     {
       "id": "Q8",
@@ -4890,7 +4895,7 @@
       "subtitle": "Life of a well, decline curve analysis in Danomics and Citrine, economic rate with oil and gas streams, type curves, shale performance drivers, Haynesville top wells, drilling costs, negative gas prices, royalty economics, and how activity drives mineral value",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree that modern shale wells front-load their value. Steven Hatcher says 70-80% of volume comes in the first two years, Mr. Business models a 60-70% first-year decline, and Troy Eckard warns that the first royalty check bundles one to five months of production. The street toolkit is Arps-style decline curve analysis: hyperbolic fits with b capped near 1.3, exponential tails around 8%, flowback excluded, and economic limits solved where revenue equals operating cost. TopDogEngineer used that method to reach 140.3 bbl/month. Valuation layers price and development timing on the curve, from Matt Sands's 50-70x three-month-royalty multiple up to full NPV10 builds. Disagreements center on three questions: whether to fit an average type curve or each well, whether type curves are useful for PDP, and how far auction comps can be trusted.",
+      "executive_summary": "Practitioners agree that modern shale wells front-load their value. Steven Hatcher says 70-80% of volume comes in the first two years, Mr. Business models a 60-70% first-year decline, and Troy Eckard warns that the first royalty check bundles one to five months of production. The street toolkit is Arps-style decline curve analysis: hyperbolic fits with b capped near 1.3, exponential tails around 8%, flowback excluded, and economic limits solved where revenue equals operating cost. TopDogEngineer used that method to reach 140.3 bbl/month. Valuation layers price and development timing on the curve, from Matt Sands's 50-70x three-month-royalty multiple up to full NPV10 builds. Disagreements center on three questions: whether to fit an average type curve or each well, whether type curves are useful for PDP, and how far auction comps can be trusted. [Matt Sands — VYytHJ0lMVw @ 00:38:39]",
       "key_metrics": [
         {
           "label": "Shale two-year recovery share",
@@ -4898,7 +4903,7 @@
           "value": "70-80% of total well volume within the first two years of production",
           "confidence": "attributed_practitioner_claim",
           "context": "Hatcher's rule of thumb for shale wells. He uses it to explain why mineral value peaks in the months right after first production.",
-          "source": "Steven Hatcher | Minerals Guy ([CiR-w5lHfvI @ 00:11:46])"
+          "source": "Steven Hatcher | [Minerals Guy — CiR-w5lHfvI @ 00:11:46]"
         },
         {
           "label": "Producing royalty valuation multiple",
@@ -4906,7 +4911,7 @@
           "value": "50-70x the average of the last 3 months of royalty, up to 100x in hot areas",
           "confidence": "attributed_practitioner_claim",
           "context": "Sands's quick rule of thumb for valuing mature producing mineral assets before a full engineering valuation is run.",
-          "source": "Matt Sands ([86mQK92f7Bg @ 00:29:36])"
+          "source": "[Matt Sands — 86mQK92f7Bg @ 00:29:36]"
         },
         {
           "label": "DIY decline fit constraints",
@@ -4914,7 +4919,7 @@
           "value": "b-factor below 1.3 with an 8% terminal decline",
           "confidence": "attributed_practitioner_claim",
           "context": "Sands's settings for a one-month Well Database DIY forecast exported to Excel. He calls 8% a good conservative number for most wells.",
-          "source": "Matt Sands ([VYytHJ0lMVw @ 00:38:39])"
+          "source": "[Matt Sands — VYytHJ0lMVw @ 00:38:39]"
         },
         {
           "label": "Economic limit rate",
@@ -4922,7 +4927,7 @@
           "value": "140.3 bbl/month",
           "confidence": "attributed_practitioner_claim",
           "context": "Breakeven oil rate from a Solver run on q*Poil + q*GOR*Pgas - OpEx = 0, using a net gas price of about $2.067/Mcf. Below this rate the well loses money.",
-          "source": "TopDogEngineer ([4mzbNb16NQc @ 00:08:25])"
+          "source": "[TopDogEngineer — 4mzbNb16NQc @ 00:08:25]"
         }
       ],
       "sections": [
@@ -5541,7 +5546,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "19aedacd92c49e29"
+      "revision": "630bad9904c35c9d"
     },
     {
       "id": "Q9",
@@ -5555,7 +5560,7 @@
       "subtitle": "Reasons to sell, three ways to sell, types of mineral buyers and who to avoid, the history of mineral buying, selling at peak value, buying producing cash-flowing minerals, brokering and flipping vs. holding royalties, and building monthly income",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Mineral buyers and sell-side advisors converge on one rule: follow the drill bit. Steven Hatcher, Troy Eckard and Matt Sands all buy proven, multi-zone acreage near active permits, chain title from patent to present because no title company insures minerals, and treat a sale as a liquidity trade where the seller hands price and volume risk to the buyer. The mechanics are numeric: Sands discounts producing minerals at about 10%, rig-on-site acreage at 15-20% and five-year-plan acreage at 20-30%, and pays 36-60x monthly royalty for old flat wells; Hatcher reports a $95,000 PDP buy recouping 40% in nine months and a $30,000-plus contract flip with no capital. Disagreements center on never-sell advice, dry gas, auction quality, and whether flipping minerals is a legitimate play or something to avoid.",
+      "executive_summary": "Mineral buyers and sell-side advisors converge on one rule: follow the drill bit. Steven Hatcher, Troy Eckard and Matt Sands all buy proven, multi-zone acreage near active permits, chain title from patent to present because no title company insures minerals, and treat a sale as a liquidity trade where the seller hands price and volume risk to the buyer. The mechanics are numeric: Sands discounts producing minerals at about 10%, rig-on-site acreage at 15-20% and five-year-plan acreage at 20-30%, and pays 36-60x monthly royalty for old flat wells; Hatcher reports a $95,000 PDP buy recouping 40% in nine months and a $30,000-plus contract flip with no capital. Disagreements center on never-sell advice, dry gas, auction quality, and whether flipping minerals is a legitimate play or something to avoid. [Steven Hatcher | Minerals Guy — zV7XrUzBPJQ @ 00:05:07]",
       "key_metrics": [
         {
           "label": "Producing Minerals Discount Rate",
@@ -5563,7 +5568,7 @@
           "value": "About 10% (vs. 15-20% rig on site, 20-30% inside an SEC five-year plan)",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Sands' DCF discount rates by development stage when pricing mineral acquisitions",
-          "source": "Modern Land Investor ([1c2UBDuXhrk @ 00:33:41])"
+          "source": "[Modern Land Investor — 1c2UBDuXhrk @ 00:33:41]"
         },
         {
           "label": "Older-Well Purchase Multiple",
@@ -5571,7 +5576,7 @@
           "value": "36x to 60x monthly royalty",
           "confidence": "attributed_practitioner_claim",
           "context": "Sands' rule of thumb for wells older than five years with no future development expected",
-          "source": "Modern Land Investor ([1c2UBDuXhrk @ 00:37:52])"
+          "source": "[Modern Land Investor — 1c2UBDuXhrk @ 00:37:52]"
         },
         {
           "label": "PDP Deal Payback",
@@ -5579,7 +5584,7 @@
           "value": "$95,000 paid; 40% recouped in 9 months; ~$155,000 projected (1.63 MOIC, 20% IRR)",
           "confidence": "attributed_practitioner_claim",
           "context": "Hatcher's 16-acre Louisiana Haynesville buy with two existing and two new wells",
-          "source": "Steven Hatcher | Minerals Guy ([zV7XrUzBPJQ @ 00:01:54])"
+          "source": "Steven Hatcher | [Minerals Guy — zV7XrUzBPJQ @ 00:01:54]"
         },
         {
           "label": "Royalty Rate Impact on Sale Value",
@@ -5587,7 +5592,7 @@
           "value": "A 25% royalty yields twice the sale value of a 12.5% royalty",
           "confidence": "attributed_practitioner_claim",
           "context": "Sands on why sellers must know the lease royalty rate before pricing PUD acreage",
-          "source": "Matt Sands ([RR2BlQf14H8 @ 00:05:59])"
+          "source": "[Matt Sands — RR2BlQf14H8 @ 00:05:59]"
         }
       ],
       "sections": [
@@ -6190,7 +6195,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "8cf62087414ab090"
+      "revision": "998cd41c13e56b3a"
     },
     {
       "id": "Q10",
@@ -6204,7 +6209,7 @@
       "subtitle": "Percentage and cost depletion, intangible drilling cost deductions, working vs. royalty interest risk and tax treatment, property taxes on minerals, tax strategies for royalty owners, inheritance issues, affidavits of heirship, and family wealth transfer",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree on the split that drives every tax and inheritance decision. Royalty owners pay no drilling costs and shelter 15% of gross royalties through percentage depletion. Working interest owners fund wells and write off 65-85% of the ticket as intangible drilling costs against ordinary income. The street mechanics run through Schedule E depletion lines, a tax ID on file with every operator to stop roughly 30% withholding, cost-depletion appraisals costing a couple thousand dollars, and Texas affidavits of heirship recorded in every county to release suspended royalties. The disagreements are sharp. IDC percentages range from 65-80% up to 100%, royalty 1031 eligibility is contested, and working interest reporting splits between K-1 and Schedule C. Troy Eckard calls drilling mandatory above $300-500K of income, while Tracy Lenz says non-op owners are stuck in the middle.",
+      "executive_summary": "Practitioners agree on the split that drives every tax and inheritance decision. Royalty owners pay no drilling costs and shelter 15% of gross royalties through percentage depletion. Working interest owners fund wells and write off 65-85% of the ticket as intangible drilling costs against ordinary income. The street mechanics run through Schedule E depletion lines, a tax ID on file with every operator to stop roughly 30% withholding, cost-depletion appraisals costing a couple thousand dollars, and Texas affidavits of heirship recorded in every county to release suspended royalties. The disagreements are sharp. IDC percentages range from 65-80% up to 100%, royalty 1031 eligibility is contested, and working interest reporting splits between K-1 and Schedule C. Troy Eckard calls drilling mandatory above $300-500K of income, while Tracy Lenz says non-op owners are stuck in the middle. [Tracy Lenz — mHolW0RfGQ0 @ 00:08:06]",
       "key_metrics": [
         {
           "label": "Percentage Depletion Rate on Gross Royalties",
@@ -6212,7 +6217,7 @@
           "value": "15% of gross income, checked every year",
           "confidence": "attributed_practitioner_claim",
           "context": "Lenz states the rate is 15% under 2026 law and that owners can deduct it from each check every year, so tax applies to the remaining 85%.",
-          "source": "Tracy Lenz ([NYvxAlVlAmQ @ 00:10:25])"
+          "source": "[Tracy Lenz — NYvxAlVlAmQ @ 00:10:25]"
         },
         {
           "label": "Intangible Drilling Cost Share of Well Costs",
@@ -6220,7 +6225,7 @@
           "value": "70-85%, up to 100% for small producers",
           "confidence": "attributed_practitioner_claim",
           "context": "Scott, a Colorado tax lawyer, puts IDC at 70-85% of well costs, says small producers can reach 100%, and says large producers are limited to 70%.",
-          "source": "Protect Wealth Academy ([J21M9DVmwY8 @ 00:08:37])"
+          "source": "[Protect Wealth Academy — J21M9DVmwY8 @ 00:08:37]"
         },
         {
           "label": "Operator Withholding Without Tax ID on File",
@@ -6228,7 +6233,7 @@
           "value": "About 30%",
           "confidence": "attributed_practitioner_claim",
           "context": "Sands and Williams report that operators are required by law to withhold about 30% when no W-9 or tax ID is on file.",
-          "source": "Matt Sands ([_MHogbd2xzU @ 00:16:53])"
+          "source": "[Matt Sands — _MHogbd2xzU @ 00:16:53]"
         },
         {
           "label": "Cost to Clear Heirship Suspense per State",
@@ -6236,7 +6241,7 @@
           "value": "Several thousand dollars in each state",
           "confidence": "attributed_practitioner_claim",
           "context": "Operators hold royalties in suspense until a court decides heirship, and clearing it usually costs several thousand dollars in each state where the minerals sit.",
-          "source": "Matt Sands ([cO3OBCezwjw @ 00:10:28])"
+          "source": "[Matt Sands — cO3OBCezwjw @ 00:10:28]"
         }
       ],
       "sections": [
@@ -6855,7 +6860,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "0f7f5eddf7438d25"
+      "revision": "a0d976749d7e449a"
     },
     {
       "id": "Q11",
@@ -6869,7 +6874,7 @@
       "subtitle": "What the Texas Railroad Commission does, its open meetings, elections, RRC CASES and permit search, New Mexico OCC rulemaking and OCD docket hearings, well spacing, Marcellus permitting, Southfield drilling-permit protests, and the Oasis Pipeline v. Penn Virginia appeal",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators, regulators, and opponents appearing before New Mexico's Oil Conservation Commission, the Texas Railroad Commission, New York's DEC, and Michigan's DEQ keep landing on the same point: the permit and the docket clock control the money. Operator witnesses McGowan and Sporich both reject 30-day windows and want roughly 90 days. Both attack bonding triggers that McGowan says can push a 100-well operator to $15 million overnight. The street mechanics run through W-1 permits, API numbers, the RRC GIS viewer, and the RRC CASES portal. They also cover tiered blanket bonds from $150,000 to $1 million and area-of-review fights ranging from a half mile to 10 miles. The disagreement is sharp. Public commenters put average plugging at $163,000 and want transfers frozen until cleanup. Small operators say cash bonds and transfer approvals will run independents out of the state.",
+      "executive_summary": "Operators, regulators, and opponents appearing before New Mexico's Oil Conservation Commission, the Texas Railroad Commission, New York's DEC, and Michigan's DEQ keep landing on the same point: the permit and the docket clock control the money. Operator witnesses McGowan and Sporich both reject 30-day windows and want roughly 90 days. Both attack bonding triggers that McGowan says can push a 100-well operator to $15 million overnight. The street mechanics run through W-1 permits, API numbers, the RRC GIS viewer, and the RRC CASES portal. They also cover tiered blanket bonds from $150,000 to $1 million and area-of-review fights ranging from a half mile to 10 miles. The disagreement is sharp. Public commenters put average plugging at $163,000 and want transfers frozen until cleanup. Small operators say cash bonds and transfer approvals will run independents out of the state. [UBCFA - University at Buffalo Center for the Arts — _C039ie8UHw @ 00:21:35]",
       "key_metrics": [
         {
           "label": "Blanket Bond Jump From 15% Marginal Trigger",
@@ -6877,7 +6882,7 @@
           "value": "$15 million overnight (100 wells, 15 marginal or inactive)",
           "confidence": "attributed_practitioner_claim",
           "context": "McGowan's worked example of how a 15% marginal or inactive well trigger reprices an operator's blanket bond, with operators liable to 'hand you the keys and walk off'.",
-          "source": "New Mexico Oil Conservation Commission ([gfqoliQ78bk @ 00:54:15])"
+          "source": "[New Mexico Oil Conservation Commission — gfqoliQ78bk @ 00:54:15]"
         },
         {
           "label": "Average Plugging Cost Per Well (LFC Figure)",
@@ -6885,7 +6890,7 @@
           "value": "$163,000 average, some over $700,000; up to $1.6 billion unfunded",
           "confidence": "attributed_practitioner_claim",
           "context": "Rossi of Moms Clean Air Force cited the LFC average plugging cost, over $100 million already spent by taxpayers, and up to $1.6 billion unfunded.",
-          "source": "New Mexico Oil Conservation Commission ([-7pNwWErBfk @ 00:01:06])"
+          "source": "[New Mexico Oil Conservation Commission — -7pNwWErBfk @ 00:01:06]"
         },
         {
           "label": "Class 6 Construction Permits Approved Nationally",
@@ -6893,7 +6898,7 @@
           "value": "47 as of May 1, 2026",
           "confidence": "attributed_practitioner_claim",
           "context": "Dr. Helm Clark's count of approved US Class 6 construction permits, set against thousands of injection wells and tens of thousands of oil and gas wells.",
-          "source": "New Mexico Oil Conservation Commission ([_pyC_AisrQA @ 00:32:49])"
+          "source": "[New Mexico Oil Conservation Commission — _pyC_AisrQA @ 00:32:49]"
         },
         {
           "label": "Savings From Drilling Onto Existing Facilities",
@@ -6901,7 +6906,7 @@
           "value": "About $350,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Alpha Seven Energy's estimate of the cost avoided by tying new permitted horizontals into existing surface facilities on its Roberts County acreage.",
-          "source": "Alpha Seven Energy ([gjm7ZmMazmc @ 00:07:02])"
+          "source": "[Alpha Seven Energy — gjm7ZmMazmc @ 00:07:02]"
         }
       ],
       "sections": [
@@ -7520,7 +7525,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "3607160f676f6637"
+      "revision": "029ff82c7c3d2bfc"
     },
     {
       "id": "Q12",
@@ -7534,7 +7539,7 @@
       "subtitle": "Monthly mineral rights news from September 2025 through November 2026, private equity continuation vehicles and portfolios that may never sell, who funds oil and gas now, small-cap oil investing, Permian Resources cash flow vs. the Waha gas crisis, and the helium opportunity",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Across Matt Sands, Justin Williams, guest CEO Tim Rynott, Minerals & Royalties Authority LLC, The Byte-Size Brief, ComboCurve and Bison Interests, the operating reality is clear: price spikes reach royalty checks about two months late, and operators route windfalls to buybacks and dividends before drilling, so rig response lags one to two quarters. Street mechanics center on pricing royalties off the futures strip minus basis while buyers anchor on $50 to $70 oil, attacking post-production deductions running 20% to 35%, and negotiating pipeline easements where one ranch turned a $21,000 offer into a roughly $7M verdict. Capital is consolidating into public buyers, continuation vehicles and platforms that rarely resell. Disagreement is sharp: Sands sees long-term oil at $60 to $70 or lower, while Bison's Josh Young puts fair value near $105 and warns of a 1970s replay.",
+      "executive_summary": "Across Matt Sands, Justin Williams, guest CEO Tim Rynott, Minerals & Royalties Authority LLC, The Byte-Size Brief, ComboCurve and Bison Interests, the operating reality is clear: price spikes reach royalty checks about two months late, and operators route windfalls to buybacks and dividends before drilling, so rig response lags one to two quarters. Street mechanics center on pricing royalties off the futures strip minus basis while buyers anchor on $50 to $70 oil, attacking post-production deductions running 20% to 35%, and negotiating pipeline easements where one ranch turned a $21,000 offer into a roughly $7M verdict. Capital is consolidating into public buyers, continuation vehicles and platforms that rarely resell. Disagreement is sharp: Sands sees long-term oil at $60 to $70 or lower, while Bison's Josh Young puts fair value near $105 and warns of a 1970s replay. [Matt Sands — FDXztudBSFk @ 00:10:24]",
       "key_metrics": [
         {
           "label": "Shale Recovery Factor",
@@ -7542,7 +7547,7 @@
           "value": "8% to 15% of oil in place",
           "confidence": "attributed_practitioner_claim",
           "context": "Sands' estimate of what most shale and unconventional resource plays extract, the gap that Bakken CO2 EOR testing aims to close and that Sands expects could double reservoir life.",
-          "source": "Matt Sands ([yFLZSA3QGGI @ 00:08:21])"
+          "source": "[Matt Sands — yFLZSA3QGGI @ 00:08:21]"
         },
         {
           "label": "Pipeline Easement Jury Multiple",
@@ -7550,7 +7555,7 @@
           "value": "About $7M awarded vs. about $21,000 final offer (roughly 330x)",
           "confidence": "attributed_practitioner_claim",
           "context": "Artemis Ranch in Lampasas County, crossed for half a mile by Matterhorn Express, won after about 4 years in court; Matterhorn is appealing.",
-          "source": "Matt Sands ([FDXztudBSFk @ 00:08:21])"
+          "source": "[Matt Sands — FDXztudBSFk @ 00:08:21]"
         },
         {
           "label": "Operator Micro-Deal Ground Game",
@@ -7558,7 +7563,7 @@
           "value": "About $1.05B across about 190 deals; 54k net leasehold acres and 20k royalty acres",
           "confidence": "attributed_practitioner_claim",
           "context": "Permian Resources year-to-date bolt-on acquisitions, with the largest a $520M Ward County deal and leverage held at 0.5x.",
-          "source": "The Byte-Size Brief ([fqGTqf-VpBc @ 00:06:14])"
+          "source": "[The Byte-Size Brief — fqGTqf-VpBc @ 00:06:14]"
         },
         {
           "label": "Helium Prospect Target",
@@ -7566,7 +7571,7 @@
           "value": "0.5% to 1.5% helium, 3 to 6 MMcf/d, 10 to 20 locations",
           "confidence": "attributed_practitioner_claim",
           "context": "Tim Rynott's screening threshold for helium prospects, compared against big fields running 0.4% to 0.65% helium.",
-          "source": "Matt Sands ([ptrz57qzl54 @ 00:20:57])"
+          "source": "[Matt Sands — ptrz57qzl54 @ 00:20:57]"
         }
       ],
       "sections": [
@@ -8175,11 +8180,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "7a0c55c8343d2ac7"
+      "revision": "61d91982f1be684f"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74119,
+  "total_word_count": 74204,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol023_mineral_rights_corpus.json.",
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:39Z"
 }

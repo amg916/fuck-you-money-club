@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Sixteen operators and analysts agree on one thesis: the permit is the asset, not the steel, and occupancy decides whether it pays. The 1965 Highway Beautification Act, local moratoriums, and four state bans freeze supply, so buying an existing permitted structure beats building a new one. Ground rent takes 15 to 25% of revenue. Static boards clear thin margins that leverage can erase. Operators underwrite at 85% occupancy rather than at rate card. Digital conversion turns a static face earning roughly $3,000 a month into $15,000 to $18,000 a month for about $200,000, and ledgerandland models net income nearly tripling. The practitioners split on entry cost, on exit multiples (3-5x versus 7-12x revenue), and on market size ($9.46B versus $57.8B). They also split on how much debt a board can carry before the mortgage crushes a money-making asset.
+Sixteen operators and analysts agree on one thesis: the permit is the asset, not the steel, and occupancy decides whether it pays. The 1965 Highway Beautification Act, local moratoriums, and four state bans freeze supply, so buying an existing permitted structure beats building a new one. Ground rent takes 15 to 25% of revenue. Static boards clear thin margins that leverage can erase. Operators underwrite at 85% occupancy rather than at rate card. Digital conversion turns a static face earning roughly $3,000 a month into $15,000 to $18,000 a month for about $200,000, and ledgerandland models net income nearly tripling. The practitioners split on entry cost, on exit multiples (3-5x versus 7-12x revenue), and on market size ($9.46B versus $57.8B). They also split on how much debt a board can carry before the mortgage crushes a money-making asset. [Follow the Fee — lQ0ni5KmJiE @ 00:09:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Digital Conversion Revenue Uplift | $3,000/mo static to $15,000-$18,000/mo digital for ~$200,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rio Explains ([OYv2q23Z36g @ 00:03:05]) |
-| Occupancy Underwriting Threshold | 85% occupancy (about 44 sold weeks per year) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Walt Runs The Numbers ([9d5MJAQGDk8 @ 00:06:58]) |
-| Static Board Breakeven Fill | ~38% fill to break even; ~$800 loss at 35% fill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Econometrics ([q9ejuh31AvI @ 00:03:20]) |
-| Exit Valuation Multiple | 7-12x revenue (~$670,000 to $1M+ on $96,000/yr) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Profit Mechanics ([chCNj5IEUZw @ 00:22:10]) |
+| Digital Conversion Revenue Uplift | $3,000/mo static to $15,000-$18,000/mo digital for ~$200,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rio Explains — OYv2q23Z36g @ 00:03:05] |
+| Occupancy Underwriting Threshold | 85% occupancy (about 44 sold weeks per year) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Walt Runs The Numbers — 9d5MJAQGDk8 @ 00:06:58] |
+| Static Board Breakeven Fill | ~38% fill to break even; ~$800 loss at 35% fill | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Econometrics — q9ejuh31AvI @ 00:03:20] |
+| Exit Valuation Multiple | 7-12x revenue (~$670,000 to $1M+ on $96,000/yr) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Profit Mechanics — chCNj5IEUZw @ 00:22:10] |
 
 ## Section 1: The Practitioner Consensus
 

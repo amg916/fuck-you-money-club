@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Big-account operators converge on one diagnosis: small cleaning companies lose large contracts because they look risky, not because they are small, so the winning bid sells safety through fast communication, written SOPs, and QC reporting. The profitable niches are private medical offices, outpatient surgery centers, private schools, data centers, credit unions, professional offices, industrial plants, and banks reached through prime contractors. Street math is explicit: a 4-hour day porter at a $26 bill rate prices at $2,262 per month, OR terminal cleaning runs about one hour per room, and five $5k accounts equal $300,000 a year. Operators split on porter markup, from 30 to 35 percent down to 20 to 25 percent or a flat cost-plus fee, and warn that large accounts carry 35 to 40 percent gross margin versus 50 to 60 percent on small ones.
+Big-account operators converge on one diagnosis: small cleaning companies lose large contracts because they look risky, not because they are small, so the winning bid sells safety through fast communication, written SOPs, and QC reporting. The profitable niches are private medical offices, outpatient surgery centers, private schools, data centers, credit unions, professional offices, industrial plants, and banks reached through prime contractors. Street math is explicit: a 4-hour day porter at a $26 bill rate prices at $2,262 per month, OR terminal cleaning runs about one hour per room, and five $5k accounts equal $300,000 a year. Operators split on porter markup, from 30 to 35 percent down to 20 to 25 percent or a flat cost-plus fee, and warn that large accounts carry 35 to 40 percent gross margin versus 50 to 60 percent on small ones. [OctoClean Media — KNxKwtNpe_s @ 00:04:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Day Porter Flat Monthly Price | $2,262 per month (87 hrs x $26 bill rate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Janitorial Store ([1c9Ty46MQbg @ 00:01:28]) |
-| Terminal Cleaning Time Per Operating Room | About 1 hour per OR per night (3 ORs = 3 hours) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OctoClean Media ([KNxKwtNpe_s @ 00:04:29]) |
-| Large Versus Small Account Gross Margin | 35-40% on large accounts vs ~50-60% on small accounts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Cleaning CEO ([-IxCGolievQ @ 00:21:40]) |
-| Medical Share Of Revenue After One Year | 97%+ of revenue, about $550k/yr | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Commercial Cleaning CEO ([gqEvFieh5-k @ 00:02:15]) |
+| Day Porter Flat Monthly Price | $2,262 per month (87 hrs x $26 bill rate) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Janitorial Store — 1c9Ty46MQbg @ 00:01:28] |
+| Terminal Cleaning Time Per Operating Room | About 1 hour per OR per night (3 ORs = 3 hours) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OctoClean Media — KNxKwtNpe_s @ 00:04:29] |
+| Large Versus Small Account Gross Margin | 35-40% on large accounts vs ~50-60% on small accounts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Cleaning CEO — -IxCGolievQ @ 00:21:40] |
+| Medical Share Of Revenue After One Year | 97%+ of revenue, about $550k/yr | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Commercial Cleaning CEO — gqEvFieh5-k @ 00:02:15] |
 
 ## The Practitioner Consensus
 

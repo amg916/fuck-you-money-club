@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-IBM Technology, Mastra, Efficient NLP, and Vichu agree on the central mechanic: preserve identical prefixes to reuse expensive input processing. AmanAI Lab and Skillfyme add answer caching, bounded history, and task-based routing; Hunter Sneed, Webronaq, and Execute Automation put model selection behind a gateway. Mastra describes cached input as 90% cheaper, while Hunter's eight-task demonstration finishes around 50% cheaper after routing. Provider retention windows, cache-key behavior, and budget-versus-quality policies differ. Supergrow, Super Demo, Mukund Parekh, Sandra and Dan, Rajiv Ayyangar, and Shiri Way supply the business checks: operating costs, working onboarding, paying users, and retention matter alongside acquisition. Their launch playbooks range from immediate feedback to weeks of preparation; none makes launch rank a substitute for durable usage.
+IBM Technology, Mastra, Efficient NLP, and Vichu agree on the central mechanic: preserve identical prefixes to reuse expensive input processing. AmanAI Lab and Skillfyme add answer caching, bounded history, and task-based routing; Hunter Sneed, Webronaq, and Execute Automation put model selection behind a gateway. Mastra describes cached input as 90% cheaper, while Hunter's eight-task demonstration finishes around 50% cheaper after routing. Provider retention windows, cache-key behavior, and budget-versus-quality policies differ. Supergrow, Super Demo, Mukund Parekh, Sandra and Dan, Rajiv Ayyangar, and Shiri Way supply the business checks: operating costs, working onboarding, paying users, and retention matter alongside acquisition. Their launch playbooks range from immediate feedback to weeks of preparation; none makes launch rank a substitute for durable usage. [Webronaq — 6rvk2w3y7K0 @ 00:01:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cached-input discount | 90% cheaper | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mastra ([eBB0dBqfvuQ @ 00:00:00]) |
-| Integrated cache demonstration | 20 queries; eight hits; 40%; 1.73-second average latency | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Skillfyme ([aYNSsflxcwg @ 01:23:13]) |
-| Eight-task routing demonstration | Around 50% cheaper | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hunter Sneed ([raEBR_2VbXE @ 00:11:40]) |
-| Coding-agent compaction comparison | $123 without compaction versus $24 at 100,000 tokens | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Learn with Vichu ([rECbImLOxqg @ 00:11:04]) |
+| Cached-input discount | 90% cheaper | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mastra — eBB0dBqfvuQ @ 00:00:00] |
+| Integrated cache demonstration | 20 queries; eight hits; 40%; 1.73-second average latency | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Skillfyme — aYNSsflxcwg @ 01:23:13] |
+| Eight-task routing demonstration | Around 50% cheaper | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hunter Sneed — raEBR_2VbXE @ 00:11:40] |
+| Coding-agent compaction comparison | $123 without compaction versus $24 at 100,000 tokens | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Learn with Vichu — rECbImLOxqg @ 00:11:04] |
 
 ## The Practitioner Consensus
 

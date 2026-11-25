@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is the injury, while the class action and the MDL are the payout vehicles. Class actions run one case, one representative, uniform damages and automatic opt-out membership, and fit small monetary harms like Brandi's million-person, three-dollar overcharge. Serious injury and death claims go into MDLs, where each plaintiff keeps an individual lawsuit, attorney and verdict after consolidated pretrial work. Searcy puts the JPML trigger at 20 to 50 cases with hundreds or thousands expected, and describes leadership committees self-funding a common fund. Dolman describes 50 to 100 claims pulled into a bellwether pool that feeds a settlement matrix. The live tension: Roberts tells MDL clients they each get their own trial, while Dolman says very few cases are ever tried.
+Practitioners from Roberts & Roberts, ReelLawyers, Searcy Law and Dolman Law Group converge on one rule: a mass tort is the injury, while the class action and the MDL are the payout vehicles. Class actions run one case, one representative, uniform damages and automatic opt-out membership, and fit small monetary harms like Brandi's million-person, three-dollar overcharge. Serious injury and death claims go into MDLs, where each plaintiff keeps an individual lawsuit, attorney and verdict after consolidated pretrial work. Searcy puts the JPML trigger at 20 to 50 cases with hundreds or thousands expected, and describes leadership committees self-funding a common fund. Dolman describes 50 to 100 claims pulled into a bellwether pool that feeds a settlement matrix. The live tension: Roberts tells MDL clients they each get their own trial, while Dolman says very few cases are ever tried. [Randell C. Roberts — ErJCmvkCs0o @ 00:00:41]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| MDL creation threshold | 20 to 50 cases, with some MDLs created on fewer than 20 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Searcy Law Video ([yIQ0NYXRsmQ @ 00:01:12]) |
-| Bellwether pool size | 50 to 100 claims, maybe a few more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dolman Law Group ([qGQGuFYFCF8 @ 00:00:33]) |
-| MDL leadership committee size | Executive committee of 4-5; steering committee of 2-3 up to 20 in bigger litigations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Searcy Law Video ([yIQ0NYXRsmQ @ 00:03:21]) |
-| Class action small-harm math | 1,000,000 people x $3 overcharge = $3,000,000 netted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Brandi Law Firm ([luVb2J9MsQk @ 00:01:26]) |
+| MDL creation threshold | 20 to 50 cases, with some MDLs created on fewer than 20 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Searcy Law Video — yIQ0NYXRsmQ @ 00:01:12] |
+| Bellwether pool size | 50 to 100 claims, maybe a few more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dolman Law Group — qGQGuFYFCF8 @ 00:00:33] |
+| MDL leadership committee size | Executive committee of 4-5; steering committee of 2-3 up to 20 in bigger litigations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Searcy Law Video — yIQ0NYXRsmQ @ 00:03:21] |
+| Class action small-harm math | 1,000,000 people x $3 overcharge = $3,000,000 netted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Brandi Law Firm — luVb2J9MsQk @ 00:01:26] |
 
 ## The Practitioner Consensus
 

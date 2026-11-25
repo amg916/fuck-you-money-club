@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Choose the buyer and the problem before choosing the file format. Tatyana Savage builds around organic demand; Hamza Ehsan moved from inconsistent instrumental sales to business website templates. Baddie In Business and Charlie Chang demonstrate Canva production, storefront setup, and content-led selling. Ceostacks instead rebrands resale-rights products. Rochelle Be favors search traffic and email, while Richard Yu prioritizes Instagram conversations. Pricing splits sharply: low-ticket entry products dominate beginner walkthroughs, but Neil Patel teaches a premium webinar offer. Sandra Di and Your Content Empire connect inexpensive products to courses, memberships, or coaching. Alex Hormozi puts implementation and customer outcome tracking ahead of income promises. The operational pressure points are specific: weak demand, missing distribution, customer support, misaligned upsells, and sales volume that fails to produce consistent income.
+Choose the buyer and the problem before choosing the file format. Tatyana Savage builds around organic demand; Hamza Ehsan moved from inconsistent instrumental sales to business website templates. Baddie In Business and Charlie Chang demonstrate Canva production, storefront setup, and content-led selling. Ceostacks instead rebrands resale-rights products. Rochelle Be favors search traffic and email, while Richard Yu prioritizes Instagram conversations. Pricing splits sharply: low-ticket entry products dominate beginner walkthroughs, but Neil Patel teaches a premium webinar offer. Sandra Di and Your Content Empire connect inexpensive products to courses, memberships, or coaching. Alex Hormozi puts implementation and customer outcome tracking ahead of income promises. The operational pressure points are specific: weak demand, missing distribution, customer support, misaligned upsells, and sales volume that fails to produce consistent income. [Richard Yu — cv0y7oCllek @ 00:03:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Rebranded product sales milestone | $5,000 week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ceostacks ([UE0ReGj5sjU @ 00:06:39]) |
-| Etsy maintenance workload | About 30 minutes a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tatyana Savage ([TGNTFquVxZU @ 00:12:21]) |
-| Digital product membership ladder | $19–$29 product; $47 challenge; $27/month membership | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Your Content Empire ([JTj-M2M-XOU @ 00:13:41]) |
-| Webinar registration conversion | 3.6 sales per 100 registrations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neil Patel ([dU4rWLHAcoo @ 00:37:04]) |
+| Rebranded product sales milestone | $5,000 week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ceostacks — UE0ReGj5sjU @ 00:06:39] |
+| Etsy maintenance workload | About 30 minutes a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tatyana Savage — TGNTFquVxZU @ 00:12:21] |
+| Digital product membership ladder | $19–$29 product; $47 challenge; $27/month membership | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Your Content Empire — JTj-M2M-XOU @ 00:13:41] |
+| Webinar registration conversion | 3.6 sales per 100 registrations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Neil Patel — dU4rWLHAcoo @ 00:37:04] |
 
 ## The Practitioner Consensus
 

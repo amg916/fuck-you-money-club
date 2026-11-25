@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Odds operators building data pipes converge on one rule: latency and coverage decide value. OddsJam pushes five-second refresh on most markets and 99.9 uptime against five-minute delayed feeds, while SportsGameOdds caches responses for 30 seconds and refreshes its comparison dashboard on the same cadence. Builders pull odds through R, Node.js, Next.js, or Google Sheets, then hunt cross-book price gaps, with DingerStats flagging a 12.5% arbitrage spread between -167 and +300. On the connectivity side, Cisco FTD practitioners lock site-to-site tunnels to exact protected subnets, match IKEv2 lifetimes, PFS, and pre-shared keys on both peers, and exempt tunnel traffic from NAT. Disagreements center on default versus hand-built crypto policies, the access-control bypass toggle versus explicit rules, and whether high availability rides on FTD failover pairs or clustered inline IPS sets.
+Odds operators building data pipes converge on one rule: latency and coverage decide value. OddsJam pushes five-second refresh on most markets and 99.9 uptime against five-minute delayed feeds, while SportsGameOdds caches responses for 30 seconds and refreshes its comparison dashboard on the same cadence. Builders pull odds through R, Node.js, Next.js, or Google Sheets, then hunt cross-book price gaps, with DingerStats flagging a 12.5% arbitrage spread between -167 and +300. On the connectivity side, Cisco FTD practitioners lock site-to-site tunnels to exact protected subnets, match IKEv2 lifetimes, PFS, and pre-shared keys on both peers, and exempt tunnel traffic from NAT. Disagreements center on default versus hand-built crypto policies, the access-control bypass toggle versus explicit rules, and whether high availability rides on FTD failover pairs or clustered inline IPS sets. [SportsGameOdds API — JXdlRbDVFNY @ 00:01:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Odds Refresh Speed | 5-second refresh on most markets (versus 5-minute delayed feeds) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OddsJam: Sports Betting Strategy & Education ([ZTKIge6SyQI @ 00:00:15]) |
-| Odds API Uptime | 99.9 uptime | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OddsJam: Sports Betting Strategy & Education ([ZTKIge6SyQI @ 00:01:24]) |
-| Cross-Book Arbitrage Spread | 12.5% guaranteed profit between -167 and +300 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OddsJam: Sports Betting Strategy & Education ([Gjuo-nBvRiM @ 00:07:56]) |
-| Dashboard Cache And Refresh Interval | 30 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SportsGameOdds API ([JXdlRbDVFNY @ 00:01:42]) |
+| Odds Refresh Speed | 5-second refresh on most markets (versus 5-minute delayed feeds) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OddsJam: Sports Betting Strategy & Education — ZTKIge6SyQI @ 00:00:15] |
+| Odds API Uptime | 99.9 uptime | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OddsJam: Sports Betting Strategy & Education — ZTKIge6SyQI @ 00:01:24] |
+| Cross-Book Arbitrage Spread | 12.5% guaranteed profit between -167 and +300 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OddsJam: Sports Betting Strategy & Education — Gjuo-nBvRiM @ 00:07:56] |
+| Dashboard Cache And Refresh Interval | 30 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SportsGameOdds API — JXdlRbDVFNY @ 00:01:42] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ On the odds side, the failures are smaller but they burn build time. Coding with
 
 ## Action Checklist
 
-- [ ] Install the OddsJam R package, set your API key, then run get day's best for a sport, market and date to pull the top line across every supported sportsbook (OddsJam: Sports Betting Strategy & Education, Gjuo-nBvRiM @ 00:03:01).
-- [ ] Scope every SportsGameOdds events query with specific odd IDs, a bookmaker ID, and include odds equals true to halve the odd ID list and speed responses (SportsGameOdds API, auctQZC3iOE @ 00:03:18).
-- [ ] Store the odds key in .env.local, send it in the X-API-Key header from a server route, and cache responses for 30 seconds (SportsGameOdds API, JXdlRbDVFNY @ 00:01:42).
-- [ ] Build an FMC point-to-point IKEv2 topology on the outside interfaces with protected network objects for each site, then add allow rules in both access control policies and deploy (Securing Networks with Cisco Firepower Threat Defense, W2EECB7yOaw @ 00:02:47).
-- [ ] Create a manual NAT exemption rule keeping source and destination as original, and disable proxy ARP on the egress interface while enabling route lookup (Silesio Carvalho, 1hYtt8kbt1g @ 00:10:27).
-- [ ] Create an SLA monitor on the outside interface and attach it to the static route so the firewall tracks link up and down (NET Learners, gd0RJEsarik @ 00:08:17).
+- [ ] Install the OddsJam R package, set your API key, then run get day's best for a sport, market and date to pull the top line across every supported sportsbook (OddsJam: Sports Betting Strategy & Education, Gjuo-nBvRiM @ 00:03:01). [OddsJam: Sports Betting Strategy & Education — Gjuo-nBvRiM @ 00:02:40]
+- [ ] Scope every SportsGameOdds events query with specific odd IDs, a bookmaker ID, and include odds equals true to halve the odd ID list and speed responses (SportsGameOdds API, auctQZC3iOE @ 00:03:18). [SportsGameOdds API — auctQZC3iOE @ 00:03:50]
+- [ ] Store the odds key in .env.local, send it in the X-API-Key header from a server route, and cache responses for 30 seconds (SportsGameOdds API, JXdlRbDVFNY @ 00:01:42). [SportsGameOdds API — JXdlRbDVFNY @ 00:01:21]
+- [ ] Build an FMC point-to-point IKEv2 topology on the outside interfaces with protected network objects for each site, then add allow rules in both access control policies and deploy (Securing Networks with Cisco Firepower Threat Defense, W2EECB7yOaw @ 00:02:47). [Securing Networks with Cisco Firepower Threat Defense — W2EECB7yOaw @ 00:07:18]
+- [ ] Create a manual NAT exemption rule keeping source and destination as original, and disable proxy ARP on the egress interface while enabling route lookup (Silesio Carvalho, 1hYtt8kbt1g @ 00:10:27). [Silesio Carvalho — 1hYtt8kbt1g @ 00:12:41]
+- [ ] Create an SLA monitor on the outside interface and attach it to the static route so the firewall tracks link up and down (NET Learners, gd0RJEsarik @ 00:08:17). [Hexward Labs | Cybersecurity Tools + AI — gsvmpPQY_ak @ 00:05:01]
 
 ## Statutory & Primary Authorities
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Pace Morby, Key & Capital and Greg Schwartz agree that seller finance turns a free-and-clear owner into the bank, negotiated on four terms: price, down payment, interest rate and length. Pace pays the seller's number in exchange for terms: Susan's mobile home closed at $110K, principal-only, $10K down split into two $5K installments, $375/mo, while the best cash offer was $57K. Mario's 30-unit building traded at $3M, $0 down, 4%, 50 years, no balloon, against a $1.9M cash offer. Pace prices assignment fees at $2K per $100/mo net cash flow and targets 30%+ cash-on-cash. Key & Capital counters that a 0% seller note is not clever, models 6-9% rates with 5-7 year balloons, and flags due-on-sale and seasoning traps. Greg Schwartz demands credit and background checks; Pace verifies income only.
+Pace Morby, Key & Capital and Greg Schwartz agree that seller finance turns a free-and-clear owner into the bank, negotiated on four terms: price, down payment, interest rate and length. Pace pays the seller's number in exchange for terms: Susan's mobile home closed at $110K, principal-only, $10K down split into two $5K installments, $375/mo, while the best cash offer was $57K. Mario's 30-unit building traded at $3M, $0 down, 4%, 50 years, no balloon, against a $1.9M cash offer. Pace prices assignment fees at $2K per $100/mo net cash flow and targets 30%+ cash-on-cash. Key & Capital counters that a 0% seller note is not clever, models 6-9% rates with 5-7 year balloons, and flags due-on-sale and seasoning traps. Greg Schwartz demands credit and background checks; Pace verifies income only. [Key & Capital — dzuLMB2Szxc @ 00:10:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Assignment Fee Per $100 Net Monthly Cash Flow | $2,000 per $100/mo net ($5,000 per $100 at 0% interest) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([MeNrueZIYeE @ 00:24:45]) |
-| Average All-In Entry Cost | About 8% (down payment plus closing costs) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([_M0q3Da-vxU @ 00:43:32]) |
-| Bank Versus Seller Payment Spread | $1,649/mo at 7.32% vs $1,439/mo at 6%; $12,600 saved over 5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Key & Capital ([dzuLMB2Szxc @ 00:04:24]) |
-| Share Of Real Estate Owned Free And Clear | About 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([-E2cCPmM_Q0 @ 00:16:13]) |
+| Assignment Fee Per $100 Net Monthly Cash Flow | $2,000 per $100/mo net ($5,000 per $100 at 0% interest) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — MeNrueZIYeE @ 00:24:45] |
+| Average All-In Entry Cost | About 8% (down payment plus closing costs) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — _M0q3Da-vxU @ 00:43:32] |
+| Bank Versus Seller Payment Spread | $1,649/mo at 7.32% vs $1,439/mo at 6%; $12,600 saved over 5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Key & Capital — dzuLMB2Szxc @ 00:04:24] |
+| Share Of Real Estate Owned Free And Clear | About 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — -E2cCPmM_Q0 @ 00:16:13] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Across Matt Sands, Justin Williams, guest CEO Tim Rynott, Minerals & Royalties Authority LLC, The Byte-Size Brief, ComboCurve and Bison Interests, the operating reality is clear: price spikes reach royalty checks about two months late, and operators route windfalls to buybacks and dividends before drilling, so rig response lags one to two quarters. Street mechanics center on pricing royalties off the futures strip minus basis while buyers anchor on $50 to $70 oil, attacking post-production deductions running 20% to 35%, and negotiating pipeline easements where one ranch turned a $21,000 offer into a roughly $7M verdict. Capital is consolidating into public buyers, continuation vehicles and platforms that rarely resell. Disagreement is sharp: Sands sees long-term oil at $60 to $70 or lower, while Bison's Josh Young puts fair value near $105 and warns of a 1970s replay.
+Across Matt Sands, Justin Williams, guest CEO Tim Rynott, Minerals & Royalties Authority LLC, The Byte-Size Brief, ComboCurve and Bison Interests, the operating reality is clear: price spikes reach royalty checks about two months late, and operators route windfalls to buybacks and dividends before drilling, so rig response lags one to two quarters. Street mechanics center on pricing royalties off the futures strip minus basis while buyers anchor on $50 to $70 oil, attacking post-production deductions running 20% to 35%, and negotiating pipeline easements where one ranch turned a $21,000 offer into a roughly $7M verdict. Capital is consolidating into public buyers, continuation vehicles and platforms that rarely resell. Disagreement is sharp: Sands sees long-term oil at $60 to $70 or lower, while Bison's Josh Young puts fair value near $105 and warns of a 1970s replay. [Matt Sands — FDXztudBSFk @ 00:10:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Shale Recovery Factor | 8% to 15% of oil in place | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([yFLZSA3QGGI @ 00:08:21]) |
-| Pipeline Easement Jury Multiple | About $7M awarded vs. about $21,000 final offer (roughly 330x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([FDXztudBSFk @ 00:08:21]) |
-| Operator Micro-Deal Ground Game | About $1.05B across about 190 deals; 54k net leasehold acres and 20k royalty acres | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Byte-Size Brief ([fqGTqf-VpBc @ 00:06:14]) |
-| Helium Prospect Target | 0.5% to 1.5% helium, 3 to 6 MMcf/d, 10 to 20 locations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([ptrz57qzl54 @ 00:20:57]) |
+| Shale Recovery Factor | 8% to 15% of oil in place | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — yFLZSA3QGGI @ 00:08:21] |
+| Pipeline Easement Jury Multiple | About $7M awarded vs. about $21,000 final offer (roughly 330x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — FDXztudBSFk @ 00:08:21] |
+| Operator Micro-Deal Ground Game | About $1.05B across about 190 deals; 54k net leasehold acres and 20k royalty acres | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Byte-Size Brief — fqGTqf-VpBc @ 00:06:14] |
+| Helium Prospect Target | 0.5% to 1.5% helium, 3 to 6 MMcf/d, 10 to 20 locations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — ptrz57qzl54 @ 00:20:57] |
 
 ## The Practitioner Consensus
 

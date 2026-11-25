@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across fourteen channels converge on a single engine: a lie connected to a federal dollar, enforced through treble damages, per-claim penalties, and a private relator who keeps 15 to 30 percent of the recovery. Insiders with documents win; outsiders mining PPP data collect closer to 10 percent. Street mechanics center on the sealed complaint, a written disclosure served before filing, a pleading front-loaded with evidence, and a seal that runs 60 days on paper but about 2.5 years in practice, with DOJ averaging 11 months to decide intervention. Recoveries hit $6.8B in FY2025 alongside a record 1,297 qui tam filings. Practitioners split on the knowledge standard, how harshly first-to-file cuts out later relators, per-claim penalty figures, and whether policy-driven false certifications belong in the Act at all.
+Practitioners across fourteen channels converge on a single engine: a lie connected to a federal dollar, enforced through treble damages, per-claim penalties, and a private relator who keeps 15 to 30 percent of the recovery. Insiders with documents win; outsiders mining PPP data collect closer to 10 percent. Street mechanics center on the sealed complaint, a written disclosure served before filing, a pleading front-loaded with evidence, and a seal that runs 60 days on paper but about 2.5 years in practice, with DOJ averaging 11 months to decide intervention. Recoveries hit $6.8B in FY2025 alongside a record 1,297 qui tam filings. Practitioners split on the knowledge standard, how harshly first-to-file cuts out later relators, per-claim penalty figures, and whether policy-driven false certifications belong in the Act at all. [Andrew Jonathan Hillman — AcMsQCQm5QI @ 00:01:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Relator Share of Government Recovery | 15% to 30% of whatever the government recovers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Justia ([HocnawRgrAA @ 00:05:11]) |
-| Per-Claim Penalty on Top of Treble Damages | $13,000 to $27,000 per claim plus 3x the claim value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Justia ([HocnawRgrAA @ 00:23:57]) |
-| DOJ Intervention Decision Time | About 11 months across all cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Phillips & Cohen LLP ([5-ptDaAQkvI @ 00:37:27]) |
-| FY2025 FCA Recoveries and Filings | $6.8B recovered, over $5.7B from healthcare, 1,297 qui tam suits filed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Andrew Jonathan Hillman ([AcMsQCQm5QI @ 00:00:58]) |
+| Relator Share of Government Recovery | 15% to 30% of whatever the government recovers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Justia — HocnawRgrAA @ 00:05:11] |
+| Per-Claim Penalty on Top of Treble Damages | $13,000 to $27,000 per claim plus 3x the claim value | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Justia — HocnawRgrAA @ 00:23:57] |
+| DOJ Intervention Decision Time | About 11 months across all cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Phillips & Cohen LLP — 5-ptDaAQkvI @ 00:37:27] |
+| FY2025 FCA Recoveries and Filings | $6.8B recovered, over $5.7B from healthcare, 1,297 qui tam suits filed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Andrew Jonathan Hillman — AcMsQCQm5QI @ 00:00:58] |
 
 ## Section 1: The Practitioner Consensus
 

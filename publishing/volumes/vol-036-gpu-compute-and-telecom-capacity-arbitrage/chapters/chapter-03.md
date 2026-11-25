@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners split marketplace GPU rental along one line: Vast.ai wins the sticker, RunPod wins the invoice you can predict. GPU Battle found Vast cheaper on 17 of 24 shared cards with 55 of 62 tracked GPUs listed, yet 47 of 291 Vast pods never ran and one 4090 host delivered half speed. Bryan Software tallied 30 to 60% hidden uplift plus $5 to $50 in bandwidth on Vast against RunPod's zero egress, fixed $0.34 4090 rate, and $80-per-hour default spend cap. HostingCompared with Natalie prices jobs on four numbers: total price, reliability, duration, and data costs, warning that stopped storage keeps billing. The street mechanics are consistent: price the job not the hour, vet every host in the first minute, destroy rather than stop. The split is ratio, not winner: GPU Battle runs roughly 70% RunPod, 30% Vast.
+Practitioners split marketplace GPU rental along one line: Vast.ai wins the sticker, RunPod wins the invoice you can predict. GPU Battle found Vast cheaper on 17 of 24 shared cards with 55 of 62 tracked GPUs listed, yet 47 of 291 Vast pods never ran and one 4090 host delivered half speed. Bryan Software tallied 30 to 60% hidden uplift plus $5 to $50 in bandwidth on Vast against RunPod's zero egress, fixed $0.34 4090 rate, and $80-per-hour default spend cap. HostingCompared with Natalie prices jobs on four numbers: total price, reliability, duration, and data costs, warning that stopped storage keeps billing. The street mechanics are consistent: price the job not the hour, vet every host in the first minute, destroy rather than stop. The split is ratio, not winner: GPU Battle runs roughly 70% RunPod, 30% Vast. [HostingCompared with Natalie — cEAhnKuawL8 @ 00:00:40]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Vast.ai dud pod rate versus RunPod | 16% on Vast (47 of 291 pods never ran) versus about 7% on RunPod (14 of 200) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GPU Battle ([kvP__Lh53oM @ 00:00:17]) |
-| Vast.ai hidden cost uplift over the base fee | 30 to 60% on top of the base fee, plus $5 to $50 in bandwidth and egress | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bryan Software ([Ez2jsa33jFY @ 00:01:06]) |
-| Same H100 SXM 80 GB price spread across clouds | 4.57x, from $2.69 to $12.29 per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Data Receipts ([ewu0un1Iy8g @ 00:01:34]) |
-| RunPod stopped volume disk storage rate | 20 cents per GB-month stopped versus 10 cents running; 100 GB stopped is $20 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HostingCompared with Natalie ([OQpEhkeZZp4 @ 00:00:19]) |
+| Vast.ai dud pod rate versus RunPod | 16% on Vast (47 of 291 pods never ran) versus about 7% on RunPod (14 of 200) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GPU Battle — kvP__Lh53oM @ 00:00:17] |
+| Vast.ai hidden cost uplift over the base fee | 30 to 60% on top of the base fee, plus $5 to $50 in bandwidth and egress | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bryan Software — Ez2jsa33jFY @ 00:01:06] |
+| Same H100 SXM 80 GB price spread across clouds | 4.57x, from $2.69 to $12.29 per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Data Receipts — ewu0un1Iy8g @ 00:01:34] |
+| RunPod stopped volume disk storage rate | 20 cents per GB-month stopped versus 10 cents running; 100 GB stopped is $20 a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HostingCompared with Natalie — OQpEhkeZZp4 @ 00:00:19] |
 
 ## The Practitioner Consensus: Vast Wins the Sticker, RunPod Wins the Predictable Bill
 

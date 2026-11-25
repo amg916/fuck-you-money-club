@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Uber Black operators across Dallas, Houston, NYC, San Francisco, Los Angeles and London converge on one point: the premium tier pays roughly three times UberX, but only drivers who carry commercial insurance, permits and a disciplined ride filter keep the margin. Real shift logs land between $268 and $550 gross, with Houston fleet drivers reporting $300-400 floors and a $1,200 record day. Street mechanics center on dollars-per-mile screening, airport queue discipline, used-vehicle buying under the seven-year age limit, and converting app riders into $180-$500 private cash trips. Practitioners split on sedan versus SUV, on whether Uber-only Black is worth the mileage, and on Blacklane's monthly pay versus Opoli's weekly pay. A London head-to-head showed a multi-platform chauffeur out-earning an Uber Exec driver roughly £255 to £150-160 over ten hours.
+Uber Black operators across Dallas, Houston, NYC, San Francisco, Los Angeles and London converge on one point: the premium tier pays roughly three times UberX, but only drivers who carry commercial insurance, permits and a disciplined ride filter keep the margin. Real shift logs land between $268 and $550 gross, with Houston fleet drivers reporting $300-400 floors and a $1,200 record day. Street mechanics center on dollars-per-mile screening, airport queue discipline, used-vehicle buying under the seven-year age limit, and converting app riders into $180-$500 private cash trips. Practitioners split on sedan versus SUV, on whether Uber-only Black is worth the mileage, and on Blacklane's monthly pay versus Opoli's weekly pay. A London head-to-head showed a multi-platform chauffeur out-earning an Uber Exec driver roughly £255 to £150-160 over ten hours. [TJackk — iCdSnX4vLHI @ 00:08:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Uber Black Rate Card | $2.90/mi, $0.71/min, $15.75 minimum (UberX: $0.80/mi, $0.28/min, $6.50 minimum) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Startup Hub ([aykNFM9361U @ 00:02:11]) |
-| Day-One Uber Black Earnings | $544 from 18 trips in 12h online / 6h active ($45/hr online, $90/hr active) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Khushnud Numonov ([-SDfxVQEXXs @ 00:03:09]) |
-| San Francisco 15-Hour Black SUV Shift | $550 gross over 15 hours, about $36.67/hr, against an $800 target | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GigCalifornia ([OMCcnT_Aer8 @ 00:06:30]) |
-| LA Multi-Platform Weekly Floor | At least $3,000 per week, down from about $1,100 per day two years earlier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Khushnud Numonov ([uhkmLcXXwMk @ 00:04:52]) |
+| Uber Black Rate Card | $2.90/mi, $0.71/min, $15.75 minimum (UberX: $0.80/mi, $0.28/min, $6.50 minimum) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Startup Hub — aykNFM9361U @ 00:02:11] |
+| Day-One Uber Black Earnings | $544 from 18 trips in 12h online / 6h active ($45/hr online, $90/hr active) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Khushnud Numonov — -SDfxVQEXXs @ 00:03:09] |
+| San Francisco 15-Hour Black SUV Shift | $550 gross over 15 hours, about $36.67/hr, against an $800 target | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GigCalifornia — OMCcnT_Aer8 @ 00:06:30] |
+| LA Multi-Platform Weekly Floor | At least $3,000 per week, down from about $1,100 per day two years earlier | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Khushnud Numonov — uhkmLcXXwMk @ 00:04:52] |
 
 ## The Practitioner Consensus
 

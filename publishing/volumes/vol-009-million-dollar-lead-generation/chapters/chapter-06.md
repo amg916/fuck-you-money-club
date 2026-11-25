@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who source proprietary M&A deals agree that referrals and Rolodex networking no longer produce predictable flow, so they build outbound machines: a defined acquisition criteria list or TAM, a verified owner list, AI-driven personalization, and disciplined sending. Willem reports 1,000+ emails a day producing 10+ conversations daily and a healthcare bank booking 70+ qualified appointments a month. Ephraim Austin booked calls with $15M, $25M and $30M companies within seven days at roughly a 1% reply rate, while Nico Holloman averages 12 interested replies per 3,000 sends. Tooling runs through Apollo, clay.com, GodMode HQ, getleads.io, listkit.io and Email Bison. The sharpest split: POTOMAC M&A calls cold email noise and pushes in-person lunches, and Exxcelerate says AI should enrich data, never write copy, after spam caused the 2024 crash.
+Operators who source proprietary M&A deals agree that referrals and Rolodex networking no longer produce predictable flow, so they build outbound machines: a defined acquisition criteria list or TAM, a verified owner list, AI-driven personalization, and disciplined sending. Willem reports 1,000+ emails a day producing 10+ conversations daily and a healthcare bank booking 70+ qualified appointments a month. Ephraim Austin booked calls with $15M, $25M and $30M companies within seven days at roughly a 1% reply rate, while Nico Holloman averages 12 interested replies per 3,000 sends. Tooling runs through Apollo, clay.com, GodMode HQ, getleads.io, listkit.io and Email Bison. The sharpest split: POTOMAC M&A calls cold email noise and pushes in-person lunches, and Exxcelerate says AI should enrich data, never write copy, after spam caused the 2024 crash. [Nico Holloman | Hologram Agency — PauebGoMxEw @ 00:05:07]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cold Email Reply Rate on Exit-Angle Campaign | Around 1% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ephraim Austin ([esA2m5IlLT8 @ 00:03:20]) |
-| Interested Replies per 3,000 Sends | 12 interested responses per 3,000 outreaches | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nico Holloman \| Hologram Agency ([PauebGoMxEw @ 00:05:07]) |
-| Buy-Side AI Analyst Daily Output | 1,000+ emails/day booking 10+ conversations/day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Willem ([Gi8lgR2IK40 @ 00:06:37]) |
-| Sell-Side Qualified Appointments per Month | 70+ qualified appointments/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Willem ([Gi8lgR2IK40 @ 00:07:54]) |
+| Cold Email Reply Rate on Exit-Angle Campaign | Around 1% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ephraim Austin — esA2m5IlLT8 @ 00:03:20] |
+| Interested Replies per 3,000 Sends | 12 interested responses per 3,000 outreaches | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nico Holloman \| [Hologram Agency — PauebGoMxEw @ 00:05:07] |
+| Buy-Side AI Analyst Daily Output | 1,000+ emails/day booking 10+ conversations/day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Willem — Gi8lgR2IK40 @ 00:06:37] |
+| Sell-Side Qualified Appointments per Month | 70+ qualified appointments/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Willem — Gi8lgR2IK40 @ 00:07:54] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators converge on one rule: timing beats raw case strength. Joe Fantini maps every tort from triggering event through a 6-9 month emerging phase, 1-2 years of discovery, Daubert and settlement, with entry cost rising like a stock price at each stage. Underwriting runs six gates: legal viability, science (2-3 studies, 100+ subjects), numerosity (25+ cases for the JPML, only 8-10% of viable claimants come forward), defendant, venue and stage. The Jon and Marc power rankings turn that into live windows: hair relaxer 6-9 months, Bard PowerPort almost gone. Buyers quote $5,000 leads against $50K-$250K typical payouts and 2x-10x returns, but Ron Lasorsa and Kate Hoffman report 20%-plus fake claims and zero-good-case dockets, so verification is priced in. The rankings also shift: Fantini projected GLP-1s past 10,000 cases, then doubted they would cross it.
+Operators converge on one rule: timing beats raw case strength. Joe Fantini maps every tort from triggering event through a 6-9 month emerging phase, 1-2 years of discovery, Daubert and settlement, with entry cost rising like a stock price at each stage. Underwriting runs six gates: legal viability, science (2-3 studies, 100+ subjects), numerosity (25+ cases for the JPML, only 8-10% of viable claimants come forward), defendant, venue and stage. The Jon and Marc power rankings turn that into live windows: hair relaxer 6-9 months, Bard PowerPort almost gone. Buyers quote $5,000 leads against $50K-$250K typical payouts and 2x-10x returns, but Ron Lasorsa and Kate Hoffman report 20%-plus fake claims and zero-good-case dockets, so verification is priced in. The rankings also shift: Fantini projected GLP-1s past 10,000 cases, then doubted they would cross it. [LexHive Podcast (Formerly- The Legal Growth Lab) — jn6XvG1gC9w @ 00:10:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Share of viable claimants who come forward | 8-10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LexHive Podcast (Formerly- The Legal Growth Lab) ([jn6XvG1gC9w @ 00:21:30]) |
-| Minimum filed cases before the JPML forms an MDL | More than 25 cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LexHive Podcast (Formerly- The Legal Growth Lab) ([jn6XvG1gC9w @ 00:20:19]) |
-| Settlement return on purchased cases | 2x-10x the purchase price over the past 5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Profit with Law (Moshe Amsel) ([tjuCUb5CKVY @ 00:19:40]) |
-| Fake claims in a 15,000-case mesh docket | Over 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Moore Injury Funding ([hZFw0Dvtfuk @ 00:10:18]) |
+| Share of viable claimants who come forward | 8-10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LexHive Podcast (Formerly- The Legal Growth Lab) ([Practitioner — jn6XvG1gC9w @ 00:21:30]) |
+| Minimum filed cases before the JPML forms an MDL | More than 25 cases | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LexHive Podcast (Formerly- The Legal Growth Lab) ([Practitioner — jn6XvG1gC9w @ 00:20:19]) |
+| Settlement return on purchased cases | 2x-10x the purchase price over the past 5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Profit with Law (Moshe Amsel) ([Practitioner — tjuCUb5CKVY @ 00:19:40]) |
+| Fake claims in a 15,000-case mesh docket | Over 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Moore Injury Funding — hZFw0Dvtfuk @ 00:10:18] |
 
 ## The Practitioner Consensus
 

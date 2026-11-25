@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from CMS, K&L Gates, Lido, Staffingly, Vee Healthtek, CoGenetix and ANS Solutions, and Adam Cartabiano on the Ryan Downs show agree the money in federal IDR is won or lost at the screen. Claims qualify through three doors: ED-admitted out-of-network events, out-of-network clinicians on in-network events, and emergency air ambulance. Plan funding decides whether the claim goes federal or to a state process. Open negotiation must start within 30 business days of the initial payment or denial and is mandatory proof before arbitration. Initiation then opens a four-business-day window that Staffingly calls absolute. Cartabiano targets claims paid 15 to 17 percent of charges. Staffingly reports an 88 percent win rate at roughly 450 percent of QPA, but one in five disputes is ineligible. The speakers split on clocks, IDRE strike counts, and vendor economics.
+Practitioners from CMS, K&L Gates, Lido, Staffingly, Vee Healthtek, CoGenetix and ANS Solutions, and Adam Cartabiano on the Ryan Downs show agree the money in federal IDR is won or lost at the screen. Claims qualify through three doors: ED-admitted out-of-network events, out-of-network clinicians on in-network events, and emergency air ambulance. Plan funding decides whether the claim goes federal or to a state process. Open negotiation must start within 30 business days of the initial payment or denial and is mandatory proof before arbitration. Initiation then opens a four-business-day window that Staffingly calls absolute. Cartabiano targets claims paid 15 to 17 percent of charges. Staffingly reports an 88 percent win rate at roughly 450 percent of QPA, but one in five disputes is ineligible. The speakers split on clocks, IDRE strike counts, and vendor economics. [Staffingly, Inc — ASHyX7v13Eo @ 00:02:33]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| IDR initiation window after open negotiation | 4 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ryan Downs ([7lqb5ev54mA @ 00:05:15]) |
-| Target underpayment band | 15 to 17% of billed charges | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ryan Downs ([7lqb5ev54mA @ 00:03:38]) |
-| Provider win rate and award size | 88% win rate; awards average 450% of QPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Staffingly, Inc ([ASHyX7v13Eo @ 00:01:25]) |
-| Disputes deemed ineligible | 1 in 5 disputes, yielding zero recovery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Staffingly, Inc ([ASHyX7v13Eo @ 00:01:25]) |
+| IDR initiation window after open negotiation | 4 business days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ryan Downs — 7lqb5ev54mA @ 00:05:15] |
+| Target underpayment band | 15 to 17% of billed charges | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ryan Downs — 7lqb5ev54mA @ 00:03:38] |
+| Provider win rate and award size | 88% win rate; awards average 450% of QPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Staffingly, Inc — ASHyX7v13Eo @ 00:01:25] |
+| Disputes deemed ineligible | 1 in 5 disputes, yielding zero recovery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Staffingly, Inc — ASHyX7v13Eo @ 00:01:25] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Third-party servicing already carries most of the installed base. A TechNation FDA webinar panelist states that the majority of devices are serviced by someone other than the OEM, and Wang's data shows 6 maintenance-linked incidents across about 10 million devices. Operators agree the edge comes from people, parts, and paperwork: trained techs, OEM-spec parts, and service reports routed into CAPA. On the street, Jason of Bright Idea Dental Repair launched on $8,000 of test gear, priced at $150 and then $175 an hour, and sells $200-a-month PM memberships targeting $4k a month per tech. Summit Imaging shows how knockoff parts running at 60% of OEM performance inflate total cost of ownership through downtime. Practitioners split on QMS mandates costing $50k to $200k, on CBET value, on contract underbidding ahead of private-equity sales, and on how hard to fight OEMs for access.
+Third-party servicing already carries most of the installed base. A TechNation FDA webinar panelist states that the majority of devices are serviced by someone other than the OEM, and Wang's data shows 6 maintenance-linked incidents across about 10 million devices. Operators agree the edge comes from people, parts, and paperwork: trained techs, OEM-spec parts, and service reports routed into CAPA. On the street, Jason of Bright Idea Dental Repair launched on $8,000 of test gear, priced at $150 and then $175 an hour, and sells $200-a-month PM memberships targeting $4k a month per tech. Summit Imaging shows how knockoff parts running at 60% of OEM performance inflate total cost of ownership through downtime. Practitioners split on QMS mandates costing $50k to $200k, on CBET value, on contract underbidding ahead of private-equity sales, and on how hard to fight OEMs for access. [Matrix One — URXL-ymHf4w @ 00:01:18]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Maintenance-Linked Incident Rate | 6 of ~500 incidents across ~10M devices (6.5 Sigma) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TechNation TV ([C3pxzDnP6HM @ 00:42:32]) |
-| Dental Service Rate Card | $175/hr regular, $225/hr after hours, $75 travel beyond 30 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Better Biomed Channel ([YXLWY7VHfxM @ 00:35:36]) |
-| ISO 13485 Implementation Cost | $50,000 to $200,000 over 12 to 24 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TechNation TV ([kmzmXxn2MBE @ 00:31:12]) |
-| In-House Clinical Engineering Savings | 42% to 75% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TechNation TV ([7d4lxsuW9Xs @ 00:10:03]) |
+| Maintenance-Linked Incident Rate | 6 of ~500 incidents across ~10M devices (6.5 Sigma) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TechNation TV — C3pxzDnP6HM @ 00:42:32] |
+| Dental Service Rate Card | $175/hr regular, $225/hr after hours, $75 travel beyond 30 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Better Biomed Channel — YXLWY7VHfxM @ 00:35:36] |
+| ISO 13485 Implementation Cost | $50,000 to $200,000 over 12 to 24 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TechNation TV — kmzmXxn2MBE @ 00:31:12] |
+| In-House Clinical Engineering Savings | 42% to 75% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TechNation TV — 7d4lxsuW9Xs @ 00:10:03] |
 
 ## The Practitioner Consensus
 

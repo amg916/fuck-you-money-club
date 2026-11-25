@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners running Smartlead at 20,000 to 1M+ emails a month converge on the same skeleton: secondary lookalike domains, two to five inboxes per domain, 10 to 25 sends per inbox per day, constant warm-up, verified-only lists, plain-text copy with tracking off, and short two-to-three-touch sequences. Smartlead's own agency operators run lead math backward from volume, where 100K emails means roughly 35K leads and 200 inboxes on a one-month plan, while Matt Lucero pins benchmarks at about 1% reply and under 3% bounce, with auto-pause at 5%. Costs stay lean: the $94 Pro plan, $4.5 fresh mailboxes, $39 Smart Servers. The fights are over burn-and-replace versus protect-the-domain, one follow-up versus three, AI copy versus hand-written copy, and whether agencies should graduate to Email Bison or Plus Vibe.
+Practitioners running Smartlead at 20,000 to 1M+ emails a month converge on the same skeleton: secondary lookalike domains, two to five inboxes per domain, 10 to 25 sends per inbox per day, constant warm-up, verified-only lists, plain-text copy with tracking off, and short two-to-three-touch sequences. Smartlead's own agency operators run lead math backward from volume, where 100K emails means roughly 35K leads and 200 inboxes on a one-month plan, while Matt Lucero pins benchmarks at about 1% reply and under 3% bounce, with auto-pause at 5%. Costs stay lean: the $94 Pro plan, $4.5 fresh mailboxes, $39 Smart Servers. The fights are over burn-and-replace versus protect-the-domain, one follow-up versus three, AI copy versus hand-written copy, and whether agencies should graduate to Email Bison or Plus Vibe. [Smartlead — C2lkX09G4h4 @ 00:13:23]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Per-inbox daily send cap | 25 messages per inbox per day, 2 inboxes per domain, 50 sends per domain per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smartlead ([C2lkX09G4h4 @ 00:02:20]) |
-| Campaign health benchmarks | About 1% reply rate and under 3% bounce rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Lucero ([_iGjRSCPXuA @ 02:10:45]) |
-| Claude Code 30-day campaign result | ~15,000 sent, ~8,000 net-new leads, ~500 replies, ~250 interested, 57 calls | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smartlead ([NWEL3WNYDhg @ 00:09:43]) |
-| High-volume Smartlead pricing | $800 per month for 1M emails, versus $3,000+ before the repricing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Lucero ([_iGjRSCPXuA @ 00:14:19]) |
+| Per-inbox daily send cap | 25 messages per inbox per day, 2 inboxes per domain, 50 sends per domain per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smartlead — C2lkX09G4h4 @ 00:02:20] |
+| Campaign health benchmarks | About 1% reply rate and under 3% bounce rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Lucero — _iGjRSCPXuA @ 02:10:45] |
+| Claude Code 30-day campaign result | ~15,000 sent, ~8,000 net-new leads, ~500 replies, ~250 interested, 57 calls | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smartlead — NWEL3WNYDhg @ 00:09:43] |
+| High-volume Smartlead pricing | $800 per month for 1M emails, versus $3,000+ before the repricing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Lucero — _iGjRSCPXuA @ 00:14:19] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The last layer of traps lives inside settings and seat economics. Matt Lucero sa
 
 ## Action Checklist
 
-- [ ] Size infrastructure from lead math: a three-email sequence means 100,000 sends needs about 35,000 leads, run at 25 per inbox per day with two inboxes per domain (Smartlead, C2lkX09G4h4 @ 00:01:00).
-- [ ] Buy secondary lookalike domains, never send from the primary domain, and redirect each sending domain to the main site (Smartlead, NWEL3WNYDhg @ 00:01:36).
-- [ ] Warm up fresh mailboxes for at least 14 days at 30 per day randomized between 20 and 30, weekdays only, and keep warm-up running after launch (Matt Lucero, _iGjRSCPXuA @ 00:51:01).
-- [ ] Send only to verified leads and enable ignore leads in other campaigns so overlapping lists dedupe on import (Matt Lucero, _iGjRSCPXuA @ 00:26:33).
-- [ ] Launch on 50 of 200 inboxes while the rest keep warming, add inboxes in groups of 50 over one to two weeks, and stop above a 2% bounce rate (Smartlead, C2lkX09G4h4 @ 00:12:45).
-- [ ] Automate reply triage: Smartlead reply webhook into n8n, tiered GPT-4o mini classification, category update in Smartlead, then auto-reply or Slack alert (Hoani Taylor, 7360Lif0HLQ @ 00:01:01).
+- [ ] Size infrastructure from lead math: a three-email sequence means 100,000 sends needs about 35,000 leads, run at 25 per inbox per day with two inboxes per domain (Smartlead, C2lkX09G4h4 @ 00:01:00). [Smartlead — C2lkX09G4h4 @ 00:13:23]
+- [ ] Buy secondary lookalike domains, never send from the primary domain, and redirect each sending domain to the main site (Smartlead, NWEL3WNYDhg @ 00:01:36). [Smartlead — C2lkX09G4h4 @ 00:08:16]
+- [ ] Warm up fresh mailboxes for at least 14 days at 30 per day randomized between 20 and 30, weekdays only, and keep warm-up running after launch (Matt Lucero, _iGjRSCPXuA @ 00:51:01). [Smartlead — C2lkX09G4h4 @ 00:13:23]
+- [ ] Send only to verified leads and enable ignore leads in other campaigns so overlapping lists dedupe on import (Matt Lucero, _iGjRSCPXuA @ 00:26:33). [Matt Lucero — nWq972pdw00 @ 00:07:24]
+- [ ] Launch on 50 of 200 inboxes while the rest keep warming, add inboxes in groups of 50 over one to two weeks, and stop above a 2% bounce rate (Smartlead, C2lkX09G4h4 @ 00:12:45). [Smartlead — C2lkX09G4h4 @ 00:13:23]
+- [ ] Automate reply triage: Smartlead reply webhook into n8n, tiered GPT-4o mini classification, category update in Smartlead, then auto-reply or Slack alert (Hoani Taylor, 7360Lif0HLQ @ 00:01:01). [Hoani Taylor — 7360Lif0HLQ @ 00:09:08]
 
 ## Statutory & Primary Authorities
 

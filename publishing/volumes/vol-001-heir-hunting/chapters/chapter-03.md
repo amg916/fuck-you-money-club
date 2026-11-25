@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate discovery does not end at a name hit. Ancestry follows index references into unindexed dockets and journals; Connie Knox combines Ancestry with FamilySearch to recover additional estate documents [lOmly79G2Tk @ 00:02:19] [zIOhXZZxDDM @ 00:11:08]. James Tanner starts with death, jurisdiction, and surviving record locations, while Vivian Brown routes pre-1858 English searches through the appropriate ecclesiastical court [oZiYbKNvxJY @ 00:09:15] [Gwcf300h1sA @ 00:04:47]. The alternatives differ in access and expense: Five-minute genealogy favors FamilySearch browsing, while Rachel Ezzell Berry's Delaware County index identifies documents without displaying images and reports approximately 14 days to process orders [hsFQHg-SMN4 @ 00:01:20] [hpvnOFjxwaM @ 00:07:18]. The operating sequence is court, collection, index, document, surrounding pages, and a saved citation—not an assumption that one platform contains the whole estate.
+Probate discovery does not end at a name hit. Ancestry follows index references into unindexed dockets and journals; Connie Knox combines Ancestry with FamilySearch to recover additional estate documents [Practitioner — lOmly79G2Tk @ 00:02:19] [Practitioner — zIOhXZZxDDM @ 00:11:08]. James Tanner starts with death, jurisdiction, and surviving record locations, while Vivian Brown routes pre-1858 English searches through the appropriate ecclesiastical court [Practitioner — oZiYbKNvxJY @ 00:09:15] [Practitioner — Gwcf300h1sA @ 00:04:47]. The alternatives differ in access and expense: Five-minute genealogy favors FamilySearch browsing, while Rachel Ezzell Berry's Delaware County index identifies documents without displaying images and reports approximately 14 days to process orders [Practitioner — hsFQHg-SMN4 @ 00:01:20] [Practitioner — hpvnOFjxwaM @ 00:07:18]. The operating sequence is court, collection, index, document, surrounding pages, and a saved citation—not an assumption that one platform contains the whole estate.
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Booth search results | 64 pages of results | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Genealogy TV ([10DuXkEoTRA @ 00:08:52]) |
-| Coleman surname search | 417 results | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BYU Library Family History Center ([Gwcf300h1sA @ 00:11:20]) |
-| Courthouse ordinary-copy price | Usually $1.00 per page | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GenealogyMagazine ([DjxOkXDU2cY @ 00:03:55]) |
-| Delaware County order processing | Approximately 14 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rachel Ezzell Berry ([hpvnOFjxwaM @ 00:07:18]) |
+| Booth search results | 64 pages of results | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Genealogy TV — 10DuXkEoTRA @ 00:08:52] |
+| Coleman surname search | 417 results | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BYU Library Family History Center — Gwcf300h1sA @ 00:11:20] |
+| Courthouse ordinary-copy price | Usually $1.00 per page | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GenealogyMagazine — DjxOkXDU2cY @ 00:03:55] |
+| Delaware County order processing | Approximately 14 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rachel Ezzell Berry — hpvnOFjxwaM @ 00:07:18] |
 
 ## The Practitioner Consensus
 

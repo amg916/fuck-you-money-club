@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The operators converge on a practical product: answer repetitive questions from business-specific knowledge, connect the workflows that finish the job, and hand difficult conversations to people with context intact. Travis Wardrop sells missed-call recovery at $300 monthly; Sohaib demonstrates branded messaging agents, appointment booking, recurring plans, and credit markups. AIWealthPath starts with ten recurring questions and a weekly twenty-minute review. Platform preferences split by workload: Zendesk for structured operations, Intercom for conversational support, and Tidio for small stores. AI Tool Lab favors Tidio on small-store economics, while Daniel Davidson favors SparrowDesk and Gorgias for different operating needs. The sharpest disagreements concern billing: seats, outcomes, conversations, tickets, and credits do not describe the same thing, and several speakers identify charges that survive an unsuccessful answer.
+The operators converge on a practical product: answer repetitive questions from business-specific knowledge, connect the workflows that finish the job, and hand difficult conversations to people with context intact. Travis Wardrop sells missed-call recovery at $300 monthly; Sohaib demonstrates branded messaging agents, appointment booking, recurring plans, and credit markups. AIWealthPath starts with ten recurring questions and a weekly twenty-minute review. Platform preferences split by workload: Zendesk for structured operations, Intercom for conversational support, and Tidio for small stores. AI Tool Lab favors Tidio on small-store economics, while Daniel Davidson favors SparrowDesk and Gorgias for different operating needs. The sharpest disagreements concern billing: seats, outcomes, conversations, tickets, and credits do not describe the same thing, and several speakers identify charges that survive an unsuccessful answer. [Daniel Davidson — GYTt2lhl7Ms @ 00:09:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Local automation monthly offer | $300–$500 per client per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Travis Wardrop ([CDVbVmBQVyc @ 00:02:04]) |
-| DM Champ agency entry plan | $297 monthly; 1,000 credits; 10 client accounts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sohaib ([lvzJJWDX0ec @ 00:06:50]) |
-| Weekly support review | 20 minutes once a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AIWealthPath ([JKmSoDIpfdI @ 00:03:33]) |
-| Zendesk interaction resolution claim | 60% or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zendesk ([mnFYeyoS2r8 @ 00:02:45]) |
+| Local automation monthly offer | $300–$500 per client per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Travis Wardrop — CDVbVmBQVyc @ 00:02:04] |
+| DM Champ agency entry plan | $297 monthly; 1,000 credits; 10 client accounts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sohaib — lvzJJWDX0ec @ 00:06:50] |
+| Weekly support review | 20 minutes once a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AIWealthPath — JKmSoDIpfdI @ 00:03:33] |
+| Zendesk interaction resolution claim | 60% or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Zendesk — mnFYeyoS2r8 @ 00:02:45] |
 
 ## The Practitioner Consensus
 

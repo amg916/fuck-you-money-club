@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across lien, deed, title, and HOA channels converge on one reality: roughly 90-95% of tax liens redeem, so the lien is mostly an interest play (8-36% maximum rates, bid down by banks and funds), while the property is the rare outcome that drags in title trouble. Dustin Hahn, Ted Thomas, and TaxLienLady all hammer county-by-county rules, physical inspection, and paying subsequent taxes. Alex Goldovsky puts 25% of title issues on unrecorded municipal liens, and Jennifer Felton prices quiet title from a grand or two uncontested to $100K+ disputed, over one to four years. The split is sharp: Dustin Hahn models $50k into 100 liens yielding about 5 properties, while The Ramsey Show host calls two lien buys "a freaking nightmare" and puts the odds of success "really close to zero."
+Practitioners across lien, deed, title, and HOA channels converge on one reality: roughly 90-95% of tax liens redeem, so the lien is mostly an interest play (8-36% maximum rates, bid down by banks and funds), while the property is the rare outcome that drags in title trouble. Dustin Hahn, Ted Thomas, and TaxLienLady all hammer county-by-county rules, physical inspection, and paying subsequent taxes. Alex Goldovsky puts 25% of title issues on unrecorded municipal liens, and Jennifer Felton prices quiet title from a grand or two uncontested to $100K+ disputed, over one to four years. The split is sharp: Dustin Hahn models $50k into 100 liens yielding about 5 properties, while The Ramsey Show host calls two lien buys "a freaking nightmare" and puts the odds of success "really close to zero." [Dustin Hahn — iCR-rdsQrUg @ 00:02:31]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tax Lien Redemption Rate | About 95% of liens redeem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dustin Hahn ([iCR-rdsQrUg @ 00:02:31]) |
-| Share of Title Issues From Unrecorded Municipal Liens | 25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex Goldovsky ([O6HhpnnQADM @ 00:16:00]) |
-| Quiet Title Cost Range | A grand or two uncontested; $10-15K in court; $100K+ disputed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jose Luiz Morales ([B0yvMIdmaaQ @ 00:23:16]) |
-| Georgia Field Case Equity Spread | $4,500 buy, about $60k all-in, $130k ARV, $70k equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Lien Bootcamp ([wyAiYLlWM6A @ 00:03:31]) |
+| Tax Lien Redemption Rate | About 95% of liens redeem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dustin Hahn — iCR-rdsQrUg @ 00:02:31] |
+| Share of Title Issues From Unrecorded Municipal Liens | 25% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Goldovsky — O6HhpnnQADM @ 00:16:00] |
+| Quiet Title Cost Range | A grand or two uncontested; $10-15K in court; $100K+ disputed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jose Luiz Morales — B0yvMIdmaaQ @ 00:23:16] |
+| Georgia Field Case Equity Spread | $4,500 buy, about $60k all-in, $130k ARV, $70k equity | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Lien Bootcamp — wyAiYLlWM6A @ 00:03:31] |
 
 ## Section 1: The Practitioner Consensus
 

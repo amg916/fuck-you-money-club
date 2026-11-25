@@ -8,7 +8,7 @@
       "subtitle": "Partner Center to indirect CSP to Commerce Incentives",
       "caption": "Operators entering the Microsoft channel converge on one route, ending with a separate Microsoft Commerce Incentives enrollment.",
       "assumptions_note": "Direct bill threshold of $1M trailing revenue reported as raised from roughly $300,000 effective October. License margin of 8-15% is before any service bundling.",
-      "note": "Attributed to Pax8 APAC, Inside Microsoft AI Cloud Partner Program, m365 Show and Spyglass MTG.",
+      "note": "Attributed to Pax8 APAC, Inside Microsoft AI Cloud Partner Program, m365 Show and Spyglass MTG. [m365 Show | M365, Azure Cloud, Power Platform & AI — LGgw20GtaDQ @ 00:04:18]",
       "stages": [
         {
           "step": "01",
@@ -50,7 +50,7 @@
       "subtitle": "Monthly per-seat prices from full contact center down to brokered Zoom Phone",
       "caption": "Contact center quotes span $69 to $149 per agent, while add-ons and brokered phone seats compress the monthly bill well below list.",
       "assumptions_note": "Values are monthly prices as quoted by practitioners; contact center is per agent, the Customer Engagement Pack is per supervisor and Zoom Phone is per user. The broker fee is paid by the provider, not the customer.",
-      "note": "Attributed to Mike Smith of AeroCom Inc, with the contact center range as quoted by UCaaS channel practitioners.",
+      "note": "Attributed to Mike Smith of AeroCom Inc, with the contact center range as quoted by UCaaS channel practitioners. [AeroCom Inc — H1SvYMYWK1o @ 00:01:52]",
       "stages": [
         {
           "label": "Full Contact Center Ceiling",
@@ -97,7 +97,7 @@
       "subtitle": "Managed support versus security, RMM and non-Microsoft licensing",
       "caption": "The MSP earns its real margin on wrapped services, with a 60% floor on managed support and a 30% floor on resold security, RMM and non-Microsoft licensing.",
       "assumptions_note": "Each price is indexed to 100 so the floors read as margin, not markup; the cost bars are the arithmetic complements of the stated 60% and 30% margin floors.",
-      "note": "Attributed to the Pax8 profitability playbook, with IDC's $4.14 of services per $1 of Microsoft cloud cited by the Pax8 co-founder via Cloud Software Association.",
+      "note": "Attributed to the Pax8 profitability playbook, with IDC's $4.14 of services per $1 of Microsoft cloud cited by the Pax8 co-founder via Cloud Software Association. [Pax8 — KcmWalqZBzk @ 00:01:54]",
       "bars": [
         {
           "label": "Managed Support Price",
@@ -146,7 +146,7 @@
       "unit": "percent",
       "caption": "With the core incentive stripped from Modern Work and Business Apps in FY27, the money moves to Tier 2 strategic SKUs, the growth accelerator and tiered Azure growth.",
       "assumptions_note": "Growth margin already includes base margin and is not stacked on top. Eligibility requires $25K trailing 12-month revenue per location ID plus a designation, specialization or 25 capability points.",
-      "note": "Attributed to Pax8 and Inside Microsoft AI Cloud Partner Program.",
+      "note": "Attributed to Pax8 and Inside Microsoft AI Cloud Partner Program. [Pax8 — IXc8Kp4hrKo @ 00:07:36]",
       "bars": [
         {
           "label": "CSP Growth Accelerator",
@@ -193,7 +193,7 @@
       "subtitle": "Price the exit and verify the license before chasing a discount",
       "caption": "List price is a negotiable anchor, but cheap seats and retention offers carry hidden commitments that must clear four gates.",
       "assumptions_note": "Sub-$2 Workspace seats often ride nonprofit, education or legacy panels that Google is suspending; a cheaper switch can cost $2,800 more in year one.",
-      "note": "Attributed to Tech Meets East, InboxKit and Rook Technology Consulting.",
+      "note": "Attributed to Tech Meets East, InboxKit and Rook Technology Consulting. [Rook Technology Consulting — -uYS0eABgbk @ 00:01:37]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "subtitle": "Numbers-first pod built around the account executive",
       "caption": "The AE carries a quota near 5x OTE, fed by SDR dialing, a CRO champion, a procurement gate held on price, and CRM renewal automation.",
       "assumptions_note": "Quota multiples reported range from 5x (SaasRise) to 5.6-6.1x (QuotaPath), with a Bridge median of 4.6x; 48% of reps hit quota.",
-      "note": "Attributed to Sell Better, Caliber, SaasRise, GrowthSpree and HubSpot Data Analytics by MergeYourData.",
+      "note": "Attributed to Sell Better, Caliber, SaasRise, GrowthSpree and HubSpot Data Analytics by MergeYourData. [Money Machine — cjmKIrc6hgE @ 00:05:31]",
       "center": {
         "role": "Mid-Market Account Executive",
         "headcount": "1 AE per 2 SDRs, never above 2.5 to 1",
@@ -267,7 +267,7 @@
       "total_range": "1 to 100+ units per end customer",
       "caption": "VIP Marketplace keys price to per-customer seat counts, with auto-renewal on the anniversary date and a 14-day return window.",
       "assumptions_note": "Level 1 starts at a single unit; Level 4 is open-ended above 100 units. Levels 3 and 4 currently carry the same discount.",
-      "note": "Attributed to David Villanueva of TD SYNNEX Spain.",
+      "note": "Attributed to David Villanueva of TD SYNNEX Spain. [Bechtle UK — v3ZCe1YINus @ 00:03:46]",
       "buckets": [
         {
           "label": "Level 1",
@@ -303,7 +303,7 @@
       "subtitle": "Seat base, metered usage and enforced renewal uplift",
       "caption": "The seat survives as a base fee wrapped in credits, metered overage and contractual uplifts, with hybrid models posting 105% net revenue retention.",
       "assumptions_note": "A P90 user can cost five times a P50 user, and AI pulls classical 85% to 95% gross margins toward roughly 50%.",
-      "note": "Attributed to The Innovation Attorney, Champion Leadership, MonetizeNow, Soft Learn Hub and Willingness to Pay.",
+      "note": "Attributed to The Innovation Attorney, Champion Leadership, MonetizeNow, Soft Learn Hub and Willingness to Pay. [The Innovation Attorney — ubYfOw6FSPA @ 00:10:16]",
       "weeks": [
         {
           "week": "Week 1",

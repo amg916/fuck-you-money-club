@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners line up on one rule: sellers want to sell stock for capital-gains treatment, buyers want to buy assets for liability protection and a stepped-up basis, and almost every main street and lower middle market deal closes as an asset sale. Stock deals hand the buyer the entity's full history, so they demand heavier diligence; asset deals leave old debts with the seller but force third-party consents, new bank accounts, rehired staff, and a matching Form 8594 allocation. Hard numbers: a $1M intangible amortizes over 15 years, a standalone C Corp seller eats roughly 21% twice, and SMB protection runs on 10-15% indemnity caps, escrows, holdbacks, and set-off against the seller note. Disagreement centers on whether share purchases are administratively easier, whether asset buyers inherit liabilities, and whether reps and warranties are worth anything without a note to offset.
+Practitioners line up on one rule: sellers want to sell stock for capital-gains treatment, buyers want to buy assets for liability protection and a stepped-up basis, and almost every main street and lower middle market deal closes as an asset sale. Stock deals hand the buyer the entity's full history, so they demand heavier diligence; asset deals leave old debts with the seller but force third-party consents, new bank accounts, rehired staff, and a matching Form 8594 allocation. Hard numbers: a $1M intangible amortizes over 15 years, a standalone C Corp seller eats roughly 21% twice, and SMB protection runs on 10-15% indemnity caps, escrows, holdbacks, and set-off against the seller note. Disagreement centers on whether share purchases are administratively easier, whether asset buyers inherit liabilities, and whether reps and warranties are worth anything without a note to offset. [Brett Cenkus — ASUM5illI98 @ 00:01:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Lower middle market escrow prevalence | 89% of deals carry an escrow, median 10%; SMB deal escrows likely under 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SMB Law Group LLP ([iNOj__jXGpE @ 00:43:34]) |
-| Intangible amortization period on an asset purchase | 15 years on a $1M intangible-only purchase price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Hack Accounting Group ([Wd1__Z4Nz6k @ 00:02:32]) |
-| SMB indemnity cap and matching seller note size | Indemnity cap 10-15%; deductible 0.5-1%; seller note sized at 10-15% to match the cap | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SMB Law Group LLP ([iNOj__jXGpE @ 00:26:54]) |
-| Substantially all screen test threshold | Around 90% of gross asset fair value in one asset or group of similar assets | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PwC US ([b43cWRS8RKE @ 00:05:35]) |
+| Lower middle market escrow prevalence | 89% of deals carry an escrow, median 10%; SMB deal escrows likely under 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SMB Law Group LLP — iNOj__jXGpE @ 00:43:34] |
+| Intangible amortization period on an asset purchase | 15 years on a $1M intangible-only purchase price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Hack Accounting Group — Wd1__Z4Nz6k @ 00:02:32] |
+| SMB indemnity cap and matching seller note size | Indemnity cap 10-15%; deductible 0.5-1%; seller note sized at 10-15% to match the cap | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SMB Law Group LLP — iNOj__jXGpE @ 00:26:54] |
+| Substantially all screen test threshold | Around 90% of gross asset fair value in one asset or group of similar assets | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PwC US — b43cWRS8RKE @ 00:05:35] |
 
 ## Section 1: The Practitioner Consensus
 

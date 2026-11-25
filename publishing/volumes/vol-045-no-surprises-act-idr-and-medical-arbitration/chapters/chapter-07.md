@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Winning an IDR award and collecting it are two separate fights. Practitioners agree providers win most disputes. Ed Gaines puts plan losses at 85-90% at 6-8x Medicare. Yet HaloMD's analysis of 400,000 awards found about 30% unpaid, with Anthem at 74% and rising to 83%, and Patrick Velicky pegs nonpayment near 35%. There is no private right of action, and the $100/day fine has never been issued. So the collection playbook runs through AR follow-up with the signed award letter, bulk department-of-insurance complaints, contingency recovery shops charging 8% of the amount recovered, and lobbying for the No Surprises Act Enforcement Act. Anesthesia, IONM, emergency medicine and air ambulance carry the heaviest award fights. The main disagreement is over volume strategy. The About The Rest panel warns that filing IDR on 100% of claims, at $1,000 per dispute with 9-12 month payment lags, can sink vendors within about 18 months.
+Winning an IDR award and collecting it are two separate fights. Practitioners agree providers win most disputes. Ed Gaines puts plan losses at 85-90% at 6-8x Medicare. Yet HaloMD's analysis of 400,000 awards found about 30% unpaid, with Anthem at 74% and rising to 83%, and Patrick Velicky pegs nonpayment near 35%. There is no private right of action, and the $100/day fine has never been issued. So the collection playbook runs through AR follow-up with the signed award letter, bulk department-of-insurance complaints, contingency recovery shops charging 8% of the amount recovered, and lobbying for the No Surprises Act Enforcement Act. Anesthesia, IONM, emergency medicine and air ambulance carry the heaviest award fights. The main disagreement is over volume strategy. The About The Rest panel warns that filing IDR on 100% of claims, at $1,000 per dispute with 9-12 month payment lags, can sink vendors within about 18 months. [Long Reads, Explained — nJ5Tz7G_LA8 @ 00:12:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Unpaid IDR Award Rate (HaloMD 400K-Award Analysis) | About 30% unpaid since 2024; Anthem 74%, rising to 83% this year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Long Reads, Explained ([nJ5Tz7G_LA8 @ 00:04:46]) |
-| HaloMD-Reported Nonpayment on Won Awards | About 35% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TopMedTalk ([0BcGdvWG_UI @ 00:17:28]) |
-| Plan Loss Rate and Award Multiple in IDR | Plans lose 85-90% of cases at 6-8x Medicare | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Doctors Lounge ([QITUqT322Iw @ 00:38:48]) |
-| Post-IDR Award Recovery Contingency Fee | 8% of the amount recovered, payable only after funds arrive | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CollectionPro Services LLC ([Ahr00pn-Tiw @ 00:01:16]) |
+| Unpaid IDR Award Rate (HaloMD 400K-Award Analysis) | About 30% unpaid since 2024; Anthem 74%, rising to 83% this year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Long Reads, Explained — nJ5Tz7G_LA8 @ 00:04:46] |
+| HaloMD-Reported Nonpayment on Won Awards | About 35% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TopMedTalk — 0BcGdvWG_UI @ 00:17:28] |
+| Plan Loss Rate and Award Multiple in IDR | Plans lose 85-90% of cases at 6-8x Medicare | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Doctors Lounge — QITUqT322Iw @ 00:38:48] |
+| Post-IDR Award Recovery Contingency Fee | 8% of the amount recovered, payable only after funds arrive | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CollectionPro Services LLC — Ahr00pn-Tiw @ 00:01:16] |
 
 ## Section 1: The Practitioner Consensus - The Award Letter Is Not Cash
 

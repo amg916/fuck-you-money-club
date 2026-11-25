@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who left retainers agree that the money in commercial lead generation comes from owned assets: one niche, one brand, one ad account, and leads resold to buyers who already pay for them. Billy Robinson, Kelly Joseph, Caleb Harris and Leadbase report monthly books of $221K to $400K built on that arbitrage. The mechanics are simple math. Generate a lead at $18 to $50, resell it at 1.5x to 3x, and keep the buyer's ROAS at 2x to 3x or better so they reorder. Speed-to-lead decides retention, so operators add AI SMS agents, three automated texts and two-minute call rules to delivery. They split over the billing unit. Ruben Frederic and Benjamin Bjørnholt push pay-per-appointment. Cameron England and Nick Wood call pure pay-per-lead broken. Michael Gardiner and Belkins keep retainers once proof exists.
+Operators who left retainers agree that the money in commercial lead generation comes from owned assets: one niche, one brand, one ad account, and leads resold to buyers who already pay for them. Billy Robinson, Kelly Joseph, Caleb Harris and Leadbase report monthly books of $221K to $400K built on that arbitrage. The mechanics are simple math. Generate a lead at $18 to $50, resell it at 1.5x to 3x, and keep the buyer's ROAS at 2x to 3x or better so they reorder. Speed-to-lead decides retention, so operators add AI SMS agents, three automated texts and two-minute call rules to delivery. They split over the billing unit. Ruben Frederic and Benjamin Bjørnholt push pay-per-appointment. Cameron England and Nick Wood call pure pay-per-lead broken. Michael Gardiner and Belkins keep retainers once proof exists. [Billy Robinson — -_uHG2CwBjA @ 00:01:30]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Pay-per-lead scale after leaving retainers | $80K/month agency to $250K/month in lead sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Billy Robinson ([NStq42nosUk @ 00:06:09]) |
-| Buyer ROAS floor used to set lead price | 2x to 3x minimum client ROAS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hunter Ceroy ([0Cfp-Fc0sag @ 00:00:27]) |
-| Unit margin on $1k of lead spend | $1,400 profit on $2,400 revenue (58% margin) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kelly Joseph ([muQkzU3fXJY @ 00:05:53]) |
-| 20-client pay-per-lead P&L | $75K/month revenue, just under $40K cost, $35K profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Billy Robinson ([-_uHG2CwBjA @ 00:10:09]) |
+| Pay-per-lead scale after leaving retainers | $80K/month agency to $250K/month in lead sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Billy Robinson — NStq42nosUk @ 00:06:09] |
+| Buyer ROAS floor used to set lead price | 2x to 3x minimum client ROAS | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hunter Ceroy — 0Cfp-Fc0sag @ 00:00:27] |
+| Unit margin on $1k of lead spend | $1,400 profit on $2,400 revenue (58% margin) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kelly Joseph — muQkzU3fXJY @ 00:05:53] |
+| 20-client pay-per-lead P&L | $75K/month revenue, just under $40K cost, $35K profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Billy Robinson — -_uHG2CwBjA @ 00:10:09] |
 
 ## The Practitioner Consensus: Own the Lead, Pick the Niche, Fix Speed-to-Lead
 

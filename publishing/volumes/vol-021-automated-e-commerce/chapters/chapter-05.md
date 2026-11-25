@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one formula: inventory days plus sales days minus payable days, the number of days cash sits locked between paying suppliers and collecting from customers. LedgerGurus typically sees e-commerce cycles of at least 90 days, with some brands carrying 180 to 240 days of inventory, while Dell, Costco, Procter & Gamble, and Amazon run near-zero or negative cycles. The street mechanics convert days into dollars: InstructorTom prices a 65-day cycle at 59 million dollars of working capital and about 4 million a year in interest, and Kurtis Hanni cut a client's cycle from 230 to 45 days, slashing required cash from 235,000 to 67,000 dollars. Speakers split on how far to stretch payables, on whether the metric moves valuation, and on how to set the working capital peg when a business is sold.
+Practitioners converge on one formula: inventory days plus sales days minus payable days, the number of days cash sits locked between paying suppliers and collecting from customers. LedgerGurus typically sees e-commerce cycles of at least 90 days, with some brands carrying 180 to 240 days of inventory, while Dell, Costco, Procter & Gamble, and Amazon run near-zero or negative cycles. The street mechanics convert days into dollars: InstructorTom prices a 65-day cycle at 59 million dollars of working capital and about 4 million a year in interest, and Kurtis Hanni cut a client's cycle from 230 to 45 days, slashing required cash from 235,000 to 67,000 dollars. Speakers split on how far to stretch payables, on whether the metric moves valuation, and on how to set the working capital peg when a business is sold. [LedgerGurus: Ecommerce Accounting Experts — F-Y1cubdesE @ 00:06:05]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Client cash conversion cycle after supplier and collection fixes | 230 days cut to 45 days; cash required cut from $235,000 to $67,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kurtis Hanni ([0WBeNhRVKHY @ 00:11:29]) |
-| Typical e-commerce cash conversion cycle observed | At least 90 days; some brands hold 180 to 240 days of inventory | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LedgerGurus: Ecommerce Accounting Experts ([F-Y1cubdesE @ 00:04:57]) |
-| Annualized cost of skipping a 2/10 net 30 discount | 37.2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | One Minute Finance ([7yuWFm95LDw @ 00:07:11]) |
-| Working capital tied up by a 65-day cycle | $59 million of working capital; about $4 million a year in interest at 7% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | InstructorTom ([Ju1MGgf9RUw @ 00:03:32]) |
+| Client cash conversion cycle after supplier and collection fixes | 230 days cut to 45 days; cash required cut from $235,000 to $67,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kurtis Hanni — 0WBeNhRVKHY @ 00:11:29] |
+| Typical e-commerce cash conversion cycle observed | At least 90 days; some brands hold 180 to 240 days of inventory | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LedgerGurus: Ecommerce Accounting Experts — F-Y1cubdesE @ 00:04:57] |
+| Annualized cost of skipping a 2/10 net 30 discount | 37.2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [One Minute Finance — 7yuWFm95LDw @ 00:07:11] |
+| Working capital tied up by a 65-day cycle | $59 million of working capital; about $4 million a year in interest at 7% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [InstructorTom — Ju1MGgf9RUw @ 00:03:32] |
 
 ## The Practitioner Consensus: Days Are Dollars Locked in the Loop
 
@@ -133,12 +133,12 @@ In a business sale, the working capital line is where sellers lose money after t
 
 ## Action Checklist
 
-- [ ] Calculate your cash conversion cycle from income statement and balance sheet averages, then chart it across the last one to three years to catch shifts before you feel them (Kurtis Hanni, 0WBeNhRVKHY @ 00:12:48).
-- [ ] Pick the worst of inventory, receivable, and payable days, brainstorm term changes with vendors and customers, and report back on the result in 90 days (Kurtis Hanni, 0WBeNhRVKHY @ 00:13:26).
-- [ ] Negotiate better supplier terms, including accepting a slightly higher unit price in exchange for payment terms that shorten the cycle (LedgerGurus: Ecommerce Accounting Experts, F-Y1cubdesE @ 00:06:37).
-- [ ] Clear inventory that is not selling and tighten reorder points to free cash without adding ad channels or sales channels (LedgerGurus: Ecommerce Accounting Experts, F-Y1cubdesE @ 00:06:56).
-- [ ] Convert cycle days into dollars by multiplying average daily cost of goods sold by the cycle, then apply your cost of debt to price the carry (InstructorTom, Ju1MGgf9RUw @ 00:03:03).
-- [ ] Cut receivables days with e-invoicing, automated payment reminders, and strategic early payment discounts aimed at past-due accounts (One Minute Finance, 7yuWFm95LDw @ 00:06:04).
+- [ ] Calculate your cash conversion cycle from income statement and balance sheet averages, then chart it across the last one to three years to catch shifts before you feel them (Kurtis Hanni, 0WBeNhRVKHY @ 00:12:48). [Kurtis Hanni — 0WBeNhRVKHY @ 00:11:29]
+- [ ] Pick the worst of inventory, receivable, and payable days, brainstorm term changes with vendors and customers, and report back on the result in 90 days (Kurtis Hanni, 0WBeNhRVKHY @ 00:13:26). [Invoice Finance News — Ooq0PnAEf5s @ 00:02:22]
+- [ ] Negotiate better supplier terms, including accepting a slightly higher unit price in exchange for payment terms that shorten the cycle (LedgerGurus: Ecommerce Accounting Experts, F-Y1cubdesE @ 00:06:37). [LedgerGurus: Ecommerce Accounting Experts — F-Y1cubdesE @ 00:07:52]
+- [ ] Clear inventory that is not selling and tighten reorder points to free cash without adding ad channels or sales channels (LedgerGurus: Ecommerce Accounting Experts, F-Y1cubdesE @ 00:06:56). [LedgerGurus: Ecommerce Accounting Experts — F-Y1cubdesE @ 00:06:05]
+- [ ] Convert cycle days into dollars by multiplying average daily cost of goods sold by the cycle, then apply your cost of debt to price the carry (InstructorTom, Ju1MGgf9RUw @ 00:03:03). [InstructorTom — Ju1MGgf9RUw @ 00:03:50]
+- [ ] Cut receivables days with e-invoicing, automated payment reminders, and strategic early payment discounts aimed at past-due accounts (One Minute Finance, 7yuWFm95LDw @ 00:06:04). [One Minute Finance — 7yuWFm95LDw @ 00:07:28]
 
 ## Statutory & Primary Authorities
 

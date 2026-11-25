@@ -62,7 +62,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surplus Funds 101 — TTMtgtc31k4 @ 00:04:26]"
     },
     {
       "id": "unclaimed_property_escheatment_arbitrage",
@@ -92,7 +93,8 @@
           "detection_metric": "State-by-state fee-cap compliance check (100% pass) and claim rejection notice rate",
           "fallback": "Enforce per-state statutory fee caps and waiting-period rules in intake templates and disclose the owner's right to claim directly for free"
         }
-      ]
+      ],
+      "practitioner_reference": "[Surplus Funds 101 — TTMtgtc31k4 @ 00:04:26]"
     },
     {
       "id": "probate_docket_inheritance_arbitrage",
@@ -122,7 +124,8 @@
           "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
           "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record"
         }
-      ]
+      ],
+      "practitioner_reference": "[Rachel Ezzell Berry — hpvnOFjxwaM @ 00:06:29]"
     },
     {
       "id": "forced_pooling_mineral_lease_curve_jumping",
@@ -153,7 +156,8 @@
           "detection_metric": "Unverified order changes and days remaining to election",
           "fallback": "Stop acquisitions pending counsel review and choose only timely, fully understood permitted elections"
         }
-      ]
+      ],
+      "practitioner_reference": "[Logan Fullmer — lKsfBAioCYU @ 00:27:03]"
     },
     {
       "id": "fractional_heir_share_partition_forcing",
@@ -184,7 +188,8 @@
           "detection_metric": "Unresolved heirs and statutory buyout conditions per property",
           "fallback": "Renegotiate voluntary exits or retain the interest without threatening unavailable remedies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Courtney Fricke — sf2hUucsNZ8 @ 00:12:53]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -248,15 +253,15 @@
       "subtitle": "Consanguinity charts, missing-beneficiary searches, probate research careers, fee options, suspicious probate letters, international tracing, and filmed inheritance cases",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "HeirSearch, Leslie Lawson, and Eileen O'Duill describe a business built on identifying the correct family, tracing living relatives, and documenting kinship. PBI adds a two-source relationship check and a second reviewer. The commercial models diverge: Lawson bills hourly, HeirSearch rejects percentage fees, Fraser and Fraser offers four charging options, and John and Char describe a one-third recovery commission. Filmed cases show the work behind those fees: surname variants, missing certificates, door knocks, uncertain assets, and beneficiaries who refuse to sign. Finders reports international property recoveries but also research written off when a will appears. Probate TV's counterweight is independent verification: official-looking references and telephone numbers do not establish that an inheritance letter is genuine.",
+      "executive_summary": "HeirSearch, Leslie Lawson, and Eileen O'Duill describe a business built on identifying the correct family, tracing living relatives, and documenting kinship. PBI adds a two-source relationship check and a second reviewer. The commercial models diverge: Lawson bills hourly, HeirSearch rejects percentage fees, Fraser and Fraser offers four charging options, and John and Char describe a one-third recovery commission. Filmed cases show the work behind those fees: surname variants, missing certificates, door knocks, uncertain assets, and beneficiaries who refuse to sign. Finders reports international property recoveries but also research written off when a will appears. Probate TV's counterweight is independent verification: official-looking references and telephone numbers do not establish that an inheritance letter is genuine. [My Lawyer In Spain — ywaYY4cPtAY @ 00:24:32]",
       "key_metrics": [
         {
           "label": "PBI relative-location result",
           "metric": "PBI relative-location result",
           "value": "Over 95%",
           "confidence": "attributed_practitioner_claim",
-          "context": "PBI reports finding at least one relative over 95% of the time. The service emphasizes living relatives; this figure is not a claim that every beneficiary or every entitlement has been established.",
-          "source": "PBI Research Services ([rR4YCKGVNmg @ 00:11:55])"
+          "context": "PBI reports finding at least one relative over 95% of the time.",
+          "source": "[PBI Research Services — rR4YCKGVNmg @ 00:11:55]"
         },
         {
           "label": "Fraser and Fraser charging options",
@@ -264,7 +269,7 @@
           "value": "4 fee options",
           "confidence": "attributed_practitioner_claim",
           "context": "The firm presents beneficiary contingency, finder's fee contingency, time spent, and fixed fee as different arrangements for different cases.",
-          "source": "Fraser and Fraser ([EPZo6YVIMi4 @ 00:00:03])"
+          "source": "[Fraser and Fraser — EPZo6YVIMi4 @ 00:00:03]"
         },
         {
           "label": "Wilkerson's stated recovery-fee range",
@@ -272,7 +277,7 @@
           "value": "10% to 40%",
           "confidence": "attributed_practitioner_claim",
           "context": "David Wilkerson describes this percentage range for unclaimed-property recovery, depending on claim complexity and size, with payment following successful recovery.",
-          "source": "Surplus Funds 101 ([TTMtgtc31k4 @ 00:04:26])"
+          "source": "[Surplus Funds 101 — TTMtgtc31k4 @ 00:04:26]"
         },
         {
           "label": "John and Char's stated commission",
@@ -280,7 +285,7 @@
           "value": "One-third",
           "confidence": "attributed_practitioner_claim",
           "context": "In the Lydia Matthews engagement, John explains that the team normally takes one-third, pays the recovery expenses, and receives payment when the beneficiary gets paid.",
-          "source": "Heir Hunters International ([A8ywogOJn9I @ 00:14:32])"
+          "source": "[Heir Hunters International — A8ywogOJn9I @ 00:14:32]"
         }
       ],
       "sections": [
@@ -839,7 +844,7 @@
           "relevance": "John's explanation of the team's commission and payment timing."
         }
       ],
-      "revision": "fdd01e5bddc74213"
+      "revision": "8854457d84a0d335"
     },
     {
       "id": "Q2",
@@ -853,7 +858,7 @@
       "subtitle": "Beginning and post-1940 descendancy research, family-tree building, digital newspapers, marriage and death records, the Social Security Death Index, and finding relatives of deceased people—with Ancestry, FamilySearch, local record searches, and a Heir Hunters case.",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "James Tanner and Christa Cowan start with documented relationships, then trace whole families rather than isolated surnames. Joshua Taylor shows why siblings, unmarried relatives, inherited papers, and late-life households can unlock missing generations. Connie Knox and Rachel Ezzell Berry turn marriage searches into locality-specific work; Helen Smith, Amy Cross, and Anne Mitchell extract leads from death records and their alternatives. Fraser and Fraser begin with family knowledge and photographs. David Church starts with existing telephone numbers, relatives, and obituary searches. Their approaches differ on research depth, stopping points, original-record purchases, and contact style. The commercial stakes appear in Finders’ search of a retired postal worker’s flat: bank statements transformed the case, while an undiscovered will or half sibling could have overturned earlier work.",
+      "executive_summary": "James Tanner and Christa Cowan start with documented relationships, then trace whole families rather than isolated surnames. Joshua Taylor shows why siblings, unmarried relatives, inherited papers, and late-life households can unlock missing generations. Connie Knox and Rachel Ezzell Berry turn marriage searches into locality-specific work; Helen Smith, Amy Cross, and Anne Mitchell extract leads from death records and their alternatives. Fraser and Fraser begin with family knowledge and photographs. David Church starts with existing telephone numbers, relatives, and obituary searches. Their approaches differ on research depth, stopping points, original-record purchases, and contact style. The commercial stakes appear in Finders’ search of a retired postal worker’s flat: bank statements transformed the case, while an undiscovered will or half sibling could have overturned earlier work. [Ancestry — _q7yAh8Anok @ 00:20:38]",
       "key_metrics": [
         {
           "label": "FamilySearch descendancy display",
@@ -861,7 +866,7 @@
           "value": "Up to four generations",
           "confidence": "attributed_practitioner_claim",
           "context": "James Tanner demonstrates selecting up to four descendancy generations; fewer displayed generations can mean the descendants have not been entered.",
-          "source": "BYU Library Family History Center ([9Q4qYeK5DTg @ 00:30:15])"
+          "source": "[BYU Library Family History Center — 9Q4qYeK5DTg @ 00:30:15]"
         },
         {
           "label": "Delaware County copy processing",
@@ -869,7 +874,7 @@
           "value": "Approximately 14 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Rachel Ezzell Berry describes normal processing before a requested marriage-record copy is emailed or mailed, depending on the requested copy.",
-          "source": "Rachel Ezzell Berry ([yFnDG9Lf6kc @ 00:06:51])"
+          "source": "[Rachel Ezzell Berry — yFnDG9Lf6kc @ 00:06:51]"
         },
         {
           "label": "Victor estate reported outcome",
@@ -877,7 +882,7 @@
           "value": "£900,000 shared by 16 heirs",
           "confidence": "attributed_practitioner_claim",
           "context": "Heir Hunters reports Nigel and 15 other heirs sharing Victor’s estate after the flat search revealed bank statements and no will was found.",
-          "source": "Heir Hunters ([E36sRJaPZRg @ 00:34:11])"
+          "source": "[Heir Hunters — E36sRJaPZRg @ 00:34:11]"
         },
         {
           "label": "Deceased-person telephone failure",
@@ -885,7 +890,7 @@
           "value": "90% of the time",
           "confidence": "attributed_practitioner_claim",
           "context": "David Church says the deceased person’s existing numbers usually do not work, despite successful calls answered by relatives.",
-          "source": "Surplus Institute / David Church / Unclaimed Funds ([eiQ53kxE6ZA @ 00:00:54])"
+          "source": "[Surplus Institute / David Church / Unclaimed Funds — eiQ53kxE6ZA @ 00:00:54]"
         }
       ],
       "sections": [
@@ -1425,7 +1430,7 @@
           "relevance": "Practitioner testimony on the exact name-entry format for Delaware County’s marriage-record search."
         }
       ],
-      "revision": "b474243cac490ec7"
+      "revision": "6b41aad8a973dcc9"
     },
     {
       "id": "Q3",
@@ -1439,7 +1444,7 @@
       "subtitle": "Targeted probate searches, courthouse research, repository discovery, unindexed image browsing, FamilySearch catalogs, Ancestry searches, pre-1858 ecclesiastical courts, and online estate indexes",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Probate discovery does not end at a name hit. Ancestry follows index references into unindexed dockets and journals; Connie Knox combines Ancestry with FamilySearch to recover additional estate documents [lOmly79G2Tk @ 00:02:19] [zIOhXZZxDDM @ 00:11:08]. James Tanner starts with death, jurisdiction, and surviving record locations, while Vivian Brown routes pre-1858 English searches through the appropriate ecclesiastical court [oZiYbKNvxJY @ 00:09:15] [Gwcf300h1sA @ 00:04:47]. The alternatives differ in access and expense: Five-minute genealogy favors FamilySearch browsing, while Rachel Ezzell Berry's Delaware County index identifies documents without displaying images and reports approximately 14 days to process orders [hsFQHg-SMN4 @ 00:01:20] [hpvnOFjxwaM @ 00:07:18]. The operating sequence is court, collection, index, document, surrounding pages, and a saved citation—not an assumption that one platform contains the whole estate.",
+      "executive_summary": "Probate discovery does not end at a name hit. Ancestry follows index references into unindexed dockets and journals; Connie Knox combines Ancestry with FamilySearch to recover additional estate documents [Practitioner — lOmly79G2Tk @ 00:02:19] [Practitioner — zIOhXZZxDDM @ 00:11:08]. James Tanner starts with death, jurisdiction, and surviving record locations, while Vivian Brown routes pre-1858 English searches through the appropriate ecclesiastical court [Practitioner — oZiYbKNvxJY @ 00:09:15] [Practitioner — Gwcf300h1sA @ 00:04:47]. The alternatives differ in access and expense: Five-minute genealogy favors FamilySearch browsing, while Rachel Ezzell Berry's Delaware County index identifies documents without displaying images and reports approximately 14 days to process orders [Practitioner — hsFQHg-SMN4 @ 00:01:20] [Practitioner — hpvnOFjxwaM @ 00:07:18]. The operating sequence is court, collection, index, document, surrounding pages, and a saved citation—not an assumption that one platform contains the whole estate.",
       "key_metrics": [
         {
           "label": "Booth search results",
@@ -1447,7 +1452,7 @@
           "value": "64 pages of results",
           "confidence": "attributed_practitioner_claim",
           "context": "Connie Knox reports 64 pages from the targeted Booth search and continues beyond the initial settlement to an appraisal and neighboring land transactions.",
-          "source": "Genealogy TV ([10DuXkEoTRA @ 00:08:52])"
+          "source": "[Genealogy TV — 10DuXkEoTRA @ 00:08:52]"
         },
         {
           "label": "Coleman surname search",
@@ -1455,7 +1460,7 @@
           "value": "417 results",
           "confidence": "attributed_practitioner_claim",
           "context": "Vivian Brown reports 417 Coleman results in the Findmypast Leicestershire wills and probate collection before sorting the results by residence.",
-          "source": "BYU Library Family History Center ([Gwcf300h1sA @ 00:11:20])"
+          "source": "[BYU Library Family History Center — Gwcf300h1sA @ 00:11:20]"
         },
         {
           "label": "Courthouse ordinary-copy price",
@@ -1463,7 +1468,7 @@
           "value": "Usually $1.00 per page",
           "confidence": "attributed_practitioner_claim",
           "context": "GenealogyMagazine reports this usual copy price except for vital records, with higher charges when certification is needed.",
-          "source": "GenealogyMagazine ([DjxOkXDU2cY @ 00:03:55])"
+          "source": "[GenealogyMagazine — DjxOkXDU2cY @ 00:03:55]"
         },
         {
           "label": "Delaware County order processing",
@@ -1471,7 +1476,7 @@
           "value": "Approximately 14 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Rachel Ezzell Berry describes office processing before the requested document is placed in the mail or emailed; this is not a stated delivery deadline.",
-          "source": "Rachel Ezzell Berry ([hpvnOFjxwaM @ 00:07:18])"
+          "source": "[Rachel Ezzell Berry — hpvnOFjxwaM @ 00:07:18]"
         }
       ],
       "sections": [
@@ -2010,7 +2015,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "bdf81b5487a3f78d"
+      "revision": "8d2b0b432308a562"
     },
     {
       "id": "Q4",
@@ -2024,7 +2029,7 @@
       "subtitle": "Will wording, testate and intestate documents, guardianship, court-case structure, probate-file analysis, land records, women's rights, Texas heirship affidavits, and Florida real-estate probate",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Read the estate, not just the will. James Tanner, Mike O’Neill, Melissa Finley, Sherry Hudson Passi, Judy Russell, and Laurie Bradshaw follow petitions, bonds, inventories, guardianships, receipts, and distributions to reconstruct families and property transfers. Their examples stretch decades beyond death, including Russell’s 42-year reopening. Al Nicoletti starts Florida transactions with the vesting deed and quotes ordinary 4–8-week proceedings; Nancy Perry Eden and Jeremy Krit inspect Texas appointment letters and administration restrictions. Bruce turns that document literacy into practical estate service. The sharp differences concern executor authority, homestead signatures, affidavit acceptance, bond payments, and inventory value. Nicoletti’s failed wetlands deal and Bruce’s restricted closing show why a promising family tree does not finish the transaction.",
+      "executive_summary": "Read the estate, not just the will. James Tanner, Mike O’Neill, Melissa Finley, Sherry Hudson Passi, Judy Russell, and Laurie Bradshaw follow petitions, bonds, inventories, guardianships, receipts, and distributions to reconstruct families and property transfers. Their examples stretch decades beyond death, including Russell’s 42-year reopening. Al Nicoletti starts Florida transactions with the vesting deed and quotes ordinary 4–8-week proceedings; Nancy Perry Eden and Jeremy Krit inspect Texas appointment letters and administration restrictions. Bruce turns that document literacy into practical estate service. The sharp differences concern executor authority, homestead signatures, affidavit acceptance, bond payments, and inventory value. Nicoletti’s failed wetlands deal and Bruce’s restricted closing show why a promising family tree does not finish the transaction. [Five-minute genealogy — pGyFJ46jwTE @ 00:01:54]",
       "key_metrics": [
         {
           "label": "Illustrated probate packet",
@@ -2032,7 +2037,7 @@
           "value": "62 pages",
           "confidence": "attributed_practitioner_claim",
           "context": "James Tanner’s Utah example contains 62 pages, with filings extending from an 1871 death into 1904.",
-          "source": "BYU Library Family History Center ([07zaZ3sQwi8 @ 00:01:27])"
+          "source": "[BYU Library Family History Center — 07zaZ3sQwi8 @ 00:01:27]"
         },
         {
           "label": "Delayed estate reopening",
@@ -2040,7 +2045,7 @@
           "value": "42 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Judy Russell describes an estate following an 1806 death that reopened in 1848 when the widow died.",
-          "source": "Genealogy TV ([jydLZrDuzCM @ 00:13:57])"
+          "source": "[Genealogy TV — jydLZrDuzCM @ 00:13:57]"
         },
         {
           "label": "Nicoletti’s preferred timeline",
@@ -2048,7 +2053,7 @@
           "value": "4–8 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Al Nicoletti prefers quoting this range for the uncontested Florida proceedings discussed, while describing faster counties and backlogs.",
-          "source": "Courtney Fricke ([Dutmzc9gb30 @ 00:57:30])"
+          "source": "[Courtney Fricke — Dutmzc9gb30 @ 00:57:30]"
         },
         {
           "label": "Nicoletti’s single-probate cost example",
@@ -2056,7 +2061,7 @@
           "value": "Approximately $4,000–$4,500",
           "confidence": "attributed_practitioner_claim",
           "context": "Al Nicoletti uses this approximate cost for one probate and explains that additional deceased owners and downstream estates multiply expense.",
-          "source": "Courtney Fricke ([Dutmzc9gb30 @ 00:57:30])"
+          "source": "[Courtney Fricke — Dutmzc9gb30 @ 00:57:30]"
         }
       ],
       "sections": [
@@ -2595,7 +2600,7 @@
           "relevance": "Verbatim practitioner testimony on incomplete inventories and property outside the listed estate assets."
         }
       ],
-      "revision": "d169c412698b57d7"
+      "revision": "01422424ed018b14"
     },
     {
       "id": "Q5",
@@ -2609,7 +2614,7 @@
       "subtitle": "Source analysis, conflicting dates, same-name individuals, misleading records, indirect and negative evidence, conflicting surnames, reopened heir cases, and forensic genetic genealogy",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Christa Cowen, Mindy Taylor, Alice Childs, and Brian M put original images, informant knowledge, independent corroboration, and written reasoning ahead of matching names or repeated claims. Melissa Finley and Mike O’Neill resolve apparent contradictions through chronology, siblings, geography, and complete probate records. DNA specialists add match trees and descendancy research, not automatic identities: Katherine Moore’s reopened identification received a 228 cM match, while Turi King explains why relatives may share no detectable DNA. Workflow differences matter: Cowen separates candidates before tree entry; Moore uses preliminary trees before documenting relevant lines. James Tanner challenges imported courtroom terminology. The economics remain case-specific: Heir Hunters found 53 heirs without confirming estate value, and Katherine O’Connell’s mineral-rights assignment produced 56 cents per inheritor.",
+      "executive_summary": "Christa Cowen, Mindy Taylor, Alice Childs, and Brian M put original images, informant knowledge, independent corroboration, and written reasoning ahead of matching names or repeated claims. Melissa Finley and Mike O’Neill resolve apparent contradictions through chronology, siblings, geography, and complete probate records. DNA specialists add match trees and descendancy research, not automatic identities: Katherine Moore’s reopened identification received a 228 cM match, while Turi King explains why relatives may share no detectable DNA. Workflow differences matter: Cowen separates candidates before tree entry; Moore uses preliminary trees before documenting relevant lines. James Tanner challenges imported courtroom terminology. The economics remain case-specific: Heir Hunters found 53 heirs without confirming estate value, and Katherine O’Connell’s mineral-rights assignment produced 56 cents per inheritor. [Ancestry — ElrY5ALsx1Y @ 00:31:24]",
       "key_metrics": [
         {
           "label": "Location-focused Wright search",
@@ -2617,7 +2622,7 @@
           "value": "44 results",
           "confidence": "attributed_practitioner_claim",
           "context": "Christa Cowen searched John Wesley Wright with an 1882 birth estimate, Virginia, and Clark County residence. The result set contained three relevant 1910 surname results and one John, still requiring image-level comparison.",
-          "source": "Ancestry ([ElrY5ALsx1Y @ 00:06:58])"
+          "source": "[Ancestry — ElrY5ALsx1Y @ 00:06:58]"
         },
         {
           "label": "Separated Daniel Jones identities",
@@ -2625,7 +2630,7 @@
           "value": "Five men",
           "confidence": "attributed_practitioner_claim",
           "context": "Cowen distinguished five Daniel Joneses through children, spouses, locations, and associated records; farming occupations did not distinguish the men.",
-          "source": "Ancestry ([K6-4Y6O5bbQ @ 00:15:45])"
+          "source": "[Ancestry — K6-4Y6O5bbQ @ 00:15:45]"
         },
         {
           "label": "New match in the Roy identification",
@@ -2633,7 +2638,7 @@
           "value": "228 cM",
           "confidence": "attributed_practitioner_claim",
           "context": "Katherine Moore reported that a new Family Tree DNA match sharing 228 cM appeared in mid-June and enabled the unidentified-person case to advance to identification.",
-          "source": "BYU Library Family History Center ([2bVJc1zapFE @ 00:36:11])"
+          "source": "[BYU Library Family History Center — 2bVJc1zapFE @ 00:36:11]"
         },
         {
           "label": "Mineral-rights distribution per inheritor",
@@ -2641,7 +2646,7 @@
           "value": "56 cents",
           "confidence": "attributed_practitioner_claim",
           "context": "Katherine O’Connell traced collateral descendants for a mineral-rights assignment. More than 200 people inherited, but declining gas-market value left each with 56 cents.",
-          "source": "AARP Ohio - The Buckeye State! ([X3ycnb3oK6Y @ 00:46:45])"
+          "source": "AARP Ohio - The Buckeye State! ([Practitioner — X3ycnb3oK6Y @ 00:46:45])"
         }
       ],
       "sections": [
@@ -3180,7 +3185,7 @@
           "relevance": "Practitioner testimony on clear investigative reporting of hypotheses and conclusions."
         }
       ],
-      "revision": "a5ca3353b460d7cf"
+      "revision": "611a3f67293a1ebe"
     },
     {
       "id": "Q6",
@@ -3194,7 +3199,7 @@
       "subtitle": "Source citations in Ancestry and online materials; research log styles; source analysis and verification; linking unindexed images to FamilySearch; birth, marriage, and death record citations; graph-based entity resolution and deduplication; beginner Transkribus workflows; forensic investigative genetic genealogy basics; and digital preservation with Fixity Pro.",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Christa Cowen, Diana Elder, Rebecca Coford, and Shannon Green treat documentation as active research: identify the source, record the search, analyze the information, and preserve the route back. Elder separates physical records from digital delivery; Ann Tanner attaches an unindexed birth image to the child and both parents. Transkribus demonstrates model selection, correction, and custom training, while Neo4j presenters separate candidate similarity from resolution and debate merging versus retaining relationships. Their demonstration settings are specific: 300 DPI JPEGs in the Transkribus introduction and a 0.20 threshold in Johannes's graph example. Jennifer describes genetic-network reconstruction, distant-match bottlenecks, and endogamy. ScottishArchivesTV demonstrates repeated checksum scans. The alternatives concern working methods, not permission to abandon citations or overlook conflicting evidence.",
+      "executive_summary": "Christa Cowen, Diana Elder, Rebecca Coford, and Shannon Green treat documentation as active research: identify the source, record the search, analyze the information, and preserve the route back. Elder separates physical records from digital delivery; Ann Tanner attaches an unindexed birth image to the child and both parents. Transkribus demonstrates model selection, correction, and custom training, while Neo4j presenters separate candidate similarity from resolution and debate merging versus retaining relationships. Their demonstration settings are specific: 300 DPI JPEGs in the Transkribus introduction and a 0.20 threshold in Johannes's graph example. Jennifer describes genetic-network reconstruction, distant-match bottlenecks, and endogamy. ScottishArchivesTV demonstrates repeated checksum scans. The alternatives concern working methods, not permission to abandon citations or overlook conflicting evidence. [Transkribus — TE9fOzkibiE @ 00:02:07]",
       "key_metrics": [
         {
           "label": "Transkribus recommended image resolution",
@@ -3202,7 +3207,7 @@
           "value": "300 DPI JPEGs",
           "confidence": "attributed_practitioner_claim",
           "context": "The introductory tutorial accepts JPEGs, PNGs, and PDFs and recommends 300 DPI JPEGs for recognition.",
-          "source": "Transkribus ([TE9fOzkibiE @ 00:02:07])"
+          "source": "[Transkribus — TE9fOzkibiE @ 00:02:07]"
         },
         {
           "label": "Initial research-plan size",
@@ -3210,7 +3215,7 @@
           "value": "Five or ten ideas",
           "confidence": "attributed_practitioner_claim",
           "context": "Rebecca Coford starts with a short plan because plans evolve; the selected records should answer the research question, whether online or offline.",
-          "source": "FamilySearch ([KpQQ3n37XXM @ 00:06:55])"
+          "source": "[FamilySearch — KpQQ3n37XXM @ 00:06:55]"
         },
         {
           "label": "Neo4j demonstration similarity threshold",
@@ -3218,7 +3223,7 @@
           "value": "0.20",
           "confidence": "attributed_practitioner_claim",
           "context": "Johannes calls this an unusually low threshold for the demonstration, after multiplying structural similarity by embedding cosine similarity.",
-          "source": "Neo4j ([GMTY78xqGXQ @ 00:21:58])"
+          "source": "[Neo4j — GMTY78xqGXQ @ 00:21:58]"
         },
         {
           "label": "Fixity Pro tutorial pricing",
@@ -3226,7 +3231,7 @@
           "value": "First 30 days free; $4.99 per month or £50 a year",
           "confidence": "attributed_practitioner_claim",
           "context": "ScottishArchivesTV states these trial and subscription figures, using dollars for the monthly option and pounds for the annual option.",
-          "source": "ScottishArchivesTV ([1pRY7lpZ7nA @ 00:00:27])"
+          "source": "[ScottishArchivesTV — 1pRY7lpZ7nA @ 00:00:27]"
         }
       ],
       "sections": [
@@ -3765,7 +3770,7 @@
           "relevance": "Practitioner testimony on retraining rather than expecting editor corrections to update a model."
         }
       ],
-      "revision": "390f66d6f20be06a"
+      "revision": "4562c1627e1b5147"
     },
     {
       "id": "Q7",
@@ -3779,7 +3784,7 @@
       "subtitle": "California investigations, Probate Code 13101 declarations, tables of heirship, client document collection, Michigan and Pennsylvania filing tutorials, Ohio documentation and deadline guidance, and California surplus-claim case studies",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Eric Richardson, David Church, and state claims teams converge on document-driven recovery: identify the owner, establish the claimant's relationship, collect the requested evidence, and finish submission rather than stopping at a search result. Richardson reports a $210,404.44 California heir recovery at a 25% success fee after nine months. California's declaration and heirship tutorials explain distinct forms; Michigan, Pennsylvania, and Ohio demonstrate their own filing sequences. The alternatives matter: Church favors complete document bundles, while Ohio invites claimants to submit available evidence and work with examiners. A California investigator questions the economics of a 10% recovery business. Ohio's February 2026 webinar also replaces the older forever-holding message with HB 96 deadline guidance and a higher notarization threshold.",
+      "executive_summary": "Eric Richardson, David Church, and state claims teams converge on document-driven recovery: identify the owner, establish the claimant's relationship, collect the requested evidence, and finish submission rather than stopping at a search result. Richardson reports a $210,404.44 California heir recovery at a 25% success fee after nine months. California's declaration and heirship tutorials explain distinct forms; Michigan, Pennsylvania, and Ohio demonstrate their own filing sequences. The alternatives matter: Church favors complete document bundles, while Ohio invites claimants to submit available evidence and work with examiners. A California investigator questions the economics of a 10% recovery business. Ohio's February 2026 webinar also replaces the older forever-holding message with HB 96 deadline guidance and a higher notarization threshold. [California State Controller's Office — 1ahhduhMdd0 @ 00:01:25]",
       "key_metrics": [
         {
           "label": "California mortgage-heir recovery",
@@ -3787,7 +3792,7 @@
           "value": "$210,404.44",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Richardson reports this exact recovery and a 25% success fee, describing the fee as over $52,000.",
-          "source": "Money Making Juggernaut ([MiiGrCZZAZk @ 00:05:06])"
+          "source": "[Money Making Juggernaut — MiiGrCZZAZk @ 00:05:06]"
         },
         {
           "label": "California investigator fee ceiling",
@@ -3795,7 +3800,7 @@
           "value": "Up to 10%",
           "confidence": "attributed_practitioner_claim",
           "context": "The investigator describes this fee for California Controller-held unclaimed property, with roughly three or four paperwork pages and about six months of waiting.",
-          "source": "Security and Investigations Leadership Channel ([nI1xm6ZA2qo @ 00:01:43])"
+          "source": "[Security and Investigations Leadership Channel — nI1xm6ZA2qo @ 00:01:43]"
         },
         {
           "label": "Ohio updated notarization threshold",
@@ -3803,7 +3808,7 @@
           "value": "Over $3,000 total claimed",
           "confidence": "attributed_practitioner_claim",
           "context": "Ohio's February 2026 webinar says the notarization threshold was increased and applies to the total amount being claimed.",
-          "source": "ohiocommerce ([8nmo4S1v3Co @ 00:07:17])"
+          "source": "[ohiocommerce — 8nmo4S1v3Co @ 00:07:17]"
         },
         {
           "label": "Ohio February 2026 processing queue",
@@ -3811,7 +3816,7 @@
           "value": "48,000 claims",
           "confidence": "attributed_practitioner_claim",
           "context": "The presenters report this waiting queue after describing an increase of over 400% in people reaching out and starting claims.",
-          "source": "ohiocommerce ([8nmo4S1v3Co @ 00:10:52])"
+          "source": "[ohiocommerce — 8nmo4S1v3Co @ 00:10:52]"
         }
       ],
       "sections": [
@@ -4350,7 +4355,7 @@
           "relevance": "Ohio agency testimony on finding evidence connecting a claimant to an old address."
         }
       ],
-      "revision": "4e978f2235a0f877"
+      "revision": "9aebb4cec75320e9"
     },
     {
       "id": "Q8",
@@ -4364,7 +4369,7 @@
       "subtitle": "Building expertise in one county; property-locator registration in California, Delaware, and New Mexico; contracts, cold-call scripts and basics, objections versus complaints, calling around a full-time job, canceled deals, nationwide notary teams, virtual-assistant hiring mistakes, and paid or free business software—plus an heir-hunting family-history episode involving domestic service at a world-famous university.",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Eric Richardson and David Wilkerson put jurisdiction knowledge, understandable paperwork, organized follow-up, and calm conversations ahead of elaborate branding. Richardson builds county expertise around sale results, claim instructions, existing claims, and liens; Wilkerson explains distinct California, Delaware, and New Mexico operating requirements. Their execution includes number validation, proof packets, CRM reminders, local notary coverage, and measured assistant performance. Wilkerson reports a 10% Delaware commission cap, recommends weekly notary recruiting, and evaluates cancellations against an eight-week sales average. Their approaches differ on first-call objectives, fee presentation, and how quickly to invest in software. Heir Hunters adds the competitive Norman Hunt search, Cambridge college-servant history, and Mary Jean Gurnie's labor-intensive estate: 15 heirs sharing an estate valued at £13,000.",
+      "executive_summary": "Eric Richardson and David Wilkerson put jurisdiction knowledge, understandable paperwork, organized follow-up, and calm conversations ahead of elaborate branding. Richardson builds county expertise around sale results, claim instructions, existing claims, and liens; Wilkerson explains distinct California, Delaware, and New Mexico operating requirements. Their execution includes number validation, proof packets, CRM reminders, local notary coverage, and measured assistant performance. Wilkerson reports a 10% Delaware commission cap, recommends weekly notary recruiting, and evaluates cancellations against an eight-week sales average. Their approaches differ on first-call objectives, fee presentation, and how quickly to invest in software. Heir Hunters adds the competitive Norman Hunt search, Cambridge college-servant history, and Mary Jean Gurnie's labor-intensive estate: 15 heirs sharing an estate valued at £13,000. [Surplus Funds 101 — ASO1JUOWTjA @ 00:06:17]",
       "key_metrics": [
         {
           "label": "Delaware commission cap",
@@ -4372,7 +4377,7 @@
           "value": "10%",
           "confidence": "attributed_practitioner_claim",
           "context": "David Wilkerson reports this cap in the Delaware walkthrough and says bulk-lead availability matters more to their own market evaluation.",
-          "source": "Surplus Funds 101 ([TTfaOSBvLDc @ 00:05:14])"
+          "source": "[Surplus Funds 101 — TTfaOSBvLDc @ 00:05:14]"
         },
         {
           "label": "Recurring notary recruitment",
@@ -4380,7 +4385,7 @@
           "value": "15 to 30 minutes once a week",
           "confidence": "attributed_practitioner_claim",
           "context": "David Wilkerson recommends a recurring Google Calendar event with notifications and reminders to keep finding replacement notaries.",
-          "source": "Surplus Funds 101 ([Qn63DtrxFts @ 00:02:01])"
+          "source": "[Surplus Funds 101 — Qn63DtrxFts @ 00:02:01]"
         },
         {
           "label": "Cancellation review baseline",
@@ -4388,7 +4393,7 @@
           "value": "Eight-week sales average",
           "confidence": "attributed_practitioner_claim",
           "context": "David Wilkerson compares a bad week with historical performance before changing the script, and flags three or four bad weeks for investigation.",
-          "source": "Surplus Funds 101 ([foMCyYJ4LgY @ 00:08:17])"
+          "source": "[Surplus Funds 101 — foMCyYJ4LgY @ 00:08:17]"
         },
         {
           "label": "Mary Jean Gurnie estate outcome",
@@ -4396,7 +4401,7 @@
           "value": "£13,000 estate; 15 heirs",
           "confidence": "attributed_practitioner_claim",
           "context": "Fraser and Fraser located the heirs on the maternal side; Gareth Langford described the estate value as disappointing after extensive work.",
-          "source": "Heir Hunters ([rvjn6936-aM @ 00:32:51])"
+          "source": "[Heir Hunters — rvjn6936-aM @ 00:32:51]"
         }
       ],
       "sections": [
@@ -4960,7 +4965,7 @@
           "relevance": "Verbatim practitioner testimony on free KPI tracking in Chapter Q8."
         }
       ],
-      "revision": "e146606ef8a6e546"
+      "revision": "e107562329ef91ec"
     },
     {
       "id": "Q9",
@@ -4974,7 +4979,7 @@
       "subtitle": "Courthouse leads, public-notice scraping, ProbateData ranking and historical searches, PropStream pre-probate filters, property lookups, referral marketing, elevator pitches, probate calling, and hyperlocal outreach",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Bill Gross, Courtney Fricke, and Jonathan of probatedata converge on a practical distinction: records become opportunities through qualification, investigation, and repeated contact. Source directly where access rewards persistence; use purchased data where matching, contact information, and fulfillment remove work. Brian Evins demonstrates manual public-notice extraction, Jonathan ranks available properties and revisits older filings, and Fricke builds a 50–100-property research sample before scaling. David Wilkerson favors bulk unclaimed-funds files for speed. Outreach divides sharply: Chad favors inbound education for pre-probate families, while Burton describes ordinary service offers without announcing the death trigger. Mail sequencing, widow outreach, and already-listed properties also split practitioners. The recurring economic checks are contact quality, remaining ownership problems, campaign labor, referral fit, and enough equity to absorb complexity.",
+      "executive_summary": "Bill Gross, Courtney Fricke, and Jonathan of probatedata converge on a practical distinction: records become opportunities through qualification, investigation, and repeated contact. Source directly where access rewards persistence; use purchased data where matching, contact information, and fulfillment remove work. Brian Evins demonstrates manual public-notice extraction, Jonathan ranks available properties and revisits older filings, and Fricke builds a 50–100-property research sample before scaling. David Wilkerson favors bulk unclaimed-funds files for speed. Outreach divides sharply: Chad favors inbound education for pre-probate families, while Burton describes ordinary service offers without announcing the death trigger. Mail sequencing, widow outreach, and already-listed properties also split practitioners. The recurring economic checks are contact quality, remaining ownership problems, campaign labor, referral fit, and enough equity to absorb complexity. [Probate Mastery — 4Z6pgZnoWi4 @ 00:04:11]",
       "key_metrics": [
         {
           "label": "Curative-title starting sample",
@@ -4982,7 +4987,7 @@
           "value": "50–100 properties; rank the best 10–20",
           "confidence": "attributed_practitioner_claim",
           "context": "Courtney Fricke starts with visibly distressed properties, researches a small initial subset, and ranks candidates rather than beginning with a large purchased database.",
-          "source": "Courtney Fricke ([W-FX20iI9Jk @ 00:20:03])"
+          "source": "[Courtney Fricke — W-FX20iI9Jk @ 00:20:03]"
         },
         {
           "label": "ProbateData historical qualification",
@@ -4990,7 +4995,7 @@
           "value": "228 cases narrowed to 71",
           "confidence": "attributed_practitioner_claim",
           "context": "Jonathan filters the historical Los Angeles search to Available properties with both petitioner phone and email; the result is a search count, not a conversion result.",
-          "source": "probatedata ([nRRFhMEip8c @ 00:04:43])"
+          "source": "[probatedata — nRRFhMEip8c @ 00:04:43]"
         },
         {
           "label": "Bulk unclaimed-funds preparation",
@@ -4998,7 +5003,7 @@
           "value": "3,000 leads in five minutes; approximately ten more minutes to load the autodialer",
           "confidence": "attributed_practitioner_claim",
           "context": "David Wilkerson gives this bulk-upload and skip-tracing example to explain the speed advantage over manual collection; the timing does not describe completed recoveries.",
-          "source": "Surplus Funds 101 ([h4Qz3EvAAnw @ 00:04:29])"
+          "source": "[Surplus Funds 101 — h4Qz3EvAAnw @ 00:04:29]"
         },
         {
           "label": "Mail-sequence comparison",
@@ -5006,7 +5011,7 @@
           "value": "12,000 pieces tracked; no measurable sequence advantage",
           "confidence": "attributed_practitioner_claim",
           "context": "Chad reports no measurable difference between a sequence and repeating the probate-options letter three times among the surviving letters in their tests.",
-          "source": "Probate Mastery ([AAF69oF79DU @ 00:14:32])"
+          "source": "[Probate Mastery — AAF69oF79DU @ 00:14:32]"
         }
       ],
       "sections": [
@@ -5545,7 +5550,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "6d04fd5183f95648"
+      "revision": "40ce4c30f7bc65c5"
     },
     {
       "id": "Q10",
@@ -5559,7 +5564,7 @@
       "subtitle": "Skip tracing, Florida heir searches, curative-title terminology, underwriting and walk-away decisions, stalled wholesale leads, creative finance, estate joint ventures, a ten-heir case study, and foreclosure-auction decisions",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Logan Fullmer, Courtney Fricke, Stephanie Shepard, and their guests locate value between broken ownership and a sale that can actually close. Their shared mechanics are relationship tracing, ownership verification, explicit cure budgets, and enough margin to absorb delay. Matt Hecker quotes $0.15 per Smart Skip search; Fricke rejects a fractional purchase whose apparent $15,500 spread must still fund succession, negotiation, and occupancy resolution. Matt's ten-heir acquisition reports $99,600 after overlooked life estates and buyer concessions. The approaches diverge: Steve filters for seller communication and price before deep research, while Fricke wants preliminary title work before offering. Ellis explores deferred payments; Chad Corbett proposes partnering with the estate. Persistent research creates openings, but mistaken identity, missing interests, surprise assessments, and slow litigation consume the spread.",
+      "executive_summary": "Logan Fullmer, Courtney Fricke, Stephanie Shepard, and their guests locate value between broken ownership and a sale that can actually close. Their shared mechanics are relationship tracing, ownership verification, explicit cure budgets, and enough margin to absorb delay. Matt Hecker quotes $0.15 per Smart Skip search; Fricke rejects a fractional purchase whose apparent $15,500 spread must still fund succession, negotiation, and occupancy resolution. Matt's ten-heir acquisition reports $99,600 after overlooked life estates and buyer concessions. The approaches diverge: Steve filters for seller communication and price before deep research, while Fricke wants preliminary title work before offering. Ellis explores deferred payments; Chad Corbett proposes partnering with the estate. Persistent research creates openings, but mistaken identity, missing interests, surprise assessments, and slow litigation consume the spread. [Courtney Fricke — -QzABvCmtVc @ 00:05:48]",
       "key_metrics": [
         {
           "label": "Smart Skip search price",
@@ -5567,7 +5572,7 @@
           "value": "$0.15 per skip trace",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Hecker quotes Smart Skip pricing while comparing premium data with cheaper providers and distinguishing small difficult lists from bulk campaigns.",
-          "source": "Logan Fullmer ([dJ-LTFmMsTg @ 00:10:12])"
+          "source": "[Logan Fullmer — dJ-LTFmMsTg @ 00:10:12]"
         },
         {
           "label": "Rejected fractional-interest spread",
@@ -5575,7 +5580,7 @@
           "value": "$15,500 before cure costs",
           "confidence": "attributed_practitioner_claim",
           "context": "Courtney Fricke values an assumed 25% interest at $22,500 against a $7,000 purchase price, then rejects treating the difference as profit.",
-          "source": "Courtney Fricke ([-QzABvCmtVc @ 00:03:25])"
+          "source": "[Courtney Fricke — -QzABvCmtVc @ 00:03:25]"
         },
         {
           "label": "Ten-heir reported earnings",
@@ -5583,7 +5588,7 @@
           "value": "$99,600",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt reports earnings $400 below $100,000 after resolving asserted life estates and making buyer concessions on the Denton County transaction.",
-          "source": "Courtney Fricke ([nYQaov_liDw @ 00:03:46])"
+          "source": "[Courtney Fricke — nYQaov_liDw @ 00:03:46]"
         },
         {
           "label": "New Orleans code violations paid",
@@ -5591,7 +5596,7 @@
           "value": "$35,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Steve Kerry reports paying the existing code violations; a separate $30,000 assessment threatened closing but was removed after title contacted the city.",
-          "source": "Courtney Fricke ([2agNOU2taXA @ 00:17:26])"
+          "source": "[Courtney Fricke — 2agNOU2taXA @ 00:17:26]"
         }
       ],
       "sections": [
@@ -6130,7 +6135,7 @@
           "relevance": "Fricke's testimony on prioritizing resolution capacity over premature lead-generation scale."
         }
       ],
-      "revision": "cc8db63a95dd72a2"
+      "revision": "b58f3e1cef944391"
     },
     {
       "id": "Q11",
@@ -6144,7 +6149,7 @@
       "subtitle": "Heirs' property education and resolution, USDA FSA resources, Louisiana guidance, homeownership preservation, successor-in-interest training, Florida probate pitfalls, recorded title searches, hidden liens, and tax-sale due diligence",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners separate inherited ownership, recorded title, and mortgage liability. Their common starting point is the acquisition deed, the complete family tree, and the debts and conditions affecting the property. Richardson searches owner names; the Clerk-Recorder distinguishes deeds from deeds of trust; Reynolds reconstructs families through archives. Gibbs quotes $100–$150 for preliminary professional searches, while Nicoletti usually quotes four to eight weeks for Florida summary administration. Fullmer pursues difficult interests when the equity supports curative work; housing and agricultural practitioners emphasize retention, shared governance, and successor servicing rights. Goldovansky negotiates governmental claims that Fullmer often avoids on a short holding cycle. Their failure stories expose hidden relatives, wetlands, municipal charges, missing originals, and probate orders that still do not deliver an insurable closing.",
+      "executive_summary": "The practitioners separate inherited ownership, recorded title, and mortgage liability. Their common starting point is the acquisition deed, the complete family tree, and the debts and conditions affecting the property. Richardson searches owner names; the Clerk-Recorder distinguishes deeds from deeds of trust; Reynolds reconstructs families through archives. Gibbs quotes $100–$150 for preliminary professional searches, while Nicoletti usually quotes four to eight weeks for Florida summary administration. Fullmer pursues difficult interests when the equity supports curative work; housing and agricultural practitioners emphasize retention, shared governance, and successor servicing rights. Goldovansky negotiates governmental claims that Fullmer often avoids on a short holding cycle. Their failure stories expose hidden relatives, wetlands, municipal charges, missing originals, and probate orders that still do not deliver an insurable closing. [LSBA Access To Justice — 59C1meISvlc @ 00:47:45]",
       "key_metrics": [
         {
           "label": "Preliminary professional title search",
@@ -6152,7 +6157,7 @@
           "value": "$100–$150",
           "confidence": "attributed_practitioner_claim",
           "context": "Jamel Gibbs gives this approximate provider-dependent price for a preliminary search, distinguishing early screening from the full search and purchase process.",
-          "source": "Jamel Gibbs ([TWPIHeWyybg @ 00:04:30])"
+          "source": "[Jamel Gibbs — TWPIHeWyybg @ 00:04:30]"
         },
         {
           "label": "Florida summary-administration planning range",
@@ -6160,7 +6165,7 @@
           "value": "4–8 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Al Nicoletti gives this usual quoted range for summary administration, with county, judge, clerk, and seasonal differences affecting timing.",
-          "source": "Logan Fullmer ([onebNbNQSBM @ 00:24:21])"
+          "source": "[Logan Fullmer — onebNbNQSBM @ 00:24:21]"
         },
         {
           "label": "Late environmental cost that killed a probate deal",
@@ -6168,7 +6173,7 @@
           "value": "$50,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Al Nicoletti recounts the investor reporting this wetlands-related resolution cost the day after authorizing four waterfall probate filings.",
-          "source": "Courtney Fricke ([pQwwvYbUYrU @ 00:02:00])"
+          "source": "[Courtney Fricke — pQwwvYbUYrU @ 00:02:00]"
         },
         {
           "label": "Quoted mortgage-release work",
@@ -6176,7 +6181,7 @@
           "value": "$150–$175 all-in",
           "confidence": "attributed_practitioner_claim",
           "context": "Alex Goldovansky quotes this lender-dependent range for release work; private creditors and deceased lenders can be more difficult, and some cases cannot be resolved.",
-          "source": "Logan Fullmer ([lKsfBAioCYU @ 00:27:03])"
+          "source": "[Logan Fullmer — lKsfBAioCYU @ 00:27:03]"
         }
       ],
       "sections": [
@@ -6715,7 +6720,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "9bd977491036ade6"
+      "revision": "0c5b4ad342bace13"
     },
     {
       "id": "Q12",
@@ -6729,7 +6734,7 @@
       "subtitle": "Regrid parcel coverage, API sandbox, datasets, filters, import troubleshooting, ArcGIS exports and feature services; DataTree ownership searches, portfolio owners, legal descriptions, title vesting, title research, abstractor services and tax verification; real estate APIs, nationwide property research, heir hunting and starting a genealogy business.",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Regrid’s demonstrators, REtipster’s Seth, and the heir hunters make identification, record coverage, and verification central to their work. Regrid supplies parcel search, filtering, imports, and mapping delivery; Seth shows nationwide owner searches, document retrieval, and tax checks. Amy Moyes pursues Eileen Holmes’s roughly £140,000 estate while certificates are outstanding, ultimately reporting 18 signed maternal heirs. Execution has separate clocks and costs: Regrid’s sandbox token lasts at most 30 days, while Seth reports 24–48 hours for abstractor retrieval. The alternatives matter: static exports versus feature services, convenient reports versus direct tax inquiries, and Amy’s competitive gamble versus Gareth Langford’s search for a quick, modest-value case. Vanessa Bland’s failed first business adds the commercial lesson: research skill alone did not supply marketing, adequate pricing, or staying power.",
+      "executive_summary": "Regrid’s demonstrators, REtipster’s Seth, and the heir hunters make identification, record coverage, and verification central to their work. Regrid supplies parcel search, filtering, imports, and mapping delivery; Seth shows nationwide owner searches, document retrieval, and tax checks. Amy Moyes pursues Eileen Holmes’s roughly £140,000 estate while certificates are outstanding, ultimately reporting 18 signed maternal heirs. Execution has separate clocks and costs: Regrid’s sandbox token lasts at most 30 days, while Seth reports 24–48 hours for abstractor retrieval. The alternatives matter: static exports versus feature services, convenient reports versus direct tax inquiries, and Amy’s competitive gamble versus Gareth Langford’s search for a quick, modest-value case. Vanessa Bland’s failed first business adds the commercial lesson: research skill alone did not supply marketing, adequate pricing, or staying power. [REtipster — 2ThZ61aal9k @ 00:04:38]",
       "key_metrics": [
         {
           "label": "Sandbox token lifespan",
@@ -6737,7 +6742,7 @@
           "value": "Maximum 30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Regrid’s sandbox demonstrator describes the generated trial token’s expiration and the product limits displayed alongside it.",
-          "source": "Regrid ([RVakKAvFa_M @ 00:01:41])"
+          "source": "[Regrid — RVakKAvFa_M @ 00:01:41]"
         },
         {
           "label": "Portfolio-filter viewing surcharge",
@@ -6745,7 +6750,7 @@
           "value": "$0.25 per record",
           "confidence": "attributed_practitioner_claim",
           "context": "Seth reports this additional premium-filter charge upon viewing results, not merely exporting them, with 4,108 results visible in the example.",
-          "source": "REtipster ([9RvXCiHUzlo @ 00:03:16])"
+          "source": "[REtipster — 9RvXCiHUzlo @ 00:03:16]"
         },
         {
           "label": "Eileen Holmes signed beneficiaries",
@@ -6753,7 +6758,7 @@
           "value": "18 signed maternal heirs",
           "confidence": "attributed_practitioner_claim",
           "context": "Amy reports that 18 maternal heirs have signed with Finders International so far; the estate is described as worth around £140,000.",
-          "source": "Ancestry ([ClFseOLAURA @ 00:33:40])"
+          "source": "[Ancestry — ClFseOLAURA @ 00:33:40]"
         },
         {
           "label": "Accepted import match rate",
@@ -6761,7 +6766,7 @@
           "value": "97%",
           "confidence": "attributed_practitioner_claim",
           "context": "After geocoding and matching by latitude and longitude, Regrid’s demonstrator accepts the example’s 97% match rate and finishes importing.",
-          "source": "Regrid ([VAtPDJ1KDjw @ 00:10:20])"
+          "source": "[Regrid — VAtPDJ1KDjw @ 00:10:20]"
         }
       ],
       "sections": [
@@ -7296,11 +7301,11 @@
           "relevance": "Practitioner testimony distinguishing the Advanced Search delinquency filter from collector-sourced tax status."
         }
       ],
-      "revision": "2c5e70f2144d2a58"
+      "revision": "529f04dad30e99c7"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 67398,
+  "total_word_count": 67454,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol001_heir_hunting_corpus.json.",
-  "updated_at": "2026-11-24T15:53:32Z"
+  "updated_at": "2026-11-25T14:39:48Z"
 }

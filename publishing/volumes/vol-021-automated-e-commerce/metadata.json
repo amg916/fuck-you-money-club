@@ -60,7 +60,7 @@
   "title": "AUTOMATED E-COMMERCE",
   "subtitle": "Authorized-dealer dropshipping on $1,000-plus US brands, supplier accounts won by persistent outreach, contribution margin before CAC, landed cost beyond the invoice, a shorter cash cycle, register-first sales tax, tested 3PLs, scam-proof automation, budgeted returns, AI support with human refund gates, feed-first Google Shopping, and scaling on CAC payback",
   "chapter_count": 12,
-  "total_word_count": 73095,
+  "total_word_count": 73256,
   "expert_youtube_link_count": 207,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:37Z",
+  "provenance_verification": {
+    "volume_id": "vol-021-automated-e-commerce",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "0f1b13a422cf1f51ba59b0a2c4286384b7ecf36a4daced9f6078ba1cbbe7eb94",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners running authorized-dealer stores converge on one model: list $1,000-plus products from established US bran",
+        "references": [
+          {
+            "channel": "built with ali",
+            "video_id": "pbk_t9e4Xpo",
+            "cited_sec": 1397,
+            "ceil_bound": 2387,
+            "lexical_overlap": 33
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Single-Month Store Revenue vs Ad Spend About $207,953 revenue on $4,376.72 ad spend (about 47.5x ROAS) Student Kenny's d",
+        "references": [
+          {
+            "channel": "Asonjf",
+            "video_id": "91zki-xXArY",
+            "cited_sec": 2262,
+            "ceil_bound": 2455,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Realistic Net Margin on Gross Revenue 15-20% net of all gross revenue After COGS, ads, website subscription, apps, VA, c",
+        "references": [
+          {
+            "channel": "Joe Verschoor",
+            "video_id": "5jY7d_1m1t0",
+            "cited_sec": 373,
+            "ceil_bound": 656,
+            "lexical_overlap": 17
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "First High-Ticket Store Run $14k first sale, $177k in the next 39 days, about $4.7M in 16 months Brook Hiddink's sauna a",
+        "references": [
+          {
+            "channel": "Theo Clarke Podcast",
+            "video_id": "8V2vAoy6GNA",
+            "cited_sec": 221,
+            "ceil_bound": 3435,
+            "lexical_overlap": 23
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Multi-Year Store Sales and Peak Month $8.3M in under 4 years; best month $474k Natan's US-supplier store started Februar",
+        "references": [
+          {
+            "channel": "Natan",
+            "video_id": "YHmvKbjg81E",
+            "cited_sec": 28,
+            "ceil_bound": 1046,
+            "lexical_overlap": 22
+          }
+        ]
+      }
+    ]
+  }
 }

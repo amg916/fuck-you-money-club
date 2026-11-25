@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Mineral-rights practitioners treat the division order as the operator's statement of your decimal interest, not a lease amendment, and agree that the decimal gets rebuilt before anything is signed: net mineral acres divided by unit acres times lease royalty rate. Matt Sands runs 160/1280 x 18.75% to 0.0234375; Royalty Clerk, NARO, Steven Hatcher and Mineral View run parallel checks and tell owners to demand the operator's working in writing when numbers diverge. The W-9 goes back no matter what to dodge roughly 28% backup withholding. The split is over the paper itself: Blue Mesa Minerals swaps in the NADOA model form, which nearly all of about 130 operators accept, while Oklahoma attorney Richard Winblad says never sign even that form, citing Hull v. Sun Refining, attorney fees, and 12% compounded interest on late pay.
+Mineral-rights practitioners treat the division order as the operator's statement of your decimal interest, not a lease amendment, and agree that the decimal gets rebuilt before anything is signed: net mineral acres divided by unit acres times lease royalty rate. Matt Sands runs 160/1280 x 18.75% to 0.0234375; Royalty Clerk, NARO, Steven Hatcher and Mineral View run parallel checks and tell owners to demand the operator's working in writing when numbers diverge. The W-9 goes back no matter what to dodge roughly 28% backup withholding. The split is over the paper itself: Blue Mesa Minerals swaps in the NADOA model form, which nearly all of about 130 operators accept, while Oklahoma attorney Richard Winblad says never sign even that form, citing Hull v. Sun Refining, attorney fees, and 12% compounded interest on late pay. [Royalty Clerk — blbomhUd0sA @ 00:02:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Pooled-Unit Decimal Benchmark | 0.0234375 (160 net mineral acres / 1,280-acre unit x 18.75% royalty) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([tJr4jiz31fw @ 00:15:50]) |
-| Cost of a Half-Size Decimal | $781.25 per month, $9,375 per year, $187,500 over 20 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mineral View ([KYu7M4t5LAk @ 00:02:08]) |
-| NADOA Model Form Acceptance Rate | Problems with maybe 2 of about 130 operators | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Blue Mesa Minerals ([SfX6ycoYg24 @ 00:06:26]) |
-| Oklahoma Late-Payment Interest | 12 percent, compounded annually | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Richard Winblad ([iD4uCjptCXM @ 00:09:58]) |
+| Pooled-Unit Decimal Benchmark | 0.0234375 (160 net mineral acres / 1,280-acre unit x 18.75% royalty) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — tJr4jiz31fw @ 00:15:50] |
+| Cost of a Half-Size Decimal | $781.25 per month, $9,375 per year, $187,500 over 20 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mineral View — KYu7M4t5LAk @ 00:02:08] |
+| NADOA Model Form Acceptance Rate | Problems with maybe 2 of about 130 operators | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Blue Mesa Minerals — SfX6ycoYg24 @ 00:06:26] |
+| Oklahoma Late-Payment Interest | 12 percent, compounded annually | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Richard Winblad — iD4uCjptCXM @ 00:09:58] |
 
 ## Section 1: The Practitioner Consensus — The Decimal Is the Document
 

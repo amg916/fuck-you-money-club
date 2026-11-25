@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Carrier-side operators and broker-watchers converge on one message: the $75,000 broker security floor finally has teeth. From January 16, 2026, BMC-85 trust money must sit in cash, irrevocable letters of credit from federally insured depository institutions, or Treasury bonds, and a broker that drops under $75,000 and fails to replenish within seven calendar days faces suspension. Nobody treats that as a reason to stop vetting: FMCSA will not text a carrier when a bond drains, so operators pull SAFER, confirm BMC-84/85 status, call the bond agency, and watch days-to-pay trends. Transportli's data shows only about 22% of 114,000-plus granted broker authorities remain active. Disagreement runs over whether the rule is overdue bare minimum, whether bonds change at all, and whether rate transparency helps or backfires on carriers.
+Carrier-side operators and broker-watchers converge on one message: the $75,000 broker security floor finally has teeth. From January 16, 2026, BMC-85 trust money must sit in cash, irrevocable letters of credit from federally insured depository institutions, or Treasury bonds, and a broker that drops under $75,000 and fails to replenish within seven calendar days faces suspension. Nobody treats that as a reason to stop vetting: FMCSA will not text a carrier when a bond drains, so operators pull SAFER, confirm BMC-84/85 status, call the bond agency, and watch days-to-pay trends. Transportli's data shows only about 22% of 114,000-plus granted broker authorities remain active. Disagreement runs over whether the rule is overdue bare minimum, whether bonds change at all, and whether rate transparency helps or backfires on carriers. [Trucking Made Successful — iwQkqbEBCrM @ 00:04:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Broker financial security floor and replenish window | $75,000 floor; 7 calendar days to replenish after FMCSA notice | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Trucking Made Successful ([iwQkqbEBCrM @ 00:01:54]) |
-| Broker authorities still active | About 22% (roughly 25,000 active of 114,000+ ever granted) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Transportli ([HRlIiVKracc @ 00:00:00]) |
-| Broker revocation notices in 2024 | 4,768 notices, 4.4 times the roughly 1,100 issued in 2016 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Transportli ([HRlIiVKracc @ 00:00:39]) |
-| Dead DOT number fix time after press escalation | 16 hours 26 minutes versus almost 3 months through normal channels | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jim Campbell - Official Trucking Channel ([misVtmF2XjA @ 00:08:44]) |
+| Broker financial security floor and replenish window | $75,000 floor; 7 calendar days to replenish after FMCSA notice | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Trucking Made Successful — iwQkqbEBCrM @ 00:01:54] |
+| Broker authorities still active | About 22% (roughly 25,000 active of 114,000+ ever granted) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Transportli — HRlIiVKracc @ 00:00:00] |
+| Broker revocation notices in 2024 | 4,768 notices, 4.4 times the roughly 1,100 issued in 2016 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Transportli — HRlIiVKracc @ 00:00:39] |
+| Dead DOT number fix time after press escalation | 16 hours 26 minutes versus almost 3 months through normal channels | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jim Campbell - Official Trucking Channel — misVtmF2XjA @ 00:08:44] |
 
 ## Section 1: The Practitioner Consensus
 

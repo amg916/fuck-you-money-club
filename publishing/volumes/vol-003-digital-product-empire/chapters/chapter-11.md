@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Build around a specific reader problem, publish a repeatable format, and use email to sell more than access to another issue. Nicolas Cole prioritizes positioning and Substack discovery; beehiiv's growth demonstration combines social distribution, recommendations, and a seven-day lead magnet. Its advertising tutorials show offer selection, placement, expiry, and reporting. AshuRex reports $1,419.65 over four months, while Stack Receipts shows why advertising averages can fall below software costs. Write • Build • Scale favors narrow mini courses and transformation-led coaching; Matt McGarry favors short live cohorts sold before production. Platform economics remain contested: revenue-share critics emphasize Substack's 10%, whereas Cole values the readers it brings. Free-plan advertising access, cohort duration, and the merits of recorded products also divide the playbooks.
+Build around a specific reader problem, publish a repeatable format, and use email to sell more than access to another issue. Nicolas Cole prioritizes positioning and Substack discovery; beehiiv's growth demonstration combines social distribution, recommendations, and a seven-day lead magnet. Its advertising tutorials show offer selection, placement, expiry, and reporting. AshuRex reports $1,419.65 over four months, while Stack Receipts shows why advertising averages can fall below software costs. Write • Build • Scale favors narrow mini courses and transformation-led coaching; Matt McGarry favors short live cohorts sold before production. Platform economics remain contested: revenue-share critics emphasize Substack's 10%, whereas Cole values the readers it brings. Free-plan advertising access, cohort duration, and the merits of recorded products also divide the playbooks. [Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:02:09]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| AshuRex newsletter earnings | $1,419.65 over four months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AshuRex ([Pv4BDrAVY-o @ 00:00:00]) |
-| McGarry live-cohort revenue | $2.1 million across six live cohorts over two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt McGarry - GrowLetter ([1JVlUJAc6to @ 00:02:09]) |
-| Cole's Substack acquisition share | Over 50% from inside Substack's ecosystem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nicolas Cole ([RaVsgiJeovE @ 00:12:49]) |
-| Claimed advertising offer window | Up to five offers at once; five days to publish | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | beehiiv ([ELxfeUy81Vk @ 00:00:57]) |
+| AshuRex newsletter earnings | $1,419.65 over four months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AshuRex — Pv4BDrAVY-o @ 00:00:00] |
+| McGarry live-cohort revenue | $2.1 million across six live cohorts over two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt McGarry - GrowLetter — 1JVlUJAc6to @ 00:02:09] |
+| Cole's Substack acquisition share | Over 50% from inside Substack's ecosystem | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nicolas Cole — RaVsgiJeovE @ 00:12:49] |
+| Claimed advertising offer window | Up to five offers at once; five days to publish | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [beehiiv — ELxfeUy81Vk @ 00:00:57] |
 
 ## The Practitioner Consensus
 

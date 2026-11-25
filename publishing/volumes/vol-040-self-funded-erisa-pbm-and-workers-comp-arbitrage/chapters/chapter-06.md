@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one diagnosis: the PBM profits in the gap between what the plan is billed and what the pharmacy is paid, and percentage discounts off AWP hide that gap. Dr. Eric Bricker's amlodipine math shows a plan paying 48 cents for a drug acquired at 1.9 cents, roughly 25 times cost, while Jim Lodge cites an almost 500% markup in the Johnson & Johnson case. Rebate pass-through pledges leak through PBM-owned GPOs and rebate aggregators, and rebates fell from 48% to 13% of PBM profit. Operators fight back with absolute-price benchmarks, quarterly discount audits that recover 10 to 40%, five core contract clauses, and specialty carve-outs. Practitioners split on whether pass-through contracts fix the problem or simply move it: SmithRx and Cora Opsahl argue that fixed guarantees still trap sponsors inside pass-through deals.
+Practitioners converge on one diagnosis: the PBM profits in the gap between what the plan is billed and what the pharmacy is paid, and percentage discounts off AWP hide that gap. Dr. Eric Bricker's amlodipine math shows a plan paying 48 cents for a drug acquired at 1.9 cents, roughly 25 times cost, while Jim Lodge cites an almost 500% markup in the Johnson & Johnson case. Rebate pass-through pledges leak through PBM-owned GPOs and rebate aggregators, and rebates fell from 48% to 13% of PBM profit. Operators fight back with absolute-price benchmarks, quarterly discount audits that recover 10 to 40%, five core contract clauses, and specialty carve-outs. Practitioners split on whether pass-through contracts fix the problem or simply move it: SmithRx and Cora Opsahl argue that fixed guarantees still trap sponsors inside pass-through deals. [PBM Insider — o57C9bK5ouI @ 00:00:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Generic Spread Multiplier | ~25x (48 cents billed vs 1.9 cents acquisition) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([0XFk1m3yGuY @ 00:03:09]) |
-| High-Cost Drug Markup in J&J Fiduciary Case | Almost 500% average markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PBM Insider ([o57C9bK5ouI @ 00:01:20]) |
-| Rebates as Share of PBM Profit | 48% (2012) to 13% (2023) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([yFJFnewKqw4 @ 00:08:25]) |
-| PBM Audit Overcharge Findings | 30-40% overcharges | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Relentless Health Value ([xHAyQelFkf8 @ 00:16:37]) |
+| Generic Spread Multiplier | ~25x (48 cents billed vs 1.9 cents acquisition) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — 0XFk1m3yGuY @ 00:03:09] |
+| High-Cost Drug Markup in J&J Fiduciary Case | Almost 500% average markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PBM Insider — o57C9bK5ouI @ 00:01:20] |
+| Rebates as Share of PBM Profit | 48% (2012) to 13% (2023) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — yFJFnewKqw4 @ 00:08:25] |
+| PBM Audit Overcharge Findings | 30-40% overcharges | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Relentless Health Value — xHAyQelFkf8 @ 00:16:37] |
 
 ## Section 1: The Practitioner Consensus
 

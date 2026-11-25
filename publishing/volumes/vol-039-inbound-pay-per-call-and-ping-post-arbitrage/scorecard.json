@@ -26,13 +26,13 @@
     "low": 92,
     "high": 98
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Ringba — 4kaOQgGnpJo @ 00:07:21].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 24/25. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers.",
-    "profit_margin_potential": "Profit Margin Potential: 24/25. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers.",
-    "team_efficiency": "Team Efficiency: 20/20. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers.",
-    "startup_accessibility": "Startup Accessibility: 14/15. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers.",
-    "automation_potential": "Automation Potential: 13/15. Ringba real-time bidding call trees pair high-intent search/social inbound callers with licensed insurance, mass-tort legal, and emergency-service buyer floors on 90-second duration triggers."
+    "revenue_potential": "Revenue Potential: 24/25. Retained fee band $110,000–$825,000 USD/yr (gross $200,000–$1,500,000 USD/yr at 55% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 15–32% (27.27–58.18% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 20/20. Pod headcount 3 (1 FT + 2 contractors).",
+    "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $8,000–$45,000 USD with 1–3 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 91%."
   },
   "economics": {
     "gross_revenue_range": "$200,000–$1,500,000 USD annually",

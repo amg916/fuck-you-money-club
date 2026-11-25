@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners wiring prediction-market terminals agree on a split stack: Kalshi for the regulated, KYC'd, fiat-funded US account with a free documented API, Polymarket for crypto-native volume that Part Time Larry pegs at at least ten times Kalshi's, and a normalization layer because the two venues share almost no IDs, field names, or order-book shapes. The street mechanics are concrete: 200-event cursor pages, cached SQLite scrapes, bearer-token websockets, fill-or-kill orders priced high to mimic market orders, and RSA keys kept in .env files. Predictify's free tier gives 25,000 credits and seven days of history; Builder costs $48.88 a month. Disagreement centers on whether to buy a cross-venue layer (Predictify versus Codex) and whether LLMs can trade at all: Part Time Larry and OngPredicts pipe model output toward order flow, while Three Markets watched AI portfolios bleed and suggested counter-trading them.
+Practitioners wiring prediction-market terminals agree on a split stack: Kalshi for the regulated, KYC'd, fiat-funded US account with a free documented API, Polymarket for crypto-native volume that Part Time Larry pegs at at least ten times Kalshi's, and a normalization layer because the two venues share almost no IDs, field names, or order-book shapes. The street mechanics are concrete: 200-event cursor pages, cached SQLite scrapes, bearer-token websockets, fill-or-kill orders priced high to mimic market orders, and RSA keys kept in .env files. Predictify's free tier gives 25,000 credits and seven days of history; Builder costs $48.88 a month. Disagreement centers on whether to buy a cross-venue layer (Predictify versus Codex) and whether LLMs can trade at all: Part Time Larry and OngPredicts pipe model output toward order flow, while Three Markets watched AI portfolios bleed and suggested counter-trading them. [OngPredicts — OEhjqCpa1Uw @ 00:04:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Predictify cross-venue coverage | 16 prediction-market venues through one normalized API | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OngPredicts ([HtGMBJ7ynjs @ 00:03:51]) |
-| Predictify Builder plan pricing | $48.88 per month for 500,000 credits; free plan 25,000 credits and 7 days of history | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OngPredicts ([OEhjqCpa1Uw @ 00:07:59]) |
-| Kalshi full-catalog load time | 193 seconds for 30,000 events cold; 1.5 seconds from cache | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Part Time Larry ([Ib0BEFKAvn0 @ 00:14:47]) |
-| Perplexity structured-output reliability | Works about 90% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Part Time Larry ([Ib0BEFKAvn0 @ 00:22:52]) |
+| Predictify cross-venue coverage | 16 prediction-market venues through one normalized API | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OngPredicts — HtGMBJ7ynjs @ 00:03:51] |
+| Predictify Builder plan pricing | $48.88 per month for 500,000 credits; free plan 25,000 credits and 7 days of history | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OngPredicts — OEhjqCpa1Uw @ 00:07:59] |
+| Kalshi full-catalog load time | 193 seconds for 30,000 events cold; 1.5 seconds from cache | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Part Time Larry — Ib0BEFKAvn0 @ 00:14:47] |
+| Perplexity structured-output reliability | Works about 90% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Part Time Larry — Ib0BEFKAvn0 @ 00:22:52] |
 
 ## The Practitioner Consensus
 

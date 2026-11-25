@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Seven practitioner channels, led by Tower Genius, converge on one point: the fine print, not the rent, sets the value of a cell site. A right of first refusal chilled a Tower Genius sale to three bids out of six, while a client who struck it was later offered over $200,000 above their best offer. Perpetual easements run with the land, leave the next owner an access encumbrance with zero income, and lower building NOI. Street numbers: buyers discount streams 12 to 15 percent, pay 24-25x on AT&T versus about 5x on US Cellular, hide four-month clawbacks, while tower companies push 0.99 percent escalators. Disagreements: Self Storage Income calls $3,500 a month not worth the lost control, SiteBid pitches 99-year easements as higher-payout and control-preserving, and Furlo asks buyers for a ROFR in their own favor.
+Seven practitioner channels, led by Tower Genius, converge on one point: the fine print, not the rent, sets the value of a cell site. A right of first refusal chilled a Tower Genius sale to three bids out of six, while a client who struck it was later offered over $200,000 above their best offer. Perpetual easements run with the land, leave the next owner an access encumbrance with zero income, and lower building NOI. Street numbers: buyers discount streams 12 to 15 percent, pay 24-25x on AT&T versus about 5x on US Cellular, hide four-month clawbacks, while tower companies push 0.99 percent escalators. Disagreements: Self Storage Income calls $3,500 a month not worth the lost control, SiteBid pitches 99-year easements as higher-payout and control-preserving, and Furlo asks buyers for a ROFR in their own favor. [Tower Genius — H0Q5FZ_5RWA @ 00:04:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| ROFR Bid Participation | 3 of 6 solicited buyers bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tower Genius ([5MqJqF4hVEQ @ 00:01:28]) |
-| ROFR Removal Premium | Over $200,000 on top of the best offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tower Genius ([H0Q5FZ_5RWA @ 00:04:14]) |
-| AT&T vs US Cellular Buyout Multiple | 24-25x for AT&T versus about 5x for US Cellular | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | James Furlo \| Furlo Capital ([bk4EnTlbPdA @ 00:11:22]) |
-| Expert-Negotiated Buyout Lift | Additional 35 percent on a seven-figure offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tower Genius ([SLOz0FJW1ew @ 00:01:57]) |
+| ROFR Bid Participation | 3 of 6 solicited buyers bid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — 5MqJqF4hVEQ @ 00:01:28] |
+| ROFR Removal Premium | Over $200,000 on top of the best offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — H0Q5FZ_5RWA @ 00:04:14] |
+| AT&T vs US Cellular Buyout Multiple | 24-25x for AT&T versus about 5x for US Cellular | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | James Furlo \| [Furlo Capital — bk4EnTlbPdA @ 00:11:22] |
+| Expert-Negotiated Buyout Lift | Additional 35 percent on a seven-figure offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — SLOz0FJW1ew @ 00:01:57] |
 
 ## 1. The Practitioner Consensus: ROFR, Perpetual Easements and Who Controls the Dirt
 
@@ -134,12 +134,12 @@ Control is the slow-burn loss. Self Storage Income runs three or four towers, on
 
 ## Action Checklist
 
-- [ ] Strike the right of first refusal in a new lease or amendment, or swap in hybrid language carriers have accepted, so buyout buyers will compete later (Tower Genius, H0Q5FZ_5RWA @ 00:03:22).
-- [ ] On a rooftop renewal, define the leased square footage in writing and avoid 30 to 50 year terms that remove a future owner's renegotiation leverage (Tower Genius, WlOtjvRO-jU @ 00:01:06).
-- [ ] Structure revenue share as a percentage of tower company receipts with a broad bucket and a yearly reconciliation right instead of a flat per-tenant fee (Vertical Consultants, eJhWsOIzk6A @ 00:01:23).
-- [ ] Before signing the option agreement, check market rate and escalations, who pays utilities and taxes, and whether the carrier gets unlimited expansion rights (Nexus Towers, xSsNtRvjHBg @ 00:01:56).
-- [ ] Shop a buyout to several buyers, narrow from five to two, and push back on price because many buyers will reopen underwriting when asked (James Furlo | Furlo Capital, bk4EnTlbPdA @ 00:18:08).
-- [ ] In a perpetual easement sale, negotiate the financial terms, lease conditions and any reversion clauses carefully before signing (SiteBid Infrastructure, EsfznycDU6I @ 00:02:00).
+- [ ] Strike the right of first refusal in a new lease or amendment, or swap in hybrid language carriers have accepted, so buyout buyers will compete later (Tower Genius, H0Q5FZ_5RWA @ 00:03:22). [Tower Genius — H0Q5FZ_5RWA @ 00:04:14]
+- [ ] On a rooftop renewal, define the leased square footage in writing and avoid 30 to 50 year terms that remove a future owner's renegotiation leverage (Tower Genius, WlOtjvRO-jU @ 00:01:06). [Tower Genius — WlOtjvRO-jU @ 00:01:23]
+- [ ] Structure revenue share as a percentage of tower company receipts with a broad bucket and a yearly reconciliation right instead of a flat per-tenant fee (Vertical Consultants, eJhWsOIzk6A @ 00:01:23). [Vertical Consultants — eJhWsOIzk6A @ 00:01:05]
+- [ ] Before signing the option agreement, check market rate and escalations, who pays utilities and taxes, and whether the carrier gets unlimited expansion rights (Nexus Towers, xSsNtRvjHBg @ 00:01:56). [Nexus Towers — xSsNtRvjHBg @ 00:02:26]
+- [ ] Shop a buyout to several buyers, narrow from five to two, and push back on price because many buyers will reopen underwriting when asked (James Furlo | Furlo Capital, bk4EnTlbPdA @ 00:18:08). [Tower Genius — Z2FKmFdZgvA @ 00:02:56]
+- [ ] In a perpetual easement sale, negotiate the financial terms, lease conditions and any reversion clauses carefully before signing (SiteBid Infrastructure, EsfznycDU6I @ 00:02:00). [SiteBid Infrastructure — EsfznycDU6I @ 00:01:15]
 
 ## Statutory & Primary Authorities
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Note buyers, from boutique shops to a $600-700M NPL desk, agree that non-performing mortgage paper trades cheap because banks refuse partial payments and dump defaults at 25-60% of value. They also report that most defaults trace to a life event and that many of those borrowers can be brought back to paying. The operator consensus is to buy first-position, secured, single-family collateral with deep equity. Hire a licensed servicer. Then exit through the borrower via forbearance, modification and resale rather than foreclosure. Street pricing runs from 96 cents for scratch-and-dent paper down to roughly 40 cents at notice of sale, and PPR prices off the lower of UPB or property value. Reported results include 90% reperformance, an 11.5% average yield and a 20% IRR on a 189-loan trade. Practitioners split on whether NPL foreclose-and-flip suits beginners and whether to buy notes directly or through a fund.
+Note buyers, from boutique shops to a $600-700M NPL desk, agree that non-performing mortgage paper trades cheap because banks refuse partial payments and dump defaults at 25-60% of value. They also report that most defaults trace to a life event and that many of those borrowers can be brought back to paying. The operator consensus is to buy first-position, secured, single-family collateral with deep equity. Hire a licensed servicer. Then exit through the borrower via forbearance, modification and resale rather than foreclosure. Street pricing runs from 96 cents for scratch-and-dent paper down to roughly 40 cents at notice of sale, and PPR prices off the lower of UPB or property value. Reported results include 90% reperformance, an 11.5% average yield and a 20% IRR on a 189-loan trade. Practitioners split on whether NPL foreclose-and-flip suits beginners and whether to buy notes directly or through a fund. [7e Investments — El1w73FgjM0 @ 00:08:35]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| NPL Reperformance Rate | About 90% reperform; under 5% liquidated | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Preferred Trust ([nauUgmh1YZg @ 00:08:27]) |
-| Seasoned Portfolio Average Yield | 11.5% average yield | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Investor Fuel - Real Estate Mastermind ([VrGeElvxk5E @ 00:17:02]) |
-| 189-Loan NPL Trade IRR | About 20% IRR, about $8M gross profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PPR Capital Management ([DEk2gIFHJiM @ 00:21:34]) |
-| DIY vs. Fund Return Spread | DIY 12-18% (NPLs up to 40-50%) vs. fund 8-12% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Paperstac ([EdBetMgLDeQ @ 00:06:20]) |
+| NPL Reperformance Rate | About 90% reperform; under 5% liquidated | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Preferred Trust — nauUgmh1YZg @ 00:08:27] |
+| Seasoned Portfolio Average Yield | 11.5% average yield | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Investor Fuel - Real Estate Mastermind — VrGeElvxk5E @ 00:17:02] |
+| 189-Loan NPL Trade IRR | About 20% IRR, about $8M gross profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PPR Capital Management — DEk2gIFHJiM @ 00:21:34] |
+| DIY vs. Fund Return Spread | DIY 12-18% (NPLs up to 40-50%) vs. fund 8-12% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Paperstac — EdBetMgLDeQ @ 00:06:20] |
 
 ## The Practitioner Consensus
 
@@ -137,7 +137,7 @@ Even the passive route has trapdoors. Rick Allen and TJ Osterman describe note i
 - [ ] Build deal flow beyond the exchanges: post your buy criteria in Facebook buy/sell groups and ask foreclosure attorneys and loan servicers which clients are selling portfolios [Fusion Notes — PXDW2SqUfMA @ 00:01:19].
 - [ ] Price every tape off the lower of UPB or property value, targeting 80 to 90 cents of UPB on equity loans and about 70 cents of value on upside-down loans [PPR Capital Management — DEk2gIFHJiM @ 00:14:14].
 - [ ] Run diligence before closing: order a BPO, review payment history and last payment, and confirm insurance is in place and taxes are current [Colin Whitenack | Real Estate & Investing — gxiK62dzE34 @ 00:00:16].
-- [ ] Close with an assignment and allonge, then board the loan with a licensed servicer [Sierra Davis — UimgP_cJydU @ 00:33:40].
+- [ ] Close with an assignment and allonge, then board the loan with a licensed servicer [Sierra Davis — UimgP_cJydU @ 00:37:13].
 - [ ] Open borrower calls to build rapport and gather intel using the script: What happened? Where are you now? What do you want to do? [FIXnotes | Non-Performing Note Investing — lxjMbDIOEGw @ 00:06:48].
 - [ ] Run a 6-month forbearance or trial plan, convert it to a loan modification with arrears wrapped to the end or paid quarterly, then resell the reperformed note [Preferred Trust — nauUgmh1YZg @ 00:05:15].
 

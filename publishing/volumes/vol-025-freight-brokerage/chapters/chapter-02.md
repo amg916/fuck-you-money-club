@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the MC number is the entry ticket: apply through FMCSA's registration system, pay $300 per authority type, post $75,000 in security via a BMC-84 surety bond or BMC-85 trust, and file a BOC-3 process agent. Since January 16, 2026, security dropping below $75,000 can trigger suspension, with 7 business days to restore it. Bond premiums run $900 to $9,000 based on owner credit. On 49 CFR 371.3, carriers and a state DOT cop agree the records rule is weakly enforced and routinely waived; FMCSA's proposal would require electronic, itemized records within 48 hours. Freight 360, ET Transport and Freight Master Resources push back with margin figures of roughly 8 to 15%, while CDL Shorty and Trucking Justice argue carriers should demand the records.
+Practitioners agree the MC number is the entry ticket: apply through FMCSA's registration system, pay $300 per authority type, post $75,000 in security via a BMC-84 surety bond or BMC-85 trust, and file a BOC-3 process agent. Since January 16, 2026, security dropping below $75,000 can trigger suspension, with 7 business days to restore it. Bond premiums run $900 to $9,000 based on owner credit. On 49 CFR 371.3, carriers and a state DOT cop agree the records rule is weakly enforced and routinely waived; FMCSA's proposal would require electronic, itemized records within 48 hours. Freight 360, ET Transport and Freight Master Resources push back with margin figures of roughly 8 to 15%, while CDL Shorty and Trucking Justice argue carriers should demand the records. [Matt Krause — WsoJiATaDqk @ 00:04:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Broker financial security minimum | $75,000 surety bond or trust fund agreement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FMCSA ([qJ2zB-OEb8o @ 00:08:35]) |
-| Application fee per authority type | $300 per authority type | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Broker Intellect ([5TtQ4-VoZuI @ 00:02:25]) |
-| Surety bond premium range | $900 to $9,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Truckers Authority ([jyVHYDl8PgQ @ 00:17:24]) |
-| Proposed transaction records turnaround | 48 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | thatDOTcop ([9gNEc3GjPKA @ 00:06:41]) |
+| Broker financial security minimum | $75,000 surety bond or trust fund agreement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FMCSA — qJ2zB-OEb8o @ 00:08:35] |
+| Application fee per authority type | $300 per authority type | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Broker Intellect — 5TtQ4-VoZuI @ 00:02:25] |
+| Surety bond premium range | $900 to $9,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Truckers Authority — jyVHYDl8PgQ @ 00:17:24] |
+| Proposed transaction records turnaround | 48 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [thatDOTcop — 9gNEc3GjPKA @ 00:06:41] |
 
 ## Section 1: The Practitioner Consensus
 

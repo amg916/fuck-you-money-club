@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Turo operators who scaled to 100-plus cars agree co-hosting is property management for cars: owners supply vehicles and pay expenses, the operator runs trips, claims, cleaning and guests, then splits revenue. Operator cuts run from Fleeteer's 15% fee and Delano Green's 30% to Max's tiered 35-45% and Demario Mccowan's 40%, with Brandon Bartron charging 30% of gross or $400, whichever is higher. Mccowan and Bartron insist the cut comes off gross, in a signed written agreement, never a handshake. The proof numbers are large: Green clears about $100k monthly profit near 99 cars, Alvin manages 90+ owner cars, and Peak Auto Academy shows a Yukon owner earning a 23% annualized return. The fights are over promising owners profit, which protection plan to run, and whether scale adds profit at all; Green warns more cars does not mean more profit.
+Turo operators who scaled to 100-plus cars agree co-hosting is property management for cars: owners supply vehicles and pay expenses, the operator runs trips, claims, cleaning and guests, then splits revenue. Operator cuts run from Fleeteer's 15% fee and Delano Green's 30% to Max's tiered 35-45% and Demario Mccowan's 40%, with Brandon Bartron charging 30% of gross or $400, whichever is higher. Mccowan and Bartron insist the cut comes off gross, in a signed written agreement, never a handshake. The proof numbers are large: Green clears about $100k monthly profit near 99 cars, Alvin manages 90+ owner cars, and Peak Auto Academy shows a Yukon owner earning a 23% annualized return. The fights are over promising owners profit, which protection plan to run, and whether scale adds profit at all; Green warns more cars does not mean more profit. [Demario Mccowan — b4HG8nxaQlU @ 00:06:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Co-Hosted Car Break-Even Cost | $398 per car per month ($200 payroll + $198 lease, lights and internet) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | King of Rentals ([xCgsQFz-kOM @ 00:02:46]) |
-| Owner Annualized Return on a Co-Hosted Yukon | 23% annualized ($6,770 owner share on $44,680 invested) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Peak Auto Academy ([3kqux9OEEfY @ 00:02:47]) |
-| Monthly Profit at Roughly 99 Cars | Over $100k profit per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Delano Green ([SPoQzQlFhXg @ 00:08:53]) |
-| Claim Arbitrage Spread | $8,000 estimate, $5,500 Turo payout, about $3,500 actual repair | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Car Sharing Jho ([uOTjoNGAa7w @ 00:14:03]) |
+| Co-Hosted Car Break-Even Cost | $398 per car per month ($200 payroll + $198 lease, lights and internet) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [King of Rentals — xCgsQFz-kOM @ 00:02:46] |
+| Owner Annualized Return on a Co-Hosted Yukon | 23% annualized ($6,770 owner share on $44,680 invested) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Peak Auto Academy — 3kqux9OEEfY @ 00:02:47] |
+| Monthly Profit at Roughly 99 Cars | Over $100k profit per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Delano Green — SPoQzQlFhXg @ 00:08:53] |
+| Claim Arbitrage Spread | $8,000 estimate, $5,500 Turo payout, about $3,500 actual repair | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Car Sharing Jho — uOTjoNGAa7w @ 00:14:03] |
 
 ## Section 1: The Practitioner Consensus
 

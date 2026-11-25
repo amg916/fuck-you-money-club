@@ -62,7 +62,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Business Solution — gKpbSCZMPqM @ 00:13:05]"
     },
     {
       "id": "arizona_abs_mass_tort_cocounsel",
@@ -92,7 +93,8 @@
           "detection_metric": "100% primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
           "fallback": "Ensure licensed ABS attorneys perform substantive legal intake/case-work or pair with an MSO (Management Services Organization) structure in restrictive states, enforce strict primary-document verification before filing, and blend fast-settling single-event injury cases with multi-year institutional dockets"
         }
-      ]
+      ],
+      "practitioner_reference": "[Zero Risk Cases Client Acquisition Agency — bK2Wu8cOcRU @ 00:01:33]"
     },
     {
       "id": "telegram_channel_signal_scraping",
@@ -122,7 +124,8 @@
           "detection_metric": "Telegram FloodWaitError seconds per hour and session disconnect rate",
           "fallback": "Restrict ingestion to passive read-only public broadcast listeners and capture prospects inbound via official Bot API utility bots"
         }
-      ]
+      ],
+      "practitioner_reference": "[Josh Whitfield — aBPwEBpUNp4 @ 00:06:42]"
     },
     {
       "id": "rank_and_rent_pay_per_call_routing",
@@ -152,7 +155,8 @@
           "detection_metric": "Organic-vs-Maps call split and prepaid Stripe wallet balance per partner",
           "fallback": "Anchor traffic in organic city/calculator pages (immune to GBP suspension), co-verify Maps only with real partner physical addresses, and enforce prepaid auto-refill call wallets"
         }
-      ]
+      ],
+      "practitioner_reference": "[SalesCaptain — rWxFZ4ADhqQ @ 00:59:36]"
     },
     {
       "id": "social_to_search_ping_post_arbitrage",
@@ -182,7 +186,8 @@
           "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
           "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
         }
-      ]
+      ],
+      "practitioner_reference": "[Business Solution — gKpbSCZMPqM @ 00:13:05]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -212,7 +217,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Business Solution — gKpbSCZMPqM @ 00:13:05]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -242,7 +248,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Business Solution — gKpbSCZMPqM @ 00:13:05]"
     },
     {
       "id": "municipal_code_violation_trigger_arbitrage",
@@ -272,7 +279,8 @@
           "detection_metric": "Portal HTTP 403/429 rate and zero municipal impersonation complaints",
           "fallback": "Use low-frequency scheduled API/bulk exports and clearly identify all outreach as private commercial contractor/remediation assistance"
         }
-      ]
+      ],
+      "practitioner_reference": "[David Sugrue — vmJD-cz6rdc @ 00:00:36]"
     },
     {
       "id": "ucc1_expiration_refi_trigger_arbitrage",
@@ -302,7 +310,8 @@
           "detection_metric": "100% DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
           "fallback": "Use direct mail, B2B work-email sequences, and manual human-dialed outreach paired with compliant state commercial financing disclosures"
         }
-      ]
+      ],
+      "practitioner_reference": "[Credit Suite — TvwdUsUy-Cs @ 00:02:52]"
     },
     {
       "id": "saas_technographic_churn_pixel_scraping",
@@ -332,7 +341,8 @@
           "detection_metric": "Crawler HTTP 200 success rate and multi-signal verification (DNS SPF/CNAME + careers-page job-posting confirmation)",
           "fallback": "Combine passive DNS TXT/CNAME monitoring with job-posting technographic mentions to confirm true vendor switches before routing"
         }
-      ]
+      ],
+      "practitioner_reference": "[CRM Central — yVBDmC1qx5E @ 00:02:33]"
     },
     {
       "id": "sec_edgar_8k_vendor_trigger_arbitrage",
@@ -362,7 +372,8 @@
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
-      ]
+      ],
+      "practitioner_reference": "[M&A Synergy AI — kk3kEZ_huBU @ 00:04:57]"
     },
     {
       "id": "patent_trademark_office_action_arbitrage",
@@ -392,7 +403,8 @@
           "detection_metric": "100% private commercial disclosure compliance and licensed IP counsel review on all legal service offers",
           "fallback": "Operate strictly as a transparent legal-marketing directory or software platform connecting applicants with licensed USPTO trademark attorneys"
         }
-      ]
+      ],
+      "practitioner_reference": "[Prospeo — OqdXhRy5QNY @ 00:02:08]"
     },
     {
       "id": "government_rfp_subcontractor_brokerage",
@@ -422,7 +434,8 @@
           "detection_metric": "Subcontracted labor-cost percentage strictly within FAR 52.219-14 limits (<=50% for services unless partnering with similarly situated small businesses)",
           "fallback": "Bid unrestricted commercial/municipal contracts without set-aside caps, or team exclusively with 'similarly situated entities' under 13 CFR § 125.6"
         }
-      ]
+      ],
+      "practitioner_reference": "[Neil McDonnell — YL3LT_x34Ms @ 00:18:12]"
     },
     {
       "id": "google_maps_gbp_lead_gen_network",
@@ -452,7 +465,8 @@
           "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
-      ]
+      ],
+      "practitioner_reference": "[GTM Partner — NCH5pSCJcCU @ 00:03:23]"
     },
     {
       "id": "free_tier_api_waterfall_multiplexing",
@@ -483,7 +497,8 @@
           "detection_metric": "Real-time HTTP 429/402 error rate per upstream provider and remaining monthly free-pool runway",
           "fallback": "Maintain 40+ interchangeable upstream adapters, prioritize local graph cache hits, and fall back to direct public-web/DNS/MX extraction when free quotas tighten"
         }
-      ]
+      ],
+      "practitioner_reference": "[ColdIQ — zI4SmtWCKf0 @ 00:02:34]"
     },
     {
       "id": "aged_high_karma_social_account_brokerage",
@@ -514,7 +529,8 @@
           "detection_metric": "Zero cross-account vote ring activity and daily public-incognito visibility verification",
           "fallback": "Enforce strict zero-cross-interaction rules between fleet accounts, isolate every persona on dedicated cellular proxies, and never link raw affiliate URLs directly"
         }
-      ]
+      ],
+      "practitioner_reference": "[Prospeo — OqdXhRy5QNY @ 00:02:08]"
     },
     {
       "id": "platform_privilege_tier_account_arbitrage",
@@ -545,7 +561,8 @@
           "detection_metric": "Edit acceptance/revert ratio (%) and strict geographic/topical consistency per account",
           "fallback": "Submit only factually verifiable, secondary-source-backed edits and keep Local Guide accounts strictly locked to their native metropolitan areas"
         }
-      ]
+      ],
+      "practitioner_reference": "[Prospeo — OqdXhRy5QNY @ 00:02:08]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -576,7 +593,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[Business Solution — gKpbSCZMPqM @ 00:13:05]"
     },
     {
       "id": "telecom_voice_traffic_pumping_8yy_sms_arbitrage",
@@ -607,7 +625,8 @@
           "detection_metric": "Per-OCN inbound/outbound traffic ratio and zero synthetic/auto-dialed CDR patterns",
           "fallback": "Distribute traffic across multiple global jurisdictions and non-access-stimulation SIP monetization models, and require 100% genuine human user initiation with STIR/SHAKEN attestation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Exit Five — 9csglJ7L4oo @ 00:18:28]"
     },
     {
       "id": "mvno_lifeline_acp_telecom_subsidy_aggregation",
@@ -638,7 +657,8 @@
           "detection_metric": "Rolling 20-day zero-usage cohort alerts and 100% NLAD/National Verifier API pre-check enforcement",
           "fallback": "Run automated Day-20 SMS/IVR engagement campaigns ('Reply YES to keep your free monthly service active') and strictly claw back field-agent commissions on any line failing 30-day usage"
         }
-      ]
+      ],
+      "practitioner_reference": "[Prairie Founders Club — VJjRWz_6Hq0 @ 00:02:08]"
     },
     {
       "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
@@ -669,7 +689,8 @@
           "detection_metric": "Cold-chain transit temperature telemetry and net employer savings after accounting for any forfeited PBM rebates",
           "fallback": "Target independent TPAs and transparent pass-through PBMs first, combine international sourcing with US Manufacturer Patient Assistance Program (PAP) optimization, and maintain domestic bridge-fill coverage"
         }
-      ]
+      ],
+      "practitioner_reference": "[Prospeo — OqdXhRy5QNY @ 00:02:08]"
     },
     {
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
@@ -700,7 +721,8 @@
           "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
           "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
         }
-      ]
+      ],
+      "practitioner_reference": "[David Sugrue — vmJD-cz6rdc @ 00:00:36]"
     },
     {
       "id": "out_of_network_dme_telehealth_billing_arbitrage",
@@ -731,7 +753,8 @@
           "detection_metric": "100% automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
           "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review"
         }
-      ]
+      ],
+      "practitioner_reference": "[(mnainstitute.com) M&A Certification & Courses — ZJvGhvYmDLE @ 00:03:29]"
     },
     {
       "id": "litigation_finance_mass_tort_docket_securitization",
@@ -762,7 +785,8 @@
           "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
           "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders"
         }
-      ]
+      ],
+      "practitioner_reference": "[Zero Risk Cases Client Acquisition Agency — bK2Wu8cOcRU @ 00:01:33]"
     },
     {
       "id": "cipa_vppa_wiretap_pixel_settlement_arbitrage",
@@ -793,7 +817,8 @@
           "detection_metric": "Counsel rejection rate by coverage and evidence defect",
           "fallback": "Close unsupported matters and offer authorized privacy-remediation audits instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[Financial Regulation Courses — HPkIpR-sbx4 @ 00:02:06]"
     },
     {
       "id": "public_adjuster_appraisal_clause_storm_arbitrage",
@@ -824,7 +849,8 @@
           "detection_metric": "License exceptions and appraisal requests rejected for coverage disputes",
           "fallback": "Pause solicitation and refer coverage disputes to qualified counsel while licensed adjusters handle supported valuations"
         }
-      ]
+      ],
+      "practitioner_reference": "[Financial Regulation Courses — Af7w5a4iS8c @ 00:03:07]"
     },
     {
       "id": "out_of_statute_zombie_debt_portfolio_settlement",
@@ -855,7 +881,8 @@
           "detection_metric": "Accounts failing legal-age checks and substantiated complaints",
           "fallback": "Suppress affected accounts, correct reporting, and suspend collection until counsel approves remediation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Business Solution — gKpbSCZMPqM @ 00:13:05]"
     },
     {
       "id": "mca_ucc_stacking_default_restructure_brokerage",
@@ -886,7 +913,8 @@
           "detection_metric": "Undisclosed fee exceptions and covenant breaches per engagement",
           "fallback": "Stop placement, refund improper fees, and refer the merchant to independent licensed restructuring counsel"
         }
-      ]
+      ],
+      "practitioner_reference": "[Financial Regulation Courses — Af7w5a4iS8c @ 00:03:07]"
     },
     {
       "id": "agency_ad_spend_card_multiplier_rebate_cycling",
@@ -917,7 +945,8 @@
           "detection_metric": "Denied reward value and overdue client balances versus cash reserves",
           "fallback": "Move to client-direct billing or prefunded approved agency terms and stop rewards-dependent spending"
         }
-      ]
+      ],
+      "practitioner_reference": "[TK Kader — rH2rc9-LY00 @ 00:04:01]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -948,7 +977,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[AI for Every Job — jorQjadBVYw @ 00:05:40]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -1009,7 +1039,7 @@
       "subtitle": "Problem-led ICPs, customer research, buyer personas, qualification scorecards, customer clusters, B2B sales stages, pipeline-focused agencies, and federal notices and teaming partners",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners converge on one rule: define the buyer by the pain you fix, then cut the market until only accounts with active, budgeted, urgent pain remain. OGONJO Workbooks, Myk Pono and Connor Murray all build targeting from problems and outcomes rather than products or titles, while The Influence, WebFX and Misar AI put the company-level ICP filter ahead of persona work. The street mechanics are tight. Hunter's 31M-email data shows lists of 100 or fewer more than double replies. OGONJO scores 5 to 7 criteria and disqualifies 20 to 30%, and Dan Martell trims 50,000 accounts to 800 with technographics. The disagreements run on list size and route to market: Hunter's 50-to-100-person sequences against Jeff Borshawa's 10-to-12 whales, sales-led against marketing-led on Prairie Founders Club's $10K LTV line, and Neil McDonnell's federal notice-and-teaming path.",
+      "executive_summary": "The practitioners converge on one rule: define the buyer by the pain you fix, then cut the market until only accounts with active, budgeted, urgent pain remain. OGONJO Workbooks, Myk Pono and Connor Murray all build targeting from problems and outcomes rather than products or titles, while The Influence, WebFX and Misar AI put the company-level ICP filter ahead of persona work. The street mechanics are tight. Hunter's 31M-email data shows lists of 100 or fewer more than double replies. OGONJO scores 5 to 7 criteria and disqualifies 20 to 30%, and Dan Martell trims 50,000 accounts to 800 with technographics. The disagreements run on list size and route to market: Hunter's 50-to-100-person sequences against Jeff Borshawa's 10-to-12 whales, sales-led against marketing-led on Prairie Founders Club's $10K LTV line, and Neil McDonnell's federal notice-and-teaming path. [OGONJO Workbooks — ZSqgCrydlAo @ 00:05:24]",
       "key_metrics": [
         {
           "label": "Small-List Reply Lift",
@@ -1017,7 +1047,7 @@
           "value": "Lists of 100 leads or fewer more than double replies",
           "confidence": "attributed_practitioner_claim",
           "context": "Hunter's state-of-email-outreach report, built on 31M outreach emails, comparing reply rates by list size",
-          "source": "Hunter ([35H3HVb8ymw @ 00:09:28])"
+          "source": "[Hunter — 35H3HVb8ymw @ 00:09:28]"
         },
         {
           "label": "Problem-Led ICP Conversion Lift",
@@ -1025,7 +1055,7 @@
           "value": "+32% conversion and a 20% shorter sales cycle",
           "confidence": "attributed_practitioner_claim",
           "context": "A social-reporting SaaS redefined its ICP from a job title to 'juggling 10 tools… 20 hours a month' without changing the product",
-          "source": "OGONJO Workbooks ([ZSqgCrydlAo @ 00:04:50])"
+          "source": "[OGONJO Workbooks — ZSqgCrydlAo @ 00:04:50]"
         },
         {
           "label": "Healthy ICP Disqualification Rate",
@@ -1033,7 +1063,7 @@
           "value": "20-30% disqualified, with roughly a 3x win-rate gap between high and low scores",
           "confidence": "attributed_practitioner_claim",
           "context": "Benchmark for whether an ICP scorecard is actually cutting pipeline rather than validating it",
-          "source": "OGONJO Workbooks ([4S63IHiDhTk @ 00:07:53])"
+          "source": "[OGONJO Workbooks — 4S63IHiDhTk @ 00:07:53]"
         },
         {
           "label": "Share of Market Actively Buying",
@@ -1041,7 +1071,7 @@
           "value": "Only 2-8% of a market is actively looking at any time",
           "confidence": "attributed_practitioner_claim",
           "context": "Hunter CEO Matt's figure for why timing signals such as hiring and funding matter in outreach",
-          "source": "Hunter ([35H3HVb8ymw @ 00:29:38])"
+          "source": "[Hunter — 35H3HVb8ymw @ 00:29:38]"
         }
       ],
       "sections": [
@@ -1644,7 +1674,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "5a7e1b44117d8af4"
+      "revision": "c4cadd831b7cce25"
     },
     {
       "id": "Q2",
@@ -1658,7 +1688,7 @@
       "subtitle": "ABM versus demand generation, high-value account targeting, sales–marketing alignment, LinkedIn, ABM advertising, Claude-assisted outreach, and enterprise pipeline workflows",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one rule: ABM is a joint sales-and-marketing operating system aimed at a short, tiered account list, not a lead-volume campaign. TK Kader, AdConversion and Fullfunnel io all gate entry on deal size, with floors cited at roughly $20,000 ACV, CFO sign-off, or 30K ACV, and flag a thousand-account list or a $1M-in-30-days expectation as red flags. The street mechanics run ICP, messaging, a Dream 100, personalization, then sales outbound under paid and organic air cover, tracked in weekly account-level meetings. Reported numbers include terminus's 124% demo-to-close lift, Snowflake's 2-3% account-ad click-through against 0.09% display, and a 994-day enterprise journey. Practitioners split on automation: GrowthSpree pushes Claude-driven outreach to 100 contacts, while Fullfunnel io warns that volume beyond capacity kills the program.",
+      "executive_summary": "Practitioners converge on one rule: ABM is a joint sales-and-marketing operating system aimed at a short, tiered account list, not a lead-volume campaign. TK Kader, AdConversion and Fullfunnel io all gate entry on deal size, with floors cited at roughly $20,000 ACV, CFO sign-off, or 30K ACV, and flag a thousand-account list or a $1M-in-30-days expectation as red flags. The street mechanics run ICP, messaging, a Dream 100, personalization, then sales outbound under paid and organic air cover, tracked in weekly account-level meetings. Reported numbers include terminus's 124% demo-to-close lift, Snowflake's 2-3% account-ad click-through against 0.09% display, and a 994-day enterprise journey. Practitioners split on automation: GrowthSpree pushes Claude-driven outreach to 100 contacts, while Fullfunnel io warns that volume beyond capacity kills the program. [Prospeo — OqdXhRy5QNY @ 00:02:08]",
       "key_metrics": [
         {
           "label": "Demo-to-Closed-Won Conversion Lift After ABM",
@@ -1666,7 +1696,7 @@
           "value": "+124% conversion, +35% ACV, 20-day shorter sales cycle",
           "confidence": "attributed_practitioner_claim",
           "context": "terminus results in the 12 months after implementing ABM; every pipeline dollar became 'twice as valuable'",
-          "source": "LinkedIn for Marketing ([Co22pd-mVlk @ 00:06:52])"
+          "source": "[LinkedIn for Marketing — Co22pd-mVlk @ 00:06:52]"
         },
         {
           "label": "Account-Based Ad Click-Through Rate",
@@ -1674,7 +1704,7 @@
           "value": "2-3% versus 0.09% typical display",
           "confidence": "attributed_practitioner_claim",
           "context": "Snowflake's Lars Kristensen comparing account-based ads with standard display; only one prospect 'freaked out'",
-          "source": "LinkedIn for Marketing ([Co22pd-mVlk @ 01:46:43])"
+          "source": "[LinkedIn for Marketing — Co22pd-mVlk @ 01:46:43]"
         },
         {
           "label": "Minimum ACV for ABM Qualification",
@@ -1682,7 +1712,7 @@
           "value": "About $20,000 ACV, or any contract requiring CFO sign-off",
           "confidence": "attributed_practitioner_claim",
           "context": "Fit threshold below which accounts are likely too small for title filters and not ABM-qualified",
-          "source": "AdConversion ([FPPnVM3_KPk @ 00:18:13])"
+          "source": "[AdConversion — FPPnVM3_KPk @ 00:18:13]"
         },
         {
           "label": "Enterprise Journey Length to Engagement",
@@ -1690,7 +1720,7 @@
           "value": "994 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Measured from first tracked touchpoint to engagement, used to justify long-cycle playbooks over short-term conversion plays",
-          "source": "Fullfunnel io ([glV72-awJAU @ 00:37:06])"
+          "source": "[Fullfunnel io — glV72-awJAU @ 00:37:06]"
         }
       ],
       "sections": [
@@ -1990,12 +2020,12 @@
       "pull_quote": "\"We don't close leads, we close accounts.\" — Sangram, attributed to LinkedIn for Marketing (Co22pd-mVlk @ 00:14:02).",
       "diagram_id": "diag-04-abm-performance-markers",
       "action_checklist": [
-        "Run a closed-won analysis of your highest-ACV and fastest deals, plus lost deals for disqualification criteria, before picking a single account (Fullfunnel io, glV72-awJAU @ 00:24:14).",
-        "Split the list into could buy and likely to buy now, and start with the smaller in-market list of 10 to 20 companies (AdConversion, LbEgZ7SpArs @ 00:01:00).",
-        "Tier accounts with Tier 1 enterprise getting deep personalization from top reps, Tier 2 mid-market getting structured outreach, and Tier 3 small businesses getting automation (Prospeo, OqdXhRy5QNY @ 00:00:50).",
-        "Set leading KPIs (are accounts seeing ads, engaging, progressing) and lagging KPIs (meetings, pipeline, conversion against baseline) in a CRM report or Looker before launch (AdConversion, LbEgZ7SpArs @ 00:05:58).",
-        "Run pre-SDR campaigns 2 days to 2 weeks before outreach so marketing and SDRs hit target accounts together and lift connect rates and meetings (LinkedIn for Marketing, Co22pd-mVlk @ 01:00:37).",
-        "Hold a Monday sales and marketing metrics meeting, check ICP then messaging then channel, and double down on the one channel that crushes it (TK Kader, rH2rc9-LY00 @ 00:14:21)."
+        "Run a closed-won analysis of your highest-ACV and fastest deals, plus lost deals for disqualification criteria, before picking a single account (Fullfunnel io, glV72-awJAU @ 00:24:14). [Aqil Jannaty — sYgF5NyLeo8 @ 00:07:18]",
+        "Split the list into could buy and likely to buy now, and start with the smaller in-market list of 10 to 20 companies (AdConversion, LbEgZ7SpArs @ 00:01:00). [Prospeo — OqdXhRy5QNY @ 00:02:08]",
+        "Tier accounts with Tier 1 enterprise getting deep personalization from top reps, Tier 2 mid-market getting structured outreach, and Tier 3 small businesses getting automation (Prospeo, OqdXhRy5QNY @ 00:00:50). [Prospeo — OqdXhRy5QNY @ 00:02:08]",
+        "Set leading KPIs (are accounts seeing ads, engaging, progressing) and lagging KPIs (meetings, pipeline, conversion against baseline) in a CRM report or Looker before launch (AdConversion, LbEgZ7SpArs @ 00:05:58). [AdConversion — LbEgZ7SpArs @ 00:09:30]",
+        "Run pre-SDR campaigns 2 days to 2 weeks before outreach so marketing and SDRs hit target accounts together and lift connect rates and meetings (LinkedIn for Marketing, Co22pd-mVlk @ 01:00:37). [LinkedIn for Marketing — Co22pd-mVlk @ 01:03:22]",
+        "Hold a Monday sales and marketing metrics meeting, check ICP then messaging then channel, and double down on the one channel that crushes it (TK Kader, rH2rc9-LY00 @ 00:14:21). [UrbanSpell — bSYYUhXxy4Y @ 00:01:07]"
       ],
       "statutory_citations": [
         {
@@ -2309,7 +2339,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "59cbf014169d4d08"
+      "revision": "57af1e5d4baa1abf"
     },
     {
       "id": "Q3",
@@ -2323,7 +2353,7 @@
       "subtitle": "Strategic gifting, direct mail, one-to-one ABM, phased rollouts, account-based experiences, enterprise sales cycles, and examples from LiveRamp, Ramp, Snowflake, and Hightouch",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Enterprise account plays pay only where deal size carries the cost. Practitioners set the floor anywhere from roughly $10K a year to deals of 50,000-100,000 or more. They agree that sales capacity, not marketing ambition, sizes the list: Snowflake's Casey Patterson targets 10 of a rep's 100 accounts. Gifting works warm and fails cold. Alyce's Nick Bennett and Rocket SaaS both refuse cold sends, and Outgage calls gifting without follow-up a waste of budget. The numbers behind the mechanics are concrete. Steve Armenti's agent-researched executive experiences turned 11 of 30 contacts into meetings and a $1.3M result. Outgage's Wrike box drew 41% clicks. Ronen Pessar's re-scored phone list lifted the conversation rate from 1.6% to 39.6%. The main disagreement is over paid digital: Ramp is stopping paid-social ABM awareness, while Hightouch still reports lift by rotating creative every 2-3 weeks.",
+      "executive_summary": "Enterprise account plays pay only where deal size carries the cost. Practitioners set the floor anywhere from roughly $10K a year to deals of 50,000-100,000 or more. They agree that sales capacity, not marketing ambition, sizes the list: Snowflake's Casey Patterson targets 10 of a rep's 100 accounts. Gifting works warm and fails cold. Alyce's Nick Bennett and Rocket SaaS both refuse cold sends, and Outgage calls gifting without follow-up a waste of budget. The numbers behind the mechanics are concrete. Steve Armenti's agent-researched executive experiences turned 11 of 30 contacts into meetings and a $1.3M result. Outgage's Wrike box drew 41% clicks. Ronen Pessar's re-scored phone list lifted the conversation rate from 1.6% to 39.6%. The main disagreement is over paid digital: Ramp is stopping paid-social ABM awareness, while Hightouch still reports lift by rotating creative every 2-3 weeks. [Ronen Pessar — dpDcjwreO8o @ 00:05:51]",
       "key_metrics": [
         {
           "label": "1:1 Executive Experience Meeting Rate",
@@ -2331,7 +2361,7 @@
           "value": "11 of 30 contacts became meetings; $1.3M result at roughly 10x ROI",
           "confidence": "attributed_practitioner_claim",
           "context": "Agent-researched, human-validated experience offers (private chef, yoga retreat, golf) sent manually from rep or executive inboxes to a list built at 2-3x the desired contact count",
-          "source": "Steve Armenti ([Mv1ZTzPcy5A @ 00:07:56])"
+          "source": "[Steve Armenti — Mv1ZTzPcy5A @ 00:07:56]"
         },
         {
           "label": "Locked-Box Gift CTA Click Rate",
@@ -2339,7 +2369,7 @@
           "value": "At least 41% clicked the button to learn more",
           "confidence": "attributed_practitioner_claim",
           "context": "Wrike campaign shipping a locked acrylic candy box, with the BDR cadence triggered on ship, deliver and landing-page visit events",
-          "source": "AI Marketers Guild ([v0lXcZYhFXc @ 00:28:14])"
+          "source": "[AI Marketers Guild — v0lXcZYhFXc @ 00:28:14]"
         },
         {
           "label": "Treated Dream-Account Stage Conversion Lift",
@@ -2347,7 +2377,7 @@
           "value": "32% higher unengaged-to-Stage 1; about 38% higher Stage 1-to-Stage 2",
           "confidence": "attributed_practitioner_claim",
           "context": "Hightouch treatment-versus-control comparison run inside its dream-account list",
-          "source": "Exit Five ([q_PvrQsWu-E @ 00:09:37])"
+          "source": "[Exit Five — q_PvrQsWu-E @ 00:09:37]"
         },
         {
           "label": "Scored Phone List Conversation Rate",
@@ -2355,7 +2385,7 @@
           "value": "39.6% (21 conversations from 53 dials) versus 1.6% (1 per 60 dials)",
           "confidence": "attributed_practitioner_claim",
           "context": "A 2,245-number list re-scored with Phone Ready Leads (now TitanX), roughly a 23x lift",
-          "source": "Ronen Pessar ([dpDcjwreO8o @ 00:08:10])"
+          "source": "[Ronen Pessar — dpDcjwreO8o @ 00:08:10]"
         }
       ],
       "sections": [
@@ -2974,7 +3004,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "eba4055fd0c15334"
+      "revision": "c41dc19ed4574a7c"
     },
     {
       "id": "Q4",
@@ -2988,7 +3018,7 @@
       "subtitle": "Clay ICP/TAM engines, workflows and audiences, Apify signals, ColdIQ lead data, Claude Code with Apollo, Google ADK research agents, Common Room, and LinkedIn–email campaigns",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one rule: timing beats targeting, and targeting beats copy. Hlib Storchak reports static wide-net lists stuck at 2-4% replies while signal-triggered spearhead campaigns hit 15-25%, and one client jumped from about 1% to 11% after switching to a 'hired head of data in last 90 days' trigger. GTM Partner, Blue Pencil, Josh Whitfield and Atishay Jain build the machine in Clay: tiered dream accounts, signal tables, LLM relevance filters, waterfall email and mobile enrichment, then routing to Slack, Smartlead, Instantly or HeyReach. ColdIQ's Ivan Falco layers first-party engagement on a 40,000-company TAM qualified to 5,000-10,000 tiered accounts. Disagreements center on the hiring signal, which GTM Partner and Storchak call overused, and on whether terminal-built AI workflows are overengineering. Alex Leischow claims 57% replies by giving proof assets first.",
+      "executive_summary": "Practitioners converge on one rule: timing beats targeting, and targeting beats copy. Hlib Storchak reports static wide-net lists stuck at 2-4% replies while signal-triggered spearhead campaigns hit 15-25%, and one client jumped from about 1% to 11% after switching to a 'hired head of data in last 90 days' trigger. GTM Partner, Blue Pencil, Josh Whitfield and Atishay Jain build the machine in Clay: tiered dream accounts, signal tables, LLM relevance filters, waterfall email and mobile enrichment, then routing to Slack, Smartlead, Instantly or HeyReach. ColdIQ's Ivan Falco layers first-party engagement on a 40,000-company TAM qualified to 5,000-10,000 tiered accounts. Disagreements center on the hiring signal, which GTM Partner and Storchak call overused, and on whether terminal-built AI workflows are overengineering. Alex Leischow claims 57% replies by giving proof assets first. [Hlib Storchak — Iy92NakD7e4 @ 00:08:59]",
       "key_metrics": [
         {
           "label": "Spearhead Signal Reply Rate",
@@ -2996,7 +3026,7 @@
           "value": "15-25% reply rate vs. '2, 3, 4% max' on wide-net lists of 10,000+ contacts",
           "confidence": "attributed_practitioner_claim",
           "context": "Signal-triggered spearhead campaigns compared against near-identical copy blasted to a minimum of 10,000 contacts",
-          "source": "Hlib Storchak ([Iy92NakD7e4 @ 00:02:00])"
+          "source": "[Hlib Storchak — Iy92NakD7e4 @ 00:02:00]"
         },
         {
           "label": "Hiring-Trigger Reply Lift",
@@ -3004,7 +3034,7 @@
           "value": "About 1% to 11% reply rate with the same offer",
           "confidence": "attributed_practitioner_claim",
           "context": "Client targeting US companies with 50-500 employees switched from a static list to 'hired head of data in last 90 days'",
-          "source": "Hlib Storchak ([Iy92NakD7e4 @ 00:08:25])"
+          "source": "[Hlib Storchak — Iy92NakD7e4 @ 00:08:25]"
         },
         {
           "label": "Email Waterfall Find Rate",
@@ -3012,7 +3042,7 @@
           "value": "One provider: 5 of 10 CEO emails; all providers: 9 or 10 of 10",
           "confidence": "attributed_practitioner_claim",
           "context": "Work-email waterfall in Clay run on contacts pulled from signal-flagged tier-one accounts",
-          "source": "GTM Partner ([NCH5pSCJcCU @ 00:06:28])"
+          "source": "[GTM Partner — NCH5pSCJcCU @ 00:06:28]"
         },
         {
           "label": "Zero-Credit List Build",
@@ -3020,7 +3050,7 @@
           "value": "569 people, 340 emails, 500 mobiles for zero credits",
           "confidence": "attributed_practitioner_claim",
           "context": "Prompt for CEOs/founders at 500 US software companies up to 200 employees, ColdIQ data only, skip rather than spend credits",
-          "source": "ColdIQ ([zI4SmtWCKf0 @ 00:02:34])"
+          "source": "[ColdIQ — zI4SmtWCKf0 @ 00:02:34]"
         }
       ],
       "sections": [
@@ -3639,7 +3669,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "209e6d8c2d8fccec"
+      "revision": "8f7f86049d14ac4d"
     },
     {
       "id": "Q5",
@@ -3653,7 +3683,7 @@
       "subtitle": "LinkedIn ghostwriting selection and red flags, executive voice, strong points of view, thought leader ads, SME-led technical content, podcast guesting, and Trojan Horse networking approaches",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "LinkedIn and podcast operators agree that thought leadership only works when the principal's own point of view is extracted live and published consistently, because it pre-sells deals: Impactable reports exposed prospects arrive 60 or 70% sold, and Edelman-based research says 95% of hidden buyers grow more receptive. The street mechanics are specific: a 45-minute extraction every six weeks, four posts weekly, two lead magnets per client per week, three-to-five-message DM ladders, and thought leader ads hitting 13% CTR against 1% for image ads. Podcast operators run a Trojan horse: conference press credentials, Vendelux attendee lists, and invites that draw 25 to 45% response versus 1 to 3% for cold email. Practitioners split on CTAs, cadence ceilings, CEO account control, AI tooling versus human ghostwriters, and whether thought leadership moves sales or merely perception.",
+      "executive_summary": "LinkedIn and podcast operators agree that thought leadership only works when the principal's own point of view is extracted live and published consistently, because it pre-sells deals: Impactable reports exposed prospects arrive 60 or 70% sold, and Edelman-based research says 95% of hidden buyers grow more receptive. The street mechanics are specific: a 45-minute extraction every six weeks, four posts weekly, two lead magnets per client per week, three-to-five-message DM ladders, and thought leader ads hitting 13% CTR against 1% for image ads. Podcast operators run a Trojan horse: conference press credentials, Vendelux attendee lists, and invites that draw 25 to 45% response versus 1 to 3% for cold email. Practitioners split on CTAs, cadence ceilings, CEO account control, AI tooling versus human ghostwriters, and whether thought leadership moves sales or merely perception. [Social-Hire.com — VesCkYBJkFA @ 00:02:41]",
       "key_metrics": [
         {
           "label": "Thought Leader Ad CTR",
@@ -3661,7 +3691,7 @@
           "value": "13% or more (versus about 1% for image ads)",
           "confidence": "attributed_practitioner_claim",
           "context": "Adam Holmgren's account results; credited with 300+ customers in 15 months from thought leader ads",
-          "source": "Adam Holmgren ([eFSMGI_UK38 @ 00:00:14])"
+          "source": "[Adam Holmgren — eFSMGI_UK38 @ 00:00:14]"
         },
         {
           "label": "Podcast Invite Response Rate",
@@ -3669,7 +3699,7 @@
           "value": "25 to 45% (versus 1 to 3% for cold email)",
           "confidence": "attributed_practitioner_claim",
           "context": "Dylan Conroy's reply rates on podcast guest invitations sent to ICP executives",
-          "source": "Dylan Conroy ([yja0j6pWgP0 @ 00:20:04])"
+          "source": "[Dylan Conroy — yja0j6pWgP0 @ 00:20:04]"
         },
         {
           "label": "Best Single Post Outcome",
@@ -3677,7 +3707,7 @@
           "value": "64,000 impressions, 623 likes, 10+ qualified leads, 3 clients, over $20k MRR",
           "confidence": "attributed_practitioner_claim",
           "context": "Garret Caudle's top-performing founder POV post built around a novel view",
-          "source": "ZenPilot ([-zNdXXrY9lU @ 00:17:16])"
+          "source": "[ZenPilot — -zNdXXrY9lU @ 00:17:16]"
         },
         {
           "label": "Pre-Sold Prospect Share",
@@ -3685,7 +3715,7 @@
           "value": "60 or 70% sold at first sales call",
           "confidence": "attributed_practitioner_claim",
           "context": "Justin Row on prospects exposed to thought leadership before booking a call",
-          "source": "Impactable - B2B LinkedIn Ads Agency ([s0wOPmHvpWM @ 00:07:22])"
+          "source": "[Impactable - B2B LinkedIn Ads Agency — s0wOPmHvpWM @ 00:07:22]"
         }
       ],
       "sections": [
@@ -4342,7 +4372,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "e0b635b2a6b40824"
+      "revision": "25897c04984a692f"
     },
     {
       "id": "Q6",
@@ -4356,7 +4386,7 @@
       "subtitle": "Off-market origination, acquisition criteria, sourcing providers, MergerID, deal-flow tools, cold email, transaction-led outreach, AI sourcing, and reported deal-origination case studies",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators who source proprietary M&A deals agree that referrals and Rolodex networking no longer produce predictable flow, so they build outbound machines: a defined acquisition criteria list or TAM, a verified owner list, AI-driven personalization, and disciplined sending. Willem reports 1,000+ emails a day producing 10+ conversations daily and a healthcare bank booking 70+ qualified appointments a month. Ephraim Austin booked calls with $15M, $25M and $30M companies within seven days at roughly a 1% reply rate, while Nico Holloman averages 12 interested replies per 3,000 sends. Tooling runs through Apollo, clay.com, GodMode HQ, getleads.io, listkit.io and Email Bison. The sharpest split: POTOMAC M&A calls cold email noise and pushes in-person lunches, and Exxcelerate says AI should enrich data, never write copy, after spam caused the 2024 crash.",
+      "executive_summary": "Operators who source proprietary M&A deals agree that referrals and Rolodex networking no longer produce predictable flow, so they build outbound machines: a defined acquisition criteria list or TAM, a verified owner list, AI-driven personalization, and disciplined sending. Willem reports 1,000+ emails a day producing 10+ conversations daily and a healthcare bank booking 70+ qualified appointments a month. Ephraim Austin booked calls with $15M, $25M and $30M companies within seven days at roughly a 1% reply rate, while Nico Holloman averages 12 interested replies per 3,000 sends. Tooling runs through Apollo, clay.com, GodMode HQ, getleads.io, listkit.io and Email Bison. The sharpest split: POTOMAC M&A calls cold email noise and pushes in-person lunches, and Exxcelerate says AI should enrich data, never write copy, after spam caused the 2024 crash. [Nico Holloman | Hologram Agency — PauebGoMxEw @ 00:05:07]",
       "key_metrics": [
         {
           "label": "Cold Email Reply Rate on Exit-Angle Campaign",
@@ -4364,7 +4394,7 @@
           "value": "Around 1%",
           "confidence": "attributed_practitioner_claim",
           "context": "Average reply rate on the Peakstone campaign that booked calls with $15M, $25M and $30M companies in the first 7 days.",
-          "source": "Ephraim Austin ([esA2m5IlLT8 @ 00:03:20])"
+          "source": "[Ephraim Austin — esA2m5IlLT8 @ 00:03:20]"
         },
         {
           "label": "Interested Replies per 3,000 Sends",
@@ -4372,7 +4402,7 @@
           "value": "12 interested responses per 3,000 outreaches",
           "confidence": "attributed_practitioner_claim",
           "context": "Average for the 'network of a thousand plus buyers' message to electrical business owners, sent with an opt-out and signature.",
-          "source": "Nico Holloman | Hologram Agency ([PauebGoMxEw @ 00:05:07])"
+          "source": "Nico Holloman | [Hologram Agency — PauebGoMxEw @ 00:05:07]"
         },
         {
           "label": "Buy-Side AI Analyst Daily Output",
@@ -4380,7 +4410,7 @@
           "value": "1,000+ emails/day booking 10+ conversations/day",
           "confidence": "attributed_practitioner_claim",
           "context": "AI 'analyst' workflow pairing a personalized first line with the acquisition rationale for buy-side outreach.",
-          "source": "Willem ([Gi8lgR2IK40 @ 00:06:37])"
+          "source": "[Willem — Gi8lgR2IK40 @ 00:06:37]"
         },
         {
           "label": "Sell-Side Qualified Appointments per Month",
@@ -4388,7 +4418,7 @@
           "value": "70+ qualified appointments/month",
           "confidence": "attributed_practitioner_claim",
           "context": "Healthcare investment bank using sell-side copy that leads with market interest instead of track record.",
-          "source": "Willem ([Gi8lgR2IK40 @ 00:07:54])"
+          "source": "[Willem — Gi8lgR2IK40 @ 00:07:54]"
         }
       ],
       "sections": [
@@ -5009,7 +5039,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "6445d82822c2d545"
+      "revision": "651b290ad2d8df01"
     },
     {
       "id": "Q7",
@@ -5023,7 +5053,7 @@
       "subtitle": "Buy-side strategy and sourcing, private-equity deal finding, formal sale processes, transaction stages, buyer tactics, adviser selection, Lehman-formula commissions, success fees, and earn-outs",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from POTOMAC M&A, BW Forsyth, Exit On Your Terms, and a run of bankers converge on one law: competition sets the price, and acquisitions are a tactic that must increase cash flow or cut risk. The working funnel is consistent: roughly 50 buyers contacted, 20-50 NDAs, about 10 IOIs, 5 approved bidders, 3 final bids, and one winner over four to eight months. The process runs on absolute-price IOIs, pooled diligence, buyer-only deadlines, and LOI terms that lock escrow, caps, and baskets before exclusivity kills leverage. Fee mechanics matter as much as rates: broker waterfalls run 10/8/6%, and two identical 2% quotes can differ by EUR 60K. The sharpest split is sourcing. PE operators Ryan Gable and Steve Balaban walk away from banker-shopped deal flow for proprietary, relationship-driven targets, while sell-side bankers build their entire edge on formal auctions.",
+      "executive_summary": "Practitioners from POTOMAC M&A, BW Forsyth, Exit On Your Terms, and a run of bankers converge on one law: competition sets the price, and acquisitions are a tactic that must increase cash flow or cut risk. The working funnel is consistent: roughly 50 buyers contacted, 20-50 NDAs, about 10 IOIs, 5 approved bidders, 3 final bids, and one winner over four to eight months. The process runs on absolute-price IOIs, pooled diligence, buyer-only deadlines, and LOI terms that lock escrow, caps, and baskets before exclusivity kills leverage. Fee mechanics matter as much as rates: broker waterfalls run 10/8/6%, and two identical 2% quotes can differ by EUR 60K. The sharpest split is sourcing. PE operators Ryan Gable and Steve Balaban walk away from banker-shopped deal flow for proprietary, relationship-driven targets, while sell-side bankers build their entire edge on formal auctions. [POTOMAC M&A — RLr8PdCZ6U0 @ 00:29:11]",
       "key_metrics": [
         {
           "label": "NDA-to-IOI Conversion Benchmark",
@@ -5031,7 +5061,7 @@
           "value": "10 IOIs from 50 NDAs is 'a really good day'",
           "confidence": "attributed_practitioner_claim",
           "context": "Sell-side distribution to 30-40 PE firms plus 5-10 strategics, targeting 30-50 signed NDAs in a modified middle-market auction.",
-          "source": "POTOMAC M&A ([8jBQ3jZnNvY @ 00:39:45])"
+          "source": "[POTOMAC M&A — 8jBQ3jZnNvY @ 00:39:45]"
         },
         {
           "label": "Advisor Success-Fee Waterfall",
@@ -5039,7 +5069,7 @@
           "value": "10% of the first $1M, 8% of the second, 6% of the third",
           "confidence": "attributed_practitioner_claim",
           "context": "Hybrid broker/M&A advisor firm's own ladder, against a broker norm of 10-12% of the first $1M paid at close on a declining waterfall.",
-          "source": "Exit On Your Terms ([Dx_mEuS7ipk @ 00:05:08])"
+          "source": "[Exit On Your Terms — Dx_mEuS7ipk @ 00:05:08]"
         },
         {
           "label": "Same-Rate Success Fee Gap",
@@ -5047,7 +5077,7 @@
           "value": "EUR 60K (EUR 160K vs EUR 220K at an identical 2%)",
           "confidence": "attributed_practitioner_claim",
           "context": "EUR 10M EV / EUR 8M equity example. EUR 40K comes from the EV fee base versus the equity fee base; EUR 20K comes from the uncredited retainer.",
-          "source": "Saverio Canepa ([kIcxjlHfa74 @ 00:01:46])"
+          "source": "[Saverio Canepa — kIcxjlHfa74 @ 00:01:46]"
         },
         {
           "label": "Proprietary-Sourcing PE Annual Return",
@@ -5055,7 +5085,7 @@
           "value": "18% per year since 2011 (15% target)",
           "confidence": "attributed_practitioner_claim",
           "context": "BW Forsyth hybrid-equity model: about 60 acquisitions, 2-3x leverage, majority stakes with seller rollover, sourced mostly outside banker auctions.",
-          "source": "M&A Science ([YxW3Kc2feRY @ 00:26:14])"
+          "source": "[M&A Science — YxW3Kc2feRY @ 00:26:14]"
         }
       ],
       "sections": [
@@ -5676,7 +5706,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "185594f3675b91d7"
+      "revision": "bba94450e7a6f4e2"
     },
     {
       "id": "Q8",
@@ -5690,7 +5720,7 @@
       "subtitle": "Commercial solar sales stages, Leadbase CRM, cold email and LinkedIn prospecting, exclusive homeowner leads, lead-partner selection, cost-per-lead and show-rate examples, and customer case studies",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Solar lead operators agree the pipeline lives on exclusive, pre-qualified lead flow and that buying shared leads or cold calling is a margin leak: David Sugrue pegs traditional acquisition at $1,000 to $2,000 per customer, and Phaibion Royal quotes a 1% call-to-appointment rate. Street mechanics split by market. Residential operators run Meta lead forms: Nazir Yakubu warms pages with video for five to seven days, holds cost per lead under $20, uses AI agents for instant callbacks and retargets booked prospects to reach up to 60% show rates, while Leadbase reports $10 to $20 leads at $25 a day. Commercial operators lean on cold email and LinkedIn, or on TNW-style paid appointments at about £400 each. Disagreements center on build-versus-buy, cold calling's viability and how much qualification a commercial lead needs before a site visit.",
+      "executive_summary": "Solar lead operators agree the pipeline lives on exclusive, pre-qualified lead flow and that buying shared leads or cold calling is a margin leak: David Sugrue pegs traditional acquisition at $1,000 to $2,000 per customer, and Phaibion Royal quotes a 1% call-to-appointment rate. Street mechanics split by market. Residential operators run Meta lead forms: Nazir Yakubu warms pages with video for five to seven days, holds cost per lead under $20, uses AI agents for instant callbacks and retargets booked prospects to reach up to 60% show rates, while Leadbase reports $10 to $20 leads at $25 a day. Commercial operators lean on cold email and LinkedIn, or on TNW-style paid appointments at about £400 each. Disagreements center on build-versus-buy, cold calling's viability and how much qualification a commercial lead needs before a site visit. [Nazir Yakubu — FGU8xAz-R1U @ 00:07:09]",
       "key_metrics": [
         {
           "label": "Meta Cost Per Lead Ceiling",
@@ -5698,7 +5728,7 @@
           "value": "Below $20 per lead on $28,000 monthly spend",
           "confidence": "attributed_practitioner_claim",
           "context": "Nazir Yakubu reports one solar campaign spent $28,000 in October with cost per lead never going above $20 while booking 25 to 30 appointments a day, six days a week.",
-          "source": "Nazir Yakubu ([FGU8xAz-R1U @ 00:00:00])"
+          "source": "[Nazir Yakubu — FGU8xAz-R1U @ 00:00:00]"
         },
         {
           "label": "Appointment Show Rate With Retargeting",
@@ -5706,7 +5736,7 @@
           "value": "Up to 60%",
           "confidence": "attributed_practitioner_claim",
           "context": "Show rate Yakubu attributes to cheap retargeting of booked prospects with install-day homeowner interview videos, plus AI agents that confirm and reschedule appointments.",
-          "source": "Nazir Yakubu ([FGU8xAz-R1U @ 00:07:22])"
+          "source": "[Nazir Yakubu — FGU8xAz-R1U @ 00:07:22]"
         },
         {
           "label": "Traditional Solar Customer Acquisition Cost",
@@ -5714,7 +5744,7 @@
           "value": "$1,000 to $2,000 per customer",
           "confidence": "attributed_practitioner_claim",
           "context": "Sugrue's math: roughly $200 to generate a single lead and five to ten leads to create one sale, with bought leads often resold to direct competitors.",
-          "source": "David Sugrue ([vmJD-cz6rdc @ 00:00:54])"
+          "source": "[David Sugrue — vmJD-cz6rdc @ 00:00:54]"
         },
         {
           "label": "Cold Call To Appointment Conversion",
@@ -5722,7 +5752,7 @@
           "value": "1% (about one appointment per 100 calls)",
           "confidence": "attributed_practitioner_claim",
           "context": "Royal cites Forbes data that 1% of cold calls convert to an appointment, against roughly ten appointments commercial solar companies say it takes to make one sale.",
-          "source": "Phaibion Royal ([rhgUISy29oc @ 00:01:20])"
+          "source": "[Phaibion Royal — rhgUISy29oc @ 00:01:20]"
         }
       ],
       "sections": [
@@ -6325,7 +6355,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "019c7db29e77975a"
+      "revision": "75e34c67f3c2146a"
     },
     {
       "id": "Q9",
@@ -6339,7 +6369,7 @@
       "subtitle": "Powered land and data-center suitability, development and investment risks, Solar Site Design, commercial hail-damage inspections, insurance claim disputes, and UCC-1 collateral and financing implications",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across three lanes agree the money sits below the surface. Data-center land brokers and engineers price power before acreage. AECOM defines powered land as a deliverable path to energization. Saunders Real Estate wants a 230 kV line at minimum and says a utility megawatt letter moves a site to the top of the list. The Industrial Real Estate Show cites roughly $1M-per-acre values against a couple grand as farmland. Flat-roof hail specialists at Jansen/Adjusters International and Digital Roofing Innovations core or cut the membrane to prove cracked ISO and split backing. They use 10x10 test squares, and about 20 hits in one square bought a roof. UCC speakers treat liens as public notice that blocks financing. The disagreements run hot: the Industrial Real Estate Show puts site qualification at a roughly 1% success rate and warns of obsolescence, while BizNick dismantles UCC-1 self-filing schemes.",
+      "executive_summary": "Practitioners across three lanes agree the money sits below the surface. Data-center land brokers and engineers price power before acreage. AECOM defines powered land as a deliverable path to energization. Saunders Real Estate wants a 230 kV line at minimum and says a utility megawatt letter moves a site to the top of the list. The Industrial Real Estate Show cites roughly $1M-per-acre values against a couple grand as farmland. Flat-roof hail specialists at Jansen/Adjusters International and Digital Roofing Innovations core or cut the membrane to prove cracked ISO and split backing. They use 10x10 test squares, and about 20 hits in one square bought a roof. UCC speakers treat liens as public notice that blocks financing. The disagreements run hot: the Industrial Real Estate Show puts site qualification at a roughly 1% success rate and warns of obsolescence, while BizNick dismantles UCC-1 self-filing schemes. [Saunders Real Estate — j0rQ27ZfIcU @ 00:36:22]",
       "key_metrics": [
         {
           "label": "Data-Center Land Repricing Per Acre",
@@ -6347,7 +6377,7 @@
           "value": "About $1M per acre vs. a couple thousand dollars per acre as farmland",
           "confidence": "attributed_practitioner_claim",
           "context": "The host's estimate of what qualifying data-center land can command compared with its farmland value.",
-          "source": "Industrial Real Estate Show ([jak1MCZd_UQ @ 00:23:06])"
+          "source": "[Industrial Real Estate Show — jak1MCZd_UQ @ 00:23:06]"
         },
         {
           "label": "Land Share of Total Development Deal",
@@ -6355,7 +6385,7 @@
           "value": "6% of the overall development deal",
           "confidence": "attributed_practitioner_claim",
           "context": "Saunders panelists use this share to argue landowners should not take the first offer, since raising land from $100k to $150k per acre barely moves project cost.",
-          "source": "Saunders Real Estate ([j0rQ27ZfIcU @ 00:36:22])"
+          "source": "[Saunders Real Estate — j0rQ27ZfIcU @ 00:36:22]"
         },
         {
           "label": "Minimum Transmission Voltage for a Data-Center Site",
@@ -6363,7 +6393,7 @@
           "value": "230 kV minimum; 500 kV better",
           "confidence": "attributed_practitioner_claim",
           "context": "The first check a landowner should run before pitching a parcel. Gas is an alternative source, but adjacent solar is likely not enough.",
-          "source": "Saunders Real Estate ([j0rQ27ZfIcU @ 00:11:32])"
+          "source": "[Saunders Real Estate — j0rQ27ZfIcU @ 00:11:32]"
         },
         {
           "label": "Hail Hits in One 10x10 Test Square",
@@ -6371,7 +6401,7 @@
           "value": "About 20 circled hits",
           "confidence": "attributed_practitioner_claim",
           "context": "The hit count inside a single marked 10x10 test square that got a flat roof bought by the carrier.",
-          "source": "Jansen/Adjusters International ([oAK4wMoYcMA @ 00:27:18])"
+          "source": "[Jansen/Adjusters International — oAK4wMoYcMA @ 00:27:18]"
         }
       ],
       "sections": [
@@ -6990,7 +7020,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "87a645ecff000954"
+      "revision": "f008f4184ad8a8b5"
     },
     {
       "id": "Q10",
@@ -7004,7 +7034,7 @@
       "subtitle": "Mass-tort lead quality and fraud controls, client communication, intake scripts, Google Local Services Ads, Meta content and advertising, ideal legal clients, and consulting retainer packages and agreements",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Law-firm lead operators converge on three rules: answer in seconds, verify every signed case, and buy exclusivity over volume. Loudr Media caps callbacks at five minutes, while Local Service Ads operators answer within 30 seconds using AI pickup. On Meta, Andrew Stickel pulled mass tort leads at $40.55 and SMB Team benchmarks $42 CPL across 4,600+ leads, with retargeting and AI avatar video cutting costs further. Katherine Hoffmann warns that frauds always answer the phone, so post-retainer QC and viability scoring decide real case cost, with Depo cases hard to land under $10,000. Awais rejects shared $50 to $150 leads in favor of exclusive live transfers. On retainers, Dan Lok opens with a one-year term, Consulting Success sets the minimum at time-to-results, and Ana Leiman prices at 10 to 20% of annual value.",
+      "executive_summary": "Law-firm lead operators converge on three rules: answer in seconds, verify every signed case, and buy exclusivity over volume. Loudr Media caps callbacks at five minutes, while Local Service Ads operators answer within 30 seconds using AI pickup. On Meta, Andrew Stickel pulled mass tort leads at $40.55 and SMB Team benchmarks $42 CPL across 4,600+ leads, with retargeting and AI avatar video cutting costs further. Katherine Hoffmann warns that frauds always answer the phone, so post-retainer QC and viability scoring decide real case cost, with Depo cases hard to land under $10,000. Awais rejects shared $50 to $150 leads in favor of exclusive live transfers. On retainers, Dan Lok opens with a one-year term, Consulting Success sets the minimum at time-to-results, and Ana Leiman prices at 10 to 20% of annual value. [Loudr Media — TJJfmZiIGW4 @ 00:01:34]",
       "key_metrics": [
         {
           "label": "Facebook Mass Tort Cost Per Lead",
@@ -7012,7 +7042,7 @@
           "value": "$40.55 per lead across 77 leads, reaching 67,000 people",
           "confidence": "attributed_practitioner_claim",
           "context": "Facebook lead ads for a Stuart, Florida client targeting military audiences; roughly half converted for about '$80 a case', a figure Stickel admits is unverified",
-          "source": "Lawyer Marketing and AI with Andrew Stickel ([aAMJ5QeSrvU @ 00:02:03])"
+          "source": "[Lawyer Marketing and AI with Andrew Stickel — aAMJ5QeSrvU @ 00:02:03]"
         },
         {
           "label": "Meta Law Firm Blended Cost Per Lead",
@@ -7020,7 +7050,7 @@
           "value": "$42 CPL across 4,600+ leads; personal injury at $64",
           "confidence": "attributed_practitioner_claim",
           "context": "SMB Team's overall benchmark across law firm Meta campaigns, with 40 leads producing 20 signed clients cited as a 50% conversion example",
-          "source": "SMB Team ([WZ82yYgND3M @ 00:27:56])"
+          "source": "[SMB Team — WZ82yYgND3M @ 00:27:56]"
         },
         {
           "label": "Depo Tort Case Acquisition Floor",
@@ -7028,7 +7058,7 @@
           "value": "Hard to get under $10,000 per case or more than 1 to 3 cases a week",
           "confidence": "attributed_practitioner_claim",
           "context": "Ingestion-rate benchmark from secondary QC; a firm asking for 30 Depo cases at $5,000 is told 'not going to happen'",
-          "source": "IMG ([dxqvZPB25eo @ 00:06:32])"
+          "source": "[IMG — dxqvZPB25eo @ 00:06:32]"
         },
         {
           "label": "Speed-to-Lead Ceiling",
@@ -7036,7 +7066,7 @@
           "value": "60 seconds ideal, five minutes maximum",
           "confidence": "attributed_practitioner_claim",
           "context": "Loudr Media's house rule for calling new legal leads, against bad intake teams that take 5 to 15 minutes",
-          "source": "Loudr Media ([TJJfmZiIGW4 @ 00:01:34])"
+          "source": "[Loudr Media — TJJfmZiIGW4 @ 00:01:34]"
         }
       ],
       "sections": [
@@ -7655,7 +7685,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "4bd76086aaa56e98"
+      "revision": "faa8c5fd8c331ebb"
     },
     {
       "id": "Q11",
@@ -7669,7 +7699,7 @@
       "subtitle": "HubSpot setup and lifecycle stages, Salesforce comparisons and migration considerations, multi-touch attribution implementations and limitations, attribution software, AI CRM, n8n outreach, and account-to-proposal fact checking",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators building CRM-driven attribution converge on one rule: pick a model, stay consistent, and stop hiding inside blended CAC. Chris Walker ran last touch on a nine-day cycle; Milton Anthony of SalesLabX anchors Salesforce on even distribution, matches the 180-day influence window to the real cycle, and automates campaign membership through hidden UTM campaign-ID fields and Flows. Sarah Lane-Hawn rebuilt multi-touch inside HubSpot Pro with seven workflows, 80-some fields and 12 baseline channels so board numbers total 100 percent. GrowthSpree claims platform data misses 60 to 85 percent of revenue against an 84-day average cycle, while Passetto argues attribution itself is part of the problem and should be a directional input beneath revenue visibility. CRM pricing, free-tier setup mechanics and the AI call-back layer round out the stack, with practitioners split on build versus buy and model trust.",
+      "executive_summary": "Operators building CRM-driven attribution converge on one rule: pick a model, stay consistent, and stop hiding inside blended CAC. Chris Walker ran last touch on a nine-day cycle; Milton Anthony of SalesLabX anchors Salesforce on even distribution, matches the 180-day influence window to the real cycle, and automates campaign membership through hidden UTM campaign-ID fields and Flows. Sarah Lane-Hawn rebuilt multi-touch inside HubSpot Pro with seven workflows, 80-some fields and 12 baseline channels so board numbers total 100 percent. GrowthSpree claims platform data misses 60 to 85 percent of revenue against an 84-day average cycle, while Passetto argues attribution itself is part of the problem and should be a directional input beneath revenue visibility. CRM pricing, free-tier setup mechanics and the AI call-back layer round out the stack, with practitioners split on build versus buy and model trust. [Business Solution — gKpbSCZMPqM @ 00:13:05]",
       "key_metrics": [
         {
           "label": "Average B2B Sales Cycle Versus Click Window",
@@ -7677,7 +7707,7 @@
           "value": "84 days; a 30-day click window captures only 5-15% of revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "GrowthSpree argues platform data misses 60-85% of revenue because ad-platform windows are far shorter than the B2B buying cycle, and the dark funnel is 70% of the journey.",
-          "source": "GrowthSpree - AI Native B2B Marketing Agency ([fdPFLXFJlwo @ 00:00:18])"
+          "source": "[GrowthSpree - AI Native B2B Marketing Agency — fdPFLXFJlwo @ 00:00:18]"
         },
         {
           "label": "Target Closed-Won Share of Pipeline",
@@ -7685,7 +7715,7 @@
           "value": "About 30% (51% or 70-80% signals opportunities opened too late)",
           "confidence": "attributed_practitioner_claim",
           "context": "Milton Anthony uses the closed-won share of pipeline as a health check on opportunity-creation discipline inside Salesforce.",
-          "source": "SalesLabX ([JkmlKUCHcmA @ 00:21:55])"
+          "source": "[SalesLabX — JkmlKUCHcmA @ 00:21:55]"
         },
         {
           "label": "Goldilocks HubSpot Pro Model Scope",
@@ -7693,7 +7723,7 @@
           "value": "12 baseline channels (26 in one custom build); 7 workflows and 80-some fields",
           "confidence": "attributed_practitioner_claim",
           "context": "Sarah Lane-Hawn's multi-touch model built for HubSpot Pro, accruing data forward with manual backfill, so revenue rolls up to 100%.",
-          "source": "Value-First ([NZUqq5BtQuU @ 00:14:17])"
+          "source": "[Value-First — NZUqq5BtQuU @ 00:14:17]"
         },
         {
           "label": "Last-Touch Sales Cycle at PatientPop",
@@ -7701,7 +7731,7 @@
           "value": "About nine days",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris Walker chose last-touch attribution because the hyper-fast cycle made the final interaction a workable proxy for channel efficiency.",
-          "source": "Chris Walker ([wkcuqfylydw @ 00:01:29])"
+          "source": "[Chris Walker — wkcuqfylydw @ 00:01:29]"
         }
       ],
       "sections": [
@@ -8298,7 +8328,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "2670fd96e8590f47"
+      "revision": "fabedbd62ff67276"
     },
     {
       "id": "Q12",
@@ -8312,7 +8342,7 @@
       "subtitle": "Hybrid lead-gen pricing, retainers versus revenue share, SaaS churn, service-business scaling, non-circumvention agreements, placement agents, Form D and 8-K filings, UCC financing, FINRA rules, and Regulation Best Interest",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators selling lead generation and services into finance converge on recurring, risk-shared revenue: $200-a-month maintenance plans over one-off builds, hybrid deals pairing a small retainer with per-lead bonuses, and 80 percent-plus yearly retention before any buyer pays a real multiple. Rafael Hernandez cuts the retainer from roughly $5K to $2K, resells unqualified leads on a fifty/fifty split, and hands the client's half back as lead credits. Daniel Fazio takes performance pay when clients allow it, while Max pushes flat fees. Introductions get locked with non-circumvention clauses, while placement agents insist trust, not returns, moves capital. On the regulatory side, practitioners map hard trip-wires: more than 25 retail recipients in 30 days, Form D within 15 days of close, and Reg BI's ban on sales contests and quotas.",
+      "executive_summary": "Operators selling lead generation and services into finance converge on recurring, risk-shared revenue: $200-a-month maintenance plans over one-off builds, hybrid deals pairing a small retainer with per-lead bonuses, and 80 percent-plus yearly retention before any buyer pays a real multiple. Rafael Hernandez cuts the retainer from roughly $5K to $2K, resells unqualified leads on a fifty/fifty split, and hands the client's half back as lead credits. Daniel Fazio takes performance pay when clients allow it, while Max pushes flat fees. Introductions get locked with non-circumvention clauses, while placement agents insist trust, not returns, moves capital. On the regulatory side, practitioners map hard trip-wires: more than 25 retail recipients in 30 days, Form D within 15 days of close, and Reg BI's ban on sales contests and quotas. [Rafael Hernandez ⚡️ — XPcFTfp7i8E @ 00:03:37]",
       "key_metrics": [
         {
           "label": "Hybrid Retainer Versus Full Retainer",
@@ -8320,7 +8350,7 @@
           "value": "$2K per month hybrid retainer versus $5K per month full retainer",
           "confidence": "attributed_practitioner_claim",
           "context": "Hybrid lead gen model where the client funds ad spend and pays more only per delivered lead, call, appointment, or sale",
-          "source": "Rafael Hernandez ⚡️ ([XPcFTfp7i8E @ 00:05:05])"
+          "source": "Rafael Hernandez ⚡️ ([Practitioner — XPcFTfp7i8E @ 00:05:05])"
         },
         {
           "label": "Form D Filing Window",
@@ -8328,7 +8358,7 @@
           "value": "Within 15 days of the SPV close",
           "confidence": "attributed_practitioner_claim",
           "context": "Form D and blue sky filings timed off the close date, when subscription agreements are countersigned",
-          "source": "All Things SPVs ([F1OsgcF_bhg @ 00:09:25])"
+          "source": "[All Things SPVs — F1OsgcF_bhg @ 00:09:25]"
         },
         {
           "label": "Retail Communication Threshold",
@@ -8336,7 +8366,7 @@
           "value": "More than 25 retail investors within any 30-calendar-day period",
           "confidence": "attributed_practitioner_claim",
           "context": "FINRA Rule 2210 cumulative threshold that moves a communication into the retail category requiring principal pre-approval",
-          "source": "Financial Regulation Courses ([CmOezPFI5ew @ 00:00:28])"
+          "source": "[Financial Regulation Courses — CmOezPFI5ew @ 00:00:28]"
         },
         {
           "label": "Retention Required For A Real Exit Multiple",
@@ -8344,7 +8374,7 @@
           "value": "80 percent plus yearly retention for a six-plus exit multiple",
           "confidence": "attributed_practitioner_claim",
           "context": "Licensing and software vehicles judged by yearly licensee or customer retention when valuing a service business",
-          "source": "Alex Hormozi ([O1As2zxy0es @ 00:10:50])"
+          "source": "[Alex Hormozi — O1As2zxy0es @ 00:10:50]"
         }
       ],
       "sections": [
@@ -8963,11 +8993,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "8cd989254f6e5c21"
+      "revision": "454a6f153b209150"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 71996,
+  "total_word_count": 72105,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol009_million_dollar_lead_generation_corpus.json.",
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:10Z"
 }

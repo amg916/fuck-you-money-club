@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Austin Reed and Automate AI Consulting treat delivery as installed workflows, production credentials, documentation, and defined support—not a loose JSON file. Scott Bartnick carries scope through onboarding, named owners, and client-confirmed strategy, while WPTuts welcomes changes through separate estimates. Nate Herk moves workflows with two instance API keys and a Google Sheet tracking what remains to process; credentials still need manual resetting. Quiet Client uses Notion, Claude, and Wave to turn requests into reviewed, priced add-ons. Nomad Life Success proposes 1.5x expansion pricing, while The Contractor AI collects change orders upfront. Hosting preferences diverge: Reed favors self-hosting for 99% of clients, whereas Automate AI Consulting usually chooses cloud for small businesses. Chat Dash demonstrates branded VAPI dashboards and recurring Stripe billing.
+Austin Reed and Automate AI Consulting treat delivery as installed workflows, production credentials, documentation, and defined support—not a loose JSON file. Scott Bartnick carries scope through onboarding, named owners, and client-confirmed strategy, while WPTuts welcomes changes through separate estimates. Nate Herk moves workflows with two instance API keys and a Google Sheet tracking what remains to process; credentials still need manual resetting. Quiet Client uses Notion, Claude, and Wave to turn requests into reviewed, priced add-ons. Nomad Life Success proposes 1.5x expansion pricing, while The Contractor AI collects change orders upfront. Hosting preferences diverge: Reed favors self-hosting for 99% of clients, whereas Automate AI Consulting usually chooses cloud for small businesses. Chat Dash demonstrates branded VAPI dashboards and recurring Stripe billing. [Automate AI Consulting — 91lw5ubtLMc @ 00:01:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Default workflow support window | 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Automate AI Consulting ([91lw5ubtLMc @ 00:04:45]) |
-| Migration inventory and demonstration batch | 512 workflows inventoried; demonstration limited to 25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nate Herk \| AI Automation ([t1PTmpas0bg @ 00:02:39]) |
-| Expansion request pricing multiplier | 1.5x base rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nomad Life Success ([KdD-2pmdFZI @ 00:03:28]) |
-| White-label voice package pricing uplift | Up to 30% more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chat Dash ([1Ewf_Nq5mow @ 00:06:06]) |
+| Default workflow support window | 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Automate AI Consulting — 91lw5ubtLMc @ 00:04:45] |
+| Migration inventory and demonstration batch | 512 workflows inventoried; demonstration limited to 25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nate Herk \| [AI Automation — t1PTmpas0bg @ 00:02:39] |
+| Expansion request pricing multiplier | 1.5x base rate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nomad Life Success — KdD-2pmdFZI @ 00:03:28] |
+| White-label voice package pricing uplift | Up to 30% more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chat Dash — 1Ewf_Nq5mow @ 00:06:06] |
 
 ## The Practitioner Consensus
 

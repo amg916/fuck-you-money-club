@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one playbook: register a real business, find brands through search strings, retailer catalogs and distributor rosters, then win accounts with persistent, relationship-first outreach. Ecommerce Paradise reports 30-50% acceptance when applying to 10-20 brands at once, and a day-8 phone call converting at 3x the rate of a second email. Marcus Lam sets a $500 profit floor per sale against a $100-200 cost to get each sale, while Daniel Boufford pegs distributor markups at 20-50%. Pedro Bermudez and Sertac Altun filter for small, under-served brands: under 50 people, or under $200K a month. The fault lines are sharp. Thomas Sleeth promises brands he will never list on Amazon, while Brad Sherman tells them on purpose. David Scheuer's coach starts with distributors, while Pedro calls them crowded.
+Practitioners converge on one playbook: register a real business, find brands through search strings, retailer catalogs and distributor rosters, then win accounts with persistent, relationship-first outreach. Ecommerce Paradise reports 30-50% acceptance when applying to 10-20 brands at once, and a day-8 phone call converting at 3x the rate of a second email. Marcus Lam sets a $500 profit floor per sale against a $100-200 cost to get each sale, while Daniel Boufford pegs distributor markups at 20-50%. Pedro Bermudez and Sertac Altun filter for small, under-served brands: under 50 people, or under $200K a month. The fault lines are sharp. Thomas Sleeth promises brands he will never list on Amazon, while Brad Sherman tells them on purpose. David Scheuer's coach starts with distributors, while Pedro calls them crowded. [Sertac Altun — B-HQodfgIG4 @ 00:08:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Supplier Acceptance Rate on Batch Applications | 30-50% acceptance when applying to 10-20 brands at once | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ecommerce Paradise \| High Ticket Dropshipping ([hHXf1_WdANY @ 00:17:39]) |
-| Minimum Profit Per High-Ticket Sale | At least $500 profit per sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Marcus Lam \| High Ticket Dropshipping (AI) ([g_OL9gG7q_I @ 00:01:43]) |
-| Distributor Markup Over Brand Direct | 20-50% markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daniel Boufford ([jYFh4ucNZuw @ 00:00:15]) |
-| Day-8 Phone Call Conversion Lift | 3x the conversion of a second email | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ecommerce Paradise \| High Ticket Dropshipping ([hHXf1_WdANY @ 00:12:28]) |
+| Supplier Acceptance Rate on Batch Applications | 30-50% acceptance when applying to 10-20 brands at once | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ecommerce Paradise \| [High Ticket Dropshipping — hHXf1_WdANY @ 00:17:39] |
+| Minimum Profit Per High-Ticket Sale | At least $500 profit per sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Marcus Lam \| High Ticket Dropshipping (AI) ([Practitioner — g_OL9gG7q_I @ 00:01:43]) |
+| Distributor Markup Over Brand Direct | 20-50% markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daniel Boufford — jYFh4ucNZuw @ 00:00:15] |
+| Day-8 Phone Call Conversion Lift | 3x the conversion of a second email | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ecommerce Paradise \| [High Ticket Dropshipping — hHXf1_WdANY @ 00:12:28] |
 
 ## Section 1: The Practitioner Consensus
 

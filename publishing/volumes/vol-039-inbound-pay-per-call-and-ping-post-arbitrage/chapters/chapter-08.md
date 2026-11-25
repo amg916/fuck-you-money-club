@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Home-services call operators converge on emergency-intent search as the engine: pest control, plumbing, water damage and roofing calls are bought on duration buffers and sold or brokered for spreads. Marketcall quotes $20-$65 per pest call by zip, a $42 average payout against $20-$28 ad cost, and a 20-30% margin; Dollar_Earn_with_us runs call-only Google campaigns on a $10 budget with a 120-second conversion; Matt Wacek posts $5 Craigslist plumbing ads for a $16-per-90-second payout. Restoration operators price exclusive live calls from about $125 (Google Guaranteed) to $350-$1,000, and Shane O'Dazier reports $2.5K in pay-per-call returning $66K. Disagreements are sharp: Meta call-only ads versus landing pages, pay-per-call first versus attacking all fronts, and leased or flipped SEO assets versus one-and-done ad-generated calls with no back end.
+Home-services call operators converge on emergency-intent search as the engine: pest control, plumbing, water damage and roofing calls are bought on duration buffers and sold or brokered for spreads. Marketcall quotes $20-$65 per pest call by zip, a $42 average payout against $20-$28 ad cost, and a 20-30% margin; Dollar_Earn_with_us runs call-only Google campaigns on a $10 budget with a 120-second conversion; Matt Wacek posts $5 Craigslist plumbing ads for a $16-per-90-second payout. Restoration operators price exclusive live calls from about $125 (Google Guaranteed) to $350-$1,000, and Shane O'Dazier reports $2.5K in pay-per-call returning $66K. Disagreements are sharp: Meta call-only ads versus landing pages, pay-per-call first versus attacking all fronts, and leased or flipped SEO assets versus one-and-done ad-generated calls with no back end. [99 Calls — 3QfUnDzO3pw @ 00:00:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Pest Control Payout vs Ad Cost Per Call | $42 average payout vs $20-$28 average ad cost (about $10-$20 profit per call) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Marketcall ([g3sxn6A6bDc @ 00:06:41]) |
-| Pest Control Payout Range and Buffer | $20-$65 per call on a 90-125 second buffer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Marketcall ([g3sxn6A6bDc @ 00:03:56]) |
-| Restoration Pay-Per-Call Spend vs Return | About $2.5K spent returned $66K (pay-per-click: $15K spent returned $76K) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| RestorationProfits ([nAr6UU57eZY @ 00:13:21]) |
-| Craigslist Plumbing Post Economics | $5 per post; one qualified lead equals a 4x return | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Wacek ([S1xXLvaXSvU @ 00:05:02]) |
+| Pest Control Payout vs Ad Cost Per Call | $42 average payout vs $20-$28 average ad cost (about $10-$20 profit per call) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Marketcall — g3sxn6A6bDc @ 00:06:41] |
+| Pest Control Payout Range and Buffer | $20-$65 per call on a 90-125 second buffer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Marketcall — g3sxn6A6bDc @ 00:03:56] |
+| Restoration Pay-Per-Call Spend vs Return | About $2.5K spent returned $66K (pay-per-click: $15K spent returned $76K) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Shane O'Dazier \| [RestorationProfits — nAr6UU57eZY @ 00:13:21] |
+| Craigslist Plumbing Post Economics | $5 per post; one qualified lead equals a 4x return | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Wacek — S1xXLvaXSvU @ 00:05:02] |
 
 ## 1. The Practitioner Consensus
 

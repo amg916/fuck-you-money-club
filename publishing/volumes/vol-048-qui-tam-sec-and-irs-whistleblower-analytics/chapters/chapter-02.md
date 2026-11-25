@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Qui tam intake practitioners converge on one operating rule: stay silent, get to experienced counsel, and file first. Levin Papantonio and Brown, LLC warn that going public forfeits original-source status and invites a rival filer to block the line. Beasley Allen, Sanford Heisler Sharp McKnight, and Chapman Law Group require firsthand, verifiable knowledge pleaded with who, what, when, where, and how. Brown, LLC underwrites cases above $10 million in actual pre-trebling damages on a sliding scale against proof strength, rejects difficult clients, and scrutinizes outsider data-mining cases built from ProPublica PPP records or competitor customs intelligence harder than insider cases. Relator shares run 15 to 30 percent, fees are contingent, and seals renew 6 months at a time, with Stephen Teller reporting many cases closing two or three years after filing. Teller also warns against running documents through AI before calling counsel.
+Qui tam intake practitioners converge on one operating rule: stay silent, get to experienced counsel, and file first. Levin Papantonio and Brown, LLC warn that going public forfeits original-source status and invites a rival filer to block the line. Beasley Allen, Sanford Heisler Sharp McKnight, and Chapman Law Group require firsthand, verifiable knowledge pleaded with who, what, when, where, and how. Brown, LLC underwrites cases above $10 million in actual pre-trebling damages on a sliding scale against proof strength, rejects difficult clients, and scrutinizes outsider data-mining cases built from ProPublica PPP records or competitor customs intelligence harder than insider cases. Relator shares run 15 to 30 percent, fees are contingent, and seals renew 6 months at a time, with Stephen Teller reporting many cases closing two or three years after filing. Teller also warns against running documents through AI before calling counsel. [Brown, LLC - A Premier Whistleblower Law Firm — Hb6Ogl9Fm8I @ 00:02:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Case Acceptance Damages Floor | $10 million in actual damages, pre-trebling | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brown, LLC - A Premier Whistleblower Law Firm ([Hb6Ogl9Fm8I @ 00:02:58]) |
-| Relator Award Share | 15 to 30 percent of the government's recovery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chapman Law Group: Health Care Attorneys ([4cRTBx7ikiY @ 00:01:09]) |
-| Seal Extension Cadence | 6 months at a time; total of 8 months, 14 months, or a couple of years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stephen Teller - Teller Law ([SiATzxJHy2Y @ 00:08:23]) |
-| Incident-To Billing Spread | 100 percent billed versus 85 percent normal reimbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chapman Law Group: Health Care Attorneys ([4cRTBx7ikiY @ 00:03:41]) |
+| Case Acceptance Damages Floor | $10 million in actual damages, pre-trebling | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brown, LLC - A Premier Whistleblower Law Firm — Hb6Ogl9Fm8I @ 00:02:58] |
+| Relator Award Share | 15 to 30 percent of the government's recovery | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chapman Law Group: Health Care Attorneys — 4cRTBx7ikiY @ 00:01:09] |
+| Seal Extension Cadence | 6 months at a time; total of 8 months, 14 months, or a couple of years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stephen Teller - Teller Law — SiATzxJHy2Y @ 00:08:23] |
+| Incident-To Billing Spread | 100 percent billed versus 85 percent normal reimbursement | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chapman Law Group: Health Care Attorneys — 4cRTBx7ikiY @ 00:03:41] |
 
 ## Section 1: The Practitioner Consensus
 

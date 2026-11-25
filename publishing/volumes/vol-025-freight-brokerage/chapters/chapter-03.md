@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Freight brokers cannot activate authority without $75,000 in FMCSA financial security, and practitioners agree almost nobody posts that in cash: the BMC-84 surety bond costs a credit-driven annual premium, while the BMC-85 trust ties up the full $75,000. Speakers hammer one point repeatedly: the bond protects carriers, not the broker. The surety pays valid claims and claws every dollar back. Street pricing runs from roughly $900 to $975 a year for strong credit, with 1.3% cited as the best rate on the market, up to $8,000 to $10,000 for sub-600 scores. Brandon Scott cut a $3,000 first-year premium to $1,500 by renegotiating at renewal, and Freight Broker TV says to quote the bond before filing authority. The disagreements center on BMC-85 safety, whether rookies can get bonded at all, and whether the seven-day replenishment rule actually protects carriers.
+Freight brokers cannot activate authority without $75,000 in FMCSA financial security, and practitioners agree almost nobody posts that in cash: the BMC-84 surety bond costs a credit-driven annual premium, while the BMC-85 trust ties up the full $75,000. Speakers hammer one point repeatedly: the bond protects carriers, not the broker. The surety pays valid claims and claws every dollar back. Street pricing runs from roughly $900 to $975 a year for strong credit, with 1.3% cited as the best rate on the market, up to $8,000 to $10,000 for sub-600 scores. Brandon Scott cut a $3,000 first-year premium to $1,500 by renegotiating at renewal, and Freight Broker TV says to quote the bond before filing authority. The disagreements center on BMC-85 safety, whether rookies can get bonded at all, and whether the seven-day replenishment rule actually protects carriers. [FreightBrokers — yiDO9s6ArZU @ 00:02:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Required Broker Financial Security | $75,000 bond amount, paid as a percentage premium rather than in cash | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FreightBrokers ([yiDO9s6ArZU @ 00:01:01]) |
-| Best Premium Rate On The Market | 1.3% rate = $975 per year; poor or limited credit at 4.6% = $3,450 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surety Bonds Direct ([tkM7CbVBoC0 @ 00:01:35]) |
-| Negotiated Renewal Savings | $3,000 per year ($750 per quarter) cut to $1,500 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brandon Scott ([lzC0i5OReRU @ 00:05:18]) |
-| Replenishment Window Before Suspension | 7 calendar days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Truckadium ([1YErjMy4aFQ @ 00:02:02]) |
+| Required Broker Financial Security | $75,000 bond amount, paid as a percentage premium rather than in cash | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FreightBrokers — yiDO9s6ArZU @ 00:01:01] |
+| Best Premium Rate On The Market | 1.3% rate = $975 per year; poor or limited credit at 4.6% = $3,450 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surety Bonds Direct — tkM7CbVBoC0 @ 00:01:35] |
+| Negotiated Renewal Savings | $3,000 per year ($750 per quarter) cut to $1,500 per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brandon Scott — lzC0i5OReRU @ 00:05:18] |
+| Replenishment Window Before Suspension | 7 calendar days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Truckadium — 1YErjMy4aFQ @ 00:02:02] |
 
 ## The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The third failure cluster is getting stuck at approval and filing. Thee Freight 
 
 ## Action Checklist
 
-- [ ] Square away your personal credit before applying, because with no business credit established the surety prices the bond off your personal score (Brandon Scott, lzC0i5OReRU @ 00:04:05).
-- [ ] Pull a BMC-84 quote through a bonding company's online form before filing authority; expect a quote back within 24 to 48 hours (Freight Broker TV, wSNSmdThc6A @ 00:05:15).
-- [ ] Shop the rate across several providers and ask every one for their best yearly price before paying (Freightskills, UfDvLSjdYbE @ 00:05:24).
-- [ ] Run the filing stack in order: OP-1 with the $300 fee, the $75,000 BMC-84 or BMC-85, the BOC-3 process agent, then unified carrier registration (ZipBonds, wD5QFpyjlRY @ 00:00:58).
-- [ ] In Motus, verify the regulated entity and create a separate BMC-84 or BMC-85 filing for each authority under the USDOT number (FMCSA, B48yGdlbTbo @ 00:01:22).
-- [ ] Keep the bond untouched by paying carriers on time, invoicing shippers quickly, using written agreements, and avoiding customers unlikely to pay (FreightBrokers, yiDO9s6ArZU @ 00:02:38).
+- [ ] Square away your personal credit before applying, because with no business credit established the surety prices the bond off your personal score (Brandon Scott, lzC0i5OReRU @ 00:04:05). [Brandon Scott — lzC0i5OReRU @ 00:05:03]
+- [ ] Pull a BMC-84 quote through a bonding company's online form before filing authority; expect a quote back within 24 to 48 hours (Freight Broker TV, wSNSmdThc6A @ 00:05:15). [Truckadium — 1YErjMy4aFQ @ 00:02:02]
+- [ ] Shop the rate across several providers and ask every one for their best yearly price before paying (Freightskills, UfDvLSjdYbE @ 00:05:24). [Truckadium — 1YErjMy4aFQ @ 00:02:02]
+- [ ] Run the filing stack in order: OP-1 with the $300 fee, the $75,000 BMC-84 or BMC-85, the BOC-3 process agent, then unified carrier registration (ZipBonds, wD5QFpyjlRY @ 00:00:58). [ZipBonds — wD5QFpyjlRY @ 00:01:41]
+- [ ] In Motus, verify the regulated entity and create a separate BMC-84 or BMC-85 filing for each authority under the USDOT number (FMCSA, B48yGdlbTbo @ 00:01:22). [FMCSA — B48yGdlbTbo @ 00:01:22]
+- [ ] Keep the bond untouched by paying carriers on time, invoicing shippers quickly, using written agreements, and avoiding customers unlikely to pay (FreightBrokers, yiDO9s6ArZU @ 00:02:38). [FreightBrokers — yiDO9s6ArZU @ 00:02:52]
 
 ## Statutory & Primary Authorities
 

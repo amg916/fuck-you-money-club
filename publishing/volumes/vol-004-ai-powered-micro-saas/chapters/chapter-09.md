@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Build where customers already work, then remove a specific piece of friction. Jack turned client spreadsheets into Profit AI; Andy adapted an established Google Sheets pattern to Airtable; Superpower ChatGPT added missing features inside an existing interface. Shopify operators repeatedly emphasize merchant research, distribution, useful differentiation, and customer support. Their economics vary sharply: Data Fetcher reports $23,000 monthly revenue, while Vlad describes moving a small acquisition from $130 to $200 MRR. Free launches, paid upgrades, newsletters, affiliate partnerships, and acquisitions offer different routes to revenue. The disagreements matter: Andy avoids crowded AI platforms, while Superpower built on ChatGPT; Essential Apps integrates closely with Shopify, while Delight Chat pursues independence. Firsthand failures expose weak validation, delayed user testing, churn, support burdens, and distracting expansion.
+Build where customers already work, then remove a specific piece of friction. Jack turned client spreadsheets into Profit AI; Andy adapted an established Google Sheets pattern to Airtable; Superpower ChatGPT added missing features inside an existing interface. Shopify operators repeatedly emphasize merchant research, distribution, useful differentiation, and customer support. Their economics vary sharply: Data Fetcher reports $23,000 monthly revenue, while Vlad describes moving a small acquisition from $130 to $200 MRR. Free launches, paid upgrades, newsletters, affiliate partnerships, and acquisitions offer different routes to revenue. The disagreements matter: Andy avoids crowded AI platforms, while Superpower built on ChatGPT; Essential Apps integrates closely with Shopify, while Delight Chat pursues independence. Firsthand failures expose weak validation, delayed user testing, churn, support burdens, and distracting expansion. [MicroSaaS — CwPQnA6ziY4 @ 00:04:56]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Data Fetcher recurring revenue | $23,000 per month; 600 paying customers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Starter Story ([NvtsM8Nk72c @ 00:00:35]) |
-| Profit AI app and services revenue | 30K MRR for the app; just under 40K MRR for services | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Starter Story ([d8PdJJcEtE0 @ 00:00:59]) |
-| Kaching profitability | 90% profitable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Starter Story ([vLLBzUZr6-s @ 00:01:26]) |
-| Easy Coming Soon acquisition growth | $130 to $200 MRR in less than a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ruth and Eric ([8n1RiwLpGK8 @ 00:00:55]) |
+| Data Fetcher recurring revenue | $23,000 per month; 600 paying customers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — NvtsM8Nk72c @ 00:00:35] |
+| Profit AI app and services revenue | 30K MRR for the app; just under 40K MRR for services | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — d8PdJJcEtE0 @ 00:00:59] |
+| Kaching profitability | 90% profitable | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Starter Story — vLLBzUZr6-s @ 00:01:26] |
+| Easy Coming Soon acquisition growth | $130 to $200 MRR in less than a month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ruth and Eric — 8n1RiwLpGK8 @ 00:00:55] |
 
 ## The Practitioner Consensus
 

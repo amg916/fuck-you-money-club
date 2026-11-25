@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators agree the stack is won or lost on the personal file: 680 minimum, 720-plus preferred, utilization near 10%, two or fewer recent inquiries, and comparable personal limits that set the business ceiling. Chase goes first because it is the most inquiry-sensitive lender, and Colin Matthew turns an Ink Unlimited plus a transferred Ink Preferred limit into $70-100K at one bank. Seasoned checking deposits, in-branch applications and bureau-split sequencing move approvals from $5K to $50K tiers. Liquidation runs 2.5% to about 6% depending on the route. The splits are sharp: Gap Funding fires every application in one sitting while BetterWealth sequences Chase then US Bank; Colin Matthew disputes business inquiries off personal reports while Christopher Grant warns fraudulent disputes have closed accounts; Marvin Francois stops at three to four banks while Colin Matthew runs eleven.
+Operators agree the stack is won or lost on the personal file: 680 minimum, 720-plus preferred, utilization near 10%, two or fewer recent inquiries, and comparable personal limits that set the business ceiling. Chase goes first because it is the most inquiry-sensitive lender, and Colin Matthew turns an Ink Unlimited plus a transferred Ink Preferred limit into $70-100K at one bank. Seasoned checking deposits, in-branch applications and bureau-split sequencing move approvals from $5K to $50K tiers. Liquidation runs 2.5% to about 6% depending on the route. The splits are sharp: Gap Funding fires every application in one sitting while BetterWealth sequences Chase then US Bank; Colin Matthew disputes business inquiries off personal reports while Christopher Grant warns fraudulent disputes have closed accounts; Marvin Francois stops at three to four banks while Colin Matthew runs eleven. [Colin Matthew — WAqBw-d5K44 @ 00:01:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Single Funding Round Ceiling | About $225K top end; about $100K average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BetterWealth ([ojWjbXNf-HI @ 00:35:16]) |
-| Chase Ink Stack After Limit Transfer | $70-100K at Chase alone | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Colin Matthew ([WAqBw-d5K44 @ 00:02:27]) |
-| Capital-To-Revenue Jump | $110K across first two cards; $100K/month in sales within 5 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Christopher Grant ([-M4ZoYEoh3k @ 00:01:16]) |
-| Bank Relationship Limit Gap | $20K cold versus $150K-plus with a relationship | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Naam Wynn ([LktXzMB-Sis @ 00:05:04]) |
+| Single Funding Round Ceiling | About $225K top end; about $100K average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BetterWealth — ojWjbXNf-HI @ 00:35:16] |
+| Chase Ink Stack After Limit Transfer | $70-100K at Chase alone | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Colin Matthew — WAqBw-d5K44 @ 00:02:27] |
+| Capital-To-Revenue Jump | $110K across first two cards; $100K/month in sales within 5 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Christopher Grant — -M4ZoYEoh3k @ 00:01:16] |
+| Bank Relationship Limit Gap | $20K cold versus $150K-plus with a relationship | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Naam Wynn — LktXzMB-Sis @ 00:05:04] |
 
 ## Section 1: The Practitioner Consensus
 

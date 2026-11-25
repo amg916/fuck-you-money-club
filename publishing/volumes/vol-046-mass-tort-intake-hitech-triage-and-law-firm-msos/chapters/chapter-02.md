@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Defense, plaintiff, mediator, and bench practitioners agree the MDL is the dominant container for mass harm: LawShelf puts MDLs at 39% of open federal cases, Sullivan & Cromwell says 'closer to 70 percent' of civil cases, and Judge Robreno reports more than 98% of cases never reach trial. Consolidation under §1407 hands one transferee judge discovery, Daubert, and dispositive motions, followed by leadership slates, sworn plaintiff fact sheets, and bellwethers that price the inventory into settlement grids. The street numbers are hard: a testosterone funnel of about 600 cases cut to 8 trials, Vioxx settling for $4.85B with about one-third to fees, and $20–40M in discovery spend. Practitioners split on bellwether selection, Lone Pine orders, remand, and Rule 16.1 coordinating counsel, with defense voices pushing early vetting and plaintiff voices resisting blanket rules.
+Defense, plaintiff, mediator, and bench practitioners agree the MDL is the dominant container for mass harm: LawShelf puts MDLs at 39% of open federal cases, Sullivan & Cromwell says 'closer to 70 percent' of civil cases, and Judge Robreno reports more than 98% of cases never reach trial. Consolidation under §1407 hands one transferee judge discovery, Daubert, and dispositive motions, followed by leadership slates, sworn plaintiff fact sheets, and bellwethers that price the inventory into settlement grids. The street numbers are hard: a testosterone funnel of about 600 cases cut to 8 trials, Vioxx settling for $4.85B with about one-third to fees, and $20–40M in discovery spend. Practitioners split on bellwether selection, Lone Pine orders, remand, and Rule 16.1 coordinating counsel, with defense voices pushing early vetting and plaintiff voices resisting blanket rules. [Sullivan & Cromwell LLP — X7eQYHQmnm8 @ 00:02:35]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| MDL Share of Open Federal Cases | 39% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LawShelf ([sozfq7mjvKE @ 00:00:25]) |
-| Vioxx Global Settlement and Fee Take | $4.85B, with about one-third going to fees under retainers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Federalist Society ([vk0M8TfTG9g @ 00:17:07]) |
-| Testosterone Bellwether Selection Funnel | About 600 pool, 100 randomized, 32 in core discovery, 8 tried | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Federalist Society ([vk0M8TfTG9g @ 00:35:27]) |
-| Cases That Never Reach Trial | More than 98% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Federalist Society ([LVcpWtomEvU @ 00:46:03]) |
+| MDL Share of Open Federal Cases | 39% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LawShelf — sozfq7mjvKE @ 00:00:25] |
+| Vioxx Global Settlement and Fee Take | $4.85B, with about one-third going to fees under retainers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Federalist Society — vk0M8TfTG9g @ 00:17:07] |
+| Testosterone Bellwether Selection Funnel | About 600 pool, 100 randomized, 32 in core discovery, 8 tried | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Federalist Society — vk0M8TfTG9g @ 00:35:27] |
+| Cases That Never Reach Trial | More than 98% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Federalist Society — LVcpWtomEvU @ 00:46:03] |
 
 ## Section 1: The Practitioner Consensus
 

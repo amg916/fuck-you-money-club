@@ -7,7 +7,7 @@
       "subtitle": "Check the opportunity before extending the family search.",
       "caption": "Leslie Lawson recommends preliminary case screening; John and Char check funds and competing claims; HeirSearch and PBI Research Services describe kinship verification.",
       "assumptions_note": "Leslie Lawson, John and Char, HeirSearch, Daniel Curran, and PBI Research Services describe separate practices. This sequence combines those practices without implying a shared firm, fee model, or guaranteed recovery.",
-      "note": "PBI Research Services reports finding at least one relative over 95% of the time, not proving every beneficiary's entitlement. Daniel Curran's charity-will example demonstrates that research can still be written off.",
+      "note": "PBI Research Services reports finding at least one relative over 95% of the time, not proving every beneficiary's entitlement. Daniel Curran's charity-will example demonstrates that research can still be written off. [Boyes Turner — SLqhAWEXEv4 @ 00:17:21]",
       "chart_type": "process_flow",
       "stages": [
         {
@@ -49,7 +49,7 @@
       "subtitle": "Image quality, preservation access, planning size, and candidate similarity measure different things.",
       "caption": "Transkribus supplies the image recommendation; ScottishArchivesTV states the Fixity Pro trial period; Rebecca Coford supplies the planning examples; Johannes demonstrates the Neo4j similarity threshold.",
       "assumptions_note": "Transkribus, ScottishArchivesTV, Rebecca Coford, and Johannes report independent measures with different units. These are not successive populations, and their widths do not establish attrition or conversion. Coford's five and ten are alternative plan sizes, not a measured reduction.",
-      "note": "Johannes calls 0.20 unusually low for the Neo4j demonstration. ScottishArchivesTV's trial duration is a tutorial-era product statement, not a research deadline.",
+      "note": "Johannes calls 0.20 unusually low for the Neo4j demonstration. ScottishArchivesTV's trial duration is a tutorial-era product statement, not a research deadline. [Neo4j — NtfeEhpvcuk @ 00:07:01]",
       "chart_type": "funnel",
       "stages": [
         {
@@ -96,7 +96,7 @@
       "subtitle": "Keep a record lookup, a preliminary title search, and a probate proceeding financially distinct.",
       "caption": "GenealogyMagazine quotes ordinary courthouse copies; Matt Hecker on Logan Fullmer quotes Smart Skip; Seth on REtipster quotes portfolio-result viewing; Jamel Gibbs quotes preliminary title searches; Al Nicoletti on Courtney Fricke quotes a single probate.",
       "assumptions_note": "These GenealogyMagazine, Matt Hecker, Seth, Jamel Gibbs, and Al Nicoletti figures are independent US-dollar price references. Every bar is a standalone total, not a cumulative balance, deduction, or profit calculation. The title-search endpoints are alternatives within one quoted range.",
-      "note": "GenealogyMagazine excludes vital records from its usual copy price and notes higher certification charges. Seth's surcharge applies upon viewing results. Nicoletti's approximately $4,000–$4,500 example is not a document-retrieval fee.",
+      "note": "GenealogyMagazine excludes vital records from its usual copy price and notes higher certification charges. Seth's surcharge applies upon viewing results. Nicoletti's approximately $4,000–$4,500 example is not a document-retrieval fee. [Rachel Ezzell Berry — hpvnOFjxwaM @ 00:06:29]",
       "chart_type": "waterfall",
       "bars": [
         {
@@ -144,7 +144,7 @@
       "subtitle": "Separate display depth, competing identities, located relatives, and signed beneficiaries.",
       "caption": "James Tanner demonstrates FamilySearch generations; Christa Cowen separates Daniel Jones identities; Heir Hunters reports the Victor and Wearing cases; Amy Moyes on Ancestry reports signed maternal heirs in the Eileen Holmes case.",
       "assumptions_note": "James Tanner, Christa Cowen, Heir Hunters, and Amy Moyes describe different units and cases. Equal minimum, maximum, and typical entries preserve each quoted count or ceiling; they do not assert a statistical distribution or typical case size.",
-      "note": "Tanner's four generations are a display ceiling. Cowen's five men are competing identities, not heirs. Heir Hunters did not confirm the Wearing estate value, and Amy Moyes's eighteen signatures were a progress report.",
+      "note": "Tanner's four generations are a display ceiling. Cowen's five men are competing identities, not heirs. Heir Hunters did not confirm the Wearing estate value, and Amy Moyes's eighteen signatures were a progress report. [Heir Hunters — E36sRJaPZRg @ 00:42:03]",
       "chart_type": "horizontal_bars",
       "unit": "Reported count; the counted item is identified in each label",
       "bars": [
@@ -192,7 +192,7 @@
       "subtitle": "Separate candidates, test evidence, document uncertainty, and verify the economic premise.",
       "caption": "Christa Cowen on Ancestry separates namesakes; FamilySearch presenters distinguish negative evidence and require written conflict analysis; Katherine Moore separates genetic leads from confirmation; Heir Hunters illustrates unknown estate value.",
       "assumptions_note": "Christa Cowen, FamilySearch presenters, Katherine Moore, and Heir Hunters supply distinct checks. Genetic confirmation applies when genetic evidence is used; no DNA threshold automatically establishes identity or inheritance.",
-      "note": "Katherine Moore's 228 cM match advanced an identification investigation but did not replace further testing and investigation. Heir Hunters' 53-heir Wearing case did not establish the estate's value.",
+      "note": "Katherine Moore's 228 cM match advanced an identification investigation but did not replace further testing and investigation. Heir Hunters' 53-heir Wearing case did not establish the estate's value. [BYU Library Family History Center — 2bVJc1zapFE @ 00:04:53]",
       "chart_type": "decision_tree",
       "nodes": [
         {
@@ -228,7 +228,7 @@
       "subtitle": "Inherited ownership and an insurable closing are different findings.",
       "caption": "NOLA City Archives emphasizes the family tree; Eric Richardson searches owner-indexed liens; Jamel Gibbs distinguishes preliminary title work; Al Nicoletti checks probate and underwriting; housing and Farm Aid presenters address debt.",
       "assumptions_note": "NOLA City Archives, Eric Richardson, Jamel Gibbs, Al Nicoletti, Farm Aid, and National Housing Resource Center describe complementary responsibilities, not a shared organization. Headcount is unspecified, and the checks below are qualitative completion criteria rather than numerical performance targets.",
-      "note": "Al Nicoletti warns that a proposed curative order may still fail underwriting. Farm Aid presenters distinguish taxes from foreclosure fees, and National Housing Resource Center presenters distinguish reverse mortgages from ordinary stay-and-pay situations.",
+      "note": "Al Nicoletti warns that a proposed curative order may still fail underwriting. Farm Aid presenters distinguish taxes from foreclosure fees, and National Housing Resource Center presenters distinguish reverse mortgages from ordinary stay-and-pay situations. [Farm Aid — OODJe43FyEs @ 00:25:04]",
       "chart_type": "org_architecture",
       "center": {
         "role": "Inherited-property case coordination",
@@ -265,7 +265,7 @@
       "subtitle": "Different services carry different quoted costs and exclusions.",
       "caption": "GenealogyMagazine quotes ordinary copies; Jamel Gibbs quotes preliminary title searches; Alex Goldovansky on Logan Fullmer quotes mortgage-release work; Al Nicoletti on Courtney Fricke quotes a single probate.",
       "assumptions_note": "GenealogyMagazine, Jamel Gibbs, Alex Goldovansky, and Al Nicoletti supply independent US-dollar price references. These are not components of a reported combined transaction budget and must not be summed into an asserted total.",
-      "note": "Nicoletti explains that additional deceased owners and downstream estates multiply probate expense. Goldovansky notes lender-dependent difficulty and cases that cannot be resolved.",
+      "note": "Nicoletti explains that additional deceased owners and downstream estates multiply probate expense. Goldovansky notes lender-dependent difficulty and cases that cannot be resolved. [BYU Library Family History Center — TBB8OPPFSsM @ 00:35:50]",
       "chart_type": "stacked_comparison",
       "total_range": "No combined total reported; independent quoted prices in USD",
       "buckets": [
@@ -302,7 +302,7 @@
       "subtitle": "Check coverage, inspect matches, retrieve evidence, and price the work.",
       "caption": "Regrid demonstrators explain coverage and import checks; Seth on REtipster demonstrates ownership and document research; Amy Moyes tests heirship; Vanessa Bland explains the consequences of omitting business expenses.",
       "assumptions_note": "The week headings are planning slots, not elapsed times reported by Regrid, Seth, Amy Moyes, or Vanessa Bland. Certificates, retrieval, and case resolution may remain outstanding beyond these slots; no four-week completion promise is implied.",
-      "note": "Regrid states a maximum 30-day sandbox token lifespan and limited trial coverage. Seth reports about 24–48 hours for abstractor document retrieval. Neither establishes an end-to-end heir-recovery timetable.",
+      "note": "Regrid states a maximum 30-day sandbox token lifespan and limited trial coverage. Seth reports about 24–48 hours for abstractor document retrieval. Neither establishes an end-to-end heir-recovery timetable. [REtipster — aUiod-Jy68U @ 00:02:09]",
       "chart_type": "timeline_roadmap",
       "weeks": [
         {

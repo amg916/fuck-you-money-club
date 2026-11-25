@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Free lists start with county searches, but the working lead comes from the records behind the list. Nicole, Bob Diamond, and Overage Acquisition teach county-and-state searches, downloadable reports, and direct requests. Florida demonstrations show three different jobs: filtering sold auctions, reading surplus PDFs, and retrieving ownership reports. Texas FundFinding builds a spreadsheet when a clerk says no list exists, then reduces preliminary proceeds for additional taxes. Alfred Taren puts manual sourcing and research at 10 to 20 hours weekly before calling. The strategic split is speed versus effort: public lists are accessible, self-built auction lists face less competition, and purchased research saves work. Mortgage bid gaps remain starting points; claim history, disbursements, liens, and county-specific instructions determine what deserves pursuit.
+Free lists start with county searches, but the working lead comes from the records behind the list. Nicole, Bob Diamond, and Overage Acquisition teach county-and-state searches, downloadable reports, and direct requests. Florida demonstrations show three different jobs: filtering sold auctions, reading surplus PDFs, and retrieving ownership reports. Texas FundFinding builds a spreadsheet when a clerk says no list exists, then reduces preliminary proceeds for additional taxes. Alfred Taren puts manual sourcing and research at 10 to 20 hours weekly before calling. The strategic split is speed versus effort: public lists are accessible, self-built auction lists face less competition, and purchased research saves work. Mortgage bid gaps remain starting points; claim history, disbursements, liens, and county-specific instructions determine what deserves pursuit. [Alfred Taren — YCb5jYZX_A8 @ 00:04:02]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tarrant reconstruction example | $27,748.92 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Next Level VA ([2e4YGOesnUY @ 01:06:23]) |
-| Texas preliminary proceeds | $17,933 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Texas FundFinding ([8UHfSY8oKfQ @ 00:06:40]) |
-| Manual weekly research workload | 10 to 20 hours per week or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alfred Taren ([YCb5jYZX_A8 @ 00:05:10]) |
-| Judicial claim work budget | $2,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bob Diamond - America's Tax Sale Attorney ([4O5XeYwMAts @ 00:03:29]) |
+| Tarrant reconstruction example | $27,748.92 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Next Level VA — 2e4YGOesnUY @ 01:06:23] |
+| Texas preliminary proceeds | $17,933 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Texas FundFinding — 8UHfSY8oKfQ @ 00:06:40] |
+| Manual weekly research workload | 10 to 20 hours per week or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alfred Taren — YCb5jYZX_A8 @ 00:05:10] |
+| Judicial claim work budget | $2,500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bob Diamond - America's Tax Sale Attorney — 4O5XeYwMAts @ 00:03:29] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Recovery agents in this niche sell into a trust deficit: state treasuries, the BBB, and consumer-safety channels all tell prospects that claiming is free and that any fee, urgency, or out-of-the-blue contact signals a scam. Practitioners answer with contingency-only terms (David Church pitches 10% with no upfront cost), data-loaded openings that name the payer, address, and dormant date, and legitimacy assets such as websites, QR-coded mailers, and premium business cards. Street mechanics range from Church's phone script and David Wilkerson's slow-intro, KPI-tracked dialing to Eric Richardson's 85-cent Stamp letters and Joe Green's greeting cards, dollar-stuffed mailers, and doorstep envelopes. The sharpest split is cold calling: Wilkerson and Church treat follow-up dials as the job, Green refuses to cold call at all, and Richardson warns that unscrubbed DNC calls drew a federal class action.
+Recovery agents in this niche sell into a trust deficit: state treasuries, the BBB, and consumer-safety channels all tell prospects that claiming is free and that any fee, urgency, or out-of-the-blue contact signals a scam. Practitioners answer with contingency-only terms (David Church pitches 10% with no upfront cost), data-loaded openings that name the payer, address, and dormant date, and legitimacy assets such as websites, QR-coded mailers, and premium business cards. Street mechanics range from Church's phone script and David Wilkerson's slow-intro, KPI-tracked dialing to Eric Richardson's 85-cent Stamp letters and Joe Green's greeting cards, dollar-stuffed mailers, and doorstep envelopes. The sharpest split is cold calling: Wilkerson and Church treat follow-up dials as the job, Green refuses to cold call at all, and Richardson warns that unscrubbed DNC calls drew a federal class action. [Unclaimed CEO — WlbnzGtdoSY @ 00:04:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Mentor-Taught Cold-Call Volume | 10 calls per lead on a 100-lead list, over 1,000 calls a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Unclaimed CEO ([ie1xaLhl85o @ 00:01:12]) |
-| Stamp Mailer Cost Per Piece | $0.85 per standard letter, $0.73 per postcard; 600 letters for about $510 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([8hCl2lLNDrk @ 00:01:00]) |
-| Contingency Fee Quoted On Calls | 10% of the claim, no upfront cost, nothing owed if not paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([wp5vC44yQQg @ 00:04:16]) |
-| DNC Lawsuit Defense Cost Estimate | $40,000 in attorney costs to fight; $3,000 paid to a TCPA attorney for training | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([Zh5fus4SGzc @ 00:02:06]) |
+| Mentor-Taught Cold-Call Volume | 10 calls per lead on a 100-lead list, over 1,000 calls a week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Unclaimed CEO — ie1xaLhl85o @ 00:01:12] |
+| Stamp Mailer Cost Per Piece | $0.85 per standard letter, $0.73 per postcard; 600 letters for about $510 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — 8hCl2lLNDrk @ 00:01:00] |
+| Contingency Fee Quoted On Calls | 10% of the claim, no upfront cost, nothing owed if not paid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — wp5vC44yQQg @ 00:04:16] |
+| DNC Lawsuit Defense Cost Estimate | $40,000 in attorney costs to fight; $3,000 paid to a TCPA attorney for training | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — Zh5fus4SGzc @ 00:02:06] |
 
 ## Section 1: The Practitioner Consensus
 

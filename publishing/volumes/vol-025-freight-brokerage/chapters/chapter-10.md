@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Carriers, dispatchers and brokers converge on one rule: if detention, layover and TONU terms are not in the rate confirmation or broker-carrier agreement before the truck rolls, the money is mostly gone. The street baseline is two free hours, then roughly $30-$75 per hour, with $50 cited most often by brokers. TONU clusters at $150-$200, and layover runs anywhere from $100 per night to $500 or more. Collection is a documentation game: timestamped arrival emails, warnings before free time expires, in/out times on the bill of lading, and invoices chased until paid. The fights are over who eats the cost when the shipper refuses. Some brokers pay from their own pocket, others pay only what the customer approves. The other split is whether brokers should pass accessorials through at cost or mark them up for margin.
+Carriers, dispatchers and brokers converge on one rule: if detention, layover and TONU terms are not in the rate confirmation or broker-carrier agreement before the truck rolls, the money is mostly gone. The street baseline is two free hours, then roughly $30-$75 per hour, with $50 cited most often by brokers. TONU clusters at $150-$200, and layover runs anywhere from $100 per night to $500 or more. Collection is a documentation game: timestamped arrival emails, warnings before free time expires, in/out times on the bill of lading, and invoices chased until paid. The fights are over who eats the cost when the shipper refuses. Some brokers pay from their own pocket, others pay only what the customer approves. The other split is whether brokers should pass accessorials through at cost or mark them up for margin. [Think Trucking — uHIZpxSLN-c @ 00:09:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Industry-Standard Detention Policy | $50 per hour after 2 hours free | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ShipLeague ([OzmQFxT30NM @ 00:03:56]) |
-| Published Detention Rate Band | $30 to $75 per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Think Trucking ([uHIZpxSLN-c @ 00:00:52]) |
-| Common-Practice TONU | $150 flat | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Never Stop Trucking ([tvnlRLMXRJ4 @ 00:07:20]) |
-| Negotiated TONU Win | $540 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pauline Nabacwa ([fpu1Fhdo9Vs @ 00:09:13]) |
+| Industry-Standard Detention Policy | $50 per hour after 2 hours free | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ShipLeague — OzmQFxT30NM @ 00:03:56] |
+| Published Detention Rate Band | $30 to $75 per hour | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Think Trucking — uHIZpxSLN-c @ 00:00:52] |
+| Common-Practice TONU | $150 flat | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Never Stop Trucking — tvnlRLMXRJ4 @ 00:07:20] |
+| Negotiated TONU Win | $540 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pauline Nabacwa — fpu1Fhdo9Vs @ 00:09:13] |
 
 ## 1. The Practitioner Consensus
 

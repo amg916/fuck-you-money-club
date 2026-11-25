@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Double Broker Bounty Hunter, Freight 360, Highway, Overdrive's Hank Seaton and ThinkFreight converge on one thesis: double brokering is now an identity-theft game, run through phished load board logins, look-alike email domains, dark-web DOT PINs and bought MC numbers, usually by one operator posing as both carrier and broker. Defense mechanics are concrete: Highway-style association insights that expose shared addresses, phones and equipment; a 20% off-market rate trigger; corporate-office callbacks on load number and lane; withheld PO numbers released only after geofenced photo checks; and carrier names on the bill of lading. Numbers frame the stakes: $2 to $3 billion in 2024 losses, a $75,000 bond that paid Convoy carriers under 10 cents on the dollar, and a 7-day bond replenishment rule enforced from January 16, 2026. Speakers split on rebrokering chain depth and Carrier411 reporting.
+Practitioners from Double Broker Bounty Hunter, Freight 360, Highway, Overdrive's Hank Seaton and ThinkFreight converge on one thesis: double brokering is now an identity-theft game, run through phished load board logins, look-alike email domains, dark-web DOT PINs and bought MC numbers, usually by one operator posing as both carrier and broker. Defense mechanics are concrete: Highway-style association insights that expose shared addresses, phones and equipment; a 20% off-market rate trigger; corporate-office callbacks on load number and lane; withheld PO numbers released only after geofenced photo checks; and carrier names on the bill of lading. Numbers frame the stakes: $2 to $3 billion in 2024 losses, a $75,000 bond that paid Convoy carriers under 10 cents on the dollar, and a 7-day bond replenishment rule enforced from January 16, 2026. Speakers split on rebrokering chain depth and Carrier411 reporting. [Highway — b-vDBH9GpuA @ 00:01:33]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Annual Double Brokering Cost (2024 Estimate) | $2 to $3 billion per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Double Broker Bounty Hunter ([J96nZa6x_Ek @ 00:10:19]) |
-| Off-Market Rate Trigger | 20% above or below market triggers digging; 30% above is most likely a scam | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Double Broker Bounty Hunter ([3dI5z6SHDPc @ 00:14:19]) |
-| Shipments Picked Up Without Carrier Name | Two-thirds to three-quarters of truckload shipments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Overdrive ([jnoJihiGSEA @ 00:25:28]) |
-| Broker Bond Replenishment Window | 7 calendar days to restore $75,000 or face immediate suspension | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ThinkFreight ([s-qzw5ZxjmU @ 00:01:41]) |
+| Annual Double Brokering Cost (2024 Estimate) | $2 to $3 billion per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Double Broker Bounty Hunter — J96nZa6x_Ek @ 00:10:19] |
+| Off-Market Rate Trigger | 20% above or below market triggers digging; 30% above is most likely a scam | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Double Broker Bounty Hunter — 3dI5z6SHDPc @ 00:14:19] |
+| Shipments Picked Up Without Carrier Name | Two-thirds to three-quarters of truckload shipments | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Overdrive — jnoJihiGSEA @ 00:25:28] |
+| Broker Bond Replenishment Window | 7 calendar days to restore $75,000 or face immediate suspension | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ThinkFreight — s-qzw5ZxjmU @ 00:01:41] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Nick Saraev, Automate AI Consulting, and Liam Ottley connect recurring revenue to successful delivery, existing trust, and work that continues after installation. Their packages range from maintenance and prepaid build time to ongoing automation partnerships. Jeff Sauer sells accountability through a 90-day relationship; Sean Malone sells the client's problem disappearing rather than the underlying AI. Execution varies sharply: Sean Standberry proposes $500 setup plus $1,000 monthly for avatar content and lead conversion, while Agency Stack Guide illustrates a $297 managed newsletter. Wayfront and Brett Malinowski distinguish fixed deliverables from request queues. Practitioners disagree about beginner retainers, pitch timing, communication access, and account ownership. Their economics checks expose developer hours, client revisions, underused capacity, and voice-platform access fees as decisive parts of the monthly offer.
+Nick Saraev, Automate AI Consulting, and Liam Ottley connect recurring revenue to successful delivery, existing trust, and work that continues after installation. Their packages range from maintenance and prepaid build time to ongoing automation partnerships. Jeff Sauer sells accountability through a 90-day relationship; Sean Malone sells the client's problem disappearing rather than the underlying AI. Execution varies sharply: Sean Standberry proposes $500 setup plus $1,000 monthly for avatar content and lead conversion, while Agency Stack Guide illustrates a $297 managed newsletter. Wayfront and Brett Malinowski distinguish fixed deliverables from request queues. Practitioners disagree about beginner retainers, pitch timing, communication access, and account ownership. Their economics checks expose developer hours, client revisions, underused capacity, and voice-platform access fees as decisive parts of the monthly offer. [Liam Ottley — kgE01J875dY @ 00:18:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Prepaid build-time example | $100 per hour for 20 hours monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nick Saraev ([RmYTguzXrVM @ 00:23:46]) |
-| Maintenance labor pricing buffer | At least 2 to 3 times estimated developer cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Liam Ottley ([kgE01J875dY @ 00:18:22]) |
-| Avatar and conversion-system package | $500 setup plus $1,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sean Standberry ([5558JLgLk50 @ 00:11:13]) |
-| AI enablement relationship runway | 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jeff Sauer - Service Stacking ([afaXZkksQs0 @ 00:05:09]) |
+| Prepaid build-time example | $100 per hour for 20 hours monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nick Saraev — RmYTguzXrVM @ 00:23:46] |
+| Maintenance labor pricing buffer | At least 2 to 3 times estimated developer cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Liam Ottley — kgE01J875dY @ 00:18:22] |
+| Avatar and conversion-system package | $500 setup plus $1,000 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sean Standberry — 5558JLgLk50 @ 00:11:13] |
+| AI enablement relationship runway | 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jeff Sauer - Service Stacking — afaXZkksQs0 @ 00:05:09] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators running corporate housing from two units to 290+ agree the money sits in business-to-business demand: guests whose employer or insurer pays, staying 30 days to six months, at roughly double market rent or 30-40% above unfurnished leases. Angela Healy underwrites only units she expects to rent 80% of the time; Tim Touchette holds about 85-92%; Gabriel Wacker runs about 95%. Street mechanics center on the three-edges location rule (hospitals, highways, hotels), Wi-Fi, blackout curtains, desks and full kitchens, a one-page PDF, domain email, and a short question-led pitch to relocation managers, HR and adjusters. The splits: Healy and Touchette share vacancy with owners under management agreements, while Dr Chau and Wacker arbitrage leases; Noelle Randall starts on Airbnb first, Dr Chau abandons vacation rentals, and Jorge Garcia lines up demand before signing any lease.
+Operators running corporate housing from two units to 290+ agree the money sits in business-to-business demand: guests whose employer or insurer pays, staying 30 days to six months, at roughly double market rent or 30-40% above unfurnished leases. Angela Healy underwrites only units she expects to rent 80% of the time; Tim Touchette holds about 85-92%; Gabriel Wacker runs about 95%. Street mechanics center on the three-edges location rule (hospitals, highways, hotels), Wi-Fi, blackout curtains, desks and full kitchens, a one-page PDF, domain email, and a short question-led pitch to relocation managers, HR and adjusters. The splits: Healy and Touchette share vacancy with owners under management agreements, while Dr Chau and Wacker arbitrage leases; Noelle Randall starts on Airbnb first, Dr Chau abandons vacation rentals, and Jorge Garcia lines up demand before signing any lease. [Jorge Garcia | Roadmap Lodging — Ewazlh6zOLM @ 00:01:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average Corporate Housing Stay | 86 days industry-wide; 99 days in Avenue West inventory | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RPOAM Real Estate Investor Podcast ([f2vS4cnBnoI @ 00:14:00]) |
-| Mature Operator Occupancy | About 95% occupied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vivian Yip ([DNkNK6FNKog @ 00:20:45]) |
-| All-In Startup Cost Per Arbitrage Unit | $12,000 ($2,500 rent + $2,500 deposit + $7k furniture), recouped in about 6 months at $2k/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Landlord Diaries - The Monthly Rentals Podcast ([yo5DDACarw0 @ 00:25:58]) |
-| Owner/Operator Revenue Split | 70/30 on about $4,600 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RPOAM Real Estate Investor Podcast ([f2vS4cnBnoI @ 00:18:51]) |
+| Average Corporate Housing Stay | 86 days industry-wide; 99 days in Avenue West inventory | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RPOAM Real Estate Investor Podcast — f2vS4cnBnoI @ 00:14:00] |
+| Mature Operator Occupancy | About 95% occupied | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vivian Yip — DNkNK6FNKog @ 00:20:45] |
+| All-In Startup Cost Per Arbitrage Unit | $12,000 ($2,500 rent + $2,500 deposit + $7k furniture), recouped in about 6 months at $2k/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Landlord Diaries - The Monthly Rentals Podcast — yo5DDACarw0 @ 00:25:58] |
+| Owner/Operator Revenue Split | 70/30 on about $4,600 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RPOAM Real Estate Investor Podcast — f2vS4cnBnoI @ 00:18:51] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators across cell towers, billboards, truck parking and industrial outdoor storage agree the money is in scarce, correctly zoned dirt next to highways, interstates and coverage gaps, not in buildings. IOS operators buy gravel yards, fence, light and lease them per acre or per space; Tyler Cauble's guide pegs entry at $300,000-$500,000 an acre and $175-$225 per truck space, while Chris Long jumped from $2,000 monthly profit on duplexes to $24,000 from one yard. Truck Parking Club's Evan Shealy runs a no-ownership arbitrage at $10-$30+ per truck per day. On towers, Tower Genius and Vertical Consultants say there are no comps: value is site-by-site and tower-company middlemen squeeze ground rent to $500-$1,000 offers. The fault line: Time Ticket's landowner priced a $330,000 lease buyout against discounted future rent, while Vertical Consultants calls lump-sum sales the road to zero rent.
+Operators across cell towers, billboards, truck parking and industrial outdoor storage agree the money is in scarce, correctly zoned dirt next to highways, interstates and coverage gaps, not in buildings. IOS operators buy gravel yards, fence, light and lease them per acre or per space; Tyler Cauble's guide pegs entry at $300,000-$500,000 an acre and $175-$225 per truck space, while Chris Long jumped from $2,000 monthly profit on duplexes to $24,000 from one yard. Truck Parking Club's Evan Shealy runs a no-ownership arbitrage at $10-$30+ per truck per day. On towers, Tower Genius and Vertical Consultants say there are no comps: value is site-by-site and tower-company middlemen squeeze ground rent to $500-$1,000 offers. The fault line: Time Ticket's landowner priced a $330,000 lease buyout against discounted future rent, while Vertical Consultants calls lump-sum sales the road to zero rent. [Realty Returns — 6YQWIQERSYQ @ 00:01:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Truck Parking Daily Rate by Market Density | $10-$15/day rural, $20-$25/day suburban, $30+/day dense; about $20/day average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ask Flip Man ([NIYpBpIvXTc @ 00:14:17]) |
-| IOS Acquisition and Rent Targets | $300,000-$500,000 per acre purchase; $175-$225 per truck space in monthly rent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tyler Cauble ([IRDT0HnPpUc @ 00:14:46]) |
-| Tower Company Build Cost and Carrier Rent | $200,000-$250,000 hard and soft cost per tower; about $2,000/month per carrier tenant | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tower Genius ([nUDRfQeqe7A @ 00:06:13]) |
-| Cell Tower Lease Buyout vs Present Value | $330,000 lump-sum offer vs about $430,000 present value of 30 years of rent at 7%; second bid $370,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Time Ticket ([L2Ys_cCg_Ac @ 00:04:53]) |
+| Truck Parking Daily Rate by Market Density | $10-$15/day rural, $20-$25/day suburban, $30+/day dense; about $20/day average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ask Flip Man — NIYpBpIvXTc @ 00:14:17] |
+| IOS Acquisition and Rent Targets | $300,000-$500,000 per acre purchase; $175-$225 per truck space in monthly rent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tyler Cauble — IRDT0HnPpUc @ 00:14:46] |
+| Tower Company Build Cost and Carrier Rent | $200,000-$250,000 hard and soft cost per tower; about $2,000/month per carrier tenant | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tower Genius — nUDRfQeqe7A @ 00:06:13] |
+| Cell Tower Lease Buyout vs Present Value | $330,000 lump-sum offer vs about $430,000 present value of 30 years of rent at 7%; second bid $370,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Time Ticket — L2Ys_cCg_Ac @ 00:04:53] |
 
 ## Section 1: The Practitioner Consensus
 

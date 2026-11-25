@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Sixteen practitioners, including carrier-side vendors, Twilio's developer team, MSPs, and agency operators, agree on one reality: unregistered 10DLC traffic is getting squeezed out, and registration lives or dies on the opt-in call to action. Every number needs a brand (legal name and EIN matched to IRS records) and a campaign (use case, samples, consent flow). Operators report brand fees of $4, $40 secondary vetting, $15 per DCA vetting attempt, and package costs of $20-$60. Default tiers sit near 2,000 segments/day on T-Mobile and 75 TPM on AT&T. A vetting score of 80-100 unlocks 4,500 TPM and 200,000/day. The disagreements center on three questions: whether resubmissions cost money, whether CPaaS platforms throttle below carrier limits, and whether TCR has reduced spam at all.
+Sixteen practitioners, including carrier-side vendors, Twilio's developer team, MSPs, and agency operators, agree on one reality: unregistered 10DLC traffic is getting squeezed out, and registration lives or dies on the opt-in call to action. Every number needs a brand (legal name and EIN matched to IRS records) and a campaign (use case, samples, consent flow). Operators report brand fees of $4, $40 secondary vetting, $15 per DCA vetting attempt, and package costs of $20-$60. Default tiers sit near 2,000 segments/day on T-Mobile and 75 TPM on AT&T. A vetting score of 80-100 unlocks 4,500 TPM and 200,000/day. The disagreements center on three questions: whether resubmissions cost money, whether CPaaS platforms throttle below carrier limits, and whether TCR has reduced spam at all. [BuzzerBeep — 9W2MLkN5lf4 @ 00:02:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| External Vetting Fee | $40 one-time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Telgorithm ([dgkKW0cbz1E @ 00:23:54]) |
-| Top-Tier Throughput After Vetting | 4,500 TPM and 200,000 segments/day at a vetting score of 80-100 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Telgorithm ([dgkKW0cbz1E @ 00:24:25]) |
-| DCA Vetting Cost Per Attempt | $15 per attempt ($45 after three rejections) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Telgorithm ([dgkKW0cbz1E @ 00:28:46]) |
-| Attempts Before Campaign Approval | About 15 attempts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Paradigm Escape ([wpj7_7cz4Kk @ 00:03:14]) |
+| External Vetting Fee | $40 one-time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Telgorithm — dgkKW0cbz1E @ 00:23:54] |
+| Top-Tier Throughput After Vetting | 4,500 TPM and 200,000 segments/day at a vetting score of 80-100 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Telgorithm — dgkKW0cbz1E @ 00:24:25] |
+| DCA Vetting Cost Per Attempt | $15 per attempt ($45 after three rejections) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Telgorithm — dgkKW0cbz1E @ 00:28:46] |
+| Attempts Before Campaign Approval | About 15 attempts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Paradigm Escape — wpj7_7cz4Kk @ 00:03:14] |
 
 ## The Practitioner Consensus
 

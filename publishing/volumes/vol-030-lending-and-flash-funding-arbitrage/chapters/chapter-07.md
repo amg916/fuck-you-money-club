@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Gator lending, as Pace Morby teaches it, means funding the small, fast checks big lenders ignore, wholesaler earnest money deposits first, and charging a flat chunk instead of interest. The consensus economics: $1,000 to $3,000 out, $1,500 to $3,000 back, with headline deals such as $1,500 returning $5,000 and $5,000 returning $3,000 in ten days. Safety rests on getting onto the HUD, a contract clause routing the deposit back to the lender, signed seller releases and title confirmation by email and phone. Abdiel Garcia Rodriguez publishes hard terms: 5% or $350 upfront, EMD loans up to 60 days, transactional money at 2% plus 0.2% per day. Crushing REI counters that EMD is overrated and posted about 10% of the time in Michigan, while Tom McKay's guest spent close to $10,000 across the stack and saw EMD offers draw no engagement.
+Gator lending, as Pace Morby teaches it, means funding the small, fast checks big lenders ignore, wholesaler earnest money deposits first, and charging a flat chunk instead of interest. The consensus economics: $1,000 to $3,000 out, $1,500 to $3,000 back, with headline deals such as $1,500 returning $5,000 and $5,000 returning $3,000 in ten days. Safety rests on getting onto the HUD, a contract clause routing the deposit back to the lender, signed seller releases and title confirmation by email and phone. Abdiel Garcia Rodriguez publishes hard terms: 5% or $350 upfront, EMD loans up to 60 days, transactional money at 2% plus 0.2% per day. Crushing REI counters that EMD is overrated and posted about 10% of the time in Michigan, while Tom McKay's guest spent close to $10,000 across the stack and saw EMD offers draw no engagement. [Pace Morby — A3l3Dg0cJLk @ 00:03:40]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| EMD Chunk Return on a Small Advance | $5,000 earned on a $1,500 EMD advance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([-9RSC5hpr9o @ 00:04:29]) |
-| Wholesalers Without EMD Cash | 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([iVg9EsSij2c @ 00:00:00]) |
-| Transactional Funding Day-Rate | 2% for the first 24 hours ($2,000 minimum) plus 0.2% per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Abdiel Garcia Rodriguez ([min0RpX32uc @ 00:07:09]) |
-| Ten-Day EMD Loan Payout | $3,000 return on a $5,000, 10-day loan ($8,000 wired back) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([qbBAO0ozP-0 @ 00:20:35]) |
+| EMD Chunk Return on a Small Advance | $5,000 earned on a $1,500 EMD advance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — -9RSC5hpr9o @ 00:04:29] |
+| Wholesalers Without EMD Cash | 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — iVg9EsSij2c @ 00:00:00] |
+| Transactional Funding Day-Rate | 2% for the first 24 hours ($2,000 minimum) plus 0.2% per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:07:09] |
+| Ten-Day EMD Loan Payout | $3,000 return on a $5,000, 10-day loan ($8,000 wired back) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — qbBAO0ozP-0 @ 00:20:35] |
 
 ## Section 1: The Practitioner Consensus - Gators Eat the Dead Carcass Big Lenders Ignore
 
@@ -134,12 +134,12 @@ The economics checks cut both ways. Pace Morby's case for the chunk model is tha
 
 ## Action Checklist
 
-- [ ] Build a Prime Corporate Services line of credit to fund EMD loans without your own cash; a student with poor credit got a $2,000 line in two weeks (Pace Morby, 7yVZPbb03bc @ 00:18:27).
-- [ ] Call investor-friendly title and escrow officers off a list; roughly every 10th said they could have used you last week (Pace Morby, z2rCv8gn1cE @ 00:24:54).
-- [ ] Pitch wholesalers in Facebook groups with three offers: underwriting deals, reviving dead leads, and transactional lending (Pace Morby, -9RSC5hpr9o @ 00:08:42).
-- [ ] Paper every EMD loan with a JV agreement, EMD loan agreement, assignment of EMD, and signed mutual release (Abdiel Garcia Rodriguez, min0RpX32uc @ 00:02:59).
-- [ ] Make funding conditional on being on the HUD so your fee is paid at closing (Pace Morby, 7yVZPbb03bc @ 00:12:40).
-- [ ] Ask every borrower how many deals they have completed; 25 completed deals is a signal (Pace Morby, OBl7C-hFLY4 @ 00:06:41).
+- [ ] Build a Prime Corporate Services line of credit to fund EMD loans without your own cash; a student with poor credit got a $2,000 line in two weeks (Pace Morby, 7yVZPbb03bc @ 00:18:27). [Pace Morby — T5jtdYhM6tQ @ 00:05:26]
+- [ ] Call investor-friendly title and escrow officers off a list; roughly every 10th said they could have used you last week (Pace Morby, z2rCv8gn1cE @ 00:24:54). [Pace Morby — z2rCv8gn1cE @ 00:24:54]
+- [ ] Pitch wholesalers in Facebook groups with three offers: underwriting deals, reviving dead leads, and transactional lending (Pace Morby, -9RSC5hpr9o @ 00:08:42). [Pace Morby — 7yVZPbb03bc @ 00:12:40]
+- [ ] Paper every EMD loan with a JV agreement, EMD loan agreement, assignment of EMD, and signed mutual release (Abdiel Garcia Rodriguez, min0RpX32uc @ 00:02:59). [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:03:23]
+- [ ] Make funding conditional on being on the HUD so your fee is paid at closing (Pace Morby, 7yVZPbb03bc @ 00:12:40). [Abdiel Garcia Rodriguez — min0RpX32uc @ 00:03:23]
+- [ ] Ask every borrower how many deals they have completed; 25 completed deals is a signal (Pace Morby, OBl7C-hFLY4 @ 00:06:41). [Pace Morby — 7yVZPbb03bc @ 00:12:40]
 
 ## Statutory & Primary Authorities
 

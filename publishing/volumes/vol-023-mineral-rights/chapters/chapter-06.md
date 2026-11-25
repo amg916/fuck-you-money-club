@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one job: run title from the patent or sovereignty forward, lease every owner in the unit, and cure defects so royalties get paid, because without confirmed rights an operator is trespassing. Trainers demand precision: never guess, work in fractions, watch for "of my interest," and expect Oklahoma payouts to the sixth decimal. The numbers: Courthouse Direct searches at $20 plus $0.10 per record, File Viewer at $100 for 300 views, title runs of 1-2 weeks clean and 3-5 weeks complex, and simple probates of $3,000-4,000 that can swamp a 0.1 net-acre interest. Practitioners split on how much a landman owes the other side, Jessup limiting it to truthful answers without interpretive analysis while McGuire calls for all the sound advice, and on whether contract land work or mineral buying is the better lane.
+Practitioners converge on one job: run title from the patent or sovereignty forward, lease every owner in the unit, and cure defects so royalties get paid, because without confirmed rights an operator is trespassing. Trainers demand precision: never guess, work in fractions, watch for "of my interest," and expect Oklahoma payouts to the sixth decimal. The numbers: Courthouse Direct searches at $20 plus $0.10 per record, File Viewer at $100 for 300 views, title runs of 1-2 weeks clean and 3-5 weeks complex, and simple probates of $3,000-4,000 that can swamp a 0.1 net-acre interest. Practitioners split on how much a landman owes the other side, Jessup limiting it to truthful answers without interpretive analysis while McGuire calls for all the sound advice, and on whether contract land work or mineral buying is the better lane. [Steven Hatcher | Minerals Guy — ifwy0MQE0b4 @ 00:00:21]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Courthouse Direct legal-description search cost | $63.90 for 439 results ($20 base plus $0.10 per record) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CourthouseAcademy ([822U1_i8V5Q @ 00:21:12]) |
-| Simple probate cost versus small interests | About $3,000-4,000 per simple probate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([sB8BNPnN_Os @ 00:14:16]) |
-| Title run turnaround time | 1-2 weeks clean; 3-5 weeks complex; 2-4 week ballpark | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([zoP-dgL5D7M @ 00:11:42]) |
-| Cost of a guessed title call | $400,000 to $500,000 mistakes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Landman Class ([ibeQr-rDmZ4 @ 00:35:50]) |
+| Courthouse Direct legal-description search cost | $63.90 for 439 results ($20 base plus $0.10 per record) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CourthouseAcademy — 822U1_i8V5Q @ 00:21:12] |
+| Simple probate cost versus small interests | About $3,000-4,000 per simple probate | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — sB8BNPnN_Os @ 00:14:16] |
+| Title run turnaround time | 1-2 weeks clean; 3-5 weeks complex; 2-4 week ballpark | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — zoP-dgL5D7M @ 00:11:42] |
+| Cost of a guessed title call | $400,000 to $500,000 mistakes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Landman Class — ibeQr-rDmZ4 @ 00:35:50] |
 
 ## Section 1: The Practitioner Consensus
 

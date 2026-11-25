@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The practitioners converge on a simple operating model: define billable consumption, identify the customer, report usage, and connect pricing to collection. Stripe Developers demonstrates a $40 API subscription with 40 included requests and $0.25 overages; CJ Avilla builds a Rails subscription with a separate token charge. Medical Chat adds chatbot paywalls and caps, while Dodo Payments demonstrates a $10 plan issuing 10,000 credits. Their approaches diverge on payment timing, event batching, and ownership of billing infrastructure. Metronome centralizes rating and model-price tracking; PeakCommerce orchestrates its connection to Stripe. Indie Hacker News favors considering self-hosted Lago while emphasizing uptime responsibility and commercial feature limits. The sharpest implementation lessons concern incorrect token units, frozen test clocks, stale subscription status, and duplicate credit grants.
+The practitioners converge on a simple operating model: define billable consumption, identify the customer, report usage, and connect pricing to collection. Stripe Developers demonstrates a $40 API subscription with 40 included requests and $0.25 overages; CJ Avilla builds a Rails subscription with a separate token charge. Medical Chat adds chatbot paywalls and caps, while Dodo Payments demonstrates a $10 plan issuing 10,000 credits. Their approaches diverge on payment timing, event batching, and ownership of billing infrastructure. Metronome centralizes rating and model-price tracking; PeakCommerce orchestrates its connection to Stripe. Indie Hacker News favors considering self-hosted Lago while emphasizing uptime responsibility and commercial feature limits. The sharpest implementation lessons concern incorrect token units, frozen test clocks, stale subscription status, and duplicate credit grants. [Indie Hacker News — _lbbl0hdJIg @ 00:04:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Recipe API invoice | $55: $40 monthly base plus 60 overages at $0.25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stripe Developers ([o_6aujJ5WbM @ 00:02:33]) |
-| Rails token package | $0.07 per 1,000 tokens, initially rounded up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CJ Avilla (cjav_dev) ([v8cN4pEofy8 @ 01:02:22]) |
-| Dodo monthly credit allocation | $10 monthly plan; 10,000 tokens after payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dodo Payments ([4RR3Yj3Qeuw @ 00:08:52]) |
-| Lago Cloud billing charge | 0.7% after the first $100,000, plus card fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Indie Hacker News ([_lbbl0hdJIg @ 00:04:15]) |
+| Recipe API invoice | $55: $40 monthly base plus 60 overages at $0.25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stripe Developers — o_6aujJ5WbM @ 00:02:33] |
+| Rails token package | $0.07 per 1,000 tokens, initially rounded up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CJ Avilla (cjav_dev) ([Practitioner — v8cN4pEofy8 @ 01:02:22]) |
+| Dodo monthly credit allocation | $10 monthly plan; 10,000 tokens after payment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dodo Payments — 4RR3Yj3Qeuw @ 00:08:52] |
+| Lago Cloud billing charge | 0.7% after the first $100,000, plus card fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Indie Hacker News — _lbbl0hdJIg @ 00:04:15] |
 
 ## The Practitioner Consensus
 

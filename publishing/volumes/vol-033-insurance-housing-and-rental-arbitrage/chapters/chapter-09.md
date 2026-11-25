@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who house travel nurses and contract workers agree on one model. They offer furnished, turnkey units within about 20 minutes of a hospital, listed on Furnished Finder and filled by 13-week contracts that often extend. At that pace a host needs only two to four tenants a year. Mark Reed reports 95-97% occupancy and 12-18% cash-on-cash on ensuite-heavy rehabs one mile from Johns Hopkins. Bailey Kramer prices at roughly double long-term rent. The CoLiving Insider underwrites at 75% occupancy with $100-$150 room turnovers. KeyCheck screening, a signed lease, blackout curtains, fast Wi-Fi, in-unit laundry and a quality bed appear on every serious operator's list. The practitioners split on four questions: whether nurse demand is shrinking, whether two channels or many are needed, whether Zelle and Venmo are safe to accept, and whether to charge a security deposit at all.
+Operators who house travel nurses and contract workers agree on one model. They offer furnished, turnkey units within about 20 minutes of a hospital, listed on Furnished Finder and filled by 13-week contracts that often extend. At that pace a host needs only two to four tenants a year. Mark Reed reports 95-97% occupancy and 12-18% cash-on-cash on ensuite-heavy rehabs one mile from Johns Hopkins. Bailey Kramer prices at roughly double long-term rent. The CoLiving Insider underwrites at 75% occupancy with $100-$150 room turnovers. KeyCheck screening, a signed lease, blackout curtains, fast Wi-Fi, in-unit laundry and a quality bed appear on every serious operator's list. The practitioners split on four questions: whether nurse demand is shrinking, whether two channels or many are needed, whether Zelle and Venmo are safe to accept, and whether to charge a security deposit at all. [The CoLiving Insider — VbsbBFnJvik @ 00:05:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cash-on-Cash Return by Unit Type | 12% (2BR), 14-15% (3BR), 17-18% (3BR + basement) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Landlord Diaries - The Monthly Rentals Podcast ([utDX2blYFMk @ 00:21:36]) |
-| Underwriting Occupancy for Co-Living Houses | 75% occupancy, not 100%; $100-$150 per room turnover | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The CoLiving Insider ([VbsbBFnJvik @ 00:05:42]) |
-| Furnished Finder Listing Cost | $99 per listing for a 12-month membership, no booking fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The House Hacking Podcast ([63S3a8R7kZs @ 00:05:32]) |
-| Room-by-Room Rent Uplift | $2,000-$2,200 whole unit vs. 2 x $1,250 = $2,500 by the room | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Landlord Diaries - The Monthly Rentals Podcast ([XTn3a_-I1Rg @ 00:12:06]) |
+| Cash-on-Cash Return by Unit Type | 12% (2BR), 14-15% (3BR), 17-18% (3BR + basement) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Landlord Diaries - The Monthly Rentals Podcast — utDX2blYFMk @ 00:21:36] |
+| Underwriting Occupancy for Co-Living Houses | 75% occupancy, not 100%; $100-$150 per room turnover | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The CoLiving Insider — VbsbBFnJvik @ 00:05:42] |
+| Furnished Finder Listing Cost | $99 per listing for a 12-month membership, no booking fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The House Hacking Podcast — 63S3a8R7kZs @ 00:05:32] |
+| Room-by-Room Rent Uplift | $2,000-$2,200 whole unit vs. 2 x $1,250 = $2,500 by the room | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Landlord Diaries - The Monthly Rentals Podcast — XTn3a_-I1Rg @ 00:12:06] |
 
 ## Section 1: The Practitioner Consensus - Turnkey Units, Hospital Proximity, and Two to Four Tenants a Year
 

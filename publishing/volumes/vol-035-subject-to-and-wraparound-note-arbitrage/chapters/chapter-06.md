@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the due-on-sale clause is a lender right that is rarely exercised. Pace Morby puts calls at roughly one in 500 houses, the Investor Army Podcast guest reports fewer than ten across fifteen thousand owner-financed mortgages, and William Tingle reports 24 plus years without one. The real triggers are operational, not the recorded deed: botched insurance, missed payments, bad paperwork, a deed moved too fast after a foreclosure reinstatement, small local banks, and angry sellers or ex-spouses. Street mechanics include a 10 to 15 day post-reinstatement wait, Westar servicing at $27 a month, due-on-sale insurance near 1% of price, and a deed-back-plus-agreement-for-sale cure inside a 30 to 35 day letter window. The sharpest split is land trusts: Clint Coons builds subject-to deals around them, while Morby says a land trust does not stop the clause.
+Practitioners agree the due-on-sale clause is a lender right that is rarely exercised. Pace Morby puts calls at roughly one in 500 houses, the Investor Army Podcast guest reports fewer than ten across fifteen thousand owner-financed mortgages, and William Tingle reports 24 plus years without one. The real triggers are operational, not the recorded deed: botched insurance, missed payments, bad paperwork, a deed moved too fast after a foreclosure reinstatement, small local banks, and angry sellers or ex-spouses. Street mechanics include a 10 to 15 day post-reinstatement wait, Westar servicing at $27 a month, due-on-sale insurance near 1% of price, and a deed-back-plus-agreement-for-sale cure inside a 30 to 35 day letter window. The sharpest split is land trusts: Clint Coons builds subject-to deals around them, while Morby says a land trust does not stop the clause. [Investor Army Podcast — WFGzQCgPP54 @ 00:02:26]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Due-on-sale call frequency | About 1 out of 500 houses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([cOTyo3LTDPk @ 00:00:12]) |
-| Due-on-sale insurance cost | About 1% of purchase price ($4,000 on a $400,000 home) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([cOTyo3LTDPk @ 00:01:54]) |
-| Post-reinstatement cooling-off wait | 10 to 15 days after the loan is reinstated | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Pace Morby ([cOTyo3LTDPk @ 00:03:27]) |
-| Acceleration notice cure window | 30 days to pay the full balance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | In Rem Podcast ([d9fjKwIC-VE @ 00:00:41]) |
+| Due-on-sale call frequency | About 1 out of 500 houses | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — cOTyo3LTDPk @ 00:00:12] |
+| Due-on-sale insurance cost | About 1% of purchase price ($4,000 on a $400,000 home) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — cOTyo3LTDPk @ 00:01:54] |
+| Post-reinstatement cooling-off wait | 10 to 15 days after the loan is reinstated | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Pace Morby — cOTyo3LTDPk @ 00:03:27] |
+| Acceleration notice cure window | 30 days to pay the full balance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [In Rem Podcast — d9fjKwIC-VE @ 00:00:41] |
 
 ## The Practitioner Consensus: Rare Calls, Known Triggers, Clean Cures
 

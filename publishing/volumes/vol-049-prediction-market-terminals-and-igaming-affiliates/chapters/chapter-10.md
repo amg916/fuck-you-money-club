@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Every OddsJam-aligned operator here runs the same top-down play: treat Pinnacle, Circa, Bookmaker, and the Novig/ProphetX exchanges as the source of truth, then bet the soft book that has not caught up. Main lines get devigged to Pinnacle with the worst-case method; player props lean on FanDuel and Props Builder as the sharp reference. The numbers are concrete: a $6,748 month on props at a 13% ROI, 10.6% returns on $84,222 of April arbitrage versus 8.5% on roughly $32,000 of +EV, and Sharp Money entries only when exchange size clears the sharp book's limit by 3x. Disagreements are real: worst-case versus power devig, tight odds bands versus long-shot volume, arbitrage-first bankrolls under $3,000, and whether OddsJam's parlay builder generates real edge or herd signals books can fingerprint.
+Every OddsJam-aligned operator here runs the same top-down play: treat Pinnacle, Circa, Bookmaker, and the Novig/ProphetX exchanges as the source of truth, then bet the soft book that has not caught up. Main lines get devigged to Pinnacle with the worst-case method; player props lean on FanDuel and Props Builder as the sharp reference. The numbers are concrete: a $6,748 month on props at a 13% ROI, 10.6% returns on $84,222 of April arbitrage versus 8.5% on roughly $32,000 of +EV, and Sharp Money entries only when exchange size clears the sharp book's limit by 3x. Disagreements are real: worst-case versus power devig, tight odds bands versus long-shot volume, arbitrage-first bankrolls under $3,000, and whether OddsJam's parlay builder generates real edge or herd signals books can fingerprint. [OddsJam: Sports Betting Strategy & Education — Gl7DgicTVxk @ 00:05:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Player-Prop Month Profit | $6,748 in 30 days at a 13% ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OddsJam: Sports Betting Strategy & Education ([J3KQ5FaneSs @ 00:00:00]) |
-| April Arbitrage Return | 10.6% on $84,222 staked over 12 days (almost $9,000 profit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OddsJam: Sports Betting Strategy & Education ([uxFJJTsfAhc @ 00:01:40]) |
-| April +EV Return | About 8.5% on almost $32,000 over 13 days (almost $2,700 profit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OddsJam: Sports Betting Strategy & Education ([uxFJJTsfAhc @ 00:02:41]) |
-| Sharp Money Entry Multiplier | At least 3x the sharp book's limit (Sanchez example ran 162x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OddsJam: Sports Betting Strategy & Education ([J3KQ5FaneSs @ 00:01:43]) |
+| Player-Prop Month Profit | $6,748 in 30 days at a 13% ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OddsJam: Sports Betting Strategy & Education — J3KQ5FaneSs @ 00:00:00] |
+| April Arbitrage Return | 10.6% on $84,222 staked over 12 days (almost $9,000 profit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OddsJam: Sports Betting Strategy & Education — uxFJJTsfAhc @ 00:01:40] |
+| April +EV Return | About 8.5% on almost $32,000 over 13 days (almost $2,700 profit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OddsJam: Sports Betting Strategy & Education — uxFJJTsfAhc @ 00:02:41] |
+| Sharp Money Entry Multiplier | At least 3x the sharp book's limit (Sanchez example ran 162x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OddsJam: Sports Betting Strategy & Education — J3KQ5FaneSs @ 00:01:43] |
 
 ## The Practitioner Consensus
 
@@ -134,12 +134,12 @@ Sizing and signal-reading errors quietly bleed rolls. The OddsJam beginner break
 
 ## Action Checklist
 
-- [ ] For main lines, de-vig to Pinnacle on worst case or power and skip NBA sides where Pinnacle shows less than a 5K limit (OddsJam: Sports Betting Strategy & Education, iWi1gqgw35Y @ 00:04:47).
-- [ ] Cap market width at 50, ideally closer to 25, so you only bet markets where books share a consensus price (Juiced Bets, andSdRbPQ4E @ 00:06:28).
-- [ ] On every prop, open line history for FanDuel, Bookmaker, or Pinnacle and bet the rec book when the sharp line dropped significantly in 60 minutes or less (OddsJam: Sports Betting Strategy & Education, wTrqHdI32FA @ 00:06:25).
-- [ ] Run Sharp Money with a 3x minimum over the sharp book limit, a 5-cent price ceiling, and a 2-hour-or-less window before start (OddsJam: Sports Betting Strategy & Education, J3KQ5FaneSs @ 00:07:45).
-- [ ] Set the OddsJam bankroll Kelly multiplier to quarter Kelly, going no higher than half Kelly, and stake the recommended amount on every play (OddsJam: Sports Betting Strategy & Education, ob0DiySE-UI @ 00:12:00).
-- [ ] Scan for arbitrage between a soft book like FanDuel and a liquid sharp exchange like ProphetX, then bet only the soft-book side (OddsJam Edge, V7_y5HtPs8c @ 00:12:43).
+- [ ] For main lines, de-vig to Pinnacle on worst case or power and skip NBA sides where Pinnacle shows less than a 5K limit (OddsJam: Sports Betting Strategy & Education, iWi1gqgw35Y @ 00:04:47). [OddsJam: Sports Betting Strategy & Education — iWi1gqgw35Y @ 00:05:16]
+- [ ] Cap market width at 50, ideally closer to 25, so you only bet markets where books share a consensus price (Juiced Bets, andSdRbPQ4E @ 00:06:28). [Juiced Bets — andSdRbPQ4E @ 00:06:12]
+- [ ] On every prop, open line history for FanDuel, Bookmaker, or Pinnacle and bet the rec book when the sharp line dropped significantly in 60 minutes or less (OddsJam: Sports Betting Strategy & Education, wTrqHdI32FA @ 00:06:25). [Juiced Bets — andSdRbPQ4E @ 00:06:12]
+- [ ] Run Sharp Money with a 3x minimum over the sharp book limit, a 5-cent price ceiling, and a 2-hour-or-less window before start (OddsJam: Sports Betting Strategy & Education, J3KQ5FaneSs @ 00:07:45). [Juiced Bets — andSdRbPQ4E @ 00:06:12]
+- [ ] Set the OddsJam bankroll Kelly multiplier to quarter Kelly, going no higher than half Kelly, and stake the recommended amount on every play (OddsJam: Sports Betting Strategy & Education, ob0DiySE-UI @ 00:12:00). [Juiced Bets — andSdRbPQ4E @ 00:06:12]
+- [ ] Scan for arbitrage between a soft book like FanDuel and a liquid sharp exchange like ProphetX, then bet only the soft-book side (OddsJam Edge, V7_y5HtPs8c @ 00:12:43). [OddsJam Edge — V7_y5HtPs8c @ 00:12:24]
 
 ## Statutory & Primary Authorities
 

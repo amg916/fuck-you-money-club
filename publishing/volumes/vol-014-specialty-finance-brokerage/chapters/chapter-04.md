@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Equipment finance brokers across ION Capital, Equipment Finance Academy, Credit Suite, Leads For Locals, and Neil.Finance agree on the core seat: a matchmaker who lends no capital, packages an asset-backed deal, and gets paid at close. The shared mechanics are one niche, a short lender list, a complete package on day one, and collateral a lender can resell at liquidation or auction value with no second-position liens. The numbers diverge sharply. Jermane Cheathem builds up to 20 points into the payment and reports 4-5 of 10 weekly dealer applications funding. Josh Feinberg cites 7.5-8% average points and a 3-5% close rate on $50 exclusive leads. Equipment Finance Academy quotes 1-5% and $2,000-$5,000 per deal. The sharpest split is lead source: dealer partnerships and referrals versus bought leads worked with 12-month follow-up.
+Equipment finance brokers across ION Capital, Equipment Finance Academy, Credit Suite, Leads For Locals, and Neil.Finance agree on the core seat: a matchmaker who lends no capital, packages an asset-backed deal, and gets paid at close. The shared mechanics are one niche, a short lender list, a complete package on day one, and collateral a lender can resell at liquidation or auction value with no second-position liens. The numbers diverge sharply. Jermane Cheathem builds up to 20 points into the payment and reports 4-5 of 10 weekly dealer applications funding. Josh Feinberg cites 7.5-8% average points and a 3-5% close rate on $50 exclusive leads. Equipment Finance Academy quotes 1-5% and $2,000-$5,000 per deal. The sharpest split is lead source: dealer partnerships and referrals versus bought leads worked with 12-month follow-up. [Neil.Finance — YLIvGloANJM @ 00:03:49]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Average broker points per equipment deal | 7.5-8% average points (range 3-15) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Leads For Locals ([Oq4y-D6sylo @ 00:16:47]) |
-| Dealer-channel application-to-funding ratio | 4-5 funded out of 10 applications per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Credit Suite ([L2-ax8GoKVw @ 00:16:04]) |
-| Exclusive lead program cost | $50 per lead, 30-lead minimum = $1,500/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Leads For Locals ([Oq4y-D6sylo @ 00:21:25]) |
-| Shared bought-lead cost and yield | $40-80 per lead; $800 for 20 leads might close one deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Equipment Finance Academy ([dc0_7D431kI @ 00:01:23]) |
+| Average broker points per equipment deal | 7.5-8% average points (range 3-15) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Leads For Locals — Oq4y-D6sylo @ 00:16:47] |
+| Dealer-channel application-to-funding ratio | 4-5 funded out of 10 applications per week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Credit Suite — L2-ax8GoKVw @ 00:16:04] |
+| Exclusive lead program cost | $50 per lead, 30-lead minimum = $1,500/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Leads For Locals — Oq4y-D6sylo @ 00:21:25] |
+| Shared bought-lead cost and yield | $40-80 per lead; $800 for 20 leads might close one deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Finance Academy — dc0_7D431kI @ 00:01:23] |
 
 ## The Practitioner Consensus
 

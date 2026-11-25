@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Ticketmaster is the custody layer: Nexustech, Patchwave and thumbsuprun all treat the account, not Apple Wallet, as the real ticket, and even StubHub-bought BTS seats arrive as Ticketmaster transfers. The street flow is My Events, Transfer, select seats, OTP check, recipient email or phone, then the buyer clicks accept and the sender's barcodes die. Numbers that matter: SafeTix codes rotate every 15 seconds, barcodes surface 24 to 48 hours out, transfer deadlines typically sit at 72 hours, and Ticketmaster's refund plan offered up to 150% concert cash, 60-day postponement triggers and 30-day processing. Practitioners split on whether Apple Wallet sharing can move a ticket at all, on website versus app for bulk sends, and on refunds: direct Ticketmaster buyers got cash for postponed shows while StubHub offered vouchers and Vivid Seats called sales final.
+Ticketmaster is the custody layer: Nexustech, Patchwave and thumbsuprun all treat the account, not Apple Wallet, as the real ticket, and even StubHub-bought BTS seats arrive as Ticketmaster transfers. The street flow is My Events, Transfer, select seats, OTP check, recipient email or phone, then the buyer clicks accept and the sender's barcodes die. Numbers that matter: SafeTix codes rotate every 15 seconds, barcodes surface 24 to 48 hours out, transfer deadlines typically sit at 72 hours, and Ticketmaster's refund plan offered up to 150% concert cash, 60-day postponement triggers and 30-day processing. Practitioners split on whether Apple Wallet sharing can move a ticket at all, on website versus app for bulk sends, and on refunds: direct Ticketmaster buyers got cash for postponed shows while StubHub offered vouchers and Vivid Seats called sales final. [Gadget Tune — 8yXxF_U1uek @ 00:01:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| SafeTix Barcode Rotation Interval | Dynamic code changes every 15 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Paso a paso ([EwQdnuSrWAo @ 00:00:18]) |
-| Barcode Release Window | 24 to 48 hours before the event | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Helpful Solutions ([hNlTOy1daSA @ 00:00:19]) |
-| Typical Transfer Deadline | 72 hours before the event starts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Gadget Tune ([8yXxF_U1uek @ 00:01:13]) |
-| Concert Cash Credit Ceiling | Up to 150% of the ticket price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | thumbsuprun ([s9mNdqH694I @ 00:03:09]) |
+| SafeTix Barcode Rotation Interval | Dynamic code changes every 15 seconds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Paso a paso — EwQdnuSrWAo @ 00:00:18] |
+| Barcode Release Window | 24 to 48 hours before the event | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Helpful Solutions — hNlTOy1daSA @ 00:00:19] |
+| Typical Transfer Deadline | 72 hours before the event starts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Gadget Tune — 8yXxF_U1uek @ 00:01:13] |
+| Concert Cash Credit Ceiling | Up to 150% of the ticket price | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [thumbsuprun — s9mNdqH694I @ 00:03:09] |
 
 ## 1. The Practitioner Consensus
 

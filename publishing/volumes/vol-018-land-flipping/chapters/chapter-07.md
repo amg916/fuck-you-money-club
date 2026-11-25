@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land operators agree that a parcel is only truly landlocked when it lacks both legal and physical access, that lenders and title insurers will not touch it until access is recorded, and that a negotiated express easement beats litigation on cost and speed. Jack Bosch cuts landlocked value at least in half, offers around $4,000 on a $40,000-access parcel, and either flips as-is at $12,000 to $15,000 or pays a neighbor about $500 for an easement to capture the $20,000 spread. The Apke Brothers will pay 70 to 80 percent of retail for the road-fronting tract. On flood, PushLeads prices elevation certificates at $400 to $800 and LOMAs at $1,500 to $5,000. They split on whether access is automatic: LandGate and Holmes say neighbors cannot deny it, while Lashmet says Texas grants no automatic right.
+Land operators agree that a parcel is only truly landlocked when it lacks both legal and physical access, that lenders and title insurers will not touch it until access is recorded, and that a negotiated express easement beats litigation on cost and speed. Jack Bosch cuts landlocked value at least in half, offers around $4,000 on a $40,000-access parcel, and either flips as-is at $12,000 to $15,000 or pays a neighbor about $500 for an easement to capture the $20,000 spread. The Apke Brothers will pay 70 to 80 percent of retail for the road-fronting tract. On flood, PushLeads prices elevation certificates at $400 to $800 and LOMAs at $1,500 to $5,000. They split on whether access is automatic: LandGate and Holmes say neighbors cannot deny it, while Lashmet says Texas grants no automatic right. [Land Profit Generator with Jack & Michelle Bosch — tfERI-RnheU @ 00:05:31]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Landlocked Value Haircut | At least 50% cut ($40,000 with access drops to $15,000-$20,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Land Profit Generator with Jack & Michelle Bosch ([tfERI-RnheU @ 00:05:47]) |
-| Neighbor Easement Payment | $500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Land Profit Generator with Jack & Michelle Bosch ([tfERI-RnheU @ 00:09:36]) |
-| Frontage Parcel Purchase Price | 70-80% of retail | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Apke Brothers ([5p6zCt25Tyw @ 00:01:08]) |
-| LOMA Engineering and Survey Cost | $1,500-$5,000; can cut premiums $1,000+ per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PushLeads ([fXtOfFlKqmc @ 00:04:43]) |
+| Landlocked Value Haircut | At least 50% cut ($40,000 with access drops to $15,000-$20,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Land Profit Generator with Jack & Michelle Bosch — tfERI-RnheU @ 00:05:47] |
+| Neighbor Easement Payment | $500 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Land Profit Generator with Jack & Michelle Bosch — tfERI-RnheU @ 00:09:36] |
+| Frontage Parcel Purchase Price | 70-80% of retail | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Apke Brothers — 5p6zCt25Tyw @ 00:01:08] |
+| LOMA Engineering and Survey Cost | $1,500-$5,000; can cut premiums $1,000+ per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PushLeads — fXtOfFlKqmc @ 00:04:43] |
 
 ## Section 1: The Practitioner Consensus
 

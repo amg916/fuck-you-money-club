@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Expired-domain hunters converge on one clock and one discipline. GoDaddy's panel maps the cycle: a 10-day auction from day 26, a 5-day declining Closeout from day 36, registry release on day 43, and a public drop around day 75 to 80. Filters do the culling. ReviewUP and Scott Redgate strip numbers and hyphens and lock English .com, while Jamie Lewis calls expired lists 99% trash. The street economics are tight: a GoDaddy backorder places a $10 opening bid, credits cost just under $21, SnapNames runs about 79 per domain, and Closeouts bottom at $5. Practitioners split on bidding style. GoDaddy staff push proxy bids, while Affiliate Credo refuses to reveal a maximum. They also split on supply: Drew Rosner credits a registrar's net transfer-ins, not new registrations, for quality drops.
+Expired-domain hunters converge on one clock and one discipline. GoDaddy's panel maps the cycle: a 10-day auction from day 26, a 5-day declining Closeout from day 36, registry release on day 43, and a public drop around day 75 to 80. Filters do the culling. ReviewUP and Scott Redgate strip numbers and hyphens and lock English .com, while Jamie Lewis calls expired lists 99% trash. The street economics are tight: a GoDaddy backorder places a $10 opening bid, credits cost just under $21, SnapNames runs about 79 per domain, and Closeouts bottom at $5. Practitioners split on bidding style. GoDaddy staff push proxy bids, while Affiliate Credo refuses to reveal a maximum. They also split on supply: Drew Rosner credits a registrar's net transfer-ins, not new registrations, for quality drops. [ReviewUP — LqUB5Dr0vrE @ 00:00:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Weekly GoDaddy expiring inventory | Usually over 400,000 expiring domains each week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ReviewUP ([LqUB5Dr0vrE @ 00:00:14]) |
-| GoDaddy backorder credit cost | Just under $21 per credit, about $25 of value, tiering down to about $16-17 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GoDaddy ([OM_5VESPepY @ 00:15:23]) |
-| SnapNames drop-catch fee | About 79 per domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ecommerce FM ([N8NOW92hCY4 @ 00:12:10]) |
-| Expired-domain flip return | $35,000 on $280 invested | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jamie Lewis ([h0uYdy4XIdY @ 00:14:56]) |
+| Weekly GoDaddy expiring inventory | Usually over 400,000 expiring domains each week | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ReviewUP — LqUB5Dr0vrE @ 00:00:14] |
+| GoDaddy backorder credit cost | Just under $21 per credit, about $25 of value, tiering down to about $16-17 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GoDaddy — OM_5VESPepY @ 00:15:23] |
+| SnapNames drop-catch fee | About 79 per domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ecommerce FM — N8NOW92hCY4 @ 00:12:10] |
+| Expired-domain flip return | $35,000 on $280 invested | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jamie Lewis — h0uYdy4XIdY @ 00:14:56] |
 
 ## Section 1: The Practitioner Consensus
 

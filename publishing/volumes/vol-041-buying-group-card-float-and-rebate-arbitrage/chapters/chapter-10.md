@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners treat Rakuten as one layer in a stack, not a standalone income stream: sale price, portal cashback, card-linked offer, and card earn run on independent reward pools and compound on one checkout. Payouts land quarterly (Feb/May/Aug/Nov 15) as cash, PayPal, check, Amex Membership Rewards at $1 = 100 points, or Bilt, where post-May status rules halve Blue-tier value. Street numbers include a $200 Nike order netting $141.10, a $1,054 tire job landing at $719, 23.28% back on a Hilton booking, and roughly 405k points in under a year from a two-player setup heavy on 80-100% subscription and bank-bonus offers. Disagreements center on whether to run the extension, how many portals to watch, and whether the switch to points is reversible; tracking failures from ad blockers and outside coupons are the recurring loss.
+Practitioners treat Rakuten as one layer in a stack, not a standalone income stream: sale price, portal cashback, card-linked offer, and card earn run on independent reward pools and compound on one checkout. Payouts land quarterly (Feb/May/Aug/Nov 15) as cash, PayPal, check, Amex Membership Rewards at $1 = 100 points, or Bilt, where post-May status rules halve Blue-tier value. Street numbers include a $200 Nike order netting $141.10, a $1,054 tire job landing at $719, 23.28% back on a Hilton booking, and roughly 405k points in under a year from a two-player setup heavy on 80-100% subscription and bank-bonus offers. Disagreements center on whether to run the extension, how many portals to watch, and whether the switch to points is reversible; tracking failures from ad blockers and outside coupons are the recurring loss. [Hoss the Points Boss — Rs3ocS_gBOI @ 00:05:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Nike four-layer stack net cost | $141.10 on a $200 order (nearly 30% saved) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Everyday Money Heroes ([HbZGYalSsyc @ 00:19:01]) |
-| Points earned purely through shopping portals | ~405k points in under a year (two-player) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hoss the Points Boss ([Rs3ocS_gBOI @ 00:09:06]) |
-| Rakuten to Amex MR conversion | $1 = 100 Membership Rewards points | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Points Rookie ([lfbv6SuAgRE @ 00:05:10]) |
-| Hilton booking stack return | 23.28% back ($1,093.95 down to $839.27) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Spencer Johnson ([v36IWeannUs @ 00:12:38]) |
+| Nike four-layer stack net cost | $141.10 on a $200 order (nearly 30% saved) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Everyday Money Heroes — HbZGYalSsyc @ 00:19:01] |
+| Points earned purely through shopping portals | ~405k points in under a year (two-player) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hoss the Points Boss — Rs3ocS_gBOI @ 00:09:06] |
+| Rakuten to Amex MR conversion | $1 = 100 Membership Rewards points | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Points Rookie — lfbv6SuAgRE @ 00:05:10] |
+| Hilton booking stack return | 23.28% back ($1,093.95 down to $839.27) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Spencer Johnson — v36IWeannUs @ 00:12:38] |
 
 ## Section 1: The Practitioner Consensus
 

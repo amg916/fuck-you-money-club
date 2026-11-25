@@ -60,7 +60,7 @@
   "title": "MINERAL RIGHTS",
   "subtitle": "Rebuild every decimal before you sign, convert every offer to net royalty acres, trade bonus for royalty, cure title before it costs you, and follow the drill bit from permit to payout.",
   "chapter_count": 12,
-  "total_word_count": 74119,
+  "total_word_count": 74204,
   "expert_youtube_link_count": 213,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T21:35:15Z"
+  "updated_at": "2026-11-25T14:40:40Z",
+  "provenance_verification": {
+    "volume_id": "vol-023-mineral-rights",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "213fa1b00d8ed0dc8735fb7d7eb8f3ac16a1376a018acb1be261e6707d987eb9",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners from Matt Sands to Steven Hatcher, LMJ Land Services, PetroPeak Investments, and the Energy Law Professor ",
+        "references": [
+          {
+            "channel": "LMJ Land Services",
+            "video_id": "IBxLIQjDNto",
+            "cited_sec": 122,
+            "ceil_bound": 165,
+            "lexical_overlap": 42
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Lease Royalty Range 12.5% to 25% of gross well revenue Hatcher's stated range for the royalty a mineral owner receives, ",
+        "references": [
+          {
+            "channel": "Minerals Guy",
+            "video_id": "WZxmCcTgeWk",
+            "cited_sec": 49,
+            "ceil_bound": 286,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Royalty Cash Flow Decline on a 35.5 NMA Deal About $600,000 in Year 1, about $250,000 in Year 2, about $20,000 by Year 1",
+        "references": [
+          {
+            "channel": "Minerals Guy",
+            "video_id": "WZxmCcTgeWk",
+            "cited_sec": 178,
+            "ceil_bound": 286,
+            "lexical_overlap": 21
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Disguised Per-Acre Offer $6,000/NMA ($96,000 total) equals only $3,000/NRA 16 NMA under a 25% royalty converts to 32 NRA",
+        "references": [
+          {
+            "channel": "Matt Sands",
+            "video_id": "iVFjOPF8JW0",
+            "cited_sec": 546,
+            "ceil_bound": 1185,
+            "lexical_overlap": 7
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Fixed vs Floating NPRI Stakes in Van Dyke About $44 million Lower courts read the NPRI as a fixed 1/16; the Texas Suprem",
+        "references": [
+          {
+            "channel": "Oliva Gibbs",
+            "video_id": "QPk4GTvt5YU",
+            "cited_sec": 742,
+            "ceil_bound": 2493,
+            "lexical_overlap": 10
+          }
+        ]
+      }
+    ]
+  }
 }

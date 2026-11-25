@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Buyer-side insurance operators agree that inbound calls and live transfers are a paid conversation, and the whole game is protecting revenue per call. Integrity Connect and Ringba run final expense inbounds on billable buffers, PRiMeCalls sets buffers from 20 to 180 seconds, and agents who drop below roughly a $5 to $9 RPC get paused or removed. Carlos Corona pushes at least 10 buyers and AI catch-all agents, while John Ventura sells a single platform with dead-air refunds. The scripts converge: open with a question, never quote price inside 90 seconds, and qualify area, health, bank account and age early. Willie Goldberg's test turned 49 transfers at $25 into 5 sales. Adeline runs an $18 RPC while taking about 40% of calls. Disagreements center on refunds, buyer concentration, and follow-up.
+Buyer-side insurance operators agree that inbound calls and live transfers are a paid conversation, and the whole game is protecting revenue per call. Integrity Connect and Ringba run final expense inbounds on billable buffers, PRiMeCalls sets buffers from 20 to 180 seconds, and agents who drop below roughly a $5 to $9 RPC get paused or removed. Carlos Corona pushes at least 10 buyers and AI catch-all agents, while John Ventura sells a single platform with dead-air refunds. The scripts converge: open with a question, never quote price inside 90 seconds, and qualify area, health, bank account and age early. Willie Goldberg's test turned 49 transfers at $25 into 5 sales. Adeline runs an $18 RPC while taking about 40% of calls. Disagreements center on refunds, buyer concentration, and follow-up. [PRiMeCalls — B5upgjqvbi4 @ 00:02:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Live Transfer Close Rate and Cost Per Sale | 5 sales from 49 transfers (about 1 in 10) at $25 per transfer, roughly $250-300 per sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Willie Goldberg ([A4zDgHX2VWI @ 00:01:15]) |
-| Inbound Agent RPC and Removal Floor | About $18 RPC while taking about 40% of calls; below about $9 RPC gets the agent removed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FFL Success Zone \| Integrity Connect Inbounds ([-YRrdoKG1xs @ 00:07:47]) |
-| Final Expense Billable Buffer Lengths | 20 seconds on FE raw inbound, 180 seconds on FE inbound transfer, 90 seconds on FE Spanish and FEX, 60 seconds on CTV | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PRiMeCalls ([B5upgjqvbi4 @ 00:00:36]) |
-| Agency Return on Inbound Spend | 4-5x return: $500 spent yields $2,000-2,500 issued | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FFL Success Zone \| Integrity Connect Inbounds ([N3imbfBa8rI @ 00:45:09]) |
+| Live Transfer Close Rate and Cost Per Sale | 5 sales from 49 transfers (about 1 in 10) at $25 per transfer, roughly $250-300 per sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Willie Goldberg — A4zDgHX2VWI @ 00:01:15] |
+| Inbound Agent RPC and Removal Floor | About $18 RPC while taking about 40% of calls; below about $9 RPC gets the agent removed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FFL Success Zone \| [Integrity Connect Inbounds — -YRrdoKG1xs @ 00:07:47] |
+| Final Expense Billable Buffer Lengths | 20 seconds on FE raw inbound, 180 seconds on FE inbound transfer, 90 seconds on FE Spanish and FEX, 60 seconds on CTV | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PRiMeCalls — B5upgjqvbi4 @ 00:00:36] |
+| Agency Return on Inbound Spend | 4-5x return: $500 spent yields $2,000-2,500 issued | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FFL Success Zone \| [Integrity Connect Inbounds — N3imbfBa8rI @ 00:45:09] |
 
 ## The Practitioner Consensus
 

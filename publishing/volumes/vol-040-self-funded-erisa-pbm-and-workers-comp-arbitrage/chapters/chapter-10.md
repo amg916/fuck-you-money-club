@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations.
+Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations. [Justin Burgess — Bq89alxy8qQ @ 00:02:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Teriflunomide Markup Paid by J&J Plan | $81 acquisition cost vs. $10,239 paid (12,403% markup) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Total Control Health Plans ([FvXAV4cqPRg @ 00:02:29]) |
-| Typical ERISA Class Settlement Range | $8-15M before fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Multnomah Group, Inc. ([_QhwEj0_Hrg @ 00:01:39]) |
-| Typical Vendor Liability Caps | $50K per error, $1M per claim, or 4x the last 12 months of fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | theallianceorg ([2VQyGj0Z_oY @ 00:38:42]) |
-| Claimant Cost Concentration | 5% of members drive 50% of costs; 20% drive 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AHealthcareZ - Healthcare Finance Explained ([UQkzQUPP8JE @ 00:02:00]) |
+| Teriflunomide Markup Paid by J&J Plan | $81 acquisition cost vs. $10,239 paid (12,403% markup) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Total Control Health Plans — FvXAV4cqPRg @ 00:02:29] |
+| Typical ERISA Class Settlement Range | $8-15M before fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Multnomah Group, Inc. — _QhwEj0_Hrg @ 00:01:39] |
+| Typical Vendor Liability Caps | $50K per error, $1M per claim, or 4x the last 12 months of fees | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [theallianceorg — 2VQyGj0Z_oY @ 00:38:42] |
+| Claimant Cost Concentration | 5% of members drive 50% of costs; 20% drive 80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AHealthcareZ - Healthcare Finance Explained — UQkzQUPP8JE @ 00:02:00] |
 
 ## Section 1: The Practitioner Consensus
 

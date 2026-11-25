@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners reading the freight market run one loop: pull national averages, read tender rejections and load-to-truck ratios, then verify every hot map by searching real loads. Trucking Made Successful shows rejected contract freight hits the spot board in three to five days, so SONAR rejection maps work as a short-range rate forecast. Bobby Loads sets targets above DAT averages, at $3.40-$3.50 for dry van and $4-plus for flatbed, and chases $1,600-$2,000 days through short runs between hot markets like Chicago, Memphis, and the South, while dodging the West Coast and New England. Logistics Today reports 14% rejections and $6.35 diesel squeezing capacity. The splits come on contract versus spot, where Guy in a Truck weighs a $2.25 all-miles nursery contract against spot upside, and on DAT versus Truckstop, where operators disagree over analytics, specialized loads, and price.
+Practitioners reading the freight market run one loop: pull national averages, read tender rejections and load-to-truck ratios, then verify every hot map by searching real loads. Trucking Made Successful shows rejected contract freight hits the spot board in three to five days, so SONAR rejection maps work as a short-range rate forecast. Bobby Loads sets targets above DAT averages, at $3.40-$3.50 for dry van and $4-plus for flatbed, and chases $1,600-$2,000 days through short runs between hot markets like Chicago, Memphis, and the South, while dodging the West Coast and New England. Logistics Today reports 14% rejections and $6.35 diesel squeezing capacity. The splits come on contract versus spot, where Guy in a Truck weighs a $2.25 all-miles nursery contract against spot upside, and on DAT versus Truckstop, where operators disagree over analytics, specialized loads, and price. [Logistics Today — 5cyp2cCCUiA @ 00:01:10]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Rejected Freight Lag to the Spot Board | 3 to 5 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Trucking Made Successful ([ZlWGSiCM45c @ 00:08:43]) |
-| Tender Rejection Rate in the Q4 2026 Squeeze | About 14%; contract rates up 18%; backup carriers about 22% more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Logistics Today ([5cyp2cCCUiA @ 00:02:10]) |
-| Dry Van Target Above the National Average | $3.40-$3.50/mile against a $3.03 national average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bobby Loads ([Gz22R2KL_e4 @ 00:00:23]) |
-| Dry Van Daily Gross Target | $1,600-$2,000 or more per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bobby Loads ([2vUXF3RIbqg @ 00:05:20]) |
+| Rejected Freight Lag to the Spot Board | 3 to 5 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Trucking Made Successful — ZlWGSiCM45c @ 00:08:43] |
+| Tender Rejection Rate in the Q4 2026 Squeeze | About 14%; contract rates up 18%; backup carriers about 22% more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Logistics Today — 5cyp2cCCUiA @ 00:02:10] |
+| Dry Van Target Above the National Average | $3.40-$3.50/mile against a $3.03 national average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bobby Loads — Gz22R2KL_e4 @ 00:00:23] |
+| Dry Van Daily Gross Target | $1,600-$2,000 or more per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bobby Loads — 2vUXF3RIbqg @ 00:05:20] |
 
 ## Section 1: The Practitioner Consensus
 

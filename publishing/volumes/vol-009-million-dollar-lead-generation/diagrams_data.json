@@ -8,7 +8,7 @@
       "subtitle": "From problem statement to a time-boxed pilot",
       "caption": "Targeting is built from problems and outcomes, then cut until only accounts with active, budgeted, urgent pain remain.",
       "assumptions_note": "Steps combine separately reported practices from OGONJO Workbooks, Dan Martell, Hunter and Connor Murray; figures are attributed practitioner claims, not a single measured cohort.",
-      "note": "Sources - OGONJO Workbooks (ZSqgCrydlAo, 4S63IHiDhTk), Dan Martell, Hunter (35H3HVb8ymw), Connor Murray (DBGq--oFsQ8).",
+      "note": "Sources - OGONJO Workbooks (ZSqgCrydlAo, 4S63IHiDhTk), Dan Martell, Hunter (35H3HVb8ymw), Connor Murray (DBGq--oFsQ8). [OGONJO Workbooks — ZSqgCrydlAo @ 00:05:24]",
       "stages": [
         {
           "step": "01",
@@ -50,7 +50,7 @@
       "subtitle": "The competitive process that sourced deal flow feeds",
       "caption": "Competition sets the price: a modified middle-market auction narrows signed NDAs to a single winner over four to eight months.",
       "assumptions_note": "Stage counts are the round-number benchmarks POTOMAC M&A and other bankers describe; conversions are stated as counts, not measured percentages, and real processes vary by deal.",
-      "note": "Source - POTOMAC M&A (8jBQ3jZnNvY): '10 IOIs from 50 NDAs is a really good day'.",
+      "note": "Source - POTOMAC M&A (8jBQ3jZnNvY): '10 IOIs from 50 NDAs is a really good day'. [Willem — Gi8lgR2IK40 @ 00:00:43]",
       "stages": [
         {
           "label": "Signed NDAs",
@@ -97,7 +97,7 @@
       "subtitle": "Re-scored phone list and 1:1 executive experience offers",
       "caption": "Ronen Pessar's re-scored list turned 53 dials into 21 conversations; Steve Armenti's executive experiences turned 30 contacts into 11 meetings.",
       "assumptions_note": "Totals and results are the practitioners' reported counts; deduction bars are the arithmetic difference between them. The two plays are separate campaigns shown side by side, not one sequence.",
-      "note": "Sources - Ronen Pessar (dpDcjwreO8o), 39.6% versus 1.6% before re-scoring; Steve Armenti (Mv1ZTzPcy5A), $1.3M result at roughly 10x ROI.",
+      "note": "Sources - Ronen Pessar (dpDcjwreO8o), 39.6% versus 1.6% before re-scoring; Steve Armenti (Mv1ZTzPcy5A), $1.3M result at roughly 10x ROI. [Ronen Pessar — dpDcjwreO8o @ 00:05:51]",
       "bars": [
         {
           "label": "Dials Placed",
@@ -146,7 +146,7 @@
       "unit": "percent",
       "caption": "ABM pays when it runs as a joint sales-and-marketing system on a short, tiered account list, not a lead-volume campaign.",
       "assumptions_note": "Where a range was quoted without a midpoint, typical is set to the low end. Lifts are single-company results and are not interchangeable benchmarks.",
-      "note": "Sources - LinkedIn for Marketing (Co22pd-mVlk) on terminus and Snowflake; Senator We Run Ads (Jx0muHw5NUY); AdConversion (LbEgZ7SpArs) citing UserGems.",
+      "note": "Sources - LinkedIn for Marketing (Co22pd-mVlk) on terminus and Snowflake; Senator We Run Ads (Jx0muHw5NUY); AdConversion (LbEgZ7SpArs) citing UserGems. [UrbanSpell — bSYYUhXxy4Y @ 00:01:07]",
       "bars": [
         {
           "label": "Account-Based Ad CTR",
@@ -193,7 +193,7 @@
       "subtitle": "Live extraction, real metrics, ad thresholds, podcast vetting",
       "caption": "Thought leadership pre-sells deals only when the principal's own point of view is extracted live and published consistently.",
       "assumptions_note": "Gate order is a sequencing convention; each threshold is quoted from the named operator and may differ by account and market.",
-      "note": "Sources - Social-Hire.com (VesCkYBJkFA), ZenPilot (-zNdXXrY9lU), Adam Holmgren (eFSMGI_UK38), AI InterConnect (Ls08sYL9pzQ), Dylan Conroy (yja0j6pWgP0).",
+      "note": "Sources - Social-Hire.com (VesCkYBJkFA), ZenPilot (-zNdXXrY9lU), Adam Holmgren (eFSMGI_UK38), AI InterConnect (Ls08sYL9pzQ), Dylan Conroy (yja0j6pWgP0). [Adam Holmgren — eFSMGI_UK38 @ 00:11:39]",
       "nodes": [
         {
           "gate": "G1",
@@ -229,7 +229,7 @@
       "subtitle": "CRM attribution and AI-assisted sales stack",
       "caption": "Pick a model, stay consistent, and stop hiding inside blended CAC; campaign membership is marketing's job and should be automated.",
       "assumptions_note": "Practitioners did not report team sizes; the hub is a function, not a headcount. KPIs are each operator's own thresholds.",
-      "note": "Sources - SalesLabX (JkmlKUCHcmA), Value-First (NZUqq5BtQuU), AI Automation Official (bQPaiBg-cWs), Ambilio (oWWC4Sj-SjA).",
+      "note": "Sources - SalesLabX (JkmlKUCHcmA), Value-First (NZUqq5BtQuU), AI Automation Official (bQPaiBg-cWs), Ambilio (oWWC4Sj-SjA). [Business Solution — gKpbSCZMPqM @ 00:13:05]",
       "center": {
         "role": "Marketing Operations Owner",
         "headcount": "Not reported by practitioners",
@@ -267,7 +267,7 @@
       "total_range": "About 1% to 57% reply rates across reported approaches",
       "caption": "Signal-triggered spearhead campaigns outran wide-net lists carrying near-identical copy.",
       "assumptions_note": "Each bucket is a separate practitioner's reported result on its own offer and market; buckets are not a controlled test against each other.",
-      "note": "Sources - Hlib Storchak (Iy92NakD7e4) for wide-net, spearhead and hiring-trigger results; Alex Leischow for proof-assets-first.",
+      "note": "Sources - Hlib Storchak (Iy92NakD7e4) for wide-net, spearhead and hiring-trigger results; Alex Leischow for proof-assets-first. [Hlib Storchak — Iy92NakD7e4 @ 00:08:59]",
       "buckets": [
         {
           "label": "Wide-Net Static Lists",
@@ -303,7 +303,7 @@
       "subtitle": "Hybrid pricing and financial-sector guardrails",
       "caption": "Recurring, risk-shared revenue wins, but finance clients bring hard regulatory trip-wires that have to be cleared on time.",
       "assumptions_note": "Week sequencing is an ordering convention; practitioners did not prescribe week-by-week timing. Regulatory thresholds are as quoted by the named channels.",
-      "note": "Sources - Rafael Hernandez (XPcFTfp7i8E), Centimillionaire Strategies (N8Z0FPf2yLw), Financial Regulation Courses (CmOezPFI5ew), All Things SPVs (F1OsgcF_bhg).",
+      "note": "Sources - Rafael Hernandez (XPcFTfp7i8E), Centimillionaire Strategies (N8Z0FPf2yLw), Financial Regulation Courses (CmOezPFI5ew), All Things SPVs (F1OsgcF_bhg). [Darrel Wilson Clips — Yu60z9o8jdQ @ 00:01:57]",
       "weeks": [
         {
           "week": "Week 1",

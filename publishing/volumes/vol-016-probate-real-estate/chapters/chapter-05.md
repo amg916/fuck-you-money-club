@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate realtors, junk haulers, liquidators and preservation contractors converge on one sequence: secure the house, confirm who holds signing authority, photograph everything, and throw nothing away until a professional has looked. Jody Whitehurst prices estate sale companies at a base minimum plus 25-50% or more of proceeds. Sam and Spencer of Smile Abroad skipped the company and turned $400 in expenses into more than $10,000 in one weekend. JM Junk Removers quotes cleanouts as load price plus a labor allocation of 4 man-hours per load, which added $400-500 on slow jobs. JunkRemovalWeb publishes $1,000-$2,500 for a 3BR. The fault lines are DIY sale versus hired liquidator, buyouts that move fast but pay pennies on the dollar, and whether the hauler belongs before or after the estate sale.
+Probate realtors, junk haulers, liquidators and preservation contractors converge on one sequence: secure the house, confirm who holds signing authority, photograph everything, and throw nothing away until a professional has looked. Jody Whitehurst prices estate sale companies at a base minimum plus 25-50% or more of proceeds. Sam and Spencer of Smile Abroad skipped the company and turned $400 in expenses into more than $10,000 in one weekend. JM Junk Removers quotes cleanouts as load price plus a labor allocation of 4 man-hours per load, which added $400-500 on slow jobs. JunkRemovalWeb publishes $1,000-$2,500 for a 3BR. The fault lines are DIY sale versus hired liquidator, buyouts that move fast but pay pennies on the dollar, and whether the hauler belongs before or after the estate sale. [Cesar Espinoza - Houston Probate Realtor — l68yR0_4B4g @ 00:06:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Estate Sale Company Fee Structure | Base minimum plus 25-50% or more of proceeds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | At Home with Jody ([eQ9rTXDlJQM @ 00:08:32]) |
-| DIY Estate Sale Weekend Return | $400 in expenses turned into well over $10,000 in profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smile Abroad with Sam & Spencer ([q0NbvHAFXsA @ 00:15:03]) |
-| Labor Allocation Per Trailer Load | 4 man-hours per full load (2 hours for 2 people, 1h20m for 3 people) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | JM Junk Removers ([0dYqJW59Zxg @ 00:06:56]) |
-| Hoarder Home Valuables Recovered | $5,000 in jewelry and nearly $30,000 in cash | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Illinois Probate Solutions ([dHEXFlygm_8 @ 00:02:07]) |
+| Estate Sale Company Fee Structure | Base minimum plus 25-50% or more of proceeds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [At Home with Jody — eQ9rTXDlJQM @ 00:08:32] |
+| DIY Estate Sale Weekend Return | $400 in expenses turned into well over $10,000 in profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smile Abroad with Sam & Spencer — q0NbvHAFXsA @ 00:15:03] |
+| Labor Allocation Per Trailer Load | 4 man-hours per full load (2 hours for 2 people, 1h20m for 3 people) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [JM Junk Removers — 0dYqJW59Zxg @ 00:06:56] |
+| Hoarder Home Valuables Recovered | $5,000 in jewelry and nearly $30,000 in cash | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Illinois Probate Solutions — dHEXFlygm_8 @ 00:02:07] |
 
 ## Section 1: The Practitioner Consensus
 

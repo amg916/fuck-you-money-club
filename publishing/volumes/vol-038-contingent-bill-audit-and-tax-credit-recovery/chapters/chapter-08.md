@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on two retroactive money levers: catch-up depreciation through a Form 3115 accounting-method change that lands a negative 481A adjustment in the current year without amending returns, and the Section 179D deduction that Inflation Reduction Act changes pushed from $1.80 to as much as $5 per square foot. Tax Modern and The Wealthy Accountant walk the 3115 line by line, though they cite different DCN codes (7 versus 8). PorterKinney pegs bonus-eligible components at 20 to 30% of a building. Cherry Bekaert, Engineered Tax Services and George Ghazarian map the 179D stack: 25% savings over ASHRAE 90.1-2007, prevailing wage and apprenticeship for the 5x bonus, third-party engineer certification, and a signed allocation letter from tax-exempt owners. Disagreements center on study quality, passive-loss usability, recapture on sale, and Ghazarian's June 30, 2026 construction-start cutoff.
+Practitioners converge on two retroactive money levers: catch-up depreciation through a Form 3115 accounting-method change that lands a negative 481A adjustment in the current year without amending returns, and the Section 179D deduction that Inflation Reduction Act changes pushed from $1.80 to as much as $5 per square foot. Tax Modern and The Wealthy Accountant walk the 3115 line by line, though they cite different DCN codes (7 versus 8). PorterKinney pegs bonus-eligible components at 20 to 30% of a building. Cherry Bekaert, Engineered Tax Services and George Ghazarian map the 179D stack: 25% savings over ASHRAE 90.1-2007, prevailing wage and apprenticeship for the 5x bonus, third-party engineer certification, and a signed allocation letter from tax-exempt owners. Disagreements center on study quality, passive-loss usability, recapture on sale, and Ghazarian's June 30, 2026 construction-start cutoff. [George Ghazarian, CPA — Exr84oxoKzc @ 00:02:54]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| 179D Maximum Deduction Per Square Foot | $5.00 per square foot, up from $1.80 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cherry Bekaert ([JZ5NlVOVnnw @ 00:11:07]) |
-| Bonus-Eligible Share of a Building | 20% to 30% of building cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PorterKinney ([G6l9WU9XBgI @ 00:01:35]) |
-| Cost Segregation Study Fee | $3,000 to $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PorterKinney ([G6l9WU9XBgI @ 00:05:11]) |
-| Five-Year Class Catch-Up Write-Off | $66,922 deducted in the Form 3115 year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Wealthy Accountant ([XhVfWjlDk3w @ 00:13:03]) |
+| 179D Maximum Deduction Per Square Foot | $5.00 per square foot, up from $1.80 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cherry Bekaert — JZ5NlVOVnnw @ 00:11:07] |
+| Bonus-Eligible Share of a Building | 20% to 30% of building cost | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PorterKinney — G6l9WU9XBgI @ 00:01:35] |
+| Cost Segregation Study Fee | $3,000 to $10,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PorterKinney — G6l9WU9XBgI @ 00:05:11] |
+| Five-Year Class Catch-Up Write-Off | $66,922 deducted in the Form 3115 year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Wealthy Accountant — XhVfWjlDk3w @ 00:13:03] |
 
 ## Section 1: The Practitioner Consensus
 

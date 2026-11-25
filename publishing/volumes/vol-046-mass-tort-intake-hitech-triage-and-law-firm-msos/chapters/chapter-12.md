@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Healthcare and law-firm practitioners describe the same split: a licensed professional entity that owns the practice and a management services organization that anyone can own, linked by a management service agreement. Jackson LLP, Holt Law, and Dike Law Group root it in CPOM; Holt ports it to law firms with three guardrails and a Texas bright line: flat monthly fee or cost plus fair margin passes, percentage of revenue is a no-go. Shikhman puts initial monthly figures at $500 to $1,500. Frederick Shelton turned down about 90% of 70-plus PE-backed MSOs and benchmarks offers against 6 to 8x market multiples. Arizona's ABS track lets non-lawyers own 100% under a compliance lawyer and 10% disclosure. Practitioners split on approval speed, from Rodriguez's March-to-August run and three-minute hearing to 6 to 8 month queues, and on whether PE control of intake captures the firm.
+Healthcare and law-firm practitioners describe the same split: a licensed professional entity that owns the practice and a management services organization that anyone can own, linked by a management service agreement. Jackson LLP, Holt Law, and Dike Law Group root it in CPOM; Holt ports it to law firms with three guardrails and a Texas bright line: flat monthly fee or cost plus fair margin passes, percentage of revenue is a no-go. Shikhman puts initial monthly figures at $500 to $1,500. Frederick Shelton turned down about 90% of 70-plus PE-backed MSOs and benchmarks offers against 6 to 8x market multiples. Arizona's ABS track lets non-lawyers own 100% under a compliance lawyer and 10% disclosure. Practitioners split on approval speed, from Rodriguez's March-to-August run and three-minute hearing to 6 to 8 month queues, and on whether PE control of intake captures the firm. [Holt Law: For Healthcare Businesses — DNk78wbKy5s @ 00:02:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| PE-Backed MSO Rejection Rate | Over 60 of 70+ PE-backed MSOs turned down (about 90%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ten Golden Rules Internet Marketing for Law Firms ([I4F5OYZQJuU @ 00:06:17]) |
-| Law-Firm Profit Multiple | 6-8x profit in the market versus a 4x offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ten Golden Rules Internet Marketing for Law Firms ([I4F5OYZQJuU @ 00:27:11]) |
-| Initial Monthly MSA Figure | $500 to $1,500 a month initially | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sara Shikhman, Esq. ([JadIHn9B3vk @ 00:04:28]) |
-| Arizona ABS Approval Time | About 4 months, grown to 6-8 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Law Leaders ([Tvn12qG9i5s @ 00:12:25]) |
+| PE-Backed MSO Rejection Rate | Over 60 of 70+ PE-backed MSOs turned down (about 90%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ten Golden Rules Internet Marketing for Law Firms — I4F5OYZQJuU @ 00:06:17] |
+| Law-Firm Profit Multiple | 6-8x profit in the market versus a 4x offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ten Golden Rules Internet Marketing for Law Firms — I4F5OYZQJuU @ 00:27:11] |
+| Initial Monthly MSA Figure | $500 to $1,500 a month initially | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sara Shikhman, Esq. — JadIHn9B3vk @ 00:04:28] |
+| Arizona ABS Approval Time | About 4 months, grown to 6-8 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Law Leaders — Tvn12qG9i5s @ 00:12:25] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ Deal-side traps hit before and after closing. Frederick Shelton warns that some 
 
 ## Action Checklist
 
-- [ ] Determine first whether the business counts as the practice of medicine; if it does, set up an MSO with a physician partner (Dike Law Group | Texas Healthcare Law, aZDpDRV6-KA @ 00:01:06).
-- [ ] Split into two companies: the medical entity employs the doctors, and the MSO runs janitorial, reception, billing and non-medical hiring and firing (Jackson LLP Healthcare Lawyers, wUqthLNx6Ro @ 00:01:00).
-- [ ] Price the MSA as a flat monthly fee or cost plus a fair margin, never as a percentage of revenue (Holt Law: For Healthcare Businesses, DNk78wbKy5s @ 00:03:05).
-- [ ] Before filing an Arizona ABS application, disclose every person or company with a 10% or greater interest, including holding companies and decision-makers, and document plans for confidentiality, trust accounting, conflicts and docketing (The Heart of Law Podcast, poe1CAsUc4U @ 00:18:08).
-- [ ] Build a firewall where the non-lawyer side runs product, operations and capital while only attorneys quote fees and handle engagement letters (LegalTechLIVE, ajveDNkk7dg @ 00:22:41).
-- [ ] After closing, keep the brand and staff in place and give key non-attorneys equity in the MSO (Ten Golden Rules Internet Marketing for Law Firms, I4F5OYZQJuU @ 00:33:48).
+- [ ] Determine first whether the business counts as the practice of medicine; if it does, set up an MSO with a physician partner (Dike Law Group | Texas Healthcare Law, aZDpDRV6-KA @ 00:01:06). [Jackson LLP Healthcare Lawyers — wUqthLNx6Ro @ 00:01:00]
+- [ ] Split into two companies: the medical entity employs the doctors, and the MSO runs janitorial, reception, billing and non-medical hiring and firing (Jackson LLP Healthcare Lawyers, wUqthLNx6Ro @ 00:01:00). [Jackson LLP Healthcare Lawyers — wUqthLNx6Ro @ 00:01:00]
+- [ ] Price the MSA as a flat monthly fee or cost plus a fair margin, never as a percentage of revenue (Holt Law: For Healthcare Businesses, DNk78wbKy5s @ 00:03:05). [Holt Law: For Healthcare Businesses — DNk78wbKy5s @ 00:02:51]
+- [ ] Before filing an Arizona ABS application, disclose every person or company with a 10% or greater interest, including holding companies and decision-makers, and document plans for confidentiality, trust accounting, conflicts and docketing (The Heart of Law Podcast, poe1CAsUc4U @ 00:18:08). [Denton Peterson Dunn, PLLC — 5NeidO5OU60 @ 00:00:47]
+- [ ] Build a firewall where the non-lawyer side runs product, operations and capital while only attorneys quote fees and handle engagement letters (LegalTechLIVE, ajveDNkk7dg @ 00:22:41). [Holt Law: For Healthcare Businesses — DNk78wbKy5s @ 00:02:51]
+- [ ] After closing, keep the brand and staff in place and give key non-attorneys equity in the MSO (Ten Golden Rules Internet Marketing for Law Firms, I4F5OYZQJuU @ 00:33:48). [Infodash — _P68fUIZN48 @ 00:17:03]
 
 ## Statutory & Primary Authorities
 

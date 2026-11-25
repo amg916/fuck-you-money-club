@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Hernia mesh, PowerPort and NEC operators converge on one screen: a documented complication, a revision or removal surgery, and records naming the exact product. Bard hernia mesh resolved globally at roughly 38,000 cases and $1 billion to $1.5 billion, but administration runs 2 to 3 years, and new Bard intake now faces Lone Pine-style proof-of-use and injury demands that push acquisition toward late-discovery revision claims. Covidien is the live hernia docket, with about 2,500 MDL cases growing roughly 100 a month and an $88 million Patterson bellwether verdict. Bard PowerPort logged a record 400 filings in a month after a $40 million plaintiff verdict. Abbott's NEC inventory deal implied about $80,000 a case, and practitioners split on whether that justifies paid acquisition or only accepting files that arrive on their own.
+Hernia mesh, PowerPort and NEC operators converge on one screen: a documented complication, a revision or removal surgery, and records naming the exact product. Bard hernia mesh resolved globally at roughly 38,000 cases and $1 billion to $1.5 billion, but administration runs 2 to 3 years, and new Bard intake now faces Lone Pine-style proof-of-use and injury demands that push acquisition toward late-discovery revision claims. Covidien is the live hernia docket, with about 2,500 MDL cases growing roughly 100 a month and an $88 million Patterson bellwether verdict. Bard PowerPort logged a record 400 filings in a month after a $40 million plaintiff verdict. Abbott's NEC inventory deal implied about $80,000 a case, and practitioners split on whether that justifies paid acquisition or only accepting files that arrive on their own. [Mohr Marketing — agO8HeUx95E @ 00:00:40]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Bard Hernia Mesh Global Settlement Inventory | About 38,000 cases (about 25,000 MDL plus about 13,000 Rhode Island state court); over $1 billion up to $1.5 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Case Works ([oc04hOYvUBA @ 00:01:25]) |
-| Implied NEC Per-Case Value in Abbott Inventory Deal | About $80,000 per case (roughly $175 million for about 2,000 cases beyond the $495 million Gill verdict) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jon and Marc ([2lQbSEVsxgE @ 00:03:11]) |
-| Bard PowerPort Filing Surge | 400 new filings in one month, a record and about 10% of inventory, total over 4,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jon and Marc ([P4L_OgCBmDc @ 00:09:36]) |
-| Covidien Hernia Mesh MDL Size and Filing Pace | Closer to 2,500 cases, on the order of 100 new filings per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cut to the Chase Network ([JlBWnsNpbyc @ 00:11:35]) |
+| Bard Hernia Mesh Global Settlement Inventory | About 38,000 cases (about 25,000 MDL plus about 13,000 Rhode Island state court); over $1 billion up to $1.5 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Case Works — oc04hOYvUBA @ 00:01:25] |
+| Implied NEC Per-Case Value in Abbott Inventory Deal | About $80,000 per case (roughly $175 million for about 2,000 cases beyond the $495 million Gill verdict) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jon and Marc — 2lQbSEVsxgE @ 00:03:11] |
+| Bard PowerPort Filing Surge | 400 new filings in one month, a record and about 10% of inventory, total over 4,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jon and Marc — P4L_OgCBmDc @ 00:09:36] |
+| Covidien Hernia Mesh MDL Size and Filing Pace | Closer to 2,500 cases, on the order of 100 new filings per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cut to the Chase Network — JlBWnsNpbyc @ 00:11:35] |
 
 ## Section 1: The Practitioner Consensus
 

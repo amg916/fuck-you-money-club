@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Matt Sands to Steven Hatcher, LMJ Land Services, PetroPeak Investments, and the Energy Law Professor agree on the core map: minerals are real property severed by deed, the mineral owner holds the executive right to lease and collect bonus, and every carve-out below that strips rights. Royalty and NPRI holders get production but no lease, bonus, or rentals; the ORRI is carved from the working interest and dies with the lease. Street math runs on three numbers: net mineral acres, royalty decimal, and net royalty acres, with Sands showing a $6,000 per NMA offer is only $3,000 per NRA at 25%. The fights are over wording: fixed versus floating NPRIs, where Van Dyke put about $44 million on one reading, and whether a small royalty beats a mineral interest with future-development upside.
+Practitioners from Matt Sands to Steven Hatcher, LMJ Land Services, PetroPeak Investments, and the Energy Law Professor agree on the core map: minerals are real property severed by deed, the mineral owner holds the executive right to lease and collect bonus, and every carve-out below that strips rights. Royalty and NPRI holders get production but no lease, bonus, or rentals; the ORRI is carved from the working interest and dies with the lease. Street math runs on three numbers: net mineral acres, royalty decimal, and net royalty acres, with Sands showing a $6,000 per NMA offer is only $3,000 per NRA at 25%. The fights are over wording: fixed versus floating NPRIs, where Van Dyke put about $44 million on one reading, and whether a small royalty beats a mineral interest with future-development upside. [LMJ Land Services — IBxLIQjDNto @ 00:02:02]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Lease Royalty Range | 12.5% to 25% of gross well revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| Minerals Guy ([WZxmCcTgeWk @ 00:00:49]) |
-| Royalty Cash Flow Decline on a 35.5 NMA Deal | About $600,000 in Year 1, about $250,000 in Year 2, about $20,000 by Year 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| Minerals Guy ([WZxmCcTgeWk @ 00:02:58]) |
-| Disguised Per-Acre Offer | $6,000/NMA ($96,000 total) equals only $3,000/NRA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Sands ([iVFjOPF8JW0 @ 00:09:06]) |
-| Fixed vs Floating NPRI Stakes in Van Dyke | About $44 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Oliva Gibbs ([QPk4GTvt5YU @ 00:12:22]) |
+| Lease Royalty Range | 12.5% to 25% of gross well revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| [Minerals Guy — WZxmCcTgeWk @ 00:00:49] |
+| Royalty Cash Flow Decline on a 35.5 NMA Deal | About $600,000 in Year 1, about $250,000 in Year 2, about $20,000 by Year 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Steven Hatcher \| [Minerals Guy — WZxmCcTgeWk @ 00:02:58] |
+| Disguised Per-Acre Offer | $6,000/NMA ($96,000 total) equals only $3,000/NRA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Sands — iVFjOPF8JW0 @ 00:09:06] |
+| Fixed vs Floating NPRI Stakes in Van Dyke | About $44 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Oliva Gibbs — QPk4GTvt5YU @ 00:12:22] |
 
 ## The Practitioner Consensus
 

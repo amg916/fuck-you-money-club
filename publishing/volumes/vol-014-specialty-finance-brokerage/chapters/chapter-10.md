@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The funding-side practitioners agree that banks have shut out most small operators. Today Capital Group puts bank approval rates below 14%, and Alex Shvarts says the real bank requirements are a 700-plus personal score, two profitable years and 20-25% collateral. Revenue-based financing fills the gap by buying future receivables at a discount. Lenders underwrite it from three to six months of bank statements instead of FICO. Joe Camberato sizes advances at 100-150% of monthly gross revenue, at factor rates like 1.10 plus 1-3% origination. Holdbacks run 4-8% according to Today Capital and 5-16% according to Zach Siegel. Bootstrapp shows the same 6% fee turning into a 44% APR when revenue spikes. Practitioners split on three points: daily debits, merchant cash advance versus true RBF, and whether speed is worth the cost compared with refinancing into SBA loans.
+The funding-side practitioners agree that banks have shut out most small operators. Today Capital Group puts bank approval rates below 14%, and Alex Shvarts says the real bank requirements are a 700-plus personal score, two profitable years and 20-25% collateral. Revenue-based financing fills the gap by buying future receivables at a discount. Lenders underwrite it from three to six months of bank statements instead of FICO. Joe Camberato sizes advances at 100-150% of monthly gross revenue, at factor rates like 1.10 plus 1-3% origination. Holdbacks run 4-8% according to Today Capital and 5-16% according to Zach Siegel. Bootstrapp shows the same 6% fee turning into a 44% APR when revenue spikes. Practitioners split on three points: daily debits, merchant cash advance versus true RBF, and whether speed is worth the cost compared with refinancing into SBA loans. [Joe Camberato — U1zLsMRu1ig @ 00:02:05]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Traditional Bank Small Business Approval Rate | Below 14% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Today Capital Group ([6tGMlJx13g8 @ 00:00:44]) |
-| Revenue-Based Advance Sizing | 100% to 150% of average monthly gross revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Camberato ([U1zLsMRu1ig @ 00:01:22]) |
-| Revenue-Based Qualification Floor | 550 score, 6 months in business, $20,000 monthly revenue, 4 months of statements | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Unbankable with Alex Shvarts ([MNdDLiTLoNY @ 00:07:16]) |
-| Red-Flag Factor Rate | 1.499 or higher ($149,900 repayment on $100,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zach Siegel ([Yq5OojmQIac @ 00:01:25]) |
+| Traditional Bank Small Business Approval Rate | Below 14% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Today Capital Group — 6tGMlJx13g8 @ 00:00:44] |
+| Revenue-Based Advance Sizing | 100% to 150% of average monthly gross revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Camberato — U1zLsMRu1ig @ 00:01:22] |
+| Revenue-Based Qualification Floor | 550 score, 6 months in business, $20,000 monthly revenue, 4 months of statements | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Unbankable with Alex Shvarts — MNdDLiTLoNY @ 00:07:16] |
+| Red-Flag Factor Rate | 1.499 or higher ($149,900 repayment on $100,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Zach Siegel — Yq5OojmQIac @ 00:01:25] |
 
 ## The Practitioner Consensus: Banks Are Shut, the Bank Account Is the Credit File, and Every Dollar Needs a Job
 

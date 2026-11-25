@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree that states hold escheated money as custodians, the owner's claim never dies, and official search and claiming cost nothing. MissingMoney.com, run under the state administrators' association, is the consensus first sweep. Each state portal where the owner lived, worked, or rented comes next, searched under name variants, business names, and deceased relatives. The street mechanics are concrete: result pages of 20, 40, or 80, info-versus-claim routing, Delaware's over-50 and under-50 bands, logged claim numbers, Social Security and proof-of-address demands, and a Delaware check reported within two weeks. Return practice splits sharply. Illinois mailed 140,000 checks worth $13.2 million, and New York auto-mails claims of $250 or less. California waits for owners to file on $7 billion across 28 million accounts. Finders can take up to half.
+Practitioners agree that states hold escheated money as custodians, the owner's claim never dies, and official search and claiming cost nothing. MissingMoney.com, run under the state administrators' association, is the consensus first sweep. Each state portal where the owner lived, worked, or rented comes next, searched under name variants, business names, and deceased relatives. The street mechanics are concrete: result pages of 20, 40, or 80, info-versus-claim routing, Delaware's over-50 and under-50 bands, logged claim numbers, Social Security and proof-of-address demands, and a Delaware check reported within two weeks. Return practice splits sharply. Illinois mailed 140,000 checks worth $13.2 million, and New York auto-mails claims of $250 or less. California waits for owners to file on $7 billion across 28 million accounts. Finders can take up to half. [Lunch Cash — R6nRcAkxVdA @ 00:08:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| New York Daily Unclaimed Funds Payout | $1.5 million per day; automatic checks for claims of $250 or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | NBC New York ([wCk_H4rThTo @ 00:00:19]) |
-| Illinois Proactive Check Run | 140,000 checks totaling $13.2 million against about $5 billion held | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | WGN News ([4abzayS6yzk @ 00:01:06]) |
-| Delaware Gross Intake vs Refunds | $554 million gross, $128 million refunded, about $426 million net | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Off The Receipt ([hSrCCZHDpUU @ 00:03:34]) |
-| California Unclaimed Accounts Backlog | 28 million accounts worth $7 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CBS News Sacramento ([0xrXfpILRzI @ 00:01:53]) |
+| New York Daily Unclaimed Funds Payout | $1.5 million per day; automatic checks for claims of $250 or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [NBC New York — wCk_H4rThTo @ 00:00:19] |
+| Illinois Proactive Check Run | 140,000 checks totaling $13.2 million against about $5 billion held | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [WGN News — 4abzayS6yzk @ 00:01:06] |
+| Delaware Gross Intake vs Refunds | $554 million gross, $128 million refunded, about $426 million net | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Off The Receipt — hSrCCZHDpUU @ 00:03:34] |
+| California Unclaimed Accounts Backlog | 28 million accounts worth $7 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CBS News Sacramento — 0xrXfpILRzI @ 00:01:53] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from FDA, Registrar Corp, leanRAQA, NSF, Invent Healthcare and independent consultants converge on one rule: the three-letter product code decides class, pathway and cost, and 'exempt' never means unregulated. Class I runs about 45-50% of devices, the 510(k) is the dominant route, and only PMA devices are 'approved.' Street numbers: the 2025 510(k) fee is $24,335 standard versus $6,084 small business, establishment registration hits $11,423 in 2026, and FDA's 90-day 510(k) clock runs about 200 days in practice. Small-business status can cut fees up to 75%, but paying before qualifying forfeits any refund. Isaac Erickson argues the 510(k) holder controls the US market and that distributors can file. Disagreements surface on wording ('approval' versus 'clearance'), inspection frequency (every 2 versus 3-4 years), and whether recalled predicates turn the 510(k) into a loophole.
+Practitioners from FDA, Registrar Corp, leanRAQA, NSF, Invent Healthcare and independent consultants converge on one rule: the three-letter product code decides class, pathway and cost, and 'exempt' never means unregulated. Class I runs about 45-50% of devices, the 510(k) is the dominant route, and only PMA devices are 'approved.' Street numbers: the 2025 510(k) fee is $24,335 standard versus $6,084 small business, establishment registration hits $11,423 in 2026, and FDA's 90-day 510(k) clock runs about 200 days in practice. Small-business status can cut fees up to 75%, but paying before qualifying forfeits any refund. Isaac Erickson argues the 510(k) holder controls the US market and that distributors can file. Disagreements surface on wording ('approval' versus 'clearance'), inspection frequency (every 2 versus 3-4 years), and whether recalled predicates turn the 510(k) into a loophole. [U.S. Food and Drug Administration — XMo038fEjH4 @ 00:07:12]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| FY2025 510(k) user fee, standard vs small business | $24,335 standard vs $6,084 small business | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Registrar Corp ([9Unzt431qg8 @ 01:02:38]) |
-| 510(k) FDA clock vs actual elapsed time | 90-day clock vs ~200 days actual | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | leanRAQA ([EnjRMOB1Uio @ 00:44:39]) |
-| Share of 510(k)s requiring clinical data | 10-15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Invent Healthcare ([kwzaOqIZO2k @ 01:45:58]) |
-| Class I recalls tied to a recalled predicate | Nearly half of Class I recalls, 2017-2021 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 23ABC News \| KERO ([-sk7wovpoZQ @ 00:01:29]) |
+| FY2025 510(k) user fee, standard vs small business | $24,335 standard vs $6,084 small business | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Registrar Corp — 9Unzt431qg8 @ 01:02:38] |
+| 510(k) FDA clock vs actual elapsed time | 90-day clock vs ~200 days actual | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [leanRAQA — EnjRMOB1Uio @ 00:44:39] |
+| Share of 510(k)s requiring clinical data | 10-15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Invent Healthcare — kwzaOqIZO2k @ 01:45:58] |
+| Class I recalls tied to a recalled predicate | Nearly half of Class I recalls, 2017-2021 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 23ABC News \| [KERO — -sk7wovpoZQ @ 00:01:29] |
 
 ## The Practitioner Consensus
 

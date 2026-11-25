@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Black-car, hybrid and cargo-van operators agree that the job picks the vehicle. TJackk calls a five-seat SUV a capped mistake and splits seven-seaters into shortback tier-one units near $40,000 to $50,000 and XL tier-two units that add Uber XXL and private-family work. ESCAPE THE MATRIX runs a 100 percent financed $125,000 Lincoln Navigator at $1,733 a month and $3,000 to $3,300 all in, trading 20 UberX rides for five to 10 Black rides at similar money and far bigger upside. Yusuf Benallal shows a 620 credit score turning a 2025 Escalade into a $3,500-a-month trap. rideXserve and The Rideshare CEO push Toyota hybrids for low cost per mile but split on Prius versus RAV4. Mr. RTB warns that Sprinter vans sit near the bottom of logistics, while Your Solvent Uncle ranks zero-down lease programs led by Ryder.
+Black-car, hybrid and cargo-van operators agree that the job picks the vehicle. TJackk calls a five-seat SUV a capped mistake and splits seven-seaters into shortback tier-one units near $40,000 to $50,000 and XL tier-two units that add Uber XXL and private-family work. ESCAPE THE MATRIX runs a 100 percent financed $125,000 Lincoln Navigator at $1,733 a month and $3,000 to $3,300 all in, trading 20 UberX rides for five to 10 Black rides at similar money and far bigger upside. Yusuf Benallal shows a 620 credit score turning a 2025 Escalade into a $3,500-a-month trap. rideXserve and The Rideshare CEO push Toyota hybrids for low cost per mile but split on Prius versus RAV4. Mr. RTB warns that Sprinter vans sit near the bottom of logistics, while Your Solvent Uncle ranks zero-down lease programs led by Ryder. [ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:05:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| All-In Navigator Purchase, 100 Percent Financed | $125,000 total at 0% APR, $1,733 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ESCAPE THE MATRIX ([fPh6slkW9Tk @ 00:05:15]) |
-| Monthly Cost To Run A Black SUV In NYC | $3,000 to $3,300 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ESCAPE THE MATRIX ([fPh6slkW9Tk @ 00:06:08]) |
-| Daily Floor With Five Ride Types On A QX80 | About $300 minimum per day; $250 to $400 range | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TJackk ([E0a86uKzcuk @ 00:03:08]) |
-| 2025 Escalade Cost At A 620 Credit Score | $2,993.81 note, about $3,500 per month with insurance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Yusuf Benallal ([xrJ-xGav6Xo @ 00:03:19]) |
+| All-In Navigator Purchase, 100 Percent Financed | $125,000 total at 0% APR, $1,733 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:05:15] |
+| Monthly Cost To Run A Black SUV In NYC | $3,000 to $3,300 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ESCAPE THE MATRIX — fPh6slkW9Tk @ 00:06:08] |
+| Daily Floor With Five Ride Types On A QX80 | About $300 minimum per day; $250 to $400 range | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TJackk — E0a86uKzcuk @ 00:03:08] |
+| 2025 Escalade Cost At A 620 Credit Score | $2,993.81 note, about $3,500 per month with insurance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Yusuf Benallal — xrJ-xGav6Xo @ 00:03:19] |
 
 ## Section 1: The Practitioner Consensus
 

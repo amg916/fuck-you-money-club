@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree on one core model. B2B and government invoices for work already delivered are sold or borrowed against, so owners stop waiting 30, 60, or 90 days for cash. Joe Camberato quotes advances of 80 to 90 percent on day one, at a cost of 1 to 2 percent per 30 days. Ian Johnson models an 80 percent advance plus a typical 1 percent administration fee. CPA Financial Exchange Group pitches a 3 percent discount for the first 30 days, 3 to 7 day closings, and a floor of $50,000 a month. Underwriting is based on the account debtor's credit, not the client's. Brokers earn a 20 percent lifetime residual through Universal Funding or a fifty-fifty split through Factor Finders. Practitioners split on notification versus non-notification, spot versus all-in factoring, recourse versus non-recourse pricing, and whether factoring's higher cost beats a bank line.
+Practitioners agree on one core model. B2B and government invoices for work already delivered are sold or borrowed against, so owners stop waiting 30, 60, or 90 days for cash. Joe Camberato quotes advances of 80 to 90 percent on day one, at a cost of 1 to 2 percent per 30 days. Ian Johnson models an 80 percent advance plus a typical 1 percent administration fee. CPA Financial Exchange Group pitches a 3 percent discount for the first 30 days, 3 to 7 day closings, and a floor of $50,000 a month. Underwriting is based on the account debtor's credit, not the client's. Brokers earn a 20 percent lifetime residual through Universal Funding or a fifty-fifty split through Factor Finders. Practitioners split on notification versus non-notification, spot versus all-in factoring, recourse versus non-recourse pricing, and whether factoring's higher cost beats a bank line. [CPA Financial Exchange Group — LWEWnYj0IZ4 @ 00:08:30]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Day-One Advance Rate | Up to 80% or 90% of the invoice immediately | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Camberato ([qWXtw52gtTw @ 00:01:59]) |
-| Factor Discount Per Batch | Typically 3%; industry average 3% to 4.5%; 1% per additional period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CPA Financial Exchange Group ([LWEWnYj0IZ4 @ 00:07:50]) |
-| Referral Broker Commission | 20% commission for the life of the deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Universal Funding Corporation ([3PlJmybrzHs @ 00:01:26]) |
-| Hard-to-Place Deal Split | Fifty-fifty commission split | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Factor Finders ([8C1D2A4YVvQ @ 00:01:50]) |
+| Day-One Advance Rate | Up to 80% or 90% of the invoice immediately | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Camberato — qWXtw52gtTw @ 00:01:59] |
+| Factor Discount Per Batch | Typically 3%; industry average 3% to 4.5%; 1% per additional period | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CPA Financial Exchange Group — LWEWnYj0IZ4 @ 00:07:50] |
+| Referral Broker Commission | 20% commission for the life of the deal | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Universal Funding Corporation — 3PlJmybrzHs @ 00:01:26] |
+| Hard-to-Place Deal Split | Fifty-fifty commission split | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Factor Finders — 8C1D2A4YVvQ @ 00:01:50] |
 
 ## Section 1: The Practitioner Consensus
 

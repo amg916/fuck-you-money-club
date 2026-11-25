@@ -60,7 +60,7 @@
   "title": "JUDGMENT RECOVERY",
   "subtitle": "Take the Assignment, Trace the Assets, Levy Every Bank, Record the Lien, and Keep the Judgment Alive Without Breaking Collection Rules",
   "chapter_count": 12,
-  "total_word_count": 73965,
+  "total_word_count": 74083,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:25Z",
+  "provenance_verification": {
+    "volume_id": "vol-015-judgment-recovery",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "377618d987306ace72d0bf8323474b90dc6f3dbbbe74c51ef1abb3fb301bc930",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Judgment recovery operators agree on the opening: courts award money but never enforce it, and roughly 79 to 80 percent ",
+        "references": [
+          {
+            "channel": "Hard Hat Economics",
+            "video_id": "-FdK6kbQiio",
+            "cited_sec": 136,
+            "ceil_bound": 480,
+            "lexical_overlap": 36
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Operator Share Per 100-Letter Batch About $8,000 plus accrued interest and enforcement costs Seven to nine winning files",
+        "references": [
+          {
+            "channel": "Cross the River, Find the Treasure",
+            "video_id": "TiGcICs90xE",
+            "cited_sec": 118,
+            "ceil_bound": 163,
+            "lexical_overlap": 21
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Settlement Stream From Ten Files A Month About $3,000 per month by the third month Rich Meyer trades writ dismissal for ",
+        "references": [
+          {
+            "channel": "Default Investor Association",
+            "video_id": "fjA8sRRh0ZI",
+            "cited_sec": 1333,
+            "ceil_bound": 3710,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Direct Hours Per Judgment One to two hours across an average eight-week collection Evan Ross describes the Judgment Busi",
+        "references": [
+          {
+            "channel": "Franchise Brokers Association",
+            "video_id": "YqjXCyNkUZ8",
+            "cited_sec": 338,
+            "ceil_bound": 538,
+            "lexical_overlap": 19
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Collectible Share Of Unpaid Judgments About 70 percent of 19 billion dollars in old unpaid judgments Cynthia Schmidt dec",
+        "references": [
+          {
+            "channel": "Collect Back Rent Training Course",
+            "video_id": "5T2nU_IZTXs",
+            "cited_sec": 43,
+            "ceil_bound": 242,
+            "lexical_overlap": 12
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Wholesalers and closers converge on one rule: the money has to look real before contract and move clean at settlement. Brent Daniels pulls free proof-of-funds letters from local hard money lenders, doubleclose.com and besttransactionalfunding.com; Jerry Norton says about 90% of agents accept a soft letter and the rest get a five-to-seven-day contingency; Steph Davis used a father's line-of-credit statement and Tailwind letters at $1.99 each or $9.99 a month. Transactional lenders fund 100% of A-to-B legs, often within hours. At closing, Matthew Halliday and Julee Felsman break prorations into daily math, 14-month escrow cushions and 115% hold-and-pay collections. Title and escrow operators warn wires are gone once sent, citing $160,000 and $250,000 losses. The split: Norton fires agents who reject soft letters, while Davis downgrades to a financed offer.
+Wholesalers and closers converge on one rule: the money has to look real before contract and move clean at settlement. Brent Daniels pulls free proof-of-funds letters from local hard money lenders, doubleclose.com and besttransactionalfunding.com; Jerry Norton says about 90% of agents accept a soft letter and the rest get a five-to-seven-day contingency; Steph Davis used a father's line-of-credit statement and Tailwind letters at $1.99 each or $9.99 a month. Transactional lenders fund 100% of A-to-B legs, often within hours. At closing, Matthew Halliday and Julee Felsman break prorations into daily math, 14-month escrow cushions and 115% hold-and-pay collections. Title and escrow operators warn wires are gone once sent, citing $160,000 and $250,000 losses. The split: Norton fires agents who reject soft letters, while Davis downgrades to a financed offer. [Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:34]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Soft Proof of Funds Acceptance Rate Among Agents | About 90% of agents accept a soft letter; about 10% demand hard proof | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([9NXVYf_SZCA @ 00:03:34]) |
-| Tailwind Funding Proof of Funds Letter Pricing | $1.99 per letter or $9.99 per month for unlimited letters | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | FlipThisWholesaler ([FOfp5iWKVkc @ 00:04:20]) |
-| Oregon Hold-and-Pay Tax Collection | About 115% of the previous year's tax bill collected by title, overage refunded | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Julee Felsman \| Workshop Team \| Guaranteed Rate ([faIlHE0Vtco @ 00:11:22]) |
-| Escrow Wire Fraud Down Payment Losses | $160,000 lost by a Southern California couple; $38,000 lost by an Orlando couple | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sunny Fedorenko ([j0SpK9C7lHs @ 00:02:21]) |
+| Soft Proof of Funds Acceptance Rate Among Agents | About 90% of agents accept a soft letter; about 10% demand hard proof | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — 9NXVYf_SZCA @ 00:03:34] |
+| Tailwind Funding Proof of Funds Letter Pricing | $1.99 per letter or $9.99 per month for unlimited letters | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [FlipThisWholesaler — FOfp5iWKVkc @ 00:04:20] |
+| Oregon Hold-and-Pay Tax Collection | About 115% of the previous year's tax bill collected by title, overage refunded | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Julee Felsman \| Workshop Team \| [Guaranteed Rate — faIlHE0Vtco @ 00:11:22] |
+| Escrow Wire Fraud Down Payment Losses | $160,000 lost by a Southern California couple; $38,000 lost by an Orlando couple | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sunny Fedorenko — j0SpK9C7lHs @ 00:02:21] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree a cell tower is a real estate business selling space at height, and that the first tenant pays the bills while every tenant after that pays the owner. Builds run $150K to $500K, with a typical monopole near $275K; anchor rents sit around $1,500 to $2,500 a month. One tenant yields as little as 1% to 3% with paybacks of 34 to 75 years, a second converts about 90% to 97% to profit, and a third pushes returns past 24%. Leases carry 5 to 10 year initial terms, about 3% escalators, and 1% to 2% churn, with permits as the moat. The splits are on the landowner side: buyout multiples quoted at 9 to 12x, 15 to 20x, and 15 to 25x rent, and Vertical Consultants rejecting market rent entirely.
+Practitioners agree a cell tower is a real estate business selling space at height, and that the first tenant pays the bills while every tenant after that pays the owner. Builds run $150K to $500K, with a typical monopole near $275K; anchor rents sit around $1,500 to $2,500 a month. One tenant yields as little as 1% to 3% with paybacks of 34 to 75 years, a second converts about 90% to 97% to profit, and a third pushes returns past 24%. Leases carry 5 to 10 year initial terms, about 3% escalators, and 1% to 2% churn, with permits as the moat. The splits are on the landowner side: buyout multiples quoted at 9 to 12x, 15 to 20x, and 15 to 25x rent, and Vertical Consultants rejecting market rent entirely. [Mr. Finance Pro — cSRkZ3JGfBA @ 00:05:51]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Second-Tenant Profit Conversion | 97% of second-tenant revenue converts to profit; return jumps from about 3% to about 12% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mr. Finance ([ku_-0C-ZnV4 @ 00:04:19]) |
-| Tower Cash Flow Margin | 70% to 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alaric Invests ([BrW8RLqtOjQ @ 00:16:12]) |
-| Ground Lease Buyout Multiple | Typically 15x to 20x annual rent, peaking near 21x in 2024; offers of $100K to $500K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Selina Gonzales ([x2ZfqDSKoOI @ 00:07:17]) |
-| Typical Monopole Build Cost | $275K modeled build against an FCC range of $150K to $300K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mr. Money ([jQ79QHMZWQE @ 00:02:30]) |
+| Second-Tenant Profit Conversion | 97% of second-tenant revenue converts to profit; return jumps from about 3% to about 12% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mr. Finance — ku_-0C-ZnV4 @ 00:04:19] |
+| Tower Cash Flow Margin | 70% to 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alaric Invests — BrW8RLqtOjQ @ 00:16:12] |
+| Ground Lease Buyout Multiple | Typically 15x to 20x annual rent, peaking near 21x in 2024; offers of $100K to $500K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Selina Gonzales — x2ZfqDSKoOI @ 00:07:17] |
+| Typical Monopole Build Cost | $275K modeled build against an FCC range of $150K to $300K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mr. Money — jQ79QHMZWQE @ 00:02:30] |
 
 ## The Practitioner Consensus
 

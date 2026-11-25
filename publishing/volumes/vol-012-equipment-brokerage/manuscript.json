@@ -62,7 +62,8 @@
           "detection_metric": "Telegram FloodWaitError seconds per hour and session disconnect rate",
           "fallback": "Restrict ingestion to passive read-only public broadcast listeners and capture prospects inbound via official Bot API utility bots"
         }
-      ]
+      ],
+      "practitioner_reference": "[Mike Whicita- Where To Sell My Used Equipment — h_gTFo7GYEo @ 00:00:35]"
     },
     {
       "id": "ego_bait_directory_badge_arbitrage",
@@ -92,7 +93,8 @@
           "detection_metric": "Anchor-text naturalness ratio and clear visual separation of 'Sponsored Featured Partner' vs. algorithmic score",
           "fallback": "Keep the underlying algorithmic score 100% objective and immutable, clearly label paid top-spot placements as 'Sponsored / Featured', and use clean branded anchor text in badge embeds"
         }
-      ]
+      ],
+      "practitioner_reference": "[Mike Whicita- Where To Sell My Used Equipment — h_gTFo7GYEo @ 00:00:35]"
     },
     {
       "id": "fmcsa_dot_inspection_trigger_arbitrage",
@@ -122,7 +124,8 @@
           "detection_metric": "Zero USDOT impersonation complaints and 100% carrier opt-in before SMS dispatch",
           "fallback": "Use transparent private compliance-agency branding, free BOC-3/MCS-150 status check tools, and inbound hand-raiser funnels"
         }
-      ]
+      ],
+      "practitioner_reference": "[the funny farm — t1CJB1XA9y0 @ 00:01:36]"
     },
     {
       "id": "authorized_distributor_grey_market_diversion_arbitrage",
@@ -153,7 +156,8 @@
           "detection_metric": "Pre-purchase SKU inspection confirming identical UPC/EAN, multi-language compliant labeling, and identical physical formulation",
           "fallback": "Trade strictly in globally identical universal-packaging SKUs (duty-free prestige fragrances, universal OEM consumables) and sell primarily via direct B2B purchase orders to off-price retail chains and regional wholesalers rather than single-account Amazon storefronts"
         }
-      ]
+      ],
+      "practitioner_reference": "[MachinesUsed — N8JVT_KpmGc @ 00:01:26]"
     },
     {
       "id": "con_decommissioned_medical_imaging_arbitrage",
@@ -184,7 +188,8 @@
           "detection_metric": "Outstanding regulatory conditions and days to permit expiry",
           "fallback": "Exit under approval contingencies or sell inspected equipment separately without representing transferable operating authority"
         }
-      ]
+      ],
+      "practitioner_reference": "[Reclaim Atlas — jfdR4HzT3cU @ 00:06:00]"
     },
     {
       "id": "cell_tower_billboard_easement_strip_out",
@@ -215,7 +220,8 @@
           "detection_metric": "Unresolved consent conditions and residual appraisal discount",
           "fallback": "Retain the lease or negotiate a narrower term-limited assignment with all required approvals"
         }
-      ]
+      ],
+      "practitioner_reference": "[Marginomics — Lx3Lqgr9q3w @ 00:05:49]"
     },
     {
       "id": "ferc_grid_interconnection_queue_land_speculation",
@@ -246,7 +252,8 @@
           "detection_metric": "Study cost revisions and unresolved interconnection milestones",
           "fallback": "Let contingent options lapse or reposition land for independently viable uses without claiming secured power"
         }
-      ]
+      ],
+      "practitioner_reference": "[Vantor Surplus — lExAdQTwxNk @ 00:12:24]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -307,7 +314,7 @@
       "subtitle": "Fee-based brokering, business planning, seller services, equipment listings, negotiation, dealer software, sourcing activity, and machinery-trading results",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on a consignment model: the broker never owns iron, works from a home office and truck, and earns 5 to 12 percent on someone else's machine. Equipment Broker Academy founder Charles Petrov stacks three revenue lines from one seller: retail at $2,700 to $4,500 per sale, wholesale at $1,800 to $3,000, and auctions at $1,200 to $2,000 per unit. Petrov pegs the average consignor at 3.5 machines. Street mechanics center on presentation and phone work: Duncan of ResaleWeekly ties weak photos to fewer offers, Noah Graff negotiates by phone with a 'would it be crazy' price probe, and Machinery Manager pushes one listing to several channels. The friction: the Academy pitches fast business sales, while sellers report machines sitting 105 days to six months, and a UK flipper's 41-machine year shows gross profit eaten by overhead.",
+      "executive_summary": "Practitioners converge on a consignment model: the broker never owns iron, works from a home office and truck, and earns 5 to 12 percent on someone else's machine. Equipment Broker Academy founder Charles Petrov stacks three revenue lines from one seller: retail at $2,700 to $4,500 per sale, wholesale at $1,800 to $3,000, and auctions at $1,200 to $2,000 per unit. Petrov pegs the average consignor at 3.5 machines. Street mechanics center on presentation and phone work: Duncan of ResaleWeekly ties weak photos to fewer offers, Noah Graff negotiates by phone with a 'would it be crazy' price probe, and Machinery Manager pushes one listing to several channels. The friction: the Academy pitches fast business sales, while sellers report machines sitting 105 days to six months, and a UK flipper's 41-machine year shows gross profit eaten by overhead. [Equipment Broker Academy — _c4_PRT-_rE @ 00:00:42]",
       "key_metrics": [
         {
           "label": "Equipment broker commission band",
@@ -315,7 +322,7 @@
           "value": "5% to 12% of unit value; $12,500 on a $250,000 unit at 5%",
           "confidence": "attributed_practitioner_claim",
           "context": "Average equipment broker commission range, kept whole with no buyer's-agent or brokerage split",
-          "source": "Equipment Broker Academy ([_c4_PRT-_rE @ 00:00:42])"
+          "source": "[Equipment Broker Academy — _c4_PRT-_rE @ 00:00:42]"
         },
         {
           "label": "Average retail commission per sale",
@@ -323,7 +330,7 @@
           "value": "$2,700 to $4,500 per retail sale",
           "confidence": "attributed_practitioner_claim",
           "context": "Charles Petrov's average earnings when retailing a dozer or excavator on behalf of a consigning seller",
-          "source": "Equipment Broker Academy ([C4UjO7bAqGI @ 00:03:08])"
+          "source": "[Equipment Broker Academy — C4UjO7bAqGI @ 00:03:08]"
         },
         {
           "label": "Units consigned per average seller",
@@ -331,7 +338,7 @@
           "value": "3.5 units per client; first 100 units equals about 27 clients",
           "confidence": "attributed_practitioner_claim",
           "context": "Petrov's client-book sizing, with over a third of clients relisting equipment all year",
-          "source": "Equipment Broker Academy ([C4UjO7bAqGI @ 00:10:39])"
+          "source": "[Equipment Broker Academy — C4UjO7bAqGI @ 00:10:39]"
         },
         {
           "label": "Days on market for a 972M wheel loader",
@@ -339,7 +346,7 @@
           "value": "105 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Average wait before purchase, per Machinery Trader data, used to argue sellers must play the long game",
-          "source": "Mike Whicita- Where To Sell My Used Equipment ([h_gTFo7GYEo @ 00:00:35])"
+          "source": "[Mike Whicita- Where To Sell My Used Equipment — h_gTFo7GYEo @ 00:00:35]"
         }
       ],
       "sections": [
@@ -960,7 +967,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "d1d606839d858dfd"
+      "revision": "cc94c12d219e93c3"
     },
     {
       "id": "Q2",
@@ -974,7 +981,7 @@
       "subtitle": "Bankruptcy and retirement auctions, tractor price records, combine price softening, sprayer comparisons, and Machinery Pete market discussions",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Every practitioner here reads used-equipment prices through supply first. Machinery Pete ties record auction runs to dealer-lot scarcity, including a 79 percent drop in five-year-old high-horse tractor listings, and ties 2023 combine softening to lot supply spiking. Patrick Shivers reports the flip side in the Southeast: three years of negative margins, weekly farm bankruptcies and record-low sale prices. Street mechanics center on hour-banded auction comps, condition and paperwork premiums, and lot-side tells such as missing hour-meter digits and pressure-washed oil leaks. Ritchie Bros.' Luke Fritshaw and Pete point buyers to low-hour three-to-seven-year-old iron, while Nick Mitchell times sales off monthly supply and price shifts. The split: Pete's data shows good used holding or rising in 2026 despite more auctions, while Shivers calls this the greatest time in history to buy.",
+      "executive_summary": "Every practitioner here reads used-equipment prices through supply first. Machinery Pete ties record auction runs to dealer-lot scarcity, including a 79 percent drop in five-year-old high-horse tractor listings, and ties 2023 combine softening to lot supply spiking. Patrick Shivers reports the flip side in the Southeast: three years of negative margins, weekly farm bankruptcies and record-low sale prices. Street mechanics center on hour-banded auction comps, condition and paperwork premiums, and lot-side tells such as missing hour-meter digits and pressure-washed oil leaks. Ritchie Bros.' Luke Fritshaw and Pete point buyers to low-hour three-to-seven-year-old iron, while Nick Mitchell times sales off monthly supply and price shifts. The split: Pete's data shows good used holding or rising in 2026 despite more auctions, while Shivers calls this the greatest time in history to buy. [Farm Journal — t7mTa6TooFk @ 00:01:29]",
       "key_metrics": [
         {
           "label": "Auction Count vs 1-3 Year Old Units Sold",
@@ -982,7 +989,7 @@
           "value": "+19.5% machinery auctions; -19.9% 1-3 year old units sold at auction (through May 7, 2026)",
           "confidence": "attributed_practitioner_claim",
           "context": "Pete's year-over-year auction data showing more sales but far fewer late-model units after dealers dumped 1-3 year old inventory in 2024",
-          "source": "Farm Journal ([t7mTa6TooFk @ 00:01:29])"
+          "source": "[Farm Journal — t7mTa6TooFk @ 00:01:29]"
         },
         {
           "label": "Five-Year-Old High-Horse Tractor Listings vs 2019",
@@ -990,7 +997,7 @@
           "value": "-79%",
           "confidence": "attributed_practitioner_claim",
           "context": "Mid-2022 listing-volume pull from the machinerypete.com back end, used to explain record auction prices",
-          "source": "RealAgriculture ([DSk-SojWGxU @ 00:04:00])"
+          "source": "[RealAgriculture — DSk-SojWGxU @ 00:04:00]"
         },
         {
           "label": "John Deere S780 Average Auction Price Change",
@@ -998,7 +1005,7 @@
           "value": "-8.4% ($346,900 to $317,789)",
           "confidence": "attributed_practitioner_claim",
           "context": "Early-2023 softening on 1-4 year old combines as dealer-lot combine supply began to spike",
-          "source": "Machinery Pete ([8dTCmixzqP0 @ 00:00:54])"
+          "source": "[Machinery Pete — 8dTCmixzqP0 @ 00:00:54]"
         },
         {
           "label": "Ritchie Bros. Watch-List Growth",
@@ -1006,7 +1013,7 @@
           "value": "+30% year over year",
           "confidence": "attributed_practitioner_claim",
           "context": "Luke Fritshaw on watch lists across roughly 80 spring farm sales, with registered bidders also up",
-          "source": "Machinery Pete ([3oDXLUOs8DU @ 00:09:07])"
+          "source": "[Machinery Pete — 3oDXLUOs8DU @ 00:09:07]"
         }
       ],
       "sections": [
@@ -1625,7 +1632,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "3c904bb32a1b85db"
+      "revision": "76f747039e8cf4b6"
     },
     {
       "id": "Q3",
@@ -1639,7 +1646,7 @@
       "subtitle": "IronPlanet registration, Ritchie Bros. lot tours and live bidding, AuctionTime consignments, machinery-auction tips, and buyer failure stories",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators working Ritchie Bros., IronPlanet, AuctionTime and BidSpotter agree on one core rule: on Ritchie's unreserved floor the hammer price is the price, so the edge belongs to the buyer who inspects in person, reads the terms, and sets a hard ceiling before the clock runs. ET Transport's Ronin used the Bid Agent Chrome extension and $500k of Ritchie credit to land a 2023 Cascadia at $76k against $81k-$85k comps. The same session walked away when a favored unit hit $102k. Street costs stack fast: 12-19% buyer's premiums, a 10% auction fee plus 13% HST, a 3-4% card surcharge, and wire-preferred payment. Operators split on gambling on inoperable iron and on buying sight unseen. Burned buyers report hidden rust, dead batteries and no returns, and one seller's results landed about $18k under expectation.",
+      "executive_summary": "Operators working Ritchie Bros., IronPlanet, AuctionTime and BidSpotter agree on one core rule: on Ritchie's unreserved floor the hammer price is the price, so the edge belongs to the buyer who inspects in person, reads the terms, and sets a hard ceiling before the clock runs. ET Transport's Ronin used the Bid Agent Chrome extension and $500k of Ritchie credit to land a 2023 Cascadia at $76k against $81k-$85k comps. The same session walked away when a favored unit hit $102k. Street costs stack fast: 12-19% buyer's premiums, a 10% auction fee plus 13% HST, a 3-4% card surcharge, and wire-preferred payment. Operators split on gambling on inoperable iron and on buying sight unseen. Burned buyers report hidden rust, dead batteries and no returns, and one seller's results landed about $18k under expectation. [ET Transport — UnNSCtlW-0k @ 00:12:21]",
       "key_metrics": [
         {
           "label": "Cascadia Win vs. Auction Comps",
@@ -1647,7 +1654,7 @@
           "value": "$76,000 for 572,000 km vs. comps of $85k, $82k and $81k",
           "confidence": "attributed_practitioner_claim",
           "context": "Live Ritchie online buy of a 2023 Freightliner Cascadia. Bid Agent valued the unit at $86k-$87k, and the buyer claimed '$10,000' made.",
-          "source": "ET Transport ([wzN9KKrhTBo @ 00:43:07])"
+          "source": "[ET Transport — wzN9KKrhTBo @ 00:43:07]"
         },
         {
           "label": "Buyer's Premium Range",
@@ -1655,7 +1662,7 @@
           "value": "12-19%",
           "confidence": "attributed_practitioner_claim",
           "context": "At 15%, a $100 win costs $115 and a $1,000 win adds $150, with state tax possible on top. Measured across 30-40 BidSpotter lots.",
-          "source": "Make Everything ([x7M1QNicFvc @ 00:01:05])"
+          "source": "[Make Everything — x7M1QNicFvc @ 00:01:05]"
         },
         {
           "label": "Seller Expectation vs. Realized Result",
@@ -1663,7 +1670,7 @@
           "value": "$250,250 expected vs. $232,000 realized",
           "confidence": "attributed_practitioner_claim",
           "context": "Fleet consignment of Cascadias, Volvos and vans into a Ritchie unreserved sale during what the seller called a tanking used market.",
-          "source": "ET Transport ([UnNSCtlW-0k @ 00:22:56])"
+          "source": "[ET Transport — UnNSCtlW-0k @ 00:22:56]"
         },
         {
           "label": "Ritchie Financing Credit Line",
@@ -1671,7 +1678,7 @@
           "value": "$500,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Approved on 2 years of financials plus 60 days of account history. Usable on Facebook Marketplace and private sales, while banks pull back from trucking.",
-          "source": "ET Transport ([ubGpPmWhLFE @ 00:06:08])"
+          "source": "[ET Transport — ubGpPmWhLFE @ 00:06:08]"
         }
       ],
       "sections": [
@@ -2276,7 +2283,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "52fe3b819d4e735d"
+      "revision": "3027875f7a1e32f1"
     },
     {
       "id": "Q4",
@@ -2290,7 +2297,7 @@
       "subtitle": "CTS measurements, excavator and dozer wear checks, sampling engines and hydraulics, contamination control, oil reports, and crude-oil testing equipment",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Undercarriage and fluids are where used tracked machines hide the most money, and the practitioners agree on how to expose it. Volvo's inspector puts undercarriage replacement at 12,000 to upwards of 70 grand, while C&C Equipment and dealer technicians from Cat and Komatsu measure link height, bushings, pitch, grousers, idlers, rollers and sprockets against OEM or ITR wear charts instead of trusting a seller's percentage. C&C scored a 4,700-hour Komatsu at 31 percent worn and warns wear accelerates past 40 to 50 percent. On oil, Carter Machinery, WearCheck, Caterpillar and Chevron's Shelly Eckert push clean, warm, well-labeled samples trended over time, with Carter recommending every 250 hours. Shelly quotes under 10 dollars per engine sample and 24 to 48 hour turnaround. They split on tooling: ultrasonic gauges and software versus straight edges, calipers and a trained eye.",
+      "executive_summary": "Undercarriage and fluids are where used tracked machines hide the most money, and the practitioners agree on how to expose it. Volvo's inspector puts undercarriage replacement at 12,000 to upwards of 70 grand, while C&C Equipment and dealer technicians from Cat and Komatsu measure link height, bushings, pitch, grousers, idlers, rollers and sprockets against OEM or ITR wear charts instead of trusting a seller's percentage. C&C scored a 4,700-hour Komatsu at 31 percent worn and warns wear accelerates past 40 to 50 percent. On oil, Carter Machinery, WearCheck, Caterpillar and Chevron's Shelly Eckert push clean, warm, well-labeled samples trended over time, with Carter recommending every 250 hours. Shelly quotes under 10 dollars per engine sample and 24 to 48 hour turnaround. They split on tooling: ultrasonic gauges and software versus straight edges, calipers and a trained eye. [C&C Equipment — Hif9qgd9EEI @ 00:11:54]",
       "key_metrics": [
         {
           "label": "Undercarriage Replacement Cost",
@@ -2298,7 +2305,7 @@
           "value": "12,000 to upwards of 70 grand depending on machine size",
           "confidence": "attributed_practitioner_claim",
           "context": "Volvo's inspector calls the undercarriage one of the single most expensive components to replace on a used track hoe and one that is usually undervalued and missed.",
-          "source": "Volvo Construction Equipment – North America ([L3kAdkTSgI4 @ 00:00:01])"
+          "source": "Volvo Construction Equipment – [North America — L3kAdkTSgI4 @ 00:00:01]"
         },
         {
           "label": "Measured Excavator Undercarriage Score",
@@ -2306,7 +2313,7 @@
           "value": "1,010 of 3,200 points = 31 percent worn, 69 percent remaining",
           "confidence": "attributed_practitioner_claim",
           "context": "C&C summed every component wear percentage on a 2010 Komatsu excavator with about 4,700 hours and likely original undercarriage.",
-          "source": "C&C Equipment ([Hif9qgd9EEI @ 00:11:05])"
+          "source": "[C&C Equipment — Hif9qgd9EEI @ 00:11:05]"
         },
         {
           "label": "Engine Oil Sample Cost",
@@ -2314,7 +2321,7 @@
           "value": "Less than 10 dollars typical; less than 20 dollars on the high side",
           "confidence": "attributed_practitioner_claim",
           "context": "Shelly Eckert of Chevron quoted engine oil sample pricing through a volume-discounted branded program, noting it varies lab to lab.",
-          "source": "EquipmentWorld ([QYimn88ydQI @ 00:07:11])"
+          "source": "[EquipmentWorld — QYimn88ydQI @ 00:07:11]"
         },
         {
           "label": "Oil Lab Turnaround Time",
@@ -2322,7 +2329,7 @@
           "value": "24 to 48 hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Shelly confirmed the turnaround is fast enough to sample a used machine before spending 60 grand on it.",
-          "source": "EquipmentWorld ([QYimn88ydQI @ 00:05:07])"
+          "source": "[EquipmentWorld — QYimn88ydQI @ 00:05:07]"
         }
       ],
       "sections": [
@@ -2941,7 +2948,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "69752b99164586fb"
+      "revision": "aace3d13193a91e9"
     },
     {
       "id": "Q5",
@@ -2955,7 +2962,7 @@
       "subtitle": "UCC searches and filing claims, New York and Texas lookups, marine-dealer forms, delivery risk, express and implied warranties, and wire-transfer scams",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Lien-search practitioners agree that the first job in any equipment deal is proving the iron is not already pledged. Run the Secretary of State UCC search on the debtor's exact legal name, add county land-record searches for bolted-down fixtures, and read the whole filing chain, because a buyer who takes a liened machine can lose it to the original lender. The street mechanics are cheap and precise: a $15 Texas plain copy to see the collateral description, a $25 New York search fee that cannot share a payment with copies, five-year filing lives, and dealer payouts that send the lender its cut directly. Payment fraud sits beside lien risk, from bouncing cashier's checks to spoofed wire instructions. The split is over what a lien signals: routine financing, a distress flag, or a strawman asset shield.",
+      "executive_summary": "Lien-search practitioners agree that the first job in any equipment deal is proving the iron is not already pledged. Run the Secretary of State UCC search on the debtor's exact legal name, add county land-record searches for bolted-down fixtures, and read the whole filing chain, because a buyer who takes a liened machine can lose it to the original lender. The street mechanics are cheap and precise: a $15 Texas plain copy to see the collateral description, a $25 New York search fee that cannot share a payment with copies, five-year filing lives, and dealer payouts that send the lender its cut directly. Payment fraud sits beside lien risk, from bouncing cashier's checks to spoofed wire instructions. The split is over what a lien signals: routine financing, a distress flag, or a strawman asset shield. [Garden Shop Pro — F-yeb_XOivY @ 00:05:32]",
       "key_metrics": [
         {
           "label": "Texas UCC Plain Copy Fee",
@@ -2963,7 +2970,7 @@
           "value": "$15 per filing copy",
           "confidence": "attributed_practitioner_claim",
           "context": "Ordering the plain copy from the Texas SOS results screen is often the only way to read the specific collateral description tying up the assets.",
-          "source": "Garden Shop Pro ([F-yeb_XOivY @ 00:03:59])"
+          "source": "[Garden Shop Pro — F-yeb_XOivY @ 00:03:59]"
         },
         {
           "label": "New York UCC Search Fee",
@@ -2971,7 +2978,7 @@
           "value": "$25, payable by credit card; copies require check or money order",
           "confidence": "attributed_practitioner_claim",
           "context": "A UCC-11 that puts a credit card number on a request for plain or certified copies is rejected outright.",
-          "source": "Garden Shop Pro ([xe1J4TAACZE @ 00:06:45])"
+          "source": "[Garden Shop Pro — xe1J4TAACZE @ 00:06:45]"
         },
         {
           "label": "UCC Filing Active Life",
@@ -2979,7 +2986,7 @@
           "value": "5 years",
           "confidence": "attributed_practitioner_claim",
           "context": "A UCC filing is generally active for five years, after which the lender must renew it to keep its rights in the property.",
-          "source": "NerdWallet Small Business ([9ztMvgoQsgE @ 00:04:12])"
+          "source": "[NerdWallet Small Business — 9ztMvgoQsgE @ 00:04:12]"
         },
         {
           "label": "Encumbrance Payout Split",
@@ -2987,7 +2994,7 @@
           "value": "$10,000 price: $8,000 to lender, $2,000 to seller",
           "confidence": "attributed_practitioner_claim",
           "context": "The dealer pays out the finance company directly and the seller only receives the remainder, guaranteeing the encumbrance is removed.",
-          "source": "OnWaterTVAustralia ([VQXQTmAfjjo @ 00:08:30])"
+          "source": "[OnWaterTVAustralia — VQXQTmAfjjo @ 00:08:30]"
         }
       ],
       "sections": [
@@ -3606,7 +3613,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "e90cb052f868d139"
+      "revision": "dafbf7f257db033f"
     },
     {
       "id": "Q6",
@@ -3620,7 +3627,7 @@
       "subtitle": "Finance-broker business models, niche selection, loans and leases, startup CNC financing, Canadian brokerage, funding workflows, and a first excavator-deal case study",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Equipment finance practitioners agree the money is behind the seller, not in front of the borrower: Jermane Cheathem, Buzz Glover, and Equipment Finance Academy all source deals through equipment vendors, CPAs, and bankers who already hold a trusting buyer, then match the file to a lender who can resell the collateral. Street numbers run wide: 4% to 6% spreads paying $12,500 to $20,000 on heavy iron, medical, and vocational fleets; Cheathem's claim of up to 20 points; and the Academy's more grounded $2,000 to $5,000 per funded deal, illustrated by a $4,200 first-deal commission on a $180,000 excavator. Glover's workflow adds hard rules: credit-app-only up to $75,000, one monthly payment as a performance deposit, and phone-first lender pitches. Disagreements center on commission size, application-only ceilings from $75,000 to $350,000, and credit floors from 580 to 650.",
+      "executive_summary": "Equipment finance practitioners agree the money is behind the seller, not in front of the borrower: Jermane Cheathem, Buzz Glover, and Equipment Finance Academy all source deals through equipment vendors, CPAs, and bankers who already hold a trusting buyer, then match the file to a lender who can resell the collateral. Street numbers run wide: 4% to 6% spreads paying $12,500 to $20,000 on heavy iron, medical, and vocational fleets; Cheathem's claim of up to 20 points; and the Academy's more grounded $2,000 to $5,000 per funded deal, illustrated by a $4,200 first-deal commission on a $180,000 excavator. Glover's workflow adds hard rules: credit-app-only up to $75,000, one monthly payment as a performance deposit, and phone-first lender pitches. Disagreements center on commission size, application-only ceilings from $75,000 to $350,000, and credit floors from 580 to 650. [Equipment Finance Academy — YIQEV-r00oA @ 00:04:02]",
       "key_metrics": [
         {
           "label": "Heavy Construction Broker Spread",
@@ -3628,7 +3635,7 @@
           "value": "$14,000 to $17,500 on a $350,000 excavator package at 4% to 5%",
           "confidence": "attributed_practitioner_claim",
           "context": "Commission math on a Caterpillar excavator package for an excavation contractor, using a standard 4% to 5% broker spread on one approval.",
-          "source": "Equipment Finance Academy ([uzLIopNJDJY @ 00:01:24])"
+          "source": "[Equipment Finance Academy — uzLIopNJDJY @ 00:01:24]"
         },
         {
           "label": "Credit-App-Only Deal Ceiling",
@@ -3636,7 +3643,7 @@
           "value": "Up to $75,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Below this size the credit application is typically the whole package; above it the broker requests the last three years of tax returns or audited financials.",
-          "source": "BizLoanConsultants.com ([kOdpTliR_HM @ 00:06:19])"
+          "source": "[BizLoanConsultants.com — kOdpTliR_HM @ 00:06:19]"
         },
         {
           "label": "Performance Deposit Size",
@@ -3644,7 +3651,7 @@
           "value": "One monthly payment",
           "confidence": "attributed_practitioner_claim",
           "context": "Collected once the borrower signs the proposal and returns the credit app; later deducted from the broker invoice, e.g. a $500 deposit.",
-          "source": "BizLoanConsultants.com ([kOdpTliR_HM @ 00:09:59])"
+          "source": "[BizLoanConsultants.com — kOdpTliR_HM @ 00:09:59]"
         },
         {
           "label": "First-Deal Commission And Timeline",
@@ -3652,7 +3659,7 @@
           "value": "$4,200 on a $180,000 excavator, closed in 60 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Chen, a student with zero finance background, arranged the financing without lending own money or taking on the debt.",
-          "source": "Equipment Finance Academy ([p-1FbIYoOCs @ 00:00:00])"
+          "source": "[Equipment Finance Academy — p-1FbIYoOCs @ 00:00:00]"
         }
       ],
       "sections": [
@@ -4239,7 +4246,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "9485443511eba215"
+      "revision": "18d2a6a6e7c47bed"
     },
     {
       "id": "Q7",
@@ -4253,7 +4260,7 @@
       "subtitle": "Heavy-machinery and excavator rental models, rent-to-own fleets, excavation-business setup, hourly equipment costing, bulldozer training, and operator career pathways",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Rental fleets live or die on utilization. A Finance Insider, The Markup, Mr. Margins and Millionaires Fast Track agree the cost clock never stops: 40 percent utilization is breakeven, 60 percent is healthy, and 70 percent-plus prints money. A $2 million fleet at 55 percent utilization books about $500,000 against roughly $550,000 in costs, a loss. Profit hides in waivers, fuel markup, delivery and attachments; Marginomics shows fees turning a $1,500 monthly rent net into $12,500. Contractors pricing owned iron get hard math: $31 per hour bare cost on a skid loader and about $1,800 a month to own a truck. Disagreement centers on targets: Mr. Margins calls chasing 80 percent through price cuts a trap, The Markup prizes 70-plus, and Bryan Hager rejects salvage-value deductions in estimates.",
+      "executive_summary": "Rental fleets live or die on utilization. A Finance Insider, The Markup, Mr. Margins and Millionaires Fast Track agree the cost clock never stops: 40 percent utilization is breakeven, 60 percent is healthy, and 70 percent-plus prints money. A $2 million fleet at 55 percent utilization books about $500,000 against roughly $550,000 in costs, a loss. Profit hides in waivers, fuel markup, delivery and attachments; Marginomics shows fees turning a $1,500 monthly rent net into $12,500. Contractors pricing owned iron get hard math: $31 per hour bare cost on a skid loader and about $1,800 a month to own a truck. Disagreement centers on targets: Mr. Margins calls chasing 80 percent through price cuts a trap, The Markup prizes 70-plus, and Bryan Hager rejects salvage-value deductions in estimates. [The Markup — 4ZnfP4pS7A8 @ 00:09:27]",
       "key_metrics": [
         {
           "label": "Utilization Breakeven and Profit Thresholds",
@@ -4261,7 +4268,7 @@
           "value": "40% breakeven, 60% healthy, 70%+ \"printing money\"",
           "confidence": "attributed_practitioner_claim",
           "context": "Fleet utilization bands; a mom-and-pop shop reaches about 45% while United Rentals targets 70%+.",
-          "source": "The Markup ([4ZnfP4pS7A8 @ 00:05:53])"
+          "source": "[The Markup — 4ZnfP4pS7A8 @ 00:05:53]"
         },
         {
           "label": "Model $2M Fleet Annual P&L",
@@ -4269,7 +4276,7 @@
           "value": "About $500K revenue vs. about $550K costs (a loss)",
           "confidence": "attributed_practitioner_claim",
           "context": "12 units, 70% debt, 55% utilization, $350/day blended; loans $300K, insurance $80K, maintenance $70K, transport $40K, overhead $60K.",
-          "source": "A Finance Insider ([pgvX9soJ0Kk @ 00:07:52])"
+          "source": "[A Finance Insider — pgvX9soJ0Kk @ 00:07:52]"
         },
         {
           "label": "Skid Loader Bare Hourly Cost",
@@ -4277,7 +4284,7 @@
           "value": "$31/hr ($11 ownership + $20 operating)",
           "confidence": "attributed_practitioner_claim",
           "context": "$65K skid loader; bare cost excludes overhead and margin, so it must never be billed at $31.",
-          "source": "Build Like A Pro TV ([KWBdujV7H9Q @ 00:08:02])"
+          "source": "[Build Like A Pro TV — KWBdujV7H9Q @ 00:08:02]"
         },
         {
           "label": "Monthly Cost to Own a Contractor Truck",
@@ -4285,7 +4292,7 @@
           "value": "About $1,800/month plus gas, no markup",
           "confidence": "attributed_practitioner_claim",
           "context": "Six-year total of $192K including gas, about $180K after resale, about $25K/yr once gas is stripped out.",
-          "source": "George Hedley | HardHat BIZCOACH ([60uc8gnDCiY @ 00:04:05])"
+          "source": "George Hedley | [HardHat BIZCOACH — 60uc8gnDCiY @ 00:04:05]"
         }
       ],
       "sections": [
@@ -4906,7 +4913,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "dfc15846d9442088"
+      "revision": "af2f20b66e43f66b"
     },
     {
       "id": "Q8",
@@ -4920,7 +4927,7 @@
       "subtitle": "Oversize freight quotes, trailer selection, heavy-haul progression, freight-broker startup, personal conveyance, truck maintenance, fleet software, and job-site cost tracking",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Heavy-haul operators and fleet controllers agree on one rule: price and plan from the piece, not the load board. Scott Woods of Freight Profits bids heavy haul as the truck rate plus permits, pilot cars, police, and power assistance. Woods quotes $25 to $30 a mile on a 1,600-mile CAT 777 superload, chase cars at $1.65 a mile, and permit waits running from three weeks to four months. Trinity Logistics sets the trigger points at 75 feet, 8 feet 6 inches, 13 feet 6 inches, and 80,000 pounds, with permits required state by state. On fleet control, CFO Yvette Aubin ranks a missing preventive maintenance program as the top equipment risk and says only 20 percent of contractors run work order systems. Practitioners split on software platforms, broker check-call habits, and whether to own equipment, rent it, or lease to own.",
+      "executive_summary": "Heavy-haul operators and fleet controllers agree on one rule: price and plan from the piece, not the load board. Scott Woods of Freight Profits bids heavy haul as the truck rate plus permits, pilot cars, police, and power assistance. Woods quotes $25 to $30 a mile on a 1,600-mile CAT 777 superload, chase cars at $1.65 a mile, and permit waits running from three weeks to four months. Trinity Logistics sets the trigger points at 75 feet, 8 feet 6 inches, 13 feet 6 inches, and 80,000 pounds, with permits required state by state. On fleet control, CFO Yvette Aubin ranks a missing preventive maintenance program as the top equipment risk and says only 20 percent of contractors run work order systems. Practitioners split on software platforms, broker check-call habits, and whether to own equipment, rent it, or lease to own. [Freight Profits — qHs0sXdzamw @ 00:15:56]",
       "key_metrics": [
         {
           "label": "Superload All-In Bid Rate",
@@ -4928,7 +4935,7 @@
           "value": "$25 to $30 per mile on a 1,600-mile run, roughly a $50,000 move",
           "confidence": "attributed_practitioner_claim",
           "context": "Woods' bid range for a 250,000-lb, 125-ft CAT 777 move from Phoenix to the Port of Seattle that took 10 days, covering permits, police, pilots, truck margin, and broker margin",
-          "source": "Freight Profits ([qHs0sXdzamw @ 00:14:07])"
+          "source": "[Freight Profits — qHs0sXdzamw @ 00:14:07]"
         },
         {
           "label": "Chase Car Pilot Rate Card",
@@ -4936,7 +4943,7 @@
           "value": "$1.65/mile, $85 overnight, $250/day no-go plus hotel, about $600 day rate under 300 miles",
           "confidence": "attributed_practitioner_claim",
           "context": "Breakdown of charges Woods uses when bidding escort costs; pole cars run $1.85 to $2.00 a mile with a higher day rate",
-          "source": "Freight Profits ([qHs0sXdzamw @ 00:09:06])"
+          "source": "[Freight Profits — qHs0sXdzamw @ 00:09:06]"
         },
         {
           "label": "Superload Permit Lead Time",
@@ -4944,7 +4951,7 @@
           "value": "3 weeks for the Washington permit; up to 4 months for 500,000-lb pieces on 30-axle trailers",
           "confidence": "attributed_practitioner_claim",
           "context": "Woods' warning to brokers who book a superload assuming next-day pickup; larger pieces trigger route surveys",
-          "source": "Freight Profits ([qHs0sXdzamw @ 00:15:56])"
+          "source": "[Freight Profits — qHs0sXdzamw @ 00:15:56]"
         },
         {
           "label": "Contractor Work Order System Adoption",
@@ -4952,7 +4959,7 @@
           "value": "Only 20% of contractors use a work order system",
           "confidence": "attributed_practitioner_claim",
           "context": "Aubin cites polls from the CFMA heavy construction committee and calls a work order system the low-hanging fruit for lagging fleets",
-          "source": "Beiing Human ([sNcACw9iXI0 @ 00:20:33])"
+          "source": "[Beiing Human — sNcACw9iXI0 @ 00:20:33]"
         }
       ],
       "sections": [
@@ -5571,7 +5578,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "f506316ee38d1b06"
+      "revision": "be7e368278fb94ad"
     },
     {
       "id": "Q9",
@@ -5585,7 +5592,7 @@
       "subtitle": "FMCSA authority types, unpaid broker claims, financial-responsibility rule coverage, transparency, complaint reporting, DOT-status problems, inspections, and CDL revocations",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Carrier-side operators and broker-watchers converge on one message: the $75,000 broker security floor finally has teeth. From January 16, 2026, BMC-85 trust money must sit in cash, irrevocable letters of credit from federally insured depository institutions, or Treasury bonds, and a broker that drops under $75,000 and fails to replenish within seven calendar days faces suspension. Nobody treats that as a reason to stop vetting: FMCSA will not text a carrier when a bond drains, so operators pull SAFER, confirm BMC-84/85 status, call the bond agency, and watch days-to-pay trends. Transportli's data shows only about 22% of 114,000-plus granted broker authorities remain active. Disagreement runs over whether the rule is overdue bare minimum, whether bonds change at all, and whether rate transparency helps or backfires on carriers.",
+      "executive_summary": "Carrier-side operators and broker-watchers converge on one message: the $75,000 broker security floor finally has teeth. From January 16, 2026, BMC-85 trust money must sit in cash, irrevocable letters of credit from federally insured depository institutions, or Treasury bonds, and a broker that drops under $75,000 and fails to replenish within seven calendar days faces suspension. Nobody treats that as a reason to stop vetting: FMCSA will not text a carrier when a bond drains, so operators pull SAFER, confirm BMC-84/85 status, call the bond agency, and watch days-to-pay trends. Transportli's data shows only about 22% of 114,000-plus granted broker authorities remain active. Disagreement runs over whether the rule is overdue bare minimum, whether bonds change at all, and whether rate transparency helps or backfires on carriers. [Trucking Made Successful — iwQkqbEBCrM @ 00:04:47]",
       "key_metrics": [
         {
           "label": "Broker financial security floor and replenish window",
@@ -5593,7 +5600,7 @@
           "value": "$75,000 floor; 7 calendar days to replenish after FMCSA notice",
           "confidence": "attributed_practitioner_claim",
           "context": "Read from the broker financial responsibility rule text: security falling below $75,000 via consented drawdown, ignored claim notice, or judgment triggers a suspension notice if not replenished in seven calendar days.",
-          "source": "Trucking Made Successful ([iwQkqbEBCrM @ 00:01:54])"
+          "source": "[Trucking Made Successful — iwQkqbEBCrM @ 00:01:54]"
         },
         {
           "label": "Broker authorities still active",
@@ -5601,7 +5608,7 @@
           "value": "About 22% (roughly 25,000 active of 114,000+ ever granted)",
           "confidence": "attributed_practitioner_claim",
           "context": "Transportli's pull of FMCSA's own broker authority data showing how few granted brokerages survive.",
-          "source": "Transportli ([HRlIiVKracc @ 00:00:00])"
+          "source": "[Transportli — HRlIiVKracc @ 00:00:00]"
         },
         {
           "label": "Broker revocation notices in 2024",
@@ -5609,7 +5616,7 @@
           "value": "4,768 notices, 4.4 times the roughly 1,100 issued in 2016",
           "confidence": "attributed_practitioner_claim",
           "context": "Notices usually follow a lapsed bond or insurance filing; 99.6% were cured with a median of 17 days, while final revocations peaked at 8,545 in 2023.",
-          "source": "Transportli ([HRlIiVKracc @ 00:00:39])"
+          "source": "[Transportli — HRlIiVKracc @ 00:00:39]"
         },
         {
           "label": "Dead DOT number fix time after press escalation",
@@ -5617,7 +5624,7 @@
           "value": "16 hours 26 minutes versus almost 3 months through normal channels",
           "confidence": "attributed_practitioner_claim",
           "context": "Darryl Gibbs's USDOT number sat inactive after a Motus glitch until Overdrive called FMCSA about the case.",
-          "source": "Jim Campbell - Official Trucking Channel ([misVtmF2XjA @ 00:08:44])"
+          "source": "[Jim Campbell - Official Trucking Channel — misVtmF2XjA @ 00:08:44]"
         }
       ],
       "sections": [
@@ -6220,7 +6227,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "74a7493e5f022014"
+      "revision": "962e5e77377ae6c5"
     },
     {
       "id": "Q10",
@@ -6234,7 +6241,7 @@
       "subtitle": "Swiss machining, mills and lathes, five-axis gear production, factory tours, China–America cost comparisons, powered-machine checks, and a used-machine import certificate case",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from garage starts to high-volume bar-automatic shops agree that a CNC machine is worth only the paid hours it runs. Money Machines prices a new Haas SD10 at about $65,000 versus $27-30K used and models $96K to $160K in yearly revenue at $80 per machine-hour, warning those figures are revenue, not profit. Subi Industries, CoxManufacturing Company, and MICHAEL WANG converge on setup reduction and long runs as the margin lever. TITANS of CNC Machining demands a machine payment survivable for six months with zero customers, while MachineshopLaunchpad maps a garage launch on a $288.55-a-month Tormach PCNC 440 feeding Xometry jobs. Contend Capital's used-equipment rules: inspect only under power, interrogate rigging markups, and never buy a dark machine. The split: TITANS went big with an investor and four machines; MachineshopLaunchpad warns against over-leverage.",
+      "executive_summary": "Practitioners from garage starts to high-volume bar-automatic shops agree that a CNC machine is worth only the paid hours it runs. Money Machines prices a new Haas SD10 at about $65,000 versus $27-30K used and models $96K to $160K in yearly revenue at $80 per machine-hour, warning those figures are revenue, not profit. Subi Industries, CoxManufacturing Company, and MICHAEL WANG converge on setup reduction and long runs as the margin lever. TITANS of CNC Machining demands a machine payment survivable for six months with zero customers, while MachineshopLaunchpad maps a garage launch on a $288.55-a-month Tormach PCNC 440 feeding Xometry jobs. Contend Capital's used-equipment rules: inspect only under power, interrogate rigging markups, and never buy a dark machine. The split: TITANS went big with an investor and four machines; MachineshopLaunchpad warns against over-leverage. [Subi Industries — iZJI5Y5wLUo @ 00:09:59]",
       "key_metrics": [
         {
           "label": "Haas SD10 Lathe New vs Used Price",
@@ -6242,7 +6249,7 @@
           "value": "About $65,000 new; about $27-30K used",
           "confidence": "attributed_practitioner_claim",
           "context": "Entry price benchmark for a 6,000 RPM, 15 hp, 12-station-turret CNC lathe used to frame machine-hour economics",
-          "source": "Money Machines ([Q00deIDcQRw @ 00:00:15])"
+          "source": "[Money Machines — Q00deIDcQRw @ 00:00:15]"
         },
         {
           "label": "US and Western Machine-Hour Rate (2026)",
@@ -6250,7 +6257,7 @@
           "value": "$50-100 per machine-hour; $80/hr yields $96K / $128K / $160K at 1,200 / 1,600 / 2,000 productive hours",
           "confidence": "attributed_practitioner_claim",
           "context": "Annual revenue scenarios for one lathe, explicitly labeled revenue and not profit",
-          "source": "Money Machines ([Q00deIDcQRw @ 00:03:14])"
+          "source": "[Money Machines — Q00deIDcQRw @ 00:03:14]"
         },
         {
           "label": "Machine Payment Survival Rule",
@@ -6258,7 +6265,7 @@
           "value": "Cover the machine payment for 6 months with zero customers",
           "confidence": "attributed_practitioner_claim",
           "context": "Rule of thumb for sizing financed equipment so the shop survives losing every customer",
-          "source": "TITANS of CNC MACHINING ([bqSGI0L8zm0 @ 00:16:50])"
+          "source": "[TITANS of CNC MACHINING — bqSGI0L8zm0 @ 00:16:50]"
         },
         {
           "label": "Remote Under-Power Inspection Coverage",
@@ -6266,7 +6273,7 @@
           "value": "FaceTime video or third-party tech gets you 90% there; can save a $2K trip",
           "confidence": "attributed_practitioner_claim",
           "context": "Used-machine vetting by a 9-year machinist turned used-equipment salesman, who still recommends an in-person visit",
-          "source": "Contend Capital ([rLDoLaoEZ-A @ 00:03:33])"
+          "source": "[Contend Capital — rLDoLaoEZ-A @ 00:03:33]"
         }
       ],
       "sections": [
@@ -6869,7 +6876,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "3665fb730f3bc968"
+      "revision": "44e764faa1aa85fe"
     },
     {
       "id": "Q11",
@@ -6883,7 +6890,7 @@
       "subtitle": "MRI and CT resale, pre-owned purchasing, restoration and service support, imaging throughput, used UPS and generator buyers, transformers, load sizing, and power redundancy",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Imaging and data-center power brokers run the same play: buy equipment as a hospital or data center exits it, prove its technical identity, then resell it whole, refurbished, or as donor parts. MXR Imaging pegs reconditioned MRI and CT at 40 to 50% below new, with a one-year all-inclusive warranty as baseline, while Block Imaging says new can cost twice as much. Reclaim Atlas documents a 2026 Oak Ridge teardown where the owner was paid $12,000 because the generator and UPS resale covered removal. Sellers win on paperwork: tube scan seconds, software licenses, nameplates, battery date codes, acceptance test reports. Practitioners split on how close an independent refurb gets to OEM, whether as-is used gear is a value or a risk transfer, and whether OEM end-of-service actually ends a system's life.",
+      "executive_summary": "Imaging and data-center power brokers run the same play: buy equipment as a hospital or data center exits it, prove its technical identity, then resell it whole, refurbished, or as donor parts. MXR Imaging pegs reconditioned MRI and CT at 40 to 50% below new, with a one-year all-inclusive warranty as baseline, while Block Imaging says new can cost twice as much. Reclaim Atlas documents a 2026 Oak Ridge teardown where the owner was paid $12,000 because the generator and UPS resale covered removal. Sellers win on paperwork: tube scan seconds, software licenses, nameplates, battery date codes, acceptance test reports. Practitioners split on how close an independent refurb gets to OEM, whether as-is used gear is a value or a risk transfer, and whether OEM end-of-service actually ends a system's life. [Reclaim Atlas — jfdR4HzT3cU @ 00:06:00]",
       "key_metrics": [
         {
           "label": "Reconditioned Imaging Discount vs New",
@@ -6891,7 +6898,7 @@
           "value": "40 to 50% below new",
           "confidence": "attributed_practitioner_claim",
           "context": "MXR Imaging states 40 to 50% purchase-price reductions from new are not uncommon at all for quality reconditioned MRI and CT.",
-          "source": "MXR Imaging ([Nw9qRw-Y6TE @ 00:06:53])"
+          "source": "[MXR Imaging — Nw9qRw-Y6TE @ 00:06:53]"
         },
         {
           "label": "Six-Year MRI Cost-of-Ownership Savings",
@@ -6899,7 +6906,7 @@
           "value": "$335,000",
           "confidence": "attributed_practitioner_claim",
           "context": "OEM at 805 vs MXR at 595 (210 purchase gap), plus post-warranty service at $85,000 instead of $110,000 per year.",
-          "source": "MXR Imaging ([Nw9qRw-Y6TE @ 00:26:53])"
+          "source": "[MXR Imaging — Nw9qRw-Y6TE @ 00:26:53]"
         },
         {
           "label": "Oak Ridge Data Center Teardown Payout",
@@ -6907,7 +6914,7 @@
           "value": "$12,000 paid to owner; room cleared in 10 days",
           "confidence": "attributed_practitioner_claim",
           "context": "2026 shutdown where a specialist removed a 225 kVA UPS, a 180 kW standby generator, cooling equipment, and racks.",
-          "source": "Reclaim Atlas ([jfdR4HzT3cU @ 00:00:13])"
+          "source": "[Reclaim Atlas — jfdR4HzT3cU @ 00:00:13]"
         },
         {
           "label": "New System Price Premium",
@@ -6915,7 +6922,7 @@
           "value": "Up to twice the price of used or refurbished",
           "confidence": "attributed_practitioner_claim",
           "context": "Block Imaging says depending on modality and manufacturer, a new system could cost twice as much as systems from the other categories.",
-          "source": "Block Imaging ([VOR_RnHfhE4 @ 00:00:46])"
+          "source": "[Block Imaging — VOR_RnHfhE4 @ 00:00:46]"
         }
       ],
       "sections": [
@@ -7536,7 +7543,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "357926126dfb7008"
+      "revision": "82a389a2a0617a10"
     },
     {
       "id": "Q12",
@@ -7550,7 +7557,7 @@
       "subtitle": "Flood salvage, surplus auctions, auction-house ownership, car consignment, junkyards, small production machines, factory vetting, Ghana machinery opportunities, and oil-brokerage claims",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators working salvage, surplus, auctions, consignment, finance brokerage, and import deals converge on one playbook: buy or broker equipment the market has mislabeled, and own the buyer network rather than the iron. EquipmentWorld's contractor has run a flood-submerged machine about 2,000 hours after a cheap rebuild; Vantor Surplus shows Code H bulldozers whose fix starts with a $10 filter and takes about half a day; CapitalCode turns a $1,500 F-150 into $4,000 of parts. Plain Finance's auction house stacks a 6% seller fee on a 10% buyer premium, earning $3,200 per $20K machine and $500K in year three. Jermane Cheathem reports $50M+ in brokered equipment deals. SwiftBridge Trading ships excavators only against verified purchase orders on 50/50 terms. The split: Plain Finance lost $150K on a net guarantee, while Flying Wheels refuses $5,000-$6,000 monthly rent and a three-year lease.",
+      "executive_summary": "Operators working salvage, surplus, auctions, consignment, finance brokerage, and import deals converge on one playbook: buy or broker equipment the market has mislabeled, and own the buyer network rather than the iron. EquipmentWorld's contractor has run a flood-submerged machine about 2,000 hours after a cheap rebuild; Vantor Surplus shows Code H bulldozers whose fix starts with a $10 filter and takes about half a day; CapitalCode turns a $1,500 F-150 into $4,000 of parts. Plain Finance's auction house stacks a 6% seller fee on a 10% buyer premium, earning $3,200 per $20K machine and $500K in year three. Jermane Cheathem reports $50M+ in brokered equipment deals. SwiftBridge Trading ships excavators only against verified purchase orders on 50/50 terms. The split: Plain Finance lost $150K on a net guarantee, while Flying Wheels refuses $5,000-$6,000 monthly rent and a three-year lease. [Plain Finance — 9kP-CdkchRk @ 00:11:48]",
       "key_metrics": [
         {
           "label": "Auction House Take on a $20K Machine",
@@ -7558,7 +7565,7 @@
           "value": "$3,200 (6% seller fee + 10% buyer premium)",
           "confidence": "attributed_practitioner_claim",
           "context": "Two-sided fee stack: the seller pays 6% ($1,200) and the buyer pays a 10% premium on the same $20K machine.",
-          "source": "Plain Finance ([9kP-CdkchRk @ 00:02:57])"
+          "source": "[Plain Finance — 9kP-CdkchRk @ 00:02:57]"
         },
         {
           "label": "Junkyard F-150 Operating Profit",
@@ -7566,7 +7573,7 @@
           "value": "About $1,400 on a $1,500 purchase",
           "confidence": "attributed_practitioner_claim",
           "context": "F-150 bought for $1,500 and parted out for $4,000, after $150 tow, $600 labor, and $350 other costs.",
-          "source": "CapitalCode ([5TO0VTTHS0w @ 00:01:54])"
+          "source": "[CapitalCode — 5TO0VTTHS0w @ 00:01:54]"
         },
         {
           "label": "Equipment Finance Broker Track Record",
@@ -7574,7 +7581,7 @@
           "value": "$50M+ in equipment deals",
           "confidence": "attributed_practitioner_claim",
           "context": "Volume the speaker reports closing as an equipment finance broker working through dealer partnerships nationwide.",
-          "source": "Jermane Cheathem ([5RrEsxEZyes @ 00:02:16])"
+          "source": "[Jermane Cheathem — 5RrEsxEZyes @ 00:02:16]"
         },
         {
           "label": "Hours on Flood-Salvaged Machine",
@@ -7582,7 +7589,7 @@
           "value": "About 2,000 hours since submersion",
           "confidence": "attributed_practitioner_claim",
           "context": "Operating hours put on a fully submerged East Coast unit after an in-house rebuild of the oil pan, grounds, and battery wiring.",
-          "source": "EquipmentWorld ([w3saQAgnyLI @ 00:01:29])"
+          "source": "[EquipmentWorld — w3saQAgnyLI @ 00:01:29]"
         }
       ],
       "sections": [
@@ -8203,11 +8210,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "2a8505af96869cfa"
+      "revision": "abde17c35f92e559"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73718,
+  "total_word_count": 73795,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol012_equipment_brokerage_corpus.json.",
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:18Z"
 }

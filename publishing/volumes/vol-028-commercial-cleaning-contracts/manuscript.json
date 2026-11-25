@@ -63,7 +63,8 @@
           "detection_metric": "Unverified certifications and subcontracted work share versus permitted limits",
           "fallback": "Withdraw noncompliant bids and operate as a disclosed subcontractor on unrestricted work"
         }
-      ]
+      ],
+      "practitioner_reference": "[AJ SIMMONS — QBuGc_Q36dg @ 00:05:39]"
     },
     {
       "id": "public_adjuster_appraisal_clause_storm_arbitrage",
@@ -94,7 +95,8 @@
           "detection_metric": "License exceptions and appraisal requests rejected for coverage disputes",
           "fallback": "Pause solicitation and refer coverage disputes to qualified counsel while licensed adjusters handle supported valuations"
         }
-      ]
+      ],
+      "practitioner_reference": "[Jeremy Dixon — -LFfJivPXKw @ 00:02:41]"
     },
     {
       "id": "mca_ucc_stacking_default_restructure_brokerage",
@@ -125,7 +127,8 @@
           "detection_metric": "Undisclosed fee exceptions and covenant breaches per engagement",
           "fallback": "Stop placement, refund improper fees, and refer the merchant to independent licensed restructuring counsel"
         }
-      ]
+      ],
+      "practitioner_reference": "[Carolyn Arellano — xJ6TUBTc4Qo @ 00:01:58]"
     },
     {
       "id": "tcpa_litigator_scrub_honeypot_arbitrage",
@@ -156,7 +159,8 @@
           "detection_metric": "Consent-audit failure rate and upheld identity correction requests",
           "fallback": "Disable uncertain enrichment and require independently verified consent and authoritative suppression checks"
         }
-      ]
+      ],
+      "practitioner_reference": "[Commercial Cleaning CEO — o6xwPfuhTI4 @ 00:18:59]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -220,7 +224,7 @@
       "subtitle": "Launching under $1,000 or with no money, solo operation, essential supplies and equipment, top-to-bottom commercial cleaning training, UK business plans, and founder case studies from million-dollar cleaning, Queen Bee, and pool-cleaning operators",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Founders building from zero toward seven figures agree on a lean sequence: learn the work hands-on, price for the labor you will eventually hire, and win recurring contracts through reputation and fast follow-up. AJ Simmons runs a sub-$1,000 launch built on a $99 CBN membership, a $200 LLC budget, a $25 domain and 400 cold calls in week one, deferring insurance and supplies until a deal closes. DJ The Boss landed a first lead for $1.75 in Google Ads that grew into roughly $500K over seven years, then burned $6K on the same campaign. UpFlip's operator runs 60% labor and nets 15-20%. Practitioners split on whether owners must clean first or whether inexperience is an advantage, and on paperwork: Nicole Thomas holds seven commercial buildings without an LLC, EIN, insurance or website.",
+      "executive_summary": "Founders building from zero toward seven figures agree on a lean sequence: learn the work hands-on, price for the labor you will eventually hire, and win recurring contracts through reputation and fast follow-up. AJ Simmons runs a sub-$1,000 launch built on a $99 CBN membership, a $200 LLC budget, a $25 domain and 400 cold calls in week one, deferring insurance and supplies until a deal closes. DJ The Boss landed a first lead for $1.75 in Google Ads that grew into roughly $500K over seven years, then burned $6K on the same campaign. UpFlip's operator runs 60% labor and nets 15-20%. Practitioners split on whether owners must clean first or whether inexperience is an advantage, and on paperwork: Nicole Thomas holds seven commercial buildings without an LLC, EIN, insurance or website. [Clean Ops Guide — IgZO8_dFaeU @ 00:02:52]",
       "key_metrics": [
         {
           "label": "Cost of First Google Ads Lead",
@@ -228,7 +232,7 @@
           "value": "$1.75 of ad spend",
           "confidence": "attributed_practitioner_claim",
           "context": "DJ The Boss ran Google's free $100 ad credit on a misconfigured campaign drawing clicks from the Philippines and China; the first lead form became the gymnastics facility they still clean.",
-          "source": "DJ The Boss ([ZVDOV6jG8Dw @ 00:06:17])"
+          "source": "[DJ The Boss — ZVDOV6jG8Dw @ 00:06:17]"
         },
         {
           "label": "Lifetime Revenue From First Contract",
@@ -236,7 +240,7 @@
           "value": "About $500K over 7 years",
           "confidence": "attributed_practitioner_claim",
           "context": "The first signed 12-month account grew from 2 to 5 days a week, and the client now pays roughly triple the original rate.",
-          "source": "DJ The Boss ([ZVDOV6jG8Dw @ 00:11:22])"
+          "source": "[DJ The Boss — ZVDOV6jG8Dw @ 00:11:22]"
         },
         {
           "label": "Cold-Call Funnel Yield",
@@ -244,7 +248,7 @@
           "value": "400 calls -> 1-4 walkthroughs in week one; 1,500 more -> 1-4 contracts, about $2K/month recurring",
           "confidence": "attributed_practitioner_claim",
           "context": "AJ Simmons's sub-$1,000 launch plan calls 100 businesses Monday through Friday to land a first customer within 30 days.",
-          "source": "AJ SIMMONS ([VrlDbQP4iQI @ 00:14:20])"
+          "source": "[AJ SIMMONS — VrlDbQP4iQI @ 00:14:20]"
         },
         {
           "label": "Cleaning Business Cost Structure",
@@ -252,7 +256,7 @@
           "value": "Labor 60%, supplies 10%, marketing/ops 10%, net 15-20%",
           "confidence": "attributed_practitioner_claim",
           "context": "UpFlip's operator, who grew from $60K to $120K monthly revenue, reported this split across recurring, move-out and Airbnb work.",
-          "source": "UpFlip ([d4Iip7BHXwg @ 00:08:13])"
+          "source": "[UpFlip — d4Iip7BHXwg @ 00:08:13]"
         }
       ],
       "sections": [
@@ -873,7 +877,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "98534fa0827731c2"
+      "revision": "820eeadecd2356a9"
     },
     {
       "id": "Q2",
@@ -887,7 +891,7 @@
       "subtitle": "Live coaching calls from zero, residential-to-commercial transitions, walkthrough tactics, qualifying-position closing, differentiated proposals and contract write-ups, winning without being the cheapest, and new-client onboarding checklists",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on a blunt reality: roughly 90% of commercial prospects already have a cleaner, so the first contract is won on dependability, pain diagnosis and follow-through rather than the lowest bid. AJ Simmons runs a phone-first machine of 100 calls a day, projecting 10-20 appointments and 1-2 closes a month, while Mike Mak and Commercial Cleaning CEO lean on power-base referrals, BNI and free proof cleans. Pricing runs on production rates, not square footage: Joseph D Adams uses 3,500-4,000 sq ft per hour for offices and targets a 30% margin. OctoClean Media pushes a pain-decision-budget qualification and floats a number 25-30% higher when budgets stall. The splits: AJ's relentless 'wearsome' follow-up versus Clean Ops Guide's respect for the client's timeline, and whether a website and Google profile matter at all.",
+      "executive_summary": "Practitioners converge on a blunt reality: roughly 90% of commercial prospects already have a cleaner, so the first contract is won on dependability, pain diagnosis and follow-through rather than the lowest bid. AJ Simmons runs a phone-first machine of 100 calls a day, projecting 10-20 appointments and 1-2 closes a month, while Mike Mak and Commercial Cleaning CEO lean on power-base referrals, BNI and free proof cleans. Pricing runs on production rates, not square footage: Joseph D Adams uses 3,500-4,000 sq ft per hour for offices and targets a 30% margin. OctoClean Media pushes a pain-decision-budget qualification and floats a number 25-30% higher when budgets stall. The splits: AJ's relentless 'wearsome' follow-up versus Clean Ops Guide's respect for the client's timeline, and whether a website and Google profile matter at all. [AJ SIMMONS — ZDdd0TDbbFo @ 00:03:56]",
       "key_metrics": [
         {
           "label": "Cold-Call Funnel Output",
@@ -895,7 +899,7 @@
           "value": "100 calls/day = 2,000/month -> 10-20 appointments -> at least 1-2 closes",
           "confidence": "attributed_practitioner_claim",
           "context": "AJ Simmons projects each month of calling adds $1,000-2,000 in recurring revenue, reaching $10-12k/month and six figures within one year.",
-          "source": "AJ SIMMONS ([ZDdd0TDbbFo @ 00:03:56])"
+          "source": "[AJ SIMMONS — ZDdd0TDbbFo @ 00:03:56]"
         },
         {
           "label": "Office Production Rate",
@@ -903,7 +907,7 @@
           "value": "3,500-4,000 sq ft per hour",
           "confidence": "attributed_practitioner_claim",
           "context": "Joseph D Adams of Green Line Operations converts footage into labor hours, with a worked example of 6,000 divided by 25 equaling 2.4 hours.",
-          "source": "ONLY MAIDS PODCAST ([aQj7G__L-iE @ 00:05:57])"
+          "source": "[ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:05:57]"
         },
         {
           "label": "Target Contract Margin",
@@ -911,7 +915,7 @@
           "value": "30% ($2,100 cost -> $3,000 price -> $900 profit)",
           "confidence": "attributed_practitioner_claim",
           "context": "Adams targets 30% on standard accounts and has gone to about 25% for strategic accounts.",
-          "source": "ONLY MAIDS PODCAST ([aQj7G__L-iE @ 00:07:34])"
+          "source": "[ONLY MAIDS PODCAST — aQj7G__L-iE @ 00:07:34]"
         },
         {
           "label": "Closing Rate Lift",
@@ -919,7 +923,7 @@
           "value": "From 10% to 25-35%",
           "confidence": "attributed_practitioner_claim",
           "context": "The Cleaning Launch host, who reports building a $5M+ company, ties the lift to refusing to compete as the cheapest bid.",
-          "source": "Cleaning Launch ([V84a_KWRYU4 @ 00:01:22])"
+          "source": "[Cleaning Launch — V84a_KWRYU4 @ 00:01:22]"
         }
       ],
       "sections": [
@@ -1540,7 +1544,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "1790ec45afb5622d"
+      "revision": "56828a373014965d"
     },
     {
       "id": "Q3",
@@ -1554,7 +1558,7 @@
       "subtitle": "Cold-call scripts and live calls, appointment-setter training, reaching property managers, cold email campaigns, door-to-door sales, CTA targeting, free and low-cost lead methods, the 21-ways list, SEO and Google Ads case studies",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners selling commercial cleaning contracts agree the first touch opens a door rather than closes a deal: the ask is a walkthrough or permission to follow up, never a price over the phone, and the money arrives across 5 to 8 touches. Volume is the baseline, with owners at 20-50 dials a day against trained setters at 240-400, and Carolyn Arellano's funnel turning 100 calls into 1-2 walkthroughs. Street mechanics include Lemlist plus D7 Lead Finder email sequences, Prosp.ai LinkedIn cadences, saved Google Maps door routes, and Google Ads that Clicks Geek ran at $95 per conversion and a 24% conversion rate. Disagreements center on who should dial, whether to ask for a meet-and-greet or a walkthrough, and whether property managers can be reached cold, with The Profitable Cleaner's property-manager guest pointing to trade groups like IFMA.",
+      "executive_summary": "Practitioners selling commercial cleaning contracts agree the first touch opens a door rather than closes a deal: the ask is a walkthrough or permission to follow up, never a price over the phone, and the money arrives across 5 to 8 touches. Volume is the baseline, with owners at 20-50 dials a day against trained setters at 240-400, and Carolyn Arellano's funnel turning 100 calls into 1-2 walkthroughs. Street mechanics include Lemlist plus D7 Lead Finder email sequences, Prosp.ai LinkedIn cadences, saved Google Maps door routes, and Google Ads that Clicks Geek ran at $95 per conversion and a 24% conversion rate. Disagreements center on who should dial, whether to ask for a meet-and-greet or a walkthrough, and whether property managers can be reached cold, with The Profitable Cleaner's property-manager guest pointing to trade groups like IFMA. [Carolyn Arellano — xJ6TUBTc4Qo @ 00:01:58]",
       "key_metrics": [
         {
           "label": "Google Ads Cost Per Conversion",
@@ -1562,7 +1566,7 @@
           "value": "$95 per conversion at a 24% conversion rate (target $60-70 per conversion, 20-25% rate)",
           "confidence": "attributed_practitioner_claim",
           "context": "March 2020 janitorial account on a $100 daily budget: 2,200 impressions, 94 clicks, $23 CPC, $2,100 spend, 23 conversions.",
-          "source": "Clicks Geek ([EuwGlvViI4w @ 00:01:28])"
+          "source": "[Clicks Geek — EuwGlvViI4w @ 00:01:28]"
         },
         {
           "label": "Walkthroughs Per 100 Cold Calls",
@@ -1570,7 +1574,7 @@
           "value": "1-2 walkthroughs from 100 calls",
           "confidence": "attributed_practitioner_claim",
           "context": "100 calls yield 20-30 reached, 10-15 conversations, 3-5 qualified; 8 walkthroughs a month at a 25% close rate equals 2 contracts a month, 24 a year.",
-          "source": "Carolyn Arellano ([xJ6TUBTc4Qo @ 00:03:26])"
+          "source": "[Carolyn Arellano — xJ6TUBTc4Qo @ 00:03:26]"
         },
         {
           "label": "Professional Setter Daily Dials",
@@ -1578,7 +1582,7 @@
           "value": "250-400 dials per agent per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Compared against most owners making 20-50 calls a day; one client received 15 walkthroughs in a month.",
-          "source": "Anton Pantio ([-1k_o5iWj8w @ 00:08:12])"
+          "source": "[Anton Pantio — -1k_o5iWj8w @ 00:08:12]"
         },
         {
           "label": "Property Manager Cold Email Positive Replies",
@@ -1586,7 +1590,7 @@
           "value": "8 positive replies between November 12 and December 3",
           "confidence": "attributed_practitioner_claim",
           "context": "Four-email property manager campaign; email 1 produced 2 positives, email 3 produced most, and bids worth about $15K followed.",
-          "source": "Constantin Schröck ([Q5K2zTuisJc @ 00:00:00])"
+          "source": "Constantin Schrö[ck — Q5K2zTuisJc @ 00:00:00]"
         }
       ],
       "sections": [
@@ -2191,7 +2195,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "55ba5984390592c3"
+      "revision": "864000cf629a0db1"
     },
     {
       "id": "Q4",
@@ -2205,7 +2209,7 @@
       "subtitle": "Production and billable rates, per-square-foot versus per-hour bidding, going sq-ft rates, bid formulas, three ways to price for win and profit, density and beginner pricing mistakes, and ISSA bid-like-a-pro sessions",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Commercial cleaning bidders from OctoClean, Clean Biz Network, The Janitorial Store, CleanGuru, 7 Figure Cleaning, and Clean Ops Guide agree that recurring janitorial work is priced on labor hours, not a flat cents-per-foot number: measure cleanable square footage yourself, divide by a production rate you have tested on your own crews, then multiply hours by visits, 52 weeks, divided by 12, and a loaded billable rate. Rates in play run from 3,000 to 5,000 square feet per cleaner-hour, bill rates of roughly 1.2x to 2x the going janitor wage, a 40/30/30 labor-expense-profit split, and 3 to 5 percent for supplies. The divide comes on square footage: AJ Simmons and CleanGuru reserve per-foot pricing for floor and specialty work, while Darian Jarrett and Rudy Perez run a 19-to-20-cent-per-foot check alongside the hourly bid and split the difference.",
+      "executive_summary": "Commercial cleaning bidders from OctoClean, Clean Biz Network, The Janitorial Store, CleanGuru, 7 Figure Cleaning, and Clean Ops Guide agree that recurring janitorial work is priced on labor hours, not a flat cents-per-foot number: measure cleanable square footage yourself, divide by a production rate you have tested on your own crews, then multiply hours by visits, 52 weeks, divided by 12, and a loaded billable rate. Rates in play run from 3,000 to 5,000 square feet per cleaner-hour, bill rates of roughly 1.2x to 2x the going janitor wage, a 40/30/30 labor-expense-profit split, and 3 to 5 percent for supplies. The divide comes on square footage: AJ Simmons and CleanGuru reserve per-foot pricing for floor and specialty work, while Darian Jarrett and Rudy Perez run a 19-to-20-cent-per-foot check alongside the hourly bid and split the difference. [CleanGuru — UdGEmUdlNJs @ 00:02:42]",
       "key_metrics": [
         {
           "label": "Hourly bill rate multiplier",
@@ -2213,7 +2217,7 @@
           "value": "Double the cleaner wage ($15 paid becomes $30 billed); up to 2.5x still guarantees profit",
           "confidence": "attributed_practitioner_claim",
           "context": "AJ Simmons sets the customer hourly rate by multiplying whatever is paid to the cleaner by two, so profit is built into every bid without per-foot guesswork.",
-          "source": "AJ SIMMONS ([7VHAkhs_HG4 @ 00:02:48])"
+          "source": "[AJ SIMMONS — 7VHAkhs_HG4 @ 00:02:48]"
         },
         {
           "label": "Per-account cost split target",
@@ -2221,7 +2225,7 @@
           "value": "40% labor / 30% other expenses / 30% profit",
           "confidence": "attributed_practitioner_claim",
           "context": "Rudy Perez aims every account at 40 percent labor, 30 percent for supplies, insurance, taxes, and CPA, and 30 percent profit, using a $40 hourly charge in the worked example.",
-          "source": "7 Figure Cleaning ([1_z-Kgj0GYM @ 00:01:17])"
+          "source": "[7 Figure Cleaning — 1_z-Kgj0GYM @ 00:01:17]"
         },
         {
           "label": "Monthly supply charge",
@@ -2229,7 +2233,7 @@
           "value": "3% of base monthly rate ($64.98 on a $2,166.66 base)",
           "confidence": "attributed_practitioner_claim",
           "context": "Carolyn Arellano adds 3 percent of the base rate as the average monthly supply cost and bills it on top of the labor figure.",
-          "source": "Carolyn Arellano ([IJlyq2UAXqU @ 00:06:05])"
+          "source": "[Carolyn Arellano — IJlyq2UAXqU @ 00:06:05]"
         },
         {
           "label": "Cleanable square feet per occupant",
@@ -2237,7 +2241,7 @@
           "value": "About 200 cleanable sq ft per employee (20 employees is about 4,000 sq ft)",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Stowe uses headcount to estimate cleanable space on the qualifying call when the prospect does not know it, to decide whether the job clears the minimum bid.",
-          "source": "OctoClean Media ([zAGjNnpTUcY @ 00:18:31])"
+          "source": "[OctoClean Media — zAGjNnpTUcY @ 00:18:31]"
         }
       ],
       "sections": [
@@ -2836,7 +2840,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "bc13c99fe38add7d"
+      "revision": "5113bcb2d42ebbc1"
     },
     {
       "id": "Q5",
@@ -2850,7 +2854,7 @@
       "subtitle": "2,400, 3,500, 10,000, 20,000 and 30,000 sq ft worked examples, first-office bid worksheets, Janibid, BizAlmighty, Google Sheets and CleanFirst calculators, house-cleaning math, and cash flow and margin expensing",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Every operator here prices commercial cleaning from labor hours, not square footage. The method is consistent: walk the building, then convert footage and fixture counts into hours using production rates of 2,500 to 4,000 square feet an hour and about 3 minutes per fixture. Load the wage with a 25% payroll burden or itemized liabilities, and add supplies, equipment, and overhead. Then divide by one minus the target margin and multiply by 4.33 weeks. Worked bids run from a 2,400 square foot office at $325 a month to a 30,000 square foot building at $5,165. The disagreements are over margin and minimums. Commercial Cleaning CEO scales margin from 45% down to 35% as weekly hours rise, and Clean Proposals demands at least 30%. Solo Business Systems marks up 25% on cost, and Channel Zero Marketing sets a $65 floor on small visits regardless of what the hourly math says.",
+      "executive_summary": "Every operator here prices commercial cleaning from labor hours, not square footage. The method is consistent: walk the building, then convert footage and fixture counts into hours using production rates of 2,500 to 4,000 square feet an hour and about 3 minutes per fixture. Load the wage with a 25% payroll burden or itemized liabilities, and add supplies, equipment, and overhead. Then divide by one minus the target margin and multiply by 4.33 weeks. Worked bids run from a 2,400 square foot office at $325 a month to a 30,000 square foot building at $5,165. The disagreements are over margin and minimums. Commercial Cleaning CEO scales margin from 45% down to 35% as weekly hours rise, and Clean Proposals demands at least 30%. Solo Business Systems marks up 25% on cost, and Channel Zero Marketing sets a $65 floor on small visits regardless of what the hourly math says. [Solo Business Systems — hf0U17FyA58 @ 00:07:28]",
       "key_metrics": [
         {
           "label": "True Hourly Cost of a $15 Cleaner",
@@ -2858,7 +2862,7 @@
           "value": "$17.71 per hour",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt's calculator stacks payroll liabilities (state and federal unemployment, FICA, workers comp) on a $15 wage; the result drives every later step of the bid.",
-          "source": "Commercial Cleaning CEO ([IMbK5m7qbY0 @ 00:04:42])"
+          "source": "[Commercial Cleaning CEO — IMbK5m7qbY0 @ 00:04:42]"
         },
         {
           "label": "Margin Collapse From One Extra Worker Hour",
@@ -2866,7 +2870,7 @@
           "value": "25% falls to about 13.4%",
           "confidence": "attributed_practitioner_claim",
           "context": "On a 20,000 square foot, three-visit-a-week model priced at $2,800, going from five to six worker hours per visit raises cost to $2,425 and leaves only $375 of profit.",
-          "source": "Bid & Profit Lab ([T-l3Df3Iino @ 00:04:10])"
+          "source": "[Bid & Profit Lab — T-l3Df3Iino @ 00:04:10]"
         },
         {
           "label": "Annual Revenue Lost Using 4 Weeks Instead of 4.33",
@@ -2874,7 +2878,7 @@
           "value": "About $516 per year",
           "confidence": "attributed_practitioner_claim",
           "context": "A $65, twice-weekly visit prices at $520 a month using 4 weeks versus $563 using 4.33, which amounts to practically a free month for the client.",
-          "source": "Channel Zero Marketing ([Ey7iPjW1uZQ @ 00:13:44])"
+          "source": "[Channel Zero Marketing — Ey7iPjW1uZQ @ 00:13:44]"
         },
         {
           "label": "10,000 Sq Ft Five-Night Office Bid",
@@ -2882,7 +2886,7 @@
           "value": "$2,650 cost / 0.75 = about $3,530, rounded to roughly $3,600 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "The cost covers 86.6 labor hours at a $22.50 loaded rate, plus $225 supplies, $125 equipment wear, and $350 overhead, priced for a 25% margin.",
-          "source": "Janitorial Empire ([PmZvMyhPjCM @ 00:03:49])"
+          "source": "[Janitorial Empire — PmZvMyhPjCM @ 00:03:49]"
         }
       ],
       "sections": [
@@ -3485,7 +3489,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "2e2033a52678c24a"
+      "revision": "38e9e59f76cebe9d"
     },
     {
       "id": "Q6",
@@ -3499,7 +3503,7 @@
       "subtitle": "Looking less risky to big clients, top five high-profit client types, property managers, industrial and warehouse quoting, bank contracts, $5,000/month offices, medical bidding and terminal room cleaning, day porter scope and pricing, restroom supply resale, and scaling from $500K to $5M",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Big-account operators converge on one diagnosis: small cleaning companies lose large contracts because they look risky, not because they are small, so the winning bid sells safety through fast communication, written SOPs, and QC reporting. The profitable niches are private medical offices, outpatient surgery centers, private schools, data centers, credit unions, professional offices, industrial plants, and banks reached through prime contractors. Street math is explicit: a 4-hour day porter at a $26 bill rate prices at $2,262 per month, OR terminal cleaning runs about one hour per room, and five $5k accounts equal $300,000 a year. Operators split on porter markup, from 30 to 35 percent down to 20 to 25 percent or a flat cost-plus fee, and warn that large accounts carry 35 to 40 percent gross margin versus 50 to 60 percent on small ones.",
+      "executive_summary": "Big-account operators converge on one diagnosis: small cleaning companies lose large contracts because they look risky, not because they are small, so the winning bid sells safety through fast communication, written SOPs, and QC reporting. The profitable niches are private medical offices, outpatient surgery centers, private schools, data centers, credit unions, professional offices, industrial plants, and banks reached through prime contractors. Street math is explicit: a 4-hour day porter at a $26 bill rate prices at $2,262 per month, OR terminal cleaning runs about one hour per room, and five $5k accounts equal $300,000 a year. Operators split on porter markup, from 30 to 35 percent down to 20 to 25 percent or a flat cost-plus fee, and warn that large accounts carry 35 to 40 percent gross margin versus 50 to 60 percent on small ones. [OctoClean Media — KNxKwtNpe_s @ 00:04:29]",
       "key_metrics": [
         {
           "label": "Day Porter Flat Monthly Price",
@@ -3507,7 +3511,7 @@
           "value": "$2,262 per month (87 hrs x $26 bill rate)",
           "confidence": "attributed_practitioner_claim",
           "context": "Labor-only porter, 4 hrs/day, 5 days, 10am-2pm; $18/hr wage loaded with taxes and profit to a $26/hr bill rate, 1,040 hrs/yr divided by 12 and rounded to 87 hrs/mo.",
-          "source": "The Janitorial Store ([1c9Ty46MQbg @ 00:01:28])"
+          "source": "[The Janitorial Store — 1c9Ty46MQbg @ 00:01:28]"
         },
         {
           "label": "Terminal Cleaning Time Per Operating Room",
@@ -3515,7 +3519,7 @@
           "value": "About 1 hour per OR per night (3 ORs = 3 hours)",
           "confidence": "attributed_practitioner_claim",
           "context": "Production baseline used to build the medical bid formula of 3 hrs x 5 days x 52 / 12 x hourly rate for an outpatient surgery center.",
-          "source": "OctoClean Media ([KNxKwtNpe_s @ 00:04:29])"
+          "source": "[OctoClean Media — KNxKwtNpe_s @ 00:04:29]"
         },
         {
           "label": "Large Versus Small Account Gross Margin",
@@ -3523,7 +3527,7 @@
           "value": "35-40% on large accounts vs ~50-60% on small accounts",
           "confidence": "attributed_practitioner_claim",
           "context": "Target gross margin when pricing big contracts by number of full-timers, because management time is not proportional to account size.",
-          "source": "Commercial Cleaning CEO ([-IxCGolievQ @ 00:21:40])"
+          "source": "[Commercial Cleaning CEO — -IxCGolievQ @ 00:21:40]"
         },
         {
           "label": "Medical Share Of Revenue After One Year",
@@ -3531,7 +3535,7 @@
           "value": "97%+ of revenue, about $550k/yr",
           "confidence": "attributed_practitioner_claim",
           "context": "Company founded in 2019 reached this medical concentration by the pandemic, roughly one year in, by targeting private medical offices rather than hospitals.",
-          "source": "Commercial Cleaning CEO ([gqEvFieh5-k @ 00:02:15])"
+          "source": "[Commercial Cleaning CEO — gqEvFieh5-k @ 00:02:15]"
         }
       ],
       "sections": [
@@ -4136,7 +4140,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "598a4fb35f35b465"
+      "revision": "8b9a2094bd7e214b"
     },
     {
       "id": "Q7",
@@ -4150,7 +4154,7 @@
       "subtitle": "SAM.gov searches, no-bid shortcuts, federal proposal walkthroughs, city hall and San Francisco RFP teardowns, school contracts, UK council and NHS tenders, pricing government bids, readiness for bigger contracts, and factoring workers comp, GL and bond costs into estimates",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree public janitorial work is won on registration discipline, mandatory site visits, airtight compliance, and cash reserves deep enough to float payroll through net 30 to 60 terms plus about 30 extra days for new vendors. The street math is specific: divide cost by 0.8 for a true 20% margin, stack 15% payroll tax, 30% overhead, and 20% profit on a production-rate labor build, and bill federal work off 1,920 hours, not 2,080, or risk Department of Labor back pay. Winning technical volumes lean on quality-control plans, staffing plans, and green chemistry. The live split is over price: Sheenapreneur calls janitorial a bottom-feeder market where agencies usually pick the lowest bid, while Commercial Cleaning CEO and GovKidMethod report weighted, best-value scoring where past performance and technical approach can beat the cheapest number.",
+      "executive_summary": "Practitioners agree public janitorial work is won on registration discipline, mandatory site visits, airtight compliance, and cash reserves deep enough to float payroll through net 30 to 60 terms plus about 30 extra days for new vendors. The street math is specific: divide cost by 0.8 for a true 20% margin, stack 15% payroll tax, 30% overhead, and 20% profit on a production-rate labor build, and bill federal work off 1,920 hours, not 2,080, or risk Department of Labor back pay. Winning technical volumes lean on quality-control plans, staffing plans, and green chemistry. The live split is over price: Sheenapreneur calls janitorial a bottom-feeder market where agencies usually pick the lowest bid, while Commercial Cleaning CEO and GovKidMethod report weighted, best-value scoring where past performance and technical approach can beat the cheapest number. [GovKidMethod — dr59GJ2T5v4 @ 00:45:10]",
       "key_metrics": [
         {
           "label": "True 20% Margin Monthly Price",
@@ -4158,7 +4162,7 @@
           "value": "About $3,729/month on about $2,983/month in total cost",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked example of 5 nights x 4 hours at $22/hr loaded 25%, plus $180 supplies, $120 transportation, and $300 overhead, divided by 0.8 rather than marked up 20%.",
-          "source": "Small Business Bid School ([uARedcLLS5c @ 00:02:12])"
+          "source": "[Small Business Bid School — uARedcLLS5c @ 00:02:12]"
         },
         {
           "label": "Federal Billable Hours Per Year",
@@ -4166,7 +4170,7 @@
           "value": "1,920 billable hours out of 2,080 paid hours",
           "confidence": "attributed_practitioner_claim",
           "context": "SCA wage determinations carry two weeks of vacation and two weeks of holidays; failing to price the gap has produced DOL back-pay findings in the 'hundreds of thousands.'",
-          "source": "GovKidMethod ([dr59GJ2T5v4 @ 00:43:54])"
+          "source": "[GovKidMethod — dr59GJ2T5v4 @ 00:43:54]"
         },
         {
           "label": "Five-Year Federal Janitorial Spend",
@@ -4174,7 +4178,7 @@
           "value": "About $10B over five fiscal years (DoD $5.3B, GSA about $1.6B)",
           "confidence": "attributed_practitioner_claim",
           "context": "USASpending advanced search on NAICS 561720 across the last five fiscal years, with DHS, VA, and DOT at roughly $0.5B each.",
-          "source": "GovKidMethod ([ua_m84N0cwA @ 00:02:54])"
+          "source": "[GovKidMethod — ua_m84N0cwA @ 00:02:54]"
         },
         {
           "label": "Production-Rate Monthly Bid",
@@ -4182,7 +4186,7 @@
           "value": "$4,972/month for 25,000 sq ft cleaned 4 days a week",
           "confidence": "attributed_practitioner_claim",
           "context": "25,000 sq ft at 2,300 sq ft/hr, 185 hours/month at $15/hr, plus 15% payroll tax, 30% overhead, and 20% profit.",
-          "source": "victoria menifee ([5htVyehKCRo @ 01:14:23])"
+          "source": "[victoria menifee — 5htVyehKCRo @ 01:14:23]"
         }
       ],
       "sections": [
@@ -4803,7 +4807,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "49d6423d8bd6989c"
+      "revision": "c5cc8b532ea43a38"
     },
     {
       "id": "Q8",
@@ -4817,7 +4821,7 @@
       "subtitle": "Finding construction cleanup jobs, pricing commercial post-construction, supply checklists, dust removal, first-job lessons learned, construction as a door into recurring contracts, VCT strip-and-wax jobs and pricing, carpet cleaning, and on-the-spot window cleaning sales",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Post-construction cleaning pays as a lump-sum cash infusion and a door-opener to recurring janitorial, and the operators who make it work bid it off measured production rates, not gut feel. The Janitorial Store's Steve Hansen anchors rough cleans at 10-15 cents, finals at 15-30 cents and touch-ups at 6-12 cents per square foot, with a tracked final-clean rate of 150 square feet per hour; OctoClean plans around 200 square feet per person-hour and bills VCT strip-and-finish at 35-45 cents with a $450 minimum. Darian Jarrett turned a $7,083 medical-office bid into roughly $9,000 through $75-per-hour touch-ups and a subbed pressure-wash. Practitioners split on startup gear, Mark Etherton saying no $10K kit is needed while OctoClean calls the work cleaning on steroids, and on whether to touch prevailing-wage public jobs at all.",
+      "executive_summary": "Post-construction cleaning pays as a lump-sum cash infusion and a door-opener to recurring janitorial, and the operators who make it work bid it off measured production rates, not gut feel. The Janitorial Store's Steve Hansen anchors rough cleans at 10-15 cents, finals at 15-30 cents and touch-ups at 6-12 cents per square foot, with a tracked final-clean rate of 150 square feet per hour; OctoClean plans around 200 square feet per person-hour and bills VCT strip-and-finish at 35-45 cents with a $450 minimum. Darian Jarrett turned a $7,083 medical-office bid into roughly $9,000 through $75-per-hour touch-ups and a subbed pressure-wash. Practitioners split on startup gear, Mark Etherton saying no $10K kit is needed while OctoClean calls the work cleaning on steroids, and on whether to touch prevailing-wage public jobs at all. [The Janitorial Store — gTK5pzrNCqg @ 00:01:23]",
       "key_metrics": [
         {
           "label": "Final-Clean Production Rate",
@@ -4825,7 +4829,7 @@
           "value": "150 square feet per hour",
           "confidence": "attributed_practitioner_claim",
           "context": "Steve Hansen's tracked rate for a one-time final clean; a 15,000 sq ft building works out to 100 labor hours",
-          "source": "The Janitorial Store ([gTK5pzrNCqg @ 00:01:23])"
+          "source": "[The Janitorial Store — gTK5pzrNCqg @ 00:01:23]"
         },
         {
           "label": "Post-Construction Square-Foot Pricing Bands",
@@ -4833,7 +4837,7 @@
           "value": "Rough $0.10-$0.15; final $0.15-$0.30; touch-up $0.06-$0.12 per sq ft",
           "confidence": "attributed_practitioner_claim",
           "context": "Average phase pricing from Hansen's research; actual jobs ran from $0.15 up to $1.25 per sq ft",
-          "source": "The Janitorial Store ([RNflg846cs4 @ 00:00:47])"
+          "source": "[The Janitorial Store — RNflg846cs4 @ 00:00:47]"
         },
         {
           "label": "VCT Strip-and-Refinish Rate",
@@ -4841,7 +4845,7 @@
           "value": "$0.35-$0.45 per sq ft with a $450 minimum",
           "confidence": "attributed_practitioner_claim",
           "context": "OctoClean's charged range, flexed for density, finish buildup and access; minimum applies even to a closet",
-          "source": "OctoClean Media ([X3MX2xOshA4 @ 00:05:33])"
+          "source": "[OctoClean Media — X3MX2xOshA4 @ 00:05:33]"
         },
         {
           "label": "First Post-Construction Job Total",
@@ -4849,7 +4853,7 @@
           "value": "$7,083 bid grew to roughly $9,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Darian Jarrett's medical office job after about six invoices covering touch-ups, floor scrubs and a subbed pressure wash",
-          "source": "Darian Jarrett ([c9LRSgPQlvE @ 00:13:36])"
+          "source": "[Darian Jarrett — c9LRSgPQlvE @ 00:13:36]"
         }
       ],
       "sections": [
@@ -5468,7 +5472,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "c0628d68c0b7a4a0"
+      "revision": "3283d2a77be6cd3d"
     },
     {
       "id": "Q9",
@@ -5482,7 +5486,7 @@
       "subtitle": "Swept and Janitorial Manager walkthroughs, timekeeping, alerts and messaging, Scan4Clean QR codes, CleanQC inspections, 2026 software rankings, maximizing software ROI, and using software in sales to win 80% of bids and $200K contracts",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Operators and vendors selling into commercial cleaning agree bids are won on proof, not promises: geofenced clock-ins, translated photo instructions, QR feedback codes, inspection reports and client portals that expose the night shift. Swept's Michael Brown claims an 80% close rate at premium prices and cleaner turnover near 30% against an industry 100-400%. Matt of Commercial Cleaning CEO credits Clean Smarts QR codes and a pre-built client login for a $200,000-a-year contract, after losing a six-figure account without them. Street mechanics include a $15-$20/hour assistant for instant follow-up, a demo account loaded with the prospect's name, a bid calculator showing roughly 40% gross margin, and 10-20% price increases. Reviewers split on platforms: Janitorial Manager for inspections, Connecteam for cheap rostering, Swept as the safe standard.",
+      "executive_summary": "Operators and vendors selling into commercial cleaning agree bids are won on proof, not promises: geofenced clock-ins, translated photo instructions, QR feedback codes, inspection reports and client portals that expose the night shift. Swept's Michael Brown claims an 80% close rate at premium prices and cleaner turnover near 30% against an industry 100-400%. Matt of Commercial Cleaning CEO credits Clean Smarts QR codes and a pre-built client login for a $200,000-a-year contract, after losing a six-figure account without them. Street mechanics include a $15-$20/hour assistant for instant follow-up, a demo account loaded with the prospect's name, a bid calculator showing roughly 40% gross margin, and 10-20% price increases. Reviewers split on platforms: Janitorial Manager for inspections, Connecteam for cheap rostering, Swept as the safe standard. [Contractor Plus — 9IJ1pi5IQ_E @ 00:01:36]",
       "key_metrics": [
         {
           "label": "Contract win rate using a system-led sales pitch",
@@ -5490,7 +5494,7 @@
           "value": "80% of contracts won while selling at a premium price",
           "confidence": "attributed_practitioner_claim",
           "context": "Swept co-founder says closing the owner-cleaner information gap with the app, and proving it in the bid, won 80% of contracts; the lost 20% were price-only buyers left to competitors.",
-          "source": "Swept ([O45aBb4kNlA @ 00:06:14])"
+          "source": "[Swept — O45aBb4kNlA @ 00:06:14]"
         },
         {
           "label": "Annual cleaner turnover on Swept versus industry",
@@ -5498,7 +5502,7 @@
           "value": "About 30% annual turnover vs. 100% to 400% industry-wide",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Brown reports this across tens of thousands of cleaners on Swept, alongside client contract retention he puts at 91 better than industry standards.",
-          "source": "Swept ([lPuBkaocWL8 @ 00:14:04])"
+          "source": "[Swept — lPuBkaocWL8 @ 00:14:04]"
         },
         {
           "label": "Single contract won with QR feedback and client portal",
@@ -5506,7 +5510,7 @@
           "value": "$200,000 per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt credits the Clean Smarts QR feedback system for winning the account, after previously losing a six-figure client that had no timestamped feedback trail.",
-          "source": "Commercial Cleaning CEO ([-DEX3b-m000 @ 00:09:44])"
+          "source": "[Commercial Cleaning CEO — -DEX3b-m000 @ 00:09:44]"
         },
         {
           "label": "Buyers influenced by a cleaner's use of technology",
@@ -5514,7 +5518,7 @@
           "value": "96% of 500+ surveyed business owners said yes",
           "confidence": "attributed_practitioner_claim",
           "context": "Swept survey asking whether, budget aside, a cleaning company's use of technology to improve communication and quality would influence the decision to hire them.",
-          "source": "Swept ([O45aBb4kNlA @ 00:22:09])"
+          "source": "[Swept — O45aBb4kNlA @ 00:22:09]"
         }
       ],
       "sections": [
@@ -6135,7 +6139,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "a4cac23e55ea7759"
+      "revision": "e659b0dc4145608c"
     },
     {
       "id": "Q10",
@@ -6149,7 +6153,7 @@
       "subtitle": "OSHA BBP standard essentials, janitorial and custodian training, PPE, BBP kits, step-by-step blood spill decontamination, Massachusetts training guide, and how to get BBP certified",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Across sixteen trainers, janitorial suppliers, and cleaning-industry operators, the verdict is unanimous: treat every blood, vomit, or unknown spill as infectious, and treat custodians as covered workers, because hygiene-bin service, school vomit, and lobby falls put cleaners against blood daily. The street mechanics are tight: lock off the area, suit up, pull sharps with tools, absorb or solidify, then hit the surface with a 1:10 bleach mix or EPA-registered disinfectant and hold it wet for the labeled dwell time before wiping, bagging, doffing gloves last, washing, and logging the incident. Numbers include a 3-minute bleach dwell, vaccine offers by day 10, 3-year record retention, and sub-$30 annual training for high-turnover crews. Practitioners split on dwell time, one minute courtside versus three on the bottle, on field hand sanitizer, and on 20- versus 30-second washes.",
+      "executive_summary": "Across sixteen trainers, janitorial suppliers, and cleaning-industry operators, the verdict is unanimous: treat every blood, vomit, or unknown spill as infectious, and treat custodians as covered workers, because hygiene-bin service, school vomit, and lobby falls put cleaners against blood daily. The street mechanics are tight: lock off the area, suit up, pull sharps with tools, absorb or solidify, then hit the surface with a 1:10 bleach mix or EPA-registered disinfectant and hold it wet for the labeled dwell time before wiping, bagging, doffing gloves last, washing, and logging the incident. Numbers include a 3-minute bleach dwell, vaccine offers by day 10, 3-year record retention, and sub-$30 annual training for high-turnover crews. Practitioners split on dwell time, one minute courtside versus three on the bottle, on field hand sanitizer, and on 20- versus 30-second washes. [Training Videos — AxPTARAhtdA @ 00:02:50]",
       "key_metrics": [
         {
           "label": "Household Bleach Dilution and Dwell Time",
@@ -6157,7 +6161,7 @@
           "value": "1:10 dilution (2 1/4 cups water + 1/4 cup 5.25% bleach), 3-minute wet dwell",
           "confidence": "attributed_practitioner_claim",
           "context": "Greg at OctoClean mixes household bleach into tap water and keeps the surface wet for three minutes so the disinfectant works properly on a blood spill.",
-          "source": "OctoClean Media ([Z8hsIGjmi_c @ 00:00:59])"
+          "source": "[OctoClean Media — Z8hsIGjmi_c @ 00:00:59]"
         },
         {
           "label": "Hepatitis B Vaccine Offer Deadline",
@@ -6165,7 +6169,7 @@
           "value": "Free vaccine series offered by day 10 of assignment",
           "confidence": "attributed_practitioner_claim",
           "context": "Employers must offer the hepatitis B series free of charge by day 10; workers may accept or formally decline by signing a waiver and can change their mind at any time.",
-          "source": "Training Videos ([AxPTARAhtdA @ 00:04:07])"
+          "source": "[Training Videos — AxPTARAhtdA @ 00:04:07]"
         },
         {
           "label": "Annual Training Volume Under High Turnover",
@@ -6173,7 +6177,7 @@
           "value": "100 employees at 200% turnover = 300 people trained per year; course under $30",
           "confidence": "attributed_practitioner_claim",
           "context": "The Keep It Clean operator sizes annual bloodborne training for a 100-person cleaning company and prices the janitorial course under $30 because of churn.",
-          "source": "Keep It Clean ([8EjRhmcPsz0 @ 00:04:06])"
+          "source": "[Keep It Clean — 8EjRhmcPsz0 @ 00:04:06]"
         },
         {
           "label": "Training Record Retention",
@@ -6181,7 +6185,7 @@
           "value": "3 years, with dates and attendee names",
           "confidence": "attributed_practitioner_claim",
           "context": "Trainers must keep interactive BBP training documentation, including dates and attendee names, on file for three years.",
-          "source": "Training Videos ([AxPTARAhtdA @ 00:04:45])"
+          "source": "[Training Videos — AxPTARAhtdA @ 00:04:45]"
         }
       ],
       "sections": [
@@ -6784,7 +6788,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "44855f6b9d7c78bd"
+      "revision": "3ebb438ce7ae2fde"
     },
     {
       "id": "Q11",
@@ -6798,7 +6802,7 @@
       "subtitle": "W-2 versus 1099 decisions for cleaning teams, misclassification case studies, janitorial bonds, surety bonds and subcontractor default, general liability versus workers comp, and New York workers comp for janitorial contractors",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Cleaning operators, accountants, staffing veterans, and insurance agents converge on one rule: classification is decided by control, not by the label or the form. The IRS behavioral, financial, and relationship tests catch owners who hand 1099 cleaners schedules, supplies, uniforms, and training, and audits typically start when a released worker files for unemployment or an injured one claims workers comp. Street numbers are concrete: janitorial dishonesty bonds run about $100 to $171 a year at the $10,000 to $25,000 level, $328 for a $50,000 bond with 10 employees, and general liability costs $30 to $100 a month for $1 million aggregate. The split is strategic: Commercial Cleaning CEO goes W2 for brand control and retention, Jon Margalit runs an all-1099 network, and Janitorial Coaching Hub subcontracts to survive slow-paying clients.",
+      "executive_summary": "Cleaning operators, accountants, staffing veterans, and insurance agents converge on one rule: classification is decided by control, not by the label or the form. The IRS behavioral, financial, and relationship tests catch owners who hand 1099 cleaners schedules, supplies, uniforms, and training, and audits typically start when a released worker files for unemployment or an injured one claims workers comp. Street numbers are concrete: janitorial dishonesty bonds run about $100 to $171 a year at the $10,000 to $25,000 level, $328 for a $50,000 bond with 10 employees, and general liability costs $30 to $100 a month for $1 million aggregate. The split is strategic: Commercial Cleaning CEO goes W2 for brand control and retention, Jon Margalit runs an all-1099 network, and Janitorial Coaching Hub subcontracts to survive slow-paying clients. [Jon Margalit — 8gbn-TCd4l4 @ 00:04:15]",
       "key_metrics": [
         {
           "label": "Residential Janitorial Bond Premium (5 Employees)",
@@ -6806,7 +6810,7 @@
           "value": "$150 per year for a $15,000 bond; $171 per year for a $25,000 bond",
           "confidence": "attributed_practitioner_claim",
           "context": "One-year term pricing quoted for residential cleaning companies carrying five employees; premium is driven by chosen bond amount and headcount.",
-          "source": "Surety Bonds Direct ([uMW_ZJMW0ZU @ 00:03:46])"
+          "source": "[Surety Bonds Direct — uMW_ZJMW0ZU @ 00:03:46]"
         },
         {
           "label": "Commercial Janitorial Bond Premium (10 Employees)",
@@ -6814,7 +6818,7 @@
           "value": "$328 per year for a $50,000 bond; $547 per year for a $150,000 bond",
           "confidence": "attributed_practitioner_claim",
           "context": "One-year term pricing for commercial cleaning companies, which typically choose bond amounts from about $50,000 up to $250,000 depending on the property.",
-          "source": "Surety Bonds Direct ([uMW_ZJMW0ZU @ 00:04:12])"
+          "source": "[Surety Bonds Direct — uMW_ZJMW0ZU @ 00:04:12]"
         },
         {
           "label": "Starter General Liability Coverage and Cost",
@@ -6822,7 +6826,7 @@
           "value": "$1,000,000 aggregate / $500,000 per occurrence at $30 to $100 per month",
           "confidence": "attributed_practitioner_claim",
           "context": "Minimum general liability recommended for most cleaning business owners, with the monthly cost range reported at the time of filming.",
-          "source": "The Professional Cleaner ([DDLzG49aDvU @ 00:03:20])"
+          "source": "[The Professional Cleaner — DDLzG49aDvU @ 00:03:20]"
         },
         {
           "label": "New York Janitorial Workers Comp Base Rates",
@@ -6830,7 +6834,7 @@
           "value": "$12.31 down to $3.03 (2022, class codes 9026, 9027, 9028)",
           "confidence": "attributed_practitioner_claim",
           "context": "Moderately high base rate or loss cost range for janitorial and building maintenance class codes in New York; more employees and payroll mean significant premiums.",
-          "source": "The Coyle Group - Business Insurance ([HSh0vcHYmUI @ 00:00:56])"
+          "source": "[The Coyle Group - Business Insurance — HSh0vcHYmUI @ 00:00:56]"
         }
       ],
       "sections": [
@@ -7433,7 +7437,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "b130e33750bfa2df"
+      "revision": "81a196f505e0acc5"
     },
     {
       "id": "Q12",
@@ -7447,7 +7451,7 @@
       "subtitle": "Franchise types and economics, how Jani-King makes money, Stratus master franchises, dark-side and not-a-scam perspectives, five things to know before buying, hidden business traps, remote and laptop-run cleaning businesses, Airbnb cleaning, and a $4,200 independent launch",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one point: the contract, not the mop, is the business, and unit franchisees rent it rather than own it. Ex-franchisees AJ Simmons, Mike Mak and Winter, plus franchisor founder Ben Bragg of Clean For A Dream, describe royalty, admin, insurance and finder fees stacking to 15 to 40 percent of billing. They add 3x to 4x finder fees financed as debt, and underbid accounts that push real pay toward $7 an hour. The master side tells a different story: Stratus and Vetted Biz frame master operators as sales-and-support businesses that never clean. Remote-model operators split too. Mike Mak calls laptop residential cleaning a roughly $30-per-job grind and steers toward $3,000 to $5,000 commercial contracts. Logan Robison and MaidThis franchisee Dan run remote turnover operations at 52 percent gross profit and $40K monthly revenue.",
+      "executive_summary": "Practitioners converge on one point: the contract, not the mop, is the business, and unit franchisees rent it rather than own it. Ex-franchisees AJ Simmons, Mike Mak and Winter, plus franchisor founder Ben Bragg of Clean For A Dream, describe royalty, admin, insurance and finder fees stacking to 15 to 40 percent of billing. They add 3x to 4x finder fees financed as debt, and underbid accounts that push real pay toward $7 an hour. The master side tells a different story: Stratus and Vetted Biz frame master operators as sales-and-support businesses that never clean. Remote-model operators split too. Mike Mak calls laptop residential cleaning a roughly $30-per-job grind and steers toward $3,000 to $5,000 commercial contracts. Logan Robison and MaidThis franchisee Dan run remote turnover operations at 52 percent gross profit and $40K monthly revenue. [AJ SIMMONS — Bbay8f0-XFM @ 00:03:28]",
       "key_metrics": [
         {
           "label": "Unit franchise total fee drag",
@@ -7455,7 +7459,7 @@
           "value": "20 to 35 percent of billing, sometimes 40 percent ($1,000 billed nets $600 to $800)",
           "confidence": "attributed_practitioner_claim",
           "context": "Royalty near 10 percent, marketing 2 to 10 percent, admin and collection 5 to 10 percent, plus insurance, stacked on unit franchise billing",
-          "source": "Commercial Cleaning CEO ([xqw9zag57Uk @ 00:05:18])"
+          "source": "[Commercial Cleaning CEO — xqw9zag57Uk @ 00:05:18]"
         },
         {
           "label": "Finder fee per new account",
@@ -7463,7 +7467,7 @@
           "value": "4x monthly account value ($40,000 on a $10K-per-month account)",
           "confidence": "attributed_practitioner_claim",
           "context": "Every new account was charged at four times its monthly billing, on top of a $15,000 buy-in for $2,000 a month in volume",
-          "source": "Mike Mak ([6MDrTK46_8g @ 00:04:31])"
+          "source": "[Mike Mak — 6MDrTK46_8g @ 00:04:31]"
         },
         {
           "label": "Effective franchisee hourly wage",
@@ -7471,7 +7475,7 @@
           "value": "About $7 per hour (roughly 100 hours worked for a $705 payout)",
           "confidence": "attributed_practitioner_claim",
           "context": "A $705 monthly payout on a 5-night account should take 24 to 44 hours at $16 to $30 per hour, but franchisees actually work about 100 hours",
-          "source": "Clean For A Dream ([fs86ZhCBfJ8 @ 00:51:00])"
+          "source": "[Clean For A Dream — fs86ZhCBfJ8 @ 00:51:00]"
         },
         {
           "label": "Remote residential owner take per job",
@@ -7479,7 +7483,7 @@
           "value": "About $30 per job on a $225 clean",
           "confidence": "attributed_practitioner_claim",
           "context": "A $90 owner split shrinks after $40 to $50 customer acquisition, card fees, software, insurance, refunds and recleans",
-          "source": "Mike Mak ([kbRmM3sctgA @ 00:03:13])"
+          "source": "[Mike Mak — kbRmM3sctgA @ 00:03:13]"
         }
       ],
       "sections": [
@@ -8100,11 +8104,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "8b2ebcb766356a9c"
+      "revision": "df385a6ffc53fe33"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74034,
+  "total_word_count": 74108,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol028_commercial_cleaning_contracts_corpus.json.",
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:47Z"
 }

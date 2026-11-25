@@ -60,7 +60,7 @@
   "title": "BUSINESS ACQUISITION",
   "subtitle": "Buy Cash Flow, Not Hope: Source Belly to Belly, Pay 2.5-4.5x Earnings, Clear SBA 7(a) at 1.25x DSCR, Prove Every Add-Back With a QoE, Lock the Working Capital Peg, and Stabilize Before You Accelerate",
   "chapter_count": 12,
-  "total_word_count": 74376,
+  "total_word_count": 74455,
   "expert_youtube_link_count": 208,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:46Z",
+  "provenance_verification": {
+    "volume_id": "vol-027-business-acquisition",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "7ea2f4aba7af23362aacf5b67773d3accc068fb4189488d1679fae1e107152ec",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners from HBS, Booth, INSEAD, the brokerage desk and the M&A bar converge on one thesis: buy a cash-flowing sma",
+        "references": [
+          {
+            "channel": "Acquiring Minds",
+            "video_id": "c1OtHjDpymM",
+            "cited_sec": 360,
+            "ceil_bound": 5009,
+            "lexical_overlap": 21
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Average ETA Return on Investment 34% average ROI versus about 9-10% for the stock market Stanford data cited at the Will",
+        "references": [
+          {
+            "channel": "Joel Ankney",
+            "video_id": "cl31TiHq92Y",
+            "cited_sec": 383,
+            "ceil_bound": 2682,
+            "lexical_overlap": 9
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Small-Firm Multiple Discount $1M EBITDA sells for about $4M; $10M EBITDA sells for $100M at 10x Ruback and Yudkoff on sm",
+        "references": [
+          {
+            "channel": "Acquiring Minds",
+            "video_id": "c1OtHjDpymM",
+            "cited_sec": 457,
+            "ceil_bound": 5009,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "SBA Default Rate vs Startup Failure 2% SBA default rate versus 20% startup failure in year one Dallas M&A attorney Kevin",
+        "references": [
+          {
+            "channel": "Kevin Henderson",
+            "video_id": "YXFpxJrIjD0",
+            "cited_sec": 513,
+            "ceil_bound": 565,
+            "lexical_overlap": 9
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Search Fund Loss Distribution About 20% partial loss and 10% total loss; search fund IRR 25-35% versus VC 13-15% INSEAD ",
+        "references": [
+          {
+            "channel": "INSEAD",
+            "video_id": "i7FBr84AUfY",
+            "cited_sec": 475,
+            "ceil_bound": 562,
+            "lexical_overlap": 14
+          }
+        ]
+      }
+    ]
+  }
 }

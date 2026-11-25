@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the card float is free leverage only for operators who never let interest accrue: issuers already profit on 2 to 3% swipe fees, and about $15 billion a year moves from revolvers to pay-in-full cardholders. Joey of Amazon FBA runs $277,000 in card credit, $142,000 of it at 0%, spacing intros six months apart and clearing charge cards every 30 days. Jack McColl's prep playbook seasons bank relationships for 30 to 60 days, applies to Amex after 7:00 p.m. Eastern, and targets Elan's 18-month 0% cards at up to $50,000. Velocity-banking teachers push paychecks onto high-APR cards to crush the average daily balance. Disagreement centers on rewards, with Grant Rudow warning points can lose 90% of value, and on charge-card traps after Amex slashed Joey's limits.
+Practitioners agree the card float is free leverage only for operators who never let interest accrue: issuers already profit on 2 to 3% swipe fees, and about $15 billion a year moves from revolvers to pay-in-full cardholders. Joey of Amazon FBA runs $277,000 in card credit, $142,000 of it at 0%, spacing intros six months apart and clearing charge cards every 30 days. Jack McColl's prep playbook seasons bank relationships for 30 to 60 days, applies to Amex after 7:00 p.m. Eastern, and targets Elan's 18-month 0% cards at up to $50,000. Velocity-banking teachers push paychecks onto high-APR cards to crush the average daily balance. Disagreement centers on rewards, with Grant Rudow warning points can lose 90% of value, and on charge-card traps after Amex slashed Joey's limits. [Grant Rudow — D6wFVrnYqb4 @ 00:13:12]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Total Business Card Credit Stack | $277,000 total; almost $142,000 at 0% expiring June 2027 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joey \| Amazon FBA ([tKw8SljNcPE @ 00:10:37]) |
-| Elan 0% Window and Single-Card Limit | 18 months at 0%; up to $50,000 per card | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jack McColl ([c5MGulNCfZ8 @ 00:06:29]) |
-| Velocity Banking Cycle Interest | About $7.87 on a $500 residual at 19% APR over 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Stephen Smith ([bYSi0VFWtpg @ 00:07:22]) |
-| Annual Revolver-to-Rewards Transfer | About $15 billion per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mogulnomics ([nzZ8nwy2xSY @ 00:03:29]) |
+| Total Business Card Credit Stack | $277,000 total; almost $142,000 at 0% expiring June 2027 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joey \| [Amazon FBA — tKw8SljNcPE @ 00:10:37] |
+| Elan 0% Window and Single-Card Limit | 18 months at 0%; up to $50,000 per card | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jack McColl — c5MGulNCfZ8 @ 00:06:29] |
+| Velocity Banking Cycle Interest | About $7.87 on a $500 residual at 19% APR over 30 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Stephen Smith — bYSi0VFWtpg @ 00:07:22] |
+| Annual Revolver-to-Rewards Transfer | About $15 billion per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mogulnomics — nzZ8nwy2xSY @ 00:03:29] |
 
 ## The Practitioner Consensus: Float Is Free Leverage Only When the Bank Never Collects Interest
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Acquira's TreeWalk QoE desk, John Colley, Elliott Holland, CandiMentor, and lender-focused QoE shops agree that the purchase price is a multiple of EBITDA, so the QoE exists to prove which earnings are real, recurring, and transferable. Every add-back needs an invoice, payroll record, or genuine one-time event, and a cost recurring three years running gets rejected. Street mechanics start with proof of cash tied to bank statements and tax returns, run a three-column bridge from reported to normalized EBITDA, and set a debt-free, cash-free working capital peg from monthly data. Colley's Summit case shows a $2.3 million gap becoming $23 million at 10x; TreeWalk reports roughly half of QoEs come back clean and 20 to 25% kill the deal. Practitioners split on cost and scope, from $12,000 fixed-fee reports to $500,000 Big Four engagements.
+Practitioners from Acquira's TreeWalk QoE desk, John Colley, Elliott Holland, CandiMentor, and lender-focused QoE shops agree that the purchase price is a multiple of EBITDA, so the QoE exists to prove which earnings are real, recurring, and transferable. Every add-back needs an invoice, payroll record, or genuine one-time event, and a cost recurring three years running gets rejected. Street mechanics start with proof of cash tied to bank statements and tax returns, run a three-column bridge from reported to normalized EBITDA, and set a debt-free, cash-free working capital peg from monthly data. Colley's Summit case shows a $2.3 million gap becoming $23 million at 10x; TreeWalk reports roughly half of QoEs come back clean and 20 to 25% kill the deal. Practitioners split on cost and scope, from $12,000 fixed-fee reports to $500,000 Big Four engagements. [John Colley | The Investment Banking Practitioner — zQE4R-z6Yww @ 00:05:50]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| QoE Outcome Split Across 50+ Deals | 45-50% clean; 20-25% deal-killers; ~20% gray-area renegotiation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Acquira ([g_fy5eeJpHE @ 00:27:49]) |
-| Small-Business QoE Fixed-Fee Pricing Tiers | $12,000-$15,000 (<$2.5M revenue); $14,000-$20,000/$23,000 (<$10M EV); $25,000+ (>$10M EV) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chris Barrett, CPA ([36OTOiIXSrk @ 00:01:31]) |
-| Summit Normalization Gap And Price Swing | $18.5M reported to $16.2M normalized; $2.3M gap = $23M at 10x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Colley \| The Investment Banking Practitioner ([zQE4R-z6Yww @ 00:03:17]) |
-| Lender Minimum Debt Service Coverage | At least 1.25x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | QoE and Financial Modeling Practice ([SBILxsNgW-o @ 00:01:02]) |
+| QoE Outcome Split Across 50+ Deals | 45-50% clean; 20-25% deal-killers; ~20% gray-area renegotiation | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Acquira — g_fy5eeJpHE @ 00:27:49] |
+| Small-Business QoE Fixed-Fee Pricing Tiers | $12,000-$15,000 (<$2.5M revenue); $14,000-$20,000/$23,000 (<$10M EV); $25,000+ (>$10M EV) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chris Barrett, CPA — 36OTOiIXSrk @ 00:01:31] |
+| Summit Normalization Gap And Price Swing | $18.5M reported to $16.2M normalized; $2.3M gap = $23M at 10x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | John Colley \| [The Investment Banking Practitioner — zQE4R-z6Yww @ 00:03:17] |
+| Lender Minimum Debt Service Coverage | At least 1.25x | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [QoE and Financial Modeling Practice — SBILxsNgW-o @ 00:01:02] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Brokerage owners agree that the agent makes the company. They recruit experienced producers, sell value instead of the cheapest split, and scale slowly, because brokerages fail from carrying too many costs too soon. Garth Ward seeded Park Place with a coffee-shop event where 10+ agents signed on day one, then grew to 137 agents and 4 offices. Even so, he ran at about 10% margins and rebuilt pricing from a 90/10 split with a $15K cap to 70/30 with a $500 transaction fee and a 2.25% servicing fee. Jim Remley abandoned new-agent seminars after 87% attrition and switched to targeting $2-10M producers. Joe Mendoza calls a $500 flat fee a model for going broke without ancillary revenue. Practitioners split on boutique versus franchise, where franchise fees run 3% to 8% off the top. They also split on whether social media or prospecting calls drive revenue.
+Brokerage owners agree that the agent makes the company. They recruit experienced producers, sell value instead of the cheapest split, and scale slowly, because brokerages fail from carrying too many costs too soon. Garth Ward seeded Park Place with a coffee-shop event where 10+ agents signed on day one, then grew to 137 agents and 4 offices. Even so, he ran at about 10% margins and rebuilt pricing from a 90/10 split with a $15K cap to 70/30 with a $500 transaction fee and a 2.25% servicing fee. Jim Remley abandoned new-agent seminars after 87% attrition and switched to targeting $2-10M producers. Joe Mendoza calls a $500 flat fee a model for going broke without ancillary revenue. Practitioners split on boutique versus franchise, where franchise fees run 3% to 8% off the top. They also split on whether social media or prospecting calls drive revenue. [Mike Sherrard — OFzI2gK-nps @ 00:33:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Brokerage Profit Margin at Scale | Around 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike Sherrard ([OFzI2gK-nps @ 00:33:14]) |
-| New-Agent Recruiting Attrition | 87% attrition, roughly 1 in 10 retained | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smart Agents ([YKfvldXPHWw @ 00:08:38]) |
-| Business Sale Cycle and Capacity | 7-month average sale, 5 deals at a time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Business Broker Growth ([7jkOz9WXEh8 @ 00:22:08]) |
-| Franchise Fee Off the Top | 3% to 6%, up to 8% of every commission | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jesse Ebner ([6cCUTLOmNIE @ 00:01:16]) |
+| Brokerage Profit Margin at Scale | Around 10% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mike Sherrard — OFzI2gK-nps @ 00:33:14] |
+| New-Agent Recruiting Attrition | 87% attrition, roughly 1 in 10 retained | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smart Agents — YKfvldXPHWw @ 00:08:38] |
+| Business Sale Cycle and Capacity | 7-month average sale, 5 deals at a time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Business Broker Growth — 7jkOz9WXEh8 @ 00:22:08] |
+| Franchise Fee Off the Top | 3% to 6%, up to 8% of every commission | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jesse Ebner — 6cCUTLOmNIE @ 00:01:16] |
 
 ## Section 1: The Practitioner Consensus
 

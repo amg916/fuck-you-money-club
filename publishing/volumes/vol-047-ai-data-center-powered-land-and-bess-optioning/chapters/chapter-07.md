@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the large power transformer is the gating item for AI data center power. DOE-cited lead times run 3 to 4 years, Ryne Ogren quotes 2 to 3 years, and APG's Dan Girard quotes 122 weeks. The consensus mechanics are owned substations, interconnected or 2N redundant paths instead of radial single-source feeds, and early utility engagement. In the field, Keentel Engineering gates design at 30-60-90-IFC and puts the risk window between 30% and 60%. Keentel also warns that ERCOT SB6 loads above 75 MW must deliver PSCAD models, ride-through curves and harmonic data. APG compresses schedules with prebuilt control houses, reserved queue spots, roughly 40-week breakers and 345 kV designs built on 230 kV products. The practitioners split on three points: Ogren says substation proximity "has never affected us," Critical Systems warns that premature orders create costly problems, and TechTrainerNJ trades dual-utility feeds for diesel backup.
+Practitioners agree the large power transformer is the gating item for AI data center power. DOE-cited lead times run 3 to 4 years, Ryne Ogren quotes 2 to 3 years, and APG's Dan Girard quotes 122 weeks. The consensus mechanics are owned substations, interconnected or 2N redundant paths instead of radial single-source feeds, and early utility engagement. In the field, Keentel Engineering gates design at 30-60-90-IFC and puts the risk window between 30% and 60%. Keentel also warns that ERCOT SB6 loads above 75 MW must deliver PSCAD models, ride-through curves and harmonic data. APG compresses schedules with prebuilt control houses, reserved queue spots, roughly 40-week breakers and 345 kV designs built on 230 kV products. The practitioners split on three points: Ogren says substation proximity "has never affected us," Critical Systems warns that premature orders create costly problems, and TechTrainerNJ trades dual-utility feeds for diesel backup. [Critical Systems Explained — uEz7S-WjHG0 @ 00:08:58]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Large Transformer Lead Time (EPC Quote) | 122 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REsource Labs ([lFIWqD0EAkM @ 00:09:23]) |
-| Fast-Track Substation Build | Under 6 months vs. 1.5 to 2 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | REsource Labs ([lFIWqD0EAkM @ 00:03:28]) |
-| ERCOT SB6 Large-Load Threshold | Above 75 MW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Keentel Engineering ([u_aIABsRd0A @ 00:02:11]) |
-| Weak-Grid Short-Circuit Ratio After Line Trip | About 3.9; controllers unstable below 3 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Keentel Engineering ([u_aIABsRd0A @ 00:03:52]) |
+| Large Transformer Lead Time (EPC Quote) | 122 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REsource Labs — lFIWqD0EAkM @ 00:09:23] |
+| Fast-Track Substation Build | Under 6 months vs. 1.5 to 2 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [REsource Labs — lFIWqD0EAkM @ 00:03:28] |
+| ERCOT SB6 Large-Load Threshold | Above 75 MW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keentel Engineering — u_aIABsRd0A @ 00:02:11] |
+| Weak-Grid Short-Circuit Ratio After Line Trip | About 3.9; controllers unstable below 3 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keentel Engineering — u_aIABsRd0A @ 00:03:52] |
 
 ## 1. The Practitioner Consensus
 

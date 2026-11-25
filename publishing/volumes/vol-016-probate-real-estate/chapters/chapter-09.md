@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Probate mail operators converge on three rules: hit the lead first, stay in front of it for five to six touches or longer, and open with help rather than condolences. The numbers they cite are specific. PRINTgenie's beta logged 8.9% first-touch response against a 0.7-2% industry norm. Hand-addressed greeting-card envelopes pull about 2% versus under 1% for #10 envelopes and postcards. A full first-class drip runs about $5 per recipient. One Dallas-Fort Worth operator pays $2,200 a month for 1,100 records and mines the out-of-state heirs. The fights are just as concrete: postcards as dead weight versus acceptable later touches, scrubbing non-real-estate leads versus calling every one, one optional follow-up letter versus two years of letters, and outbound pre-probate mail versus inbound-only Facebook audiences.
+Probate mail operators converge on three rules: hit the lead first, stay in front of it for five to six touches or longer, and open with help rather than condolences. The numbers they cite are specific. PRINTgenie's beta logged 8.9% first-touch response against a 0.7-2% industry norm. Hand-addressed greeting-card envelopes pull about 2% versus under 1% for #10 envelopes and postcards. A full first-class drip runs about $5 per recipient. One Dallas-Fort Worth operator pays $2,200 a month for 1,100 records and mines the out-of-state heirs. The fights are just as concrete: postcards as dead weight versus acceptable later touches, scrubbing non-real-estate leads versus calling every one, one optional follow-up letter versus two years of letters, and outbound pre-probate mail versus inbound-only Facebook audiences. [All The Leads — 6iVpjQj9wjc @ 00:02:48]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| First-Touch Response on Event-Triggered Mail | 8.9% (about 9%) versus an industry standard of 0.7% to 2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PRINTgenie ([FfQ1DIK5kHE @ 00:05:57]) |
-| Greeting-Card Envelope Response Rate | About 2%, versus under 1% for #10 envelopes and postcards | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | All The Leads ([6iVpjQj9wjc @ 00:02:48]) |
-| Probate List Spend and Volume | $2,200 per month for 1,100 records across 13 counties | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([pgW-G0oZoa4 @ 00:02:44]) |
-| Full Probate Drip Cost per Recipient | About $5 per recipient over roughly 112 days, first class | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Probate Mastery ([IRtAt7-sQHc @ 00:28:01]) |
+| First-Touch Response on Event-Triggered Mail | 8.9% (about 9%) versus an industry standard of 0.7% to 2% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PRINTgenie — FfQ1DIK5kHE @ 00:05:57] |
+| Greeting-Card Envelope Response Rate | About 2%, versus under 1% for #10 envelopes and postcards | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [All The Leads — 6iVpjQj9wjc @ 00:02:48] |
+| Probate List Spend and Volume | $2,200 per month for 1,100 records across 13 counties | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — pgW-G0oZoa4 @ 00:02:44] |
+| Full Probate Drip Cost per Recipient | About $5 per recipient over roughly 112 days, first class | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Probate Mastery — IRtAt7-sQHc @ 00:28:01] |
 
 ## The Practitioner Consensus
 

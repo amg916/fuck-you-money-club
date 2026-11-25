@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Alfred Taren, Eric Richardson, and Nakia describe the same operating chain: find surplus, locate the entitled person, earn their trust, and move the claim. Richardson teaches free county lists and free skip tracing, with contingency fees commonly described as 15%–30%. Sean reports roughly $300,000 recovered and $80,000 in fees across 12 deals; Matthew reports eight contracts and approximately $60,000 expected, not collected. Their playbooks diverge on preparation, marketing, staffing, and payment control. BizMove builds around AI and a website; Taren puts calls ahead of branding. Deceased-owner work ranges from deed-and-death-date analysis to attorney-led probate. Anthony's missing-ID problem, Fullmer's late-arriving first-year income, and Shawn Bougie's 46-email probate case show why signed agreements, recovery totals, and spendable earnings are different milestones.
+Alfred Taren, Eric Richardson, and Nakia describe the same operating chain: find surplus, locate the entitled person, earn their trust, and move the claim. Richardson teaches free county lists and free skip tracing, with contingency fees commonly described as 15%–30%. Sean reports roughly $300,000 recovered and $80,000 in fees across 12 deals; Matthew reports eight contracts and approximately $60,000 expected, not collected. Their playbooks diverge on preparation, marketing, staffing, and payment control. BizMove builds around AI and a website; Taren puts calls ahead of branding. Deceased-owner work ranges from deed-and-death-date analysis to attorney-led probate. Anthony's missing-ID problem, Fullmer's late-arriving first-year income, and Shawn Bougie's 46-email probate case show why signed agreements, recovery totals, and spendable earnings are different milestones. [Money Making Juggernaut — lLLfdrFLXFA @ 00:09:53]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Sean's recovered funds and success fees | About $300,000 recovered; $80,000 in success fees; 12 deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([1uIxpXmBzuU @ 00:04:24]) |
-| Matthew's early contracted pipeline | Eight under contract; roughly $60,000 expected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nick Fullmer- Overage Syndicate ([vd__NHmQYgM @ 00:03:28]) |
-| Christopher's first-year success fees | Over six figures | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([uhyVFTeepew @ 00:00:33]) |
-| Researcher partner's projected probate payout | 40% of net; approximately $14,000 or more expected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SurplusFundsRiches ([fzvvdAGwCBM @ 00:01:45]) |
+| Sean's recovered funds and success fees | About $300,000 recovered; $80,000 in success fees; 12 deals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — 1uIxpXmBzuU @ 00:04:24] |
+| Matthew's early contracted pipeline | Eight under contract; roughly $60,000 expected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nick Fullmer- Overage Syndicate — vd__NHmQYgM @ 00:03:28] |
+| Christopher's first-year success fees | Over six figures | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — uhyVFTeepew @ 00:00:33] |
+| Researcher partner's projected probate payout | 40% of net; approximately $14,000 or more expected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SurplusFundsRiches — fzvvdAGwCBM @ 00:01:45] |
 
 ## The Practitioner Consensus
 

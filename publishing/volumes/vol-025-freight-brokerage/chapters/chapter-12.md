@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Freight brokerage practitioners agree on the liability map. Under the Carmack Amendment the motor carrier is automatically liable. Brokers sit outside Carmack and are governed by contract. A broker's contingent cargo policy only ever matches what the carrier already carries, and Freight 360 reports one contingent payout, $17,000, in 45 years at Peerless Road Warrior Logistics. The street mechanics are documentary: a written claim with a dollar figure and commercial invoice, the 30-day acknowledgment and 120-day disposition clocks, agent-emailed confirmation that excluded commodities are covered, and CIF-plus-10% valuation on international cargo. Carrier liability is a floor, and Cargolinked shows a $300,000 container returning about $22,000. The disagreements are over three questions: whether contingent is 'fake insurance' or a product that has come a long way, how long claimants really have to file, and whether shippers must prove carrier negligence.
+Freight brokerage practitioners agree on the liability map. Under the Carmack Amendment the motor carrier is automatically liable. Brokers sit outside Carmack and are governed by contract. A broker's contingent cargo policy only ever matches what the carrier already carries, and Freight 360 reports one contingent payout, $17,000, in 45 years at Peerless Road Warrior Logistics. The street mechanics are documentary: a written claim with a dollar figure and commercial invoice, the 30-day acknowledgment and 120-day disposition clocks, agent-emailed confirmation that excluded commodities are covered, and CIF-plus-10% valuation on international cargo. Carrier liability is a floor, and Cargolinked shows a $300,000 container returning about $22,000. The disagreements are over three questions: whether contingent is 'fake insurance' or a product that has come a long way, how long claimants really have to file, and whether shippers must prove carrier negligence. [Freight 360 — qTcDOmwZMjI @ 00:14:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Contingent cargo payouts in 45 years | 1 claim paid, $17,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Freight 360 ([qTcDOmwZMjI @ 00:14:27]) |
-| Federal claim processing clock | 30 days to acknowledge, 120 days to pay, deny, or compromise | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LOGISTICS RISK EXPERT by Cassandra Gaines ([Ig6sI3O1a14 @ 00:05:11]) |
-| Carrier payout on a $300,000 ocean container loss | About $22,000, roughly 7% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cargolinked ([rbmdGEpBKCI @ 00:00:01]) |
-| Theft response window | 24 to 48 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CargoRex ([xQYjaYAvyms @ 00:13:43]) |
+| Contingent cargo payouts in 45 years | 1 claim paid, $17,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Freight 360 — qTcDOmwZMjI @ 00:14:27] |
+| Federal claim processing clock | 30 days to acknowledge, 120 days to pay, deny, or compromise | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LOGISTICS RISK EXPERT by Cassandra Gaines — Ig6sI3O1a14 @ 00:05:11] |
+| Carrier payout on a $300,000 ocean container loss | About $22,000, roughly 7% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cargolinked — rbmdGEpBKCI @ 00:00:01] |
+| Theft response window | 24 to 48 hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CargoRex — xQYjaYAvyms @ 00:13:43] |
 
 ## Section 1: The Practitioner Consensus
 

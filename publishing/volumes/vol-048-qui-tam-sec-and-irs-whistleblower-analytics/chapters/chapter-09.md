@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-SEC whistleblower practitioners agree on the core gate: voluntarily hand over original information that drives sanctions above $1 million and collect 10 to 30 percent. They also agree insiders need counsel and an SEC-first route: anonymity requires an attorney, Digital Realty strips Dodd-Frank retaliation protection from anyone who reports only internally, and internal hotlines can expose the insider first. The mechanics run on Form TCR, a 120-day window after internal or other-agency reports, heavy ongoing assistance, and a self-policed claim after the notice of covered action posts. The funnel is brutal: 68 awards from over 18,000 fiscal 2023 tips, then 31 straight denials. Practitioners split on internal reporting, which earns a plus factor under the award rules per Andrew Feller, while Brown, LLC warns compliance lines get insiders fired.
+SEC whistleblower practitioners agree on the core gate: voluntarily hand over original information that drives sanctions above $1 million and collect 10 to 30 percent. They also agree insiders need counsel and an SEC-first route: anonymity requires an attorney, Digital Realty strips Dodd-Frank retaliation protection from anyone who reports only internally, and internal hotlines can expose the insider first. The mechanics run on Form TCR, a 120-day window after internal or other-agency reports, heavy ongoing assistance, and a self-policed claim after the notice of covered action posts. The funnel is brutal: 68 awards from over 18,000 fiscal 2023 tips, then 31 straight denials. Practitioners split on internal reporting, which earns a plus factor under the award rules per Andrew Feller, while Brown, LLC warns compliance lines get insiders fired. [Brown, LLC - A Premier Whistleblower Law Firm — 0_sJP-wJPRc @ 00:02:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| FY2023 Award Conversion Rate | 68 awards from 18,000+ tips; roughly 1 award per 265 tips | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brown, LLC - A Premier Whistleblower Law Firm ([0_sJP-wJPRc @ 00:03:35]) |
-| Record Single SEC Award | $279 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brown, LLC - A Premier Whistleblower Law Firm ([b9I9BCtPjzw @ 00:00:21]) |
-| Consecutive Award Denials | 31 denials in a row; about 1 in 2.1 billion on coin-flip odds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brown, LLC - A Premier Whistleblower Law Firm ([0_sJP-wJPRc @ 00:03:54]) |
-| Cumulative Program Payouts | 153 whistleblowers paid a combined $816 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Phillips & Cohen LLP ([j2GyHTrfNTE @ 00:14:51]) |
+| FY2023 Award Conversion Rate | 68 awards from 18,000+ tips; roughly 1 award per 265 tips | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brown, LLC - A Premier Whistleblower Law Firm — 0_sJP-wJPRc @ 00:03:35] |
+| Record Single SEC Award | $279 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brown, LLC - A Premier Whistleblower Law Firm — b9I9BCtPjzw @ 00:00:21] |
+| Consecutive Award Denials | 31 denials in a row; about 1 in 2.1 billion on coin-flip odds | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brown, LLC - A Premier Whistleblower Law Firm — 0_sJP-wJPRc @ 00:03:54] |
+| Cumulative Program Payouts | 153 whistleblowers paid a combined $816 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Phillips & Cohen LLP — j2GyHTrfNTE @ 00:14:51] |
 
 ## Section 1: The Practitioner Consensus
 

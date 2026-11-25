@@ -40,7 +40,7 @@
       ],
       "caption": "Protection check, deadline discipline, negotiation, evidence, and offer pricing form the entry path into federal IDR.",
       "assumptions_note": "Step order reflects the sequence of operator gates and pro-tips as reported; dollar figures come from a single self-funded anesthesia case and are not presented as typical.",
-      "note": "Attributed to CMSHHSgov (aQ87InetyaA), PYA, PC (j1DGgPw1__E), and Jentry Harris (LNSPlo2_U3c)."
+      "note": "Attributed to CMSHHSgov (aQ87InetyaA), PYA, PC (j1DGgPw1__E), and Jentry Harris (LNSPlo2_U3c). [Jentry Harris — LNSPlo2_U3c @ 00:02:13]"
     },
     {
       "diagram_id": "diag-02-idr-volume-vs-expectation",
@@ -87,7 +87,7 @@
       ],
       "caption": "Actual IDR filings ran orders of magnitude above the annual case count regulators planned for.",
       "assumptions_note": "Stages are a descending ladder of separately reported counts, not a single cohort flowing between stages; the 5M figure is one operator's run rate.",
-      "note": "Attributed to Long Reads, Explained (cSaC2n-3r9o) for 2025 filings and to employer, payer-analytics, and provider-filer practitioners including Zelis Healthcare (lhoUoQSpOCg) and HaloMD."
+      "note": "Attributed to Long Reads, Explained (cSaC2n-3r9o) for 2025 filings and to employer, payer-analytics, and provider-filer practitioners including Zelis Healthcare (lhoUoQSpOCg) and HaloMD. [Top Hospitals USA — eDCqqjk5fqk @ 00:02:35]"
     },
     {
       "diagram_id": "diag-03-ppdr-eligibility-waterfall",
@@ -135,7 +135,7 @@
       ],
       "caption": "A $300 estimate against an $850 bill exceeds the $400 per-provider threshold, qualifying for PPDR within 120 days for a $25 fee.",
       "assumptions_note": "Intermediate results are simple subtraction of the reported $850, $300, $400, and $25 figures; collections and late-fee accrual are suspended while the case is pending.",
-      "note": "Attributed to CMSHHSgov (RRI2VT8QiiI) for the threshold, example, and fee, and DAS Health (e5b1ICVPSZs) for the collections freeze."
+      "note": "Attributed to CMSHHSgov (RRI2VT8QiiI) for the threshold, example, and fee, and DAS Health (e5b1ICVPSZs) for the collections freeze. [DAS Health — e5b1ICVPSZs @ 00:42:00]"
     },
     {
       "diagram_id": "diag-04-surprise-bill-dollar-ranges",
@@ -183,7 +183,7 @@
       ],
       "caption": "The helicopter is protected and the road is not, while a Help Desk complaint can erase the illegal portion of an in-network facility bill.",
       "assumptions_note": "Each bar is a separate reported case or rule; min and max mark the low and high dollar points of that case, and typical marks the amount the patient faced or recovered.",
-      "note": "Attributed to AS DESIGNED | Risk & Insurance Stories (w_lpas-cNkc), Bill Fighter (OWN7CBskcIQ), and Law Unpacked (0NouMpFWLHI)."
+      "note": "Attributed to AS DESIGNED | Risk & Insurance Stories (w_lpas-cNkc), Bill Fighter (OWN7CBskcIQ), and Law Unpacked (0NouMpFWLHI). [Welcome to The Patient Blueprint. — 3OCpShEAIJs @ 00:01:25]"
     },
     {
       "diagram_id": "diag-05-operations-rule-filing-gates",
@@ -219,7 +219,7 @@
       ],
       "caption": "The May 28, 2026 operations final rule changes the plumbing, and each gate guards against an expired or rejected case.",
       "assumptions_note": "The batch cap applies to open negotiations starting on or after November 1, 2026; practitioners split on whether the prior cap was 25 or unlimited.",
-      "note": "Attributed to The Phia Group, LLC (ksxW878eWWk), Xpert Billing Talk (g3C-DoM_9CI), and HaloMD (of6CD7esHY0)."
+      "note": "Attributed to The Phia Group, LLC (ksxW878eWWk), Xpert Billing Talk (g3C-DoM_9CI), and HaloMD (of6CD7esHY0). [HaloMD — of6CD7esHY0 @ 00:30:03]"
     },
     {
       "diagram_id": "diag-06-remittance-posting-cell",
@@ -256,7 +256,7 @@
       ],
       "caption": "The operator who reads group codes, CARCs, and RARCs controls cash, and no EFT is posted without its remittance.",
       "assumptions_note": "Role split is an editorial grouping of reported tasks; the $200 billed, $80 CO45, $100 PR1, $20 paid example illustrates the balance check.",
-      "note": "Attributed to Health Weave RCM LLC (bPFE9F4Y_Y4), The Claim Game X Practice Solutions (FE6Ns41GFH0), AarkNine Healthcare (3HP5mg0UdCw), and EDI PowerTools by EMS Healthcare Informatics (JfPjIRaIz-o)."
+      "note": "Attributed to Health Weave RCM LLC (bPFE9F4Y_Y4), The Claim Game X Practice Solutions (FE6Ns41GFH0), AarkNine Healthcare (3HP5mg0UdCw), and EDI PowerTools by EMS Healthcare Informatics (JfPjIRaIz-o). [InfiMed Health — uO7nW5fy5Y4 @ 00:02:06]"
     },
     {
       "diagram_id": "diag-07-oon-payment-bands",
@@ -293,7 +293,7 @@
       ],
       "caption": "Money in federal IDR is won or lost at the screen, so eligibility checks precede the push from 15-17% toward 45-55% of charges.",
       "assumptions_note": "Bands come from audit splits and filer targets; separately, Staffingly reports an 88% win rate with awards averaging 450% of QPA.",
-      "note": "Attributed to Adam Cartabiano on Ryan Downs (7lqb5ev54mA) and Staffingly, Inc (ASHyX7v13Eo)."
+      "note": "Attributed to Adam Cartabiano on Ryan Downs (7lqb5ev54mA) and Staffingly, Inc (ASHyX7v13Eo). [Staffingly, Inc — ASHyX7v13Eo @ 00:02:33]"
     },
     {
       "diagram_id": "diag-08-back-end-automation-roadmap",
@@ -329,7 +329,7 @@
       ],
       "caption": "AI agents draft, verify, and route while humans review, sign, and handle exceptions.",
       "assumptions_note": "The four-week sequence is an editorial ordering of reported gates; OpenBots claims ROI turns positive by month 3 to 4.",
-      "note": "Attributed to OpenBots (ZpELLvKSrF8), Practical Data Solutions - Healthcare Analytics (4SW5Ihdk8ps), AGS Health (x0zeGvoXqsc), and HealthLeaders Media (BKBNIfZ081U)."
+      "note": "Attributed to OpenBots (ZpELLvKSrF8), Practical Data Solutions - Healthcare Analytics (4SW5Ihdk8ps), AGS Health (x0zeGvoXqsc), and HealthLeaders Media (BKBNIfZ081U). [AGS Health — x0zeGvoXqsc @ 00:06:15]"
     }
   ]
 }

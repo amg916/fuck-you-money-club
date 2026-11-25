@@ -62,7 +62,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[People Locator Skip Tracing — mZfLBxhYGpw @ 00:01:00]"
     },
     {
       "id": "distressed_asset_recovery",
@@ -92,7 +93,8 @@
           "detection_metric": "County/state rejection notice rate and days-to-payout variance",
           "fallback": "Diversify across multi-state dockets and use attorney-backed filing partnerships where required"
         }
-      ]
+      ],
+      "practitioner_reference": "[Hutch & Holmes — c50hZiiw2FU @ 00:01:27]"
     },
     {
       "id": "unclaimed_property_escheatment_arbitrage",
@@ -122,7 +124,8 @@
           "detection_metric": "State-by-state fee-cap compliance check (100% pass) and claim rejection notice rate",
           "fallback": "Enforce per-state statutory fee caps and waiting-period rules in intake templates and disclose the owner's right to claim directly for free"
         }
-      ]
+      ],
+      "practitioner_reference": "[People Locator Skip Tracing — mZfLBxhYGpw @ 00:01:00]"
     },
     {
       "id": "probate_docket_inheritance_arbitrage",
@@ -152,7 +155,8 @@
           "detection_metric": "100% licensed broker co-marketing compliance and zero upfront homeowner fee charges",
           "fallback": "Monetize strictly via flat-fee marketing/data subscriptions to licensed probate agents or close transactions through a licensed brokerage of record"
         }
-      ]
+      ],
+      "practitioner_reference": "[BizMove — 01plOr9pFjQ @ 00:02:35]"
     },
     {
       "id": "property_tax_assessment_appeal_contingency",
@@ -182,7 +186,8 @@
           "detection_metric": "100% licensed tax-agent sign-off in regulated states and T-minus-7-day bulk filing completion",
           "fallback": "Partner with licensed local property-tax consultants/attorneys of record in regulated states and automate pre-deadline batch electronic filing"
         }
-      ]
+      ],
+      "practitioner_reference": "[Money Making Juggernaut — _vsvjD8JvgU @ 00:02:11]"
     },
     {
       "id": "hoa_super_lien_tax_deed_redemption_arbitrage",
@@ -213,7 +218,8 @@
           "detection_metric": "Unresolved title exceptions and notice defects per acquisition",
           "fallback": "Suspend bidding, seek available statutory refunds, and limit acquisitions to counsel-cleared interests"
         }
-      ]
+      ],
+      "practitioner_reference": "[Dreams & Dollars: The Everyday Entrepreneur — Zpz5fpHax1w @ 00:03:25]"
     },
     {
       "id": "public_filing_trigger_mail_arbitrage",
@@ -243,7 +249,8 @@
           "detection_metric": "Refund/chargeback ratio >1% and customer support inquiries mistaking the mailer for a government agency",
           "fallback": "Use unambiguous private commercial branding, never mimic government seals or citation numbers, and sell genuine value-add subscriptions (annual compliance updates, tax-assessment appeals, or B2B services)"
         }
-      ]
+      ],
+      "practitioner_reference": "[Overage Acquisition — q2gk3WmK5xs @ 00:04:46]"
     },
     {
       "id": "identity_graph_pixel_arbitrage",
@@ -273,7 +280,8 @@
           "detection_metric": "Postmaster Tools spam rate >0.1%, bounce rate >2%, and edge geo-fence block verification",
           "fallback": "Never cold-email unconsented consumer Gmail addresses from primary domains; monetize consumer matches strictly via CAN-SPAM-exempt physical trigger mail and SHA-256 ad-audience sync, and enforce US-only edge geo-gating"
         }
-      ]
+      ],
+      "practitioner_reference": "[Overage Acquisition — 6vsHnTS609Y @ 00:01:16]"
     },
     {
       "id": "competitor_intent_comparison_hijacking",
@@ -303,7 +311,8 @@
           "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
           "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
         }
-      ]
+      ],
+      "practitioner_reference": "[BizMove — 01plOr9pFjQ @ 00:02:35]"
     },
     {
       "id": "social_to_search_ping_post_arbitrage",
@@ -333,7 +342,8 @@
           "detection_metric": "Ad disapproval rate, buyer return rate >5%, and TrustedForm/Jornaya certificate match rate (100% required)",
           "fallback": "Enforce 100% factual ad hooks, log cryptographic TrustedForm/Jornaya session certificates on every form submit, and diversify across 5+ direct lead buyers"
         }
-      ]
+      ],
+      "practitioner_reference": "[Money Making Juggernaut — 7oTjcr1c2u8 @ 00:03:31]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -396,7 +406,7 @@
       "subtitle": "Tax-sale excess proceeds, owner recovery, the agent's role, and introductory find-contact-claim workflows.",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Ted Thomas, Bob Diamond, Tax Sale Academy, and Overage Acquisition describe the same starting point: an auction generates more money than the debt being collected, leaving excess proceeds that an eligible claimant can pursue. The recovery business connects records, owners, agreements, and claims rather than buying the property. Eric Richardson emphasizes accessible county records and repeatable outreach; Spencer Vann separates data, sales, and processing. Practitioner economics range from free records and inexpensive skip tracing to paid mail campaigns and attorney-led buyouts. Their disagreements matter: Diamond withholds the money's source before contracting, while SurplusFundsRiches favors disclosure and upfront good-faith payments. State selection, creditor priority, mistaken identities, stale lists, and county processing delays determine whether a promising balance becomes a collected fee.",
+      "executive_summary": "Ted Thomas, Bob Diamond, Tax Sale Academy, and Overage Acquisition describe the same starting point: an auction generates more money than the debt being collected, leaving excess proceeds that an eligible claimant can pursue. The recovery business connects records, owners, agreements, and claims rather than buying the property. Eric Richardson emphasizes accessible county records and repeatable outreach; Spencer Vann separates data, sales, and processing. Practitioner economics range from free records and inexpensive skip tracing to paid mail campaigns and attorney-led buyouts. Their disagreements matter: Diamond withholds the money's source before contracting, while SurplusFundsRiches favors disclosure and upfront good-faith payments. State selection, creditor priority, mistaken identities, stale lists, and county processing delays determine whether a promising balance becomes a collected fee. [Overage Acquisition — q2gk3WmK5xs @ 00:04:46]",
       "key_metrics": [
         {
           "label": "Illustrated tax-sale overage",
@@ -404,7 +414,7 @@
           "value": "$90,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Overage Acquisition illustrates a $100,000 auction sale against $10,000 in back taxes; the speaker calls the $90,000 difference the overage.",
-          "source": "Overage Acquisition ([zed9ZTbgUfI @ 00:00:50])"
+          "source": "[Overage Acquisition — zed9ZTbgUfI @ 00:00:50]"
         },
         {
           "label": "Batch skip-tracing example",
@@ -412,7 +422,7 @@
           "value": "$14 to $15 for 100 leads",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Richardson quotes this batch cost for Skip Matrix using the code Surplus, contrasting it with four, five, or possibly ten hours of manual research.",
-          "source": "Money Making Juggernaut ([_vsvjD8JvgU @ 00:02:55])"
+          "source": "[Money Making Juggernaut — _vsvjD8JvgU @ 00:02:55]"
         },
         {
           "label": "Student mail-campaign cost",
@@ -420,7 +430,7 @@
           "value": "$0.85 per letter; $850 for 1,000 letters",
           "confidence": "attributed_practitioner_claim",
           "context": "A student in Richardson's webinar reports 20 cents for skip tracing, 58 cents postage, five cents for an envelope, and one cent each for paper and ink. The student's $10,000 monthly deal target is a planning assumption.",
-          "source": "Money Making Juggernaut ([vs2o6Zz48Oc @ 00:18:26])"
+          "source": "[Money Making Juggernaut — vs2o6Zz48Oc @ 00:18:26]"
         },
         {
           "label": "Diamond's reported mathematical average",
@@ -428,7 +438,7 @@
           "value": "$52,000 average claim",
           "confidence": "attributed_practitioner_claim",
           "context": "Diamond reports this average in the 2024 discussion and describes approximately $20,000 in company revenue when such a claim succeeds. Elsewhere, Diamond reports an average above $100,000; these are separate business claims.",
-          "source": "Bob Diamond - America's Tax Sale Attorney ([3GWaY7tvULM @ 00:12:22])"
+          "source": "[Bob Diamond - America's Tax Sale Attorney — 3GWaY7tvULM @ 00:12:22]"
         }
       ],
       "sections": [
@@ -999,7 +1009,7 @@
           "relevance": "Practitioner testimony on title-recheck spending before advancing good-faith money."
         }
       ],
-      "revision": "19c513c5a1859ee5"
+      "revision": "f21172ca63b63d30"
     },
     {
       "id": "Q2",
@@ -1013,7 +1023,7 @@
       "subtitle": "Beginner guides to tax overages and surplus funds recovery, starting with little or no money, realistic earning potential, reported deal results, deceased-owner claims, partnerships, and mentorship.",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Alfred Taren, Eric Richardson, and Nakia describe the same operating chain: find surplus, locate the entitled person, earn their trust, and move the claim. Richardson teaches free county lists and free skip tracing, with contingency fees commonly described as 15%–30%. Sean reports roughly $300,000 recovered and $80,000 in fees across 12 deals; Matthew reports eight contracts and approximately $60,000 expected, not collected. Their playbooks diverge on preparation, marketing, staffing, and payment control. BizMove builds around AI and a website; Taren puts calls ahead of branding. Deceased-owner work ranges from deed-and-death-date analysis to attorney-led probate. Anthony's missing-ID problem, Fullmer's late-arriving first-year income, and Shawn Bougie's 46-email probate case show why signed agreements, recovery totals, and spendable earnings are different milestones.",
+      "executive_summary": "Alfred Taren, Eric Richardson, and Nakia describe the same operating chain: find surplus, locate the entitled person, earn their trust, and move the claim. Richardson teaches free county lists and free skip tracing, with contingency fees commonly described as 15%–30%. Sean reports roughly $300,000 recovered and $80,000 in fees across 12 deals; Matthew reports eight contracts and approximately $60,000 expected, not collected. Their playbooks diverge on preparation, marketing, staffing, and payment control. BizMove builds around AI and a website; Taren puts calls ahead of branding. Deceased-owner work ranges from deed-and-death-date analysis to attorney-led probate. Anthony's missing-ID problem, Fullmer's late-arriving first-year income, and Shawn Bougie's 46-email probate case show why signed agreements, recovery totals, and spendable earnings are different milestones. [Money Making Juggernaut — lLLfdrFLXFA @ 00:09:53]",
       "key_metrics": [
         {
           "label": "Sean's recovered funds and success fees",
@@ -1021,7 +1031,7 @@
           "value": "About $300,000 recovered; $80,000 in success fees; 12 deals",
           "confidence": "attributed_practitioner_claim",
           "context": "Sean reports these results while working part-time, off and on for approximately a year and a half. Recovery volume is separate from their fee.",
-          "source": "Money Making Juggernaut ([1uIxpXmBzuU @ 00:04:24])"
+          "source": "[Money Making Juggernaut — 1uIxpXmBzuU @ 00:04:24]"
         },
         {
           "label": "Matthew's early contracted pipeline",
@@ -1029,7 +1039,7 @@
           "value": "Eight under contract; roughly $60,000 expected",
           "confidence": "attributed_practitioner_claim",
           "context": "Matthew describes eight agreements under contract by late July after starting active work in May, with roughly $60,000 expected if the deals come through. This is an expectation rather than reported cash received.",
-          "source": "Nick Fullmer- Overage Syndicate ([vd__NHmQYgM @ 00:03:28])"
+          "source": "[Nick Fullmer- Overage Syndicate — vd__NHmQYgM @ 00:03:28]"
         },
         {
           "label": "Christopher's first-year success fees",
@@ -1037,7 +1047,7 @@
           "value": "Over six figures",
           "confidence": "attributed_practitioner_claim",
           "context": "Christopher reports a first year exceeding six figures, identified in the conversation as success fees. They also describe 25 years of sales experience and substantial prior marketing experience.",
-          "source": "Money Making Juggernaut ([uhyVFTeepew @ 00:00:33])"
+          "source": "[Money Making Juggernaut — uhyVFTeepew @ 00:00:33]"
         },
         {
           "label": "Researcher partner's projected probate payout",
@@ -1045,7 +1055,7 @@
           "value": "40% of net; approximately $14,000 or more expected",
           "confidence": "attributed_practitioner_claim",
           "context": "Shawn Bougie estimates the researcher's share on a recovery slightly above $100,000. Attorney charges and the final net were still being settled; the researcher percentage applies to net, not the recovery check.",
-          "source": "SurplusFundsRiches ([fzvvdAGwCBM @ 00:01:45])"
+          "source": "[SurplusFundsRiches — fzvvdAGwCBM @ 00:01:45]"
         }
       ],
       "sections": [
@@ -1584,7 +1594,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "8b0324dc3468cae6"
+      "revision": "fac70d2c06713621"
     },
     {
       "id": "Q3",
@@ -1598,7 +1608,7 @@
       "subtitle": "County websites, public records, Florida overbid lists, Texas list-building, mortgage-auction proceeds, and one-county specialization.",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Free lists start with county searches, but the working lead comes from the records behind the list. Nicole, Bob Diamond, and Overage Acquisition teach county-and-state searches, downloadable reports, and direct requests. Florida demonstrations show three different jobs: filtering sold auctions, reading surplus PDFs, and retrieving ownership reports. Texas FundFinding builds a spreadsheet when a clerk says no list exists, then reduces preliminary proceeds for additional taxes. Alfred Taren puts manual sourcing and research at 10 to 20 hours weekly before calling. The strategic split is speed versus effort: public lists are accessible, self-built auction lists face less competition, and purchased research saves work. Mortgage bid gaps remain starting points; claim history, disbursements, liens, and county-specific instructions determine what deserves pursuit.",
+      "executive_summary": "Free lists start with county searches, but the working lead comes from the records behind the list. Nicole, Bob Diamond, and Overage Acquisition teach county-and-state searches, downloadable reports, and direct requests. Florida demonstrations show three different jobs: filtering sold auctions, reading surplus PDFs, and retrieving ownership reports. Texas FundFinding builds a spreadsheet when a clerk says no list exists, then reduces preliminary proceeds for additional taxes. Alfred Taren puts manual sourcing and research at 10 to 20 hours weekly before calling. The strategic split is speed versus effort: public lists are accessible, self-built auction lists face less competition, and purchased research saves work. Mortgage bid gaps remain starting points; claim history, disbursements, liens, and county-specific instructions determine what deserves pursuit. [Alfred Taren — YCb5jYZX_A8 @ 00:04:02]",
       "key_metrics": [
         {
           "label": "Tarrant reconstruction example",
@@ -1606,7 +1616,7 @@
           "value": "$27,748.92",
           "confidence": "attributed_practitioner_claim",
           "context": "Nicole reports this surplus figure after finding a $41,000 sale price and $13,251.08 in unpaid taxes, penalties, interest, and attorney fees.",
-          "source": "Next Level VA ([2e4YGOesnUY @ 01:06:23])"
+          "source": "[Next Level VA — 2e4YGOesnUY @ 01:06:23]"
         },
         {
           "label": "Texas preliminary proceeds",
@@ -1614,7 +1624,7 @@
           "value": "$17,933",
           "confidence": "attributed_practitioner_claim",
           "context": "Mark enters this initial sale-minus-minimum-bid figure, then says it will likely decrease when other taxes owing are established.",
-          "source": "Texas FundFinding ([8UHfSY8oKfQ @ 00:06:40])"
+          "source": "[Texas FundFinding — 8UHfSY8oKfQ @ 00:06:40]"
         },
         {
           "label": "Manual weekly research workload",
@@ -1622,7 +1632,7 @@
           "value": "10 to 20 hours per week or more",
           "confidence": "attributed_practitioner_claim",
           "context": "Alfred Taren describes the time spent checking lists, calendars, court records, liens, and skip tracing before making a single call.",
-          "source": "Alfred Taren ([YCb5jYZX_A8 @ 00:05:10])"
+          "source": "[Alfred Taren — YCb5jYZX_A8 @ 00:05:10]"
         },
         {
           "label": "Judicial claim work budget",
@@ -1630,7 +1640,7 @@
           "value": "$2,500",
           "confidence": "attributed_practitioner_claim",
           "context": "Bob Diamond says their usual budget for the lawyer's judicial claim work is $2,500; this is a recovery expense, not a price for obtaining a list.",
-          "source": "Bob Diamond - America's Tax Sale Attorney ([4O5XeYwMAts @ 00:03:29])"
+          "source": "[Bob Diamond - America's Tax Sale Attorney — 4O5XeYwMAts @ 00:03:29]"
         }
       ],
       "sections": [
@@ -2169,7 +2179,7 @@
           "relevance": "Practitioner testimony on filtering mortgage-history records for potential excess proceeds."
         }
       ],
-      "revision": "5e1b3ba5bf04ab0f"
+      "revision": "08fad309eed7fd3b"
     },
     {
       "id": "Q4",
@@ -2183,7 +2193,7 @@
       "subtitle": "Already-claimed funds, title searches, property liens, junior lienholders, claimant entitlement, and Florida county auction documents.",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Eric Richardson, Alfred Taren, and Nick Fullmer agree that a surplus list is only the beginning: check existing claims, identify ownership, and research competing debt. Richardson uses county dockets, tax-deed portals, and recorder searches; Taren adds the foreclosure file, Propwire, the money holder, and current lienholder payoffs. Florida county walkthroughs show why document names and PDF update direction matter. Fullmer reports title-search prices around $100–$150; Richardson describes a wider $60–$500 range. Their approaches diverge on when to spend money and pursue uncertain files. Taren sometimes submits close cases to obtain the actual breakdown. Sade describes a more aggressive Texas owner-claim route when notified junior creditors fail to act, while explicitly retaining the possibility of later debt collection.",
+      "executive_summary": "Eric Richardson, Alfred Taren, and Nick Fullmer agree that a surplus list is only the beginning: check existing claims, identify ownership, and research competing debt. Richardson uses county dockets, tax-deed portals, and recorder searches; Taren adds the foreclosure file, Propwire, the money holder, and current lienholder payoffs. Florida county walkthroughs show why document names and PDF update direction matter. Fullmer reports title-search prices around $100–$150; Richardson describes a wider $60–$500 range. Their approaches diverge on when to spend money and pursue uncertain files. Taren sometimes submits close cases to obtain the actual breakdown. Sade describes a more aggressive Texas owner-claim route when notified junior creditors fail to act, while explicitly retaining the possibility of later debt collection. [AFX Research LLC — HPyO3dkjbCQ @ 00:02:44]",
       "key_metrics": [
         {
           "label": "Already-filed application example",
@@ -2191,7 +2201,7 @@
           "value": "$47,000 surplus",
           "confidence": "attributed_practitioner_claim",
           "context": "Richardson shows a surplus with an application already filed and says he would leave that case alone.",
-          "source": "Money Making Juggernaut ([ZU8-PRxVeCg @ 00:03:15])"
+          "source": "[Money Making Juggernaut — ZU8-PRxVeCg @ 00:03:15]"
         },
         {
           "label": "Fullmer's title-search price observation",
@@ -2199,7 +2209,7 @@
           "value": "$100–$150",
           "confidence": "attributed_practitioner_claim",
           "context": "Fullmer reports prices he found online while discussing alternatives for counties without online records.",
-          "source": "Nick Fullmer- Overage Syndicate ([KOYBZFn2k7w @ 00:04:29])"
+          "source": "[Nick Fullmer- Overage Syndicate — KOYBZFn2k7w @ 00:04:29]"
         },
         {
           "label": "Illustrated mortgage-surplus remainder",
@@ -2207,7 +2217,7 @@
           "value": "$180,000 becomes $55,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Taren's worked example subtracts a $95,000 second mortgage, $8,000 HOA debt, and $22,000 judgment from the listed surplus.",
-          "source": "Alfred Taren ([SzfjJzM76ls @ 00:01:26])"
+          "source": "[Alfred Taren — SzfjJzM76ls @ 00:01:26]"
         },
         {
           "label": "Undisclosed child-support lien",
@@ -2215,7 +2225,7 @@
           "value": "$30,000",
           "confidence": "attributed_practitioner_claim",
           "context": "A speaker on Dustin Hahn's show recounts an early wholesale deal where the seller disclosed a $70,000 mortgage but omitted this lien.",
-          "source": "Dustin Hahn ([6IAi_pcEgFY @ 00:01:34])"
+          "source": "[Dustin Hahn — 6IAi_pcEgFY @ 00:01:34]"
         }
       ],
       "sections": [
@@ -2754,7 +2764,7 @@
           "relevance": "Practitioner testimony on the owner-claim alternative discussed alongside continuing debt and procedural complexity."
         }
       ],
-      "revision": "ed139e01b01872cd"
+      "revision": "e16e1263a60c4228"
     },
     {
       "id": "Q5",
@@ -2768,7 +2778,7 @@
       "subtitle": "Judicial and nonjudicial sales, PropertyRadar research, Texas and Georgia workflows, California and New Jersey guidance, and Philadelphia sheriff auctions.",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Chuck Panzarella, Bob Diamond, Josh Sternberg, and Lawrence Friscia agree that foreclosure can leave money for former owners, but debt, competing liens, and claim procedures determine what reaches them. Eric Richardson separates county-held judicial cases from trustee-held nonjudicial recoveries, using auction.com, PropertyRadar, and Excess Elite for research and outreach. His Texas example produced a $16,609 check request and a 30% success fee; his Georgia workflow checks auction results against debt records. Diamond reports charging 30–40%, while David Church describes 10–30%. Practitioners differ over attorney involvement and payout speed. New Jersey examples emphasize priority and service; Philadelphia auction operators and lawyers describe settlement deadlines, title exposure, and litigation that can interrupt a sale.",
+      "executive_summary": "Chuck Panzarella, Bob Diamond, Josh Sternberg, and Lawrence Friscia agree that foreclosure can leave money for former owners, but debt, competing liens, and claim procedures determine what reaches them. Eric Richardson separates county-held judicial cases from trustee-held nonjudicial recoveries, using auction.com, PropertyRadar, and Excess Elite for research and outreach. His Texas example produced a $16,609 check request and a 30% success fee; his Georgia workflow checks auction results against debt records. Diamond reports charging 30–40%, while David Church describes 10–30%. Practitioners differ over attorney involvement and payout speed. New Jersey examples emphasize priority and service; Philadelphia auction operators and lawyers describe settlement deadlines, title exposure, and litigation that can interrupt a sale. [Friscia & Associates, LLC — i8-qVMepHe8 @ 00:01:05]",
       "key_metrics": [
         {
           "label": "Texas distribution request",
@@ -2776,7 +2786,7 @@
           "value": "$16,609",
           "confidence": "attributed_practitioner_claim",
           "context": "Richardson reads the trustee-side message requesting a check for distribution to the client in the Texas mortgage-foreclosure case.",
-          "source": "Money Making Juggernaut ([7AHHRIbWG80 @ 00:03:09])"
+          "source": "[Money Making Juggernaut — 7AHHRIbWG80 @ 00:03:09]"
         },
         {
           "label": "Texas case success fee",
@@ -2784,7 +2794,7 @@
           "value": "30%; a little less than $5,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Richardson reports this fee and earnings for the case brought by their student Joanne, rather than presenting a general earnings average.",
-          "source": "Money Making Juggernaut ([7AHHRIbWG80 @ 00:01:17])"
+          "source": "[Money Making Juggernaut — 7AHHRIbWG80 @ 00:01:17]"
         },
         {
           "label": "Diamond's reported fee range",
@@ -2792,7 +2802,7 @@
           "value": "30–40%",
           "confidence": "attributed_practitioner_claim",
           "context": "Diamond describes the fees their business typically charges and says former owners receive 60–70% under that arrangement.",
-          "source": "Bob Diamond - America's Tax Sale Attorney ([lzU09FRqmhg @ 00:05:43])"
+          "source": "[Bob Diamond - America's Tax Sale Attorney — lzU09FRqmhg @ 00:05:43]"
         },
         {
           "label": "Church's reported sliding scale",
@@ -2800,7 +2810,7 @@
           "value": "10–30%",
           "confidence": "attributed_practitioner_claim",
           "context": "Church describes this as their typical recovery fee range, adding that a very small recovery might carry a higher percentage.",
-          "source": "Surplus Institute / David Church / Unclaimed Funds ([k0pvzqTug-M @ 00:00:57])"
+          "source": "[Surplus Institute / David Church / Unclaimed Funds — k0pvzqTug-M @ 00:00:57]"
         }
       ],
       "sections": [
@@ -3339,7 +3349,7 @@
           "relevance": "Verbatim practitioner testimony on New Jersey custody and court-ordered payment for Chapter Q5."
         }
       ],
-      "revision": "c77a6f621873f576"
+      "revision": "5d8b8d4719a430ca"
     },
     {
       "id": "Q6",
@@ -3353,7 +3363,7 @@
       "subtitle": "Company lookups, deceased-owner skip tracing, heir outreach, probate questions, overseas recovery, and deaths during an active claim.",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Death, stale addresses, dissolved companies, and overseas ownership change the recovery work; they do not automatically end it. Whitman starts company research with state business records, while Church and Fullmer pursue relatives, obituaries, and family trees. Pierce Law Group separates estate authority from an heir's eventual distribution. Danielle reports completing an overseas recovery through WhatsApp, Google Translate, and translated notarizations, negotiating a 20% fee after back taxes reduced the funds to $87,000. The playbooks diverge on probate appetite, outreach sequencing, fees, and even the California affidavit threshold quoted by Overage Acquisition. Church's unsigned paperwork, Fullmer's missing obituary, and Bucci's claimant dying before final documentation expose the bottlenecks behind apparently straightforward recoveries.",
+      "executive_summary": "Death, stale addresses, dissolved companies, and overseas ownership change the recovery work; they do not automatically end it. Whitman starts company research with state business records, while Church and Fullmer pursue relatives, obituaries, and family trees. Pierce Law Group separates estate authority from an heir's eventual distribution. Danielle reports completing an overseas recovery through WhatsApp, Google Translate, and translated notarizations, negotiating a 20% fee after back taxes reduced the funds to $87,000. The playbooks diverge on probate appetite, outreach sequencing, fees, and even the California affidavit threshold quoted by Overage Acquisition. Church's unsigned paperwork, Fullmer's missing obituary, and Bucci's claimant dying before final documentation expose the bottlenecks behind apparently straightforward recoveries. [People Locator Skip Tracing — mZfLBxhYGpw @ 00:01:00]",
       "key_metrics": [
         {
           "label": "Overseas recovery after back taxes",
@@ -3361,7 +3371,7 @@
           "value": "$97,000 reduced to $87,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Danielle reports that back taxes reduced the overseas owner's recovery from $97,000 to $87,000; the reduction preceded the fee discussion.",
-          "source": "Money Making Juggernaut ([WEohyFOyk2M @ 00:01:14])"
+          "source": "[Money Making Juggernaut — WEohyFOyk2M @ 00:01:14]"
         },
         {
           "label": "Difficult sibling estate case",
@@ -3369,7 +3379,7 @@
           "value": "$66,000 overage; 30% cut",
           "confidence": "attributed_practitioner_claim",
           "context": "Nick Fullmer describes locating a niece after finding no obituary, then learning of seven or eight surviving siblings. These are the amount and percentage they report for that case.",
-          "source": "Nick Fullmer- Overage Syndicate ([zUGQVkbDEzc @ 00:01:35])"
+          "source": "[Nick Fullmer- Overage Syndicate — zUGQVkbDEzc @ 00:01:35]"
         },
         {
           "label": "Church's reported closing conversations",
@@ -3377,7 +3387,7 @@
           "value": "Conversations 4 to 10",
           "confidence": "attributed_practitioner_claim",
           "context": "Church says most leads happen between conversations four and ten, while also reporting some first-conversation agreements and other cases requiring months.",
-          "source": "Surplus Institute / David Church / Unclaimed Funds ([VGzK7EytsBw @ 00:06:43])"
+          "source": "[Surplus Institute / David Church / Unclaimed Funds — VGzK7EytsBw @ 00:06:43]"
         },
         {
           "label": "Separate deceased unmarried owners",
@@ -3385,7 +3395,7 @@
           "value": "Two separate estates",
           "confidence": "attributed_practitioner_claim",
           "context": "Whitman's example has two deceased property owners who were not married to each other. They describe an estate and executor or administrator for each.",
-          "source": "William Whitman, Esquire ([JRxMS-A2mXQ @ 00:01:04])"
+          "source": "[William Whitman, Esquire — JRxMS-A2mXQ @ 00:01:04]"
         }
       ],
       "sections": [
@@ -3924,7 +3934,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "83e4117cb187f9c3"
+      "revision": "8964f296542cfa40"
     },
     {
       "id": "Q7",
@@ -3938,7 +3948,7 @@
       "subtitle": "Skip-tracing services, DNC screening, calling volume, lead follow-up, objection scripts, alternatives to calling, and pre-foreclosure Facebook ads.",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners converge on better contact data, repeated contact, concrete evidence, and a clear explanation of contingency fees. Eric Richardson describes 150–200 daily leads with dialing software, while David Church farms smaller groups and follows unfinished claims. Shawn Bougie uses deeds, tax mailing addresses, relatives, and returned envelopes to find displaced owners. David Wilkerson favors bulk data preparation and repeated offers; Richardson instead makes proof the first-call priority. Their disagreements matter: Spencer Vann accepts free searches for cash-constrained beginners, Bougie rejects cheap data, and Joe Green's mutual-friend tactic is precisely the approach Bougie criticizes. Richardson's DNC lawsuit changes the outreach discussion. Caleb Luketic supplies a separate inbound play: $25–$40 pre-foreclosure leads generated through a helpful guide rather than a cash-offer pitch.",
+      "executive_summary": "The practitioners converge on better contact data, repeated contact, concrete evidence, and a clear explanation of contingency fees. Eric Richardson describes 150–200 daily leads with dialing software, while David Church farms smaller groups and follows unfinished claims. Shawn Bougie uses deeds, tax mailing addresses, relatives, and returned envelopes to find displaced owners. David Wilkerson favors bulk data preparation and repeated offers; Richardson instead makes proof the first-call priority. Their disagreements matter: Spencer Vann accepts free searches for cash-constrained beginners, Bougie rejects cheap data, and Joe Green's mutual-friend tactic is precisely the approach Bougie criticizes. Richardson's DNC lawsuit changes the outreach discussion. Caleb Luketic supplies a separate inbound play: $25–$40 pre-foreclosure leads generated through a helpful guide rather than a cash-offer pitch. [Unclaimed CEO — WlbnzGtdoSY @ 00:03:27]",
       "key_metrics": [
         {
           "label": "Richardson's software-assisted daily outreach",
@@ -3946,7 +3956,7 @@
           "value": "150–200 leads per day",
           "confidence": "attributed_practitioner_claim",
           "context": "Richardson gives this target for two to three hours using the dialer, with voicemail, texts, and later follow-up rather than a single abandoned attempt.",
-          "source": "Money Making Juggernaut ([JQrEcneXSbk @ 00:03:24])"
+          "source": "[Money Making Juggernaut — JQrEcneXSbk @ 00:03:24]"
         },
         {
           "label": "Bougie's relatives-and-associates uplift",
@@ -3954,7 +3964,7 @@
           "value": "40–50% higher hit rate",
           "confidence": "attributed_practitioner_claim",
           "context": "Bougie estimates this improvement from the more expensive approach of contacting possible relatives and associates alongside the owner.",
-          "source": "SurplusFundsRiches ([ujbTh1In_c4 @ 00:03:10])"
+          "source": "[SurplusFundsRiches — ujbTh1In_c4 @ 00:03:10]"
         },
         {
           "label": "Wilkerson's Batch Lead Stacker pricing",
@@ -3962,7 +3972,7 @@
           "value": "About $40/month plus about $0.15 per skip trace",
           "confidence": "attributed_practitioner_claim",
           "context": "Wilkerson quotes starting membership and search pricing, then says files without hits and duplicate leads are not charged.",
-          "source": "Surplus Funds 101 ([xqXetexqH30 @ 00:03:05])"
+          "source": "[Surplus Funds 101 — xqXetexqH30 @ 00:03:05]"
         },
         {
           "label": "Luketic's inbound pre-foreclosure lead cost",
@@ -3970,7 +3980,7 @@
           "value": "$25–$40 per lead",
           "confidence": "attributed_practitioner_claim",
           "context": "Luketic reports this Facebook acquisition cost for pre-foreclosure leads in a real estate investment operation, using a free guide.",
-          "source": "Caleb Luketic ([oGjbQZW0yuA @ 00:00:00])"
+          "source": "[Caleb Luketic — oGjbQZW0yuA @ 00:00:00]"
         }
       ],
       "sections": [
@@ -4509,7 +4519,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "eac7b0db4a9b8121"
+      "revision": "4873622344b3f9ca"
     },
     {
       "id": "Q8",
@@ -4523,7 +4533,7 @@
       "subtitle": "First-call objectives, credible introductions, conversation structure, common calling mistakes, callbacks, and recorded closing examples.",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Eric Richardson, Alfred Taren, David Church, and Bob Diamond put credible information, patient listening, and a concrete next step ahead of a hard opening pitch. Richardson targets an initial call under five minutes; Taren opens with auction results and pauses; Church leads with identifying data. Their follow-up expectations differ: Richardson describes three to ten follow-ups after documents, while Diamond describes two or three conversations plus other communications. The sharper disagreements concern detailed versus curiosity-driven voicemail, immediate closing versus sending proof first, and how much pressure to apply after rejection. Live examples also separate agreement to receive paperwork from completed recovery: Church calls a $16,000 day verbal commissions with contracts still unsigned, and Spencer Vann describes a first-call result as a potential deal.",
+      "executive_summary": "Eric Richardson, Alfred Taren, David Church, and Bob Diamond put credible information, patient listening, and a concrete next step ahead of a hard opening pitch. Richardson targets an initial call under five minutes; Taren opens with auction results and pauses; Church leads with identifying data. Their follow-up expectations differ: Richardson describes three to ten follow-ups after documents, while Diamond describes two or three conversations plus other communications. The sharper disagreements concern detailed versus curiosity-driven voicemail, immediate closing versus sending proof first, and how much pressure to apply after rejection. Live examples also separate agreement to receive paperwork from completed recovery: Church calls a $16,000 day verbal commissions with contracts still unsigned, and Spencer Vann describes a first-call result as a potential deal. [Alfred Taren — CqlbwGPmv64 @ 00:02:01]",
       "key_metrics": [
         {
           "label": "Richardson's first-call time target",
@@ -4531,7 +4541,7 @@
           "value": "Five minutes or less",
           "confidence": "attributed_practitioner_claim",
           "context": "Richardson describes the initial call as an introduction, verification, explanation, and request for an email or mailing address, rather than a long pitch.",
-          "source": "Money Making Juggernaut ([JJObKyLY5YY @ 00:00:27])"
+          "source": "[Money Making Juggernaut — JJObKyLY5YY @ 00:00:27]"
         },
         {
           "label": "Follow-ups after sending documents",
@@ -4539,7 +4549,7 @@
           "value": "3 to 10 follow-ups",
           "confidence": "attributed_practitioner_claim",
           "context": "Richardson gives this average while reviewing Morgan's call and explicitly notes that some people return signed documents immediately.",
-          "source": "Money Making Juggernaut ([MbdEoM3KDC0 @ 00:04:31])"
+          "source": "[Money Making Juggernaut — MbdEoM3KDC0 @ 00:04:31]"
         },
         {
           "label": "Church's callback and follow-up contribution",
@@ -4547,7 +4557,7 @@
           "value": "80% of deals",
           "confidence": "attributed_practitioner_claim",
           "context": "During a state-unclaimed-funds calling session, Church attributes this share of deals to callbacks and follow-ups, not to first-dial answers.",
-          "source": "Surplus Institute / David Church / Unclaimed Funds ([xqpLsq3JVlU @ 00:15:33])"
+          "source": "[Surplus Institute / David Church / Unclaimed Funds — xqpLsq3JVlU @ 00:15:33]"
         },
         {
           "label": "Church's verbal commission day",
@@ -4555,7 +4565,7 @@
           "value": "$16,000 in verbal commissions",
           "confidence": "attributed_practitioner_claim",
           "context": "Church reports four $40,000 deals during an hour, including a callback and a follow-up, while stating that contracts still need signing.",
-          "source": "Surplus Institute / David Church / Unclaimed Funds ([ieI6zKICpKo @ 00:00:31])"
+          "source": "[Surplus Institute / David Church / Unclaimed Funds — ieI6zKICpKo @ 00:00:31]"
         }
       ],
       "sections": [
@@ -5094,7 +5104,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "8b8ad79f569617e5"
+      "revision": "d912c1a3506b1025"
     },
     {
       "id": "Q9",
@@ -5108,7 +5118,7 @@
       "subtitle": "Contract walkthroughs, document checklists, Florida tax-deed forms, affidavits, mobile notaries, attorney-free filing discussions, and post-signing handoffs.",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "The practitioners agree on the foundation: a signed fee agreement starts the case, but the money holder's requirements determine the filing packet. Eric Richardson, Alfred Taren, and Nick Fullmer reject universal paperwork; Greg at Overage Acquisition shows the deed purchase and tracked mailing that follow a returned contract. David Church walks clients through agreements rather than leaving signatures to chance. Reported costs include roughly $4 for Greg's deed copy, $25 for Fullmer's remote notarization, and Bob Diamond's $1,800–$2,000 judicial-claim budget. Their approaches diverge on attorney involvement, certified deeds, mobile versus remote notarization, and whether to submit early or assemble every required original first. Missing death certificates, incorrect ink, competing interests, and silent follow-up turn signed business into stalled business.",
+      "executive_summary": "The practitioners agree on the foundation: a signed fee agreement starts the case, but the money holder's requirements determine the filing packet. Eric Richardson, Alfred Taren, and Nick Fullmer reject universal paperwork; Greg at Overage Acquisition shows the deed purchase and tracked mailing that follow a returned contract. David Church walks clients through agreements rather than leaving signatures to chance. Reported costs include roughly $4 for Greg's deed copy, $25 for Fullmer's remote notarization, and Bob Diamond's $1,800–$2,000 judicial-claim budget. Their approaches diverge on attorney involvement, certified deeds, mobile versus remote notarization, and whether to submit early or assemble every required original first. Missing death certificates, incorrect ink, competing interests, and silent follow-up turn signed business into stalled business. [Surplus Systems — TA1G1Ejrb0M @ 00:03:08]",
       "key_metrics": [
         {
           "label": "Online grant-deed copy",
@@ -5116,7 +5126,7 @@
           "value": "About $4",
           "confidence": "attributed_practitioner_claim",
           "context": "Greg describes purchasing a grant-deed copy through Property Radar. They separately request a certified copy from the clerk recorder when required.",
-          "source": "Overage Acquisition ([X_Oq8vv4j_c @ 00:01:22])"
+          "source": "[Overage Acquisition — X_Oq8vv4j_c @ 00:01:22]"
         },
         {
           "label": "Remote notarization experience",
@@ -5124,7 +5134,7 @@
           "value": "$25; less than 20 minutes",
           "confidence": "attributed_practitioner_claim",
           "context": "Nick Fullmer reports the cost and elapsed time for their first remote notarization of an affidavit, rather than a price for an entire claim packet.",
-          "source": "Nick Fullmer- Overage Syndicate ([GjL_3X5KneE @ 00:02:50])"
+          "source": "[Nick Fullmer- Overage Syndicate — GjL_3X5KneE @ 00:02:50]"
         },
         {
           "label": "Judicial-claim legal budget",
@@ -5132,7 +5142,7 @@
           "value": "$1,800–$2,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Bob Diamond tells students to budget this amount for attorney costs when processing the court-system claims they describe.",
-          "source": "Bob Diamond - America's Tax Sale Attorney ([6ElvJMKfF9g @ 00:03:19])"
+          "source": "[Bob Diamond - America's Tax Sale Attorney — 6ElvJMKfF9g @ 00:03:19]"
         },
         {
           "label": "Missing death-certificate stall",
@@ -5140,7 +5150,7 @@
           "value": "Over a year on a $138,000 deal",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Richardson reports that their student Christian remained in stalemate because one death certificate was missing.",
-          "source": "Money Making Juggernaut ([MVCNlj7HQBQ @ 00:12:31])"
+          "source": "[Money Making Juggernaut — MVCNlj7HQBQ @ 00:12:31]"
         }
       ],
       "sections": [
@@ -5679,7 +5689,7 @@
           "relevance": "Firsthand practitioner testimony on county-specific assignment language in a live filing."
         }
       ],
-      "revision": "ec4fe2054eafa7a5"
+      "revision": "97e49bf65ec0f8c0"
     },
     {
       "id": "Q10",
@@ -5693,7 +5703,7 @@
       "subtitle": "Texas and Florida recovery rules, California fee-cap discussions, subordinate lienholders, deadlines, scam checks, attorney assistance, and check collection.",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Attorney Jack, Dreams & Dollars, and the recovery operators agree that an auction spread starts the investigation; records, claimant authority, competing liens, and local procedure determine the recovery. Money Making Juggernaut demonstrates Florida research and a Lee County collection that required a 120-day wait plus about four weeks. Surplus Funds Secrets and Overage Acquisition separate Texas tax claims from mortgage claims, describing restricted fees and capital-intensive assignments. Haynes Law Group shows how complaint language changed a contested payout. The sharp disagreements concern attorney involvement, deadline shorthand, and California's proposed 10% cap: Overages Overflow favors operational adaptation, while Nick Fullmer argues reduced fees discourage claimant searches. Across these accounts, the working sequence is identify, verify, document, file, and track—not promise the list amount.",
+      "executive_summary": "Attorney Jack, Dreams & Dollars, and the recovery operators agree that an auction spread starts the investigation; records, claimant authority, competing liens, and local procedure determine the recovery. Money Making Juggernaut demonstrates Florida research and a Lee County collection that required a 120-day wait plus about four weeks. Surplus Funds Secrets and Overage Acquisition separate Texas tax claims from mortgage claims, describing restricted fees and capital-intensive assignments. Haynes Law Group shows how complaint language changed a contested payout. The sharp disagreements concern attorney involvement, deadline shorthand, and California's proposed 10% cap: Overages Overflow favors operational adaptation, while Nick Fullmer argues reduced fees discourage claimant searches. Across these accounts, the working sequence is identify, verify, document, file, and track—not promise the list amount. [Dreams & Dollars: The Everyday Entrepreneur — pSC1FfAjNuo @ 00:01:56]",
       "key_metrics": [
         {
           "label": "Texas tax-recovery attorney fee ceiling",
@@ -5701,7 +5711,7 @@
           "value": "25% or $1,000, whichever is less",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Joffrey describes this ceiling for Texas tax-sale excess proceeds and separately says non-attorneys cannot charge a recovery fee.",
-          "source": "Surplus Funds Secrets ([uyZ7HIGnVzE @ 00:00:16])"
+          "source": "[Surplus Funds Secrets — uyZ7HIGnVzE @ 00:00:16]"
         },
         {
           "label": "Texas assignment purchase payment",
@@ -5709,7 +5719,7 @@
           "value": "At least 80% of the claim on assignment day",
           "confidence": "attributed_practitioner_claim",
           "context": "Overage Acquisition describes an upfront purchase rather than a contingency arrangement, with written assignment and solicitation restrictions.",
-          "source": "Overage Acquisition ([F9-rceUCqYE @ 00:03:45])"
+          "source": "[Overage Acquisition — F9-rceUCqYE @ 00:03:45]"
         },
         {
           "label": "Florida tax-deed review waiting period",
@@ -5717,7 +5727,7 @@
           "value": "120 days after the notice of surplus funds",
           "confidence": "attributed_practitioner_claim",
           "context": "Money Making Juggernaut says claims can be submitted during this period, but review waits until the period expires.",
-          "source": "Money Making Juggernaut ([FIgAVvrCcC8 @ 00:05:08])"
+          "source": "[Money Making Juggernaut — FIgAVvrCcC8 @ 00:05:08]"
         },
         {
           "label": "California proposed recovery fee cap",
@@ -5725,7 +5735,7 @@
           "value": "10% of excess proceeds",
           "confidence": "attributed_practitioner_claim",
           "context": "Nick Fullmer describes AB 2705 as proposed legislation limiting compensation for assisting with California tax-sale excess proceeds.",
-          "source": "Nick Fullmer- Overage Syndicate ([ahrG-1tcbxM @ 00:01:46])"
+          "source": "[Nick Fullmer- Overage Syndicate — ahrG-1tcbxM @ 00:01:46]"
         }
       ],
       "sections": [
@@ -6264,7 +6274,7 @@
           "relevance": "Firsthand practitioner workflow for preserving county-specific filing experience."
         }
       ],
-      "revision": "d91a4b5a1e2f4272"
+      "revision": "a4cb465c628dab60"
     },
     {
       "id": "Q11",
@@ -6278,7 +6288,7 @@
       "subtitle": "Fund-type comparisons, California investigator agreements, North Carolina finder-fee restrictions, federal bankruptcy searches, recovery frameworks, and a bankruptcy claim case study.",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "State property, foreclosure surplus, and bankruptcy distributions share a recovery business, not a single claim process. Eric Richardson, Unclaimed Funds Finder, and Darius distinguish forgotten accounts, sale proceeds, and undelivered bankruptcy payments. Scott White starts with availability and entitlement; Richardson uses court records to explain the money before contracting. David Wilkerson demonstrates California's investigator agreement and reports a 10% fee limit. Pierce Law Group describes different North Carolina timing and fee restrictions. Bankruptcy operators use the federal locator, PACER, skip tracing, and deposit records. Richardson's guest reports a claim slightly above $34,000 at a 20% fee, paid after three or four months. Operators disagree over disclosure, preferred niches, and payment control; court backlogs and reluctant claimants complicate the faster-payout pitch.",
+      "executive_summary": "State property, foreclosure surplus, and bankruptcy distributions share a recovery business, not a single claim process. Eric Richardson, Unclaimed Funds Finder, and Darius distinguish forgotten accounts, sale proceeds, and undelivered bankruptcy payments. Scott White starts with availability and entitlement; Richardson uses court records to explain the money before contracting. David Wilkerson demonstrates California's investigator agreement and reports a 10% fee limit. Pierce Law Group describes different North Carolina timing and fee restrictions. Bankruptcy operators use the federal locator, PACER, skip tracing, and deposit records. Richardson's guest reports a claim slightly above $34,000 at a 20% fee, paid after three or four months. Operators disagree over disclosure, preferred niches, and payment control; court backlogs and reluctant claimants complicate the faster-payout pitch. [Pierce Law Group — Uxc6KOSzdLc @ 00:00:29]",
       "key_metrics": [
         {
           "label": "California investigator percentage",
@@ -6286,7 +6296,7 @@
           "value": "10%",
           "confidence": "attributed_practitioner_claim",
           "context": "David Wilkerson keeps the agreed percentage at 10% because they say California caps it there.",
-          "source": "Surplus Funds 101 ([QbqHu-FTlPY @ 00:05:12])"
+          "source": "[Surplus Funds 101 — QbqHu-FTlPY @ 00:05:12]"
         },
         {
           "label": "North Carolina agreement timing",
@@ -6294,7 +6304,7 @@
           "value": "First 24 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Pierce Law Group says finder agreements generally cannot be signed during the first 24 months after delivery to the state, while describing an attorney-related exception.",
-          "source": "Pierce Law Group ([Uxc6KOSzdLc @ 00:00:29])"
+          "source": "[Pierce Law Group — Uxc6KOSzdLc @ 00:00:29]"
         },
         {
           "label": "Paid bankruptcy case fee",
@@ -6302,7 +6312,7 @@
           "value": "20%",
           "confidence": "attributed_practitioner_claim",
           "context": "Richardson's guest reports agreeing to 20% on the paid bankruptcy claim that Richardson describes as slightly above $34,000; the claim amount is not the company's fee.",
-          "source": "Money Making Juggernaut ([waps0YmW8BI @ 00:07:14])"
+          "source": "[Money Making Juggernaut — waps0YmW8BI @ 00:07:14]"
         },
         {
           "label": "Paid bankruptcy case elapsed time",
@@ -6310,7 +6320,7 @@
           "value": "Three or four months",
           "confidence": "attributed_practitioner_claim",
           "context": "Richardson's guest describes the New York South branch claim, including processing intervals and a Zoom identity-verification call before payment.",
-          "source": "Money Making Juggernaut ([waps0YmW8BI @ 00:08:13])"
+          "source": "[Money Making Juggernaut — waps0YmW8BI @ 00:08:13]"
         }
       ],
       "sections": [
@@ -6849,7 +6859,7 @@
           "relevance": "Practitioner testimony on the payment-control arrangement used in Porter's bankruptcy workflow."
         }
       ],
-      "revision": "061a84f3d0d4bfb4"
+      "revision": "387d14fed043b069"
     },
     {
       "id": "Q12",
@@ -6863,7 +6873,7 @@
       "subtitle": "CRM workflows, Surplus Rocket, automation, attorney recruitment and partnerships, payout speed, market saturation, and practitioner lessons on failure.",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Eric Richardson, Spencer Vann, and Unclaimed CEO put repeatable execution ahead of random list hunting: choose a market, verify the opportunity, prepare the conversation, and follow up. Surplus Funds List demonstrates a CRM connecting outreach, documents, tasks, and claimant updates; Surplus Systems adds checklists and recurring support. Jordan Tejeda Marketing shows Surplus Rocket screening 2,165 leads down to 254 viable opportunities and routing signed cases into attorney processing. Payout timing remains separate from signing: Richardson describes waiting periods, trustee variation, and a pipeline cushion before leaving employment. The disagreements are operationally substantial. Sean Bougie rejects texting while Richardson uses automated follow-up; Unclaimed CEO avoids attorneys while other operators build around them. Full Circle reports AI mistakes and attorney delays despite extensive automation.",
+      "executive_summary": "Eric Richardson, Spencer Vann, and Unclaimed CEO put repeatable execution ahead of random list hunting: choose a market, verify the opportunity, prepare the conversation, and follow up. Surplus Funds List demonstrates a CRM connecting outreach, documents, tasks, and claimant updates; Surplus Systems adds checklists and recurring support. Jordan Tejeda Marketing shows Surplus Rocket screening 2,165 leads down to 254 viable opportunities and routing signed cases into attorney processing. Payout timing remains separate from signing: Richardson describes waiting periods, trustee variation, and a pipeline cushion before leaving employment. The disagreements are operationally substantial. Sean Bougie rejects texting while Richardson uses automated follow-up; Unclaimed CEO avoids attorneys while other operators build around them. Full Circle reports AI mistakes and attorney delays despite extensive automation. [Money Making Juggernaut — pZt-fAltsNk @ 00:02:51]",
       "key_metrics": [
         {
           "label": "Surplus Rocket lead screening",
@@ -6871,7 +6881,7 @@
           "value": "2,165 processed; 254 viable; $20,000 threshold",
           "confidence": "attributed_practitioner_claim",
           "context": "Jordan's dashboard showed these counts for the preceding 30 days. Jordan described the threshold as leaving room for attorney compensation, operator compensation, and the claimant's share.",
-          "source": "Jordan Tejeda Marketing ([-bhX4mtOKPs @ 00:01:09])"
+          "source": "[Jordan Tejeda Marketing — -bhX4mtOKPs @ 00:01:09]"
         },
         {
           "label": "Florida payout timing",
@@ -6879,7 +6889,7 @@
           "value": "30 to 45 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Richardson described this timing for Florida tax-sale claims after the 120-day period and separately for Florida mortgage foreclosures.",
-          "source": "Money Making Juggernaut ([9Tua3eW94Og @ 00:02:29])"
+          "source": "[Money Making Juggernaut — 9Tua3eW94Og @ 00:02:29]"
         },
         {
           "label": "Living-case JV example remainder",
@@ -6887,7 +6897,7 @@
           "value": "$5,250 from a $10,000 fee",
           "confidence": "attributed_practitioner_claim",
           "context": "Jordan's worked example subtracts $2,500 for the lawyer, leaving $7,500, then allocates $2,250 to the closer and $5,250 to the appointment-setting partner.",
-          "source": "Jordan Tejeda Marketing ([-bhX4mtOKPs @ 00:26:24])"
+          "source": "[Jordan Tejeda Marketing — -bhX4mtOKPs @ 00:26:24]"
         },
         {
           "label": "Surplus Systems live support",
@@ -6895,7 +6905,7 @@
           "value": "Four live Q&A calls every week",
           "confidence": "attributed_practitioner_claim",
           "context": "Charlie describes Monday and Thursday sessions with Charlie and Tuesday and Wednesday technical sessions, alongside individual technical help.",
-          "source": "Surplus Systems ([fsPM6ribYtI @ 00:02:03])"
+          "source": "[Surplus Systems — fsPM6ribYtI @ 00:02:03]"
         }
       ],
       "sections": [
@@ -7434,11 +7444,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "5c92101ac8baa678"
+      "revision": "37693ffe9ae4da85"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 68341,
+  "total_word_count": 68423,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol002_surplus_funds_corpus.json.",
-  "updated_at": "2026-11-25T01:10:44Z"
+  "updated_at": "2026-11-25T14:39:50Z"
 }

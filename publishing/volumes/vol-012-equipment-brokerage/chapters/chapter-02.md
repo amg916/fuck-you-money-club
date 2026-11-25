@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Every practitioner here reads used-equipment prices through supply first. Machinery Pete ties record auction runs to dealer-lot scarcity, including a 79 percent drop in five-year-old high-horse tractor listings, and ties 2023 combine softening to lot supply spiking. Patrick Shivers reports the flip side in the Southeast: three years of negative margins, weekly farm bankruptcies and record-low sale prices. Street mechanics center on hour-banded auction comps, condition and paperwork premiums, and lot-side tells such as missing hour-meter digits and pressure-washed oil leaks. Ritchie Bros.' Luke Fritshaw and Pete point buyers to low-hour three-to-seven-year-old iron, while Nick Mitchell times sales off monthly supply and price shifts. The split: Pete's data shows good used holding or rising in 2026 despite more auctions, while Shivers calls this the greatest time in history to buy.
+Every practitioner here reads used-equipment prices through supply first. Machinery Pete ties record auction runs to dealer-lot scarcity, including a 79 percent drop in five-year-old high-horse tractor listings, and ties 2023 combine softening to lot supply spiking. Patrick Shivers reports the flip side in the Southeast: three years of negative margins, weekly farm bankruptcies and record-low sale prices. Street mechanics center on hour-banded auction comps, condition and paperwork premiums, and lot-side tells such as missing hour-meter digits and pressure-washed oil leaks. Ritchie Bros.' Luke Fritshaw and Pete point buyers to low-hour three-to-seven-year-old iron, while Nick Mitchell times sales off monthly supply and price shifts. The split: Pete's data shows good used holding or rising in 2026 despite more auctions, while Shivers calls this the greatest time in history to buy. [Farm Journal — t7mTa6TooFk @ 00:01:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Auction Count vs 1-3 Year Old Units Sold | +19.5% machinery auctions; -19.9% 1-3 year old units sold at auction (through May 7, 2026) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Farm Journal ([t7mTa6TooFk @ 00:01:29]) |
-| Five-Year-Old High-Horse Tractor Listings vs 2019 | -79% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | RealAgriculture ([DSk-SojWGxU @ 00:04:00]) |
-| John Deere S780 Average Auction Price Change | -8.4% ($346,900 to $317,789) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Machinery Pete ([8dTCmixzqP0 @ 00:00:54]) |
-| Ritchie Bros. Watch-List Growth | +30% year over year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Machinery Pete ([3oDXLUOs8DU @ 00:09:07]) |
+| Auction Count vs 1-3 Year Old Units Sold | +19.5% machinery auctions; -19.9% 1-3 year old units sold at auction (through May 7, 2026) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Farm Journal — t7mTa6TooFk @ 00:01:29] |
+| Five-Year-Old High-Horse Tractor Listings vs 2019 | -79% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [RealAgriculture — DSk-SojWGxU @ 00:04:00] |
+| John Deere S780 Average Auction Price Change | -8.4% ($346,900 to $317,789) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Machinery Pete — 8dTCmixzqP0 @ 00:00:54] |
+| Ritchie Bros. Watch-List Growth | +30% year over year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Machinery Pete — 3oDXLUOs8DU @ 00:09:07] |
 
 ## Section 1: The Practitioner Consensus
 

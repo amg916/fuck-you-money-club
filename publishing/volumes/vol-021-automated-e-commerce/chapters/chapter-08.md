@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators building back offices agree the work after the order is where time and money leak, and they automate it in chains: Fazil Automates runs a scheduled Claude prompt that turns a paid Shopify order into a customer, sales order, invoice, Trello card and Slack ping, while Novutech pushes enterprise brands onto Celigo flows instead of black-box connectors. Inventory consensus is safety stock, ABC grading and one source of truth, with Prediko demanding lead time, days of cover, safety stock and supplier per SKU. Fogarty puts numbers on it: a $7 unit-cost edge equals 14% more profit at a $50 CAC, and 30-40% of 3PL clients get overcharged. They split on tooling, Fogarty's Excel and Inventory Planner versus app stacks, while Coffeezilla, NET not GROSS and Amazon Seller School expose done-for-you automation stores, about $77M in alleged FTC losses.
+Operators building back offices agree the work after the order is where time and money leak, and they automate it in chains: Fazil Automates runs a scheduled Claude prompt that turns a paid Shopify order into a customer, sales order, invoice, Trello card and Slack ping, while Novutech pushes enterprise brands onto Celigo flows instead of black-box connectors. Inventory consensus is safety stock, ABC grading and one source of truth, with Prediko demanding lead time, days of cover, safety stock and supplier per SKU. Fogarty puts numbers on it: a $7 unit-cost edge equals 14% more profit at a $50 CAC, and 30-40% of 3PL clients get overcharged. They split on tooling, Fogarty's Excel and Inventory Planner versus app stacks, while Coffeezilla, NET not GROSS and Amazon Seller School expose done-for-you automation stores, about $77M in alleged FTC losses. [Fazil Automates — 4OmfNbuCmDQ @ 00:00:32]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Brand A Unit-Cost Advantage | $7 per unit ($21 vs $28 landed), equal to 14% more profit on a $50 CAC | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Davie Fogarty ([313GvO3pScc @ 00:13:30]) |
-| Alleged Consumer Losses Across Four FTC Automation Cases | About $77M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | NET not GROSS ([El3a3K2N_sY @ 00:00:22]) |
-| Celigo Share of Shopify Traffic on Black Friday/Cyber Monday | About 5% of all Shopify traffic, over 200 billion records | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Novutech ([kjk-aLs-t1g @ 00:09:55]) |
-| Walmart Automation Upfront Fee | $50K upfront against a projected $100K a year in profit, plus inventory and a 70/30 split | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Coffeezilla ([fPLMdewUMQw @ 00:02:25]) |
+| Brand A Unit-Cost Advantage | $7 per unit ($21 vs $28 landed), equal to 14% more profit on a $50 CAC | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Davie Fogarty — 313GvO3pScc @ 00:13:30] |
+| Alleged Consumer Losses Across Four FTC Automation Cases | About $77M | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [NET not GROSS — El3a3K2N_sY @ 00:00:22] |
+| Celigo Share of Shopify Traffic on Black Friday/Cyber Monday | About 5% of all Shopify traffic, over 200 billion records | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Novutech — kjk-aLs-t1g @ 00:09:55] |
+| Walmart Automation Upfront Fee | $50K upfront against a projected $100K a year in profit, plus inventory and a 70/30 split | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Coffeezilla — fPLMdewUMQw @ 00:02:25] |
 
 ## The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The forecasting and sync traps sit one layer deeper. Davie Fogarty reports misfo
 
 ## Action Checklist
 
-- [ ] Enable track quantity on every product, set low-stock alerts and add warehouse locations as the baseline inventory safety net (GroPulse, El6hMZ1_77w @ 00:00:14).
-- [ ] Fill lead time, days of cover, safety stock and supplier for every SKU and finish settings before opening the buy table (Prediko AI Inventory Management, IWUFOfiPmUI @ 00:05:42).
-- [ ] Write the order-fulfillment routine with a duplicate check and a message-and-skip error rule, then re-run a test order to confirm no duplicate invoices (Fazil Automates, 4OmfNbuCmDQ @ 00:03:13).
-- [ ] Set reorder point as daily demand times lead days plus safety stock and email it to purchasing every morning (Report Pundit, bX6lGJtCxao @ 00:02:07).
-- [ ] Audit 3PL pick-pack, inbound and outbound fees monthly, because 30 to 40% of clients are overcharged (Davie Fogarty, 313GvO3pScc @ 01:09:18).
-- [ ] Run new Celigo flows in test mode first, then schedule delta flows anywhere from 15 minutes to weekly (Novutech, kjk-aLs-t1g @ 00:36:02).
+- [ ] Enable track quantity on every product, set low-stock alerts and add warehouse locations as the baseline inventory safety net (GroPulse, El6hMZ1_77w @ 00:00:14). [GroPulse — El6hMZ1_77w @ 00:01:14]
+- [ ] Fill lead time, days of cover, safety stock and supplier for every SKU and finish settings before opening the buy table (Prediko AI Inventory Management, IWUFOfiPmUI @ 00:05:42). [Crescent Kao — qeqvFEGP-7g @ 00:05:38]
+- [ ] Write the order-fulfillment routine with a duplicate check and a message-and-skip error rule, then re-run a test order to confirm no duplicate invoices (Fazil Automates, 4OmfNbuCmDQ @ 00:03:13). [Fazil Automates — 4OmfNbuCmDQ @ 00:00:32]
+- [ ] Set reorder point as daily demand times lead days plus safety stock and email it to purchasing every morning (Report Pundit, bX6lGJtCxao @ 00:02:07). [Report Pundit — bX6lGJtCxao @ 00:01:46]
+- [ ] Audit 3PL pick-pack, inbound and outbound fees monthly, because 30 to 40% of clients are overcharged (Davie Fogarty, 313GvO3pScc @ 01:09:18). [Davie Fogarty — 313GvO3pScc @ 01:06:24]
+- [ ] Run new Celigo flows in test mode first, then schedule delta flows anywhere from 15 minutes to weekly (Novutech, kjk-aLs-t1g @ 00:36:02). [FlexSync: Shopify Stock & Order Sync — oYy3k8xOKpA @ 00:03:32]
 
 ## Statutory & Primary Authorities
 

@@ -61,7 +61,7 @@
   "title": "GOVERNMENT SURPLUS AUCTIONS",
   "subtitle": "Fee-stacked bid ceilings, in-person inspections, SF-97 title paperwork, hammer-to-landed cost math, pallet freight traps, and resale-certificate discipline from the operators who buy at the government block",
   "chapter_count": 12,
-  "total_word_count": 73916,
+  "total_word_count": 74034,
   "expert_youtube_link_count": 212,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:44Z",
+  "provenance_verification": {
+    "volume_id": "vol-026-government-surplus-auctions",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "f7ad8f1d7be354004c968bf5aff3fe7627406316b8bce83fed5e4549e45a5a98",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners agree the inventory is real, public, and fragmented: East Coast Classics found Delaware, New Castle County",
+        "references": [
+          {
+            "channel": "East Coast Classics",
+            "video_id": "q09PUtJPIxs",
+            "cited_sec": 159,
+            "ceil_bound": 734,
+            "lexical_overlap": 43
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "GovDeals Buyer's Premium Range 5% to 12.5% added to the final bid Premium is set by each selling municipality; registrat",
+        "references": [
+          {
+            "channel": "East Coast Classics",
+            "video_id": "q09PUtJPIxs",
+            "cited_sec": 252,
+            "ceil_bound": 734,
+            "lexical_overlap": 13
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Keyed vs Keyless Vehicle Middle Price $1,300 with a key vs $550 without Middle sold price for vehicles at Norfolk, Virgi",
+        "references": [
+          {
+            "channel": "UX Auctions",
+            "video_id": "Z87d62pWVEk",
+            "cited_sec": 513,
+            "ceil_bound": 1175,
+            "lexical_overlap": 13
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Public Surplus Card Rules Card hold once bidding passes $500; $4,000 credit card purchase cap Public Surplus places a ho",
+        "references": [
+          {
+            "channel": "East Coast Classics",
+            "video_id": "q09PUtJPIxs",
+            "cited_sec": 325,
+            "ceil_bound": 734,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Timed Auction Clock 3-10 day auctions; 5-15 business days to pay; 1-4 week pickup Typical online government surplus auct",
+        "references": [
+          {
+            "channel": "GovAuctions",
+            "video_id": "Ie7zxVOXjeE",
+            "cited_sec": 81,
+            "ceil_bound": 129,
+            "lexical_overlap": 20
+          }
+        ]
+      }
+    ]
+  }
 }

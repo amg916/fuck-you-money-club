@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Holland & Knight's Trisha Rich and Josh Port, Lucian Pera, Tim Mackey and the Esquire Bank panel converge on one blueprint. Spin non-lawyer staff, equipment, IP and founder likeness into a Delaware LLC MSO. Lease it back for a fixed monthly or cost-plus fee, with 10-15% markups, validated by a third-party fairness opinion. Keep lawyers, engagement letters, trust accounts, hiring, case selection and settlement inside the firm. Accounting trades near 15x EBITDA versus 4-8x for law firms, and Joe Prencipe pitches buying in at 5x to roll up PI firms running 35% margins. On the funding side, Burford funds 6-8% of reviewed cases at mid-20s IRRs, and 39 funders committed $2.8B in 2025. Disagreements center on mass-tort cash-flow unpredictability, the timing of Am Law deals, securitization, and whether portfolio deals are truly diversified.
+Holland & Knight's Trisha Rich and Josh Port, Lucian Pera, Tim Mackey and the Esquire Bank panel converge on one blueprint. Spin non-lawyer staff, equipment, IP and founder likeness into a Delaware LLC MSO. Lease it back for a fixed monthly or cost-plus fee, with 10-15% markups, validated by a third-party fairness opinion. Keep lawyers, engagement letters, trust accounts, hiring, case selection and settlement inside the firm. Accounting trades near 15x EBITDA versus 4-8x for law firms, and Joe Prencipe pitches buying in at 5x to roll up PI firms running 35% margins. On the funding side, Burford funds 6-8% of reviewed cases at mid-20s IRRs, and 39 funders committed $2.8B in 2025. Disagreements center on mass-tort cash-flow unpredictability, the timing of Am Law deals, securitization, and whether portfolio deals are truly diversified. [Jon and Marc — U2xFBBUm_IU @ 00:08:35]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Typical MSO cost-plus markup | 10-15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Confido Legal ([5TjsKzLtyc4 @ 00:25:36]) |
-| Law firm vs accounting EBITDA multiples | Law firms 4-8x EBITDA vs accounting about 15x 'table stakes' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Confido Legal ([5TjsKzLtyc4 @ 00:11:15]) |
-| Burford case acceptance rate | 6-8% of cases reviewed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TALKSONLAW ([1kAfGIkF10g @ 00:22:54]) |
-| 2025 litigation finance commitments | $2.8B across 346 deals by 39 active funders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The National Law Review ([9teRv9eFpEc @ 00:02:07]) |
+| Typical MSO cost-plus markup | 10-15% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Confido Legal — 5TjsKzLtyc4 @ 00:25:36] |
+| Law firm vs accounting EBITDA multiples | Law firms 4-8x EBITDA vs accounting about 15x 'table stakes' | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Confido Legal — 5TjsKzLtyc4 @ 00:11:15] |
+| Burford case acceptance rate | 6-8% of cases reviewed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TALKSONLAW — 1kAfGIkF10g @ 00:22:54] |
+| 2025 litigation finance commitments | $2.8B across 346 deals by 39 active funders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The National Law Review — 9teRv9eFpEc @ 00:02:07] |
 
 ## Section 1: The Practitioner Consensus
 

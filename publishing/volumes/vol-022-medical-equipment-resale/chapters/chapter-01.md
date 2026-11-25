@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators converge on one engine: buy surplus hospital gear cheap, document and biomed-check it, then resell or rerent it. Bill Whittemore built a garage operation into $100M+ in refurbished sales over 32 years; Centurion Service Group moves about 6,000 pieces a month and turns inventory every 5 weeks; Medinas Health takes a cut of gross sales instead of seller fees. The rental side is the cash machine: the Earn Your Leisure founder bills 13-month Medicare rentals and rerents returned units, but started with $700,000 liquid and 6-7 licenses per location, while a Florida starter pitch claims a $4,000 lean launch. Disagreements are sharp: Joe Verschoor grades high-ticket medical drop shipping only B to B-minus because of Google ad policy friction, and Whittemore warns that wipe-down-and-ship sellers trash the industry's reputation.
+Operators converge on one engine: buy surplus hospital gear cheap, document and biomed-check it, then resell or rerent it. Bill Whittemore built a garage operation into $100M+ in refurbished sales over 32 years; Centurion Service Group moves about 6,000 pieces a month and turns inventory every 5 weeks; Medinas Health takes a cut of gross sales instead of seller fees. The rental side is the cash machine: the Earn Your Leisure founder bills 13-month Medicare rentals and rerents returned units, but started with $700,000 liquid and 6-7 licenses per location, while a Florida starter pitch claims a $4,000 lean launch. Disagreements are sharp: Joe Verschoor grades high-ticket medical drop shipping only B to B-minus because of Google ad policy friction, and Whittemore warns that wipe-down-and-ship sellers trash the industry's reputation. [All States MED — 60julptDir4 @ 00:01:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Liquid Capital To Launch A Medicare-Billing Equipment Company | $700,000 liquid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Earn Your Leisure ([hQY0qIkQ-xY @ 00:02:44]) |
-| Medical Equipment Auction Throughput | About 6,000 pieces per month; entire inventory turned every 5 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Centurion Service Group: A TRIMEDX Company ([dUZz08G_Dzc @ 00:00:21]) |
-| Lifetime Refurbished Equipment Sales | Over $100 million across 32 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bill Whittemore ([zLW0PtGvqQE @ 00:00:20]) |
-| SEO Keyword Filter For High-Ticket Medical Products | Keyword difficulty 15 or below with at least 1,000 monthly searches | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Joe Verschoor ([-23KPzW6CW8 @ 00:12:47]) |
+| Liquid Capital To Launch A Medicare-Billing Equipment Company | $700,000 liquid | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Earn Your Leisure — hQY0qIkQ-xY @ 00:02:44] |
+| Medical Equipment Auction Throughput | About 6,000 pieces per month; entire inventory turned every 5 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Centurion Service Group: A TRIMEDX Company — dUZz08G_Dzc @ 00:00:21] |
+| Lifetime Refurbished Equipment Sales | Over $100 million across 32 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bill Whittemore — zLW0PtGvqQE @ 00:00:20] |
+| SEO Keyword Filter For High-Ticket Medical Products | Keyword difficulty 15 or below with at least 1,000 monthly searches | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Joe Verschoor — -23KPzW6CW8 @ 00:12:47] |
 
 ## The Practitioner Consensus
 

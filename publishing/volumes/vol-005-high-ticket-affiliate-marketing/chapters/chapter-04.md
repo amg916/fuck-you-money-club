@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-SERPSUPPORT, James Oliver, and Chris Tzitzis describe the same shortcut: publish on an established domain, rank the hosted page, and send visitors toward an offer. Their disagreement concerns durability, enforcement, and which platforms deserve investment. Jesper Nissen demonstrates 20-platform distribution and posts indexed after 19 minutes; CrowdReply reports 230 citations across five prompts and six AI models. Glenn Gabe tracks collapsing publisher sections, while Edward Sturm separates European manual-action relief from continuing section-level authority separation. Rankso distinguishes a ranking Reddit thread from a visible comment, referral, or customer. Oliver accepts short-lived rankings where recurring commissions justify the work; Alek Borisov calls that cycle a treadmill. Ahrefs presents Brian Powell's contrasting playbook: maintain fewer affiliate guides, test products, and monitor decay.
+SERPSUPPORT, James Oliver, and Chris Tzitzis describe the same shortcut: publish on an established domain, rank the hosted page, and send visitors toward an offer. Their disagreement concerns durability, enforcement, and which platforms deserve investment. Jesper Nissen demonstrates 20-platform distribution and posts indexed after 19 minutes; CrowdReply reports 230 citations across five prompts and six AI models. Glenn Gabe tracks collapsing publisher sections, while Edward Sturm separates European manual-action relief from continuing section-level authority separation. Rankso distinguishes a ranking Reddit thread from a visible comment, referral, or customer. Oliver accepts short-lived rankings where recurring commissions justify the work; Alek Borisov calls that cycle a treadmill. Ahrefs presents Brian Powell's contrasting playbook: maintain fewer affiliate guides, test products, and monitor decay. [Rankso SEO — gGfsCEiyizs @ 00:23:17]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Forbes Advisor top-three keyword contraction | Around 10,400 to 3,300 in one month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Edward Sturm ([NsptdY_L85A @ 00:03:21]) |
-| Gymdesk citation opportunity | 230 citations; five prompts; six AI models | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CrowdReply \| Rank in AI Answers ([GCT2Tp-7xys @ 00:03:51]) |
-| Reddit referral traffic reported by Spencer | Nearly 10,000 of 16,000 visitors | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Niche Pursuits Podcast ([846MuN1-tJw @ 00:25:58]) |
-| iRunFar affiliate portfolio improvement | Organic traffic up 249%; revenue per buyer's guide up 140% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ahrefs ([Sk8MAbD39Qw @ 00:02:41]) |
+| Forbes Advisor top-three keyword contraction | Around 10,400 to 3,300 in one month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Edward Sturm — NsptdY_L85A @ 00:03:21] |
+| Gymdesk citation opportunity | 230 citations; five prompts; six AI models | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CrowdReply \| [Rank in AI Answers — GCT2Tp-7xys @ 00:03:51] |
+| Reddit referral traffic reported by Spencer | Nearly 10,000 of 16,000 visitors | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Niche Pursuits Podcast — 846MuN1-tJw @ 00:25:58] |
+| iRunFar affiliate portfolio improvement | Organic traffic up 249%; revenue per buyer's guide up 140% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ahrefs — Sk8MAbD39Qw @ 00:02:41] |
 
 ## The Practitioner Consensus
 

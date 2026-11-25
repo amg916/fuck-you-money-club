@@ -61,7 +61,7 @@
   "title": "NO SURPRISES ACT (IDR) MEDICAL ARBITRATION & OUT-OF-NETWORK RECOVERY",
   "subtitle": "Screen eligibility before filing, hard-calendar the 30-business-day negotiation and 4-business-day IDR windows, price every final offer against the QPA and the fee load, collect the award before booking it, and reconcile every remittance to the deposit",
   "chapter_count": 12,
-  "total_word_count": 74004,
+  "total_word_count": 74127,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:20Z",
+  "provenance_verification": {
+    "volume_id": "vol-045-no-surprises-act-idr-and-medical-arbitration",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "873e1730f8152ccfc9352b535c88e63af267141c716ec1280ec7973fa5eb4969",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Across sixteen practitioner sessions, the consensus is tight. The No Surprises Act bans balance billing in three lanes: ",
+        "references": [
+          {
+            "channel": "Welcome to The Patient Blueprint.",
+            "video_id": "tNSTH4Y29D8",
+            "cited_sec": 60,
+            "ceil_bound": 159,
+            "lexical_overlap": 41
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Self-Funded Anesthesia IDR Outcome $42,000 billed; QPA about $18,000; final allowed just over $21,000; about $20,000 sav",
+        "references": [
+          {
+            "channel": "Jentry Harris",
+            "video_id": "LNSPlo2_U3c",
+            "cited_sec": 133,
+            "ceil_bound": 204,
+            "lexical_overlap": 24
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Out-of-Network MRI Billed vs QPA $4,800 billed vs. QPA of about $1,200 (CPT 72148) Dr. Eric Bricker's DFW example of an ",
+        "references": [
+          {
+            "channel": "AHealthcareZ - Healthcare Finance Explained",
+            "video_id": "NFJaCM_6M_Y",
+            "cited_sec": 448,
+            "ceil_bound": 641,
+            "lexical_overlap": 15
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Federal IDR Dispute Volume 46,000 disputes filed; 3 of 11 IDR entities near closure The PYA provider-side panel reported",
+        "references": [
+          {
+            "channel": "PYA, PC",
+            "video_id": "j1DGgPw1__E",
+            "cited_sec": 2594,
+            "ceil_bound": 3500,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Surprise Bill Frequency Before the Ban 39% of in-network ER visits and 37% of inpatient admissions produced an out-of-ne",
+        "references": [
+          {
+            "channel": "First Healthcare Compliance",
+            "video_id": "uQSw1Ucy6L4",
+            "cited_sec": 3190,
+            "ceil_bound": 4353,
+            "lexical_overlap": 21
+          }
+        ]
+      }
+    ]
+  }
 }

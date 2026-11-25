@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Bounty lawyers, former agency insiders and defense counsel converge on one formula. Voluntary, original information that leads to more than $1 million in sanctions pays 10 to 30 percent across the SEC, CFTC and AML programs, and related-action awards stack on top. CFTC whistleblower office director Raagnee Beri reports that roughly 42 percent of FY2024 CFTC enforcement matters involved whistleblowers. The street mechanics turn on clocks and channels: a 120-day window for compliance staff, Sarbanes-Oxley's 180-day retaliation deadline versus Dodd-Frank's six years, anonymity only through counsel, and a FinCEN maximum-award presumption proposed at $15 million. Newer lanes include DOJ's tiered pilot and Treasury's flat $30,000 fraud portal. Practitioners split on reporting internally first, on company counter-incentives, on Treasury's discretionary payouts, and on FinCEN's confidentiality and bankruptcy loopholes.
+Bounty lawyers, former agency insiders and defense counsel converge on one formula. Voluntary, original information that leads to more than $1 million in sanctions pays 10 to 30 percent across the SEC, CFTC and AML programs, and related-action awards stack on top. CFTC whistleblower office director Raagnee Beri reports that roughly 42 percent of FY2024 CFTC enforcement matters involved whistleblowers. The street mechanics turn on clocks and channels: a 120-day window for compliance staff, Sarbanes-Oxley's 180-day retaliation deadline versus Dodd-Frank's six years, anonymity only through counsel, and a FinCEN maximum-award presumption proposed at $15 million. Newer lanes include DOJ's tiered pilot and Treasury's flat $30,000 fraud portal. Practitioners split on reporting internally first, on company counter-incentives, on Treasury's discretionary payouts, and on FinCEN's confidentiality and bankruptcy loopholes. [Mahany Law — BueLAsaxhHM @ 00:03:40]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| CFTC award band and collection floor | 10% to 30% of collections exceeding $1 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Whistleblowers International ([nGZvKSKSh-Y @ 00:01:48]) |
-| Whistleblower share of CFTC enforcement matters | About 42% in fiscal year 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | National Whistleblower Center ([OVyUfacfmsk @ 00:01:24]) |
-| Retaliation filing window, SOX versus Dodd-Frank | 180 days (SOX) versus up to 6 years (Dodd-Frank) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Garrison, Levin-Epstein, Fitzgerald & Pirrotti ([ft81gWsFd2M @ 00:01:46]) |
-| FinCEN maximum-award presumption threshold | $15 million (versus $5 million at the SEC) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fraud in America ([R3h4J-EAtro @ 00:12:18]) |
+| CFTC award band and collection floor | 10% to 30% of collections exceeding $1 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Whistleblowers International — nGZvKSKSh-Y @ 00:01:48] |
+| Whistleblower share of CFTC enforcement matters | About 42% in fiscal year 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [National Whistleblower Center — OVyUfacfmsk @ 00:01:24] |
+| Retaliation filing window, SOX versus Dodd-Frank | 180 days (SOX) versus up to 6 years (Dodd-Frank) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Garrison, Levin-Epstein, Fitzgerald & Pirrotti — ft81gWsFd2M @ 00:01:46] |
+| FinCEN maximum-award presumption threshold | $15 million (versus $5 million at the SEC) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fraud in America — R3h4J-EAtro @ 00:12:18] |
 
 ## Section 1: The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Ted Thomas, Bob Diamond, Tax Sale Academy, and Overage Acquisition describe the same starting point: an auction generates more money than the debt being collected, leaving excess proceeds that an eligible claimant can pursue. The recovery business connects records, owners, agreements, and claims rather than buying the property. Eric Richardson emphasizes accessible county records and repeatable outreach; Spencer Vann separates data, sales, and processing. Practitioner economics range from free records and inexpensive skip tracing to paid mail campaigns and attorney-led buyouts. Their disagreements matter: Diamond withholds the money's source before contracting, while SurplusFundsRiches favors disclosure and upfront good-faith payments. State selection, creditor priority, mistaken identities, stale lists, and county processing delays determine whether a promising balance becomes a collected fee.
+Ted Thomas, Bob Diamond, Tax Sale Academy, and Overage Acquisition describe the same starting point: an auction generates more money than the debt being collected, leaving excess proceeds that an eligible claimant can pursue. The recovery business connects records, owners, agreements, and claims rather than buying the property. Eric Richardson emphasizes accessible county records and repeatable outreach; Spencer Vann separates data, sales, and processing. Practitioner economics range from free records and inexpensive skip tracing to paid mail campaigns and attorney-led buyouts. Their disagreements matter: Diamond withholds the money's source before contracting, while SurplusFundsRiches favors disclosure and upfront good-faith payments. State selection, creditor priority, mistaken identities, stale lists, and county processing delays determine whether a promising balance becomes a collected fee. [Overage Acquisition — q2gk3WmK5xs @ 00:04:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Illustrated tax-sale overage | $90,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Overage Acquisition ([zed9ZTbgUfI @ 00:00:50]) |
-| Batch skip-tracing example | $14 to $15 for 100 leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([_vsvjD8JvgU @ 00:02:55]) |
-| Student mail-campaign cost | $0.85 per letter; $850 for 1,000 letters | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([vs2o6Zz48Oc @ 00:18:26]) |
-| Diamond's reported mathematical average | $52,000 average claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bob Diamond - America's Tax Sale Attorney ([3GWaY7tvULM @ 00:12:22]) |
+| Illustrated tax-sale overage | $90,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Overage Acquisition — zed9ZTbgUfI @ 00:00:50] |
+| Batch skip-tracing example | $14 to $15 for 100 leads | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — _vsvjD8JvgU @ 00:02:55] |
+| Student mail-campaign cost | $0.85 per letter; $850 for 1,000 letters | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — vs2o6Zz48Oc @ 00:18:26] |
+| Diamond's reported mathematical average | $52,000 average claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bob Diamond - America's Tax Sale Attorney — 3GWaY7tvULM @ 00:12:22] |
 
 ## The Practitioner Consensus
 

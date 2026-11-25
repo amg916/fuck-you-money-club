@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Wholesalers across these playbooks treat the assignment as the default cheap exit and the double close as the tool for three jobs: no-assignment contracts on bank, REO, HUD and auction inventory; hiding a fat spread from a squirmy seller or salty buyer; and showing up as buyer of record. Transactional funding bankrolls the A-to-B leg for minutes to a day, with no credit check, against a documented end buyer, typically costing 1-3% of the funded amount (quotes run from 0.5% to 4%, or $1,500-$5,000 flat). The switch point is the fight: Jamil Damji moved Key Glee's double-close trigger from $15,000 to $20,000, Brent Daniels and Lex Levinrad set it at $15,000 and $10,000, David Olds assigns up to $100,000, and Biz Matthew says assign no matter what.
+Wholesalers across these playbooks treat the assignment as the default cheap exit and the double close as the tool for three jobs: no-assignment contracts on bank, REO, HUD and auction inventory; hiding a fat spread from a squirmy seller or salty buyer; and showing up as buyer of record. Transactional funding bankrolls the A-to-B leg for minutes to a day, with no credit check, against a documented end buyer, typically costing 1-3% of the funded amount (quotes run from 0.5% to 4%, or $1,500-$5,000 flat). The switch point is the fight: Jamil Damji moved Key Glee's double-close trigger from $15,000 to $20,000, Brent Daniels and Lex Levinrad set it at $15,000 and $10,000, David Olds assigns up to $100,000, and Biz Matthew says assign no matter what. [Odardo LLC — aHsBrb_hBYw @ 00:02:08]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Standard Transactional Funding Fee | 1% to 3% of the loan amount ($1,000 to $3,000 on a $100,000 loan) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Virtual Investor ([kCbwtS3VKw4 @ 00:06:31]) |
-| Key Glee Double-Close Trigger | Profit above $20,000 (raised from $15,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jamil Damji ([KMD0dZIIYwc @ 00:02:12]) |
-| Double-Close Profit Drag | $14,000 net vs. $20,000 on assignment (about $6,000-$7,000 lost to title) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | David Olds REI ([oXZTulq2Qx0 @ 00:02:13]) |
-| Purchase-Side Closing Cost Hit | $2,500 to $4,000 per double close, plus 1%-2% funding origination | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brent Daniels - Wholesaling Inc ([1CnG4yCPR4M @ 00:09:48]) |
+| Standard Transactional Funding Fee | 1% to 3% of the loan amount ($1,000 to $3,000 on a $100,000 loan) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Virtual Investor — kCbwtS3VKw4 @ 00:06:31] |
+| Key Glee Double-Close Trigger | Profit above $20,000 (raised from $15,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jamil Damji — KMD0dZIIYwc @ 00:02:12] |
+| Double-Close Profit Drag | $14,000 net vs. $20,000 on assignment (about $6,000-$7,000 lost to title) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Olds REI — oXZTulq2Qx0 @ 00:02:13] |
+| Purchase-Side Closing Cost Hit | $2,500 to $4,000 per double close, plus 1%-2% funding origination | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brent Daniels - Wholesaling Inc — 1CnG4yCPR4M @ 00:09:48] |
 
 ## The Practitioner Consensus
 

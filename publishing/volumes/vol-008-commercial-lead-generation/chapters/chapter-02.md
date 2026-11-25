@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners selling commercial leads agree on a short list: pick a niche where one customer is worth thousands, stay in one vertical and one channel, qualify hard, and hit every lead within minutes. The numbers are concrete. Max Conversion runs truck insurance Google Ads at roughly $31 to $40 per lead on budgets from $3,200 to $10,000 a month, Nato Guajardo pulls exclusive Meta home insurance leads at $8 to $13, and Harry Latos expects one to two booked calls a day off 400 cold emails. Smart Capital prices appointments at $150 to $600 and retainers at $2,000 to $15,000. The split comes over volume versus quality: reachmarketingllc and Michael Nadalin show cheap form fills inflating qualified cost, while Latos and Commercial Cleaning CEO lean on broad, high-volume lists and mass email.
+Practitioners selling commercial leads agree on a short list: pick a niche where one customer is worth thousands, stay in one vertical and one channel, qualify hard, and hit every lead within minutes. The numbers are concrete. Max Conversion runs truck insurance Google Ads at roughly $31 to $40 per lead on budgets from $3,200 to $10,000 a month, Nato Guajardo pulls exclusive Meta home insurance leads at $8 to $13, and Harry Latos expects one to two booked calls a day off 400 cold emails. Smart Capital prices appointments at $150 to $600 and retainers at $2,000 to $15,000. The split comes over volume versus quality: reachmarketingllc and Michael Nadalin show cheap form fills inflating qualified cost, while Latos and Commercial Cleaning CEO lean on broad, high-volume lists and mass email. [Smart Capital — ozWkxUTBug4 @ 00:05:28]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Truck Insurance Google Ads Cost Per Lead | About $35 to $36 per lead on roughly $9,800 to $10,000 monthly spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Max Conversion ([kPWKWbOFwUo @ 00:00:27]) |
-| Speed-To-Lead Conversion Lift | 400% to 1,000% higher conversion when contacted within 1 to 5 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nato Guajardo \| Insurance Agency Growth ([VSivqJQ89ow @ 00:19:21]) |
-| Pay-Per-Appointment Price Band | $150 to $600 per booked meeting | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smart Capital ([ozWkxUTBug4 @ 00:04:48]) |
-| Cold Email Test Volume | 20 inboxes x 20 sends per day = about 400 emails daily for 1 to 2 booked calls per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Harry Latos ([IPwP5tUojE4 @ 00:07:03]) |
+| Truck Insurance Google Ads Cost Per Lead | About $35 to $36 per lead on roughly $9,800 to $10,000 monthly spend | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Max Conversion — kPWKWbOFwUo @ 00:00:27] |
+| Speed-To-Lead Conversion Lift | 400% to 1,000% higher conversion when contacted within 1 to 5 minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nato Guajardo \| [Insurance Agency Growth — VSivqJQ89ow @ 00:19:21] |
+| Pay-Per-Appointment Price Band | $150 to $600 per booked meeting | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smart Capital — ozWkxUTBug4 @ 00:04:48] |
+| Cold Email Test Volume | 20 inboxes x 20 sends per day = about 400 emails daily for 1 to 2 booked calls per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Harry Latos — IPwP5tUojE4 @ 00:07:03] |
 
 ## The Practitioner Consensus
 

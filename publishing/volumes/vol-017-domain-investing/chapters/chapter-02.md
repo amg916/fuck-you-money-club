@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree on three rules for a domain portfolio: register at a dedicated registrar rather than a host, require free WHOIS privacy, and price every name on its renewal rate instead of first-year bait. The cheapest published .com figures sit close together: Cloudflare Registrar at $11.17 (Utke's cart showed $10.46), Porkbun at $11.81, Dynadot at $10.88, and Spaceship at $8.88 renewing at $9.98. Namecheap's Beast Mode handles bulk searches of up to 5,000 names. Cloudflare's free plan is the default DNS layer. The workflow is to quick-scan records, swap in two nameservers, disable DNSSEC at the old registrar first, set MX and TXT records to gray-cloud, and wait anywhere from minutes to 48 hours. The disagreements are sharp. Cloudflare is non-refundable and locks nameservers. One reviewer reports a 4-day Porkbun refund window and another reports none. Luka Knows has demoted both Porkbun and Dynadot over support problems and domain-snatching reports.
+Practitioners agree on three rules for a domain portfolio: register at a dedicated registrar rather than a host, require free WHOIS privacy, and price every name on its renewal rate instead of first-year bait. The cheapest published .com figures sit close together: Cloudflare Registrar at $11.17 (Utke's cart showed $10.46), Porkbun at $11.81, Dynadot at $10.88, and Spaceship at $8.88 renewing at $9.98. Namecheap's Beast Mode handles bulk searches of up to 5,000 names. Cloudflare's free plan is the default DNS layer. The workflow is to quick-scan records, swap in two nameservers, disable DNSSEC at the old registrar first, set MX and TXT records to gray-cloud, and wait anywhere from minutes to 48 hours. The disagreements are sharp. Cloudflare is non-refundable and locks nameservers. One reviewer reports a 4-day Porkbun refund window and another reports none. Luka Knows has demoted both Porkbun and Dynadot over support problems and domain-snatching reports. [SEARCHLIGHT HQ — RClpPcLHviU @ 00:00:30]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cloudflare Registrar .com At-Cost Price | $11.17 to register, renew, or transfer in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Design Guy ([mMGvtO-bkPI @ 00:00:59]) |
-| Porkbun .com Flat Registration and Renewal | Approximately $11.81 per year including the ICANN fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SEARCHLIGHT HQ ([RClpPcLHviU @ 00:00:30]) |
-| Spaceship .com Register vs Renew | $8.88 to register, $9.98 to renew | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | David Utke ([UkMYRY9wDN0 @ 00:10:42]) |
-| Reseller Margin Scaling Example | $5 gross margin x 10,000 registrations = $50,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Domain Reseller ([72rBKTbIECI @ 00:03:27]) |
+| Cloudflare Registrar .com At-Cost Price | $11.17 to register, renew, or transfer in | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Design Guy — mMGvtO-bkPI @ 00:00:59] |
+| Porkbun .com Flat Registration and Renewal | Approximately $11.81 per year including the ICANN fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SEARCHLIGHT HQ — RClpPcLHviU @ 00:00:30] |
+| Spaceship .com Register vs Renew | $8.88 to register, $9.98 to renew | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [David Utke — UkMYRY9wDN0 @ 00:10:42] |
+| Reseller Margin Scaling Example | $5 gross margin x 10,000 registrations = $50,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Domain Reseller — 72rBKTbIECI @ 00:03:27] |
 
 ## Section 1: The Practitioner Consensus
 

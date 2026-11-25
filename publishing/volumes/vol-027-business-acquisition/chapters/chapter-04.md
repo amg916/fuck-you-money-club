@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the best small businesses aren't publicly listed: roughly 10,000 boomers retire daily, the average owner is 67, and the 7 Ds drive exits, so operators win by being the first call. Off-market mechanics range from Sales Navigator lists worked by an assistant to Avi's Apify-to-Instantly pipeline that produced 23 qualified HVAC opportunities and 3 deals in diligence in under three weeks on 500 emails a day. On-market, Kenny Finance cut 1,500 BizBuySell listings to 72, Codie Sanchez targets 50-100 reviewed deals, 30-50 NDAs and LOIs on about 20%, and Acquire.com accepts about 46% of submissions behind escrow and ID checks. Disagreements center on marketplace fees, quoted as a 4% success fee versus 8%, 7% and 6% tiers, on HubSpot versus Pipedrive or Close, and on done-for-you versus done-with-you origination.
+Practitioners agree the best small businesses aren't publicly listed: roughly 10,000 boomers retire daily, the average owner is 67, and the 7 Ds drive exits, so operators win by being the first call. Off-market mechanics range from Sales Navigator lists worked by an assistant to Avi's Apify-to-Instantly pipeline that produced 23 qualified HVAC opportunities and 3 deals in diligence in under three weeks on 500 emails a day. On-market, Kenny Finance cut 1,500 BizBuySell listings to 72, Codie Sanchez targets 50-100 reviewed deals, 30-50 NDAs and LOIs on about 20%, and Acquire.com accepts about 46% of submissions behind escrow and ID checks. Disagreements center on marketplace fees, quoted as a 4% success fee versus 8%, 7% and 6% tiers, on HubSpot versus Pipedrive or Close, and on done-for-you versus done-with-you origination. [jackhaigh — _m1Q0kLTooU @ 00:03:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Off-Market HVAC Opportunities Generated | 23 qualified opportunities and 3 deals in due diligence in under 3 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Avi ([cS2OjyHbq8U @ 00:21:43]) |
-| Acquire.com Listing Acceptance Rate | About 46% of submitted startups accepted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | acquiredotcom ([nu3zh5FOFME @ 00:10:16]) |
-| Daily Deal Funnel Targets | 50-100 reviewed, 30-50 NDAs, LOIs on about 20%, 10-20 minutes per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Codie Sanchez ([3mtS8rOAqoM @ 01:13:51]) |
-| Search Fund Qualified Seller Meetings | 5-10 qualified appointments per month, sustained over multiple months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Marco Palmero ([iPMw4FjbyRQ @ 00:02:48]) |
+| Off-Market HVAC Opportunities Generated | 23 qualified opportunities and 3 deals in due diligence in under 3 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Avi — cS2OjyHbq8U @ 00:21:43] |
+| Acquire.com Listing Acceptance Rate | About 46% of submitted startups accepted | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [acquiredotcom — nu3zh5FOFME @ 00:10:16] |
+| Daily Deal Funnel Targets | 50-100 reviewed, 30-50 NDAs, LOIs on about 20%, 10-20 minutes per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Codie Sanchez — 3mtS8rOAqoM @ 01:13:51] |
+| Search Fund Qualified Seller Meetings | 5-10 qualified appointments per month, sustained over multiple months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Marco Palmero — iPMw4FjbyRQ @ 00:02:48] |
 
 ## Section 1: The Practitioner Consensus
 

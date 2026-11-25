@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Medicaid brokers sit between state Medicaid money and the van owner. They collect the full reimbursement and subpay providers a lower number. Nemiton puts that spread at 15-35%, and WholeRoute says 60-80% gets taken out. MJ Business Academy, WholeRoute, Nemiton and Joel Davis of UMTPG agree that broker trips are easy to get, cheap, and dangerous to depend on. The street mechanics include inquiry forms resubmitted weekly, calls to the broker before applying, credentialing windows of 21-45 days, and mileage-bucket rates from a $7.23 base up to a $55-70 wheelchair base. Davis negotiates hard, in writing only, and pushes email-only correspondence, cherry-picked trips and out-of-network leverage. Christopher Buell and Six Figure Transportation's Eric skip brokers almost entirely. Nemiton models a 70/30 broker/private hybrid that adds about $6,000 a month.
+Medicaid brokers sit between state Medicaid money and the van owner. They collect the full reimbursement and subpay providers a lower number. Nemiton puts that spread at 15-35%, and WholeRoute says 60-80% gets taken out. MJ Business Academy, WholeRoute, Nemiton and Joel Davis of UMTPG agree that broker trips are easy to get, cheap, and dangerous to depend on. The street mechanics include inquiry forms resubmitted weekly, calls to the broker before applying, credentialing windows of 21-45 days, and mileage-bucket rates from a $7.23 base up to a $55-70 wheelchair base. Davis negotiates hard, in writing only, and pushes email-only correspondence, cherry-picked trips and out-of-network leverage. Christopher Buell and Six Figure Transportation's Eric skip brokers almost entirely. Nemiton models a 70/30 broker/private hybrid that adds about $6,000 a month. [Nemiton — LjAb-IUYxbM @ 00:13:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Broker Spread Over Provider Pay | 15-35%, equal to $15,000-18,750 per year on a 3-vehicle fleet | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nemiton ([LjAb-IUYxbM @ 00:01:11]) |
-| Hybrid Mix Revenue Uplift | $14,200-18,900 per month at a 70/30 broker/private mix vs $8,700-11,300 at 100% broker | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nemiton ([LjAb-IUYxbM @ 00:08:35]) |
-| First-Year Failure Rate of Contract Holders | Only half of applicants get a contract; 70% of those are out of business in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | WholeRoute ([rLXiXIWHxIA @ 00:02:01]) |
-| Re-Credentialing Failure After Broker Switch | About 30% of providers fail to re-credential in time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nemt University ([zXw7440bths @ 00:06:26]) |
+| Broker Spread Over Provider Pay | 15-35%, equal to $15,000-18,750 per year on a 3-vehicle fleet | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nemiton — LjAb-IUYxbM @ 00:01:11] |
+| Hybrid Mix Revenue Uplift | $14,200-18,900 per month at a 70/30 broker/private mix vs $8,700-11,300 at 100% broker | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nemiton — LjAb-IUYxbM @ 00:08:35] |
+| First-Year Failure Rate of Contract Holders | Only half of applicants get a contract; 70% of those are out of business in year one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [WholeRoute — rLXiXIWHxIA @ 00:02:01] |
+| Re-Credentialing Failure After Broker Switch | About 30% of providers fail to re-credential in time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nemt University — zXw7440bths @ 00:06:26] |
 
 ## The Practitioner Consensus: Brokers Are Volume at a Discount, Never the Foundation
 

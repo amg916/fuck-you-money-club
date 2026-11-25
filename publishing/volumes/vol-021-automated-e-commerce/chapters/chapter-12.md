@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators agree that conversion and scaling are one math problem: revenue per visitor, contribution profit, and CAC payback decide whether more traffic makes money or just more noise. Davie Fogarty puts average Shopify stores at 1 to 3% conversion with the top 1% at 6 to 8%; Chase Chappell pegs the average at 1.4% and charges 7% of conversion for every second of load delay. Adam Callinan builds scale on pricing, AOV, conversion, a negative-log ad-budget curve, and MER over pixel attribution, while Leading Social and Bloom Analytics gate spend on 30 to 60 day payback. Splits are sharp: Justin Lalonde and Hormozi push hero SKUs and brand over SKU sprawl, Paul Waddy argues breadth across categories, and Lalonde insists many owners near $1M want better, not more.
+Operators agree that conversion and scaling are one math problem: revenue per visitor, contribution profit, and CAC payback decide whether more traffic makes money or just more noise. Davie Fogarty puts average Shopify stores at 1 to 3% conversion with the top 1% at 6 to 8%; Chase Chappell pegs the average at 1.4% and charges 7% of conversion for every second of load delay. Adam Callinan builds scale on pricing, AOV, conversion, a negative-log ad-budget curve, and MER over pixel attribution, while Leading Social and Bloom Analytics gate spend on 30 to 60 day payback. Splits are sharp: Justin Lalonde and Hormozi push hero SKUs and brand over SKU sprawl, Paul Waddy argues breadth across categories, and Lalonde insists many owners near $1M want better, not more. [Davie Fogarty Mentors — A-7pTamjBIw @ 00:01:26]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Conversion Loss Per Second Of Load Delay | 7% decrease in conversion rate for every 1-second delay | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chase Chappell ([daDsoHXE52A @ 00:01:49]) |
-| Price Increase Survival Threshold | $20 to $25 likely survives a 25% conversion-rate drop | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adam Callinan ([VCXWZQgbKXw @ 00:17:28]) |
-| CAC Payback Window For Confident Scaling | 30 to 60 days; six months or more means you are financing growth | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Leading Social ([KpmUvCBEKK4 @ 00:01:48]) |
-| Abandoned Cart Recovery Rate | 15-30% of carts recovered at 10-15x ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Chase Chappell ([daDsoHXE52A @ 00:23:30]) |
+| Conversion Loss Per Second Of Load Delay | 7% decrease in conversion rate for every 1-second delay | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chase Chappell — daDsoHXE52A @ 00:01:49] |
+| Price Increase Survival Threshold | $20 to $25 likely survives a 25% conversion-rate drop | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adam Callinan — VCXWZQgbKXw @ 00:17:28] |
+| CAC Payback Window For Confident Scaling | 30 to 60 days; six months or more means you are financing growth | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Leading Social — KpmUvCBEKK4 @ 00:01:48] |
+| Abandoned Cart Recovery Rate | 15-30% of carts recovered at 10-15x ROI | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Chase Chappell — daDsoHXE52A @ 00:23:30] |
 
 ## Section 1: The Practitioner Consensus
 

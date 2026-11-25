@@ -26,13 +26,13 @@
     "low": 88,
     "high": 94
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [OngPredicts — HtGMBJ7ynjs @ 00:04:37].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 23/25. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk.",
-    "profit_margin_potential": "Profit Margin Potential: 23/25. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk.",
-    "team_efficiency": "Team Efficiency: 19/20. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk.",
-    "startup_accessibility": "Startup Accessibility: 13/15. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk.",
-    "automation_potential": "Automation Potential: 13/15. Non-custodial CFTC event-contract odds/liquidity SaaS terminals paired with state-licensed (NJ/PA/MI/WV/ON) sportsbook & casino CPA/NGR comparison portals compound 80%+ software and media spreads with zero house risk."
+    "revenue_potential": "Revenue Potential: 23/25. Retained fee band $75,000–$650,000 USD/yr (gross $75,000–$650,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 26–50% (26–50% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 3 (1 FT + 2 contractors).",
+    "startup_accessibility": "Startup Accessibility: 13/15. Startup capital $8,000–$45,000 USD with 2–6 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 87%."
   },
   "economics": {
     "gross_revenue_range": "$75,000–$650,000 USD annually",
@@ -179,7 +179,7 @@
       "id": "sportsbook_promo_ev_matched_betting_syndicates",
       "track_id": "track_2",
       "name": "Regulated Sportsbook & Sweepstakes Sign-Up Promo Conversion (Player-2 Arbitrage)",
-      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in guaranteed risk-free cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
+      "mechanism": "Operating a mathematical promo-conversion platform and 'Player-2' split-profit syndicate that extracts $3,000–$8,000+ in hedged promo-conversion cash per newly legalized state resident by hedging free-bet sign-up bonuses, deposit matches, and daily odds boosts across 15–25 regulated sportsbooks and sweepstakes platforms at 70–85% deterministic conversion rates.",
       "inputs": [
         "Real-time sub-second odds-screen API ingesting mainlines and alternate lines across 20+ regulated books and prediction exchanges",
         "Deterministic Free-Bet Conversion (SNR — Stake Not Returned) and Dutch-hedging calculator",
@@ -192,7 +192,7 @@
         "Transition post-signup accounts into daily +EV odds-boost and sweepstakes daily-login bonus harvesting until operator stake-limiting occurs"
       ],
       "metrics": [
-        "Net risk-free cash extracted ($) per full state book rotation",
+        "Net hedged cash extracted ($) per full state book rotation",
         "Promo-to-cash conversion efficiency (%) across SNR and reset bonuses",
         "Account longevity (days before stake-limiting) and software/syndicate split revenue ($)"
       ],

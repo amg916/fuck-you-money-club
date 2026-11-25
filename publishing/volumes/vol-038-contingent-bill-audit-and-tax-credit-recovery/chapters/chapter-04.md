@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Contingent utility bill auditors agree on the thesis: commercial invoices are routinely wrong, errors almost always favor the utility, and the customer carries the burden of catching them before the lookback window closes. Puleo Energy and Waste Consultants each report errors or savings in about 80 percent of audits, Vert Energy Group claims 70 percent of clients save 10 to 20 percent, and Poteck Power recovers in about 30 percent of cases. Street mechanics center on pulling three to five years of bills, tariffs, meter data, and exemption certificates, then rebuilding each invoice from the rate book to catch misclassified rate plans, misread demand, meter multiplier errors, ratchet misapplication, and lapsed exemptions. Puleo's NUR fee is 50 percent of refunds plus 50 percent of realized savings for 24 months. Practitioners split on lookback depth, turnaround speed, and in-house versus outsourced review.
+Contingent utility bill auditors agree on the thesis: commercial invoices are routinely wrong, errors almost always favor the utility, and the customer carries the burden of catching them before the lookback window closes. Puleo Energy and Waste Consultants each report errors or savings in about 80 percent of audits, Vert Energy Group claims 70 percent of clients save 10 to 20 percent, and Poteck Power recovers in about 30 percent of cases. Street mechanics center on pulling three to five years of bills, tariffs, meter data, and exemption certificates, then rebuilding each invoice from the rate book to catch misclassified rate plans, misread demand, meter multiplier errors, ratchet misapplication, and lapsed exemptions. Puleo's NUR fee is 50 percent of refunds plus 50 percent of realized savings for 24 months. Practitioners split on lookback depth, turnaround speed, and in-house versus outsourced review. [Vert Energy Group — bQpXnGBfNJY @ 00:02:36]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Contingency Fee Split | 50% of refunds received; 50% of realized monthly savings for 24 months, 100% to client from month 25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Puleo Energy ([a4dO2n1QfzQ @ 00:05:57]) |
-| Typical Refund Lookback | About 36 months on average, as far back as the state allows | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Puleo Energy ([a4dO2n1QfzQ @ 00:00:54]) |
-| Client Savings Hit Rate | 70% of clients realize savings; average savings 10% to 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Vert Energy Group ([bQpXnGBfNJY @ 00:02:18]) |
-| Error Sizing Math | 1% error on $5 million over three years = $150,000; 3% = $450,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daniel Burke ([4pb6YRGZx4s @ 00:06:16]) |
+| Contingency Fee Split | 50% of refunds received; 50% of realized monthly savings for 24 months, 100% to client from month 25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Puleo Energy — a4dO2n1QfzQ @ 00:05:57] |
+| Typical Refund Lookback | About 36 months on average, as far back as the state allows | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Puleo Energy — a4dO2n1QfzQ @ 00:00:54] |
+| Client Savings Hit Rate | 70% of clients realize savings; average savings 10% to 20% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Vert Energy Group — bQpXnGBfNJY @ 00:02:18] |
+| Error Sizing Math | 1% error on $5 million over three years = $150,000; 3% = $450,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daniel Burke — 4pb6YRGZx4s @ 00:06:16] |
 
 ## Section 1: The Practitioner Consensus
 

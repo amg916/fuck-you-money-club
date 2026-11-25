@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Lead arbitrage connects an audience, a payable action, and a buyer. Eric Beer teaches buying publisher-generated leads below the advertiser payout; Rafael Hernandez teaches generating leads with paid traffic and selling through direct relationships or competitive bidding. Both put buyer economics ahead of decorative marketing. The delivery specialists show how static prices, dynamic bids, field mappings, timeouts, and response logs make that exchange work. Traffic playbooks range from directory tools and AI-assisted pins to short videos and cold-email appointment booking. The disagreements matter: Kyle favors ranked website rentals over ongoing ad management, Nuvela favors human-shaped Pinterest content over generic AI output, and Marcus favors conversion volume over headline payouts. Their operating checks concern qualified actions, buyer appetite, failed delivery, outbound clicks, and the work hidden behind automation.
+Lead arbitrage connects an audience, a payable action, and a buyer. Eric Beer teaches buying publisher-generated leads below the advertiser payout; Rafael Hernandez teaches generating leads with paid traffic and selling through direct relationships or competitive bidding. Both put buyer economics ahead of decorative marketing. The delivery specialists show how static prices, dynamic bids, field mappings, timeouts, and response logs make that exchange work. Traffic playbooks range from directory tools and AI-assisted pins to short videos and cold-email appointment booking. The disagreements matter: Kyle favors ranked website rentals over ongoing ad management, Nuvela favors human-shaped Pinterest content over generic AI output, and Marcus favors conversion volume over headline payouts. Their operating checks concern qualified actions, buyer appetite, failed delivery, outbound clicks, and the work hidden behind automation. [Powerhouse Affiliate — hI7Wb7R-89g @ 00:03:40]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Publisher arbitrage spread | $5 received; $4 paid; 1,000 leads daily; $30,000 monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Eric Beer ([-V2ponSNAm8 @ 00:01:54]) |
-| Paid-traffic lead economics | $2 CPC; 10% form completion; $20 CPL; $65 sale; $45 profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafael Hernandez ⚡️ ([UGKIfB-aGpg @ 00:04:54]) |
-| Active auction buyer network | Four to six-plus active buyers per vertical | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafael Hernandez ⚡️ ([A_xXkLg_0xI @ 00:05:29]) |
-| Booked-call agency pricing | Around $250 per booked call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Luke Pisacane ([0mw4i-MSxoc @ 00:08:39]) |
+| Publisher arbitrage spread | $5 received; $4 paid; 1,000 leads daily; $30,000 monthly | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Eric Beer — -V2ponSNAm8 @ 00:01:54] |
+| Paid-traffic lead economics | $2 CPC; 10% form completion; $20 CPL; $65 sale; $45 profit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafael Hernandez ⚡️ ([Practitioner — UGKIfB-aGpg @ 00:04:54]) |
+| Active auction buyer network | Four to six-plus active buyers per vertical | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rafael Hernandez ⚡️ ([Practitioner — A_xXkLg_0xI @ 00:05:29]) |
+| Booked-call agency pricing | Around $250 per booked call | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Luke Pisacane — 0mw4i-MSxoc @ 00:08:39] |
 
 ## The Practitioner Consensus
 

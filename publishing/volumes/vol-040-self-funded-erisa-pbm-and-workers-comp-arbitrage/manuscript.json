@@ -63,7 +63,8 @@
         "2. Obtain employer authorization, review applicable CAA 2021 disclosures and existing termination terms, and define advisory deliverables and compensation before requesting any BOR appointment.",
         "3. Compare fully insured and level-funded options using expected and adverse claims scenarios, stop-loss exclusions and lasers, captive collateral, TPA fees, pharmacy guarantees and rebates actually retained by the employer.",
         "4. Implement the employer-selected structure with licensed parties, privacy safeguards and continuity planning; collect agreed PEPM fees and review total costs, disclosures and service performance at each renewal."
-      ]
+      ],
+      "practitioner_reference": "[Rhett Robbins — 8begy-typh4 @ 00:01:24]"
     },
     {
       "id": "workers_comp_ncci_emod_retroactive_recovery",
@@ -94,7 +95,8 @@
         "2. Test class-code assignments, permitted overtime premium exclusions, officer elections or payroll limits and subcontractor treatment without relabeling work merely to obtain a cheaper rate.",
         "3. Reconcile experience-mod inputs against losses reported for the applicable valuation date; submit evidenced payroll, classification or loss-data corrections to the carrier and bureau as required.",
         "4. Obtain revised audits or rating worksheets, trace resulting premium credits through endorsements and receipts, collect the 30%–40% contingency and separately quote licensed BOR renewal services."
-      ]
+      ],
+      "practitioner_reference": "[Texas Mutual Insurance Co — gt3I3IxlEkE @ 00:02:51]"
     },
     {
       "id": "erisa_self_funded_specialty_drug_importation_arbitrage",
@@ -125,7 +127,8 @@
           "detection_metric": "Cold-chain transit temperature telemetry and net employer savings after accounting for any forfeited PBM rebates",
           "fallback": "Target independent TPAs and transparent pass-through PBMs first, combine international sourcing with US Manufacturer Patient Assistance Program (PAP) optimization, and maintain domestic bridge-fill coverage"
         }
-      ]
+      ],
+      "practitioner_reference": "[SmithRx — 3cUGL3xTK7E @ 00:01:15]"
     },
     {
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
@@ -156,7 +159,8 @@
           "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
           "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
         }
-      ]
+      ],
+      "practitioner_reference": "[Vault of Profit — 351RCg-LQ6I @ 00:10:55]"
     },
     {
       "id": "wotc_hourly_payroll_tax_credit_contingency_engine",
@@ -187,7 +191,8 @@
           "detection_metric": "Deadline exceptions, certification denials, and unsupported expense share",
           "fallback": "Exclude unsupported claims and use compliant fixed-fee payroll and research-documentation services under independent tax review"
         }
-      ]
+      ],
+      "practitioner_reference": "[Benefits On The Fly — 50kdf1lBaO8 @ 00:03:55]"
     },
     {
       "id": "sec_edgar_8k_vendor_trigger_arbitrage",
@@ -217,7 +222,8 @@
           "detection_metric": "Request rate strictly <=5 req/sec with compliant User-Agent and zero HTTP 403 responses",
           "fallback": "Enforce token-bucket rate limiting at 5 req/sec and mirror SEC nightly bulk zip archives for historical lookbacks"
         }
-      ]
+      ],
+      "practitioner_reference": "[ELAP Services — UcjjCTQMOV4 @ 00:00:23]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -247,7 +253,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Frier Levitt — hKqVi489zow @ 00:11:49]"
     },
     {
       "id": "saas_technographic_churn_pixel_scraping",
@@ -277,7 +284,8 @@
           "detection_metric": "Crawler HTTP 200 success rate and multi-signal verification (DNS SPF/CNAME + careers-page job-posting confirmation)",
           "fallback": "Combine passive DNS TXT/CNAME monitoring with job-posting technographic mentions to confirm true vendor switches before routing"
         }
-      ]
+      ],
+      "practitioner_reference": "[Tyler Dutchover — b2StkpG4yOY @ 00:03:37]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -308,7 +316,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[American Trust Administrators | Level Funding — ise8qdroICE @ 00:05:50]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -338,7 +347,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[IBOR – Institutional Broker of Record Services — kqXSkncSX7Y @ 00:01:55]"
     },
     {
       "id": "private_b2b_gpo_umbrella_rebate_arbitrage",
@@ -369,7 +379,8 @@
           "detection_metric": "Unsupported eligible spend and disputed savings or rebates as a percentage of billed compensation",
           "fallback": "Suspend disputed fees, reconcile documented baselines with members and suppliers, refund unearned amounts and move affected members to eligible purchasing agreements"
         }
-      ]
+      ],
+      "practitioner_reference": "[Audio Articles — Cyz7QbHNjKc @ 00:02:47]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -432,7 +443,7 @@
       "subtitle": "Premium mechanics, claims funds, fixed admin costs, surplus refunds, and why double-digit renewals push small and mid-size employers off fully insured plans",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year.",
+      "executive_summary": "Practitioners across benefits brokerages, stop-loss carriers and healthcare finance channels converge on one architecture map: fully insured is guaranteed cost where the carrier keeps every unspent claims dollar, self-funded is pay-as-you-go with stop-loss backstops, and level-funded is the hybrid that bills a fixed monthly amount split into admin, stop-loss and a claims fund with surplus refunds. Street numbers include 60-70% of self-funded spend landing in claims, carriers loading level-funded rates roughly 25% above expected cost, surplus splits of 50-80%, and level-funded penetration jumping from 10% to 45% of lives in 50-500 employee groups. Disagreements center on where the size cutoffs sit (25, 30, 45, 100 lives), whether carriers quietly keep level-funded surpluses, and how hard medical underwriting, lasers and renewal spikes bite after a bad claims year. [Tyler Dutchover — ExcUj28jzzc @ 00:03:47]",
       "key_metrics": [
         {
           "label": "Level-Funded Share of Lives in 50-500 Employee Groups",
@@ -440,7 +451,7 @@
           "value": "About 10% ten years ago to 45% today",
           "confidence": "attributed_practitioner_claim",
           "context": "Dr. Eric Bricker describes level funding as having more than quadrupled in the mid-market, concentrated in the Midwest and South.",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([wshiRRBh4Gs @ 00:05:06])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — wshiRRBh4Gs @ 00:05:06]"
         },
         {
           "label": "Level-Funded Surplus Refund Split",
@@ -448,7 +459,7 @@
           "value": "50% to 80% of the leftover claims fund",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of an unused claims fund returned as cash or lower next-year rates, depending on the specific contract.",
-          "source": "Tyler Dutchover ([ExcUj28jzzc @ 00:03:47])"
+          "source": "[Tyler Dutchover — ExcUj28jzzc @ 00:03:47]"
         },
         {
           "label": "Carrier Load on Level-Funded Premium",
@@ -456,7 +467,7 @@
           "value": "About 25% above expected cost",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt Roy says carriers price admin, ISL, ASL and claims, then usually charge about 25% more and present one flat number.",
-          "source": "Blue Ocean Benefits & Consulting ([D23XjGg7o_g @ 00:05:15])"
+          "source": "[Blue Ocean Benefits & Consulting — D23XjGg7o_g @ 00:05:15]"
         },
         {
           "label": "Self-Funded Plan Spend Going to Claims",
@@ -464,7 +475,7 @@
           "value": "60% to 70% of total plan spend",
           "confidence": "attributed_practitioner_claim",
           "context": "Spencer Smith's estimate for small to midsize self-funded employers; fixed costs drop to roughly 25% to 30% of budget.",
-          "source": "Self-Funded ([VPeObJ32l7M @ 00:01:40])"
+          "source": "[Self-Funded — VPeObJ32l7M @ 00:01:40]"
         }
       ],
       "sections": [
@@ -1067,7 +1078,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "c3b131f80f946b1a"
+      "revision": "78bd0c0d462f8c9f"
     },
     {
       "id": "Q2",
@@ -1081,7 +1092,7 @@
       "subtitle": "First-case preparation, broker step-by-step questions, long-term fully insured vs. level-funded planning, common pitfalls, renewal review checklists, small-business benefit options, direct primary care, and exposing who profits from rising premiums",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Level-funding operators from Security Health Plan, American Trust Administrators, BeneSmart and Benefit Experts converge on one model: fixed monthly payments split across administration, stop-loss and a pre-funded claims account the employer owns, with unused dollars refunded after run-out. They agree it fits healthy, stable groups that can commit to a full 12-month contract and want the upside a fully insured carrier keeps. Street mechanics are concrete: IHQs at 5 to 10 minutes per employee, quarterly wage filings, census with SIC and zip, Milliman Curve pharmacy underwriting, SHP specific stop-loss of $10,000 to $20,000 with 125% aggregate, and a 66% refund rate. Plan redesign levers include regional networks or RBP at $9 versus $25 access fees and DPC diverting about $40 PMPM. Practitioners split on surplus splits, IHQ thresholds and which carriers quote the smallest groups.",
+      "executive_summary": "Level-funding operators from Security Health Plan, American Trust Administrators, BeneSmart and Benefit Experts converge on one model: fixed monthly payments split across administration, stop-loss and a pre-funded claims account the employer owns, with unused dollars refunded after run-out. They agree it fits healthy, stable groups that can commit to a full 12-month contract and want the upside a fully insured carrier keeps. Street mechanics are concrete: IHQs at 5 to 10 minutes per employee, quarterly wage filings, census with SIC and zip, Milliman Curve pharmacy underwriting, SHP specific stop-loss of $10,000 to $20,000 with 125% aggregate, and a 66% refund rate. Plan redesign levers include regional networks or RBP at $9 versus $25 access fees and DPC diverting about $40 PMPM. Practitioners split on surplus splits, IHQ thresholds and which carriers quote the smallest groups. [Security Health Plan — 8FR_2qIAL34 @ 00:15:46]",
       "key_metrics": [
         {
           "label": "SHP Refund Rate on Unused Claim Dollars",
@@ -1089,7 +1100,7 @@
           "value": "66% of unused claim dollars after the run-out period",
           "confidence": "attributed_practitioner_claim",
           "context": "Security Health Plan's current refund opportunity on the claims pre-funding bucket once run-out closes, inside a stated 60 to 100% market range.",
-          "source": "Security Health Plan ([8FR_2qIAL34 @ 00:15:46])"
+          "source": "[Security Health Plan — 8FR_2qIAL34 @ 00:15:46]"
         },
         {
           "label": "Level-Funded Program Growth",
@@ -1097,7 +1108,7 @@
           "value": "About 800% growth in the last decade",
           "confidence": "attributed_practitioner_claim",
           "context": "ATA's sizing of level-funded adoption, against about 25M Americans in fully insured plans versus about 150M in level-funded and self-funded structures.",
-          "source": "American Trust Administrators | Level Funding ([QBs9tuVEIhw @ 00:01:49])"
+          "source": "American Trust Administrators | [Level Funding — QBs9tuVEIhw @ 00:01:49]"
         },
         {
           "label": "Fully Insured to Level-Funded Premium Savings",
@@ -1105,7 +1116,7 @@
           "value": "45% annual premium savings",
           "confidence": "attributed_practitioner_claim",
           "context": "BeneSmart's Rich reports companies this year moving from fully insured to level funded and saving 45% annually on premiums.",
-          "source": "BeneSmart - A Modern Approach to Benefits ([UOjbo9Dprhw @ 00:04:53])"
+          "source": "[BeneSmart - A Modern Approach to Benefits — UOjbo9Dprhw @ 00:04:53]"
         },
         {
           "label": "IHQ Completion Time per Employee",
@@ -1113,7 +1124,7 @@
           "value": "5 to 10 minutes from each employee",
           "confidence": "attributed_practitioner_claim",
           "context": "ATA's time budget for individual health questionnaires, the core underwriting document for a level-funded quote.",
-          "source": "American Trust Administrators | Level Funding ([ise8qdroICE @ 00:02:28])"
+          "source": "American Trust Administrators | [Level Funding — ise8qdroICE @ 00:02:28]"
         }
       ],
       "sections": [
@@ -1734,7 +1745,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "35696c6192c614b9"
+      "revision": "3d69151d23581ede"
     },
     {
       "id": "Q3",
@@ -1748,7 +1759,7 @@
       "subtitle": "Specific vs. aggregate coverage, aggregate corridors, aggregating specific deductibles, lasers, MGUs, reimbursement mechanics, filing stop-loss claims, and who pays the million-dollar claim",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Stop-loss practitioners agree on the foundation: it is a reimbursement contract owned by the self-funded employer, split into specific coverage for catastrophic individual claims and aggregate coverage capping total plan spend. Spencer, Pete Dorne, and the Self-Funded Sketchbook put 80 to 90% of premium into the specific layer, while aggregate is cheap sleep insurance built on expected claims plus a 25% corridor that pays out for under 3% of groups. The street mechanics turn on numbers: a $600,000 laser on a $150,000 spec quietly adds $450,000 of exposure, a $50,000 ag spec trades roughly dollar for dollar against premium, and unbundled PBM and TPA reporting can hide a breached deductible entirely. The fault lines run between carrier laser leverage and ag-spec counter-moves, paying for experience refunds versus taking a premium cut, and who files claims when BUCA ASO setups never send them.",
+      "executive_summary": "Stop-loss practitioners agree on the foundation: it is a reimbursement contract owned by the self-funded employer, split into specific coverage for catastrophic individual claims and aggregate coverage capping total plan spend. Spencer, Pete Dorne, and the Self-Funded Sketchbook put 80 to 90% of premium into the specific layer, while aggregate is cheap sleep insurance built on expected claims plus a 25% corridor that pays out for under 3% of groups. The street mechanics turn on numbers: a $600,000 laser on a $150,000 spec quietly adds $450,000 of exposure, a $50,000 ag spec trades roughly dollar for dollar against premium, and unbundled PBM and TPA reporting can hide a breached deductible entirely. The fault lines run between carrier laser leverage and ag-spec counter-moves, paying for experience refunds versus taking a premium cut, and who files claims when BUCA ASO setups never send them. [ParetoHealth — 4VhWXTCGo74 @ 00:02:06]",
       "key_metrics": [
         {
           "label": "Share of Stop-Loss Premium Going to Specific Coverage",
@@ -1756,7 +1767,7 @@
           "value": "85 to 90% of premium",
           "confidence": "attributed_practitioner_claim",
           "context": "Pete Dorne and Spencer Smith explain most premium funds the specific layer because individual catastrophic claims are the least predictable risk the carrier underwrites.",
-          "source": "ParetoHealth ([4VhWXTCGo74 @ 00:01:52])"
+          "source": "[ParetoHealth — 4VhWXTCGo74 @ 00:01:52]"
         },
         {
           "label": "Typical Aggregate Corridor Over Expected Claims",
@@ -1764,7 +1775,7 @@
           "value": "25% buffer ($1M expected becomes $1.25M attachment point)",
           "confidence": "attributed_practitioner_claim",
           "context": "Spencer calls 25% the most common corridor for self-funded groups, with 20% and 15% corridors seen and 10% corridors on level-funded contracts.",
-          "source": "Self-Funded ([Dy4S9Ie5mEM @ 00:01:15])"
+          "source": "[Self-Funded — Dy4S9Ie5mEM @ 00:01:15]"
         },
         {
           "label": "Frequency of Aggregate Claims",
@@ -1772,7 +1783,7 @@
           "value": "Less than 3% of self-funded groups",
           "confidence": "attributed_practitioner_claim",
           "context": "Pete Dorne reports aggregate hits are rare because carriers build attachment points conservatively and do not want to underwrite an aggregate claim.",
-          "source": "ParetoHealth ([4VhWXTCGo74 @ 00:08:54])"
+          "source": "[ParetoHealth — 4VhWXTCGo74 @ 00:08:54]"
         },
         {
           "label": "Large Claim Severity Growth in One Policy Year",
@@ -1780,7 +1791,7 @@
           "value": "45% increase in million-dollar-plus claims",
           "confidence": "attributed_practitioner_claim",
           "context": "A ParetoHealth stop-loss carrier partner saw large claim size and severity jump 45% in a single year, with former $250,000 claims now running $500,000 to $600,000.",
-          "source": "ParetoHealth ([4VhWXTCGo74 @ 00:02:21])"
+          "source": "[ParetoHealth — 4VhWXTCGo74 @ 00:02:21]"
         }
       ],
       "sections": [
@@ -2383,7 +2394,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "1b33cc26bce72f58"
+      "revision": "0ee9444d3c413fdb"
     },
     {
       "id": "Q4",
@@ -2397,7 +2408,7 @@
       "subtitle": "Captive risk layers, premium-dollar transparency, individual vs. block underwriting, member-owned and industry captives (including EMS), captive vs. level-funded comparisons, and the TPA's role in the self-funded stack",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree on the basic design of a medical stop-loss captive. A self-funded employer keeps claims below a specific deductible, a member-owned pool absorbs the next layer, and an A-rated excess carrier sits on top. The goal is to stop year-two lasers, 50 percent renewal spikes, and opaque carrier pricing. The street mechanics are concrete. Captive Resources shows a $100,000 specific deductible with a $600,000 aggregate attachment. CRI reports that 60 to 65% of premium is ceded to the loss fund and $35M has been returned over 10 years. Self-Funded prices a $5 to $6 retail vendor at about $1 inside the captive. BeneSmart reports $215,000 in year-one Rx savings for one 150-life manufacturer. Operators split on three points: size floors and ceilings (16 lives to 1,000+), block versus individual underwriting, and whether retention runs at 98% or 95%.",
+      "executive_summary": "Practitioners agree on the basic design of a medical stop-loss captive. A self-funded employer keeps claims below a specific deductible, a member-owned pool absorbs the next layer, and an A-rated excess carrier sits on top. The goal is to stop year-two lasers, 50 percent renewal spikes, and opaque carrier pricing. The street mechanics are concrete. Captive Resources shows a $100,000 specific deductible with a $600,000 aggregate attachment. CRI reports that 60 to 65% of premium is ceded to the loss fund and $35M has been returned over 10 years. Self-Funded prices a $5 to $6 retail vendor at about $1 inside the captive. BeneSmart reports $215,000 in year-one Rx savings for one 150-life manufacturer. Operators split on three points: size floors and ceilings (16 lives to 1,000+), block versus individual underwriting, and whether retention runs at 98% or 95%. [BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:04:08]",
       "key_metrics": [
         {
           "label": "Stop-Loss Share of Total Health Spend",
@@ -2405,7 +2416,7 @@
           "value": "15-20% of total spend; below-deductible claims 75-80%",
           "confidence": "attributed_practitioner_claim",
           "context": "Joe Perelli explains that shopping stop loss each year attacks only about a fifth of the employer's total health budget",
-          "source": "Captive Resources ([BQVeLgnIx8A @ 00:09:40])"
+          "source": "[Captive Resources — BQVeLgnIx8A @ 00:09:40]"
         },
         {
           "label": "Premium Returned to Captive Members",
@@ -2413,7 +2424,7 @@
           "value": "$35M returned over 10 years at a 93-101% captive loss ratio",
           "confidence": "attributed_practitioner_claim",
           "context": "CRI program results reported on the Martens panel, with 60-65% of premium ceded to the member loss fund",
-          "source": "Christopher Martens ([M8zhsS8szwY @ 00:55:23])"
+          "source": "[Christopher Martens — M8zhsS8szwY @ 00:55:23]"
         },
         {
           "label": "Year-One Rx Savings After Captive Move",
@@ -2421,7 +2432,7 @@
           "value": "$215,000 saved in year one",
           "confidence": "attributed_practitioner_claim",
           "context": "150-life manufacturer paying $35,000 per month for three drugs before moving to a captive",
-          "source": "BeneSmart - A Modern Approach to Benefits ([WXjUaMhMjcQ @ 00:04:53])"
+          "source": "[BeneSmart - A Modern Approach to Benefits — WXjUaMhMjcQ @ 00:04:53]"
         },
         {
           "label": "Health Captive Member Retention",
@@ -2429,7 +2440,7 @@
           "value": "98%+ retention year in and year out",
           "confidence": "attributed_practitioner_claim",
           "context": "Retention across Captive Resources health captive programs; Jeff Christian reports a lower 95% on the Martens panel",
-          "source": "Captive Resources ([BQVeLgnIx8A @ 00:18:27])"
+          "source": "[Captive Resources — BQVeLgnIx8A @ 00:18:27]"
         }
       ],
       "sections": [
@@ -3032,7 +3043,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "7663a22b1a32a946"
+      "revision": "f0c0ec3c80e63617"
     },
     {
       "id": "Q5",
@@ -3046,7 +3057,7 @@
       "subtitle": "PBM money-flow mapping, formulary tiers, rebates, spread pricing basics, PBM 'games,' industry consolidation and scrutiny, transparency claims, and the economics of owning a PBM",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Pharmacy benefit managers sit between plan sponsors, drugmakers, wholesalers and pharmacies, and every practitioner here agrees the money is made in the gaps between contracts the buyer never sees. Three PBMs, CVS Caremark, Express Scripts and OptumRx, control roughly 80 to 85 percent of the market, run the formulary auction, and own mail-order and specialty pharmacies. The street math is consistent: brand rebates priced as a percentage of list (PBM retention estimated at 20 to 45 percent), generic spread pricing ($6 billed, $2 paid to the pharmacy, 30 cents acquisition cost), and one worked example extracting $175 gross from a single $1,000 specialty script. Practitioners split on remedies: transparent pass-through PBMs and carve-outs versus legislated delinking and fiduciary duties, with ERISA preemption already knocking back state reform in Oklahoma.",
+      "executive_summary": "Pharmacy benefit managers sit between plan sponsors, drugmakers, wholesalers and pharmacies, and every practitioner here agrees the money is made in the gaps between contracts the buyer never sees. Three PBMs, CVS Caremark, Express Scripts and OptumRx, control roughly 80 to 85 percent of the market, run the formulary auction, and own mail-order and specialty pharmacies. The street math is consistent: brand rebates priced as a percentage of list (PBM retention estimated at 20 to 45 percent), generic spread pricing ($6 billed, $2 paid to the pharmacy, 30 cents acquisition cost), and one worked example extracting $175 gross from a single $1,000 specialty script. Practitioners split on remedies: transparent pass-through PBMs and carve-outs versus legislated delinking and fiduciary duties, with ERISA preemption already knocking back state reform in Oklahoma. [Vault of Profit — 351RCg-LQ6I @ 00:10:55]",
       "key_metrics": [
         {
           "label": "PBM share of manufacturer rebate retained",
@@ -3054,7 +3065,7 @@
           "value": "55 to 80 percent passed to the plan; PBM keeps 20 to 45 percent",
           "confidence": "attributed_practitioner_claim",
           "context": "Dr. Eric Bricker's working estimate of how the manufacturer rebate paid for preferred formulary placement is split between plan and PBM",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([vT0NNXYjQ_Y @ 00:03:31])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:03:31]"
         },
         {
           "label": "Generic spread stack per monthly script",
@@ -3062,7 +3073,7 @@
           "value": "$30 AWP; plan pays $6; pharmacy paid $2 MAC; NADAC 30 cents",
           "confidence": "attributed_practitioner_claim",
           "context": "Worked generic example: PBM keeps $4, pharmacy keeps $1.70, while the employer believes $6 is a great deal",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([-xH2R8NZ4pU @ 00:16:24])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — -xH2R8NZ4pU @ 00:16:24]"
         },
         {
           "label": "Spread game net retained on one fill",
@@ -3070,7 +3081,7 @@
           "value": "$92 retained on a $10 pharmacy payment invoiced at $112",
           "confidence": "attributed_practitioner_claim",
           "context": "PBM pays the pharmacy $10, invoices the plan $100 plus a $2 admin fee, and keeps the difference without client awareness",
-          "source": "RxPreferred ([15IQO_jTMUM @ 00:01:17])"
+          "source": "[RxPreferred — 15IQO_jTMUM @ 00:01:17]"
         },
         {
           "label": "Gross PBM extraction on a $1,000 specialty script",
@@ -3078,7 +3089,7 @@
           "value": "$175 ($90 spread + $80 rebate retention + $5 admin fee)",
           "confidence": "attributed_practitioner_claim",
           "context": "PBM bills the employer $940, pays the pharmacy $850, keeps 20 percent of a $400 rebate, and adds a $5 transaction fee",
-          "source": "Vault of Profit ([351RCg-LQ6I @ 00:07:49])"
+          "source": "[Vault of Profit — 351RCg-LQ6I @ 00:07:49]"
         }
       ],
       "sections": [
@@ -3374,12 +3385,12 @@
       "pull_quote": "An inside joke in the PBM world is AWP stands for ain't what's paid, so arguably the PBMs are negotiating a discount off of a fictitious price to begin with. — AHealthcareZ - Healthcare Finance Explained (-xH2R8NZ4pU @ 00:18:10).",
       "diagram_id": "diag-05-pbm-contract-gates",
       "action_checklist": [
-        "Learn the seven-player money flow cold, plan sponsor, health plan, PBM, manufacturer, wholesaler, pharmacy and patient, until you can redraw it on a napkin (AHealthcareZ - Healthcare Finance Explained, vT0NNXYjQ_Y @ 00:00:50).",
-        "If self-funded, carve the PBM out of the medical carrier and bid small independents or a competing insurer's PBM (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:12:22).",
-        "Partner with a transparent PBM that passes 100 percent of manufacturer rebates and discounts to the plan sponsor, and run fee-discovery tools to surface hidden PBM fees (Benefits On The Fly, 0ga6iJF0H1I @ 00:01:57).",
-        "Push for a flat, non-percentage fee per claim so PBM compensation is delinked from drug price, rebate retention and spread (American Health Law Association, bO0c-bD-CEA @ 00:16:42).",
-        "Audit the formulary for low-efficacy, heavily advertised drugs and steer to evidence-proven medications that cost a fraction as much (Benefits On The Fly, 0ga6iJF0H1I @ 00:02:12).",
-        "Check generic cash prices against the copay, since a $1.80 cash cream beat a $10 copay, and use first-line generics like methotrexate before jumping to specialty drugs (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:04:25)."
+        "Learn the seven-player money flow cold, plan sponsor, health plan, PBM, manufacturer, wholesaler, pharmacy and patient, until you can redraw it on a napkin (AHealthcareZ - Healthcare Finance Explained, vT0NNXYjQ_Y @ 00:00:50). [AHealthcareZ - Healthcare Finance Explained — vT0NNXYjQ_Y @ 00:03:31]",
+        "If self-funded, carve the PBM out of the medical carrier and bid small independents or a competing insurer's PBM (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:12:22). [Vault of Profit — 351RCg-LQ6I @ 00:10:55]",
+        "Partner with a transparent PBM that passes 100 percent of manufacturer rebates and discounts to the plan sponsor, and run fee-discovery tools to surface hidden PBM fees (Benefits On The Fly, 0ga6iJF0H1I @ 00:01:57). [Benefits On The Fly — 0ga6iJF0H1I @ 00:01:57]",
+        "Push for a flat, non-percentage fee per claim so PBM compensation is delinked from drug price, rebate retention and spread (American Health Law Association, bO0c-bD-CEA @ 00:16:42). [American Health Law Association — bO0c-bD-CEA @ 00:16:42]",
+        "Audit the formulary for low-efficacy, heavily advertised drugs and steer to evidence-proven medications that cost a fraction as much (Benefits On The Fly, 0ga6iJF0H1I @ 00:02:12). [Benefits On The Fly — 0ga6iJF0H1I @ 00:01:57]",
+        "Check generic cash prices against the copay, since a $1.80 cash cream beat a $10 copay, and use first-line generics like methotrexate before jumping to specialty drugs (AHealthcareZ - Healthcare Finance Explained, -xH2R8NZ4pU @ 00:04:25). [CancerCare — f8oI5KtxoXM @ 00:03:45]"
       ],
       "statutory_citations": [
         {
@@ -3693,7 +3704,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "5a148165cfb6dfcc"
+      "revision": "a2d2f6c34b0062f7"
     },
     {
       "id": "Q6",
@@ -3707,7 +3718,7 @@
       "subtitle": "Generic spread pricing, rebate pass-through definitions, maximum allowable cost indexes, transparent and pass-through contract language, generic compliance ratios, continuous pricing improvement, specialty carve-outs, and PBM audit and network compliance",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one diagnosis: the PBM profits in the gap between what the plan is billed and what the pharmacy is paid, and percentage discounts off AWP hide that gap. Dr. Eric Bricker's amlodipine math shows a plan paying 48 cents for a drug acquired at 1.9 cents, roughly 25 times cost, while Jim Lodge cites an almost 500% markup in the Johnson & Johnson case. Rebate pass-through pledges leak through PBM-owned GPOs and rebate aggregators, and rebates fell from 48% to 13% of PBM profit. Operators fight back with absolute-price benchmarks, quarterly discount audits that recover 10 to 40%, five core contract clauses, and specialty carve-outs. Practitioners split on whether pass-through contracts fix the problem or simply move it: SmithRx and Cora Opsahl argue that fixed guarantees still trap sponsors inside pass-through deals.",
+      "executive_summary": "Practitioners converge on one diagnosis: the PBM profits in the gap between what the plan is billed and what the pharmacy is paid, and percentage discounts off AWP hide that gap. Dr. Eric Bricker's amlodipine math shows a plan paying 48 cents for a drug acquired at 1.9 cents, roughly 25 times cost, while Jim Lodge cites an almost 500% markup in the Johnson & Johnson case. Rebate pass-through pledges leak through PBM-owned GPOs and rebate aggregators, and rebates fell from 48% to 13% of PBM profit. Operators fight back with absolute-price benchmarks, quarterly discount audits that recover 10 to 40%, five core contract clauses, and specialty carve-outs. Practitioners split on whether pass-through contracts fix the problem or simply move it: SmithRx and Cora Opsahl argue that fixed guarantees still trap sponsors inside pass-through deals. [PBM Insider — o57C9bK5ouI @ 00:00:59]",
       "key_metrics": [
         {
           "label": "Generic Spread Multiplier",
@@ -3715,7 +3726,7 @@
           "value": "~25x (48 cents billed vs 1.9 cents acquisition)",
           "confidence": "attributed_practitioner_claim",
           "context": "Amlodipine (generic Norvasc) walk-through: AWP $2.38 at 20% of AWP is 48 cents billed to the plan, the pharmacy acquires the drug for 1.9 cents, and the plan pays almost exactly 25 times more.",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([0XFk1m3yGuY @ 00:03:09])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — 0XFk1m3yGuY @ 00:03:09]"
         },
         {
           "label": "High-Cost Drug Markup in J&J Fiduciary Case",
@@ -3723,7 +3734,7 @@
           "value": "Almost 500% average markup",
           "confidence": "attributed_practitioner_claim",
           "context": "High-cost drugs were marked up an average of almost 500% to Johnson & Johnson compared with pharmacy reimbursement, and the PBM kept the spread as pure profit on top of admin fees.",
-          "source": "PBM Insider ([o57C9bK5ouI @ 00:01:20])"
+          "source": "[PBM Insider — o57C9bK5ouI @ 00:01:20]"
         },
         {
           "label": "Rebates as Share of PBM Profit",
@@ -3731,7 +3742,7 @@
           "value": "48% (2012) to 13% (2023)",
           "confidence": "attributed_practitioner_claim",
           "context": "Nephron profit mix: admin fees rose from 5% to 22% and mail/specialty/spread rose from 47% to 65%, so 100% rebate pass-through touches only 13% of profit and leaves 87% outside it.",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([yFJFnewKqw4 @ 00:08:25])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — yFJFnewKqw4 @ 00:08:25]"
         },
         {
           "label": "PBM Audit Overcharge Findings",
@@ -3739,7 +3750,7 @@
           "value": "30-40% overcharges",
           "confidence": "attributed_practitioner_claim",
           "context": "A jumbo plan sponsor reports that audits find 30 to 40% overcharges and that every audit the sponsor has run yielded money back; The Partners Group puts typical audit findings at 10 to 30%.",
-          "source": "Relentless Health Value ([xHAyQelFkf8 @ 00:16:37])"
+          "source": "[Relentless Health Value — xHAyQelFkf8 @ 00:16:37]"
         }
       ],
       "sections": [
@@ -4358,7 +4369,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "6f59e07e1e39a6dc"
+      "revision": "221a4ed5c1702cce"
     },
     {
       "id": "Q7",
@@ -4372,7 +4383,7 @@
       "subtitle": "RBP vs. PPO and commercial claims pricing, Medicare-plus pricing, chargemasters, negotiation best practices, surprise-billing interaction, member advocacy, RBP costs, and direct employer–provider contracts",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints.",
+      "executive_summary": "Practitioners agree reference-based pricing is just a different way to pay a claim inside a self-funded or level-funded plan: build up from Medicare instead of discounting down from a hospital chargemaster. Quoted savings run 20 to 40 percent, and ClaimDOC reports a 300-employee agricultural group cutting plan spend 41.4 percent, from $819 to $480 per employee per month, with zero known balance bills. The street mechanics: pay facilities the greater of Medicare plus 25 or cost plus 20, clinically audit every inpatient bill, pre-sign physicians through outreach that wins 95 percent acceptance, and cut single-case agreements on the rest. Operators split on posture, from Montana's arm-twisting that cut hospital pay to 200-220 percent of Medicare, to pay-and-defend versus negotiate-and-settle, while one producer reverted a client to PPO within months over balance-bill complaints. [The General Agency — FPcS3pupwwA @ 00:06:08]",
       "key_metrics": [
         {
           "label": "Year-One Plan Spend Reduction (300-Employee Agricultural Group)",
@@ -4380,7 +4391,7 @@
           "value": "41.4% ($819 to $480 per covered employee per month; $1.6M saved)",
           "confidence": "attributed_practitioner_claim",
           "context": "Broker-matured year-one claims on a blue-collar California agricultural client: stop-loss renewal at minus 10.1%, zero known balance bills across 2,000-plus claims, three access issues.",
-          "source": "Dysrupt Healthcare Podcast ([mPaz9R2yMrs @ 00:45:10])"
+          "source": "[Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:45:10]"
         },
         {
           "label": "Physician Acceptance After Proactive Outreach",
@@ -4388,7 +4399,7 @@
           "value": "95%",
           "confidence": "attributed_practitioner_claim",
           "context": "Acceptance rate ClaimDOC reports when it calls member-nominated doctors before the effective date and explains payment terms, payer ID, and ID card.",
-          "source": "Dysrupt Healthcare Podcast ([mPaz9R2yMrs @ 00:12:17])"
+          "source": "[Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:12:17]"
         },
         {
           "label": "Montana State Plan Hospital Reimbursement Reset",
@@ -4396,7 +4407,7 @@
           "value": "191-611% of Medicare cut to 200-220%; $15M hospital + $5M Rx = $20M saved",
           "confidence": "attributed_practitioner_claim",
           "context": "Marilyn Bartlett's RBP negotiation for Montana state employees, combining cost-coverage analysis with arm-twisting tactics.",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([gpm3vtKEf5U @ 00:01:05])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — gpm3vtKEf5U @ 00:01:05]"
         },
         {
           "label": "ClaimDOC Facility Payment Formula",
@@ -4404,7 +4415,7 @@
           "value": "Greater of Medicare + 25% or hospital self-reported cost + 20%",
           "confidence": "attributed_practitioner_claim",
           "context": "Standard facility pricing, run line by line, using the cost-of-services report every Medicare-participating hospital files with CMS.",
-          "source": "Dysrupt Healthcare Podcast ([mPaz9R2yMrs @ 00:24:54])"
+          "source": "[Dysrupt Healthcare Podcast — mPaz9R2yMrs @ 00:24:54]"
         }
       ],
       "sections": [
@@ -5023,7 +5034,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "ad0b7f7ed0080109"
+      "revision": "0ac18adb0ca6832c"
     },
     {
       "id": "Q8",
@@ -5037,7 +5048,7 @@
       "subtitle": "Broker value and selection criteria, commissions including MEC plans, when to fire your broker, building a competitive benefits program, and BOR letter mechanics and myths across benefits and P&C lines",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Benefits and commercial brokers agree the employer pays its broker through commission built into the premium, around 5% or 3 to 6% of premium, and that percentage pay rises with every renewal while persistency bonuses reward clients staying put. Benefits Blake cites a $178 median per enrolled person per year and about $30 more commission per $1,000 of extra premium, then shows how to force disclosure of direct and indirect pay of $1,000 or more and pull Form 5500 Schedule A filings for free. Evolved Benefits pitches MEC commissions of 12 to 25%. On broker of record letters, practitioners agree a BOR fires the incumbent, takes five to ten business days, and gives the incumbent a rescind window, but split on whether commission or flat-fee models and free due diligence or paid proposals best align broker and client.",
+      "executive_summary": "Benefits and commercial brokers agree the employer pays its broker through commission built into the premium, around 5% or 3 to 6% of premium, and that percentage pay rises with every renewal while persistency bonuses reward clients staying put. Benefits Blake cites a $178 median per enrolled person per year and about $30 more commission per $1,000 of extra premium, then shows how to force disclosure of direct and indirect pay of $1,000 or more and pull Form 5500 Schedule A filings for free. Evolved Benefits pitches MEC commissions of 12 to 25%. On broker of record letters, practitioners agree a BOR fires the incumbent, takes five to ten business days, and gives the incumbent a rescind window, but split on whether commission or flat-fee models and free due diligence or paid proposals best align broker and client. [Benefits Blake — m68BBrL5G18 @ 00:06:46]",
       "key_metrics": [
         {
           "label": "Standard Benefits Broker Commission",
@@ -5045,7 +5056,7 @@
           "value": "5% of total premium",
           "confidence": "attributed_practitioner_claim",
           "context": "Most common commission structure on employer health plans, paid back to the broker through the insurance carrier and embedded in the monthly premium.",
-          "source": "Benefits On The Fly ([50kdf1lBaO8 @ 00:00:45])"
+          "source": "[Benefits On The Fly — 50kdf1lBaO8 @ 00:00:45]"
         },
         {
           "label": "Median Fully Insured Broker Commission",
@@ -5053,7 +5064,7 @@
           "value": "$178 per enrolled person per year (about $15 a month)",
           "confidence": "attributed_practitioner_claim",
           "context": "Johns Hopkins study of Form 5500 filings on almost 30,000 fully insured health plans covering about 11 million employees, built on 2017 filings.",
-          "source": "Benefits Blake ([m68BBrL5G18 @ 00:02:31])"
+          "source": "[Benefits Blake — m68BBrL5G18 @ 00:02:31]"
         },
         {
           "label": "Commission Rise per Premium Increase",
@@ -5061,7 +5072,7 @@
           "value": "About $30 more commission for every $1,000 more premium",
           "confidence": "attributed_practitioner_claim",
           "context": "Same study measured commissions rising with premiums, with the effect strongest on the smallest plans; reported as a correlation, not proof of causation.",
-          "source": "Benefits Blake ([m68BBrL5G18 @ 00:03:13])"
+          "source": "[Benefits Blake — m68BBrL5G18 @ 00:03:13]"
         },
         {
           "label": "MEC Plan Commission Window",
@@ -5069,7 +5080,7 @@
           "value": "12% to upwards of 22-25% monthly commission",
           "confidence": "attributed_practitioner_claim",
           "context": "MEC plan commissions offered versus roughly 5% on major medical, varying by group size, wage ordinance areas, and supplemental products.",
-          "source": "Evolved Benefits ([H0MJJJNfYdo @ 00:01:05])"
+          "source": "[Evolved Benefits — H0MJJJNfYdo @ 00:01:05]"
         }
       ],
       "sections": [
@@ -5708,7 +5719,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "075f4ee960340e7b"
+      "revision": "05700f3a0bb53864"
     },
     {
       "id": "Q9",
@@ -5722,7 +5733,7 @@
       "subtitle": "Gag clause bans and attestations, broker and consultant compensation disclosures, transparency provisions, new fiduciary obligations, contract review, and Form 5500 filing and late-filing penalty relief",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Benefits lawyers, brokers and compliance shops converge on one message: the CAA makes every ERISA health plan sponsor, fully insured groups included, a fiduciary who can delegate tasks but never liability. The street playbook is to strip gag clauses from carrier, ASO and PBM contracts, attest every year, force brokers and consultants expecting more than $1,000 to disclose direct and indirect compensation in dollars and cents, and terminate holdouts within 90 days after a missed 30-day disclosure window. The numbers set the stakes: $100 per day per employee in penalties, a Florida school system that expected about $195,000 in provider pay and found roughly $4 million, and DFVCP cutting late Form 5500 penalties from $2,739 to $10 a day. Practitioners split on the attestation date (December 27 versus December 31), on the bill's length (1,100 versus 6,000 pages), and on whether vendor payments can ever lower a sponsor's fees.",
+      "executive_summary": "Benefits lawyers, brokers and compliance shops converge on one message: the CAA makes every ERISA health plan sponsor, fully insured groups included, a fiduciary who can delegate tasks but never liability. The street playbook is to strip gag clauses from carrier, ASO and PBM contracts, attest every year, force brokers and consultants expecting more than $1,000 to disclose direct and indirect compensation in dollars and cents, and terminate holdouts within 90 days after a missed 30-day disclosure window. The numbers set the stakes: $100 per day per employee in penalties, a Florida school system that expected about $195,000 in provider pay and found roughly $4 million, and DFVCP cutting late Form 5500 penalties from $2,739 to $10 a day. Practitioners split on the attestation date (December 27 versus December 31), on the bill's length (1,100 versus 6,000 pages), and on whether vendor payments can ever lower a sponsor's fees. [Clear Value Benefit Compliance — wEKxSVkV2NA @ 00:01:51]",
       "key_metrics": [
         {
           "label": "Statutory Penalty Exposure Per Employee",
@@ -5730,7 +5741,7 @@
           "value": "$100 per day per employee; a 1,000-employee group faces $100,000 a day",
           "confidence": "attributed_practitioner_claim",
           "context": "Tony Sorrentino of HPFID sized daily CAA penalty exposure for brokers pitching compliance, contrasting it with $300 per day for providers.",
-          "source": "Self-Funded ([I7g6idLkgrc @ 00:37:43])"
+          "source": "[Self-Funded — I7g6idLkgrc @ 00:37:43]"
         },
         {
           "label": "DFVCP Late Form 5500 Penalty Spread",
@@ -5738,7 +5749,7 @@
           "value": "$2,739 per day per plan outside DFVCP versus $10 per day inside, capped at $1,500 small / $4,000 large",
           "confidence": "attributed_practitioner_claim",
           "context": "HR Service, Inc. compared late-filing penalties with and without the DOL's Delinquent Filer Voluntary Compliance Program.",
-          "source": "HR Service, Inc. ([K_Kmaqdjrns @ 00:09:00])"
+          "source": "[HR Service, Inc. — K_Kmaqdjrns @ 00:09:00]"
         },
         {
           "label": "Broker and Consultant Disclosure Trigger",
@@ -5746,7 +5757,7 @@
           "value": "More than $1,000 in expected direct or indirect compensation",
           "confidence": "attributed_practitioner_claim",
           "context": "The Leapfrog Group panel set the threshold at which brokers and consultants must disclose compensation to the plan fiduciary.",
-          "source": "The Leapfrog Group ([QU7rxyEAEjQ @ 00:10:51])"
+          "source": "[The Leapfrog Group — QU7rxyEAEjQ @ 00:10:51]"
         },
         {
           "label": "Hidden Service-Provider Compensation Found",
@@ -5754,7 +5765,7 @@
           "value": "About $195,000 expected versus about $4 million actual over four years",
           "confidence": "attributed_practitioner_claim",
           "context": "Jamie Greenleaf of OneVision described a Florida school system whose actual service-provider compensation dwarfed what it expected.",
-          "source": "OneVision ([ks-F1VjDtk4 @ 00:17:25])"
+          "source": "[OneVision — ks-F1VjDtk4 @ 00:17:25]"
         }
       ],
       "sections": [
@@ -6375,7 +6386,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "837a448fa6a8f944"
+      "revision": "4f096044c84c0933"
     },
     {
       "id": "Q10",
@@ -6389,7 +6400,7 @@
       "subtitle": "The J&J lawsuit, prescription fiduciary rules, pleading standards, tobacco surcharge class actions, ERISA/CAA compliance, the TPA role in claims processing, self-insured reporting, and reading employer claims reports",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations.",
+      "executive_summary": "Litigators, benefits attorneys and PBM reformers agree that the 401(k) fee-suit playbook is being ported onto self-funded health plans. The Johnson & Johnson complaint is the template: loyalty and prudence claims built on PBM pricing data that CAA disclosures now expose. The street numbers are stark. Teriflunomide cost $81 to acquire, the plan paid $10,239, and Cost Plus sold it for $28.40. Generics are relabeled as specialty to move reimbursement from AWP minus 87 percent to AWP minus 12 percent. Settlements run $8-15M before fees. Operators answer with documented RFPs, liability caps, short lock-ins, item-level data and claimant-level analytics. Practitioners split on how rigid that process must be. Seyfarth's defense bench calls the steps options, says a committee is not required, and rejects pass-through pricing as the legal standard. Compliance advisors push committees, insurance, bonding and attestations. [Justin Burgess — Bq89alxy8qQ @ 00:02:13]",
       "key_metrics": [
         {
           "label": "Teriflunomide Markup Paid by J&J Plan",
@@ -6397,7 +6408,7 @@
           "value": "$81 acquisition cost vs. $10,239 paid (12,403% markup)",
           "confidence": "attributed_practitioner_claim",
           "context": "Mike Hill cites a 91-cent-per-tablet average pharmacy acquisition cost for a 90-day supply against the price the J&J plan actually paid.",
-          "source": "Total Control Health Plans ([FvXAV4cqPRg @ 00:02:29])"
+          "source": "[Total Control Health Plans — FvXAV4cqPRg @ 00:02:29]"
         },
         {
           "label": "Typical ERISA Class Settlement Range",
@@ -6405,7 +6416,7 @@
           "value": "$8-15M before fees",
           "confidence": "attributed_practitioner_claim",
           "context": "Eric Dailey reports this settlement range and says it threatens fiduciary insurance, calling the trend the 'wrong direction'.",
-          "source": "Multnomah Group, Inc. ([_QhwEj0_Hrg @ 00:01:39])"
+          "source": "[Multnomah Group, Inc. — _QhwEj0_Hrg @ 00:01:39]"
         },
         {
           "label": "Typical Vendor Liability Caps",
@@ -6413,7 +6424,7 @@
           "value": "$50K per error, $1M per claim, or 4x the last 12 months of fees",
           "confidence": "attributed_practitioner_claim",
           "context": "John Barl lists the liability-cap structures he typically sees in TPA and vendor contracts negotiated after an RFP.",
-          "source": "theallianceorg ([2VQyGj0Z_oY @ 00:38:42])"
+          "source": "[theallianceorg — 2VQyGj0Z_oY @ 00:38:42]"
         },
         {
           "label": "Claimant Cost Concentration",
@@ -6421,7 +6432,7 @@
           "value": "5% of members drive 50% of costs; 20% drive 80%",
           "confidence": "attributed_practitioner_claim",
           "context": "Members above $100K each make up the 5% tier and members above $20K make up the 20% tier, which puts the intervention sweet spot at $20K-$100K.",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([UQkzQUPP8JE @ 00:02:00])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — UQkzQUPP8JE @ 00:02:00]"
         }
       ],
       "sections": [
@@ -7024,7 +7035,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "661fde9aedabff9c"
+      "revision": "4503e4afb1be59e9"
     },
     {
       "id": "Q11",
@@ -7038,7 +7049,7 @@
       "subtitle": "E-mod formula, primary and excess losses, minimum mod, experience rating worksheets, California and NCCI formula changes, and how classification codes set premium",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Workers comp brokers, consultants, and a carrier converge on one model: the experience mod compares three of your last four years of payroll and claims against your industry's expected losses, 1.00 is average, and the factor multiplies straight against premium, turning a $100,000 standard premium into $82,000 or $122,000. They agree frequency hurts more than severity, medical-only claims enter at 30 percent, and a couple of moderate claims can flip a 0.8 to a 1.2 for three years. Street mechanics center on the minimum mod (stabilizing value over expected totals), state split points like Illinois's $30,000 with W-factor weighting, Illinois contractor's credit worth up to 40 percent, and mod and class-code audits, with one estimate that 60 to 70 percent of mods are wrong. Practitioners split on paying claims outside the system and on funding light duty.",
+      "executive_summary": "Workers comp brokers, consultants, and a carrier converge on one model: the experience mod compares three of your last four years of payroll and claims against your industry's expected losses, 1.00 is average, and the factor multiplies straight against premium, turning a $100,000 standard premium into $82,000 or $122,000. They agree frequency hurts more than severity, medical-only claims enter at 30 percent, and a couple of moderate claims can flip a 0.8 to a 1.2 for three years. Street mechanics center on the minimum mod (stabilizing value over expected totals), state split points like Illinois's $30,000 with W-factor weighting, Illinois contractor's credit worth up to 40 percent, and mod and class-code audits, with one estimate that 60 to 70 percent of mods are wrong. Practitioners split on paying claims outside the system and on funding light duty. [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19]",
       "key_metrics": [
         {
           "label": "Share of Mods Estimated to Be Wrong",
@@ -7046,7 +7057,7 @@
           "value": "60 to 70 percent",
           "confidence": "attributed_practitioner_claim",
           "context": "Gordon Coyle reports some experts believe 60 to 70 percent of mods in all workers comp policies are wrong, and that the bureau, carrier, and broker are not responsible for verifying accuracy.",
-          "source": "The Coyle Group - Business Insurance ([V5MJi6gMjSg @ 00:04:19])"
+          "source": "[The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19]"
         },
         {
           "label": "Medical-Only Claim Weighting",
@@ -7054,7 +7065,7 @@
           "value": "70 percent reduction; $100 claim enters as $30",
           "confidence": "attributed_practitioner_claim",
           "context": "Texas Mutual explains a $100 medical-only claim is adjusted by 70 percent so only $30 impacts the emod formula.",
-          "source": "Texas Mutual Insurance Co ([gt3I3IxlEkE @ 00:01:45])"
+          "source": "[Texas Mutual Insurance Co — gt3I3IxlEkE @ 00:01:45]"
         },
         {
           "label": "Illinois Split Point",
@@ -7062,7 +7073,7 @@
           "value": "$30,000 (Indiana $18,500, Wisconsin $21,500)",
           "confidence": "attributed_practitioner_claim",
           "context": "Ryan Hanigan states every dollar up to the split point is 100 percent weighted, with dollars above it reduced by the W factor.",
-          "source": "JJ Doorhy & Associates ([cgxTiDoClOs @ 00:14:58])"
+          "source": "[JJ Doorhy & Associates — cgxTiDoClOs @ 00:14:58]"
         },
         {
           "label": "Credit Mod vs Minimum Mod Premium Gap",
@@ -7070,7 +7081,7 @@
           "value": "$400,000 at 0.8 vs $200,000 at 0.4 minimum",
           "confidence": "attributed_practitioner_claim",
           "context": "Michael Stack shows a $500,000 manual premium company at a 0.8 mod paying twice what it could at its 0.4 minimum mod.",
-          "source": "Amaxx | Workers' Comp for Employers ([z2GYx81GGEM @ 00:05:12])"
+          "source": "Amaxx | [Workers' Comp for Employers — z2GYx81GGEM @ 00:05:12]"
         }
       ],
       "sections": [
@@ -7370,12 +7381,12 @@
       "pull_quote": "The mod can be your friend or it can be your foe; it's up to you which it's going to be. — The Coyle Group - Business Insurance (V5MJi6gMjSg @ 00:02:39)",
       "diagram_id": "diag-06-comp-mod-control-team",
       "action_checklist": [
-        "Calculate the minimum mod by dividing the stabilizing value by expected totals on the NCCI rating worksheet, then price the gap against current premium (Amaxx | Workers' Comp for Employers, z2GYx81GGEM @ 00:01:47).",
-        "Request five years of loss runs from the broker and have them walk through claim counts, payouts and reserves with leadership (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:07:36).",
-        "Report every claim as quickly as possible so the adjuster reaches the injured worker before an attorney gets involved (JJ Doorhy & Associates, cgxTiDoClOs @ 00:20:28).",
-        "Stand up a return-to-work and light duty program so claims close as medical-only, where only 30 cents on the dollar enters the formula (JJ Doorhy & Associates, cgxTiDoClOs @ 00:16:45).",
-        "Audit the experience mod for accuracy every couple of years and pursue refunds on prior policy errors (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:04:38).",
-        "Audit class codes starting from the governing classification and run the research past underwriters and audit departments before audit time (The Coyle Group - Business Insurance, 7sfUUlxeHHk @ 00:05:02)."
+        "Calculate the minimum mod by dividing the stabilizing value by expected totals on the NCCI rating worksheet, then price the gap against current premium (Amaxx | Workers' Comp for Employers, z2GYx81GGEM @ 00:01:47). [Amaxx | Workers' Comp for Employers — z2GYx81GGEM @ 00:01:47]",
+        "Request five years of loss runs from the broker and have them walk through claim counts, payouts and reserves with leadership (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:07:36). [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:07:03]",
+        "Report every claim as quickly as possible so the adjuster reaches the injured worker before an attorney gets involved (JJ Doorhy & Associates, cgxTiDoClOs @ 00:20:28). [Texas Mutual Insurance Co — gt3I3IxlEkE @ 00:02:51]",
+        "Stand up a return-to-work and light duty program so claims close as medical-only, where only 30 cents on the dollar enters the formula (JJ Doorhy & Associates, cgxTiDoClOs @ 00:16:45). [JJ Doorhy & Associates — cgxTiDoClOs @ 00:14:35]",
+        "Audit the experience mod for accuracy every couple of years and pursue refunds on prior policy errors (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:04:38). [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19]",
+        "Audit class codes starting from the governing classification and run the research past underwriters and audit departments before audit time (The Coyle Group - Business Insurance, 7sfUUlxeHHk @ 00:05:02). [The Coyle Group - Business Insurance — 7sfUUlxeHHk @ 00:08:11]"
       ],
       "statutory_citations": [
         {
@@ -7705,7 +7716,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "fccd93b3696b6399"
+      "revision": "bc72257e9869866c"
     },
     {
       "id": "Q12",
@@ -7719,7 +7730,7 @@
       "subtitle": "Misclassification fixes, restaurant risk controls, NCCI rules, premium audits, retroactive denials and overpayment audits, third-party lawsuits, settlement timing, claims recovery, ERISA lien negotiation and anti-subrogation, plus insurance licensing and training paths",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree that workers' comp premium is a math problem of rate times payroll times experience mod, and that the money hides in classification, mod management, and audit documentation. Insurance for Entrepreneurs cut a $2.5M-payroll account roughly 80% by moving a mental-health program from a home health code to a doctor's office code. Joe Stevens of Bridge Safety Consultants shows a $200k base premium swinging from $150k to $300k between a 0.75 and a 1.50 mod. On the recovery side, Synergy's Theresa Kenyon reports 30-78% average ERISA lien reductions built on 1024(b)(4) document requests and itemization audits. Medical Lien Management teaches providers to fight bulk clawbacks instead of paying them. The speakers split on quote-shopping, on pre-settlement lien deals, and on whether to take an early comp offer or litigate past the bait number.",
+      "executive_summary": "Practitioners agree that workers' comp premium is a math problem of rate times payroll times experience mod, and that the money hides in classification, mod management, and audit documentation. Insurance for Entrepreneurs cut a $2.5M-payroll account roughly 80% by moving a mental-health program from a home health code to a doctor's office code. Joe Stevens of Bridge Safety Consultants shows a $200k base premium swinging from $150k to $300k between a 0.75 and a 1.50 mod. On the recovery side, Synergy's Theresa Kenyon reports 30-78% average ERISA lien reductions built on 1024(b)(4) document requests and itemization audits. Medical Lien Management teaches providers to fight bulk clawbacks instead of paying them. The speakers split on quote-shopping, on pre-settlement lien deals, and on whether to take an early comp offer or litigate past the bait number. [Insurance for Entrepreneurs — abb1Gjc-5z4 @ 00:05:08]",
       "key_metrics": [
         {
           "label": "Premium Cut From Reclassification",
@@ -7727,7 +7738,7 @@
           "value": "About 80% reduction on $2.5M payroll",
           "confidence": "attributed_practitioner_claim",
           "context": "A mental-health program misclassified as home health care was moved to a doctor's office code at about one-fifth the cost, with no new carrier and no negotiation",
-          "source": "Insurance for Entrepreneurs ([abb1Gjc-5z4 @ 00:03:59])"
+          "source": "[Insurance for Entrepreneurs — abb1Gjc-5z4 @ 00:03:59]"
         },
         {
           "label": "X-Mod Premium Swing",
@@ -7735,7 +7746,7 @@
           "value": "$150k at a 0.75 mod vs. $300k at a 1.50 mod on a $200k base premium",
           "confidence": "attributed_practitioner_claim",
           "context": "At a 10% margin, the extra $100k in premium takes about $1M in additional sales to cover",
-          "source": "Employers Group ([XYYaHz216lk @ 00:17:14])"
+          "source": "[Employers Group — XYYaHz216lk @ 00:17:14]"
         },
         {
           "label": "ERISA Lien Reduction Range",
@@ -7743,7 +7754,7 @@
           "value": "30-78% average reductions (2019); $1.2M cut to $387k; Medicare $214k cut to $8.5k",
           "confidence": "attributed_practitioner_claim",
           "context": "Synergy's reported lien negotiation results, with fees of 15% of savings, a $500 minimum, and a cap at 15% of client net",
-          "source": "synergy. ([6-UxSZMCtMg @ 00:39:22])"
+          "source": "[synergy. — 6-UxSZMCtMg @ 00:39:22]"
         },
         {
           "label": "Audit Non-Compliance Charge",
@@ -7751,7 +7762,7 @@
           "value": "Up to 3x annual premium",
           "confidence": "attributed_practitioner_claim",
           "context": "The charge for refusing the mandatory annual audit, along with collections, a worse e-mod, and possible cancellation",
-          "source": "Insurance Brokers of Arizona ([TZ9e1Sq1WJw @ 00:00:47])"
+          "source": "[Insurance Brokers of Arizona — TZ9e1Sq1WJw @ 00:00:47]"
         }
       ],
       "sections": [
@@ -8370,11 +8381,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "3e500289a171710c"
+      "revision": "7f4377b1a3bbb849"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74862,
+  "total_word_count": 75041,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol040_self_funded_erisa_pbm_and_workers_comp_arbitrage_corpus.json.",
-  "updated_at": "2026-11-24T23:55:16Z"
+  "updated_at": "2026-11-25T14:41:10Z"
 }

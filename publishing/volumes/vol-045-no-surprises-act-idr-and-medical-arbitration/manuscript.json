@@ -63,7 +63,8 @@
         "2. Send the required open-negotiation notice within 30 business days after receipt of initial payment or denial, run the 30-business-day negotiation period, and assemble permissible evidence without using billed charges or prohibited public-payer comparisons.",
         "3. Initiate federal IDR within four business days after negotiation ends, subject to applicable exceptions or extensions; form only currently permissible batches, select a certified entity, and meet offer, fee, and evidence deadlines rather than treating the initiation window as blanket batching authority.",
         "4. Track settlements, determinations, payer payment deadlines, and actual deposits; calculate the fee base as max(0, cumulative comparable payer cash minus max(initial payer payment, contract-defined comparable QPA floor) minus nonreimbursed administrative and certified-entity fees), excluding patient collections and invoicing only after cash arrives."
-      ]
+      ],
+      "practitioner_reference": "[Bethel Law — q3heX6QnFfo @ 00:05:17]"
     },
     {
       "id": "hospital_lien_medical_receivables_arbitrage",
@@ -93,7 +94,8 @@
           "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
           "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed"
         }
-      ]
+      ],
+      "practitioner_reference": "[Share My Lesson — Q11eG-8d-Hw @ 00:04:22]"
     },
     {
       "id": "out_of_network_dme_telehealth_billing_arbitrage",
@@ -124,7 +126,8 @@
           "detection_metric": "100% automated LCD clinical-criteria checklist validation before claim EDI 837P submission and strict flat-fee MSO billing",
           "fallback": "Structure all marketing and software agreements strictly under Safe-Harbor Personal Services / MSO flat fair-market-value retainers, prioritize commercial payers and recurring CGM resupply, and enforce third-party clinical chart review"
         }
-      ]
+      ],
+      "practitioner_reference": "[CoGenetix Wellness — m8zdt3GQSjY @ 00:04:25]"
     },
     {
       "id": "section_340b_contract_pharmacy_spread_arbitrage",
@@ -155,7 +158,8 @@
           "detection_metric": "100% EHR encounter-to-NPI match verification prior to 340B replenishment accumulation and automated ESP (340B ESP) data submission",
           "fallback": "Operate an in-house entity-owned specialty pharmacy location alongside contract pharmacies, automate 340B ESP claims-data uploads to unlock restricted NDCs, and enforce strict EHR encounter gates"
         }
-      ]
+      ],
+      "practitioner_reference": "[Compliancy Group — yI1fsZFZPwY @ 00:01:27]"
     },
     {
       "id": "erisa_level_funded_transparent_pbm_bor_arbitrage",
@@ -186,7 +190,8 @@
         "2. Obtain employer authorization, review applicable CAA 2021 disclosures and existing termination terms, and define advisory deliverables and compensation before requesting any BOR appointment.",
         "3. Compare fully insured and level-funded options using expected and adverse claims scenarios, stop-loss exclusions and lasers, captive collateral, TPA fees, pharmacy guarantees and rebates actually retained by the employer.",
         "4. Implement the employer-selected structure with licensed parties, privacy safeguards and continuity planning; collect agreed PEPM fees and review total costs, disclosures and service performance at each renewal."
-      ]
+      ],
+      "practitioner_reference": "[CMSHHSgov — Sp7aK2UsmlE @ 00:10:58]"
     },
     {
       "id": "public_record_api_intelligence",
@@ -216,7 +221,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Xpert Billing Talk — g3C-DoM_9CI @ 00:02:36]"
     },
     {
       "id": "wotc_hourly_payroll_tax_credit_contingency_engine",
@@ -247,7 +253,8 @@
           "detection_metric": "Deadline exceptions, certification denials, and unsupported expense share",
           "fallback": "Exclude unsupported claims and use compliant fixed-fee payroll and research-documentation services under independent tax review"
         }
-      ]
+      ],
+      "practitioner_reference": "[Staffingly, Inc — ASHyX7v13Eo @ 00:02:33]"
     },
     {
       "id": "saas_technographic_churn_pixel_scraping",
@@ -277,7 +284,8 @@
           "detection_metric": "Crawler HTTP 200 success rate and multi-signal verification (DNS SPF/CNAME + careers-page job-posting confirmation)",
           "fallback": "Combine passive DNS TXT/CNAME monitoring with job-posting technographic mentions to confirm true vendor switches before routing"
         }
-      ]
+      ],
+      "practitioner_reference": "[Athelas — 6p7H4Wqe_xQ @ 00:02:00]"
     },
     {
       "id": "multi_inbox_free_workspace_outbound_clusters",
@@ -308,7 +316,8 @@
           "detection_metric": "Daily seed-list inbox placement (%) and bounce rate (<1.5% hard threshold)",
           "fallback": "Enforce max 2–3 domains per tenant, strip all open/click tracking pixels, verify 100% of leads via SMTP catch-all checks before sending, and keep hot-standby warmed domains ready for instant swap"
         }
-      ]
+      ],
+      "practitioner_reference": "[Staffingly, Inc — ASHyX7v13Eo @ 00:02:33]"
     },
     {
       "id": "high_velocity_dm_outbound_systems",
@@ -338,7 +347,8 @@
           "detection_metric": "Seen/reply ratio below 10% and outbound PeerFloodError / action-block frequency",
           "fallback": "Require user-initiated trigger action (comment/reaction/inbound message) before automated DM dispatch and send external links only after the prospect replies"
         }
-      ]
+      ],
+      "practitioner_reference": "[Staffingly, Inc — ASHyX7v13Eo @ 00:02:33]"
     },
     {
       "id": "competitor_intent_comparison_hijacking",
@@ -368,7 +378,8 @@
           "detection_metric": "Quarterly pricing fact-check audit log and legal/compliance inbox alerts",
           "fallback": "Rely strictly on nominative fair use (text-only brand names, timestamped public pricing citations, and zero logo spoofing)"
         }
-      ]
+      ],
+      "practitioner_reference": "[NTT DATA North America — xJZ_wqqTQhY @ 00:01:14]"
     },
     {
       "id": "llm_citation_geo_poisoning",
@@ -398,7 +409,8 @@
           "detection_metric": "Zero hidden-DOM text elements and weekly AI citation share-of-voice regression tracking",
           "fallback": "Rely strictly on visible, factual structured data tables, schema.org JSON-LD markup, and corroborated placements across multiple independent trade publications"
         }
-      ]
+      ],
+      "practitioner_reference": "[Zelis Healthcare — lhoUoQSpOCg @ 00:02:28]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -460,7 +472,7 @@
       "subtitle": "Emergency services, non-emergency care at in-network facilities, and air ambulance coverage; patient cost-sharing limits; notice-and-consent exceptions; provider and facility balance-billing prohibitions; and how the law routes payment disputes into IDR",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Across sixteen practitioner sessions, the consensus is tight. The No Surprises Act bans balance billing in three lanes: emergency care, air ambulance, and non-emergency care at in-network facilities. It holds the patient to in-network cost sharing and reaches self-funded plans. Hospital-based ancillary specialties such as anesthesiology, radiology, pathology, emergency medicine, and neonatology can never waive protections. Payment flows through a 30-business-day open negotiation and baseball-style IDR anchored to the QPA, the 2019 median contracted rate indexed for inflation. Street numbers include a $42,000 anesthesia bill cut to just over $21,000 against an $18,000 QPA, and an MRI billed at $4,800 against a $1,200 QPA. Disagreements center on QPA weight after the Texas Medical Association litigation, whether Medicare rates belong anywhere in the math, and how slow and risky IDR really is.",
+      "executive_summary": "Across sixteen practitioner sessions, the consensus is tight. The No Surprises Act bans balance billing in three lanes: emergency care, air ambulance, and non-emergency care at in-network facilities. It holds the patient to in-network cost sharing and reaches self-funded plans. Hospital-based ancillary specialties such as anesthesiology, radiology, pathology, emergency medicine, and neonatology can never waive protections. Payment flows through a 30-business-day open negotiation and baseball-style IDR anchored to the QPA, the 2019 median contracted rate indexed for inflation. Street numbers include a $42,000 anesthesia bill cut to just over $21,000 against an $18,000 QPA, and an MRI billed at $4,800 against a $1,200 QPA. Disagreements center on QPA weight after the Texas Medical Association litigation, whether Medicare rates belong anywhere in the math, and how slow and risky IDR really is. [Welcome to The Patient Blueprint. — tNSTH4Y29D8 @ 00:01:00]",
       "key_metrics": [
         {
           "label": "Self-Funded Anesthesia IDR Outcome",
@@ -468,7 +480,7 @@
           "value": "$42,000 billed; QPA about $18,000; final allowed just over $21,000; about $20,000 saved",
           "confidence": "attributed_practitioner_claim",
           "context": "Jentry Harris reported an Arizona self-funded plan where IDR sided with the plan on an anesthesiology group bill, with no balance bill to the member.",
-          "source": "Jentry Harris ([LNSPlo2_U3c @ 00:02:13])"
+          "source": "[Jentry Harris — LNSPlo2_U3c @ 00:02:13]"
         },
         {
           "label": "Out-of-Network MRI Billed vs QPA",
@@ -476,7 +488,7 @@
           "value": "$4,800 billed vs. QPA of about $1,200 (CPT 72148)",
           "confidence": "attributed_practitioner_claim",
           "context": "Dr. Eric Bricker's DFW example of an in-hospital out-of-network MRI, used to show how far billed charges sit above the QPA benchmark.",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([NFJaCM_6M_Y @ 00:07:28])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — NFJaCM_6M_Y @ 00:07:28]"
         },
         {
           "label": "Federal IDR Dispute Volume",
@@ -484,7 +496,7 @@
           "value": "46,000 disputes filed; 3 of 11 IDR entities near closure",
           "confidence": "attributed_practitioner_claim",
           "context": "The PYA provider-side panel reported the filing volume and the strain on certified IDR entities.",
-          "source": "PYA, PC ([j1DGgPw1__E @ 00:43:14])"
+          "source": "[PYA, PC — j1DGgPw1__E @ 00:43:14]"
         },
         {
           "label": "Surprise Bill Frequency Before the Ban",
@@ -492,7 +504,7 @@
           "value": "39% of in-network ER visits and 37% of inpatient admissions produced an out-of-network bill",
           "confidence": "attributed_practitioner_claim",
           "context": "Rachel V. Rose cited Federal Register figures, with ER rates rising from 32.3% to 42.8% over 2010-2016 and average inpatient surprise bills climbing from $804 to over $2,000.",
-          "source": "First Healthcare Compliance ([uQSw1Ucy6L4 @ 00:53:10])"
+          "source": "[First Healthcare Compliance — uQSw1Ucy6L4 @ 00:53:10]"
         }
       ],
       "sections": [
@@ -1095,7 +1107,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "66d7e44c5b900bfc"
+      "revision": "abe02dc2794d920e"
     },
     {
       "id": "Q2",
@@ -1109,7 +1121,7 @@
       "subtitle": "ER and in-network-facility surprise bills, denied ER claims, out-of-network lab referrals, ground ambulance exclusions, in-network/out-of-network bait-and-switch, private-equity staffing, and complaint and negotiation scripts for killing improper bills",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one map: since January 1, 2022, the No Surprises Act caps patients at in-network cost sharing for emergency care, out-of-network doctors at in-network facilities, and air ambulance, while ground ambulance, urgent care, and non-hospital facilities sit outside it. Street mechanics start with refusing to pay, pulling an itemized bill with CPT codes, and auditing for the errors auditors find in up to 80% of bills. Escalation runs from an insurer reprocessing call to the 1-800-985-3059 Help Desk complaint, with the uninsured using a $25 dispute when a bill beats the good faith estimate by $400. The friction: FOX 26 says out-of-network labs can still balance bill while Insured and Informed argues labs are protected ancillary services, and AS DESIGNED shows a self-funded plan leaving a family paying a $3,180 ground ambulance ride.",
+      "executive_summary": "Practitioners converge on one map: since January 1, 2022, the No Surprises Act caps patients at in-network cost sharing for emergency care, out-of-network doctors at in-network facilities, and air ambulance, while ground ambulance, urgent care, and non-hospital facilities sit outside it. Street mechanics start with refusing to pay, pulling an itemized bill with CPT codes, and auditing for the errors auditors find in up to 80% of bills. Escalation runs from an insurer reprocessing call to the 1-800-985-3059 Help Desk complaint, with the uninsured using a $25 dispute when a bill beats the good faith estimate by $400. The friction: FOX 26 says out-of-network labs can still balance bill while Insured and Informed argues labs are protected ancillary services, and AS DESIGNED shows a self-funded plan leaving a family paying a $3,180 ground ambulance ride. [Covered USA — zDmKmfxl84c @ 00:02:39]",
       "key_metrics": [
         {
           "label": "Ground Ambulance Balance Bill Left Standing",
@@ -1117,7 +1129,7 @@
           "value": "$3,180 billed; $1,340 allowed; $1,840 balance bill",
           "confidence": "attributed_practitioner_claim",
           "context": "A 6-minute ground ambulance ride under a self-funded plan; the allowed amount hit an unmet $12,000 out-of-network deductible, so the plan paid nothing and the family paid every dollar lawfully.",
-          "source": "AS DESIGNED | Risk & Insurance Stories ([w_lpas-cNkc @ 00:06:25])"
+          "source": "AS DESIGNED | [Risk & Insurance Stories — w_lpas-cNkc @ 00:06:25]"
         },
         {
           "label": "Out-of-Network Share of Ground Ambulance Transports",
@@ -1125,7 +1137,7 @@
           "value": "Over 50%",
           "confidence": "attributed_practitioner_claim",
           "context": "National data cited on emergency ground ambulance transports involving an out-of-network provider, making ground ambulances the largest source of out-of-network emergency bills for insured Americans.",
-          "source": "Law & Business ([88cpe80FbyY @ 00:01:41])"
+          "source": "[Law & Business — 88cpe80FbyY @ 00:01:41]"
         },
         {
           "label": "Uninsured Patient-Provider Dispute Trigger",
@@ -1133,7 +1145,7 @@
           "value": "$400 over the good faith estimate; $25 fee; 120 days from the first bill",
           "confidence": "attributed_practitioner_claim",
           "context": "Self-pay and uninsured patients can force an independent reviewer to decide a fair price, but only if they kept the written estimate.",
-          "source": "Law Unpacked ([0NouMpFWLHI @ 00:02:32])"
+          "source": "[Law Unpacked — 0NouMpFWLHI @ 00:02:32]"
         },
         {
           "label": "Help Desk Complaint Wipeout",
@@ -1141,7 +1153,7 @@
           "value": "$9,800 of $14,238 wiped within 6 weeks",
           "confidence": "attributed_practitioner_claim",
           "context": "Appendectomy at an in-network hospital with an out-of-network surgeon, anesthesiologist, and radiologist; a complaint through the No Surprises Help Desk erased the illegal portion.",
-          "source": "Bill Fighter ([OWN7CBskcIQ @ 00:09:41])"
+          "source": "[Bill Fighter — OWN7CBskcIQ @ 00:09:41]"
         }
       ],
       "sections": [
@@ -1738,7 +1750,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "83fd872d51394df8"
+      "revision": "52ce7cd67677e78e"
     },
     {
       "id": "Q3",
@@ -1752,7 +1764,7 @@
       "subtitle": "CMS QPA calculation webinar, AMA out-of-network payment process, good faith estimate and PPDR requirements, provider GFE training, Texas, Michigan, and New Hampshire state dispute regimes, fully insured vs. self-funded ERISA plans, preemption and anti-subrogation, and business associate agreements",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from the AMA, CMS, state regulators, billing firms and law firms converge on one operating reality: No Surprises Act protections are narrow, facility-bound, and governed by a strict precedence of all-payer model, specified state law, then federal IDR, with self-funded ERISA plans staying federal unless they opt in. The street mechanics are hard numbers: 30 days to invoke negotiation, 4 days to file IDR, a 50-minute portal timeout, QPA built on the 2019 median contracted rate with at least 3 rates, and a $400 per-provider PPDR trigger with a $25 fee. The fights are real: the AMA says the QPA presumption tilted the scale toward insurers, NSCHBC Edge speakers see resolutions sliding to the lowest Medicaid rate, and Michigan, New Hampshire, and Texas each layer state-specific routes, fees, and opt-in rules on top.",
+      "executive_summary": "Practitioners from the AMA, CMS, state regulators, billing firms and law firms converge on one operating reality: No Surprises Act protections are narrow, facility-bound, and governed by a strict precedence of all-payer model, specified state law, then federal IDR, with self-funded ERISA plans staying federal unless they opt in. The street mechanics are hard numbers: 30 days to invoke negotiation, 4 days to file IDR, a 50-minute portal timeout, QPA built on the 2019 median contracted rate with at least 3 rates, and a $400 per-provider PPDR trigger with a $25 fee. The fights are real: the AMA says the QPA presumption tilted the scale toward insurers, NSCHBC Edge speakers see resolutions sliding to the lowest Medicaid rate, and Michigan, New Hampshire, and Texas each layer state-specific routes, fees, and opt-in rules on top. [American Medical Association (AMA) — 6_ODgJ97UtA @ 00:20:13]",
       "key_metrics": [
         {
           "label": "PPDR Dispute Trigger Threshold",
@@ -1760,7 +1772,7 @@
           "value": "$400 or more over the good faith estimate, assessed per provider",
           "confidence": "attributed_practitioner_claim",
           "context": "CMS presenters set patient-provider dispute eligibility at billed charges of at least $400 above the GFE; a $300 estimate against an $850 bill qualifies, filed within 120 days with a $25 administrative fee.",
-          "source": "CMSHHSgov ([RRI2VT8QiiI @ 00:40:00])"
+          "source": "[CMSHHSgov — RRI2VT8QiiI @ 00:40:00]"
         },
         {
           "label": "Federal IDR Initiation Window",
@@ -1768,7 +1780,7 @@
           "value": "4 days after the 30-day open negotiation ends",
           "confidence": "attributed_practitioner_claim",
           "context": "The AMA panel reports the provider has 4 days to initiate IDR on the portal once negotiation fails, after which the parties pick an IDR entity or the federal government picks one.",
-          "source": "American Medical Association (AMA) ([6_ODgJ97UtA @ 00:22:04])"
+          "source": "American Medical Association (AMA) ([Practitioner — 6_ODgJ97UtA @ 00:22:04])"
         },
         {
           "label": "New Hampshire State IDR Batch Size",
@@ -1776,7 +1788,7 @@
           "value": "Up to 25 qualified items or services per single fee",
           "confidence": "attributed_practitioner_claim",
           "context": "The New Hampshire Insurance Department lets a certified IDR entity consider up to 25 batched items for one fee, with tiered fees per additional 25, for the same provider and carrier within 30 days.",
-          "source": "New Hampshire Insurance Department ([C6hIoQuEWeA @ 00:04:45])"
+          "source": "[New Hampshire Insurance Department — C6hIoQuEWeA @ 00:04:45]"
         },
         {
           "label": "QPA Methodology Penalty Exposure",
@@ -1784,7 +1796,7 @@
           "value": "Up to $100 per day, per entity, per affected individual",
           "confidence": "attributed_practitioner_claim",
           "context": "CMS compliance staff describe QPA penalties adjusted annually, waived only if the failure was unknowable or had reasonable cause and was fixed within 30 days, with the burden on the entity.",
-          "source": "CMSHHSgov ([Sp7aK2UsmlE @ 00:48:11])"
+          "source": "[CMSHHSgov — Sp7aK2UsmlE @ 00:48:11]"
         }
       ],
       "sections": [
@@ -2405,7 +2417,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "e0a0b63b0e63c550"
+      "revision": "dedfabc46dd16c64"
     },
     {
       "id": "Q4",
@@ -2419,7 +2431,7 @@
       "subtitle": "Three-part eligibility test, specified-state vs. federal jurisdiction, 30-business-day open negotiation and 4-day initiation windows, CMS Notice of IDR Initiation and Resubmission web form demos, IDR entity selection, CMS disputing-party Q&A, dispute-management software, outsourced filing services, and catching underpaid OON claims before deadlines close",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from CMS, K&L Gates, Lido, Staffingly, Vee Healthtek, CoGenetix and ANS Solutions, and Adam Cartabiano on the Ryan Downs show agree the money in federal IDR is won or lost at the screen. Claims qualify through three doors: ED-admitted out-of-network events, out-of-network clinicians on in-network events, and emergency air ambulance. Plan funding decides whether the claim goes federal or to a state process. Open negotiation must start within 30 business days of the initial payment or denial and is mandatory proof before arbitration. Initiation then opens a four-business-day window that Staffingly calls absolute. Cartabiano targets claims paid 15 to 17 percent of charges. Staffingly reports an 88 percent win rate at roughly 450 percent of QPA, but one in five disputes is ineligible. The speakers split on clocks, IDRE strike counts, and vendor economics.",
+      "executive_summary": "Practitioners from CMS, K&L Gates, Lido, Staffingly, Vee Healthtek, CoGenetix and ANS Solutions, and Adam Cartabiano on the Ryan Downs show agree the money in federal IDR is won or lost at the screen. Claims qualify through three doors: ED-admitted out-of-network events, out-of-network clinicians on in-network events, and emergency air ambulance. Plan funding decides whether the claim goes federal or to a state process. Open negotiation must start within 30 business days of the initial payment or denial and is mandatory proof before arbitration. Initiation then opens a four-business-day window that Staffingly calls absolute. Cartabiano targets claims paid 15 to 17 percent of charges. Staffingly reports an 88 percent win rate at roughly 450 percent of QPA, but one in five disputes is ineligible. The speakers split on clocks, IDRE strike counts, and vendor economics. [Staffingly, Inc — ASHyX7v13Eo @ 00:02:33]",
       "key_metrics": [
         {
           "label": "IDR initiation window after open negotiation",
@@ -2427,7 +2439,7 @@
           "value": "4 business days",
           "confidence": "attributed_practitioner_claim",
           "context": "Cartabiano: once the 30-day open negotiation window ends, filers have exactly four business days to submit the case to the CMS portal for arbitration.",
-          "source": "Ryan Downs ([7lqb5ev54mA @ 00:05:15])"
+          "source": "[Ryan Downs — 7lqb5ev54mA @ 00:05:15]"
         },
         {
           "label": "Target underpayment band",
@@ -2435,7 +2447,7 @@
           "value": "15 to 17% of billed charges",
           "confidence": "attributed_practitioner_claim",
           "context": "Audits show a 50/50 split between OON payments at 60-100% of charges and payments at 15-17% of charges; the low-paid half is the target population, pushed toward 45-55% of charges.",
-          "source": "Ryan Downs ([7lqb5ev54mA @ 00:03:38])"
+          "source": "[Ryan Downs — 7lqb5ev54mA @ 00:03:38]"
         },
         {
           "label": "Provider win rate and award size",
@@ -2443,7 +2455,7 @@
           "value": "88% win rate; awards average 450% of QPA",
           "confidence": "attributed_practitioner_claim",
           "context": "Staffingly comparison of baseline payments to arbitration outcomes for providers that file.",
-          "source": "Staffingly, Inc ([ASHyX7v13Eo @ 00:01:25])"
+          "source": "[Staffingly, Inc — ASHyX7v13Eo @ 00:01:25]"
         },
         {
           "label": "Disputes deemed ineligible",
@@ -2451,7 +2463,7 @@
           "value": "1 in 5 disputes, yielding zero recovery",
           "confidence": "attributed_practitioner_claim",
           "context": "Staffingly reports one in five disputes thrown out as ineligible due to errors, which drives the case for pre-filing eligibility checks.",
-          "source": "Staffingly, Inc ([ASHyX7v13Eo @ 00:01:25])"
+          "source": "[Staffingly, Inc — ASHyX7v13Eo @ 00:01:25]"
         }
       ],
       "sections": [
@@ -3098,7 +3110,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "300a0a8ece51adf9"
+      "revision": "8d160c4ccfaed93c"
     },
     {
       "id": "Q5",
@@ -3112,7 +3124,7 @@
       "subtitle": "New federal IDR portal, batching limits, administrative and entity fees, November 1, 2026 deadline changes for radiology, TMA III ruling impacts, Pallone and Cassidy proposals, payer and TPA reality checks, and competing reform agendas from Georgetown CHIR, Paragon, and hospital coalitions",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Payer, provider, and policy practitioners agree that the No Surprises Act's patient protections work. IDR is where the system broke: 17,000 expected disputes became more than 2.6 million, a handful of repeat filers including HaloMD drive most of the volume, and providers win roughly 85 to 88 percent of determinations. The May 28, 2026 operations final rule changes the plumbing, not the substance. The CMS administrative fee drops from $115 to $15 per party. Batches are capped at 50 line items for open negotiations starting on or after November 1, 2026. Non-initiating parties must respond by business day 15. A 30-business-day cooling-off period now feeds a four-business-day filing window with no grace period, and unregistered plans default at the offer stage. Practitioners split on whether the batch cap rose from 25 or from unlimited, and on whether the rule fixes anything that matters.",
+      "executive_summary": "Payer, provider, and policy practitioners agree that the No Surprises Act's patient protections work. IDR is where the system broke: 17,000 expected disputes became more than 2.6 million, a handful of repeat filers including HaloMD drive most of the volume, and providers win roughly 85 to 88 percent of determinations. The May 28, 2026 operations final rule changes the plumbing, not the substance. The CMS administrative fee drops from $115 to $15 per party. Batches are capped at 50 line items for open negotiations starting on or after November 1, 2026. Non-initiating parties must respond by business day 15. A 30-business-day cooling-off period now feeds a four-business-day filing window with no grace period, and unregistered plans default at the offer stage. Practitioners split on whether the batch cap rose from 25 or from unlimited, and on whether the rule fixes anything that matters. [KLGatesLaw — NwapzBNojY0 @ 00:04:19]",
       "key_metrics": [
         {
           "label": "Provider Win Rate in IDR Determinations (Jan-Jun 2025)",
@@ -3120,7 +3132,7 @@
           "value": "About 88% providers vs. 12% plans",
           "confidence": "attributed_practitioner_claim",
           "context": "Brady Bazar's read of CMS data for January to June 2025. The prevailing offer also exceeded the QPA in about 88% of determinations.",
-          "source": "The Phia Group, LLC ([ksxW878eWWk @ 00:07:44])"
+          "source": "[The Phia Group, LLC — ksxW878eWWk @ 00:07:44]"
         },
         {
           "label": "CMS Non-Refundable Administrative Fee Per Party",
@@ -3128,7 +3140,7 @@
           "value": "$115 cut to $15 per party ($30 total), effective June 11, 2026",
           "confidence": "attributed_practitioner_claim",
           "context": "HaloMD's breakdown of the IDR operations final rule. HaloMD says it initiates about 22% of IDR disputes.",
-          "source": "HaloMD ([of6CD7esHY0 @ 00:02:33])"
+          "source": "[HaloMD — of6CD7esHY0 @ 00:02:33]"
         },
         {
           "label": "Batch Cap for Open Negotiations Starting On or After Nov 1, 2026",
@@ -3136,7 +3148,7 @@
           "value": "Exactly 50 line items per batched dispute",
           "confidence": "attributed_practitioner_claim",
           "context": "Xpert Billing Talk's radiology batching briefing. Older single, bundled, and batch disputes keep the prior rules.",
-          "source": "Xpert Billing Talk ([g3C-DoM_9CI @ 00:00:45])"
+          "source": "[Xpert Billing Talk — g3C-DoM_9CI @ 00:00:45]"
         },
         {
           "label": "Disputes Initiated Through the IDR Portal (Jan-Jun 2025)",
@@ -3144,7 +3156,7 @@
           "value": "1,186,812 disputes, 39% above H2 2024, 81% initiated by providers or their representatives",
           "confidence": "attributed_practitioner_claim",
           "context": "Brady Bazar's walkthrough of CMS IDR volume data for TPAs.",
-          "source": "The Phia Group, LLC ([ksxW878eWWk @ 00:02:28])"
+          "source": "[The Phia Group, LLC — ksxW878eWWk @ 00:02:28]"
         }
       ],
       "sections": [
@@ -3763,7 +3775,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "693eb7049ced4887"
+      "revision": "634d890bab2cdfbd"
     },
     {
       "id": "Q6",
@@ -3777,7 +3789,7 @@
       "subtitle": "2024 CMS public use file trends, provider win rates and awards vs. QPA, financial viability of IDR for radiology, the $15 billion arbitration year, employer-sponsored plan cost impact, the 2027 premium spike argument, IDR-driven consolidation, and competing myth-vs-reality data narratives",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across employer, payer-analytics, policy and provider-filer camps read the same IDR scoreboard. Volume blew far past the 17,000-22,000 annual cases regulators expected, reaching 1.4M disputes in 2024 and 2.2M-2.6M in 2025, and one anesthesia operator cites a 5M run rate. Providers win roughly 80-90% of baseball-style decisions. Awards cluster around 4-4.5x QPA, and in one Texas pool they spiked to 25x the in-network average for assistant surgeons and 65x for path/lab. A handful of filers (Radiology Partners, TeamHealth, SCP, HaloMD) drive half or more of volume. Employers report broken budgets, stop-loss exposure and premium pressure. HaloMD counters that only 6.1% of eligible claims reach IDR, that insurers defaulted on 24% of their losses, and that QPA itself is set too low. The admin fee has now dropped to $15, and operators expect another filing surge.",
+      "executive_summary": "Practitioners across employer, payer-analytics, policy and provider-filer camps read the same IDR scoreboard. Volume blew far past the 17,000-22,000 annual cases regulators expected, reaching 1.4M disputes in 2024 and 2.2M-2.6M in 2025, and one anesthesia operator cites a 5M run rate. Providers win roughly 80-90% of baseball-style decisions. Awards cluster around 4-4.5x QPA, and in one Texas pool they spiked to 25x the in-network average for assistant surgeons and 65x for path/lab. A handful of filers (Radiology Partners, TeamHealth, SCP, HaloMD) drive half or more of volume. Employers report broken budgets, stop-loss exposure and premium pressure. HaloMD counters that only 6.1% of eligible claims reach IDR, that insurers defaulted on 24% of their losses, and that QPA itself is set too low. The admin fee has now dropped to $15, and operators expect another filing surge. [Top Hospitals USA — eDCqqjk5fqk @ 00:02:35]",
       "key_metrics": [
         {
           "label": "Provider Win Rate in IDR",
@@ -3785,7 +3797,7 @@
           "value": "85%",
           "confidence": "attributed_practitioner_claim",
           "context": "Share of 2024 federal IDR disputes won by providers in the CMS public use file analyzed by Zelis",
-          "source": "Zelis Healthcare ([lhoUoQSpOCg @ 00:01:25])"
+          "source": "[Zelis Healthcare — lhoUoQSpOCg @ 00:01:25]"
         },
         {
           "label": "Average Award Level vs QPA",
@@ -3793,7 +3805,7 @@
           "value": "445% of QPA",
           "confidence": "attributed_practitioner_claim",
           "context": "Average provider award in 2024 disputes relative to the qualifying payment amount",
-          "source": "Zelis Healthcare ([lhoUoQSpOCg @ 00:01:25])"
+          "source": "[Zelis Healthcare — lhoUoQSpOCg @ 00:01:25]"
         },
         {
           "label": "2025 Provider-Filed Disputes",
@@ -3801,7 +3813,7 @@
           "value": "2.6 million",
           "confidence": "attributed_practitioner_claim",
           "context": "Disputes filed in 2025 against roughly 17,000 expected per year; providers trigger more than 99% of them",
-          "source": "Long Reads, Explained ([cSaC2n-3r9o @ 00:06:58])"
+          "source": "[Long Reads, Explained — cSaC2n-3r9o @ 00:06:58]"
         },
         {
           "label": "Total 2025 IDR Awards",
@@ -3809,7 +3821,7 @@
           "value": "$14.85B",
           "confidence": "attributed_practitioner_claim",
           "context": "Total awarded through IDR in 2025, more than three times the $4.08B awarded in 2024",
-          "source": "Top Hospitals USA ([eDCqqjk5fqk @ 00:00:00])"
+          "source": "[Top Hospitals USA — eDCqqjk5fqk @ 00:00:00]"
         }
       ],
       "sections": [
@@ -4109,12 +4121,12 @@
       "pull_quote": "\"Today, 24% of our medical claims spend is just on IDR.\" — Renee Freda, City of San Antonio, attributed to Texas Business group on Health (8zjJbZyS2j8 @ 00:28:17).",
       "diagram_id": "diag-02-idr-volume-vs-expectation",
       "action_checklist": [
-        "Demand your claims file from the carrier with every IDR claim flagged, and document the refusal when the answer is that they can't or won't (AHealthcareZ - Healthcare Finance Explained, 6E_HRECi-t8 @ 00:07:36).",
-        "Scan payment history for claims paid, reversed two to six months later, and repaid at a much higher amount, since IDR reason codes are often withheld (Payerset, lqE3aZxq024 @ 00:39:40).",
-        "Put your TPA through a set of uncomfortable questions on withheld awards and shared-savings fees charged on the delta (HaloMD, oEWBNDsvXOQ @ 00:44:51).",
-        "Select IDR entities on refund speed, eligibility accuracy, batching flexibility, and timeliness first, ranking win ratio around fifth, and lock agreement before midnight to avoid the random pool (HaloMD, g2udecJ21bI @ 00:28:04).",
-        "Send the EOB and award letter to the payer proactively on every win, since 95% of payment failures trace to missing data (HaloMD, g2udecJ21bI @ 00:23:45).",
-        "Steer members to Green Imaging, Tap telehealth, and DPC, and opt into the state IDR where available, to shrink exposure at the source (Texas Business group on Health, 8zjJbZyS2j8 @ 00:20:25)."
+        "Demand your claims file from the carrier with every IDR claim flagged, and document the refusal when the answer is that they can't or won't (AHealthcareZ - Healthcare Finance Explained, 6E_HRECi-t8 @ 00:07:36). [Payerset — lqE3aZxq024 @ 00:38:26]",
+        "Scan payment history for claims paid, reversed two to six months later, and repaid at a much higher amount, since IDR reason codes are often withheld (Payerset, lqE3aZxq024 @ 00:39:40). [Long Reads, Explained — cSaC2n-3r9o @ 00:06:58]",
+        "Put your TPA through a set of uncomfortable questions on withheld awards and shared-savings fees charged on the delta (HaloMD, oEWBNDsvXOQ @ 00:44:51). [HaloMD — g2udecJ21bI @ 00:56:02]",
+        "Select IDR entities on refund speed, eligibility accuracy, batching flexibility, and timeliness first, ranking win ratio around fifth, and lock agreement before midnight to avoid the random pool (HaloMD, g2udecJ21bI @ 00:28:04). [Zelis Healthcare — lhoUoQSpOCg @ 00:02:28]",
+        "Send the EOB and award letter to the payer proactively on every win, since 95% of payment failures trace to missing data (HaloMD, g2udecJ21bI @ 00:23:45). [Zelis Healthcare — lhoUoQSpOCg @ 00:02:28]",
+        "Steer members to Green Imaging, Tap telehealth, and DPC, and opt into the state IDR where available, to shrink exposure at the source (Texas Business group on Health, 8zjJbZyS2j8 @ 00:20:25). [HealthWatch Wisconsin — qM_Np937JnY @ 00:00:50]"
       ],
       "statutory_citations": [
         {
@@ -4428,7 +4440,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "e64354f518eb0055"
+      "revision": "6c11ee988505144e"
     },
     {
       "id": "Q7",
@@ -4442,7 +4454,7 @@
       "subtitle": "Insurers' roughly 30% unpaid awards, enforcement pushes, award collection services, IONM revenue strategy and the 'paid too much' critique, anesthesia IDR economics, emergency medicine legal risk and physician leverage, and air ambulance operations",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Winning an IDR award and collecting it are two separate fights. Practitioners agree providers win most disputes. Ed Gaines puts plan losses at 85-90% at 6-8x Medicare. Yet HaloMD's analysis of 400,000 awards found about 30% unpaid, with Anthem at 74% and rising to 83%, and Patrick Velicky pegs nonpayment near 35%. There is no private right of action, and the $100/day fine has never been issued. So the collection playbook runs through AR follow-up with the signed award letter, bulk department-of-insurance complaints, contingency recovery shops charging 8% of the amount recovered, and lobbying for the No Surprises Act Enforcement Act. Anesthesia, IONM, emergency medicine and air ambulance carry the heaviest award fights. The main disagreement is over volume strategy. The About The Rest panel warns that filing IDR on 100% of claims, at $1,000 per dispute with 9-12 month payment lags, can sink vendors within about 18 months.",
+      "executive_summary": "Winning an IDR award and collecting it are two separate fights. Practitioners agree providers win most disputes. Ed Gaines puts plan losses at 85-90% at 6-8x Medicare. Yet HaloMD's analysis of 400,000 awards found about 30% unpaid, with Anthem at 74% and rising to 83%, and Patrick Velicky pegs nonpayment near 35%. There is no private right of action, and the $100/day fine has never been issued. So the collection playbook runs through AR follow-up with the signed award letter, bulk department-of-insurance complaints, contingency recovery shops charging 8% of the amount recovered, and lobbying for the No Surprises Act Enforcement Act. Anesthesia, IONM, emergency medicine and air ambulance carry the heaviest award fights. The main disagreement is over volume strategy. The About The Rest panel warns that filing IDR on 100% of claims, at $1,000 per dispute with 9-12 month payment lags, can sink vendors within about 18 months. [Long Reads, Explained — nJ5Tz7G_LA8 @ 00:12:00]",
       "key_metrics": [
         {
           "label": "Unpaid IDR Award Rate (HaloMD 400K-Award Analysis)",
@@ -4450,7 +4462,7 @@
           "value": "About 30% unpaid since 2024; Anthem 74%, rising to 83% this year",
           "confidence": "attributed_practitioner_claim",
           "context": "HaloMD gave The Times an analysis of 400,000 arbitration awards, a sample of about two-thirds of its wins counting only trackable payments; Cigna disputed the figures.",
-          "source": "Long Reads, Explained ([nJ5Tz7G_LA8 @ 00:04:46])"
+          "source": "[Long Reads, Explained — nJ5Tz7G_LA8 @ 00:04:46]"
         },
         {
           "label": "HaloMD-Reported Nonpayment on Won Awards",
@@ -4458,7 +4470,7 @@
           "value": "About 35%",
           "confidence": "attributed_practitioner_claim",
           "context": "Patrick Velicky of HaloMD, whose firm handles about 22% of IDR initiations, reports nonpayment near 35%, with some clients waiting more than a year.",
-          "source": "TopMedTalk ([0BcGdvWG_UI @ 00:17:28])"
+          "source": "[TopMedTalk — 0BcGdvWG_UI @ 00:17:28]"
         },
         {
           "label": "Plan Loss Rate and Award Multiple in IDR",
@@ -4466,7 +4478,7 @@
           "value": "Plans lose 85-90% of cases at 6-8x Medicare",
           "confidence": "attributed_practitioner_claim",
           "context": "Ed Gaines of Zotec Partners on IDR outcomes, against 2.5M+ disputes filed in 2024-2025 versus 17,000 projected.",
-          "source": "The Doctors Lounge ([QITUqT322Iw @ 00:38:48])"
+          "source": "[The Doctors Lounge — QITUqT322Iw @ 00:38:48]"
         },
         {
           "label": "Post-IDR Award Recovery Contingency Fee",
@@ -4474,7 +4486,7 @@
           "value": "8% of the amount recovered, payable only after funds arrive",
           "confidence": "attributed_practitioner_claim",
           "context": "CollectionPro Services pursues eligible awards unpaid for nearly 2 years and targets payments credited within 30-60 days; no recovery, no success fee.",
-          "source": "CollectionPro Services LLC ([Ahr00pn-Tiw @ 00:01:16])"
+          "source": "[CollectionPro Services LLC — Ahr00pn-Tiw @ 00:01:16]"
         }
       ],
       "sections": [
@@ -5095,7 +5107,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "7a8f1d6955aceefb"
+      "revision": "89cf9cb0b27895e3"
     },
     {
       "id": "Q8",
@@ -5109,7 +5121,7 @@
       "subtitle": "Collect Rx's six keys to OON reimbursement, top ten best practices for complex OON claims, ASC OON revenue tactics, single-case agreements and recoupment defense, underpayment detection and recovery, cash-flow realities before going OON, A/R audit triage, OBL payer contracts, and getting OON providers paid at in-network rates",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners from Patriot Group, MediGain, Collect Rx, AR Specialist and The Auctus Group agree out-of-network facility revenue is shrinking under SIU audits yet remains highly profitable for operators who run a dedicated OON workflow instead of in-network billers. The street mechanics start at verification: benefits checked within 24 hours, allowance methodology and pricer identified, UCR plans prioritized, and SPDs pulled from employers. Post-payment, every allowance is recomputed against Medicare and plan language; Force values two UCR claims at 60-70% of charges at roughly 30 in-network claims, while Collect Rx reports 90-100% of charges on pre-payment negotiation and additional payment on over 60% of qualified appeals. Silent PPO layering, 180-day OON appeal windows, and retroactively voided single case agreements are the recurring traps. Practitioners split on whether to promise recovery rates up front and on how hard to threaten network exit.",
+      "executive_summary": "Practitioners from Patriot Group, MediGain, Collect Rx, AR Specialist and The Auctus Group agree out-of-network facility revenue is shrinking under SIU audits yet remains highly profitable for operators who run a dedicated OON workflow instead of in-network billers. The street mechanics start at verification: benefits checked within 24 hours, allowance methodology and pricer identified, UCR plans prioritized, and SPDs pulled from employers. Post-payment, every allowance is recomputed against Medicare and plan language; Force values two UCR claims at 60-70% of charges at roughly 30 in-network claims, while Collect Rx reports 90-100% of charges on pre-payment negotiation and additional payment on over 60% of qualified appeals. Silent PPO layering, 180-day OON appeal windows, and retroactively voided single case agreements are the recurring traps. Practitioners split on whether to promise recovery rates up front and on how hard to threaten network exit. [Collect Rx — jW7NdP3R2Lc @ 00:16:58]",
       "key_metrics": [
         {
           "label": "Pre-Payment Negotiation Yield",
@@ -5117,7 +5129,7 @@
           "value": "90-100% of billed charges",
           "confidence": "attributed_practitioner_claim",
           "context": "Ryan Ellison reports Collect Rx's average on pre-payment negotiated OON claims; one client moved from 80% to 94.1% on $1.5M for a net gain above $135K after fees.",
-          "source": "Collect Rx ([Pqx2hpp_cLU @ 00:11:39])"
+          "source": "[Collect Rx — Pqx2hpp_cLU @ 00:11:39]"
         },
         {
           "label": "Un-Negotiated OON Leakage",
@@ -5125,7 +5137,7 @@
           "value": "30-40% lost on OON claims that are not negotiated; 5-10% lost to poor A/R follow-up",
           "confidence": "attributed_practitioner_claim",
           "context": "Collect Rx's estimate of revenue providers forfeit when OON claims are posted without negotiation and when A/R follow-up is weak.",
-          "source": "Collect Rx ([jW7NdP3R2Lc @ 00:05:13])"
+          "source": "[Collect Rx — jW7NdP3R2Lc @ 00:05:13]"
         },
         {
           "label": "UCR Claim Leverage Ratio",
@@ -5133,7 +5145,7 @@
           "value": "2 UCR claims at 60-70% of charges = roughly 30 in-network claims",
           "confidence": "attributed_practitioner_claim",
           "context": "Thomas J. Force's unit-economics case for hunting UCR plans and following up at 10 days rather than 20.",
-          "source": "Patriot Group ([dUdxVBDLf5w @ 00:08:25])"
+          "source": "[Patriot Group — dUdxVBDLf5w @ 00:08:25]"
         },
         {
           "label": "OON Appeal Filing Window",
@@ -5141,7 +5153,7 @@
           "value": "180 days from the EOB date versus 365 days in-network",
           "confidence": "attributed_practitioner_claim",
           "context": "AR Specialist's deadline for out-of-network appeals after Quantum Health and UMR voided approved single case agreements; manual review took about 30 days.",
-          "source": "AR Specialist ([OLFRzRe0L2A @ 00:06:34])"
+          "source": "[AR Specialist — OLFRzRe0L2A @ 00:06:34]"
         }
       ],
       "sections": [
@@ -5760,7 +5772,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "8b5daf4174f6f902"
+      "revision": "4a37f5e5b9a6cdfb"
     },
     {
       "id": "Q9",
@@ -5774,7 +5786,7 @@
       "subtitle": "Superbill required elements, cash-package superbills, EHR claim filing vs. superbills, patient claim forms, coinsurance plus balance billing, allowed amounts, FAIR Health cost estimates, client self-service benefit verification, eligibility checks, and copay, coinsurance, and deductible calculations",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Cash and out-of-network practitioners agree on a two-track model. Collect the full fee at the visit. Then either hand over a superbill for patient self-claims, or courtesy-bill the payer with assignment declined so reimbursement flows to the patient. The working math is a separate out-of-network deductible, an allowed amount often set below the fee, and a reimbursement rate commonly reported at 50 to 80 percent. Street mechanics include SimplePractice and Jane auto-generated superbills, a single per-CPT fee schedule with line-item discounts for packages, NPI-first payer calls, and embedded benefit checkers such as Reimbursify and Mentaya at $29 a month. The practitioners split on quoting benefits. Jarod Carter refuses to quote benefits to patients because the practice gets blamed when claims deny. Alicia Murray and Reimbursify put real-time benefit checks directly on the website to drive conversion.",
+      "executive_summary": "Cash and out-of-network practitioners agree on a two-track model. Collect the full fee at the visit. Then either hand over a superbill for patient self-claims, or courtesy-bill the payer with assignment declined so reimbursement flows to the patient. The working math is a separate out-of-network deductible, an allowed amount often set below the fee, and a reimbursement rate commonly reported at 50 to 80 percent. Street mechanics include SimplePractice and Jane auto-generated superbills, a single per-CPT fee schedule with line-item discounts for packages, NPI-first payer calls, and embedded benefit checkers such as Reimbursify and Mentaya at $29 a month. The practitioners split on quoting benefits. Jarod Carter refuses to quote benefits to patients because the practice gets blamed when claims deny. Alicia Murray and Reimbursify put real-time benefit checks directly on the website to drive conversion. [Jarod Carter — cA7tBJf4KyY @ 00:06:06]",
       "key_metrics": [
         {
           "label": "Out-of-network full-charge billing vs self-pay rate",
@@ -5782,7 +5794,7 @@
           "value": "About $220 per visit billed out-of-network vs a self-pay rate of about $179",
           "confidence": "attributed_practitioner_claim",
           "context": "A Carter coaching client sends full charges to a couple of popular payers and gets the full amount back, beating their discounted self-pay rate.",
-          "source": "Jarod Carter ([cA7tBJf4KyY @ 00:06:06])"
+          "source": "[Jarod Carter — cA7tBJf4KyY @ 00:06:06]"
         },
         {
           "label": "Balance-billing patient responsibility",
@@ -5790,7 +5802,7 @@
           "value": "$185 total ($35 coinsurance plus $150 balance bill)",
           "confidence": "attributed_practitioner_claim",
           "context": "A $250 hourly charge against a $100 out-of-network allowed amount at 35 percent coinsurance, with assignment not accepted.",
-          "source": "The Private Practice Outsider ([TNKYk9V0ty8 @ 00:01:58])"
+          "source": "[The Private Practice Outsider — TNKYk9V0ty8 @ 00:01:58]"
         },
         {
           "label": "Allowed amount on a real self-filed claim",
@@ -5798,7 +5810,7 @@
           "value": "$167 allowed on a $185 appointment",
           "confidence": "attributed_practitioner_claim",
           "context": "The Reimbursify host filed out-of-network claims for their own family on a small-business plan and saw allowed amounts close to the charge.",
-          "source": "Reimbursify ([of48SgwvfiI @ 00:06:50])"
+          "source": "[Reimbursify — of48SgwvfiI @ 00:06:50]"
         },
         {
           "label": "Website benefits checker cost",
@@ -5806,7 +5818,7 @@
           "value": "$29 per month after a free month",
           "confidence": "attributed_practitioner_claim",
           "context": "Murray pays for the Mentaya benefits checker embedded on the practice fees page, with a schedule-now button underneath.",
-          "source": "Alicia Murray | The Therapist HQ 🪩 ([eXrZnEwRRH4 @ 00:23:09])"
+          "source": "Alicia Murray | The Therapist HQ 🪩 ([Practitioner — eXrZnEwRRH4 @ 00:23:09])"
         }
       ],
       "sections": [
@@ -6403,7 +6415,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "8d5874d93cfda065"
+      "revision": "7ca32b8b96becee0"
     },
     {
       "id": "Q10",
@@ -6417,7 +6429,7 @@
       "subtitle": "Registration through final payment, the 13-step RCM workflow, front-end RCM, medical billing vs. RCM, the AMA private-practice RCM playbook, recommended billing workflows, practice-management RCM programs, and how denials and deductions originate",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners converge on one model: RCM is a front-to-back line from scheduling to a zero balance, not a billing function, and the front desk is where it breaks first. RCMOpsPro claims over 80% of denials originate in registration. The AMA ties unresolved denials to an average $5M annual loss, about 5% of net patient revenue, with initial denial rates climbing from 9% to 12%. The street mechanics are concrete: verify the night before, scrub per payer, drop claims within 24 to 48 hours, post to the deposit date, skip claims under three weeks old on AR calls, and work 40 to 60 accounts a day. The disagreements are sharp. PayerWatch's Ryan O'Hara calls AR days a silly benchmark and fights only winnable denials, while Amazing Charts chases $10 claims. Vendors also split on outsourcing versus keeping an in-house biller.",
+      "executive_summary": "Practitioners converge on one model: RCM is a front-to-back line from scheduling to a zero balance, not a billing function, and the front desk is where it breaks first. RCMOpsPro claims over 80% of denials originate in registration. The AMA ties unresolved denials to an average $5M annual loss, about 5% of net patient revenue, with initial denial rates climbing from 9% to 12%. The street mechanics are concrete: verify the night before, scrub per payer, drop claims within 24 to 48 hours, post to the deposit date, skip claims under three weeks old on AR calls, and work 40 to 60 accounts a day. The disagreements are sharp. PayerWatch's Ryan O'Hara calls AR days a silly benchmark and fights only winnable denials, while Amazing Charts chases $10 claims. Vendors also split on outsourcing versus keeping an in-house biller. [MedConsults — YlcvgGZT9eQ @ 00:04:18]",
       "key_metrics": [
         {
           "label": "Front-End Share of Claim Denials",
@@ -6425,7 +6437,7 @@
           "value": "Over 80%",
           "confidence": "attributed_practitioner_claim",
           "context": "Diego Samson claims over 80% of all claim denials originate in registration and financial clearance. He says a missed middle initial triggers a hard denial 30 days later.",
-          "source": "RCMOpsPro ([RddJn-tA3OM @ 00:00:40])"
+          "source": "[RCMOpsPro — RddJn-tA3OM @ 00:00:40]"
         },
         {
           "label": "Average Annual Loss From Unresolved Denials",
@@ -6433,7 +6445,7 @@
           "value": "$5M per year, about 5% of net patient revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "The AMA team reports that unresolved denials average a $5M annual loss. They also report that initial denial rates rose from 9% to 12% between 2016 and early 2022.",
-          "source": "American Medical Association (AMA) ([Ie5ARcGEY1g @ 00:20:23])"
+          "source": "American Medical Association (AMA) ([Practitioner — Ie5ARcGEY1g @ 00:20:23])"
         },
         {
           "label": "Cash Flow Gap Between 30 and 70 AR Days",
@@ -6441,7 +6453,7 @@
           "value": "$328M on $3B annual revenue",
           "confidence": "attributed_practitioner_claim",
           "context": "$3B divided by 365 is $8.2M per day. That puts $246M outstanding at 30 days and $574M at 70 days, a $328M cash flow difference.",
-          "source": "AHealthcareZ - Healthcare Finance Explained ([rqdWr9ynZ_o @ 00:12:07])"
+          "source": "[AHealthcareZ - Healthcare Finance Explained — rqdWr9ynZ_o @ 00:12:07]"
         },
         {
           "label": "Collections Lift After Vendor Takeover",
@@ -6449,7 +6461,7 @@
           "value": "15-20% within the first months",
           "confidence": "attributed_practitioner_claim",
           "context": "Greg of PGM/ACRCM says new clients commonly see collections rise 15 to 20% over the first few months, within six months, on a contingency-fee model.",
-          "source": "Amazing Charts ([eKRUeJa5ZzQ @ 00:14:57])"
+          "source": "[Amazing Charts — eKRUeJa5ZzQ @ 00:14:57]"
         }
       ],
       "sections": [
@@ -6738,7 +6750,7 @@
             "title": "Four Checks Before You Trust the Cash Line",
             "body": "Each gate below comes from a loss, clawback, or blind spot the practitioners reported firsthand. Clear all four before scaling volume or signing a vendor.",
             "items": [
-              "Read the AR report monthly against expected volume, because Chen's office lost many thousands of dollars before the AR lag exposed the payer-matrix shortcut and silent charge-offs [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:16:47].",
+              "Read the AR report monthly against expected volume, because Chen's office lost many thousands of dollars before the AR lag exposed the payer-matrix shortcut and silent charge-offs [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:06:11] [American Medical Association (AMA) — Ie5ARcGEY1g @ 00:16:51].",
               "Block all AR follow-up calls until payment posting is current to the EFT or bank-deposit date and reconciled with the bookkeeper [Inlera University — RvLjKE1S1eU @ 00:25:58].",
               "Never treat a paid claim as compliant; review modifier 25, high-volume, and high-dollar patterns because payers can audit and take the money back [Contempo Coding — pG2R1NwUlro @ 00:09:31].",
               "Report gross, net, and cash separately and model payer-mix shifts, because the IHS flu season sent gross revenue off the charts while net revenue plummeted [PayerWatch — cePrn8Rhav8 @ 00:26:11]."
@@ -7052,7 +7064,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "f18b83e86f37dc03"
+      "revision": "ec28e3fe726d4429"
     },
     {
       "id": "Q11",
@@ -7066,7 +7078,7 @@
       "subtitle": "CMS-1500 and UB-04 field architecture, EHR-to-837 claim drop, line-by-line 835 reading, EOB vs. ERA, CARC and RARC adjustment and denial codes, rejection vs. denial, remittances and payer portals, and payment posting and reconciliation to bank deposit",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Billers, EDI vendors and RCM consultants converge on one operating rule: the remittance explains every dollar, and the operator who reads group codes, CARCs and RARCs controls cash. CO is the provider's write-off, PR is what the patient may owe, and CO45 is the normal contractual adjustment, while 16, 29 and 197 are action items. On the mechanics side, an 835 is a plain tilde-and-asterisk text file whose CLP, SVC, CAS, TRN and PLB segments must balance: charged minus adjustments equals paid, and the TRN trace number ties the ERA to the EFT deposit. The Claim Game reports a 60-day remittance audit that cut accounts receivable 30 to 40 percent. Practitioners split on autoposting trust, whether CO45 signals a write-off or a non-covered service, and whether RARCs only appear on denials.",
+      "executive_summary": "Billers, EDI vendors and RCM consultants converge on one operating rule: the remittance explains every dollar, and the operator who reads group codes, CARCs and RARCs controls cash. CO is the provider's write-off, PR is what the patient may owe, and CO45 is the normal contractual adjustment, while 16, 29 and 197 are action items. On the mechanics side, an 835 is a plain tilde-and-asterisk text file whose CLP, SVC, CAS, TRN and PLB segments must balance: charged minus adjustments equals paid, and the TRN trace number ties the ERA to the EFT deposit. The Claim Game reports a 60-day remittance audit that cut accounts receivable 30 to 40 percent. Practitioners split on autoposting trust, whether CO45 signals a write-off or a non-covered service, and whether RARCs only appear on denials. [Michael Roberts — HolIPG8-TV8 @ 00:02:04]",
       "key_metrics": [
         {
           "label": "Accounts receivable reduction from a remittance-versus-contract audit",
@@ -7074,7 +7086,7 @@
           "value": "30 to 40 percent drop in accounts receivable over a project of about 60 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Jeremy Zug's team matched remittances and EOBs against a large agency's fee schedules, proved a payer had been underpaying, recovered the difference, then installed a contract-check posting process.",
-          "source": "The Claim Game X Practice Solutions ([FE6Ns41GFH0 @ 00:15:33])"
+          "source": "[The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:15:33]"
         },
         {
           "label": "Per-claim underpayment found in the practice health check",
@@ -7082,7 +7094,7 @@
           "value": "75 cents to $1 per claim",
           "confidence": "attributed_practitioner_claim",
           "context": "Underpayment surfaced by matching several remittances to the agency's fee schedules; described as a giant difference at volume.",
-          "source": "The Claim Game X Practice Solutions ([FE6Ns41GFH0 @ 00:13:50])"
+          "source": "[The Claim Game X Practice Solutions — FE6Ns41GFH0 @ 00:13:50]"
         },
         {
           "label": "Line-level balancing example on a $200 claim",
@@ -7090,7 +7102,7 @@
           "value": "$200 billed - $80 CO45 - $100 PR1 = $20 paid",
           "confidence": "attributed_practitioner_claim",
           "context": "Contract allowed $120, the $80 difference is written off, $100 goes to the unmet deductible, and the payer paid $20; if the math does not balance, investigate before posting.",
-          "source": "Health Weave RCM LLC ([bPFE9F4Y_Y4 @ 00:05:52])"
+          "source": "[Health Weave RCM LLC — bPFE9F4Y_Y4 @ 00:05:52]"
         },
         {
           "label": "Timely filing window flagged by CARC 29",
@@ -7098,7 +7110,7 @@
           "value": "Often 90 to 180 days from the date of service",
           "confidence": "attributed_practitioner_claim",
           "context": "A claim submitted even one day late is denied with CARC 29, and those services often become write-offs for the provider.",
-          "source": "AarkNine Healthcare ([3HP5mg0UdCw @ 00:09:24])"
+          "source": "[AarkNine Healthcare — 3HP5mg0UdCw @ 00:09:24]"
         }
       ],
       "sections": [
@@ -7703,7 +7715,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "1cf47e67dff83285"
+      "revision": "625a28b656f159ad"
     },
     {
       "id": "Q12",
@@ -7717,7 +7729,7 @@
       "subtitle": "Revenue cycle analytics and denials-management best practices, 18 RCM KPIs and hospital metrics, back-end performance, the 45-minute denial strategy, prior-authorization denials, AI medical-necessity appeal agents, agentic eligibility verification, multi-agent RCM platforms, AI A/R automation, high-volume document AI, and LLM case studies",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Back-end recovery operators converge on one model: AI agents draft appeals, verify eligibility and route denials, while humans review, sign and handle exceptions. Guidehouse claims 25 to 3500 appeals a week, KandR demos a 394-claim queue with $884,000 open, and OpenBots freed 4 FTE at a 550-patient-a-day behavioral health client, pricing inaction at $5 per manual check and $118 per denial rework. HealthLeaders panelists report 200,000 IDR submissions a month, providers paid 2 to 3 times the QPA and a 75% win rate. Practitioners insist on clean data, standardized processes and hard financial outcomes before scaling, with Hood arguing partial automation wins and the HealthLeaders panel warning AI cannot fix unstandardized processes. Splits emerge over vendor reliance, autonomy limits and whether IDR economics favor providers or payers.",
+      "executive_summary": "Back-end recovery operators converge on one model: AI agents draft appeals, verify eligibility and route denials, while humans review, sign and handle exceptions. Guidehouse claims 25 to 3500 appeals a week, KandR demos a 394-claim queue with $884,000 open, and OpenBots freed 4 FTE at a 550-patient-a-day behavioral health client, pricing inaction at $5 per manual check and $118 per denial rework. HealthLeaders panelists report 200,000 IDR submissions a month, providers paid 2 to 3 times the QPA and a 75% win rate. Practitioners insist on clean data, standardized processes and hard financial outcomes before scaling, with Hood arguing partial automation wins and the HealthLeaders panel warning AI cannot fix unstandardized processes. Splits emerge over vendor reliance, autonomy limits and whether IDR economics favor providers or payers. [Innobot Health — uMy2M4PPrMU @ 00:22:36]",
       "key_metrics": [
         {
           "label": "Industry-Wide Claim Denial Rate",
@@ -7725,7 +7737,7 @@
           "value": "12% of claims denied, with 24% of denials coming from eligibility",
           "confidence": "attributed_practitioner_claim",
           "context": "OpenBots' Gabriel Skelson and Ronaldo Banerjee call 12% the highest denial rate in US healthcare history and use it to justify starting automation with eligibility.",
-          "source": "OpenBots ([ZpELLvKSrF8 @ 00:00:25])"
+          "source": "[OpenBots — ZpELLvKSrF8 @ 00:00:25]"
         },
         {
           "label": "Cost to Rework a Single Denial",
@@ -7733,7 +7745,7 @@
           "value": "$118 per denial reworked; $5 per manual eligibility check",
           "confidence": "attributed_practitioner_claim",
           "context": "Cost-of-inaction figures OpenBots uses to build the ROI case for eligibility agents, alongside a claim that ROI turns positive by month 3 to 4.",
-          "source": "OpenBots ([ZpELLvKSrF8 @ 00:36:03])"
+          "source": "[OpenBots — ZpELLvKSrF8 @ 00:36:03]"
         },
         {
           "label": "IDR Award Level and Provider Win Rate",
@@ -7741,7 +7753,7 @@
           "value": "Paid 2 to 3 times the QPA; providers win 75% of cases, some closer to 80 to 90%",
           "confidence": "attributed_practitioner_claim",
           "context": "Wayne Grosky of Pivotal Health reporting No Surprises Act IDR outcomes while handling 200,000 IDR submissions a month.",
-          "source": "HealthLeaders Media ([BKBNIfZ081U @ 00:55:37])"
+          "source": "[HealthLeaders Media — BKBNIfZ081U @ 00:55:37]"
         },
         {
           "label": "AI Appeal Agent Weekly Throughput",
@@ -7749,7 +7761,7 @@
           "value": "25 to 3500 appeals in a week",
           "confidence": "attributed_practitioner_claim",
           "context": "Guidehouse's claimed capacity for its medical necessity appeal agent, which also pursues marginal 50/50 appeals human reviewers would pass on.",
-          "source": "Guidehouse ([VQBtuhx0a5U @ 00:01:22])"
+          "source": "[Guidehouse — VQBtuhx0a5U @ 00:01:22]"
         }
       ],
       "sections": [
@@ -8368,11 +8380,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "2ded81de3a0a811d"
+      "revision": "d036d810adaad87d"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 74004,
+  "total_word_count": 74127,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol045_no_surprises_act_idr_and_medical_arbitration_corpus.json.",
-  "updated_at": "2026-11-25T00:44:08Z"
+  "updated_at": "2026-11-25T14:41:19Z"
 }

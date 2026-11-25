@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from Gatekeeper, Charted, PROKURIA, LeadSquared, AVC-Licensing and the NetSuite consulting bench agree that vendor onboarding is the front-end control of procure-to-pay. Bad bank details, stale documents and duplicate records entered at intake ripple into returned payments, failed three-way matches and messy month-end accruals. The street mechanics replace emailed Excel forms with validated digital intake that writes straight into the ERP. They push invoice errors back onto suppliers through PO flips and 120-plus SAP business rules, and they earn payment terms step by step from 100 percent upfront toward Net 60. On $50,000 of monthly spend, that is worth roughly $100,000 of supplier financing. The disagreements center on vendor portals versus password-free links, single-page versus multi-step forms, and whether to negotiate contracts in parallel with vendor checks to speed time-to-contract.
+Practitioners from Gatekeeper, Charted, PROKURIA, LeadSquared, AVC-Licensing and the NetSuite consulting bench agree that vendor onboarding is the front-end control of procure-to-pay. Bad bank details, stale documents and duplicate records entered at intake ripple into returned payments, failed three-way matches and messy month-end accruals. The street mechanics replace emailed Excel forms with validated digital intake that writes straight into the ERP. They push invoice errors back onto suppliers through PO flips and 120-plus SAP business rules, and they earn payment terms step by step from 100 percent upfront toward Net 60. On $50,000 of monthly spend, that is worth roughly $100,000 of supplier financing. The disagreements center on vendor portals versus password-free links, single-page versus multi-step forms, and whether to negotiate contracts in parallel with vendor checks to speed time-to-contract. [10 Min For Supply Chain — vdxHe8A6Tkk @ 00:02:11]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Supplier Financing Unlocked at Net 60 | Approximately $100,000 ($50,000 monthly purchases x 2 months) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | 10 Min For Supply Chain ([vdxHe8A6Tkk @ 00:02:11]) |
-| Vendor Master Consolidation Scope | ~8,000 records across 30 legal entities mapped to ~6,800 master accounts; 5 rehearsals; ~4-hour cutover | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AVC-Licensing ([8S2AXmoUSJY @ 00:00:42]) |
-| Onboarding Cycle Compression | 20 days reduced to 5-10 hours (Zoomcar) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LeadSquared ([mR8B4VcLNjU @ 00:44:41]) |
-| Pre-AP Invoice Validation Rules | 120-plus business rules | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Spend And Procurement with Mike ([xPYn_cF6f1E @ 00:00:58]) |
+| Supplier Financing Unlocked at Net 60 | Approximately $100,000 ($50,000 monthly purchases x 2 months) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [10 Min For Supply Chain — vdxHe8A6Tkk @ 00:02:11] |
+| Vendor Master Consolidation Scope | ~8,000 records across 30 legal entities mapped to ~6,800 master accounts; 5 rehearsals; ~4-hour cutover | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AVC-Licensing — 8S2AXmoUSJY @ 00:00:42] |
+| Onboarding Cycle Compression | 20 days reduced to 5-10 hours (Zoomcar) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LeadSquared — mR8B4VcLNjU @ 00:44:41] |
+| Pre-AP Invoice Validation Rules | 120-plus business rules | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Spend And Procurement with Mike — xPYn_cF6f1E @ 00:00:58] |
 
 ## Section 1: The Practitioner Consensus
 

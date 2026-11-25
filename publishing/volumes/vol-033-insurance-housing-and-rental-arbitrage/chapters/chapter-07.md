@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Midterm rental operators agree the play is a furnished, lease-based stay of roughly 28 nights to six months aimed at travel nurses, insurance-displaced families, corporate relocators and remote workers. Crossing the 30-day line moves the unit under landlord-tenant law and out of most STR rules, so leases, deposits and screening become the core product. The numbers cluster tightly: furnishing at $7 to $15 per square foot, rent at 1.5 to 2 times long-term rates or 30 to 65% above them, 80 to 92% occupancy, and furniture paid back in 6 to 12 months. Street mechanics include 28-night default minimums with last-minute step-downs, 72-hour lease deadlines, dedicated deposit accounts and banning Zelle-style payments. The splits: Sean Rakidzich says prioritizing monthly stays unforced is the wrong bias, Midterm Rental Consulting says Airbnb is mandatory, and Furnished Finder pitches its commission-free lead model.
+Midterm rental operators agree the play is a furnished, lease-based stay of roughly 28 nights to six months aimed at travel nurses, insurance-displaced families, corporate relocators and remote workers. Crossing the 30-day line moves the unit under landlord-tenant law and out of most STR rules, so leases, deposits and screening become the core product. The numbers cluster tightly: furnishing at $7 to $15 per square foot, rent at 1.5 to 2 times long-term rates or 30 to 65% above them, 80 to 92% occupancy, and furniture paid back in 6 to 12 months. Street mechanics include 28-night default minimums with last-minute step-downs, 72-hour lease deadlines, dedicated deposit accounts and banning Zelle-style payments. The splits: Sean Rakidzich says prioritizing monthly stays unforced is the wrong bias, Midterm Rental Consulting says Airbnb is mandatory, and Furnished Finder pitches its commission-free lead model. [The Furnished Rental Strategist — iMXOGF4Engc @ 00:03:50]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Furnishing Cost Per Square Foot | $10 to $15 per square foot, including assembly labor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bailey Kramer ([De_DgYIghMo @ 00:03:12]) |
-| MTR Base Rent Multiple | 1.5x to 2x long-term rates | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Furnished Finder ([JG03P3JsuHc @ 00:25:43]) |
-| Portfolio Occupancy Rate | 92% occupancy, under one week of vacancy between rentals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Midterm Rental Consulting ([GC5LW4scQwo @ 00:00:55]) |
-| Pet-Friendly Revenue Lift | 30% revenue increase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Clint Coons Esq. \| Real Estate Asset Protection ([2WVMiZV3TYI @ 00:16:39]) |
+| Furnishing Cost Per Square Foot | $10 to $15 per square foot, including assembly labor | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bailey Kramer — De_DgYIghMo @ 00:03:12] |
+| MTR Base Rent Multiple | 1.5x to 2x long-term rates | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Furnished Finder — JG03P3JsuHc @ 00:25:43] |
+| Portfolio Occupancy Rate | 92% occupancy, under one week of vacancy between rentals | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Midterm Rental Consulting — GC5LW4scQwo @ 00:00:55] |
+| Pet-Friendly Revenue Lift | 30% revenue increase | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Clint Coons Esq. \| [Real Estate Asset Protection — 2WVMiZV3TYI @ 00:16:39] |
 
 ## The Practitioner Consensus
 

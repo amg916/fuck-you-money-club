@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the asset class is custodial money: holders unable to deliver wages, deposits, or securities must send a due diligence notice and remit to the state after a dormancy clock of one year for payroll and three to five for bank accounts, and states hold it with no expiration. About $70 billion sits in state custody and one in seven Americans has a stake, yet the median claim is about $100 against a $2,080 average. Street mechanics start at MissingMoney.com, then unclaimed.org for states like California and Pennsylvania, then federal registries for wages, pensions, FHA refunds, failed banks, and bankruptcy courts. Disagreements center on fees, where consumer voices call self-filing free and paid help unnecessary while finders operate under caps of 10 to 30 percent, and on Treasury Hunt, which some still recommend and others call retired.
+Practitioners agree the asset class is custodial money: holders unable to deliver wages, deposits, or securities must send a due diligence notice and remit to the state after a dormancy clock of one year for payroll and three to five for bank accounts, and states hold it with no expiration. About $70 billion sits in state custody and one in seven Americans has a stake, yet the median claim is about $100 against a $2,080 average. Street mechanics start at MissingMoney.com, then unclaimed.org for states like California and Pennsylvania, then federal registries for wages, pensions, FHA refunds, failed banks, and bankruptcy courts. Disagreements center on fees, where consumer voices call self-filing free and paid help unnecessary while finders operate under caps of 10 to 30 percent, and on Treasury Hunt, which some still recommend and others call retired. [Hoang Le CFP, EA, Real Estate Agent — kZMkghcevh8 @ 00:07:03]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| State-Held Unclaimed Property Pool | More than $70 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hoang Le CFP, EA, Real Estate Agent ([kZMkghcevh8 @ 00:00:00]) |
-| Typical vs Average Claim Size | $100 median vs $2,080 average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Missed ([sfcrjWHv_7k @ 00:00:39]) |
-| Registered Finder Fee Caps | Commonly 10% to 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Missed ([sfcrjWHv_7k @ 00:12:17]) |
-| State-Level Claim Payout Window | 16 to 120 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([7WZONOtYbjc @ 00:02:36]) |
+| State-Held Unclaimed Property Pool | More than $70 billion | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hoang Le CFP, EA, Real Estate Agent — kZMkghcevh8 @ 00:00:00] |
+| Typical vs Average Claim Size | $100 median vs $2,080 average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Missed — sfcrjWHv_7k @ 00:00:39] |
+| Registered Finder Fee Caps | Commonly 10% to 30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Missed — sfcrjWHv_7k @ 00:12:17] |
+| State-Level Claim Payout Window | 16 to 120 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — 7WZONOtYbjc @ 00:02:36] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ Holder-side traps are where small balances turn punitive. Unclaimed Money Recove
 
 ## Action Checklist
 
-- [ ] Run missingmoney.com first for a multi-state sweep, then use the unclaimed.org map for states running separate systems such as California and Pennsylvania (Money Missed, sfcrjWHv_7k @ 00:08:19).
-- [ ] Search every state lived in, worked in, or banked in, then rerun with maiden names, nicknames, and common misspellings (Unclaimed Money: Find What You're Owed, J4RhFyo0R7c @ 00:04:10).
-- [ ] Search deceased parents and grandparents by name, since property tied to them may legally belong to heirs, and search old business names (Hoang Le CFP, EA, Real Estate Agent, kZMkghcevh8 @ 00:04:24).
-- [ ] Sweep federal registries after state portals come back empty, including Department of Labor owed wages, PBGC, HUD FHA refunds, FDIC failed banks, and bankruptcy court funds (This Guy Knows Tech, 74IHdXzW4aQ @ 00:03:01).
-- [ ] For a lost 401K, pull the company's Form 5500 from the Department of Labor's lookup, which lists the plan administrator and phone number on the first page (InvestigateTV, YWsshlY3kF4 @ 00:01:36).
-- [ ] Recheck names and deceased loved ones' names at least once a year, because new property keeps getting reported (InvestigateTV, IhEPmIRt3Ak @ 00:03:02).
+- [ ] Run missingmoney.com first for a multi-state sweep, then use the unclaimed.org map for states running separate systems such as California and Pennsylvania (Money Missed, sfcrjWHv_7k @ 00:08:19). [This Guy Knows Tech — 74IHdXzW4aQ @ 00:02:15]
+- [ ] Search every state lived in, worked in, or banked in, then rerun with maiden names, nicknames, and common misspellings (Unclaimed Money: Find What You're Owed, J4RhFyo0R7c @ 00:04:10). [This Guy Knows Tech — 74IHdXzW4aQ @ 00:02:15]
+- [ ] Search deceased parents and grandparents by name, since property tied to them may legally belong to heirs, and search old business names (Hoang Le CFP, EA, Real Estate Agent, kZMkghcevh8 @ 00:04:24). [Unclaimed Money: Find What You're Owed — J4RhFyo0R7c @ 00:03:15]
+- [ ] Sweep federal registries after state portals come back empty, including Department of Labor owed wages, PBGC, HUD FHA refunds, FDIC failed banks, and bankruptcy court funds (This Guy Knows Tech, 74IHdXzW4aQ @ 00:03:01). [This Guy Knows Tech — 74IHdXzW4aQ @ 00:02:15]
+- [ ] For a lost 401K, pull the company's Form 5500 from the Department of Labor's lookup, which lists the plan administrator and phone number on the first page (InvestigateTV, YWsshlY3kF4 @ 00:01:36). [InvestigateTV — YWsshlY3kF4 @ 00:01:36]
+- [ ] Recheck names and deceased loved ones' names at least once a year, because new property keeps getting reported (InvestigateTV, IhEPmIRt3Ak @ 00:03:02). [InvestigateTV — IhEPmIRt3Ak @ 00:02:30]
 
 ## Statutory & Primary Authorities
 

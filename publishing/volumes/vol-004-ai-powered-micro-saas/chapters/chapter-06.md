@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-TechFuelAI, TK Kader, and Nomad Life Success converge on narrow problems, early payments, and customer feedback before expansive builds. Costoday and Business Mechanics put retention, acquisition payback, and usage costs underneath the recurring-revenue pitch. Credit practitioners describe direct AWS Founders applications, provider-linked Portfolio applications, Google tiers, Azure milestones, and Claude access through Bedrock. Their numbers and routes differ: AWS Portfolio ceilings range from $100,000 to $200,000, while Google's headline AI package differs sharply from its $2,000 start tier. Growthgrid describes additional-credit negotiations using spend and growth evidence. Harshith Vaddiparthy reports substantial credits alongside cash-flow pressure; Nomad Life Success reports a smaller $290 monthly result with fewer service hours. Launch execution ranges from hands-on outcome delivery to a tightly bounded, single-feature subscription.
+TechFuelAI, TK Kader, and Nomad Life Success converge on narrow problems, early payments, and customer feedback before expansive builds. Costoday and Business Mechanics put retention, acquisition payback, and usage costs underneath the recurring-revenue pitch. Credit practitioners describe direct AWS Founders applications, provider-linked Portfolio applications, Google tiers, Azure milestones, and Claude access through Bedrock. Their numbers and routes differ: AWS Portfolio ceilings range from $100,000 to $200,000, while Google's headline AI package differs sharply from its $2,000 start tier. Growthgrid describes additional-credit negotiations using spend and growth evidence. Harshith Vaddiparthy reports substantial credits alongside cash-flow pressure; Nomad Life Success reports a smaller $290 monthly result with fewer service hours. Launch execution ranges from hands-on outcome delivery to a tightly bounded, single-feature subscription. [Nomad Life Success — n4dQygORrz0 @ 00:05:45]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Lean hosting example | $50/month hosting; $200/month revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TechFuelAI ([9Rig_F79rWo @ 00:02:20]) |
-| Direct and provider-linked AWS packages | $1,000 Founders start; up to $200,000 Portfolio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | XRaise ([8WJ85SV0c0U @ 00:00:55]) |
-| Additional-credit reseller spend signal | $3,000/month or above | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neta Arbel \| Growthgrid ([UEllU5g4QdQ @ 00:02:43]) |
-| Content-brief subscription outcome | 10 subscribers; $290/month; 30 to 6 hands-on hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nomad Life Success ([n4dQygORrz0 @ 00:05:45]) |
+| Lean hosting example | $50/month hosting; $200/month revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TechFuelAI — 9Rig_F79rWo @ 00:02:20] |
+| Direct and provider-linked AWS packages | $1,000 Founders start; up to $200,000 Portfolio | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [XRaise — 8WJ85SV0c0U @ 00:00:55] |
+| Additional-credit reseller spend signal | $3,000/month or above | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neta Arbel \| [Growthgrid — UEllU5g4QdQ @ 00:02:43] |
+| Content-brief subscription outcome | 10 subscribers; $290/month; 30 to 6 hands-on hours | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Nomad Life Success — n4dQygORrz0 @ 00:05:45] |
 
 ## The Practitioner Consensus
 

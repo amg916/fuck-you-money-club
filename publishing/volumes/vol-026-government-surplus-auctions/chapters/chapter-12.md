@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across DLA awards, resale paperwork, and surplus-fund claims converge on one rule: the file wins. Tristan Thomas treats traceability requests, counteroffers, and informal cost breakdowns as signs an award is close, answers in PDF on the original thread, and has refused government counteroffers and still won. Thomas prices DLA bids at a 10 to 15 percent margin, judges profit in dollars, and reads every award for PR numbers, inspection boxes, and IDC minimums. Sales-tax operators insist a certificate must be complete, signed, dated, and plausible on its face, with Texas giving 90 days after written notice and New York cutting off single-use certificates at 90 days. Surplus-fund closers file the claim fast with a $4 grant deed. Disagreement centers on verification depth: New York good faith requires only retention, while others push lookups and periodic renewals.
+Practitioners across DLA awards, resale paperwork, and surplus-fund claims converge on one rule: the file wins. Tristan Thomas treats traceability requests, counteroffers, and informal cost breakdowns as signs an award is close, answers in PDF on the original thread, and has refused government counteroffers and still won. Thomas prices DLA bids at a 10 to 15 percent margin, judges profit in dollars, and reads every award for PR numbers, inspection boxes, and IDC minimums. Sales-tax operators insist a certificate must be complete, signed, dated, and plausible on its face, with Texas giving 90 days after written notice and New York cutting off single-use certificates at 90 days. Surplus-fund closers file the claim fast with a $4 grant deed. Disagreement centers on verification depth: New York good faith requires only retention, while others push lookups and periodic renewals. [Tax Expert Today — WZL5m9rfNSQ @ 00:01:50]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| DLA Bid Profit Margin Sweet Spot | 10% to 15% (20% to 25% gets underbid) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Secureframe ([v7nJCLRc0uo @ 00:38:03]) |
-| Informal Cost Breakdown Example | 6.75% profit; $50,895 total over 195 pieces = $261 per unit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tris10 @ MeND ([Y895jCYSE5A @ 00:11:46]) |
-| Texas Certificate Production Window | 90 days after written Comptroller notice; keep certificates at least 4 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Expert Today ([WZL5m9rfNSQ @ 00:03:20]) |
-| Grant Deed Copy Cost | About $4 per copy via Property Radar | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Overage Acquisition ([X_Oq8vv4j_c @ 00:01:22]) |
+| DLA Bid Profit Margin Sweet Spot | 10% to 15% (20% to 25% gets underbid) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Secureframe — v7nJCLRc0uo @ 00:38:03] |
+| Informal Cost Breakdown Example | 6.75% profit; $50,895 total over 195 pieces = $261 per unit | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tris10 @ [MeND — Y895jCYSE5A @ 00:11:46] |
+| Texas Certificate Production Window | 90 days after written Comptroller notice; keep certificates at least 4 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Expert Today — WZL5m9rfNSQ @ 00:03:20] |
+| Grant Deed Copy Cost | About $4 per copy via Property Radar | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Overage Acquisition — X_Oq8vv4j_c @ 00:01:22] |
 
 ## Section 1: The Practitioner Consensus
 

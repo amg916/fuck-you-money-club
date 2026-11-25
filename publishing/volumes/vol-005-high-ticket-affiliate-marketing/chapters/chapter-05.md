@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Buyer searches start with a decision, not a traffic target. Vasco Aires, Greg Jeffries, and Grow and Convert prioritize comparisons and alternatives because searchers already recognize products and need help choosing. Grow and Convert reports alternative-content conversion above 7.5% to product-related actions; ODi Productions reports 56 organic pages approaching 20,000 monthly organic visits. Execution ranges from free autocomplete research and tightly linked product clusters to Semrush competitor audits and Tony Hayes's mass-page reverse engineering. Jamie IF pushes decisive verdicts and differentiated recommendations; Taylor Scher emphasizes actual feature differences. The disagreements matter: handwritten content versus automation, separate pages versus merged intent, and budget replacements versus feature-driven switching. The operating checks are equally concrete: inspect search results, match the buyer, maintain prices, and distinguish rankings from sales.
+Buyer searches start with a decision, not a traffic target. Vasco Aires, Greg Jeffries, and Grow and Convert prioritize comparisons and alternatives because searchers already recognize products and need help choosing. Grow and Convert reports alternative-content conversion above 7.5% to product-related actions; ODi Productions reports 56 organic pages approaching 20,000 monthly organic visits. Execution ranges from free autocomplete research and tightly linked product clusters to Semrush competitor audits and Tony Hayes's mass-page reverse engineering. Jamie IF pushes decisive verdicts and differentiated recommendations; Taylor Scher emphasizes actual feature differences. The disagreements matter: handwritten content versus automation, separate pages versus merged intent, and budget replacements versus feature-driven switching. The operating checks are equally concrete: inspect search results, match the buyer, maintain prices, and distinguish rankings from sales. [The SEO Desk — DyyeBcHNuHU @ 00:09:29]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Alternative-content conversion | Greater than 7.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Grow and Convert Marketing Show ([ZciLGXWg1uA @ 00:05:28]) |
-| ODi's compact content portfolio | 56 organic pages; just under 20,000 monthly organic visits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ODi Productions ([3VdHNnSitDw @ 00:00:00]) |
-| Watch-alternative page clicks | Almost 3,000 clicks over time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex COLLINSEO ([MzA9HXeEoMA @ 00:02:26]) |
-| Mass-page keyword footprint | 751 ranking keywords | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Affiliate Marketing How To ([H6zM2ZJJCzk @ 00:08:15]) |
+| Alternative-content conversion | Greater than 7.5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Grow and Convert Marketing Show — ZciLGXWg1uA @ 00:05:28] |
+| ODi's compact content portfolio | 56 organic pages; just under 20,000 monthly organic visits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ODi Productions — 3VdHNnSitDw @ 00:00:00] |
+| Watch-alternative page clicks | Almost 3,000 clicks over time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex COLLINSEO — MzA9HXeEoMA @ 00:02:26] |
+| Mass-page keyword footprint | 751 ranking keywords | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Affiliate Marketing How To — H6zM2ZJJCzk @ 00:08:15] |
 
 ## The Practitioner Consensus
 

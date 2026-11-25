@@ -61,7 +61,7 @@
   "title": "UNCLAIMED PROPERTY RECOVERY",
   "subtitle": "Free State Searches, Capped Finder Fees, Skip-Traced Heirs, Licensed Claim Filing, Bankruptcy and Royalty Recoveries, and Holder Audit Defense",
   "chapter_count": 12,
-  "total_word_count": 75250,
+  "total_word_count": 75383,
   "expert_youtube_link_count": 205,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:03Z",
+  "provenance_verification": {
+    "volume_id": "vol-007-unclaimed-property-recovery",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "fade07e9913970254a4cbdf40886d541c34ed40cd665884aa5ac437ddfc0f32e",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners agree the asset class is custodial money: holders unable to deliver wages, deposits, or securities must se",
+        "references": [
+          {
+            "channel": "Hoang Le CFP, EA, Real Estate Agent",
+            "video_id": "kZMkghcevh8",
+            "cited_sec": 423,
+            "ceil_bound": 498,
+            "lexical_overlap": 41
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "State-Held Unclaimed Property Pool More than $70 billion Hoang Le's figure for money sitting in state treasuries waiting",
+        "references": [
+          {
+            "channel": "Hoang Le CFP, EA, Real Estate Agent",
+            "video_id": "kZMkghcevh8",
+            "cited_sec": 0,
+            "ceil_bound": 498,
+            "lexical_overlap": 29
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Typical vs Average Claim Size $100 median vs $2,080 average Money Missed cites NAUPA data showing a handful of very larg",
+        "references": [
+          {
+            "channel": "Money Missed",
+            "video_id": "sfcrjWHv_7k",
+            "cited_sec": 39,
+            "ceil_bound": 874,
+            "lexical_overlap": 12
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Registered Finder Fee Caps Commonly 10% to 30% Money Missed reports most states register paid finder services and cap wh",
+        "references": [
+          {
+            "channel": "Money Missed",
+            "video_id": "sfcrjWHv_7k",
+            "cited_sec": 737,
+            "ceil_bound": 874,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "State-Level Claim Payout Window 16 to 120 days Eric Richardson's typical payout range on state-level unclaimed funds cla",
+        "references": [
+          {
+            "channel": "Money Making Juggernaut",
+            "video_id": "7WZONOtYbjc",
+            "cited_sec": 156,
+            "ceil_bound": 490,
+            "lexical_overlap": 22
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -61,7 +61,7 @@
   "title": "CELL-TOWER, DIGITAL-BILLBOARD & IOS LEASE ARBITRAGE",
   "subtitle": "Sell the rent stream at 16 to 19 times or strike the ROFR and make buyers bid, buy the billboard permit instead of the steel and underwrite at 85% fill, and lease gravel yards, truck stalls and substation-adjacent acres on day-one yield",
   "chapter_count": 12,
-  "total_word_count": 73569,
+  "total_word_count": 73685,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T23:55:17Z"
+  "updated_at": "2026-11-25T14:41:15Z",
+  "provenance_verification": {
+    "volume_id": "vol-042-cell-tower-billboard-and-ios-lease-arbitrage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "0f5c777ba2eb7c4ff83b3118fa1cd2a954d1581ac541cae5fd6a2619c251616c",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners agree a cell tower lease buyout sells the landlord's rent stream through a lease assignment and easement, ",
+        "references": [
+          {
+            "channel": "Acquisition Insider",
+            "video_id": "MtWLazzJb9Y",
+            "cited_sec": 129,
+            "ceil_bound": 453,
+            "lexical_overlap": 46
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Average Buyout Multiple of Annual Rent Roughly 16 to 17.5 times annual cell site rent Steve Casella's rule of thumb for ",
+        "references": [
+          {
+            "channel": "Tower Genius",
+            "video_id": "pSGbaA0AbTo",
+            "cited_sec": 32,
+            "ceil_bound": 480,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Aggregator Offer Range vs Shopped Multiple 8 to 15 times (aggregator offers); about 18 times (competitively shopped mult",
+        "references": [
+          {
+            "channel": "Acquisition Insider",
+            "video_id": "MtWLazzJb9Y",
+            "cited_sec": 129,
+            "ceil_bound": 453,
+            "lexical_overlap": 28
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Buyer vs Owner Discount Rates 8 to 12% (aggregators) vs 4 to 6% (owner-side valuations) At 8%, an $18,000-a-year lease w",
+        "references": [
+          {
+            "channel": "Acquisition Insider",
+            "video_id": "MtWLazzJb9Y",
+            "cited_sec": 146,
+            "ceil_bound": 453,
+            "lexical_overlap": 24
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Right of First Refusal Price Penalty About $200,000 less on a $2,223,000 rooftop buyout Casella's three-carrier urban ro",
+        "references": [
+          {
+            "channel": "Tower Genius",
+            "video_id": "pSGbaA0AbTo",
+            "cited_sec": 434,
+            "ceil_bound": 480,
+            "lexical_overlap": 19
+          }
+        ]
+      }
+    ]
+  }
 }

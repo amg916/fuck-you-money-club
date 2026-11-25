@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Claim mechanics across WOTC, R&D, sales-tax refunds and 179D come down to one rule the practitioners keep repeating: the paper must exist before the benefit, and it must survive verification afterward. WOTC operators agree on a hard 28-day window for filing the paired Form 8850 and ETA 9061 with the state workforce agency. They also agree on a 120-hour floor and on credits of $1,200 to $9,600 per hire, with no cap on the number of hires. Cherry Bekaert's R&D team works three levers: the 280C election, which keeps 79% of the credit, the $500,000 payroll offset, and the new Form 6765 Section G. 179D engineers require a certified energy model before installation, prevailing wage and apprenticeship compliance, and a signed letter filed on Form 7205. The disagreements center on 8850 timing, SNAP lookback definitions, whether to amend prior R&D returns, and the minimum viable building size.
+Claim mechanics across WOTC, R&D, sales-tax refunds and 179D come down to one rule the practitioners keep repeating: the paper must exist before the benefit, and it must survive verification afterward. WOTC operators agree on a hard 28-day window for filing the paired Form 8850 and ETA 9061 with the state workforce agency. They also agree on a 120-hour floor and on credits of $1,200 to $9,600 per hire, with no cap on the number of hires. Cherry Bekaert's R&D team works three levers: the 280C election, which keeps 79% of the credit, the $500,000 payroll offset, and the new Form 6765 Section G. 179D engineers require a certified energy model before installation, prevailing wage and apprenticeship compliance, and a signed letter filed on Form 7205. The disagreements center on 8850 timing, SNAP lookback definitions, whether to amend prior R&D returns, and the minimum viable building size. [Rich Smith — jW2x9diynM0 @ 00:05:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| WOTC Filing Deadline | 28 calendar days from the employee start date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SC DEW ([ujWX1IZPyFc @ 00:05:22]) |
-| WOTC Credit Range Per Eligible Hire | $1,200 to $9,600 per WOTC-eligible hire | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Workforce3One ([w5ydUbSH5TI @ 00:00:23]) |
-| 280C Reduced Credit Retention | 79% retained ($100,000 credit becomes $79,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Cherry Bekaert ([nR3lgfqRNqg @ 00:13:08]) |
-| 179D Maximum Rate 2024 | $5.65 per square foot (up from $5.36 in 2023) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Regenerative Shift ([qYAmJlpkzAw @ 00:09:42]) |
+| WOTC Filing Deadline | 28 calendar days from the employee start date | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SC DEW — ujWX1IZPyFc @ 00:05:22] |
+| WOTC Credit Range Per Eligible Hire | $1,200 to $9,600 per WOTC-eligible hire | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Workforce3One — w5ydUbSH5TI @ 00:00:23] |
+| 280C Reduced Credit Retention | 79% retained ($100,000 credit becomes $79,000) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Cherry Bekaert — nR3lgfqRNqg @ 00:13:08] |
+| 179D Maximum Rate 2024 | $5.65 per square foot (up from $5.36 in 2023) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Regenerative Shift — qYAmJlpkzAw @ 00:09:42] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Chuck Panzarella, Bob Diamond, Josh Sternberg, and Lawrence Friscia agree that foreclosure can leave money for former owners, but debt, competing liens, and claim procedures determine what reaches them. Eric Richardson separates county-held judicial cases from trustee-held nonjudicial recoveries, using auction.com, PropertyRadar, and Excess Elite for research and outreach. His Texas example produced a $16,609 check request and a 30% success fee; his Georgia workflow checks auction results against debt records. Diamond reports charging 30–40%, while David Church describes 10–30%. Practitioners differ over attorney involvement and payout speed. New Jersey examples emphasize priority and service; Philadelphia auction operators and lawyers describe settlement deadlines, title exposure, and litigation that can interrupt a sale.
+Chuck Panzarella, Bob Diamond, Josh Sternberg, and Lawrence Friscia agree that foreclosure can leave money for former owners, but debt, competing liens, and claim procedures determine what reaches them. Eric Richardson separates county-held judicial cases from trustee-held nonjudicial recoveries, using auction.com, PropertyRadar, and Excess Elite for research and outreach. His Texas example produced a $16,609 check request and a 30% success fee; his Georgia workflow checks auction results against debt records. Diamond reports charging 30–40%, while David Church describes 10–30%. Practitioners differ over attorney involvement and payout speed. New Jersey examples emphasize priority and service; Philadelphia auction operators and lawyers describe settlement deadlines, title exposure, and litigation that can interrupt a sale. [Friscia & Associates, LLC — i8-qVMepHe8 @ 00:01:05]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Texas distribution request | $16,609 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([7AHHRIbWG80 @ 00:03:09]) |
-| Texas case success fee | 30%; a little less than $5,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([7AHHRIbWG80 @ 00:01:17]) |
-| Diamond's reported fee range | 30–40% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Bob Diamond - America's Tax Sale Attorney ([lzU09FRqmhg @ 00:05:43]) |
-| Church's reported sliding scale | 10–30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([k0pvzqTug-M @ 00:00:57]) |
+| Texas distribution request | $16,609 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — 7AHHRIbWG80 @ 00:03:09] |
+| Texas case success fee | 30%; a little less than $5,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — 7AHHRIbWG80 @ 00:01:17] |
+| Diamond's reported fee range | 30–40% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Bob Diamond - America's Tax Sale Attorney — lzU09FRqmhg @ 00:05:43] |
+| Church's reported sliding scale | 10–30% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — k0pvzqTug-M @ 00:00:57] |
 
 ## The Practitioner Consensus
 

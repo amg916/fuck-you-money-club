@@ -53,7 +53,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3706 >>
+<< /Length 4002 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -62,35 +62,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-01) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (1) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Lock down the cash ceiling, platform choice, order mechanics, and exit routes before a single buying-group order or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (promo gift card goes on a card, so every swipe has a reimbursement, a buyer, or a repayment path already committed.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q1-Q2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Fill in the float ceiling first; every later field must fit inside the cash actually sitting in checking today.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Log every order in a spreadsheet with exact SKU, color, model, payout price, order size, and ship-to address as posted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (by the group.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Run all math with the practitioner spreads in view: 2-5 percent per deal, rarely 10, with points and minimum spend as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (the real prize.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Treat every Discord DM, unverified address, and buyer without an agreed rate as a stop signal, not a negotiation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Complete the liquidation and tax fields even if you never plan to liquidate, so the cost and reporting exposure are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (known in advance.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 270.95 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Name: float_ceiling_vs_bank_balance) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Prompt: Write the exact dollar amount currently sitting in your checking account, then set the maximum total you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (float across all open buying-group orders awaiting reimbursement. State how many days of pending payouts that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (ceiling must survive without touching other funds.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Example: Checking balance is $14,000, so the float ceiling is $12,000, leaving a cushion for pending charges. Julie) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (recalls an attendee who said 'I lost $60,000' after floating beyond cash on hand [Geobreeze Travel - zay5oOKCEls @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (00:18:11]. The ceiling must also absorb the 5-7 days that pending charges can take before failed orders clear.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Name: group_and_platform_selection) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Prompt: Name the buying group you will start with and justify it against at least one alternative. Record its payout) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (method, payout speed, how deals are posted, and any secrecy or communication concerns practitioners raised about that) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Lock down the cash ceiling, platform choice, order mechanics, and exit routes before a single buying-group order or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (promo gift card goes on a card, so every swipe has a reimbursement, a buyer, or a repayment path already committed.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q1-Q2) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Fill in the float ceiling first; every later field must fit inside the cash actually sitting in checking today.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Log every order in a spreadsheet with exact SKU, color, model, payout price, order size, and ship-to address as posted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (by the group.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Run all math with the practitioner spreads in view: 2-5 percent per deal, rarely 10, with points and minimum spend as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (the real prize.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Treat every Discord DM, unverified address, and buyer without an agreed rate as a stop signal, not a negotiation.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Complete the liquidation and tax fields even if you never plan to liquidate, so the cost and reporting exposure are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (known in advance.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 324.82 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Name: float_ceiling_vs_bank_balance) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Prompt: Write the exact dollar amount currently sitting in your checking account, then set the maximum total you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (float across all open buying-group orders awaiting reimbursement. State how many days of pending payouts that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (ceiling must survive without touching other funds.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Example: Checking balance is $14,000, so the float ceiling is $12,000, leaving a cushion for pending charges. Julie) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (recalls an attendee who said 'I lost $60,000' after floating beyond cash on hand [Geobreeze Travel - zay5oOKCEls @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (00:18:11]. The ceiling must also absorb the 5-7 days that pending charges can take before failed orders clear.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Name: group_and_platform_selection) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Prompt: Name the buying group you will start with and justify it against at least one alternative. Record its payout) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (method, payout speed, how deals are posted, and any secrecy or communication concerns practitioners raised about that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (group before committing money.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Example: Starting with BFMR, the consensus beginner pick for fast, simple payouts; the group sends an ACH transfer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (back as soon as it receives the package [Czech It Out: Money Hacks - HNO_8rnhPeE @ 00:00:54]. Mitch distrusts) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 2 of 82) Tj ET
 endstream
 endobj
@@ -98,53 +99,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 5360 >>
+<< /Length 5348 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (group before committing money.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Starting with BFMR, the consensus beginner pick for fast, simple payouts; the group sends an ACH transfer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (back as soon as it receives the package [Czech It Out: Money Hacks - HNO_8rnhPeE @ 00:00:54]. Mitch distrusts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (BFMR's secrecy, so deal terms get screenshotted. Eunice's alternative, gift-card groups with fixed payout dates, stays) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (on the backup list.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: reserve_before_research_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Describe your rule for committing to a deal before researching it, given that reservations hold only a short) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (window. List which details you will verify inside that window: exact SKU, color, model, payout price, and the posted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (ship-to address.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: Reserve first, because reservations hold only a 12 to 24 hour window [Lets Get To The Points -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (mEjNm8zKoQs @ 00:35:32]. Inside that window, match the exact SKU, since a wrong color or model means no) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (reimbursement, and log the payout price in a spreadsheet because payout prices can change. Release the reservation if) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (the retail price no longer fits.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: spread_versus_points_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: Estimate the profit spread on your next three deals and the card rewards each will earn. Show whether the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (trade still works at break-even, and project annual points from your expected volume using a stated earning multiplier) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (on your primary card.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Spread on buying-group deals usually runs 2-5 percent and rarely 10 [Frequent Miler - nMlQUH3s8qY @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (00:38:29], so the real prize is points and minimum spend. At about $250,000 a year on a 4x card, volume yields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (roughly 1M points. Czech It Out reported $1,800 in July on about $70,000 processed, which sets a realistic first-month) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (benchmark.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: order_size_and_checkout_method) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Set your maximum single-order size and the checkout method you will use for each retailer. Note whether you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (will route payment through a wallet service, where the card's billing address points, and how you will split any larger) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (purchase.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Orders stay between $500 and $1,000 after a $2,000 Target order was cited as an oversized-order flag [John) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Muscarello - ThO9ard-k8E @ 00:03:24]. Checkout runs through PayPal, Apple Pay or Shop Pay to mask billing, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (the card's billing address is set to the prep center. A $1,800 restock gets split into two separate orders.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: ship_to_verification_and_alerts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Record where you receive deal alerts and how you confirm every shipping address before checkout. Name the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (official channel where addresses are posted, and write the rule you will follow when someone claiming to be an admin) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (sends a direct message.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Alerts come from Max Out Deals' Discord, which carries the timeliest posts [Geobreeze Travel -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (zay5oOKCEls @ 00:20:49]. Shipping goes only to addresses posted by the group itself. Any DM from an 'admin' gets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (ignored and reported, because impersonators redirected about $20k of goods. Before each checkout, the address is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (compared character by character against the posted listing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: failed_order_and_returns_rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: Write your protocol for a declined or cancelled order and for inventory that never sells. State how long you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (BFMR's secrecy, so deal terms get screenshotted. Eunice's alternative, gift-card groups with fixed payout dates, stays) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (on the backup list.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: reserve_before_research_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Describe your rule for committing to a deal before researching it, given that reservations hold only a short) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (window. List which details you will verify inside that window: exact SKU, color, model, payout price, and the posted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (ship-to address.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Reserve first, because reservations hold only a 12 to 24 hour window [Lets Get To The Points -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (mEjNm8zKoQs @ 00:35:32]. Inside that window, match the exact SKU, since a wrong color or model means no) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (reimbursement, and log the payout price in a spreadsheet because payout prices can change. Release the reservation if) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (the retail price no longer fits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: spread_versus_points_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Estimate the profit spread on your next three deals and the card rewards each will earn. Show whether the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (trade still works at break-even, and project annual points from your expected volume using a stated earning multiplier) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (on your primary card.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Spread on buying-group deals usually runs 2-5 percent and rarely 10 [Frequent Miler - nMlQUH3s8qY @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (00:38:29], so the real prize is points and minimum spend. At about $250,000 a year on a 4x card, volume yields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (roughly 1M points. Czech It Out reported $1,800 in July on about $70,000 processed, which sets a realistic first-month) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (benchmark.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: order_size_and_checkout_method) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Set your maximum single-order size and the checkout method you will use for each retailer. Note whether you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (will route payment through a wallet service, where the card's billing address points, and how you will split any larger) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Orders stay between $500 and $1,000 after a $2,000 Target order was cited as an oversized-order flag [John) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Muscarello - ThO9ard-k8E @ 00:03:24]. Checkout runs through PayPal, Apple Pay or Shop Pay to mask billing, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (the card's billing address is set to the prep center. A $1,800 restock gets split into two separate orders.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: ship_to_verification_and_alerts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Record where you receive deal alerts and how you confirm every shipping address before checkout. Name the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (official channel where addresses are posted, and write the rule you will follow when someone claiming to be an admin) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (sends a direct message.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Alerts come from Max Out Deals' Discord, which carries the timeliest posts [Geobreeze Travel -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (zay5oOKCEls @ 00:20:49]. Shipping goes only to addresses posted by the group itself. Any DM from an 'admin' gets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (ignored and reported, because impersonators redirected about $20k of goods. Before each checkout, the address is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (compared character by character against the posted listing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: failed_order_and_returns_rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Write your protocol for a declined or cancelled order and for inventory that never sells. State how long you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (will wait before retrying, what you will do with stuck pending charges, and why returns are off the table for this) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Example: No resubmits while pending charges sit for 5-7 days, and no returns of unsold items, because returns are a red) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 3 of 82) Tj ET
 endstream
 endobj
@@ -152,46 +153,42 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4624 >>
+<< /Length 4181 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (will wait before retrying, what you will do with stuck pending charges, and why returns are off the table for this) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: No resubmits while pending charges sit for 5-7 days, and no returns of unsold items, because returns are a red) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (flag [John Muscarello - rpJHRiGfebQ @ 00:11:25]. For in-store pickup, the cart is loaded in-aisle and paid with a card) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (not linked to the store account, since Target tracks it. Failed orders get logged, not retried the same day.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: gift_card_buyer_lock) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Before buying any promotion-sourced gift cards, name the buyer, the agreed buy rate as a percentage of face) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (value, and the card offer generating your margin. Show the margin calculation and the format, physical or electronic,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (that actually triggers the offer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: QCGC buys $100 Walmart gift cards at 91.5% of face against the Amex spend $100, get 25% back offer, a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (16.5% margin [Geobreeze Travel - QTa7eNv00k4 @ 00:21:49]. Cards are bought physically in-store, since e-gift cards) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (processed through CashStar will not trigger the offer. No card is purchased until the buyer confirms that rate in writing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: liquidation_route_cost_and_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: If you plan to convert card credit to cash, list each route you are considering with its fee, payout timeline, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (net cost after card rewards. Describe the small test transfer you will run first and which bank receives the funds.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Liquidators charge 5% to 6% over 5-10 business days, per Alex Barajas, while invoice and PayPal routes run) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (about 2-3%. A 6% fee minus 2% card rewards nets about 4% [Naam Wynn - AsYTdszcmx8 @ 00:10:07]. A $100 test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (goes first and must land before thousands move, and cash never deposits into the bank it was pulled from.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: tax_reporting_1099k) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Total your expected gross sales across payment processors and third-party networks for the year. Compare that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (figure against the reporting threshold, name the EIN or SSN the forms will be issued under, and state how sales will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (appear on your return.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Expected network sales of $38,000 clear the $5,000 Form 1099-K threshold cited for calendar year 2024) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm ([James Baker CPA - w7-zxRnNOSo @ 00:00:58]. Sales get reported at or above the 1099-K total under the matching) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (EIN to avoid an audit flag, and a return gets filed reporting those sales even if there is no tax to pay.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (All ten fields are filled with your own numbers; the float ceiling is at or below your checking balance; the ship-to rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (names the official posting channel; a buyer and agreed rate are recorded for any gift card plan; and a $100 test transfer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (is scheduled before any liquidation route carries real volume.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.50 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.27 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (flag [John Muscarello - rpJHRiGfebQ @ 00:11:25]. For in-store pickup, the cart is loaded in-aisle and paid with a card) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (not linked to the store account, since Target tracks it. Failed orders get logged, not retried the same day.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: gift_card_buyer_lock) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Before buying any promotion-sourced gift cards, name the buyer, the agreed buy rate as a percentage of face) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (value, and the card offer generating your margin. Show the margin calculation and the format, physical or electronic,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (that actually triggers the offer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: QCGC buys $100 Walmart gift cards at 91.5% of face against the Amex spend $100, get 25% back offer, a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (16.5% margin [Geobreeze Travel - QTa7eNv00k4 @ 00:21:49]. Cards are bought physically in-store, since e-gift cards) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (processed through CashStar will not trigger the offer. No card is purchased until the buyer confirms that rate in writing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: liquidation_route_cost_and_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: If you plan to convert card credit to cash, list each route you are considering with its fee, payout timeline, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (net cost after card rewards. Describe the small test transfer you will run first and which bank receives the funds.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Liquidators charge 5% to 6% over 5-10 business days, per Alex Barajas, while invoice and PayPal routes run) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (about 2-3%. A 6% fee minus 2% card rewards nets about 4% [Naam Wynn - AsYTdszcmx8 @ 00:10:07]. A $100 test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (goes first and must land before thousands move, and cash never deposits into the bank it was pulled from.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: tax_reporting_1099k) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Total your expected gross sales across payment processors and third-party networks for the year. Compare that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (figure against the reporting threshold, name the EIN or SSN the forms will be issued under, and state how sales will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (appear on your return.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Expected network sales of $38,000 clear the $5,000 Form 1099-K threshold cited for calendar year 2024) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm ([James Baker CPA - w7-zxRnNOSo @ 00:00:58]. Sales get reported at or above the 1099-K total under the matching) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (EIN to avoid an audit flag, and a return gets filed reporting those sales even if there is no tax to pay.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (All ten fields are filled with your own numbers; the float ceiling is at or below your checking balance; the ship-to rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (names the official posting channel; a buyer and agreed rate are recorded for any gift card plan; and a $100 test transfer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (is scheduled before any liquidation route carries real volume.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 190.17 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 4 of 82) Tj ET
 endstream
 endobj
@@ -219,7 +216,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 17 0 R >>
 endobj
 17 0 obj
-<< /Length 3922 >>
+<< /Length 4031 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -228,35 +225,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-02) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (2) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Map every card, intro window, and issuer rule into one calendar so the float stays interest-free, charge cards clear inside) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (their cycle, and limit increases are requested on schedule with clean repayment history instead of guesswork.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q3-Q4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Start with the pay-in-full rule; nothing else on this worksheet applies to a card that is accruing interest.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Use exact dates for every 0% expiry, charge card statement close, and next eligible limit increase request.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Count banks, not cards, when confirming rotation depth, and record any limit cut as it happens.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Confirm pull type by phone or by reading the request page before every limit increase or reallocation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Revisit the cycling and exposure fields before any new application, since a single new line shifts every issuer's math.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 316.62 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 284.97 Tm (Name: issuer_economics_and_pay_in_full_rule) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Prompt: Explain in your own words how issuers earn money from your swipes and who funds the rewards you collect.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Then write the single pay-in-full rule you will follow, including what happens to any rewards strategy the month) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (interest appears.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Example: Issuers already profit on 2 to 3% swipe fees, and about $15 billion a year moves from revolvers to pay-in-full) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (cardholders [Mogulnomics - nzZ8nwy2xSY @ 00:03:29]. The rule: never pay interest to chase rewards, because a 2%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (cashback card cannot beat a 22% interest rate. Any month with interest pauses every rewards play until balances clear.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (Name: credit_stack_inventory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Prompt: Inventory every card in your stack by type: 0% intro cards, charge cards, and regular revolving cards. For) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (each, record the limit, the intro expiry date if any, and the issuer, then total the stack and the share at 0%.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Example: Joey's benchmark stack totals $277,000, with almost $142,000 at 0% expiring June 2027, roughly $100,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (in charge cards, and about $36,000 in regular cards [Joey | Amazon FBA - tKw8SljNcPE @ 00:10:37]. A smaller) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (operator logs three 0% cards, one charge card, and two regular cards, totaling them the same way to see what share) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Map every card, intro window, and issuer rule into one calendar so the float stays interest-free, charge cards clear inside) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (their cycle, and limit increases are requested on schedule with clean repayment history instead of guesswork.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q3-Q4) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Start with the pay-in-full rule; nothing else on this worksheet applies to a card that is accruing interest.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Use exact dates for every 0% expiry, charge card statement close, and next eligible limit increase request.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Count banks, not cards, when confirming rotation depth, and record any limit cut as it happens.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Confirm pull type by phone or by reading the request page before every limit increase or reallocation.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Revisit the cycling and exposure fields before any new application, since a single new line shifts every issuer's math.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 370.50 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Name: issuer_economics_and_pay_in_full_rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Prompt: Explain in your own words how issuers earn money from your swipes and who funds the rewards you collect.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Then write the single pay-in-full rule you will follow, including what happens to any rewards strategy the month) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (interest appears.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Example: Issuers already profit on 2 to 3% swipe fees, and about $15 billion a year moves from revolvers to pay-in-full) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (cardholders [Mogulnomics - nzZ8nwy2xSY @ 00:03:29]. The rule: never pay interest to chase rewards, because a 2%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (cashback card cannot beat a 22% interest rate. Any month with interest pauses every rewards play until balances clear.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (Name: credit_stack_inventory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Prompt: Inventory every card in your stack by type: 0% intro cards, charge cards, and regular revolving cards. For) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (each, record the limit, the intro expiry date if any, and the issuer, then total the stack and the share at 0%.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Example: Joey's benchmark stack totals $277,000, with almost $142,000 at 0% expiring June 2027, roughly $100,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (in charge cards, and about $36,000 in regular cards [Joey | Amazon FBA - tKw8SljNcPE @ 00:10:37]. A smaller) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (operator logs three 0% cards, one charge card, and two regular cards, totaling them the same way to see what share) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (actually floats interest-free.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (Name: intro_expiry_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Type: textarea) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 6 of 82) Tj ET
 endstream
 endobj
@@ -264,53 +262,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 19 0 R >>
 endobj
 19 0 obj
-<< /Length 5444 >>
+<< /Length 5550 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (actually floats interest-free.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: intro_expiry_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Map every 0% intro expiry date on a calendar and identify where each expiring balance will land. Note the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (spacing between intros, the next window you plan to open, and the balance transfer fee you would accept as a fallback.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Intros get spaced about six months apart so every expiring balance has a fresh 0% card to land on [Joey |) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Amazon FBA - tKw8SljNcPE @ 00:08:19]. Elan offers the longest window at 18 months, versus Chase at 12 and Bank) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (of America at 7. The fallback is an Elan balance transfer at around a 3% fee before the intro rate dies.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: charge_card_clearance_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Calculate how many days your cash conversion cycle takes from purchase to cash in hand. Compare that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (number against the roughly 30-day charge card statement cycle and decide how much of your stack can safely sit on) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (charge cards.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: A charge-card-heavy stack only works when cash conversion can clear the full statement balance inside) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (roughly 30 days [Joey | Amazon FBA - tKw8SljNcPE @ 00:02:52]. Inventory here turns in about 45 days, so charge) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (cards carry only spend that converts faster, such as reimbursed buying-group orders, while slower inventory sits on 0%) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (cards instead.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: bank_rotation_and_application_sequence) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: List the banks currently in your rotation and confirm at least three before scaling. Write your application) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (sequence for the next six months, including relationship seasoning periods, application timing, and the order for issuers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (that share underwriting visibility.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: Rotation covers Amex, Chase, and Elan after Amex cut one card to a third and halved a charge line.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Following McColl's playbook, bank relationships season 30 to 60 days and Amex applications go in after 7:00 p.m.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Eastern. Elan comes first, then Elan balances stay low before applying at US Bank, because shared underwriters see) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (them [Jack McColl - c5MGulNCfZ8 @ 00:09:44].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: velocity_banking_cash_flow_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: If you are considering velocity banking, record your monthly income, monthly expenses, and the surplus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (between them. Show one cycle's interest calculation on the residual balance and state whether positive cash flow exists) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (to make the method work at all.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Maria pushes $3,500 onto a $4,000 card on day one, then charges $3,200 of living expenses back on through) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (the month, paying about $7.87 on a $500 residual at 19% APR over 30 days [Stephen Smith - bYSi0VFWtpg @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (00:07:22]. The method works only if income exceeds expenses, even by $100 a month.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: income_update_and_primary_spender_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Record the household income currently on file with each issuer and the date you will update it. Name the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (target card that will serve as primary spender for about three months, and describe how you will pay it down before) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (requesting.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Example: Household income gets updated first, following Naam Wynn, Colin Matthew and Bella Sloan Enterprises.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (The Navy Federal card then runs as primary spender for three months with every statement paid on time, because heavy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (usage means nothing without timely payments [Stephen Smith - RY2Q9yq3v3E @ 00:04:25]. The balance drops to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (near zero before the request goes in.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Map every 0% intro expiry date on a calendar and identify where each expiring balance will land. Note the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (spacing between intros, the next window you plan to open, and the balance transfer fee you would accept as a fallback.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Example: Intros get spaced about six months apart so every expiring balance has a fresh 0% card to land on [Joey |) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Amazon FBA - tKw8SljNcPE @ 00:08:19]. Elan offers the longest window at 18 months, versus Chase at 12 and Bank) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (of America at 7. The fallback is an Elan balance transfer at around a 3% fee before the intro rate dies.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Name: charge_card_clearance_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Prompt: Calculate how many days your cash conversion cycle takes from purchase to cash in hand. Compare that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (number against the roughly 30-day charge card statement cycle and decide how much of your stack can safely sit on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (charge cards.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Example: A charge-card-heavy stack only works when cash conversion can clear the full statement balance inside) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (roughly 30 days [Joey | Amazon FBA - tKw8SljNcPE @ 00:02:52]. Inventory here turns in about 45 days, so charge) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (cards carry only spend that converts faster, such as reimbursed buying-group orders, while slower inventory sits on 0%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (cards instead.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Name: bank_rotation_and_application_sequence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Prompt: List the banks currently in your rotation and confirm at least three before scaling. Write your application) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (sequence for the next six months, including relationship seasoning periods, application timing, and the order for issuers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (that share underwriting visibility.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Example: Rotation covers Amex, Chase, and Elan after Amex cut one card to a third and halved a charge line.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Following McColl's playbook, bank relationships season 30 to 60 days and Amex applications go in after 7:00 p.m.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Eastern. Elan comes first, then Elan balances stay low before applying at US Bank, because shared underwriters see) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (them [Jack McColl - c5MGulNCfZ8 @ 00:09:44].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: velocity_banking_cash_flow_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: If you are considering velocity banking, record your monthly income, monthly expenses, and the surplus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (between them. Show one cycle's interest calculation on the residual balance and state whether positive cash flow exists) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (to make the method work at all.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Maria pushes $3,500 onto a $4,000 card on day one, then charges $3,200 of living expenses back on through) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (the month, paying about $7.87 on a $500 residual at 19% APR over 30 days [Stephen Smith - bYSi0VFWtpg @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (00:07:22]. The method works only if income exceeds expenses, even by $100 a month.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: income_update_and_primary_spender_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Record the household income currently on file with each issuer and the date you will update it. Name the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (target card that will serve as primary spender for about three months, and describe how you will pay it down before) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (requesting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Household income gets updated first, following Naam Wynn, Colin Matthew and Bella Sloan Enterprises.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (The Navy Federal card then runs as primary spender for three months with every statement paid on time, because heavy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (usage means nothing without timely payments [Stephen Smith - RY2Q9yq3v3E @ 00:04:25]. The balance drops to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (near zero before the request goes in.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Name: issuer_specific_increase_calendar) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Prompt: For each issuer you hold, write the earliest date you can request a limit increase and the spacing you will use) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 7 of 82) Tj ET
 endstream
 endobj
@@ -318,41 +316,45 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 3902 >>
+<< /Length 3879 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: issuer_specific_increase_calendar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: For each issuer you hold, write the earliest date you can request a limit increase and the spacing you will use) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (afterward. Include the ask size you plan, either a large multiple or a smaller percentage step, and justify your choice.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Amex at day 60 then every 90 days, Discover every 30 days, and Navy Federal at 190 to 195 days rather than) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (181. Cal Barton climbed Navy Federal from $10K in January 2020 to $66K in February 2024 in roughly $8K steps) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm ([Cal Barton - D6bPd67bgps @ 00:07:26], so asks here run as 25-50% steps.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: pull_type_confirmation_script) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Write the short phone script you will use to confirm whether a limit increase request triggers a soft or hard) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (pull. List the exact page phrases that will make you back out of an online request before submitting anything.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Script: ask which pull applies before submitting, because 30 seconds of asking saves you an inquiry [Bella) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Sloan Enterprises - 2sUP7XrGRgM @ 00:07:12]. Online, back out if the page says 'credit check', 'review your credit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (report', 'detailed credit evaluation', or 'consent to obtain your credit report'. After any denial, read the adverse-action) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (reason before planning the next ask.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: cycling_limits_and_exposure_caps) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Set your monthly credit cycling ceiling for each issuer and the maximum charge as a share of the line. Record) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (each issuer's approximate exposure cap against your income and note any limit you would lower to make room for a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (new card.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Cycling stays at one to three times per month with each charge under 70% of the line [Colin Matthew -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (gTpUtrhQsnM @ 00:12:28], and Capital One gets the least, since it cares most about cycling. Exposure caps run about) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (50% of income at Chase and 35% at Amex; cutting a Sapphire from $25K to $10K opened room for a $30K Ink.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 358.82 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 327.17 Tm (Every card appears in the stack inventory with limit and expiry; each 0% expiry has a named landing card or transfer) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (fallback; at least three banks are in rotation; the charge-card share matches a cash conversion cycle near 30 days; and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (each issuer has a dated limit increase request with confirmed pull type.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 274.50 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 242.85 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.62 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.40 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (afterward. Include the ask size you plan, either a large multiple or a smaller percentage step, and justify your choice.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Amex at day 60 then every 90 days, Discover every 30 days, and Navy Federal at 190 to 195 days rather than) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (181. Cal Barton climbed Navy Federal from $10K in January 2020 to $66K in February 2024 in roughly $8K steps) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm ([Cal Barton - D6bPd67bgps @ 00:07:26], so asks here run as 25-50% steps.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: pull_type_confirmation_script) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Write the short phone script you will use to confirm whether a limit increase request triggers a soft or hard) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (pull. List the exact page phrases that will make you back out of an online request before submitting anything.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Script: ask which pull applies before submitting, because 30 seconds of asking saves you an inquiry [Bella) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Sloan Enterprises - 2sUP7XrGRgM @ 00:07:12]. Online, back out if the page says 'credit check', 'review your credit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (report', 'detailed credit evaluation', or 'consent to obtain your credit report'. After any denial, read the adverse-action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (reason before planning the next ask.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: cycling_limits_and_exposure_caps) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Set your monthly credit cycling ceiling for each issuer and the maximum charge as a share of the line. Record) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (each issuer's approximate exposure cap against your income and note any limit you would lower to make room for a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (new card.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Cycling stays at one to three times per month with each charge under 70% of the line [Colin Matthew -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (gTpUtrhQsnM @ 00:12:28], and Capital One gets the least, since it cares most about cycling. Exposure caps run about) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (50% of income at Chase and 35% at Amex; cutting a Sapphire from $25K to $10K opened room for a $30K Ink.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 404.50 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 372.85 Tm (Every card appears in the stack inventory with limit and expiry; each 0% expiry has a named landing card or transfer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 357.62 Tm (fallback; at least three banks are in rotation; the charge-card share matches a cash conversion cycle near 30 days; and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 342.40 Tm (each issuer has a dated limit increase request with confirmed pull type.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 320.17 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 288.52 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 266.30 Tm (Write-in workspace) Tj ET
+q 0 0 0 RG 54.00 94.65 504.00 140.00 re S Q
+0.6 w 62.00 214.65 m 550.00 214.65 l S
+0.6 w 62.00 194.65 m 550.00 194.65 l S
+0.6 w 62.00 174.65 m 550.00 174.65 l S
+0.6 w 62.00 154.65 m 550.00 154.65 l S
+0.6 w 62.00 134.65 m 550.00 134.65 l S
+0.6 w 62.00 114.65 m 550.00 114.65 l S
+BT /F0 10 Tf 1 0 0 1 54.00 79.65 Tm (Statutory & source citations) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 8 of 82) Tj ET
 endstream
 endobj
@@ -360,19 +362,11 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 607 >>
+<< /Length 254 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
-0.6 w 62.00 696.00 m 550.00 696.00 l S
-0.6 w 62.00 676.00 m 550.00 676.00 l S
-0.6 w 62.00 656.00 m 550.00 656.00 l S
-0.6 w 62.00 636.00 m 550.00 636.00 l S
-0.6 w 62.00 616.00 m 550.00 616.00 l S
-0.6 w 62.00 596.00 m 550.00 596.00 l S
-BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 716.00 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 283.32 30 Td (Page 9 of 82) Tj ET
 endstream
 endobj
@@ -380,7 +374,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 25 0 R >>
 endobj
 25 0 obj
-<< /Length 3576 >>
+<< /Length 3945 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -389,35 +383,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-03) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (3) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Build the documentation, spend curve, and points-exit plan that let an operator survive an Amex financial review, then) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (decide whether Spark Cash Plus or Venture X Business earns its fee and personal-credit footprint in the stack.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Q5-Q6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 431.40 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 399.75 Tm (Pull six months of statements before starting; the velocity baseline and trigger audit depend on actual numbers, not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (memory.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Assemble the documentation kit now, while there is no 14-day clock running.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Treat Membership Rewards as exposed value until transferred to the redemption it is meant for.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Run the Spark break-even with real projected business spend: inventory, software, ads, and other unavoidable costs.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Write the exit strategy before the first Spark swipe, assuming the full statement must clear every month.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 301.40 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 269.75 Tm (Name: spend_velocity_baseline) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Prompt: Calculate your average monthly Amex spend over the past six months and identify the largest single-month) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (jump. Write the ramp schedule you will follow for any planned increase, and note when you will call ahead before a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (large purchase.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Example: High-velocity spending sat behind 65% of financial reviews across 20 data points [Cal Barton -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (0pnnp262mLg @ 00:12:07], and spend above the six-month average raises a flag. Current average is $4,000, so the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (ramp runs 5K, then 10K, then 15K across months, with a call to Amex before any massive purchase rather than after) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (the decline.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: review_trigger_audit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: Audit your recent activity against the known review triggers: returned payments, repeated spending power) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (checks, limit cycling, cash-like purchases, large transfers to others, and stated income you cannot prove. Mark each as) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (clean, at risk, or active.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Build the documentation, spend curve, and points-exit plan that let an operator survive an Amex financial review, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (decide whether Spark Cash Plus or Venture X Business earns its fee and personal-credit footprint in the stack.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 539.15 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Q5-Q6) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 485.27 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 453.62 Tm (Pull six months of statements before starting; the velocity baseline and trigger audit depend on actual numbers, not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (memory.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Assemble the documentation kit now, while there is no 14-day clock running.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Treat Membership Rewards as exposed value until transferred to the redemption it is meant for.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Run the Spark break-even with real projected business spend: inventory, software, ads, and other unavoidable costs.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Write the exit strategy before the first Spark swipe, assuming the full statement must clear every month.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 355.27 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Name: spend_velocity_baseline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Prompt: Calculate your average monthly Amex spend over the past six months and identify the largest single-month) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (jump. Write the ramp schedule you will follow for any planned increase, and note when you will call ahead before a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (large purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Example: High-velocity spending sat behind 65% of financial reviews across 20 data points [Cal Barton -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (0pnnp262mLg @ 00:12:07], and spend above the six-month average raises a flag. Current average is $4,000, so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (ramp runs 5K, then 10K, then 15K across months, with a call to Amex before any massive purchase rather than after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (the decline.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: review_trigger_audit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Audit your recent activity against the known review triggers: returned payments, repeated spending power) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (checks, limit cycling, cash-like purchases, large transfers to others, and stated income you cannot prove. Mark each as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (clean, at risk, or active.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Spending power gets checked once this week, below the more-than-three-times-a-day pattern people claim) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (can trigger a review [CardRight - RqEu9gdaauI @ 00:00:58]. No PayPal, Cash App, Square or Venmo transfers run) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (through Amex; family money moves through Amex Send and Split. Stated income matches tax returns. Gift card) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 10 of 82) Tj ET
 endstream
 endobj
@@ -425,53 +420,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 27 0 R >>
 endobj
 27 0 obj
-<< /Length 5399 >>
+<< /Length 5314 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Spending power gets checked once this week, below the more-than-three-times-a-day pattern people claim) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (can trigger a review [CardRight - RqEu9gdaauI @ 00:00:58]. No PayPal, Cash App, Square or Venmo transfers run) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (through Amex; family money moves through Amex Send and Split. Stated income matches tax returns. Gift card) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (purchases are marked at risk and paused.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: income_documentation_kit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Assemble the documents you could submit within the review window: recent bank statements, pay stubs, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (tax returns or transcripts. Record where each file lives, how quickly you can produce it, and whether it supports the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (income you reported.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: The Amex letter allows 14 days from its date before additional credit actions, up to cancellation [RJ) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Financial - vfXgcEGNVuM @ 00:04:13]. Two-thirds of reviewed cases asked for two months of bank statements or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (two pay stubs, so both sit in one folder. Last year's tax return is ready too, since refusing it practically guarantees a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (shutdown.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: same_day_response_protocol) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: Write the step-by-step protocol you will follow the day a financial review notice arrives. Include which phone) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (number you will dial, what you will send, how you will handle numbers that look unfavorable, and when you will) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (request goodwill.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: Call the same day using the number on the back of the card, not the one in the voicemail, which protects) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (against spoofing [Colin Matthew - xZwOSYlOyVc @ 00:03:29]. Send exactly what is asked and submit even if the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (numbers are off. After weeks frozen on a card with an $800 or $900 fee, request a goodwill credit.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: points_exposure_and_exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Record your current Membership Rewards balance and the redemptions you actually plan to make. Describe) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (when you will transfer points out ahead of any possible shutdown, and how much you are willing to leave exposed if) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (accounts close suddenly.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: One cardholder lost all nine cards and only kept value because 580,000 points were moved out in time [Cal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Barton - sVToTQaS_Dw @ 00:04:50]. When Amex shuts accounts down, it takes all the points. With 210,000 points) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (on hand, the planned redemptions transfer out now, leaving no more than 30,000 exposed while any review remains) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (possible.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Name: payment_bank_switch_checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Prompt: If you are changing the bank account that pays your cards, list each verification step before the switch. Include) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (routing and account numbers, available balance, confirmation the payment cleared at both banks, and the autopays still) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (tied to the old account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Example: Routing number, account number and available balance get verified before the first payment from the new) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (bank [Cal Barton - 3dq0zRBwn8E @ 00:10:02]. The payment is confirmed cleared at both banks, since returned) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (payments are a review trigger. The old account stays open until every autopay, including three card autopays and the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (phone bill, has moved.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: spark_break_even_math) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Estimate your annual business spend that would run through Spark Cash Plus and calculate the break-even) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (against its annual fee. Compare the net result against a no-fee flat-rate card and note whether you reach the fee refund) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (purchases are marked at risk and paused.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: income_documentation_kit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Assemble the documents you could submit within the review window: recent bank statements, pay stubs, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (tax returns or transcripts. Record where each file lives, how quickly you can produce it, and whether it supports the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (income you reported.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: The Amex letter allows 14 days from its date before additional credit actions, up to cancellation [RJ) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Financial - vfXgcEGNVuM @ 00:04:13]. Two-thirds of reviewed cases asked for two months of bank statements or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (two pay stubs, so both sit in one folder. Last year's tax return is ready too, since refusing it practically guarantees a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (shutdown.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: same_day_response_protocol) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Write the step-by-step protocol you will follow the day a financial review notice arrives. Include which phone) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (number you will dial, what you will send, how you will handle numbers that look unfavorable, and when you will) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (request goodwill.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: Call the same day using the number on the back of the card, not the one in the voicemail, which protects) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (against spoofing [Colin Matthew - xZwOSYlOyVc @ 00:03:29]. Send exactly what is asked and submit even if the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (numbers are off. After weeks frozen on a card with an $800 or $900 fee, request a goodwill credit.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: points_exposure_and_exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Record your current Membership Rewards balance and the redemptions you actually plan to make. Describe) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (when you will transfer points out ahead of any possible shutdown, and how much you are willing to leave exposed if) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (accounts close suddenly.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: One cardholder lost all nine cards and only kept value because 580,000 points were moved out in time [Cal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Barton - sVToTQaS_Dw @ 00:04:50]. When Amex shuts accounts down, it takes all the points. With 210,000 points) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (on hand, the planned redemptions transfer out now, leaving no more than 30,000 exposed while any review remains) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (possible.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: payment_bank_switch_checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: If you are changing the bank account that pays your cards, list each verification step before the switch. Include) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (routing and account numbers, available balance, confirmation the payment cleared at both banks, and the autopays still) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (tied to the old account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Routing number, account number and available balance get verified before the first payment from the new) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (bank [Cal Barton - 3dq0zRBwn8E @ 00:10:02]. The payment is confirmed cleared at both banks, since returned) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (payments are a review trigger. The old account stays open until every autopay, including three card autopays and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (phone bill, has moved.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: spark_break_even_math) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Estimate your annual business spend that would run through Spark Cash Plus and calculate the break-even) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (against its annual fee. Compare the net result against a no-fee flat-rate card and note whether you reach the fee refund) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (threshold.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Break-even is $7,500 a year to cover the $150 fee, and about $30,000 a year to beat no-fee 1.5% cards, where) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (both net $450 [Ask Sebby Business - x9-GMvg8lPA @ 00:02:10]. Projected spend of $90,000 nets $1,650 after the fee;) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 11 of 82) Tj ET
 endstream
 endobj
@@ -479,47 +474,43 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 29 0 R >>
 endobj
 29 0 obj
-<< /Length 4659 >>
+<< /Length 4216 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (threshold.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Break-even is $7,500 a year to cover the $150 fee, and about $30,000 a year to beat no-fee 1.5% cards, where) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (both net $450 [Ask Sebby Business - x9-GMvg8lPA @ 00:02:10]. Projected spend of $90,000 nets $1,650 after the fee;) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (the fee only refunds once yearly spend reaches $150,000. Inventory, software, and ad spend all route through the card.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: personal_reporting_and_524_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Before applying for a Spark product, count your Chase 5/24 slots and list any planned stacking applications.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Note how personal credit reporting and the bureau pulls involved would affect those plans and your utilization if a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (balance reports before payment.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: Spark pulls all three personal bureaus and its personal reporting adds the card to the 5/24 tally [Just Money) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Ish - Zu5102EGxLc @ 00:03:20]. At 3/24 with an Ink planned, Spark waits. HowToCredit warns a $5,000 charge on a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm ($10,000 line reads as 50% utilization even with the minimum paid, so balances get paid before the statement reports.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: spark_ramp_and_exit_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Describe how you will ramp spend on a new no-preset-limit Spark card over its first two months. Write the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (exit strategy for the capital you deploy, including how each statement gets cleared and what happens if revenue stalls.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Spend ramps over the first month or two instead of dropping 50k in month one, since Capital One scrutinizes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (early activity against a limit it does not disclose [Ask Sebby Business - x9-GMvg8lPA @ 00:01:34]. The $100,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (TikTok-live case failed without pressure-testing or an exit and sat at roughly 20% interest. Every statement clears from) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (existing revenue.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: miles_conversion_and_banker_relationship) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Decide whether your Spark rewards stay as cash or convert into Capital One miles for partner transfers.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Record the redemption you are targeting, its cash value, and how you will use an assigned banker or card controls to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (protect the account.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: The two-card setup turned $1,320 of Spark cash back into 132,000 miles, moved as 130,000 Singapore miles) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (for an ~$8,500 JFK to Singapore saver seat [Ask Sebby Business - x9-GMvg8lPA @ 00:06:34]. Ryan Maya keeps the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (banker's cell number for problems and new lines. Single-use virtual cards and per-employee limits keep low spenders) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (carrying less risk.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 267.47 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (The velocity baseline and ramp schedule are written; every review trigger is marked clean, at risk, or active; the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (documentation kit can be produced within 14 days; points exposure has a stated ceiling; the Spark break-even and 5/24) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (count are calculated; and a written exit plan covers every dollar of planned Spark spend.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 183.15 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 151.50 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 129.27 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 107.05 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (the fee only refunds once yearly spend reaches $150,000. Inventory, software, and ad spend all route through the card.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: personal_reporting_and_524_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Before applying for a Spark product, count your Chase 5/24 slots and list any planned stacking applications.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Note how personal credit reporting and the bureau pulls involved would affect those plans and your utilization if a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (balance reports before payment.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Spark pulls all three personal bureaus and its personal reporting adds the card to the 5/24 tally [Just Money) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Ish - Zu5102EGxLc @ 00:03:20]. At 3/24 with an Ink planned, Spark waits. HowToCredit warns a $5,000 charge on a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm ($10,000 line reads as 50% utilization even with the minimum paid, so balances get paid before the statement reports.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: spark_ramp_and_exit_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Describe how you will ramp spend on a new no-preset-limit Spark card over its first two months. Write the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (exit strategy for the capital you deploy, including how each statement gets cleared and what happens if revenue stalls.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Spend ramps over the first month or two instead of dropping 50k in month one, since Capital One scrutinizes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (early activity against a limit it does not disclose [Ask Sebby Business - x9-GMvg8lPA @ 00:01:34]. The $100,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (TikTok-live case failed without pressure-testing or an exit and sat at roughly 20% interest. Every statement clears from) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (existing revenue.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: miles_conversion_and_banker_relationship) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Decide whether your Spark rewards stay as cash or convert into Capital One miles for partner transfers.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Record the redemption you are targeting, its cash value, and how you will use an assigned banker or card controls to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (protect the account.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: The two-card setup turned $1,320 of Spark cash back into 132,000 miles, moved as 130,000 Singapore miles) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (for an ~$8,500 JFK to Singapore saver seat [Ask Sebby Business - x9-GMvg8lPA @ 00:06:34]. Ryan Maya keeps the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (banker's cell number for problems and new lines. Single-use virtual cards and per-employee limits keep low spenders) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (carrying less risk.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 313.15 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (The velocity baseline and ramp schedule are written; every review trigger is marked clean, at risk, or active; the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (documentation kit can be produced within 14 days; points exposure has a stated ceiling; the Spark break-even and 5/24) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (count are calculated; and a written exit plan covers every dollar of planned Spark spend.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 228.82 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 197.17 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 174.95 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 12 of 82) Tj ET
 endstream
 endobj
@@ -547,7 +538,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 33 0 R >>
 endobj
 33 0 obj
-<< /Length 3779 >>
+<< /Length 4070 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -556,35 +547,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-04) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (4) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Turn the Amex Plum into a deliberate float instrument and build the Chase Ink entry rung without wasting a bonus.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (Every dollar gets one mode, either early-pay discount or full 60-day float, every large charge is confirmed before it is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (swiped, and every Ink application clears the 24-month card count first.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q7-Q8) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Pull your last three statements and mark each statement close date before planning any Plum purchase.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (Assign every planned Plum dollar to exactly one mode, early-pay discount or full 60-day float, and never mix them.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Only buy what cash on hand already covers, because interest after day 60 can wipe out the entire trade.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Count every card opened in the last 24 months, including authorized-user accounts, before touching a Chase Ink) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (application.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Log every office-store gift card purchase the same day, with PIN, balance check, photos, and a non-round total.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: plum_float_window_map) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Map the Plum float window against your statement calendar. Record the statement close date, the purchase) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (date you will target, the 60-day payment deadline, and the total days of zero-interest float you expect before any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (interest begins to accrue on inventory.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Statement closes on the 3rd; Q4 inventory is bought that same day, so the charge rides a full cycle plus 60) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (days. Stephen Smith reads this as roughly 90 days of 0% on inventory [Stephen Smith - zOrHXaEEgxk @ 00:10:51].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Deadline logged on the shared calendar with a reminder set ten days earlier to confirm cash is staged.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: plum_mode_per_dollar) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: For each planned Plum charge, choose one mode: pay within 10 days for the 1.5 percent discount, or float the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (full 60 days. Write the dollar amount assigned to each mode and the reason float beats the discount for that purchase.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Example: $20,000 of supplier invoices paid early inside the 10-day window to capture 1.5 percent, about $300; $8,000) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Turn the Amex Plum into a deliberate float instrument and build the Chase Ink entry rung without wasting a bonus.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (Every dollar gets one mode, either early-pay discount or full 60-day float, every large charge is confirmed before it is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (swiped, and every Ink application clears the 24-month card count first.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q7-Q8) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Pull your last three statements and mark each statement close date before planning any Plum purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (Assign every planned Plum dollar to exactly one mode, early-pay discount or full 60-day float, and never mix them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Only buy what cash on hand already covers, because interest after day 60 can wipe out the entire trade.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Count every card opened in the last 24 months, including authorized-user accounts, before touching a Chase Ink) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (application.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Log every office-store gift card purchase the same day, with PIN, balance check, photos, and a non-round total.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: plum_float_window_map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Map the Plum float window against your statement calendar. Record the statement close date, the purchase) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (date you will target, the 60-day payment deadline, and the total days of zero-interest float you expect before any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (interest begins to accrue on inventory.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Statement closes on the 3rd; Q4 inventory is bought that same day, so the charge rides a full cycle plus 60) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (days. Stephen Smith reads this as roughly 90 days of 0% on inventory [Stephen Smith - zOrHXaEEgxk @ 00:10:51].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Deadline logged on the shared calendar with a reminder set ten days earlier to confirm cash is staged.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: plum_mode_per_dollar) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: For each planned Plum charge, choose one mode: pay within 10 days for the 1.5 percent discount, or float the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (full 60 days. Write the dollar amount assigned to each mode and the reason float beats the discount for that purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Example: $20,000 of supplier invoices paid early inside the 10-day window to capture 1.5 percent, about $300; $8,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (of Q4 inventory floated the full 60 days because sell-through cash arrives in week seven. Jake Broe equates skipping) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (the discount to roughly an 18 percent APR on top of the 250 dollar fee [Jake Broe - UdDb_X5YHDI @ 00:06:47].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (Name: plum_fee_breakeven) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 14 of 82) Tj ET
 endstream
 endobj
@@ -592,53 +584,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 35 0 R >>
 endobj
 35 0 obj
-<< /Length 5560 >>
+<< /Length 5456 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (of Q4 inventory floated the full 60 days because sell-through cash arrives in week seven. Jake Broe equates skipping) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (the discount to roughly an 18 percent APR on top of the 250 dollar fee [Jake Broe - UdDb_X5YHDI @ 00:06:47].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: plum_fee_breakeven) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Calculate your Plum fee breakeven. Enter projected annual early-paid spend, multiply by 1.5 percent, subtract) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (the 250 dollar fee charged from year two, and state whether your realistic volume clears the breakeven line with margin) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (to spare for the coming year.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Projected early-paid spend is $48,000, returning $720 at 1.5 percent; minus the $250 fee nets $470. Daniel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Shepherd puts breakeven at a little over $16,600 of early-paid spend [Daniel Shepherd - a0APMJagyzA @ 00:02:54],) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (so this volume clears it nearly three times over. Year one fee is waived, so the first-year net is the full $720.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: plum_vs_blue_business_cash) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Compare the always-paid-early Plum against the no-fee Blue Business Cash at your actual annual spend. Show) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (the cash returned by each card net of fees and note the spend level where the Plum finally catches up. Include employee) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (card spend in totals.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: At $90,000 a year, the Blue Business Cash pays 2% on $50,000 \($1,000\) plus 1% on $40,000 \($400\), totaling) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ($1,400. The Plum pays $1,350 minus $250, netting $1,100. Jake Broe finds both cards return $2,000 only at $150,000) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm ([Jake Broe - UdDb_X5YHDI @ 00:11:55], so the Blue Business Cash stays primary below that.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: large_ticket_capacity_check) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Before any large charge on a no-preset-limit card, record the purchase amount, the date you called the issuer,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (the representative's confirmation, and a fallback card ready in case the transaction is still declined or flagged for review) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (at checkout.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: A $14,000 equipment order is planned for the 12th. Called Amex on the 10th and the representative noted the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (charge for pre-authorization, following Jake Broe's practice of calling ahead on a charge card [Jake Broe -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (UdDb_X5YHDI @ 00:04:37]. Because purchasing capacity can vary and transactions may still be declined, the Ink) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Premier sits ready as backup.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Name: amex_slot_inventory) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Prompt: List every Amex card you hold across personal and business profiles, tagging each as credit or charge. Count) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (remaining credit-card and charge-card slots and confirm the Plum or any new no-preset-limit card lands in an open slot) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (before you submit the application.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Example: Held: Blue Business Plus, Blue Business Cash, and personal Blue Cash Preferred, so three credit-card slots) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (used and one remaining; zero charge cards. Under the rule of four credit cards and up to ten charge cards, the Plum sits) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (in a charge-card slot [u2 credit consulting - UYH3UwJ9oOM @ 00:03:53]. Existing relationship should support a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (soft-pull-only approval.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: five_24_count) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Count every card opened in the last 24 months from any issuer, including authorized-user accounts and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (personally reporting business cards. Enter the total, the date the oldest account falls off, and whether you sit under five) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (before any Chase Ink application.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Four accounts in 24 months: two personal cards, one authorized-user card, and a Spark Cash Plus that reports) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (personally and counts toward the tally. The oldest falls off in March, so an Ink application stays possible now while) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Calculate your Plum fee breakeven. Enter projected annual early-paid spend, multiply by 1.5 percent, subtract) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (the 250 dollar fee charged from year two, and state whether your realistic volume clears the breakeven line with margin) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (to spare for the coming year.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Projected early-paid spend is $48,000, returning $720 at 1.5 percent; minus the $250 fee nets $470. Daniel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Shepherd puts breakeven at a little over $16,600 of early-paid spend [Daniel Shepherd - a0APMJagyzA @ 00:02:54],) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (so this volume clears it nearly three times over. Year one fee is waived, so the first-year net is the full $720.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: plum_vs_blue_business_cash) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Compare the always-paid-early Plum against the no-fee Blue Business Cash at your actual annual spend. Show) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (the cash returned by each card net of fees and note the spend level where the Plum finally catches up. Include employee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (card spend in totals.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: At $90,000 a year, the Blue Business Cash pays 2% on $50,000 \($1,000\) plus 1% on $40,000 \($400\), totaling) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm ($1,400. The Plum pays $1,350 minus $250, netting $1,100. Jake Broe finds both cards return $2,000 only at $150,000) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm ([Jake Broe - UdDb_X5YHDI @ 00:11:55], so the Blue Business Cash stays primary below that.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: large_ticket_capacity_check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Before any large charge on a no-preset-limit card, record the purchase amount, the date you called the issuer,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (the representative's confirmation, and a fallback card ready in case the transaction is still declined or flagged for review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (at checkout.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: A $14,000 equipment order is planned for the 12th. Called Amex on the 10th and the representative noted the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (charge for pre-authorization, following Jake Broe's practice of calling ahead on a charge card [Jake Broe -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (UdDb_X5YHDI @ 00:04:37]. Because purchasing capacity can vary and transactions may still be declined, the Ink) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Premier sits ready as backup.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Name: amex_slot_inventory) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Prompt: List every Amex card you hold across personal and business profiles, tagging each as credit or charge. Count) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (remaining credit-card and charge-card slots and confirm the Plum or any new no-preset-limit card lands in an open slot) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (before you submit the application.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Example: Held: Blue Business Plus, Blue Business Cash, and personal Blue Cash Preferred, so three credit-card slots) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (used and one remaining; zero charge cards. Under the rule of four credit cards and up to ten charge cards, the Plum sits) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (in a charge-card slot [u2 credit consulting - UYH3UwJ9oOM @ 00:03:53]. Existing relationship should support a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (soft-pull-only approval.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Name: five_24_count) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Prompt: Count every card opened in the last 24 months from any issuer, including authorized-user accounts and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (personally reporting business cards. Enter the total, the date the oldest account falls off, and whether you sit under five) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (before any Chase Ink application.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Four accounts in 24 months: two personal cards, one authorized-user card, and a Spark Cash Plus that reports) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (personally and counts toward the tally. The oldest falls off in March, so an Ink application stays possible now while) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (under five [Just Money Ish - 04bDgAQcsYs @ 00:02:03]. Any additional personal card waits until after the Ink) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (approval.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: ink_bonus_card_choice) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 15 of 82) Tj ET
 endstream
 endobj
@@ -646,46 +638,42 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 37 0 R >>
 endobj
 37 0 obj
-<< /Length 4275 >>
+<< /Length 3929 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (under five [Just Money Ish - 04bDgAQcsYs @ 00:02:03]. Any additional personal card waits until after the Ink) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (approval.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: ink_bonus_card_choice) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Decide whether the Ink Cash or Ink Unlimited earns your welcome bonus, since only one pays. Record the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (current offer, required spend and window, your planned spend sources, and why that card's earning structure fits your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (business better than the other.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Example: Choosing the Ink Cash for the 100,000-point offer on $8,000 in 4 months, because phone, internet and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (office-supply spend fills the 5x bucket. Chase pays the welcome bonus on only one of the two cards [Miles with Mary -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Points & Miles Travel - z45WdojPWE8 @ 00:07:21]. Spend sources: quarterly software renewals, phone autopay, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (a planned printer purchase.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Name: ink_cash_5x_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Prompt: Plan your Ink Cash 5x spend against the $25,000 annual cap. List monthly phone and internet bills,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (office-supply store purchases, and any fee-free gift cards, then project the points earned toward the 125,000-point) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (ceiling for the year and note the remaining gap.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Example: Phone and internet autopay run $310 a month, about $3,720 a year. Office-store purchases add $1,200 in one) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (month for 6,000 points, matching the Staples or Office Depot result [Leen on Travel - zK3uQ4upb_4 @ 00:00:43].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Adding printer and supply purchases, projected total is $9,000 at 5x, or 45,000 points, leaving $16,000 of cap for later) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (quarters.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: gift_card_hygiene_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Log every office-store gift card purchase with date, store, card amount, PIN set, balance verified, and receipt) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (photographed. Confirm the order total does not end in 000 and the gift card mall address was typed fully into the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (browser bar every single time.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: March 6, Staples: two $200 Visa gift cards plus a pack of gum, bringing the total to $401.89 so it never ends) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (in 000 [Leen on Travel - zK3uQ4upb_4 @ 00:01:15]. PINs set, balances verified, both sides photographed, receipt) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (saved, since a past claim replacement took about six weeks. Address typed fully, not clicked.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Do not place a single Plum or Ink charge until every planned dollar has one assigned mode, the 60-day deadline is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (calendared with cash already on hand, large tickets are pre-cleared with the issuer, and the 24-month card count sits) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 220.60 Tm (under five.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 198.37 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 166.72 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 144.50 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 122.27 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Decide whether the Ink Cash or Ink Unlimited earns your welcome bonus, since only one pays. Record the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (current offer, required spend and window, your planned spend sources, and why that card's earning structure fits your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (business better than the other.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Example: Choosing the Ink Cash for the 100,000-point offer on $8,000 in 4 months, because phone, internet and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (office-supply spend fills the 5x bucket. Chase pays the welcome bonus on only one of the two cards [Miles with Mary -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Points & Miles Travel - z45WdojPWE8 @ 00:07:21]. Spend sources: quarterly software renewals, phone autopay, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (a planned printer purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Name: ink_cash_5x_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Prompt: Plan your Ink Cash 5x spend against the $25,000 annual cap. List monthly phone and internet bills,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (office-supply store purchases, and any fee-free gift cards, then project the points earned toward the 125,000-point) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (ceiling for the year and note the remaining gap.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Example: Phone and internet autopay run $310 a month, about $3,720 a year. Office-store purchases add $1,200 in one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (month for 6,000 points, matching the Staples or Office Depot result [Leen on Travel - zK3uQ4upb_4 @ 00:00:43].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Adding printer and supply purchases, projected total is $9,000 at 5x, or 45,000 points, leaving $16,000 of cap for later) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (quarters.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Name: gift_card_hygiene_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Prompt: Log every office-store gift card purchase with date, store, card amount, PIN set, balance verified, and receipt) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (photographed. Confirm the order total does not end in 000 and the gift card mall address was typed fully into the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (browser bar every single time.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Example: March 6, Staples: two $200 Visa gift cards plus a pack of gum, bringing the total to $401.89 so it never ends) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (in 000 [Leen on Travel - zK3uQ4upb_4 @ 00:01:15]. PINs set, balances verified, both sides photographed, receipt) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (saved, since a past claim replacement took about six weeks. Address typed fully, not clicked.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 328.37 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (Do not place a single Plum or Ink charge until every planned dollar has one assigned mode, the 60-day deadline is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (calendared with cash already on hand, large tickets are pre-cleared with the issuer, and the 24-month card count sits) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (under five.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 244.05 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 212.40 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 190.17 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 16 of 82) Tj ET
 endstream
 endobj
@@ -713,7 +701,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 41 0 R >>
 endobj
 41 0 obj
-<< /Length 3453 >>
+<< /Length 3763 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -722,35 +710,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-05) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (5) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Capture the largest available Business Gold offer, land the minimum spend on real expenses, route 4x categories) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (correctly, and layer portal cashback, card-linked offers, and card earn on one checkout with tracking evidence saved for) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (every order.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q9-Q10) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Check the offer through a private window, VPN browser, and the pre-approval tool before accepting anything below) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (the top figure.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Schedule big real expenses into the three-month window so minimum spend lands naturally without a tax payment) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (crossing the line.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Confirm the merchant type qualifies for 4x before routing spend, and verify each credit is live before counting it.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Set the Rakuten payout currency before each quarterly date and confirm your status before choosing Bilt.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Disable ad blockers, use only portal-listed codes, and screenshot every confirmation page before closing the browser) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (tab.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 255.72 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Name: bg_offer_hunt) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (Prompt: Record the Business Gold offer you will accept. Note the figure shown publicly, the figure surfaced through) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (private browsing, VPN browsers, or the pre-approval tool, and whether the offer carries lifetime language that blocks a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm (second bonus on this product later.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Example: The public offer showed 100,000 points. Loading a referral link in Opera's private browser with the built-in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (VPN surfaced 200,000 [Phillip Pak - Ye64oVq2FgU @ 00:00:39], and the pre-approval tool confirmed the targeted) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (amount before applying. Terms show no lifetime language. Following Phillip Pak's rule, nothing under 200,000 gets) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (accepted on this card.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (Name: bg_minimum_spend_timing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (Type: textarea) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Capture the largest available Business Gold offer, land the minimum spend on real expenses, route 4x categories) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (correctly, and layer portal cashback, card-linked offers, and card earn on one checkout with tracking evidence saved for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (every order.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q9-Q10) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Check the offer through a private window, VPN browser, and the pre-approval tool before accepting anything below) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (the top figure.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Schedule big real expenses into the three-month window so minimum spend lands naturally without a tax payment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (crossing the line.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Confirm the merchant type qualifies for 4x before routing spend, and verify each credit is live before counting it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Set the Rakuten payout currency before each quarterly date and confirm your status before choosing Bilt.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 347.05 Tm (Disable ad blockers, use only portal-listed codes, and screenshot every confirmation page before closing the browser) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 331.82 Tm (tab.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 309.60 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Name: bg_offer_hunt) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (Prompt: Record the Business Gold offer you will accept. Note the figure shown publicly, the figure surfaced through) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (private browsing, VPN browsers, or the pre-approval tool, and whether the offer carries lifetime language that blocks a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm (second bonus on this product later.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Example: The public offer showed 100,000 points. Loading a referral link in Opera's private browser with the built-in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (VPN surfaced 200,000 [Phillip Pak - Ye64oVq2FgU @ 00:00:39], and the pre-approval tool confirmed the targeted) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (amount before applying. Terms show no lifetime language. Following Phillip Pak's rule, nothing under 200,000 gets) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (accepted on this card.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (Name: bg_minimum_spend_timing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Prompt: Map how the $15,000 minimum spend in three months will land naturally. List each large expense, its) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (expected date and amount, and confirm that a tax payment is never the purchase that crosses the threshold. If spend is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (low, record the expense you will wait for.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 18 of 82) Tj ET
 endstream
 endobj
@@ -758,53 +747,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 43 0 R >>
 endobj
 43 0 obj
-<< /Length 5619 >>
+<< /Length 5630 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Prompt: Map how the $15,000 minimum spend in three months will land naturally. List each large expense, its) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (expected date and amount, and confirm that a tax payment is never the purchase that crosses the threshold. If spend is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (low, record the expense you will wait for.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Application waits until the roof repair is quoted, so the $15,000 lands naturally [The Rewards Master -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (qjuRrg-ROGg @ 00:02:50]. Month one: $9,200 roof repair. Month two: $4,100 software and advertising. Month three:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm ($1,900 supplies push spend past the threshold. The quarterly tax payment posts in month two, never as the crossing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (purchase.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: tax_payment_net_return) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: If you route a tax payment toward the bonus, record the bill amount, the processing fee percentage, the bonus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (return percentage, and the net return after fees, so the real yield is visible before you pay. Note which processor you) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (will use.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Example: A $7,000 estimated tax bill goes on the Business Gold toward the bonus. The bonus return works out to 30) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (percent, minus a 3 percent processing fee, for a 27 percent net return [Spencer Johnson - Fk75okyk2W4 @ 00:07:28].) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Processing fee of $210 is logged as a cost, and the payment is scheduled mid-window.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: four_x_category_routing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Identify the top two Business Gold categories your spend will hit each cycle. Confirm merchant types qualify,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (noting gas exclusions at supermarkets, superstores and warehouse clubs, and track cumulative 4x spend against the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm ($150,000 calendar-year cap, including all employee card spend.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: Top two categories are software and advertising. Website hosting moved off the Blue Business Plus at 2x) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (after Points with Phillip described the same mistake [Points with Phillip - nZSZ4gP-QwI @ 00:02:04]. Fuel at a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (warehouse club is excluded, so it goes elsewhere. Year-to-date 4x spend sits at $41,000 against the $150,000 cap.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Name: monthly_credit_harvest) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Prompt: Plan how the $20 monthly credit will be captured without opening new subscriptions. Name the merchant, the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (exact purchase, and the method, then calculate the effective annual fee after twelve months of successful credit capture.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Confirm the credit is live on the account first.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Example: Each month a $20 Amazon gift card is bought on Staples.com, not Office Depot.com, which runs through a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (third party [Leen on Travel - TvJBiMpMRhw @ 00:01:33]. Twelve months of $20 equals $240, bringing the $375 fee) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (down to $135. Credit confirmed live on the account dashboard before the first purchase was counted.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Name: keep_or_cancel_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Prompt: Decide whether the Business Gold earns its keep after year one. Compare annual 4x points earned on real) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (spend against what the Blue Business Plus would earn on the same spend, then net the effective fee. Record the keep or) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (cancel verdict and date.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Example: Real 4x spend runs $12,000 a year, earning 48,000 points versus 24,000 on the Blue Business Plus at 2x. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (extra 24,000 points must beat a $135 effective fee. Daniel Shepherd warns the card loses when 4x spend is low, so look) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (at actual spending [Daniel Shepherd - 9mXtEwhakHo @ 00:15:00]. Verdict: keep, reviewed every renewal.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Name: rakuten_payout_currency) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Prompt: Record your Rakuten payout currency before each quarterly payout date in February, May, August and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (November. Note whether you hold an MR-earning card, the conversion rate you will receive, and your Bilt status if) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Application waits until the roof repair is quoted, so the $15,000 lands naturally [The Rewards Master -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (qjuRrg-ROGg @ 00:02:50]. Month one: $9,200 roof repair. Month two: $4,100 software and advertising. Month three:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm ($1,900 supplies push spend past the threshold. The quarterly tax payment posts in month two, never as the crossing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (purchase.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: tax_payment_net_return) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: If you route a tax payment toward the bonus, record the bill amount, the processing fee percentage, the bonus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (return percentage, and the net return after fees, so the real yield is visible before you pay. Note which processor you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (will use.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: A $7,000 estimated tax bill goes on the Business Gold toward the bonus. The bonus return works out to 30) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (percent, minus a 3 percent processing fee, for a 27 percent net return [Spencer Johnson - Fk75okyk2W4 @ 00:07:28].) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Processing fee of $210 is logged as a cost, and the payment is scheduled mid-window.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: four_x_category_routing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Identify the top two Business Gold categories your spend will hit each cycle. Confirm merchant types qualify,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (noting gas exclusions at supermarkets, superstores and warehouse clubs, and track cumulative 4x spend against the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm ($150,000 calendar-year cap, including all employee card spend.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Top two categories are software and advertising. Website hosting moved off the Blue Business Plus at 2x) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (after Points with Phillip described the same mistake [Points with Phillip - nZSZ4gP-QwI @ 00:02:04]. Fuel at a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (warehouse club is excluded, so it goes elsewhere. Year-to-date 4x spend sits at $41,000 against the $150,000 cap.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Name: monthly_credit_harvest) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Prompt: Plan how the $20 monthly credit will be captured without opening new subscriptions. Name the merchant, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (exact purchase, and the method, then calculate the effective annual fee after twelve months of successful credit capture.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Confirm the credit is live on the account first.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (Example: Each month a $20 Amazon gift card is bought on Staples.com, not Office Depot.com, which runs through a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (third party [Leen on Travel - TvJBiMpMRhw @ 00:01:33]. Twelve months of $20 equals $240, bringing the $375 fee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (down to $135. Credit confirmed live on the account dashboard before the first purchase was counted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Name: keep_or_cancel_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Prompt: Decide whether the Business Gold earns its keep after year one. Compare annual 4x points earned on real) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (spend against what the Blue Business Plus would earn on the same spend, then net the effective fee. Record the keep or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (cancel verdict and date.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (Example: Real 4x spend runs $12,000 a year, earning 48,000 points versus 24,000 on the Blue Business Plus at 2x. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (extra 24,000 points must beat a $135 effective fee. Daniel Shepherd warns the card loses when 4x spend is low, so look) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (at actual spending [Daniel Shepherd - 9mXtEwhakHo @ 00:15:00]. Verdict: keep, reviewed every renewal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Name: rakuten_payout_currency) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Prompt: Record your Rakuten payout currency before each quarterly payout date in February, May, August and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (November. Note whether you hold an MR-earning card, the conversion rate you will receive, and your Bilt status if) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (routing there. Each payout is cash or points, not both.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Payout set to Amex Membership Rewards at $1 equals 100 points, confirmed because the Blue Business Plus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (earns MR [Points Rookie - lfbv6SuAgRE @ 00:05:10]. Bilt was rejected for now: without Silver status the account) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 19 of 82) Tj ET
 endstream
 endobj
@@ -812,47 +801,44 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 4577 >>
+<< /Length 4161 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (routing there. Each payout is cash or points, not both.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Example: Payout set to Amex Membership Rewards at $1 equals 100 points, confirmed because the Blue Business Plus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (earns MR [Points Rookie - lfbv6SuAgRE @ 00:05:10]. Bilt was rejected for now: without Silver status the account) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (converts at 2:1, a 50% cut. Currency is rechecked one week before each payout date, next on February 15.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Name: four_layer_stack_build) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Prompt: Build one checkout stack layer by layer: sale price or Rakuten-listed code, portal cashback rate, card-linked) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (offer, and card earn rate. Show the dollar value of each layer and the final net cost of the order and the percentage) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (saved.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Example: A $200 Nike order: 15% code drops it to $170, Rakuten 10% returns $17, a 5% card offer returns $8.50, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (2% card cashback layers on top, netting $141.10, nearly 30% saved [Everyday Money Heroes - HbZGYalSsyc @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (00:19:01]. Only the code Rakuten displays was used, so the multiplier stayed valid and the confirmation was) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (screenshotted.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Name: tracking_evidence_log) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Prompt: For every portal purchase, record the date, merchant, order total, expected cashback, browser setup used, and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (screenshot location. Note whether ad blockers were disabled, and log the claim filing date if the purchase failed to track) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (within the posting window.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Example: October 3, tire shop order of $1,054, expected cashback logged. Ad blocker disabled and a private window) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (used, confirmation screenshotted to the receipts folder [Money with Andrey - E-FSl936NIg @ 00:07:05]. Nothing) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (tracked after the posting period, so a claim was filed with the screenshot, since non-tracking is the most common) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (complaint.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Name: portal_focus_and_bank_offers) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Prompt: Choose the one to three portals you will concentrate funds in and list the high-yield offer types you will chase,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (such as subscription and bank-bonus offers. Record expected quarterly points and offers you will deliberately skip) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (because they earn nothing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Example: Portals limited to Rakuten plus Capital One Shopping in a separate browser, following KaungFi's advice to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (focus on one or two, maybe three at most [KaungFi - R-TCKAPsObw @ 00:07:54]. Priority goes to 80-100% cashback) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (subscriptions and bank offers, which made up 58% of roughly 405k points in one two-player setup. Newegg gift cards) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (are skipped, since they earn nothing.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 237.02 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 205.37 Tm (Do not apply or check out until the accepted offer is the top figure found, minimum spend maps to real expenses with) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 190.15 Tm (no tax payment crossing the line, every 4x merchant and credit is verified, and each portal order has a saved screenshot.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 167.92 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 136.27 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 114.05 Tm ([ ] Record next action) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (converts at 2:1, a 50% cut. Currency is rechecked one week before each payout date, next on February 15.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Name: four_layer_stack_build) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Prompt: Build one checkout stack layer by layer: sale price or Rakuten-listed code, portal cashback rate, card-linked) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (offer, and card earn rate. Show the dollar value of each layer and the final net cost of the order and the percentage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (saved.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: A $200 Nike order: 15% code drops it to $170, Rakuten 10% returns $17, a 5% card offer returns $8.50, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (2% card cashback layers on top, netting $141.10, nearly 30% saved [Everyday Money Heroes - HbZGYalSsyc @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (00:19:01]. Only the code Rakuten displays was used, so the multiplier stayed valid and the confirmation was) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (screenshotted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: tracking_evidence_log) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: For every portal purchase, record the date, merchant, order total, expected cashback, browser setup used, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (screenshot location. Note whether ad blockers were disabled, and log the claim filing date if the purchase failed to track) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (within the posting window.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Example: October 3, tire shop order of $1,054, expected cashback logged. Ad blocker disabled and a private window) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (used, confirmation screenshotted to the receipts folder [Money with Andrey - E-FSl936NIg @ 00:07:05]. Nothing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (tracked after the posting period, so a claim was filed with the screenshot, since non-tracking is the most common) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (complaint.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Name: portal_focus_and_bank_offers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Prompt: Choose the one to three portals you will concentrate funds in and list the high-yield offer types you will chase,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (such as subscription and bank-bonus offers. Record expected quarterly points and offers you will deliberately skip) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (because they earn nothing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (Example: Portals limited to Rakuten plus Capital One Shopping in a separate browser, following KaungFi's advice to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (focus on one or two, maybe three at most [KaungFi - R-TCKAPsObw @ 00:07:54]. Priority goes to 80-100% cashback) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (subscriptions and bank offers, which made up 58% of roughly 405k points in one two-player setup. Newegg gift cards) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (are skipped, since they earn nothing.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 282.70 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (Do not apply or check out until the accepted offer is the top figure found, minimum spend maps to real expenses with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (no tax payment crossing the line, every 4x merchant and credit is verified, and each portal order has a saved screenshot.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 159.72 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 20 of 82) Tj ET
 endstream
 endobj
@@ -860,20 +846,19 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
-<< /Length 672 >>
+<< /Length 608 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F0 17 Tf 1 0 0 1 54.00 716.00 Tm (Write-in workspace) Tj ET
-q 0 0 0 RG 54.00 544.35 504.00 140.00 re S Q
-0.6 w 62.00 664.35 m 550.00 664.35 l S
-0.6 w 62.00 644.35 m 550.00 644.35 l S
-0.6 w 62.00 624.35 m 550.00 624.35 l S
-0.6 w 62.00 604.35 m 550.00 604.35 l S
-0.6 w 62.00 584.35 m 550.00 584.35 l S
-0.6 w 62.00 564.35 m 550.00 564.35 l S
-BT /F0 10 Tf 1 0 0 1 54.00 529.35 Tm (Statutory & source citations) Tj ET
-BT /F1 9 Tf 1 0 0 1 54.00 507.85 Tm (No source timestamps supplied; verify before publication.) Tj ET
+q 0 0 0 RG 54.00 576.00 504.00 140.00 re S Q
+0.6 w 62.00 696.00 m 550.00 696.00 l S
+0.6 w 62.00 676.00 m 550.00 676.00 l S
+0.6 w 62.00 656.00 m 550.00 656.00 l S
+0.6 w 62.00 636.00 m 550.00 636.00 l S
+0.6 w 62.00 616.00 m 550.00 616.00 l S
+0.6 w 62.00 596.00 m 550.00 596.00 l S
+BT /F0 10 Tf 1 0 0 1 54.00 561.00 Tm (Statutory & source citations) Tj ET
+BT /F1 9 Tf 1 0 0 1 54.00 539.50 Tm (No source timestamps supplied; verify before publication.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 21 of 82) Tj ET
 endstream
 endobj
@@ -881,7 +866,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 49 0 R >>
 endobj
 49 0 obj
-<< /Length 3755 >>
+<< /Length 4140 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
@@ -890,35 +875,36 @@ q 0 0 0 RG 54.00 680.35 504.00 15.22 re S Q
 BT /F1 10.5 Tf 1 0 0 1 62.00 684.35 Tm (Executive summary not supplied.) Tj ET
 BT /F0 17 Tf 1 0 0 1 54.00 662.12 Tm (Worksheet Id) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54.00 630.48 Tm (ws-06) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Number) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (6) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 554.38 Tm (Purpose) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 522.73 Tm (Harvest Capital One Shopping targeted offers and the referral bonus without tracking failures, move points only when a) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 507.50 Tm (priced award clears the hurdle rate, and build a pay-in-full wallet whose premium fees are justified by credits that) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (replace real spending.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Chapter Ref) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Q11-Q12) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 416.17 Tm (Instructions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 384.52 Tm (Screenshot every targeted offer with amount, expiration, and current date before activating it, and file requests after 30) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 369.30 Tm (days.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 354.07 Tm (Run competing shopping extensions in separate browsers and complete a small test purchase before any large order.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 338.85 Tm (Price each award in partner miles and in bank-portal points, then transfer only when the hurdle rate clears.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 323.62 Tm (Count only premium card credits that replace spending you already make, and subtract the full annual fee.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Calendar every 0% expiry and issuer rule change, and confirm the full balance is cleared before each window closes.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 286.17 Tm (Fields) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 254.52 Tm (Name: cos_referral_bonus_checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 239.30 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 224.07 Tm (Prompt: Track the Capital One Shopping $80 referral bonus requirements. Record the referral link used, install date,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 208.85 Tm (confirmation the device never had the extension, the qualifying purchase amount and date, and the expected posting) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 193.62 Tm (window for the credit. Keep the extension installed throughout.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 178.40 Tm (Example: Signed up through a referral link and installed within seven days on a laptop that never had the extension;) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 163.17 Tm ($12 spent at a qualifying store within 30 days and the extension stays installed [Eli - L5V4-qjpKSw @ 00:01:59]. Nate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 147.95 Tm (Bind's $80 posted roughly 90 days after a $1 purchase, so the calendar reminder sits at day 95.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 132.72 Tm (Name: targeted_offer_hunt) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 117.50 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 102.27 Tm (Prompt: Describe your routine for surfacing targeted Capital One Shopping offers. Note merchants browsed inside the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 87.05 Tm (portal, logout and return timing, marketing email settings, and each offer's amount, spend requirement, and expiration,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 71.82 Tm (with screenshots and the current date captured before activating anything.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 608.25 Tm (Purpose) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 576.60 Tm (Harvest Capital One Shopping targeted offers and the referral bonus without tracking failures, move points only when a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 561.38 Tm (priced award clears the hurdle rate, and build a pay-in-full wallet whose premium fees are justified by credits that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 546.15 Tm (replace real spending.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 523.92 Tm (Chapter Ref) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 492.27 Tm (Q11-Q12) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 470.05 Tm (Instructions) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 438.40 Tm (Screenshot every targeted offer with amount, expiration, and current date before activating it, and file requests after 30) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 423.17 Tm (days.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 407.95 Tm (Run competing shopping extensions in separate browsers and complete a small test purchase before any large order.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 392.72 Tm (Price each award in partner miles and in bank-portal points, then transfer only when the hurdle rate clears.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 377.50 Tm (Count only premium card credits that replace spending you already make, and subtract the full annual fee.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 362.27 Tm (Calendar every 0% expiry and issuer rule change, and confirm the full balance is cleared before each window closes.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 340.05 Tm (Fields) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 308.40 Tm (Name: cos_referral_bonus_checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 293.17 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 277.95 Tm (Prompt: Track the Capital One Shopping $80 referral bonus requirements. Record the referral link used, install date,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 262.72 Tm (confirmation the device never had the extension, the qualifying purchase amount and date, and the expected posting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 247.50 Tm (window for the credit. Keep the extension installed throughout.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 232.27 Tm (Example: Signed up through a referral link and installed within seven days on a laptop that never had the extension;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 217.05 Tm ($12 spent at a qualifying store within 30 days and the extension stays installed [Eli - L5V4-qjpKSw @ 00:01:59]. Nate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 201.82 Tm (Bind's $80 posted roughly 90 days after a $1 purchase, so the calendar reminder sits at day 95.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 186.60 Tm (Name: targeted_offer_hunt) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 171.37 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 156.15 Tm (Prompt: Describe your routine for surfacing targeted Capital One Shopping offers. Note merchants browsed inside the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 140.92 Tm (portal, logout and return timing, marketing email settings, and each offer's amount, spend requirement, and expiration,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 125.70 Tm (with screenshots and the current date captured before activating anything.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 110.47 Tm (Example: Browsed GNC, Vitamin Shop and Lucky Vitamin protein listings inside the portal, logged out, and returned) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 95.25 Tm (two to three days later to a $45 back on $75 offer [Michael Martinez - CDTjD80PdZk @ 00:09:30]. Marketing emails) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 80.02 Tm (switched on, since emailed offers run higher. Screenshot shows amount, expiration and current date before activation.) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 22 of 82) Tj ET
 endstream
 endobj
@@ -926,53 +912,53 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 51 0 R >>
 endobj
 51 0 obj
-<< /Length 5681 >>
+<< /Length 5497 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Example: Browsed GNC, Vitamin Shop and Lucky Vitamin protein listings inside the portal, logged out, and returned) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (two to three days later to a $45 back on $75 offer [Michael Martinez - CDTjD80PdZk @ 00:09:30]. Marketing emails) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (switched on, since emailed offers run higher. Screenshot shows amount, expiration and current date before activation.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Name: extension_conflict_and_test) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Prompt: Record how you prevent extension conflicts and confirm tracking. Note which browser runs Capital One) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Shopping, which runs Rakuten, whether ad blockers are removed, and the small test purchase completed before any) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (large order at that store. Never edit orders after checkout.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Example: Capital One Shopping runs in Chrome with no other extensions; Rakuten runs in a separate browser so the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (two never void each other [Michael Martinez - CDTjD80PdZk @ 00:12:44]. A $14 test order at the target store tracked) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (before the $600 order went through. Orders are never tweaked after checkout, since edits risk the transaction not) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (counting.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Name: offer_terms_and_payout_plan) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Prompt: Read every targeted offer's terms for excluded items before purchasing, and plan how gift-card-only payouts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (will be used. Record exclusions found, the reward request deadline at 30 days, and the gift card you intend to redeem) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (toward with expected payout timing.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Example: Electronics offer terms exclude Apple products, so the order was built around other brands [Twin Finances -) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (OxMh5dpHvJk @ 00:03:13]. Reward request goes in at day 31 with screenshots if nothing posts. Because payouts) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (come only as gift cards after one to three months, the balance is building toward a large Marriott gift card for a hotel) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (stay.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (Name: transfer_hurdle_calc) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (Type: text) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Prompt: Before transferring any points, price the award in partner miles and in bank-portal points. Divide the all-in) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (cash price by points required to get cents per point and compare against your personal hurdle rate, remembering) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (transfers are irreversible.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Example: Christmas Eve at the Grand Hyatt Vail costs 35,000 points against a $773 all-in cash price. Dividing $773 by) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (35,000 gives 2.2 cents per point, clearing a 2-cent hurdle rate [AskSebby - Uvyem-_QFhI @ 00:09:00]. Bank-portal) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (price checked first and came in far higher, so the transfer is approved only once award space is confirmed.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (Name: transfer_bonus_watch) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Prompt: List active or expected transfer bonuses for your points currencies. For each, record the partner, bonus) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (percentage, end date, baseline cents-per-point value, boosted value after the bonus, and whether an actual redemption) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (exists to justify moving points before the deadline passes.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Example: Chase to IHG at an 80 percent bonus, ending December 3, lifts an average IHG valuation from 0.6 cents to) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (1.08 cents per Chase point [Ben Hedges - 3sY2v2Stv7c @ 00:01:36]. A two-night stay is priced and matched to the) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (boosted rate. ANA award space is monitored through seats.aero alerts before any airline transfer.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (Name: catch_all_wallet_architecture) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (Prompt: Design your wallet around one 2x or 2 percent catch-all card wrapped by category specialists. Name each card,) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (the spend it captures, its earn rate, and your estimated blended return across total annual spend on a pay-in-full basis.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (Example: Catch-all is the Blue Business Plus at 2x for uncategorized spend, with Business Gold handling software and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (advertising, Ink Cash covering phone and internet, and Blue Cash Preferred taking groceries. Rob Berger shows a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Name: extension_conflict_and_test) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Prompt: Record how you prevent extension conflicts and confirm tracking. Note which browser runs Capital One) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Shopping, which runs Rakuten, whether ad blockers are removed, and the small test purchase completed before any) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (large order at that store. Never edit orders after checkout.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (Example: Capital One Shopping runs in Chrome with no other extensions; Rakuten runs in a separate browser so the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (two never void each other [Michael Martinez - CDTjD80PdZk @ 00:12:44]. A $14 test order at the target store tracked) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (before the $600 order went through. Orders are never tweaked after checkout, since edits risk the transaction not) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (counting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Name: offer_terms_and_payout_plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Prompt: Read every targeted offer's terms for excluded items before purchasing, and plan how gift-card-only payouts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (will be used. Record exclusions found, the reward request deadline at 30 days, and the gift card you intend to redeem) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (toward with expected payout timing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Electronics offer terms exclude Apple products, so the order was built around other brands [Twin Finances -) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (OxMh5dpHvJk @ 00:03:13]. Reward request goes in at day 31 with screenshots if nothing posts. Because payouts) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (come only as gift cards after one to three months, the balance is building toward a large Marriott gift card for a hotel) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (stay.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: transfer_hurdle_calc) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: text) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Before transferring any points, price the award in partner miles and in bank-portal points. Divide the all-in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (cash price by points required to get cents per point and compare against your personal hurdle rate, remembering) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (transfers are irreversible.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: Christmas Eve at the Grand Hyatt Vail costs 35,000 points against a $773 all-in cash price. Dividing $773 by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm (35,000 gives 2.2 cents per point, clearing a 2-cent hurdle rate [AskSebby - Uvyem-_QFhI @ 00:09:00]. Bank-portal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (price checked first and came in far higher, so the transfer is approved only once award space is confirmed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Name: transfer_bonus_watch) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 304.92 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 289.70 Tm (Prompt: List active or expected transfer bonuses for your points currencies. For each, record the partner, bonus) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 274.47 Tm (percentage, end date, baseline cents-per-point value, boosted value after the bonus, and whether an actual redemption) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 259.25 Tm (exists to justify moving points before the deadline passes.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 244.02 Tm (Example: Chase to IHG at an 80 percent bonus, ending December 3, lifts an average IHG valuation from 0.6 cents to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 228.80 Tm (1.08 cents per Chase point [Ben Hedges - 3sY2v2Stv7c @ 00:01:36]. A two-night stay is priced and matched to the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 213.57 Tm (boosted rate. ANA award space is monitored through seats.aero alerts before any airline transfer.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 198.35 Tm (Name: catch_all_wallet_architecture) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 183.12 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 167.90 Tm (Prompt: Design your wallet around one 2x or 2 percent catch-all card wrapped by category specialists. Name each card,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 152.67 Tm (the spend it captures, its earn rate, and your estimated blended return across total annual spend on a pay-in-full basis.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 137.45 Tm (Example: Catch-all is the Blue Business Plus at 2x for uncategorized spend, with Business Gold handling software and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 122.22 Tm (advertising, Ink Cash covering phone and internet, and Blue Cash Preferred taking groceries. Rob Berger shows a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 107.00 Tm (three-card system landing close to 3 percent on average [Rob Berger - 4pWev9D_0yQ @ 00:08:01]. Every statement is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 91.77 Tm (paid in full.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 76.55 Tm (Name: premium_fee_credit_capture) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 23 of 82) Tj ET
 endstream
 endobj
@@ -980,45 +966,41 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 5 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4223 >>
+<< /Length 3863 >>
 stream
 BT /F2 8 Tf 1 0 0 1 54.00 755.00 Tm (THE BIG MONEY PLAYBOOKS) Tj ET
 0.6 w 54.00 747.00 m 558.00 747.00 l S
-BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (three-card system landing close to 3 percent on average [Rob Berger - 4pWev9D_0yQ @ 00:08:01]. Every statement is) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (paid in full.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (Name: premium_fee_credit_capture) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (Prompt: Run the premium card fee test. List each annual credit, the dollar amount you will actually use, and whether it) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (replaces spending you already make, then subtract the annual fee to show your true net value for the year.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (Example: Gold credits listed total $524 against a $325 fee. Using every credit nets +$199, but capturing only dining) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (and Uber lands at -$85 [Leo's Travel Hacks - 4uIEMf5mkHg @ 00:08:15]. Only credits replacing existing spend are) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (counted, which pushed a light Platinum user to -$715 against the $895 fee [Card & Capital - -JFBxMqq458 @) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (00:07:27]. Verdict: Gold kept, Platinum declined.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (Name: zero_apr_float_exit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (Prompt: Map every 0% APR window you will use for float. Record the card, balance, intro expiry date, where idle cash) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (is parked and at what yield, any tax set-aside, and the date the full balance will be cleared.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (Example: Blue Business Plus 0% window holds $12,282.88 of spend, with matching cash parked at 4.5% APY. The) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (targeted 25k MR offer plus interest produced $926.66 profit, or $861.34 after a 15% tax set-aside [Fat Stacks Academy) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (- 9JkcZCA1q_M @ 00:10:31]. Full payoff is scheduled one month before expiry, since an 18 to 25 percent APR wipes) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (out rewards.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (Name: rule_change_and_grocery_crossover) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (Type: textarea) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Prompt: Record issuer rule changes and spend crossovers that alter your wallet. Note the Platinum hotel credit) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm (two-night minimum, your monthly supermarket spend against the Blue Cash Preferred crossover, and the adjustments) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (you will make before each change takes effect.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Example: If held, Platinum hotel credit plans are rebuilt around the two-night minimum confirmed for January 1, 2027) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 350.60 Tm ([Ben Hedges - 1K72JHTnPlw @ 00:03:14], so two-night stays are booked together. Supermarket spend averages $410) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 335.37 Tm (a month, above the roughly $264 crossover where the $95 Blue Cash Preferred at 6% overtakes the no-fee Blue Cash) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 320.15 Tm (Everyday. Preferred stays.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 297.92 Tm (Completion Gate) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 266.27 Tm (Do not activate an offer, transfer a point, or renew a premium card until screenshots are saved, the award clears your) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 251.05 Tm (hurdle rate in both pricing views, credits are counted only against existing spend, and every 0% balance has a dated) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 235.82 Tm (payoff.) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 213.60 Tm (Operator checklist) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 181.95 Tm ([ ] Review assumptions) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54.00 159.72 Tm ([ ] Record next action) Tj ET
-BT /F0 17 Tf 1 0 0 1 54.00 137.50 Tm (Write-in workspace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 716.00 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 700.77 Tm (Prompt: Run the premium card fee test. List each annual credit, the dollar amount you will actually use, and whether it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 685.55 Tm (replaces spending you already make, then subtract the annual fee to show your true net value for the year.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 670.32 Tm (Example: Gold credits listed total $524 against a $325 fee. Using every credit nets +$199, but capturing only dining) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 655.10 Tm (and Uber lands at -$85 [Leo's Travel Hacks - 4uIEMf5mkHg @ 00:08:15]. Only credits replacing existing spend are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 639.87 Tm (counted, which pushed a light Platinum user to -$715 against the $895 fee [Card & Capital - -JFBxMqq458 @) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 624.65 Tm (00:07:27]. Verdict: Gold kept, Platinum declined.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 609.42 Tm (Name: zero_apr_float_exit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 594.20 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 578.97 Tm (Prompt: Map every 0% APR window you will use for float. Record the card, balance, intro expiry date, where idle cash) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 563.75 Tm (is parked and at what yield, any tax set-aside, and the date the full balance will be cleared.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 548.52 Tm (Example: Blue Business Plus 0% window holds $12,282.88 of spend, with matching cash parked at 4.5% APY. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 533.30 Tm (targeted 25k MR offer plus interest produced $926.66 profit, or $861.34 after a 15% tax set-aside [Fat Stacks Academy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 518.07 Tm (- 9JkcZCA1q_M @ 00:10:31]. Full payoff is scheduled one month before expiry, since an 18 to 25 percent APR wipes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 502.85 Tm (out rewards.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 487.62 Tm (Name: rule_change_and_grocery_crossover) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 472.40 Tm (Type: textarea) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 457.17 Tm (Prompt: Record issuer rule changes and spend crossovers that alter your wallet. Note the Platinum hotel credit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 441.95 Tm (two-night minimum, your monthly supermarket spend against the Blue Cash Preferred crossover, and the adjustments) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 426.72 Tm (you will make before each change takes effect.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 411.50 Tm (Example: If held, Platinum hotel credit plans are rebuilt around the two-night minimum confirmed for January 1, 2027) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 396.27 Tm ([Ben Hedges - 1K72JHTnPlw @ 00:03:14], so two-night stays are booked together. Supermarket spend averages $410) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 381.05 Tm (a month, above the roughly $264 crossover where the $95 Blue Cash Preferred at 6% overtakes the no-fee Blue Cash) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 365.82 Tm (Everyday. Preferred stays.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 343.60 Tm (Completion Gate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 311.95 Tm (Do not activate an offer, transfer a point, or renew a premium card until screenshots are saved, the award clears your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 296.72 Tm (hurdle rate in both pricing views, credits are counted only against existing spend, and every 0% balance has a dated) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 281.50 Tm (payoff.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 259.27 Tm (Operator checklist) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54.00 227.62 Tm ([ ] Action checklist not supplied.) Tj ET
+BT /F0 17 Tf 1 0 0 1 54.00 205.40 Tm (Write-in workspace) Tj ET
 BT /F2 8 Tf 281.09 30 Td (Page 24 of 82) Tj ET
 endstream
 endobj
@@ -5918,584 +5900,584 @@ xref
 0000001181 00000 n 
 0000002044 00000 n 
 0000002190 00000 n 
-0000005948 00000 n 
-0000006096 00000 n 
-0000011509 00000 n 
-0000011657 00000 n 
-0000016334 00000 n 
-0000016482 00000 n 
-0000017141 00000 n 
-0000017289 00000 n 
-0000021264 00000 n 
-0000021412 00000 n 
-0000026909 00000 n 
-0000027057 00000 n 
-0000031012 00000 n 
-0000031160 00000 n 
-0000031819 00000 n 
-0000031967 00000 n 
-0000035596 00000 n 
-0000035744 00000 n 
-0000041196 00000 n 
-0000041344 00000 n 
-0000046056 00000 n 
-0000046204 00000 n 
-0000046864 00000 n 
-0000047012 00000 n 
-0000050844 00000 n 
-0000050992 00000 n 
-0000056605 00000 n 
-0000056753 00000 n 
-0000061081 00000 n 
-0000061229 00000 n 
-0000061889 00000 n 
-0000062037 00000 n 
-0000065543 00000 n 
-0000065691 00000 n 
-0000071363 00000 n 
-0000071511 00000 n 
-0000076141 00000 n 
-0000076289 00000 n 
-0000077013 00000 n 
-0000077161 00000 n 
-0000080969 00000 n 
-0000081117 00000 n 
-0000086851 00000 n 
-0000086999 00000 n 
-0000091275 00000 n 
-0000091423 00000 n 
-0000092083 00000 n 
-0000092258 00000 n 
-0000092434 00000 n 
-0000092609 00000 n 
-0000092785 00000 n 
-0000092960 00000 n 
-0000093136 00000 n 
-0000093336 00000 n 
-0000098352 00000 n 
-0000098528 00000 n 
-0000098705 00000 n 
-0000098882 00000 n 
-0000099060 00000 n 
-0000099236 00000 n 
-0000099413 00000 n 
-0000099589 00000 n 
-0000099766 00000 n 
-0000099980 00000 n 
-0000105104 00000 n 
-0000105279 00000 n 
-0000105455 00000 n 
-0000105631 00000 n 
-0000105808 00000 n 
-0000105984 00000 n 
-0000106161 00000 n 
-0000106337 00000 n 
-0000106514 00000 n 
-0000106728 00000 n 
-0000111806 00000 n 
-0000111983 00000 n 
-0000112161 00000 n 
-0000112338 00000 n 
-0000112516 00000 n 
-0000112693 00000 n 
-0000112871 00000 n 
-0000113043 00000 n 
-0000113216 00000 n 
-0000113430 00000 n 
-0000118640 00000 n 
-0000118817 00000 n 
-0000118995 00000 n 
-0000119171 00000 n 
-0000119348 00000 n 
-0000119525 00000 n 
-0000119703 00000 n 
-0000119905 00000 n 
-0000124962 00000 n 
-0000125140 00000 n 
-0000125319 00000 n 
-0000125496 00000 n 
-0000125674 00000 n 
-0000125852 00000 n 
-0000126031 00000 n 
-0000126208 00000 n 
-0000126386 00000 n 
-0000126610 00000 n 
-0000131716 00000 n 
-0000131893 00000 n 
-0000132071 00000 n 
-0000132248 00000 n 
-0000132426 00000 n 
-0000132604 00000 n 
-0000132783 00000 n 
-0000132960 00000 n 
-0000133137 00000 n 
-0000133361 00000 n 
-0000138543 00000 n 
-0000138719 00000 n 
-0000138896 00000 n 
-0000139073 00000 n 
-0000139251 00000 n 
-0000139428 00000 n 
-0000139606 00000 n 
-0000139814 00000 n 
-0000145169 00000 n 
-0000145346 00000 n 
-0000145524 00000 n 
-0000145701 00000 n 
-0000145879 00000 n 
-0000146056 00000 n 
-0000146234 00000 n 
-0000146411 00000 n 
-0000146589 00000 n 
-0000146813 00000 n 
-0000151966 00000 n 
-0000152143 00000 n 
-0000152321 00000 n 
-0000152498 00000 n 
-0000152676 00000 n 
-0000152852 00000 n 
-0000153029 00000 n 
-0000153237 00000 n 
-0000158660 00000 n 
-0000158837 00000 n 
-0000159015 00000 n 
-0000159192 00000 n 
-0000159370 00000 n 
-0000159547 00000 n 
-0000159725 00000 n 
-0000159902 00000 n 
-0000160080 00000 n 
-0000160304 00000 n 
-0000165350 00000 n 
-0000165527 00000 n 
-0000165705 00000 n 
-0000165881 00000 n 
-0000166058 00000 n 
-0000166235 00000 n 
-0000166413 00000 n 
-0000166590 00000 n 
-0000166768 00000 n 
-0000166992 00000 n 
-0000172098 00000 n 
-0000172275 00000 n 
-0000172453 00000 n 
-0000172630 00000 n 
-0000172808 00000 n 
-0000172985 00000 n 
-0000173163 00000 n 
-0000173339 00000 n 
-0000173515 00000 n 
-0000173739 00000 n 
-0000179016 00000 n 
-0000179193 00000 n 
-0000179371 00000 n 
-0000179547 00000 n 
-0000179724 00000 n 
-0000179900 00000 n 
-0000180077 00000 n 
-0000180285 00000 n 
-0000185355 00000 n 
-0000185531 00000 n 
-0000185708 00000 n 
-0000185885 00000 n 
-0000186063 00000 n 
-0000186240 00000 n 
-0000186418 00000 n 
-0000186593 00000 n 
-0000186768 00000 n 
-0000186992 00000 n 
-0000192208 00000 n 
-0000192385 00000 n 
-0000192563 00000 n 
-0000192740 00000 n 
-0000192918 00000 n 
-0000193095 00000 n 
-0000193273 00000 n 
-0000193481 00000 n 
-0000198623 00000 n 
-0000198800 00000 n 
-0000198978 00000 n 
-0000199155 00000 n 
-0000199333 00000 n 
-0000199510 00000 n 
-0000199688 00000 n 
-0000199864 00000 n 
-0000200041 00000 n 
-0000200265 00000 n 
-0000205377 00000 n 
-0000205554 00000 n 
-0000205732 00000 n 
-0000205909 00000 n 
-0000206087 00000 n 
-0000206264 00000 n 
-0000206442 00000 n 
-0000206619 00000 n 
-0000206797 00000 n 
-0000207021 00000 n 
-0000212002 00000 n 
-0000212179 00000 n 
-0000212357 00000 n 
-0000212533 00000 n 
-0000212710 00000 n 
-0000212887 00000 n 
-0000213065 00000 n 
-0000213239 00000 n 
-0000213455 00000 n 
-0000218462 00000 n 
-0000218639 00000 n 
-0000218815 00000 n 
-0000218992 00000 n 
-0000219169 00000 n 
-0000219347 00000 n 
-0000219524 00000 n 
-0000219702 00000 n 
-0000219918 00000 n 
-0000225346 00000 n 
-0000225523 00000 n 
-0000225701 00000 n 
-0000225877 00000 n 
-0000226054 00000 n 
-0000226230 00000 n 
-0000226407 00000 n 
-0000226584 00000 n 
-0000226762 00000 n 
-0000226986 00000 n 
-0000232286 00000 n 
-0000232463 00000 n 
-0000232641 00000 n 
-0000232818 00000 n 
-0000232996 00000 n 
-0000233172 00000 n 
-0000233349 00000 n 
-0000233524 00000 n 
-0000233740 00000 n 
-0000238944 00000 n 
-0000239122 00000 n 
-0000239299 00000 n 
-0000239477 00000 n 
-0000239654 00000 n 
-0000239832 00000 n 
-0000240009 00000 n 
-0000240187 00000 n 
-0000240403 00000 n 
-0000245508 00000 n 
-0000245685 00000 n 
-0000245863 00000 n 
-0000246039 00000 n 
-0000246216 00000 n 
-0000246393 00000 n 
-0000246571 00000 n 
-0000246748 00000 n 
-0000246926 00000 n 
-0000247150 00000 n 
-0000252346 00000 n 
-0000252523 00000 n 
-0000252701 00000 n 
-0000252878 00000 n 
-0000253056 00000 n 
-0000253232 00000 n 
-0000253409 00000 n 
-0000253617 00000 n 
-0000259254 00000 n 
-0000259431 00000 n 
-0000259609 00000 n 
-0000259785 00000 n 
-0000259962 00000 n 
-0000260138 00000 n 
-0000260315 00000 n 
-0000260491 00000 n 
-0000260667 00000 n 
-0000260891 00000 n 
-0000266355 00000 n 
-0000266532 00000 n 
-0000266710 00000 n 
-0000266887 00000 n 
-0000267065 00000 n 
-0000267242 00000 n 
-0000267420 00000 n 
-0000267628 00000 n 
-0000273227 00000 n 
-0000273403 00000 n 
-0000273580 00000 n 
-0000273757 00000 n 
-0000273935 00000 n 
-0000274112 00000 n 
-0000274290 00000 n 
-0000274467 00000 n 
-0000274645 00000 n 
-0000274869 00000 n 
-0000280119 00000 n 
-0000280295 00000 n 
-0000280472 00000 n 
-0000280648 00000 n 
-0000280825 00000 n 
-0000281002 00000 n 
-0000281180 00000 n 
-0000281388 00000 n 
-0000286609 00000 n 
-0000286785 00000 n 
-0000286962 00000 n 
-0000287139 00000 n 
-0000287317 00000 n 
-0000287494 00000 n 
-0000287672 00000 n 
-0000287849 00000 n 
-0000288027 00000 n 
-0000288251 00000 n 
-0000293411 00000 n 
-0000293587 00000 n 
-0000293764 00000 n 
-0000293940 00000 n 
-0000294117 00000 n 
-0000294293 00000 n 
-0000294470 00000 n 
-0000294646 00000 n 
-0000294822 00000 n 
-0000295046 00000 n 
-0000300376 00000 n 
-0000300553 00000 n 
-0000300731 00000 n 
-0000300908 00000 n 
-0000301086 00000 n 
-0000301263 00000 n 
-0000301441 00000 n 
-0000301649 00000 n 
-0000307070 00000 n 
-0000307246 00000 n 
-0000307423 00000 n 
-0000307600 00000 n 
-0000307778 00000 n 
-0000307955 00000 n 
-0000308133 00000 n 
-0000308309 00000 n 
-0000308485 00000 n 
-0000308709 00000 n 
-0000314093 00000 n 
-0000314270 00000 n 
-0000314448 00000 n 
-0000314625 00000 n 
-0000314803 00000 n 
-0000314980 00000 n 
-0000315158 00000 n 
-0000315366 00000 n 
-0000320488 00000 n 
-0000320664 00000 n 
-0000320841 00000 n 
-0000321018 00000 n 
-0000321196 00000 n 
-0000321373 00000 n 
-0000321551 00000 n 
-0000321728 00000 n 
-0000321906 00000 n 
-0000322130 00000 n 
-0000327459 00000 n 
-0000327636 00000 n 
-0000327814 00000 n 
-0000327991 00000 n 
-0000328169 00000 n 
-0000328346 00000 n 
-0000328524 00000 n 
-0000328701 00000 n 
-0000328879 00000 n 
-0000329103 00000 n 
-0000334294 00000 n 
-0000334471 00000 n 
-0000334649 00000 n 
-0000334825 00000 n 
-0000335002 00000 n 
-0000335179 00000 n 
-0000335357 00000 n 
-0000335532 00000 n 
-0000335748 00000 n 
-0000341092 00000 n 
-0000341270 00000 n 
-0000341447 00000 n 
-0000341625 00000 n 
-0000341802 00000 n 
-0000341980 00000 n 
-0000342157 00000 n 
-0000342335 00000 n 
-0000342551 00000 n 
-0000347831 00000 n 
-0000348008 00000 n 
-0000348186 00000 n 
-0000348363 00000 n 
-0000348541 00000 n 
-0000348718 00000 n 
-0000348896 00000 n 
-0000349073 00000 n 
-0000349251 00000 n 
-0000349475 00000 n 
-0000354393 00000 n 
-0000354570 00000 n 
-0000354748 00000 n 
-0000354924 00000 n 
-0000355101 00000 n 
-0000355278 00000 n 
-0000355456 00000 n 
-0000355631 00000 n 
-0000355807 00000 n 
-0000356031 00000 n 
-0000361121 00000 n 
-0000361298 00000 n 
-0000361476 00000 n 
-0000361653 00000 n 
-0000361831 00000 n 
-0000362008 00000 n 
-0000362186 00000 n 
-0000362394 00000 n 
-0000367396 00000 n 
-0000367573 00000 n 
-0000367751 00000 n 
-0000367928 00000 n 
-0000368106 00000 n 
-0000368283 00000 n 
-0000368461 00000 n 
-0000368639 00000 n 
-0000368818 00000 n 
-0000369042 00000 n 
-0000374179 00000 n 
-0000374356 00000 n 
-0000374534 00000 n 
-0000374711 00000 n 
-0000374889 00000 n 
-0000375066 00000 n 
-0000375244 00000 n 
-0000375421 00000 n 
-0000375599 00000 n 
-0000375823 00000 n 
-0000380759 00000 n 
-0000380936 00000 n 
-0000381114 00000 n 
-0000381290 00000 n 
-0000381467 00000 n 
-0000381644 00000 n 
-0000381822 00000 n 
-0000381997 00000 n 
-0000382173 00000 n 
-0000382397 00000 n 
-0000387371 00000 n 
-0000387549 00000 n 
-0000387728 00000 n 
-0000387905 00000 n 
-0000388083 00000 n 
-0000388260 00000 n 
-0000388438 00000 n 
-0000388646 00000 n 
-0000393855 00000 n 
-0000394033 00000 n 
-0000394212 00000 n 
-0000394389 00000 n 
-0000394567 00000 n 
-0000394744 00000 n 
-0000394922 00000 n 
-0000395099 00000 n 
-0000395277 00000 n 
-0000395501 00000 n 
-0000400578 00000 n 
-0000400756 00000 n 
-0000400935 00000 n 
-0000401112 00000 n 
-0000401290 00000 n 
-0000401467 00000 n 
-0000401645 00000 n 
-0000401822 00000 n 
-0000402000 00000 n 
-0000402224 00000 n 
-0000407505 00000 n 
-0000407682 00000 n 
-0000407860 00000 n 
-0000408037 00000 n 
-0000408215 00000 n 
-0000408392 00000 n 
-0000408570 00000 n 
-0000408778 00000 n 
-0000413743 00000 n 
-0000413920 00000 n 
-0000414098 00000 n 
-0000414275 00000 n 
-0000414453 00000 n 
-0000414630 00000 n 
-0000414808 00000 n 
-0000414985 00000 n 
-0000415163 00000 n 
-0000415387 00000 n 
-0000420710 00000 n 
-0000420887 00000 n 
-0000421065 00000 n 
-0000421242 00000 n 
-0000421420 00000 n 
-0000421597 00000 n 
-0000421775 00000 n 
-0000421953 00000 n 
-0000422132 00000 n 
-0000422356 00000 n 
-0000427878 00000 n 
-0000428055 00000 n 
-0000428233 00000 n 
-0000428410 00000 n 
-0000428588 00000 n 
-0000428765 00000 n 
-0000428943 00000 n 
-0000429118 00000 n 
-0000429334 00000 n 
-0000434726 00000 n 
-0000434904 00000 n 
-0000435081 00000 n 
-0000435259 00000 n 
-0000435435 00000 n 
-0000435612 00000 n 
-0000435789 00000 n 
-0000435967 00000 n 
-0000436183 00000 n 
-0000441541 00000 n 
-0000441718 00000 n 
-0000441896 00000 n 
-0000442073 00000 n 
-0000442251 00000 n 
-0000442428 00000 n 
-0000442606 00000 n 
-0000442783 00000 n 
-0000442961 00000 n 
-0000443185 00000 n 
-0000448352 00000 n 
-0000448529 00000 n 
-0000448707 00000 n 
-0000448884 00000 n 
-0000449062 00000 n 
-0000449239 00000 n 
-0000449417 00000 n 
-0000449593 00000 n 
-0000449769 00000 n 
-0000449993 00000 n 
-0000455194 00000 n 
-0000455372 00000 n 
-0000455551 00000 n 
-0000455728 00000 n 
-0000455906 00000 n 
-0000456083 00000 n 
-0000456261 00000 n 
-0000456436 00000 n 
-0000456652 00000 n 
-0000461574 00000 n 
-0000461752 00000 n 
-0000461929 00000 n 
-0000462107 00000 n 
-0000462284 00000 n 
-0000462462 00000 n 
-0000462638 00000 n 
-0000462815 00000 n 
-0000463031 00000 n 
-0000467964 00000 n 
-0000468141 00000 n 
-0000468319 00000 n 
-0000468496 00000 n 
-0000468674 00000 n 
-0000468851 00000 n 
-0000469029 00000 n 
-0000469237 00000 n 
+0000006244 00000 n 
+0000006392 00000 n 
+0000011793 00000 n 
+0000011941 00000 n 
+0000016175 00000 n 
+0000016323 00000 n 
+0000016982 00000 n 
+0000017130 00000 n 
+0000021214 00000 n 
+0000021362 00000 n 
+0000026965 00000 n 
+0000027113 00000 n 
+0000031045 00000 n 
+0000031193 00000 n 
+0000031499 00000 n 
+0000031647 00000 n 
+0000035645 00000 n 
+0000035793 00000 n 
+0000041160 00000 n 
+0000041308 00000 n 
+0000045577 00000 n 
+0000045725 00000 n 
+0000046385 00000 n 
+0000046533 00000 n 
+0000050656 00000 n 
+0000050804 00000 n 
+0000056313 00000 n 
+0000056461 00000 n 
+0000060443 00000 n 
+0000060591 00000 n 
+0000061251 00000 n 
+0000061399 00000 n 
+0000065215 00000 n 
+0000065363 00000 n 
+0000071046 00000 n 
+0000071194 00000 n 
+0000075408 00000 n 
+0000075556 00000 n 
+0000076216 00000 n 
+0000076364 00000 n 
+0000080557 00000 n 
+0000080705 00000 n 
+0000086255 00000 n 
+0000086403 00000 n 
+0000090319 00000 n 
+0000090467 00000 n 
+0000091127 00000 n 
+0000091302 00000 n 
+0000091478 00000 n 
+0000091653 00000 n 
+0000091829 00000 n 
+0000092004 00000 n 
+0000092180 00000 n 
+0000092380 00000 n 
+0000097396 00000 n 
+0000097572 00000 n 
+0000097749 00000 n 
+0000097926 00000 n 
+0000098104 00000 n 
+0000098280 00000 n 
+0000098457 00000 n 
+0000098633 00000 n 
+0000098810 00000 n 
+0000099024 00000 n 
+0000104148 00000 n 
+0000104323 00000 n 
+0000104499 00000 n 
+0000104675 00000 n 
+0000104852 00000 n 
+0000105028 00000 n 
+0000105205 00000 n 
+0000105381 00000 n 
+0000105558 00000 n 
+0000105772 00000 n 
+0000110850 00000 n 
+0000111027 00000 n 
+0000111205 00000 n 
+0000111382 00000 n 
+0000111560 00000 n 
+0000111737 00000 n 
+0000111915 00000 n 
+0000112087 00000 n 
+0000112260 00000 n 
+0000112474 00000 n 
+0000117684 00000 n 
+0000117861 00000 n 
+0000118039 00000 n 
+0000118215 00000 n 
+0000118392 00000 n 
+0000118569 00000 n 
+0000118747 00000 n 
+0000118949 00000 n 
+0000124006 00000 n 
+0000124184 00000 n 
+0000124363 00000 n 
+0000124540 00000 n 
+0000124718 00000 n 
+0000124896 00000 n 
+0000125075 00000 n 
+0000125252 00000 n 
+0000125430 00000 n 
+0000125654 00000 n 
+0000130760 00000 n 
+0000130937 00000 n 
+0000131115 00000 n 
+0000131292 00000 n 
+0000131470 00000 n 
+0000131648 00000 n 
+0000131827 00000 n 
+0000132004 00000 n 
+0000132181 00000 n 
+0000132405 00000 n 
+0000137587 00000 n 
+0000137763 00000 n 
+0000137940 00000 n 
+0000138117 00000 n 
+0000138295 00000 n 
+0000138472 00000 n 
+0000138650 00000 n 
+0000138858 00000 n 
+0000144213 00000 n 
+0000144390 00000 n 
+0000144568 00000 n 
+0000144745 00000 n 
+0000144923 00000 n 
+0000145100 00000 n 
+0000145278 00000 n 
+0000145455 00000 n 
+0000145633 00000 n 
+0000145857 00000 n 
+0000151010 00000 n 
+0000151187 00000 n 
+0000151365 00000 n 
+0000151542 00000 n 
+0000151720 00000 n 
+0000151896 00000 n 
+0000152073 00000 n 
+0000152281 00000 n 
+0000157704 00000 n 
+0000157881 00000 n 
+0000158059 00000 n 
+0000158236 00000 n 
+0000158414 00000 n 
+0000158591 00000 n 
+0000158769 00000 n 
+0000158946 00000 n 
+0000159124 00000 n 
+0000159348 00000 n 
+0000164394 00000 n 
+0000164571 00000 n 
+0000164749 00000 n 
+0000164925 00000 n 
+0000165102 00000 n 
+0000165279 00000 n 
+0000165457 00000 n 
+0000165634 00000 n 
+0000165812 00000 n 
+0000166036 00000 n 
+0000171142 00000 n 
+0000171319 00000 n 
+0000171497 00000 n 
+0000171674 00000 n 
+0000171852 00000 n 
+0000172029 00000 n 
+0000172207 00000 n 
+0000172383 00000 n 
+0000172559 00000 n 
+0000172783 00000 n 
+0000178060 00000 n 
+0000178237 00000 n 
+0000178415 00000 n 
+0000178591 00000 n 
+0000178768 00000 n 
+0000178944 00000 n 
+0000179121 00000 n 
+0000179329 00000 n 
+0000184399 00000 n 
+0000184575 00000 n 
+0000184752 00000 n 
+0000184929 00000 n 
+0000185107 00000 n 
+0000185284 00000 n 
+0000185462 00000 n 
+0000185637 00000 n 
+0000185812 00000 n 
+0000186036 00000 n 
+0000191252 00000 n 
+0000191429 00000 n 
+0000191607 00000 n 
+0000191784 00000 n 
+0000191962 00000 n 
+0000192139 00000 n 
+0000192317 00000 n 
+0000192525 00000 n 
+0000197667 00000 n 
+0000197844 00000 n 
+0000198022 00000 n 
+0000198199 00000 n 
+0000198377 00000 n 
+0000198554 00000 n 
+0000198732 00000 n 
+0000198908 00000 n 
+0000199085 00000 n 
+0000199309 00000 n 
+0000204421 00000 n 
+0000204598 00000 n 
+0000204776 00000 n 
+0000204953 00000 n 
+0000205131 00000 n 
+0000205308 00000 n 
+0000205486 00000 n 
+0000205663 00000 n 
+0000205841 00000 n 
+0000206065 00000 n 
+0000211046 00000 n 
+0000211223 00000 n 
+0000211401 00000 n 
+0000211577 00000 n 
+0000211754 00000 n 
+0000211931 00000 n 
+0000212109 00000 n 
+0000212283 00000 n 
+0000212499 00000 n 
+0000217506 00000 n 
+0000217683 00000 n 
+0000217859 00000 n 
+0000218036 00000 n 
+0000218213 00000 n 
+0000218391 00000 n 
+0000218568 00000 n 
+0000218746 00000 n 
+0000218962 00000 n 
+0000224390 00000 n 
+0000224567 00000 n 
+0000224745 00000 n 
+0000224921 00000 n 
+0000225098 00000 n 
+0000225274 00000 n 
+0000225451 00000 n 
+0000225628 00000 n 
+0000225806 00000 n 
+0000226030 00000 n 
+0000231330 00000 n 
+0000231507 00000 n 
+0000231685 00000 n 
+0000231862 00000 n 
+0000232040 00000 n 
+0000232216 00000 n 
+0000232393 00000 n 
+0000232568 00000 n 
+0000232784 00000 n 
+0000237988 00000 n 
+0000238166 00000 n 
+0000238343 00000 n 
+0000238521 00000 n 
+0000238698 00000 n 
+0000238876 00000 n 
+0000239053 00000 n 
+0000239231 00000 n 
+0000239447 00000 n 
+0000244552 00000 n 
+0000244729 00000 n 
+0000244907 00000 n 
+0000245083 00000 n 
+0000245260 00000 n 
+0000245437 00000 n 
+0000245615 00000 n 
+0000245792 00000 n 
+0000245970 00000 n 
+0000246194 00000 n 
+0000251390 00000 n 
+0000251567 00000 n 
+0000251745 00000 n 
+0000251922 00000 n 
+0000252100 00000 n 
+0000252276 00000 n 
+0000252453 00000 n 
+0000252661 00000 n 
+0000258298 00000 n 
+0000258475 00000 n 
+0000258653 00000 n 
+0000258829 00000 n 
+0000259006 00000 n 
+0000259182 00000 n 
+0000259359 00000 n 
+0000259535 00000 n 
+0000259711 00000 n 
+0000259935 00000 n 
+0000265399 00000 n 
+0000265576 00000 n 
+0000265754 00000 n 
+0000265931 00000 n 
+0000266109 00000 n 
+0000266286 00000 n 
+0000266464 00000 n 
+0000266672 00000 n 
+0000272271 00000 n 
+0000272447 00000 n 
+0000272624 00000 n 
+0000272801 00000 n 
+0000272979 00000 n 
+0000273156 00000 n 
+0000273334 00000 n 
+0000273511 00000 n 
+0000273689 00000 n 
+0000273913 00000 n 
+0000279163 00000 n 
+0000279339 00000 n 
+0000279516 00000 n 
+0000279692 00000 n 
+0000279869 00000 n 
+0000280046 00000 n 
+0000280224 00000 n 
+0000280432 00000 n 
+0000285653 00000 n 
+0000285829 00000 n 
+0000286006 00000 n 
+0000286183 00000 n 
+0000286361 00000 n 
+0000286538 00000 n 
+0000286716 00000 n 
+0000286893 00000 n 
+0000287071 00000 n 
+0000287295 00000 n 
+0000292455 00000 n 
+0000292631 00000 n 
+0000292808 00000 n 
+0000292984 00000 n 
+0000293161 00000 n 
+0000293337 00000 n 
+0000293514 00000 n 
+0000293690 00000 n 
+0000293866 00000 n 
+0000294090 00000 n 
+0000299420 00000 n 
+0000299597 00000 n 
+0000299775 00000 n 
+0000299952 00000 n 
+0000300130 00000 n 
+0000300307 00000 n 
+0000300485 00000 n 
+0000300693 00000 n 
+0000306114 00000 n 
+0000306290 00000 n 
+0000306467 00000 n 
+0000306644 00000 n 
+0000306822 00000 n 
+0000306999 00000 n 
+0000307177 00000 n 
+0000307353 00000 n 
+0000307529 00000 n 
+0000307753 00000 n 
+0000313137 00000 n 
+0000313314 00000 n 
+0000313492 00000 n 
+0000313669 00000 n 
+0000313847 00000 n 
+0000314024 00000 n 
+0000314202 00000 n 
+0000314410 00000 n 
+0000319532 00000 n 
+0000319708 00000 n 
+0000319885 00000 n 
+0000320062 00000 n 
+0000320240 00000 n 
+0000320417 00000 n 
+0000320595 00000 n 
+0000320772 00000 n 
+0000320950 00000 n 
+0000321174 00000 n 
+0000326503 00000 n 
+0000326680 00000 n 
+0000326858 00000 n 
+0000327035 00000 n 
+0000327213 00000 n 
+0000327390 00000 n 
+0000327568 00000 n 
+0000327745 00000 n 
+0000327923 00000 n 
+0000328147 00000 n 
+0000333338 00000 n 
+0000333515 00000 n 
+0000333693 00000 n 
+0000333869 00000 n 
+0000334046 00000 n 
+0000334223 00000 n 
+0000334401 00000 n 
+0000334576 00000 n 
+0000334792 00000 n 
+0000340136 00000 n 
+0000340314 00000 n 
+0000340491 00000 n 
+0000340669 00000 n 
+0000340846 00000 n 
+0000341024 00000 n 
+0000341201 00000 n 
+0000341379 00000 n 
+0000341595 00000 n 
+0000346875 00000 n 
+0000347052 00000 n 
+0000347230 00000 n 
+0000347407 00000 n 
+0000347585 00000 n 
+0000347762 00000 n 
+0000347940 00000 n 
+0000348117 00000 n 
+0000348295 00000 n 
+0000348519 00000 n 
+0000353437 00000 n 
+0000353614 00000 n 
+0000353792 00000 n 
+0000353968 00000 n 
+0000354145 00000 n 
+0000354322 00000 n 
+0000354500 00000 n 
+0000354675 00000 n 
+0000354851 00000 n 
+0000355075 00000 n 
+0000360165 00000 n 
+0000360342 00000 n 
+0000360520 00000 n 
+0000360697 00000 n 
+0000360875 00000 n 
+0000361052 00000 n 
+0000361230 00000 n 
+0000361438 00000 n 
+0000366440 00000 n 
+0000366617 00000 n 
+0000366795 00000 n 
+0000366972 00000 n 
+0000367150 00000 n 
+0000367327 00000 n 
+0000367505 00000 n 
+0000367683 00000 n 
+0000367862 00000 n 
+0000368086 00000 n 
+0000373223 00000 n 
+0000373400 00000 n 
+0000373578 00000 n 
+0000373755 00000 n 
+0000373933 00000 n 
+0000374110 00000 n 
+0000374288 00000 n 
+0000374465 00000 n 
+0000374643 00000 n 
+0000374867 00000 n 
+0000379803 00000 n 
+0000379980 00000 n 
+0000380158 00000 n 
+0000380334 00000 n 
+0000380511 00000 n 
+0000380688 00000 n 
+0000380866 00000 n 
+0000381041 00000 n 
+0000381217 00000 n 
+0000381441 00000 n 
+0000386415 00000 n 
+0000386593 00000 n 
+0000386772 00000 n 
+0000386949 00000 n 
+0000387127 00000 n 
+0000387304 00000 n 
+0000387482 00000 n 
+0000387690 00000 n 
+0000392899 00000 n 
+0000393077 00000 n 
+0000393256 00000 n 
+0000393433 00000 n 
+0000393611 00000 n 
+0000393788 00000 n 
+0000393966 00000 n 
+0000394143 00000 n 
+0000394321 00000 n 
+0000394545 00000 n 
+0000399622 00000 n 
+0000399800 00000 n 
+0000399979 00000 n 
+0000400156 00000 n 
+0000400334 00000 n 
+0000400511 00000 n 
+0000400689 00000 n 
+0000400866 00000 n 
+0000401044 00000 n 
+0000401268 00000 n 
+0000406549 00000 n 
+0000406726 00000 n 
+0000406904 00000 n 
+0000407081 00000 n 
+0000407259 00000 n 
+0000407436 00000 n 
+0000407614 00000 n 
+0000407822 00000 n 
+0000412787 00000 n 
+0000412964 00000 n 
+0000413142 00000 n 
+0000413319 00000 n 
+0000413497 00000 n 
+0000413674 00000 n 
+0000413852 00000 n 
+0000414029 00000 n 
+0000414207 00000 n 
+0000414431 00000 n 
+0000419754 00000 n 
+0000419931 00000 n 
+0000420109 00000 n 
+0000420286 00000 n 
+0000420464 00000 n 
+0000420641 00000 n 
+0000420819 00000 n 
+0000420997 00000 n 
+0000421176 00000 n 
+0000421400 00000 n 
+0000426922 00000 n 
+0000427099 00000 n 
+0000427277 00000 n 
+0000427454 00000 n 
+0000427632 00000 n 
+0000427809 00000 n 
+0000427987 00000 n 
+0000428162 00000 n 
+0000428378 00000 n 
+0000433770 00000 n 
+0000433948 00000 n 
+0000434125 00000 n 
+0000434303 00000 n 
+0000434479 00000 n 
+0000434656 00000 n 
+0000434833 00000 n 
+0000435011 00000 n 
+0000435227 00000 n 
+0000440585 00000 n 
+0000440762 00000 n 
+0000440940 00000 n 
+0000441117 00000 n 
+0000441295 00000 n 
+0000441472 00000 n 
+0000441650 00000 n 
+0000441827 00000 n 
+0000442005 00000 n 
+0000442229 00000 n 
+0000447396 00000 n 
+0000447573 00000 n 
+0000447751 00000 n 
+0000447928 00000 n 
+0000448106 00000 n 
+0000448283 00000 n 
+0000448461 00000 n 
+0000448637 00000 n 
+0000448813 00000 n 
+0000449037 00000 n 
+0000454238 00000 n 
+0000454416 00000 n 
+0000454595 00000 n 
+0000454772 00000 n 
+0000454950 00000 n 
+0000455127 00000 n 
+0000455305 00000 n 
+0000455480 00000 n 
+0000455696 00000 n 
+0000460618 00000 n 
+0000460796 00000 n 
+0000460973 00000 n 
+0000461151 00000 n 
+0000461328 00000 n 
+0000461506 00000 n 
+0000461682 00000 n 
+0000461859 00000 n 
+0000462075 00000 n 
+0000467008 00000 n 
+0000467185 00000 n 
+0000467363 00000 n 
+0000467540 00000 n 
+0000467718 00000 n 
+0000467895 00000 n 
+0000468073 00000 n 
+0000468281 00000 n 
 trailer
 << /Size 586 /Root 1 0 R >>
 startxref
-472584
+471628
 %%EOF

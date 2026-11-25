@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Sell a solution people can understand, then make access and duplication straightforward. Leticia Americo built an Etsy bestseller around their own organizational problem; Mike and Matty replaced feature overload with focused frameworks and beginner guidance. Gumroad tutorials converge on digital-product listings, clear descriptions, visuals, pricing, and delivery, but demonstrate both links and uploaded files. Extreme How To's recommends $5–$25, while Stellar Media demonstrates $50. Bree and Steve favor Etsy discovery; Typedream builds a separate marketing page; Money With Mak demonstrates Claude-assisted construction and manual customization. Job4all reports Marketplace fees and payout delays. The sharpest reversal comes from Mike and Matty: an early refund exposed overwhelming complexity, while their later playbook emphasizes onboarding, educational content, free samples, and trust.
+Sell a solution people can understand, then make access and duplication straightforward. Leticia Americo built an Etsy bestseller around their own organizational problem; Mike and Matty replaced feature overload with focused frameworks and beginner guidance. Gumroad tutorials converge on digital-product listings, clear descriptions, visuals, pricing, and delivery, but demonstrate both links and uploaded files. Extreme How To's recommends $5–$25, while Stellar Media demonstrates $50. Bree and Steve favor Etsy discovery; Typedream builds a separate marketing page; Money With Mak demonstrates Claude-assisted construction and manual customization. Job4all reports Marketplace fees and payout delays. The sharpest reversal comes from Mike and Matty: an early refund exposed overwhelming complexity, while their later playbook emphasizes onboarding, educational content, free samples, and trust. [Extreme Guides — 2zWJQPegtuk @ 00:02:10]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Single-template creator revenue | Over $500,000 over two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike and Matty ([keOebOEv-Oc @ 00:00:00]) |
-| Accumulated template sales | Over 7,000 Notion template sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Leticia Americo ([5BA65Ev2zDg @ 00:01:18]) |
-| Recommended Gumroad price range | $5–$25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Extreme How To's ([SK_-uXSKE88 @ 00:00:31]) |
-| Reported Notion Marketplace transaction charge | 8% of each sale plus $0.40 per transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Job4all ([e7mf0dzA2oU @ 00:00:18]) |
+| Single-template creator revenue | Over $500,000 over two years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mike and Matty — keOebOEv-Oc @ 00:00:00] |
+| Accumulated template sales | Over 7,000 Notion template sales | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Leticia Americo — 5BA65Ev2zDg @ 00:01:18] |
+| Recommended Gumroad price range | $5–$25 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Extreme How To's — SK_-uXSKE88 @ 00:00:31] |
+| Reported Notion Marketplace transaction charge | 8% of each sale plus $0.40 per transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Job4all — e7mf0dzA2oU @ 00:00:18] |
 
 ## The Practitioner Consensus
 

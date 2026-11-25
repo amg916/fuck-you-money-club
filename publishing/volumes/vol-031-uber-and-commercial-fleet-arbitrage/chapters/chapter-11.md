@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators building off-Turo stacks converge on one rule: own the booking pipe. Alex Auto warns Turo-only hosts crash out, and Fleet Brothers confirmed Turo revoked the unofficial API access Fleetwire and CarSync relied on, leaving calendar sync exposed. The consensus stack automates contracts, payment links, e-signatures, double-booking blocks, and a direct website. Street numbers: Fleetwire from about $20 a month for five cars (Alex Auto) versus a $34 entry plan (Brandon Duff); Fleet Finesse at $69 unlimited or $197 with a custom domain; HQ Rentals near $90 plus a $450 to $500 setup fee. Mike_Thebusinessman holds deposits on Stripe to dodge 2.7 to 2.8 percent fees but captures them on long rentals because holds drop on day seven. Disagreement centers on HQ Rentals: Nina rates it five stars, while Mike left over car caps and a steep staff learning curve.
+Operators building off-Turo stacks converge on one rule: own the booking pipe. Alex Auto warns Turo-only hosts crash out, and Fleet Brothers confirmed Turo revoked the unofficial API access Fleetwire and CarSync relied on, leaving calendar sync exposed. The consensus stack automates contracts, payment links, e-signatures, double-booking blocks, and a direct website. Street numbers: Fleetwire from about $20 a month for five cars (Alex Auto) versus a $34 entry plan (Brandon Duff); Fleet Finesse at $69 unlimited or $197 with a custom domain; HQ Rentals near $90 plus a $450 to $500 setup fee. Mike_Thebusinessman holds deposits on Stripe to dodge 2.7 to 2.8 percent fees but captures them on long rentals because holds drop on day seven. Disagreement centers on HQ Rentals: Nina rates it five stars, while Mike left over car caps and a steep staff learning curve. [Mike_Thebusinessman — 1Va2FwAMf2A @ 00:06:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Fleetwire Entry-to-Scale Pricing | About $20/month for 5 cars, up to roughly $240-$250/month at 150 cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alex Auto ([0Q8BZGkkigM @ 00:01:39]) |
-| Fleet Finesse Plan Pricing | $69/month standard (no setup fee, no car caps); $197/month deluxe with custom domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike_Thebusinessman ([1Va2FwAMf2A @ 00:05:18]) |
-| Stripe Deposit Hold Economics | 2.7%-2.8% merchant fee avoided by holding; hold falls off on day 7 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike_Thebusinessman ([1Va2FwAMf2A @ 00:16:47]) |
-| Fleetwire Turo Dependency Share | About 5% Turo-only accounts; about 25% hybrid Turo-plus-direct accounts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Fleet Brothers ([VCL-xD3r5VU @ 00:01:39]) |
+| Fleetwire Entry-to-Scale Pricing | About $20/month for 5 cars, up to roughly $240-$250/month at 150 cars | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Alex Auto — 0Q8BZGkkigM @ 00:01:39] |
+| Fleet Finesse Plan Pricing | $69/month standard (no setup fee, no car caps); $197/month deluxe with custom domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:05:18] |
+| Stripe Deposit Hold Economics | 2.7%-2.8% merchant fee avoided by holding; hold falls off on day 7 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike_[Thebusinessman — 1Va2FwAMf2A @ 00:16:47] |
+| Fleetwire Turo Dependency Share | About 5% Turo-only accounts; about 25% hybrid Turo-plus-direct accounts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Fleet Brothers — VCL-xD3r5VU @ 00:01:39] |
 
 ## Section 1: The Practitioner Consensus
 

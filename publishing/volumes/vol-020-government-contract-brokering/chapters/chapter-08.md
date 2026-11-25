@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Sixteen GovCon practitioners converge on one rule: the prime is whoever the contracting officer signs with, it carries full liability, and subs only get paid what is locked in writing. Operators report teaming lifts win probability when it fills a named gap, while handshake deals end in ghosting, six-month removals and a $20,000 loss. Street mechanics include pulling price history from FPDS, mining SAM.gov contract awards (2,000 help-desk hits filtered to 87 woman-owned targets), setting 51-52% prime workshare, enforcing the 50% services limitation on subcontracting, and funding roughly 14% of contract value upfront as prime versus 20% as sub. Practitioners split on whether rushing to team helps or damages small firms, how much exclusivity matters, and whether written teaming agreements are actually enforceable in court.
+Sixteen GovCon practitioners converge on one rule: the prime is whoever the contracting officer signs with, it carries full liability, and subs only get paid what is locked in writing. Operators report teaming lifts win probability when it fills a named gap, while handshake deals end in ghosting, six-month removals and a $20,000 loss. Street mechanics include pulling price history from FPDS, mining SAM.gov contract awards (2,000 help-desk hits filtered to 87 woman-owned targets), setting 51-52% prime workshare, enforcing the 50% services limitation on subcontracting, and funding roughly 14% of contract value upfront as prime versus 20% as sub. Practitioners split on whether rushing to team helps or damages small firms, how much exclusivity matters, and whether written teaming agreements are actually enforceable in court. [GovCon TechLab — JYbjE63rG-Y @ 00:04:26]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Proposal Cost Burn Without Teaming | $30,000 per proposal; $300,000 across 10 proposals with nothing won | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | VA OSDBU (On Demand) ([iLuva0z2cMA @ 00:14:31]) |
-| Prime Upfront Capital on a $2M/yr Set-Aside Task Order | $275,000-$300,000 (about 14% of contract value) for the prime vs. about $80,000 (about 20%) for a $400k sub slice | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ELINT Capital ([EpUc9OVjb4g @ 00:13:32]) |
-| Limitation on Subcontracting Prime Share | Services 50%; general construction 15% (85% to subs); specialty trade 25% (75% to subs) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | VA OSDBU (On Demand) ([iLuva0z2cMA @ 01:09:29]) |
-| SAM.gov Contract Award Target List Yield | About 2,000 'help desk' results -> 149 woman-owned -> 87 unique companies after removing 62 duplicates | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Neil McDonnell ([zqg5q_pZvdc @ 00:24:05]) |
+| Proposal Cost Burn Without Teaming | $30,000 per proposal; $300,000 across 10 proposals with nothing won | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | VA OSDBU (On Demand) ([Practitioner — iLuva0z2cMA @ 00:14:31]) |
+| Prime Upfront Capital on a $2M/yr Set-Aside Task Order | $275,000-$300,000 (about 14% of contract value) for the prime vs. about $80,000 (about 20%) for a $400k sub slice | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ELINT Capital — EpUc9OVjb4g @ 00:13:32] |
+| Limitation on Subcontracting Prime Share | Services 50%; general construction 15% (85% to subs); specialty trade 25% (75% to subs) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | VA OSDBU (On Demand) ([Practitioner — iLuva0z2cMA @ 01:09:29]) |
+| SAM.gov Contract Award Target List Yield | About 2,000 'help desk' results -> 149 woman-owned -> 87 unique companies after removing 62 duplicates | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Neil McDonnell — zqg5q_pZvdc @ 00:24:05] |
 
 ## Section 1: The Practitioner Consensus
 

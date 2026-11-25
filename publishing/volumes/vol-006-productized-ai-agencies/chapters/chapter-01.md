@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Sell the business result, not the workflow. Nate Herk and Tom Crawshaw center offers on time, money, and focus; Nick Saraev starts with leads and expands into downstream bottlenecks. Mikey No Code packages lead response, qualification, and reporting at $2,500 setup plus $750 monthly. Bo Sar sells finished outcomes and reusable AI-first systems, while Jordan Platten, Alex Andreessen, and Kenzi Touadi put customer acquisition at the center. The execution choices differ sharply: Jacob Kaz minimizes demonstrations, Noah Epstein collects payment before building, and Hyperautomation Labs starts with a free case-study project. Sabrina Ramonov and Zubair Trabzada challenge easy-money narratives. Their objections concern messy integrations, support labor, staffing, and confusing education revenue with agency revenue—not whether useful automation creates value.
+Sell the business result, not the workflow. Nate Herk and Tom Crawshaw center offers on time, money, and focus; Nick Saraev starts with leads and expands into downstream bottlenecks. Mikey No Code packages lead response, qualification, and reporting at $2,500 setup plus $750 monthly. Bo Sar sells finished outcomes and reusable AI-first systems, while Jordan Platten, Alex Andreessen, and Kenzi Touadi put customer acquisition at the center. The execution choices differ sharply: Jacob Kaz minimizes demonstrations, Noah Epstein collects payment before building, and Hyperautomation Labs starts with a free case-study project. Sabrina Ramonov and Zubair Trabzada challenge easy-money narratives. Their objections concern messy integrations, support labor, staffing, and confusing education revenue with agency revenue—not whether useful automation creates value. [The AI Architects | Tom Crawshaw — HMo8ixMd4ts @ 00:08:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Nate Herk's first LinkedIn agent sale | $1,200 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nate Herk \| AI Automation ([SAerRtQLD0I @ 00:00:21]) |
-| Real estate growth suite commercial terms | $2,500 setup; $750 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mikey No Code ([i4z0kCcByY8 @ 00:29:31]; [i4z0kCcByY8 @ 00:29:51]) |
-| Zubair's consultancy revenue | $10,000–$15,000 average monthly; $30,000 highest month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zubair Trabzada \| AI Workshop ([XUYvDbAv1IA @ 00:01:14]) |
-| Kenzi's firsthand cold-calling workload | 150 businesses called per day; two or three calls booked | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kenzi Touadi ([y9NQp6gTMNk @ 00:11:14]) |
+| Nate Herk's first LinkedIn agent sale | $1,200 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Nate Herk \| [AI Automation — SAerRtQLD0I @ 00:00:21] |
+| Real estate growth suite commercial terms | $2,500 setup; $750 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mikey No Code ([Practitioner — i4z0kCcByY8 @ 00:29:31]; [Practitioner — i4z0kCcByY8 @ 00:29:51]) |
+| Zubair's consultancy revenue | $10,000–$15,000 average monthly; $30,000 highest month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zubair Trabzada \| [AI Workshop — XUYvDbAv1IA @ 00:01:14] |
+| Kenzi's firsthand cold-calling workload | 150 businesses called per day; two or three calls booked | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kenzi Touadi — y9NQp6gTMNk @ 00:11:14] |
 
 ## The Practitioner Consensus
 

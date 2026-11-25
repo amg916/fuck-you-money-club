@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one test for resold software: control before transfer decides whether the deal books gross as principal or net as agent, and cash never equals revenue. Jobank CPA's ECC case shows a $500,000 GPU resale collapsing to a $75,000 commission once custody disappears, while credit risk and flash title prove nothing. The SaaS CFO, Concierge CPA, and Ledger & Logic all route upfront cash to deferred revenue and recognize ratably. Accounting and Auditing Hub reallocates a $600,000 bundle on $700,000 of standalone value, burying the setup fee in SaaS. Mechanics run through NetSuite ARM carve-outs, RSM's revenue rules, and Ordway's unified billing-revenue platform. The fights: ratable versus consumption recognition for usage commits, with Angela Louu and Devon Coombs warning that overage estimates, breakage, and SSP swings defy every revenue system they pitched.
+Practitioners converge on one test for resold software: control before transfer decides whether the deal books gross as principal or net as agent, and cash never equals revenue. Jobank CPA's ECC case shows a $500,000 GPU resale collapsing to a $75,000 commission once custody disappears, while credit risk and flash title prove nothing. The SaaS CFO, Concierge CPA, and Ledger & Logic all route upfront cash to deferred revenue and recognize ratably. Accounting and Auditing Hub reallocates a $600,000 bundle on $700,000 of standalone value, burying the setup fee in SaaS. Mechanics run through NetSuite ARM carve-outs, RSM's revenue rules, and Ordway's unified billing-revenue platform. The fights: ratable versus consumption recognition for usage commits, with Angela Louu and Devon Coombs warning that overage estimates, breakage, and SSP swings defy every revenue system they pitched. [Jobank CPA — KjWijHo8iMI @ 00:03:43]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Gross-to-Net Collapse on Resold Element | $500,000 gross shrinks to $75,000 (15% net commission) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jobank CPA ([KjWijHo8iMI @ 00:06:58]) |
-| Revenue Lost to Weak Contract Management | 9.2% of annual revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ledger & Logic ([lYs19gfynCE @ 00:03:51]) |
-| Side-Letter Revenue Wipeout | $900,000 TCV deal recognized at $0 for the quarter; $75,000 catch-up on April 1 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jobank CPA ([WeV8GbQwaPE @ 00:05:30]) |
-| Typical Overage Estimate in Ratable Consumption Models | 30% overage tacked on and smoothed ratably | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ambition, Aligned with Devon Coombs ([B4Ckh2wjlgc @ 00:03:39]) |
+| Gross-to-Net Collapse on Resold Element | $500,000 gross shrinks to $75,000 (15% net commission) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jobank CPA — KjWijHo8iMI @ 00:06:58] |
+| Revenue Lost to Weak Contract Management | 9.2% of annual revenue | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ledger & Logic — lYs19gfynCE @ 00:03:51] |
+| Side-Letter Revenue Wipeout | $900,000 TCV deal recognized at $0 for the quarter; $75,000 catch-up on April 1 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jobank CPA — WeV8GbQwaPE @ 00:05:30] |
+| Typical Overage Estimate in Ratable Consumption Models | 30% overage tacked on and smoothed ratably | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ambition, Aligned with Devon Coombs — B4Ckh2wjlgc @ 00:03:39] |
 
 ## The Practitioner Consensus
 

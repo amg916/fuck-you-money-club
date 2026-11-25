@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across employer, payer-analytics, policy and provider-filer camps read the same IDR scoreboard. Volume blew far past the 17,000-22,000 annual cases regulators expected, reaching 1.4M disputes in 2024 and 2.2M-2.6M in 2025, and one anesthesia operator cites a 5M run rate. Providers win roughly 80-90% of baseball-style decisions. Awards cluster around 4-4.5x QPA, and in one Texas pool they spiked to 25x the in-network average for assistant surgeons and 65x for path/lab. A handful of filers (Radiology Partners, TeamHealth, SCP, HaloMD) drive half or more of volume. Employers report broken budgets, stop-loss exposure and premium pressure. HaloMD counters that only 6.1% of eligible claims reach IDR, that insurers defaulted on 24% of their losses, and that QPA itself is set too low. The admin fee has now dropped to $15, and operators expect another filing surge.
+Practitioners across employer, payer-analytics, policy and provider-filer camps read the same IDR scoreboard. Volume blew far past the 17,000-22,000 annual cases regulators expected, reaching 1.4M disputes in 2024 and 2.2M-2.6M in 2025, and one anesthesia operator cites a 5M run rate. Providers win roughly 80-90% of baseball-style decisions. Awards cluster around 4-4.5x QPA, and in one Texas pool they spiked to 25x the in-network average for assistant surgeons and 65x for path/lab. A handful of filers (Radiology Partners, TeamHealth, SCP, HaloMD) drive half or more of volume. Employers report broken budgets, stop-loss exposure and premium pressure. HaloMD counters that only 6.1% of eligible claims reach IDR, that insurers defaulted on 24% of their losses, and that QPA itself is set too low. The admin fee has now dropped to $15, and operators expect another filing surge. [Top Hospitals USA — eDCqqjk5fqk @ 00:02:35]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Provider Win Rate in IDR | 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zelis Healthcare ([lhoUoQSpOCg @ 00:01:25]) |
-| Average Award Level vs QPA | 445% of QPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Zelis Healthcare ([lhoUoQSpOCg @ 00:01:25]) |
-| 2025 Provider-Filed Disputes | 2.6 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Long Reads, Explained ([cSaC2n-3r9o @ 00:06:58]) |
-| Total 2025 IDR Awards | $14.85B | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Top Hospitals USA ([eDCqqjk5fqk @ 00:00:00]) |
+| Provider Win Rate in IDR | 85% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Zelis Healthcare — lhoUoQSpOCg @ 00:01:25] |
+| Average Award Level vs QPA | 445% of QPA | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Zelis Healthcare — lhoUoQSpOCg @ 00:01:25] |
+| 2025 Provider-Filed Disputes | 2.6 million | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Long Reads, Explained — cSaC2n-3r9o @ 00:06:58] |
+| Total 2025 IDR Awards | $14.85B | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Top Hospitals USA — eDCqqjk5fqk @ 00:00:00] |
 
 ## Section 1: The Practitioner Consensus — Volume Exploded, Providers Win, Employers Pay
 
@@ -134,12 +134,12 @@ The third set of failures lands on self-funded plans. The Texas Health Benefits 
 
 ## Action Checklist
 
-- [ ] Demand your claims file from the carrier with every IDR claim flagged, and document the refusal when the answer is that they can't or won't (AHealthcareZ - Healthcare Finance Explained, 6E_HRECi-t8 @ 00:07:36).
-- [ ] Scan payment history for claims paid, reversed two to six months later, and repaid at a much higher amount, since IDR reason codes are often withheld (Payerset, lqE3aZxq024 @ 00:39:40).
-- [ ] Put your TPA through a set of uncomfortable questions on withheld awards and shared-savings fees charged on the delta (HaloMD, oEWBNDsvXOQ @ 00:44:51).
-- [ ] Select IDR entities on refund speed, eligibility accuracy, batching flexibility, and timeliness first, ranking win ratio around fifth, and lock agreement before midnight to avoid the random pool (HaloMD, g2udecJ21bI @ 00:28:04).
-- [ ] Send the EOB and award letter to the payer proactively on every win, since 95% of payment failures trace to missing data (HaloMD, g2udecJ21bI @ 00:23:45).
-- [ ] Steer members to Green Imaging, Tap telehealth, and DPC, and opt into the state IDR where available, to shrink exposure at the source (Texas Business group on Health, 8zjJbZyS2j8 @ 00:20:25).
+- [ ] Demand your claims file from the carrier with every IDR claim flagged, and document the refusal when the answer is that they can't or won't (AHealthcareZ - Healthcare Finance Explained, 6E_HRECi-t8 @ 00:07:36). [Payerset — lqE3aZxq024 @ 00:38:26]
+- [ ] Scan payment history for claims paid, reversed two to six months later, and repaid at a much higher amount, since IDR reason codes are often withheld (Payerset, lqE3aZxq024 @ 00:39:40). [Long Reads, Explained — cSaC2n-3r9o @ 00:06:58]
+- [ ] Put your TPA through a set of uncomfortable questions on withheld awards and shared-savings fees charged on the delta (HaloMD, oEWBNDsvXOQ @ 00:44:51). [HaloMD — g2udecJ21bI @ 00:56:02]
+- [ ] Select IDR entities on refund speed, eligibility accuracy, batching flexibility, and timeliness first, ranking win ratio around fifth, and lock agreement before midnight to avoid the random pool (HaloMD, g2udecJ21bI @ 00:28:04). [Zelis Healthcare — lhoUoQSpOCg @ 00:02:28]
+- [ ] Send the EOB and award letter to the payer proactively on every win, since 95% of payment failures trace to missing data (HaloMD, g2udecJ21bI @ 00:23:45). [Zelis Healthcare — lhoUoQSpOCg @ 00:02:28]
+- [ ] Steer members to Green Imaging, Tap telehealth, and DPC, and opt into the state IDR where available, to shrink exposure at the source (Texas Business group on Health, 8zjJbZyS2j8 @ 00:20:25). [HealthWatch Wisconsin — qM_Np937JnY @ 00:00:50]
 
 ## Statutory & Primary Authorities
 

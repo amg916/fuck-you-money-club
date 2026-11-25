@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from law firms, investment banks and acquisition marketplaces treat the LOI as a short, mostly non-binding letter that locks price, structure, payment form, working capital, timing and closing conditions before anyone pays for diligence, with exclusivity and confidentiality carrying the binding weight. The street numbers are concrete: exclusivity of 60 to 90 days, purchase agreements of 40 to 70 pages waiting downstream, 80/10/10 payment structures, seller notes at 6 to 10%, a $5M working capital target that swings price $1M either way, targeted escrows of $500K to $1M, and a 72-hour expiration. A buyer who skipped the LOI lost three weeks and an $8,000 environmental report. Disagreements center on 60 versus 90 day closing dates, setting the working capital target in the LOI versus deferring it to the QoE, and whether an LOI is needed at all.
+Practitioners from law firms, investment banks and acquisition marketplaces treat the LOI as a short, mostly non-binding letter that locks price, structure, payment form, working capital, timing and closing conditions before anyone pays for diligence, with exclusivity and confidentiality carrying the binding weight. The street numbers are concrete: exclusivity of 60 to 90 days, purchase agreements of 40 to 70 pages waiting downstream, 80/10/10 payment structures, seller notes at 6 to 10%, a $5M working capital target that swings price $1M either way, targeted escrows of $500K to $1M, and a 72-hour expiration. A buyer who skipped the LOI lost three weeks and an $8,000 environmental report. Disagreements center on 60 versus 90 day closing dates, setting the working capital target in the LOI versus deferring it to the QoE, and whether an LOI is needed at all. [Brett Cenkus — aNioqOmfOe4 @ 00:02:47]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Standard Exclusivity Window | 60 or 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brett Cenkus ([aNioqOmfOe4 @ 00:02:47]) |
-| Downstream Purchase Agreement Length | 40 to 70 pages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SMB Law Group LLP ([OIcTvUbSEgM @ 00:05:21]) |
-| Working Capital True-Up Swing | $1M up or down on a $5M target | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | PCE Investment Bankers ([n_gxsr8QgBM @ 00:04:31]) |
-| Cost of Skipping the LOI | 3 weeks plus an $8,000 environmental report | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Letters of Intent ([VuuLz-8NiYg @ 00:00:00]) |
+| Standard Exclusivity Window | 60 or 90 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brett Cenkus — aNioqOmfOe4 @ 00:02:47] |
+| Downstream Purchase Agreement Length | 40 to 70 pages | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SMB Law Group LLP — OIcTvUbSEgM @ 00:05:21] |
+| Working Capital True-Up Swing | $1M up or down on a $5M target | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [PCE Investment Bankers — n_gxsr8QgBM @ 00:04:31] |
+| Cost of Skipping the LOI | 3 weeks plus an $8,000 environmental report | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Letters of Intent — VuuLz-8NiYg @ 00:00:00] |
 
 ## Section 1: The Practitioner Consensus
 

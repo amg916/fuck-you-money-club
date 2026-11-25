@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Support and retention operators agree on one split: AI handles order-status tickets, humans own refunds and exceptions, and Klaviyo post-purchase flows chase the second order, where the profit lives. Macha prices Gorgias AI Agent at $0.90 annual or $1 monthly per automated interaction, with $1.50 over the allowance, and shows the bill climbing as the resolution rate rises. Macha's own agent starts at $299 for 750 tickets and breaks even against Gorgias only near 50% resolution. Amol Walunj sends refunds over $75 to a manager queue. Tarun Brar shows a 3x ROAS first order leaving $26 while the second order earns $60. Derek Stroh targets a repurchase inside 30 to 60 days. The practitioners split on per-resolution versus flat pricing, on 10-minute versus 20-minute delays behind Shopify emails, and on how early to fire offers and review requests.
+Support and retention operators agree on one split: AI handles order-status tickets, humans own refunds and exceptions, and Klaviyo post-purchase flows chase the second order, where the profit lives. Macha prices Gorgias AI Agent at $0.90 annual or $1 monthly per automated interaction, with $1.50 over the allowance, and shows the bill climbing as the resolution rate rises. Macha's own agent starts at $299 for 750 tickets and breaks even against Gorgias only near 50% resolution. Amol Walunj sends refunds over $75 to a manager queue. Tarun Brar shows a 3x ROAS first order leaving $26 while the second order earns $60. Derek Stroh targets a repurchase inside 30 to 60 days. The practitioners split on per-resolution versus flat pricing, on 10-minute versus 20-minute delays behind Shopify emails, and on how early to fire offers and review requests. [Macha — eusN-cV9bSQ @ 00:04:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Gorgias AI Agent Price Per Automated Interaction | $0.90 annual billing / $1 monthly billing / $1.50 over the plan allowance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Macha ([7Ac3MIM55Yc @ 00:00:00]) |
-| Post-Purchase Flow Open Rate Benchmark | Over 50% average; 74% for the top 10% of senders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tarun Brar - eCom Email Marketing ([coevagBV6wU @ 00:02:13]) |
-| Scooch Subscription Retention Result | Churn down 33%, subscriber LTV tripled, ad spend down 48% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Milan Raviji│Klaviyo & Email Marketing ([6xiaPZPDBCQ @ 00:00:39]) |
-| Second-Order Loyalty Window | Repeat purchase inside the first 30 to 60 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Derek Stroh ([cerX0RFHJ0c @ 00:09:35]) |
+| Gorgias AI Agent Price Per Automated Interaction | $0.90 annual billing / $1 monthly billing / $1.50 over the plan allowance | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Macha — 7Ac3MIM55Yc @ 00:00:00] |
+| Post-Purchase Flow Open Rate Benchmark | Over 50% average; 74% for the top 10% of senders | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tarun Brar - eCom Email Marketing — coevagBV6wU @ 00:02:13] |
+| Scooch Subscription Retention Result | Churn down 33%, subscriber LTV tripled, ad spend down 48% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Milan Raviji│[Klaviyo & Email Marketing — 6xiaPZPDBCQ @ 00:00:39] |
+| Second-Order Loyalty Window | Repeat purchase inside the first 30 to 60 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Derek Stroh — cerX0RFHJ0c @ 00:09:35] |
 
 ## The Practitioner Consensus
 

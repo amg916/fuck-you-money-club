@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators running insurance housing agree the money sits in Coverage D, the loss-of-use budget insurers route through relocation firms such as ALE Solutions, CRS, Sedgwick and Alacrity. Ruben Kanya prices off 20-30% of dwelling value and reports Atlanta 4-bedrooms averaging $7,950 a month against $2,000-2,200 long-term. Anya Sher took a 3/2 from roughly $2,000 long-term to a $6,300 insurance contract. KP Akom booked 15 insurance families for more than $100K in one month. The street mechanics are consistent: list in agency databases, run a duplicate 30-day-minimum Airbnb with an open calendar, go pet friendly, and court relocation specialists. The split comes on premium and dependence. Jesse Vasquez targets 1.5-2x long-term rent. Aaron Spreadlin calls 2x unrealistic and refuses to build a strategy on claims or nurses.
+Operators running insurance housing agree the money sits in Coverage D, the loss-of-use budget insurers route through relocation firms such as ALE Solutions, CRS, Sedgwick and Alacrity. Ruben Kanya prices off 20-30% of dwelling value and reports Atlanta 4-bedrooms averaging $7,950 a month against $2,000-2,200 long-term. Anya Sher took a 3/2 from roughly $2,000 long-term to a $6,300 insurance contract. KP Akom booked 15 insurance families for more than $100K in one month. The street mechanics are consistent: list in agency databases, run a duplicate 30-day-minimum Airbnb with an open calendar, go pet friendly, and court relocation specialists. The split comes on premium and dependence. Jesse Vasquez targets 1.5-2x long-term rent. Aaron Spreadlin calls 2x unrealistic and refuses to build a strategy on claims or nurses. [Real Estate Pros Show — -OpbvAckfkQ @ 00:09:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Atlanta 4BR Insurance MTR Monthly Revenue | $7,950/month average at 100% occupancy (about 4x LTR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rich Somers ([g075AOuQIwk @ 00:29:21]) |
-| First Insurance Contract Rent vs LTR and STR | $6,300/month vs ~$2,000 LTR and ~$4,500 STR average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Real Estate Pros Show ([-OpbvAckfkQ @ 00:08:12]) |
-| Smyrna Coverage D Monthly Budget | $432K dwelling x 20% = $86,400; $7,200/month over 12 months or $14,400/month over 6 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Landlord Diaries - The Monthly Rentals Podcast ([vbHlGVZKjvg @ 00:45:27]) |
-| Monthly Insurance Placement Revenue | 15 insurance families brought in more than $100K in one month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Landlord Diaries - The Monthly Rentals Podcast ([-wmwnisQl4w @ 00:39:40]) |
+| Atlanta 4BR Insurance MTR Monthly Revenue | $7,950/month average at 100% occupancy (about 4x LTR) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rich Somers — g075AOuQIwk @ 00:29:21] |
+| First Insurance Contract Rent vs LTR and STR | $6,300/month vs ~$2,000 LTR and ~$4,500 STR average | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Real Estate Pros Show — -OpbvAckfkQ @ 00:08:12] |
+| Smyrna Coverage D Monthly Budget | $432K dwelling x 20% = $86,400; $7,200/month over 12 months or $14,400/month over 6 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Landlord Diaries - The Monthly Rentals Podcast — vbHlGVZKjvg @ 00:45:27] |
+| Monthly Insurance Placement Revenue | 15 insurance families brought in more than $100K in one month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Landlord Diaries - The Monthly Rentals Podcast — -wmwnisQl4w @ 00:39:40] |
 
 ## 1. The Practitioner Consensus: Coverage D Pays, Bedrooms and Pets Win, Relationships Close
 

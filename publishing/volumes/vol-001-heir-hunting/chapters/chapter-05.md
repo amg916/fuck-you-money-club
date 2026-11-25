@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Christa Cowen, Mindy Taylor, Alice Childs, and Brian M put original images, informant knowledge, independent corroboration, and written reasoning ahead of matching names or repeated claims. Melissa Finley and Mike O’Neill resolve apparent contradictions through chronology, siblings, geography, and complete probate records. DNA specialists add match trees and descendancy research, not automatic identities: Katherine Moore’s reopened identification received a 228 cM match, while Turi King explains why relatives may share no detectable DNA. Workflow differences matter: Cowen separates candidates before tree entry; Moore uses preliminary trees before documenting relevant lines. James Tanner challenges imported courtroom terminology. The economics remain case-specific: Heir Hunters found 53 heirs without confirming estate value, and Katherine O’Connell’s mineral-rights assignment produced 56 cents per inheritor.
+Christa Cowen, Mindy Taylor, Alice Childs, and Brian M put original images, informant knowledge, independent corroboration, and written reasoning ahead of matching names or repeated claims. Melissa Finley and Mike O’Neill resolve apparent contradictions through chronology, siblings, geography, and complete probate records. DNA specialists add match trees and descendancy research, not automatic identities: Katherine Moore’s reopened identification received a 228 cM match, while Turi King explains why relatives may share no detectable DNA. Workflow differences matter: Cowen separates candidates before tree entry; Moore uses preliminary trees before documenting relevant lines. James Tanner challenges imported courtroom terminology. The economics remain case-specific: Heir Hunters found 53 heirs without confirming estate value, and Katherine O’Connell’s mineral-rights assignment produced 56 cents per inheritor. [Ancestry — ElrY5ALsx1Y @ 00:31:24]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Location-focused Wright search | 44 results | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ancestry ([ElrY5ALsx1Y @ 00:06:58]) |
-| Separated Daniel Jones identities | Five men | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Ancestry ([K6-4Y6O5bbQ @ 00:15:45]) |
-| New match in the Roy identification | 228 cM | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BYU Library Family History Center ([2bVJc1zapFE @ 00:36:11]) |
-| Mineral-rights distribution per inheritor | 56 cents | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AARP Ohio - The Buckeye State! ([X3ycnb3oK6Y @ 00:46:45]) |
+| Location-focused Wright search | 44 results | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ancestry — ElrY5ALsx1Y @ 00:06:58] |
+| Separated Daniel Jones identities | Five men | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Ancestry — K6-4Y6O5bbQ @ 00:15:45] |
+| New match in the Roy identification | 228 cM | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BYU Library Family History Center — 2bVJc1zapFE @ 00:36:11] |
+| Mineral-rights distribution per inheritor | 56 cents | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AARP Ohio - The Buckeye State! ([Practitioner — X3ycnb3oK6Y @ 00:46:45]) |
 
 ## The Practitioner Consensus
 

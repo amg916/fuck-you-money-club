@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from the AMA, CMS, state regulators, billing firms and law firms converge on one operating reality: No Surprises Act protections are narrow, facility-bound, and governed by a strict precedence of all-payer model, specified state law, then federal IDR, with self-funded ERISA plans staying federal unless they opt in. The street mechanics are hard numbers: 30 days to invoke negotiation, 4 days to file IDR, a 50-minute portal timeout, QPA built on the 2019 median contracted rate with at least 3 rates, and a $400 per-provider PPDR trigger with a $25 fee. The fights are real: the AMA says the QPA presumption tilted the scale toward insurers, NSCHBC Edge speakers see resolutions sliding to the lowest Medicaid rate, and Michigan, New Hampshire, and Texas each layer state-specific routes, fees, and opt-in rules on top.
+Practitioners from the AMA, CMS, state regulators, billing firms and law firms converge on one operating reality: No Surprises Act protections are narrow, facility-bound, and governed by a strict precedence of all-payer model, specified state law, then federal IDR, with self-funded ERISA plans staying federal unless they opt in. The street mechanics are hard numbers: 30 days to invoke negotiation, 4 days to file IDR, a 50-minute portal timeout, QPA built on the 2019 median contracted rate with at least 3 rates, and a $400 per-provider PPDR trigger with a $25 fee. The fights are real: the AMA says the QPA presumption tilted the scale toward insurers, NSCHBC Edge speakers see resolutions sliding to the lowest Medicaid rate, and Michigan, New Hampshire, and Texas each layer state-specific routes, fees, and opt-in rules on top. [American Medical Association (AMA) — 6_ODgJ97UtA @ 00:20:13]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| PPDR Dispute Trigger Threshold | $400 or more over the good faith estimate, assessed per provider | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CMSHHSgov ([RRI2VT8QiiI @ 00:40:00]) |
-| Federal IDR Initiation Window | 4 days after the 30-day open negotiation ends | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Medical Association (AMA) ([6_ODgJ97UtA @ 00:22:04]) |
-| New Hampshire State IDR Batch Size | Up to 25 qualified items or services per single fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | New Hampshire Insurance Department ([C6hIoQuEWeA @ 00:04:45]) |
-| QPA Methodology Penalty Exposure | Up to $100 per day, per entity, per affected individual | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CMSHHSgov ([Sp7aK2UsmlE @ 00:48:11]) |
+| PPDR Dispute Trigger Threshold | $400 or more over the good faith estimate, assessed per provider | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CMSHHSgov — RRI2VT8QiiI @ 00:40:00] |
+| Federal IDR Initiation Window | 4 days after the 30-day open negotiation ends | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | American Medical Association (AMA) ([Practitioner — 6_ODgJ97UtA @ 00:22:04]) |
+| New Hampshire State IDR Batch Size | Up to 25 qualified items or services per single fee | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [New Hampshire Insurance Department — C6hIoQuEWeA @ 00:04:45] |
+| QPA Methodology Penalty Exposure | Up to $100 per day, per entity, per affected individual | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CMSHHSgov — Sp7aK2UsmlE @ 00:48:11] |
 
 ## The Practitioner Consensus: Narrow Protections, Strict Precedence, and Two Anchor Documents
 

@@ -26,13 +26,13 @@
     "low": 83,
     "high": 89
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Equipment Broker Academy — _c4_PRT-_rE @ 00:00:42].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 23/25. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement.",
-    "profit_margin_potential": "Profit Margin Potential: 23/25. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement.",
-    "team_efficiency": "Team Efficiency: 18/20. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement.",
-    "startup_accessibility": "Startup Accessibility: 12/15. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement.",
-    "automation_potential": "Automation Potential: 10/15. Fee-only yellow-iron and plant brokerage avoids warehouse inventory via UCC-1 checks and escrow settlement."
+    "revenue_potential": "Revenue Potential: 23/25. Retained fee band $100,000–$800,000 USD/yr (gross $100,000–$800,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 23/25. Net margin band 25–45% (25–45% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 18/20. Pod headcount 4 (1 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $10,000–$75,000 USD with 2–9 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 67%."
   },
   "economics": {
     "gross_revenue_range": "$100,000–$800,000 USD annually",

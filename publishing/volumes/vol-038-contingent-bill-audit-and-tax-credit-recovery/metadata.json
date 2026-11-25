@@ -61,7 +61,7 @@
   "title": "CONTINGENT CORPORATE BILL-AUDIT & TAX-CREDIT RECOVERY",
   "subtitle": "No Savings, No Fee: GSR Late-Package Refunds, Surcharge Rerating, Carrier Contract Engineering, Utility and Expense Audits, Property Tax Appeals, Cost Segregation and 179D, WOTC Capture, Shared-Savings Deals, and Reverse Audits",
   "chapter_count": 12,
-  "total_word_count": 75056,
+  "total_word_count": 75131,
   "expert_youtube_link_count": 209,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T23:55:16Z"
+  "updated_at": "2026-11-25T14:41:07Z",
+  "provenance_verification": {
+    "volume_id": "vol-038-contingent-bill-audit-and-tax-credit-recovery",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "6ed361c833b49aa902e8a0613c9fce4021a8e74c958813caac318e00445f9a82",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "FedEx and UPS guarantee time-definite delivery, and practitioners from Refund Retriever, Empact Parcel, and Compete Cons",
+        "references": [
+          {
+            "channel": "Share a Refund",
+            "video_id": "PheSsrwvW9c",
+            "cited_sec": 123,
+            "ceil_bound": 463,
+            "lexical_overlap": 40
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "GSR Late-Delivery Trigger 60 seconds late Refund Retriever states guaranteed service refunds are available when FedEx or",
+        "references": [
+          {
+            "channel": "Refund Retriever",
+            "video_id": "JeLyjRF9HEk",
+            "cited_sec": 0,
+            "ceil_bound": 146,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Late-Package Claim Window 15 days Refund Retriever reports a 15-day time limit to get refunds for late packages, confirm",
+        "references": [
+          {
+            "channel": "Refund Retriever",
+            "video_id": "JeLyjRF9HEk",
+            "cited_sec": 66,
+            "ceil_bound": 146,
+            "lexical_overlap": 18
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Contingency Starting Fee 50% of savings ($25 fee on $50 recovered) Brian Gibbs says Refund Retriever starts at 50 percen",
+        "references": [
+          {
+            "channel": "Refund Retriever",
+            "video_id": "vOX4irOA_Tk",
+            "cited_sec": 311,
+            "ceil_bound": 399,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Phone-Escalation Recovery on One Invoice $98.42 on a $4,253.53 invoice (2.3%) Phone dispute agents reversed FedEx auto-d",
+        "references": [
+          {
+            "channel": "Refund Retriever",
+            "video_id": "JeLyjRF9HEk",
+            "cited_sec": 102,
+            "ceil_bound": 146,
+            "lexical_overlap": 22
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree brand licensing is leasing protected IP: the licensee builds, ships and carries the risk while the licensor collects a royalty on wholesale or gross sales. Street numbers cluster: royalties run 2% to 15%, with 8% to 12% typical, hot entertainment and sports properties at 12% to 16%, food at 3% to 6%, and trading cards near 20%. The minimum guarantee is set at half the licensee's own year-one royalty projection and paid in four quarterly installments, the first on signing. Davie Fogarty's Oodie turned a first Warner Brothers drop into over $500,000 in weeks, but Fogarty warns that big-studio guarantees can sink small brands, pushing them toward niche licensors with low or zero guarantees. Operators split on control: licensors want discretionary approvals and room to exit exclusivity, licensees want fixed review windows and locked categories.
+Practitioners agree brand licensing is leasing protected IP: the licensee builds, ships and carries the risk while the licensor collects a royalty on wholesale or gross sales. Street numbers cluster: royalties run 2% to 15%, with 8% to 12% typical, hot entertainment and sports properties at 12% to 16%, food at 3% to 6%, and trading cards near 20%. The minimum guarantee is set at half the licensee's own year-one royalty projection and paid in four quarterly installments, the first on signing. Davie Fogarty's Oodie turned a first Warner Brothers drop into over $500,000 in weeks, but Fogarty warns that big-studio guarantees can sink small brands, pushing them toward niche licensors with low or zero guarantees. Operators split on control: licensors want discretionary approvals and room to exit exclusivity, licensees want fixed review windows and locked categories. [SeltzerLicensingGrp — MGH55iIT-A0 @ 00:03:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Royalty Rate Operating Band | 2% to 15%, normal number 8%, maybe 10%, maybe 12% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Daymond John ([knoob7eUS6Y @ 00:10:34]) |
-| Minimum Guarantee Rule Of Thumb | Guarantee 50% of projected royalties: $1,000,000 sales x 10% = $100,000 projected, $50,000 guaranteed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SeltzerLicensingGrp ([qx___lyJ5yQ @ 00:04:30]) |
-| Advance And Payment Schedule | $60,000 guarantee paid as four $15,000 quarterly payments, first on contract signing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | SeltzerLicensingGrp ([MGH55iIT-A0 @ 00:04:03]) |
-| First License Launch Revenue | Over $500,000 in just a few weeks, completely sold out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Davie Fogarty ([7U8vYps8fMk @ 00:01:35]) |
+| Royalty Rate Operating Band | 2% to 15%, normal number 8%, maybe 10%, maybe 12% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Daymond John — knoob7eUS6Y @ 00:10:34] |
+| Minimum Guarantee Rule Of Thumb | Guarantee 50% of projected royalties: $1,000,000 sales x 10% = $100,000 projected, $50,000 guaranteed | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SeltzerLicensingGrp — qx___lyJ5yQ @ 00:04:30] |
+| Advance And Payment Schedule | $60,000 guarantee paid as four $15,000 quarterly payments, first on contract signing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [SeltzerLicensingGrp — MGH55iIT-A0 @ 00:04:03] |
+| First License Launch Revenue | Over $500,000 in just a few weeks, completely sold out | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Davie Fogarty — 7U8vYps8fMk @ 00:01:35] |
 
 ## Section 1: The Practitioner Consensus
 

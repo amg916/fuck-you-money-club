@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on one rule: timing beats targeting, and targeting beats copy. Hlib Storchak reports static wide-net lists stuck at 2-4% replies while signal-triggered spearhead campaigns hit 15-25%, and one client jumped from about 1% to 11% after switching to a 'hired head of data in last 90 days' trigger. GTM Partner, Blue Pencil, Josh Whitfield and Atishay Jain build the machine in Clay: tiered dream accounts, signal tables, LLM relevance filters, waterfall email and mobile enrichment, then routing to Slack, Smartlead, Instantly or HeyReach. ColdIQ's Ivan Falco layers first-party engagement on a 40,000-company TAM qualified to 5,000-10,000 tiered accounts. Disagreements center on the hiring signal, which GTM Partner and Storchak call overused, and on whether terminal-built AI workflows are overengineering. Alex Leischow claims 57% replies by giving proof assets first.
+Practitioners converge on one rule: timing beats targeting, and targeting beats copy. Hlib Storchak reports static wide-net lists stuck at 2-4% replies while signal-triggered spearhead campaigns hit 15-25%, and one client jumped from about 1% to 11% after switching to a 'hired head of data in last 90 days' trigger. GTM Partner, Blue Pencil, Josh Whitfield and Atishay Jain build the machine in Clay: tiered dream accounts, signal tables, LLM relevance filters, waterfall email and mobile enrichment, then routing to Slack, Smartlead, Instantly or HeyReach. ColdIQ's Ivan Falco layers first-party engagement on a 40,000-company TAM qualified to 5,000-10,000 tiered accounts. Disagreements center on the hiring signal, which GTM Partner and Storchak call overused, and on whether terminal-built AI workflows are overengineering. Alex Leischow claims 57% replies by giving proof assets first. [Hlib Storchak — Iy92NakD7e4 @ 00:08:59]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Spearhead Signal Reply Rate | 15-25% reply rate vs. '2, 3, 4% max' on wide-net lists of 10,000+ contacts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hlib Storchak ([Iy92NakD7e4 @ 00:02:00]) |
-| Hiring-Trigger Reply Lift | About 1% to 11% reply rate with the same offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hlib Storchak ([Iy92NakD7e4 @ 00:08:25]) |
-| Email Waterfall Find Rate | One provider: 5 of 10 CEO emails; all providers: 9 or 10 of 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GTM Partner ([NCH5pSCJcCU @ 00:06:28]) |
-| Zero-Credit List Build | 569 people, 340 emails, 500 mobiles for zero credits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ColdIQ ([zI4SmtWCKf0 @ 00:02:34]) |
+| Spearhead Signal Reply Rate | 15-25% reply rate vs. '2, 3, 4% max' on wide-net lists of 10,000+ contacts | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hlib Storchak — Iy92NakD7e4 @ 00:02:00] |
+| Hiring-Trigger Reply Lift | About 1% to 11% reply rate with the same offer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hlib Storchak — Iy92NakD7e4 @ 00:08:25] |
+| Email Waterfall Find Rate | One provider: 5 of 10 CEO emails; all providers: 9 or 10 of 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GTM Partner — NCH5pSCJcCU @ 00:06:28] |
+| Zero-Credit List Build | 569 people, 340 emails, 500 mobiles for zero credits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ColdIQ — zI4SmtWCKf0 @ 00:02:34] |
 
 ## Section 1: The Practitioner Consensus
 

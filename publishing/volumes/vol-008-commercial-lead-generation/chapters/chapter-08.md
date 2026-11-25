@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Agency operators and compliance explainers converge on a lean, repeatable model: niche down, never send from the primary domain, warm lookalike secondary domains for two to four weeks, and keep two to three mailboxes per domain at 20 to 25 cold emails each per day. Sequences stay short, plain-text, untracked, and personalized in the first line and PS. Snovio prices starter retainers at $1,500 to $3,000 a month, Michael Gardiner runs a full stack for about $105 a month, and Gardiner's standardized trial campaign uses a temporary agency site to book the first client. On law, speakers agree US cold email needs no prior consent but demands honest headers, a physical address, and fast opt-outs, while GDPR requires documented legitimate interest. They split on penalty figures, opt-out speed, warm-up length, and whether unsubscribe links are even necessary.
+Agency operators and compliance explainers converge on a lean, repeatable model: niche down, never send from the primary domain, warm lookalike secondary domains for two to four weeks, and keep two to three mailboxes per domain at 20 to 25 cold emails each per day. Sequences stay short, plain-text, untracked, and personalized in the first line and PS. Snovio prices starter retainers at $1,500 to $3,000 a month, Michael Gardiner runs a full stack for about $105 a month, and Gardiner's standardized trial campaign uses a temporary agency site to book the first client. On law, speakers agree US cold email needs no prior consent but demands honest headers, a physical address, and fast opt-outs, while GDPR requires documented legitimate interest. They split on penalty figures, opt-out speed, warm-up length, and whether unsubscribe links are even necessary. [Cold Pipeline — tfCx05hBH78 @ 00:03:41]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Starter Retainer for First Three Clients | $1,500-$3,000 per month, raised to $4,000-$6,000 once case studies exist | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Snovio ([MmWpOeG5GW4 @ 00:02:46]) |
-| Daily Cold Send Cap per Mailbox | 25 cold emails per account, two accounts per secondary domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Smartlead ([dTLQCIO7Tf0 @ 00:02:25]) |
-| Monthly Cost to Launch an Agency Stack | About $105 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Michael Gardiner - B2B Strategies ([H_dWU8gzLA4 @ 00:10:04]) |
-| CAN-SPAM Penalty Exposure per Email | Up to $51,000 per email | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Namit Jindal \| Aerosend ([OhSoUY7K_dU @ 00:00:00]) |
+| Starter Retainer for First Three Clients | $1,500-$3,000 per month, raised to $4,000-$6,000 once case studies exist | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Snovio — MmWpOeG5GW4 @ 00:02:46] |
+| Daily Cold Send Cap per Mailbox | 25 cold emails per account, two accounts per secondary domain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Smartlead — dTLQCIO7Tf0 @ 00:02:25] |
+| Monthly Cost to Launch an Agency Stack | About $105 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Michael Gardiner - B2B Strategies — H_dWU8gzLA4 @ 00:10:04] |
+| CAN-SPAM Penalty Exposure per Email | Up to $51,000 per email | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Namit Jindal \| [Aerosend — OhSoUY7K_dU @ 00:00:00] |
 
 ## Section 1: The Practitioner Consensus - Protect the Primary Domain, Target Tight, Treat Opt-Outs as Permanent
 

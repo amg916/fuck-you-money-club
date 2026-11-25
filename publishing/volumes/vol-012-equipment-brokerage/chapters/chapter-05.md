@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Lien-search practitioners agree that the first job in any equipment deal is proving the iron is not already pledged. Run the Secretary of State UCC search on the debtor's exact legal name, add county land-record searches for bolted-down fixtures, and read the whole filing chain, because a buyer who takes a liened machine can lose it to the original lender. The street mechanics are cheap and precise: a $15 Texas plain copy to see the collateral description, a $25 New York search fee that cannot share a payment with copies, five-year filing lives, and dealer payouts that send the lender its cut directly. Payment fraud sits beside lien risk, from bouncing cashier's checks to spoofed wire instructions. The split is over what a lien signals: routine financing, a distress flag, or a strawman asset shield.
+Lien-search practitioners agree that the first job in any equipment deal is proving the iron is not already pledged. Run the Secretary of State UCC search on the debtor's exact legal name, add county land-record searches for bolted-down fixtures, and read the whole filing chain, because a buyer who takes a liened machine can lose it to the original lender. The street mechanics are cheap and precise: a $15 Texas plain copy to see the collateral description, a $25 New York search fee that cannot share a payment with copies, five-year filing lives, and dealer payouts that send the lender its cut directly. Payment fraud sits beside lien risk, from bouncing cashier's checks to spoofed wire instructions. The split is over what a lien signals: routine financing, a distress flag, or a strawman asset shield. [Garden Shop Pro — F-yeb_XOivY @ 00:05:32]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Texas UCC Plain Copy Fee | $15 per filing copy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Garden Shop Pro ([F-yeb_XOivY @ 00:03:59]) |
-| New York UCC Search Fee | $25, payable by credit card; copies require check or money order | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Garden Shop Pro ([xe1J4TAACZE @ 00:06:45]) |
-| UCC Filing Active Life | 5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | NerdWallet Small Business ([9ztMvgoQsgE @ 00:04:12]) |
-| Encumbrance Payout Split | $10,000 price: $8,000 to lender, $2,000 to seller | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | OnWaterTVAustralia ([VQXQTmAfjjo @ 00:08:30]) |
+| Texas UCC Plain Copy Fee | $15 per filing copy | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Garden Shop Pro — F-yeb_XOivY @ 00:03:59] |
+| New York UCC Search Fee | $25, payable by credit card; copies require check or money order | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Garden Shop Pro — xe1J4TAACZE @ 00:06:45] |
+| UCC Filing Active Life | 5 years | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [NerdWallet Small Business — 9ztMvgoQsgE @ 00:04:12] |
+| Encumbrance Payout Split | $10,000 price: $8,000 to lender, $2,000 to seller | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [OnWaterTVAustralia — VQXQTmAfjjo @ 00:08:30] |
 
 ## The Practitioner Consensus: Prove the Iron Is Unpledged Before Money Moves
 

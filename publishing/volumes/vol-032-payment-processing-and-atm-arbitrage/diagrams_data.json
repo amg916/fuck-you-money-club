@@ -40,7 +40,7 @@
       ],
       "caption": "Agents who board on interchange plus and verify ticket size and coding first keep Durbin savings flowing to the merchant and protect their own affiliate account.",
       "assumptions_note": "Step order is an editorial sequence assembled from separate practitioner gates; rate bands are general benchmarks, not quotes.",
-      "note": "Sources include Transaction Expert, James Shepherd (durbinamendment), Bryan Manning of BancardSales, and NMI."
+      "note": "Sources include Transaction Expert, James Shepherd (durbinamendment), Bryan Manning of BancardSales, and NMI. [All Things Money — F87ku5Df-mA @ 00:01:01]"
     },
     {
       "diagram_id": "diag-02-residual-book-funnel",
@@ -87,7 +87,7 @@
       ],
       "caption": "Residual income compounds one account at a time, and practitioners plan for cancels by over-building the merchant count.",
       "assumptions_note": "Per-account figures differ by practitioner, from about $30 (Shepard) to $300-$400 (Residual Builders); milestones are not one agent's book.",
-      "note": "Sources include Residual Builders, James Shepard of CCSalesPro, Ryan Anthony, and Electronic Money Company."
+      "note": "Sources include Residual Builders, James Shepard of CCSalesPro, Ryan Anthony, and Electronic Money Company. [CCSalesPro — VNId5AUIElE @ 00:07:19]"
     },
     {
       "diagram_id": "diag-03-level-3-rate-waterfall",
@@ -135,7 +135,7 @@
       ],
       "caption": "Sean Jones moved an e-commerce client from rates as high as 3% to about 1.9% at Level 2 and 1.45% on large tickets, saving $35,000 per month.",
       "assumptions_note": "Illustrative overlay of Jones' client rates with TouchSuite's 0.05% CEDP fee; the final 1.5% is arithmetic, and CEDP Verified status is required for Level 3 rates.",
-      "note": "Sources include Sean Jones of Revolution Payments, TouchSuite, and PayTrace, which quotes 75 to 120 bps of Visa commercial savings."
+      "note": "Sources include Sean Jones of Revolution Payments, TouchSuite, and PayTrace, which quotes 75 to 120 bps of Visa commercial savings. [TouchSuite — mFDxx7C-_EA @ 00:00:02]"
     },
     {
       "diagram_id": "diag-04-effective-rate-yardsticks",
@@ -183,7 +183,7 @@
       ],
       "caption": "Total interchange divided by volume should land near 1.7%, and total fees minus interchange exposes the real markup.",
       "assumptions_note": "The 1.7% average was stated as of May 2019; single-point bars reflect thresholds quoted without a range.",
-      "note": "Sources include CCSalesPro, Helcim, and Bryan Manning of BancardSales, who calls the effective rate the only undisputed yardstick."
+      "note": "Sources include CCSalesPro, Helcim, and Bryan Manning of BancardSales, who calls the effective rate the only undisputed yardstick. [CCSalesPro — 2Sn4XMqpW4I @ 00:04:13]"
     },
     {
       "diagram_id": "diag-05-fee-pass-through-gates",
@@ -219,7 +219,7 @@
       ],
       "caption": "The posted price, not the program name, decides which rules apply, which is why James Huber and Ryan Anthony rank dual pricing first.",
       "assumptions_note": "Gate order is editorial; cap levels and customer reaction were disputed among practitioners.",
-      "note": "Sources include Ryan Anthony, POS Nexus, Global Legal Law Firm, and CCSalesPro."
+      "note": "Sources include Ryan Anthony, POS Nexus, Global Legal Law Firm, and CCSalesPro. [POS Nexus — ZAtYPaS2xkA @ 00:01:24]"
     },
     {
       "diagram_id": "diag-06-atm-location-deal-map",
@@ -256,7 +256,7 @@
       ],
       "caption": "Philip Webb's rule holds across every spoke: no signed location agreement, no machine.",
       "assumptions_note": "Split, buyout, and breach figures come from different operators and different sites; terms ranged from one-year caps to five-year auto-renewals.",
-      "note": "Sources include Philip Webb, Chad Otsuji ATM Business, and Austin Zaback."
+      "note": "Sources include Philip Webb, Chad Otsuji ATM Business, and Austin Zaback. [Austin Zaback — gvvB3u1AMMI @ 00:18:24]"
     },
     {
       "diagram_id": "diag-07-cash-discount-ticket-math",
@@ -293,7 +293,7 @@
       ],
       "caption": "Regulated signature debit runs 22 cents plus 5 basis points, roughly 30 to 32 cents all-in, so small tickets sink a percentage fee.",
       "assumptions_note": "Cost percentages are James Shepherd's examples; FTx POS found over 80% of its card transactions flagged as debit.",
-      "note": "Sources include James Shepherd of CCSalesPro and FTx POS."
+      "note": "Sources include James Shepherd of CCSalesPro and FTx POS. [CCSalesPro — AnhJYbY3ptw @ 00:02:44]"
     },
     {
       "diagram_id": "diag-08-atm-hardware-launch-roadmap",
@@ -329,7 +329,7 @@
       ],
       "caption": "The machine is the business and vault cash is the bottleneck, so every step locks down hardware integrity and cash control.",
       "assumptions_note": "Weekly pacing is an editorial sequence; vault cash needs reflect locations running 283 to 350 transactions.",
-      "note": "Sources include ATMDepot, ATM Connect, Rocket ATM, and Philip Webb."
+      "note": "Sources include ATMDepot, ATM Connect, Rocket ATM, and Philip Webb. [Philip Webb — zHPWp60QbG4 @ 00:05:29]"
     }
   ]
 }

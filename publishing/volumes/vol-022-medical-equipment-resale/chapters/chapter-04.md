@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Bench practitioners converge on one rule: prove the analyzer and the leads before trusting any reading, then run a fixed sequence of mains voltage, protective earth, earth leakage, enclosure leakage and applied-part leakage. Better Biomed Channel verifies meters against a 1 ohm stud and a 100 microamp stud, while Coryn Janish and the SA 2600 walk-through zero leads before every ground test. Josh Herzka's R Series defib passed at 129 microamps earth leakage against a 500 microamp limit and 6.5 microamps single-fault applied-part leakage against 50. Fluke's Jamie Spragus pitches 1QA automation that simulated a full safety test in under two minutes. On troubleshooting, Better Biomed Channel insists fuse swaps are band-aid fixes, and practitioners split between automated standards-driven sequences and following each manufacturer's own protocol.
+Bench practitioners converge on one rule: prove the analyzer and the leads before trusting any reading, then run a fixed sequence of mains voltage, protective earth, earth leakage, enclosure leakage and applied-part leakage. Better Biomed Channel verifies meters against a 1 ohm stud and a 100 microamp stud, while Coryn Janish and the SA 2600 walk-through zero leads before every ground test. Josh Herzka's R Series defib passed at 129 microamps earth leakage against a 500 microamp limit and 6.5 microamps single-fault applied-part leakage against 50. Fluke's Jamie Spragus pitches 1QA automation that simulated a full safety test in under two minutes. On troubleshooting, Better Biomed Channel insists fuse swaps are band-aid fixes, and practitioners split between automated standards-driven sequences and following each manufacturer's own protocol. [Better Biomed Channel — Z56Xw5_JbNs @ 00:07:41]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Defibrillator earth leakage reading | 129 microamps measured against a limit of under 500 microamps | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Better Biomed Channel ([Z56Xw5_JbNs @ 00:06:06]) |
-| Insulation resistance fail threshold | Below 2 megohms fails; 1.5 megohms fails; OL over the 100 megohm range is good | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | AbishkarTECH ([rqUE2pFiqUI @ 00:06:20]) |
-| Analyzer current calibration drift | Off by 0.5 of a microamp on the 100 microamp stud | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Better Biomed Channel ([HBf8beE8tGc @ 00:01:39]) |
-| Automated full safety test time | Full electrical safety simulated in under two minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | TechNation TV ([x772T1-4M-Q @ 00:37:50]) |
+| Defibrillator earth leakage reading | 129 microamps measured against a limit of under 500 microamps | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Better Biomed Channel — Z56Xw5_JbNs @ 00:06:06] |
+| Insulation resistance fail threshold | Below 2 megohms fails; 1.5 megohms fails; OL over the 100 megohm range is good | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [AbishkarTECH — rqUE2pFiqUI @ 00:06:20] |
+| Analyzer current calibration drift | Off by 0.5 of a microamp on the 100 microamp stud | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Better Biomed Channel — HBf8beE8tGc @ 00:01:39] |
+| Automated full safety test time | Full electrical safety simulated in under two minutes | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [TechNation TV — x772T1-4M-Q @ 00:37:50] |
 
 ## The Practitioner Consensus
 

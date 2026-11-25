@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Rental fleets live or die on utilization. A Finance Insider, The Markup, Mr. Margins and Millionaires Fast Track agree the cost clock never stops: 40 percent utilization is breakeven, 60 percent is healthy, and 70 percent-plus prints money. A $2 million fleet at 55 percent utilization books about $500,000 against roughly $550,000 in costs, a loss. Profit hides in waivers, fuel markup, delivery and attachments; Marginomics shows fees turning a $1,500 monthly rent net into $12,500. Contractors pricing owned iron get hard math: $31 per hour bare cost on a skid loader and about $1,800 a month to own a truck. Disagreement centers on targets: Mr. Margins calls chasing 80 percent through price cuts a trap, The Markup prizes 70-plus, and Bryan Hager rejects salvage-value deductions in estimates.
+Rental fleets live or die on utilization. A Finance Insider, The Markup, Mr. Margins and Millionaires Fast Track agree the cost clock never stops: 40 percent utilization is breakeven, 60 percent is healthy, and 70 percent-plus prints money. A $2 million fleet at 55 percent utilization books about $500,000 against roughly $550,000 in costs, a loss. Profit hides in waivers, fuel markup, delivery and attachments; Marginomics shows fees turning a $1,500 monthly rent net into $12,500. Contractors pricing owned iron get hard math: $31 per hour bare cost on a skid loader and about $1,800 a month to own a truck. Disagreement centers on targets: Mr. Margins calls chasing 80 percent through price cuts a trap, The Markup prizes 70-plus, and Bryan Hager rejects salvage-value deductions in estimates. [The Markup — 4ZnfP4pS7A8 @ 00:09:27]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Utilization Breakeven and Profit Thresholds | 40% breakeven, 60% healthy, 70%+ "printing money" | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Markup ([4ZnfP4pS7A8 @ 00:05:53]) |
-| Model $2M Fleet Annual P&L | About $500K revenue vs. about $550K costs (a loss) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | A Finance Insider ([pgvX9soJ0Kk @ 00:07:52]) |
-| Skid Loader Bare Hourly Cost | $31/hr ($11 ownership + $20 operating) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Build Like A Pro TV ([KWBdujV7H9Q @ 00:08:02]) |
-| Monthly Cost to Own a Contractor Truck | About $1,800/month plus gas, no markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | George Hedley \| HardHat BIZCOACH ([60uc8gnDCiY @ 00:04:05]) |
+| Utilization Breakeven and Profit Thresholds | 40% breakeven, 60% healthy, 70%+ "printing money" | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Markup — 4ZnfP4pS7A8 @ 00:05:53] |
+| Model $2M Fleet Annual P&L | About $500K revenue vs. about $550K costs (a loss) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [A Finance Insider — pgvX9soJ0Kk @ 00:07:52] |
+| Skid Loader Bare Hourly Cost | $31/hr ($11 ownership + $20 operating) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Build Like A Pro TV — KWBdujV7H9Q @ 00:08:02] |
+| Monthly Cost to Own a Contractor Truck | About $1,800/month plus gas, no markup | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | George Hedley \| [HardHat BIZCOACH — 60uc8gnDCiY @ 00:04:05] |
 
 ## Section 1: The Practitioner Consensus
 

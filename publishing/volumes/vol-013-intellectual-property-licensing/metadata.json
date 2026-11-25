@@ -61,7 +61,7 @@
   "title": "INTELLECTUAL PROPERTY LICENSING",
   "subtitle": "Keep Title, Rent the Rights: Perceived Ownership on a $65 Provisional, 5% Royalty Anchors, 20-30 Company Outreach, Half-Projection Minimum Guarantees, Claim-Charted Portfolios, Audit Clauses and AI-Data Deletion Terms",
   "chapter_count": 12,
-  "total_word_count": 71976,
+  "total_word_count": 72115,
   "expert_youtube_link_count": 211,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T19:54:29Z"
+  "updated_at": "2026-11-25T14:40:20Z",
+  "provenance_verification": {
+    "volume_id": "vol-013-intellectual-property-licensing",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "d1289a4f9da7001c42b288bbc1b8d756dadf9a06d5663ba50e93e7016283e6e7",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Patent attorneys, licensing coaches and product founders converge on one fork: make it yourself, sell the rights outrigh",
+        "references": [
+          {
+            "channel": "Patent Question",
+            "video_id": "E7nUaZBoVeI",
+            "cited_sec": 311,
+            "ceil_bound": 387,
+            "lexical_overlap": 33
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Inventor Royalty on Wholesale Sales 2 to 10% of wholesale sales Rich Goldstein's typical royalty range for licensed inve",
+        "references": [
+          {
+            "channel": "Patent Question",
+            "video_id": "dlTT-hWgkB8",
+            "cited_sec": 43,
+            "ceil_bound": 216,
+            "lexical_overlap": 24
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Quoted Royalty Rate Band 5 to 20% General royalty range for patent licenses, with the warning that substantial profits r",
+        "references": [
+          {
+            "channel": "UpCounsel",
+            "video_id": "wiI7fBL42Vg",
+            "cited_sec": 132,
+            "ceil_bound": 367,
+            "lexical_overlap": 14
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Venturing Inventory Float At least $250,000 floated, with retailers paying in 60 to 90 days Cash Stephen Key had to floa",
+        "references": [
+          {
+            "channel": "inventRightTV",
+            "video_id": "E5dH32uMqOY",
+            "cited_sec": 305,
+            "ceil_bound": 488,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Pure-Play Licensing EBITDA Margin 73 to 79% EBITDA range for a pure-play music IP licensing model with near-zero increme",
+        "references": [
+          {
+            "channel": "INDIAN MARKETS DECODED",
+            "video_id": "3P0vRsEmqtY",
+            "cited_sec": 242,
+            "ceil_bound": 303,
+            "lexical_overlap": 15
+          }
+        ]
+      }
+    ]
+  }
 }

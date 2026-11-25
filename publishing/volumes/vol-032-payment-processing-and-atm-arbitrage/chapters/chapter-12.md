@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-ATM operators and high-risk processing reps converge on a blunt picture: the machine is the business, the vault cash is the bottleneck, and cash-heavy verticals pay a premium for anyone willing to carry the risk. Genmega gets the loudest hardware endorsement, EMV and TLS 1.2 are the non-negotiable floor for any purchase, and vaulters earn 70 cents to $1.25 per transaction under written agreements that spell out thresholds and response times. Philip Webb reports dispensary splits running from 60 percent to the operator down to 50/50 for operators who load their own cash, while Anthony of ATM Connect shows real locations needing $4,200 to $6,200 a week in vault cash. Disagreement centers on whether vaulting for others is a portfolio launchpad or just another job, and whether $1,000 per machine is enough cash.
+ATM operators and high-risk processing reps converge on a blunt picture: the machine is the business, the vault cash is the bottleneck, and cash-heavy verticals pay a premium for anyone willing to carry the risk. Genmega gets the loudest hardware endorsement, EMV and TLS 1.2 are the non-negotiable floor for any purchase, and vaulters earn 70 cents to $1.25 per transaction under written agreements that spell out thresholds and response times. Philip Webb reports dispensary splits running from 60 percent to the operator down to 50/50 for operators who load their own cash, while Anthony of ATM Connect shows real locations needing $4,200 to $6,200 a week in vault cash. Disagreement centers on whether vaulting for others is a portfolio launchpad or just another job, and whether $1,000 per machine is enough cash. [Philip Webb — 6k0qIHsvs0M @ 00:05:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Vaulter Pay Per Transaction | 70 cents to $1.25 per transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Philip Webb ([6k0qIHsvs0M @ 00:05:06]) |
-| Weekly Vault Cash Per Busy Location | $4,200 to $6,200 per week; $16,000 minimum across three locations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ATM Connect ([kXEFZM-F90k @ 00:10:13]) |
-| Dispensary Surcharge Split | 60 percent to the ATM operator down to 50/50 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Philip Webb ([ZN0dj7u6nmo @ 00:03:11]) |
-| Durango High-Risk Card Pricing | 1.95% to 4.95% plus 15 to 25 cents; 5 to 10% rolling reserve held 90 to 180 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Megalith ([lnoavHYKfcI @ 00:01:28]) |
+| Vaulter Pay Per Transaction | 70 cents to $1.25 per transaction | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Philip Webb — 6k0qIHsvs0M @ 00:05:06] |
+| Weekly Vault Cash Per Busy Location | $4,200 to $6,200 per week; $16,000 minimum across three locations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ATM Connect — kXEFZM-F90k @ 00:10:13] |
+| Dispensary Surcharge Split | 60 percent to the ATM operator down to 50/50 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Philip Webb — ZN0dj7u6nmo @ 00:03:11] |
+| Durango High-Risk Card Pricing | 1.95% to 4.95% plus 15 to 25 cents; 5 to 10% rolling reserve held 90 to 180 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Megalith — lnoavHYKfcI @ 00:01:28] |
 
 ## Section 1: The Practitioner Consensus
 

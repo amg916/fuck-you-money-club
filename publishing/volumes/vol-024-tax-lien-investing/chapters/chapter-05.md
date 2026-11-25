@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-The operators converge on one thesis: county tax sales, now mostly run online through RealAuction, Grant Street Group, Bid4Assets, SRI, CivicSource, LienHub and ZeusAuction, sell property and liens at a fraction of value, and the leftovers sold over the counter are cheaper still. Tax Sale Secrets says tax-sale foreclosures open at 10-20% of value versus 90-100% for mortgage foreclosures, and their students buy OTC land at 5-15%. Dustin Hahn documents a $500 Indiana commissioner-sale house resold for $50,000. The street mechanics are free registration, roughly 10% deposits, a parcel-ID click-through to the appraiser, Regrid and Street View checks, a predetermined max bid, and $50 Craigslist photos. The operators disagree on Texas redemption odds (95-97% redeem per Ted Thomas versus 75%+ ending in ownership per Tax Sale Secrets) and on whether to buy sight-unseen.
+The operators converge on one thesis: county tax sales, now mostly run online through RealAuction, Grant Street Group, Bid4Assets, SRI, CivicSource, LienHub and ZeusAuction, sell property and liens at a fraction of value, and the leftovers sold over the counter are cheaper still. Tax Sale Secrets says tax-sale foreclosures open at 10-20% of value versus 90-100% for mortgage foreclosures, and their students buy OTC land at 5-15%. Dustin Hahn documents a $500 Indiana commissioner-sale house resold for $50,000. The street mechanics are free registration, roughly 10% deposits, a parcel-ID click-through to the appraiser, Regrid and Street View checks, a predetermined max bid, and $50 Craigslist photos. The operators disagree on Texas redemption odds (95-97% redeem per Ted Thomas versus 75%+ ending in ownership per Tax Sale Secrets) and on whether to buy sight-unseen. [Dustin Hahn — SwH4FFj8oZc @ 00:00:46]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Tax-Sale Foreclosure Opening Bid vs Value | 10-20% of value (vs 90-100% for mortgage foreclosures) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Secrets ([IMGzMnzQiZQ @ 00:23:32]) |
-| OTC Land Purchase Price vs Value | Students buy at 5-15%; counties run 5-20%; target 10% or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Sale Secrets ([RgLErVu5_Kk @ 00:23:45]) |
-| Indiana Commissioner-Sale House Flip | $500 buy, $50,000 resale, $49,500 profit before closing costs (100x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Dustin Hahn ([SwH4FFj8oZc @ 00:00:46]) |
-| Florida County-Held Lien Return | 18% per year, prorated at 1.5% per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Jackie Jackson \| Tax Deed & Real Estate Coach ([fbdN21IB-I0 @ 00:15:14]) |
+| Tax-Sale Foreclosure Opening Bid vs Value | 10-20% of value (vs 90-100% for mortgage foreclosures) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Secrets — IMGzMnzQiZQ @ 00:23:32] |
+| OTC Land Purchase Price vs Value | Students buy at 5-15%; counties run 5-20%; target 10% or less | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Sale Secrets — RgLErVu5_Kk @ 00:23:45] |
+| Indiana Commissioner-Sale House Flip | $500 buy, $50,000 resale, $49,500 profit before closing costs (100x) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Dustin Hahn — SwH4FFj8oZc @ 00:00:46] |
+| Florida County-Held Lien Return | 18% per year, prorated at 1.5% per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Jackie Jackson \| [Tax Deed & Real Estate Coach — fbdN21IB-I0 @ 00:15:14] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The third failure mode is operational: money, timing and competition. Tax Sale S
 
 ## Action Checklist
 
-- [ ] Call the county, ask what happens to properties that do not sell at the tax deed auction, and request the over-the-counter list (Dustin Hahn, ES5ZPyHRFMM @ 00:08:09).
-- [ ] Screen online auctions by bidder-to-item ratio, skip sales like 48 bidders on 2 items, and register before cutoffs that can close months ahead (Tax Lien School Highlights - Dustin Hahn, M8AxkDXoffk @ 00:03:08).
-- [ ] Click every parcel ID through to the county site, then run the parcel number through Regrid to catch landlocked or irregular lots (Tax Lien School Highlights - Dustin Hahn, prp5x8F5I60 @ 00:01:32).
-- [ ] Pull a comparative market analysis, set a predetermined maximum bid, and hire someone off Craigslist for current photos before bidding (Tax Sale Secrets, IMGzMnzQiZQ @ 01:35:08).
-- [ ] Run the daily RealAuction practice auctions until the bidding process is familiar, then do major due diligence one to two weeks before the sale (Tax Sale Secrets, AO4ZqaMio7s @ 00:15:56).
-- [ ] Fund the deposit at the counter with certified funds, money order or cash by 4 pm the day prior, and save ACH for the final payment (Loren Brown - The 5am Reinvention Project, gamhQuWz38o @ 00:06:56).
+- [ ] Call the county, ask what happens to properties that do not sell at the tax deed auction, and request the over-the-counter list (Dustin Hahn, ES5ZPyHRFMM @ 00:08:09). [Ted Thomas — KoANRHO6Uko @ 00:07:44]
+- [ ] Screen online auctions by bidder-to-item ratio, skip sales like 48 bidders on 2 items, and register before cutoffs that can close months ahead (Tax Lien School Highlights - Dustin Hahn, M8AxkDXoffk @ 00:03:08). [Tax Lien School Highlights - Dustin Hahn — M8AxkDXoffk @ 00:03:08]
+- [ ] Click every parcel ID through to the county site, then run the parcel number through Regrid to catch landlocked or irregular lots (Tax Lien School Highlights - Dustin Hahn, prp5x8F5I60 @ 00:01:32). [Tax Lien School Highlights - Dustin Hahn — prp5x8F5I60 @ 00:02:46]
+- [ ] Pull a comparative market analysis, set a predetermined maximum bid, and hire someone off Craigslist for current photos before bidding (Tax Sale Secrets, IMGzMnzQiZQ @ 01:35:08). [Tax Sale Secrets — AO4ZqaMio7s @ 00:27:24]
+- [ ] Run the daily RealAuction practice auctions until the bidding process is familiar, then do major due diligence one to two weeks before the sale (Tax Sale Secrets, AO4ZqaMio7s @ 00:15:56). [Realauction — _Ge3YGeNsFg @ 00:01:39]
+- [ ] Fund the deposit at the counter with certified funds, money order or cash by 4 pm the day prior, and save ACH for the final payment (Loren Brown - The 5am Reinvention Project, gamhQuWz38o @ 00:06:56). [Loren Brown - The 5am Reinvention Project — gamhQuWz38o @ 00:06:04]
 
 ## Statutory & Primary Authorities
 

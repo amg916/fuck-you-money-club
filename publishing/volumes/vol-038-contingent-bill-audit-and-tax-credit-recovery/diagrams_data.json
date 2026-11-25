@@ -40,7 +40,7 @@
       ],
       "caption": "FedEx and UPS guarantee time-definite delivery, and practitioners from Refund Retriever, Empact Parcel, and Compete Consulting Group run the same credential-to-escalation loop on contingency, from Cerasis's 30 percent model to Refund Retriever's 50 percent starting split.",
       "assumptions_note": "Fee terms vary by firm: Refund Retriever starts at 50% of savings and negotiates down for higher-volume shippers, while Cerasis shows a $700 net refund on $1,000 of savings at 30%. Step order follows the reported workflow; the only reported clock is the 15-day late-package claim window.",
-      "note": "Attributed to Refund Retriever (P3sA9eO0D-k, JeLyjRF9HEk, 8Bw_30ivpb4, vOX4irOA_Tk), Scarbrough Global (NKDaSW7CKiQ), Share a Refund (eTB0fyueR5A, PheSsrwvW9c), and Cerasis, now part of GlobalTranz (GnXmnbxCZ-A)."
+      "note": "Attributed to Refund Retriever (P3sA9eO0D-k, JeLyjRF9HEk, 8Bw_30ivpb4, vOX4irOA_Tk), Scarbrough Global (NKDaSW7CKiQ), Share a Refund (eTB0fyueR5A, PheSsrwvW9c), and Cerasis, now part of GlobalTranz (GnXmnbxCZ-A). [Refund Retriever — P3sA9eO0D-k @ 00:00:52]"
     },
     {
       "diagram_id": "diag-02-property-tax-appeal-odds-funnel",
@@ -87,7 +87,7 @@
       ],
       "caption": "A property tax appeal is a fight over assessed value, never the bill. Contingency fees run 25% to 50% of savings; George Evers's 35% worked example earns $84,000, and Eric Nelson reports a $900,000 reduction that returned $12,900 more to the client.",
       "assumptions_note": "Stage 1 is indexed to 100 for scale. Stages 2 and 3 are the reported 30%-60% homeowner win-or-partial band; stages 4 and 5 are commercial value levers on a percent scale, not a share of filings. Big wins can invite county counter-appeals: Save Paulding saw 6 of 18 same-day properties taken to court.",
-      "note": "Attributed to USA Senior Laws Guide (LopTSxbolHY), Save Paulding (oIIj8lWBYVY), Paramount Property Tax Appeal (fOMz56wkRgs, R_juWiwAZ-k), Cross the River, Find the Treasure (7CfK4x3Fijc), and Eric Nelson (APAYRO4lrsk)."
+      "note": "Attributed to USA Senior Laws Guide (LopTSxbolHY), Save Paulding (oIIj8lWBYVY), Paramount Property Tax Appeal (fOMz56wkRgs, R_juWiwAZ-k), Cross the River, Find the Treasure (7CfK4x3Fijc), and Eric Nelson (APAYRO4lrsk). [Cross the River, Find the Treasure — nA_VWYA00vA @ 00:02:59]"
     },
     {
       "diagram_id": "diag-03-minimum-charge-discount-erosion",
@@ -135,7 +135,7 @@
       ],
       "caption": "Keith Myers works a Zone 4, 10 lb package at $13.27: 50% off nets $6.64, but the $8.23 minimum makes the effective discount 38%, and a 65% offer would save nothing. LJM shows a stacked 23% grid plus 12% tier constrained to about 22%, and tells shippers to maximize the grid portion.",
       "assumptions_note": "Deduction bars are the point gap between each reported headline and effective discount. Scarbrough Global reports 25-35% from full contract engineering versus about 3% (range 1-5%) from audit alone, over 3-6 negotiation rounds across 6-10 weeks per LJM.",
-      "note": "Attributed to Shipware (rjelY0C_iQg), LJM (56winzXYmPA), Scarbrough Global (jEjymzbOEFQ), and Refund Retriever (JAnVvaSg0TA), which calls the minimum net charge a basement floor under discounts."
+      "note": "Attributed to Shipware (rjelY0C_iQg), LJM (56winzXYmPA), Scarbrough Global (jEjymzbOEFQ), and Refund Retriever (JAnVvaSg0TA), which calls the minimum net charge a basement floor under discounts. [Refund Retriever — JAnVvaSg0TA @ 00:03:38]"
     },
     {
       "diagram_id": "diag-04-carrier-size-threshold-ladder",
@@ -183,7 +183,7 @@
       ],
       "caption": "Invoices price on billable weight, the greater of scale and dimensional weight, and surcharges now drive spend: Joe Wilkinson puts base rate in the high 20s to 30 percent of total cost. Refund Retriever's Brian asks for a 98-inch variance on a 97-inch product instead of only a discount.",
       "assumptions_note": "Additional handling also triggers at 50 pounds; Refund Retriever pushes that definition to 53 or 55 pounds. Glenn Gooding's 20x20x22 inch, 20 lb box jumped 190% ($19.69 to $57.18, zone 5) under the UPS 8,640-cubic-inch rule. DIM divisors in play run 139, 166, 194, and custom 250.",
-      "note": "Attributed to Refund Retriever (iizNycveRfc, TzPaNZCC4js, v9AT9Omrd5c), iDrive Logistics (H64bWcLI0O8), S3 Stores (q9kvSNRcgfs), Amware Fulfillment (d3jQIelSHJM), and Experidium (8-Sguow2LDM), whose rerate surfaced 2.38% of audited spend."
+      "note": "Attributed to Refund Retriever (iizNycveRfc, TzPaNZCC4js, v9AT9Omrd5c), iDrive Logistics (H64bWcLI0O8), S3 Stores (q9kvSNRcgfs), Amware Fulfillment (d3jQIelSHJM), and Experidium (8-Sguow2LDM), whose rerate surfaced 2.38% of audited spend. [Refund Retriever — v9AT9Omrd5c @ 00:00:57]"
     },
     {
       "diagram_id": "diag-05-indirect-expense-audit-gates",
@@ -219,7 +219,7 @@
       ],
       "caption": "Schooley Mitchell practitioners claim 28% average savings since 1998, with 80 percent of recommendations requiring no supplier change. Street wins include a 37% UPS cut on a $400K account by stripping the fuel surcharge and about $370K in Auditel telecom credits.",
       "assumptions_note": "Gate order follows a spend-first, then contract, then fee-proof, then circuit sequence; practitioners split on DIY versus analyst-led work. Watchdog Advisory reports $25M recovered plus $5M in future workers' comp savings, with lookbacks of five to seven years.",
-      "note": "Attributed to Zog Inc (u-o74Ze2VNs), Barracuda B2B (vnkFP_2Jzng), Macronet Services (QMubvpeApZk), RiverForest Connections (VvAP-sQig0I), Auditel, Inc. Telecom Expense Management (gIcFGhjFIKI), and Watchdog Advisory (Joo1fuo4HkY)."
+      "note": "Attributed to Zog Inc (u-o74Ze2VNs), Barracuda B2B (vnkFP_2Jzng), Macronet Services (QMubvpeApZk), RiverForest Connections (VvAP-sQig0I), Auditel, Inc. Telecom Expense Management (gIcFGhjFIKI), and Watchdog Advisory (Joo1fuo4HkY). [RiverForest Connections — VvAP-sQig0I @ 00:00:38]"
     },
     {
       "diagram_id": "diag-06-mssp-shared-savings-architecture",
@@ -256,7 +256,7 @@
       ],
       "caption": "Contingent models get paid from measured results against a defensible baseline. In MSSP that baseline is the benchmark, and Health Affairs warns any benchmark can be gamed; Reyann Davis cites a one-time $250,000 upfront payment as an ACO.",
       "assumptions_note": "About 160 participants in 2018 generated savings and got no check because of the minimum savings rate (COPE Health Solutions). Fredrikson's $100,000 bonus at 90% on-time starts died at about 87%, which is why tiers beat all-or-nothing triggers.",
-      "note": "Attributed to Nolan Feeny (lKGpIaNHgRw), Reyann Davis (EotsrYaUjUs), Fredrikson (VMuMGmjYplc), Garrett Schmitt (UEDbkKJ-9Xk), Health Affairs (Zzb5OKFwcbg), and COPE Health Solutions (PDcTn9Sq3mg)."
+      "note": "Attributed to Nolan Feeny (lKGpIaNHgRw), Reyann Davis (EotsrYaUjUs), Fredrikson (VMuMGmjYplc), Garrett Schmitt (UEDbkKJ-9Xk), Health Affairs (Zzb5OKFwcbg), and COPE Health Solutions (PDcTn9Sq3mg). [Reyann Davis — EotsrYaUjUs @ 00:27:44]"
     },
     {
       "diagram_id": "diag-07-utility-audit-recovery-bands",
@@ -293,7 +293,7 @@
       ],
       "caption": "Commercial utility invoices are routinely wrong, errors almost always favor the utility, and the customer carries the burden before the lookback closes. Vert Energy Group and UtilityBillAudits each cite a small-business rate-plan misclassification worth $21,000.",
       "assumptions_note": "Buckets mix rates on one percent scale and are not additive. Puleo reaches back about 36 months, as far as the state allows; UtilityBillAudits cites a 30-month review. Oncor's demand ratchet equals 80% of the highest peak across the current and previous 11 months.",
-      "note": "Attributed to Puleo Energy (a4dO2n1QfzQ), Vert Energy Group (bQpXnGBfNJY), Daniel Burke (4pb6YRGZx4s), UtilityBillAudits (5A8gPPLuUaY, V-4ioYMhiuo), and Oncor (yHlhF0nEJ14)."
+      "note": "Attributed to Puleo Energy (a4dO2n1QfzQ), Vert Energy Group (bQpXnGBfNJY), Daniel Burke (4pb6YRGZx4s), UtilityBillAudits (5A8gPPLuUaY, V-4ioYMhiuo), and Oncor (yHlhF0nEJ14). [Daniel Burke — 4pb6YRGZx4s @ 00:07:51]"
     },
     {
       "diagram_id": "diag-08-reverse-audit-launch-roadmap",
@@ -329,7 +329,7 @@
       ],
       "caption": "Sales tax, workers comp, customs, CAM, and FedEx contract operators run the same play: find the overpayments the other side's audit never looks for. SMP Consulting Group cites a $190,000 Kentucky workers comp recovery over three years.",
       "assumptions_note": "Week slots sequence the reported steps; no week-by-week durations were reported. Reported clocks: 7 days to pick a MISO for the 1% early-accept bonus ($10,000 on $1,000,000), 4 to 6 months ahead for unique characteristics, and 4 to over 20 hours per CAM location (RE BackOffice).",
-      "note": "Attributed to PM Business Advisors (ePf76grjr8U), Sales Tax Sisters (LibBgjGxja4), Flexport (xtorVFI9g4c), Commercial Real Estate Escalations Made Simple (CWHu33HRBVY), Cherry Bekaert (S7Qlojol4pE), Route Consultant (-AnzYDP3LQw, 39UxCZgtvHU), Greg Walker (sM254iPKhSo), and RE BackOffice (5wJlP07wwrM)."
+      "note": "Attributed to PM Business Advisors (ePf76grjr8U), Sales Tax Sisters (LibBgjGxja4), Flexport (xtorVFI9g4c), Commercial Real Estate Escalations Made Simple (CWHu33HRBVY), Cherry Bekaert (S7Qlojol4pE), Route Consultant (-AnzYDP3LQw, 39UxCZgtvHU), Greg Walker (sM254iPKhSo), and RE BackOffice (5wJlP07wwrM). [Greg Walker — sM254iPKhSo @ 00:00:52]"
     }
   ]
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Cash and out-of-network practitioners agree on a two-track model. Collect the full fee at the visit. Then either hand over a superbill for patient self-claims, or courtesy-bill the payer with assignment declined so reimbursement flows to the patient. The working math is a separate out-of-network deductible, an allowed amount often set below the fee, and a reimbursement rate commonly reported at 50 to 80 percent. Street mechanics include SimplePractice and Jane auto-generated superbills, a single per-CPT fee schedule with line-item discounts for packages, NPI-first payer calls, and embedded benefit checkers such as Reimbursify and Mentaya at $29 a month. The practitioners split on quoting benefits. Jarod Carter refuses to quote benefits to patients because the practice gets blamed when claims deny. Alicia Murray and Reimbursify put real-time benefit checks directly on the website to drive conversion.
+Cash and out-of-network practitioners agree on a two-track model. Collect the full fee at the visit. Then either hand over a superbill for patient self-claims, or courtesy-bill the payer with assignment declined so reimbursement flows to the patient. The working math is a separate out-of-network deductible, an allowed amount often set below the fee, and a reimbursement rate commonly reported at 50 to 80 percent. Street mechanics include SimplePractice and Jane auto-generated superbills, a single per-CPT fee schedule with line-item discounts for packages, NPI-first payer calls, and embedded benefit checkers such as Reimbursify and Mentaya at $29 a month. The practitioners split on quoting benefits. Jarod Carter refuses to quote benefits to patients because the practice gets blamed when claims deny. Alicia Murray and Reimbursify put real-time benefit checks directly on the website to drive conversion. [Jarod Carter — cA7tBJf4KyY @ 00:06:06]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Out-of-network full-charge billing vs self-pay rate | About $220 per visit billed out-of-network vs a self-pay rate of about $179 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jarod Carter ([cA7tBJf4KyY @ 00:06:06]) |
-| Balance-billing patient responsibility | $185 total ($35 coinsurance plus $150 balance bill) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Private Practice Outsider ([TNKYk9V0ty8 @ 00:01:58]) |
-| Allowed amount on a real self-filed claim | $167 allowed on a $185 appointment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Reimbursify ([of48SgwvfiI @ 00:06:50]) |
-| Website benefits checker cost | $29 per month after a free month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alicia Murray \| The Therapist HQ 🪩 ([eXrZnEwRRH4 @ 00:23:09]) |
+| Out-of-network full-charge billing vs self-pay rate | About $220 per visit billed out-of-network vs a self-pay rate of about $179 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jarod Carter — cA7tBJf4KyY @ 00:06:06] |
+| Balance-billing patient responsibility | $185 total ($35 coinsurance plus $150 balance bill) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Private Practice Outsider — TNKYk9V0ty8 @ 00:01:58] |
+| Allowed amount on a real self-filed claim | $167 allowed on a $185 appointment | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Reimbursify — of48SgwvfiI @ 00:06:50] |
+| Website benefits checker cost | $29 per month after a free month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Alicia Murray \| The Therapist HQ 🪩 ([Practitioner — eXrZnEwRRH4 @ 00:23:09]) |
 
 ## Section 1: The Practitioner Consensus
 

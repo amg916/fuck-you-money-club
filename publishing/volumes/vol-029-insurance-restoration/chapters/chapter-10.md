@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Restoration operators, public adjusters, and Florida reform voices agree on what an assignment of benefits does: it moves the right to be paid, and the right to sue, from the homeowner to the contractor. Josh Ehmke and Steve Dunn treat it as receivables armor that ends owners spending carrier checks and contractors suing their own customers. The street mechanics run on split claims, with emergency mitigation under the assignment and reconstruction upgrades on change orders, plus 10-page iPad work orders, powers of attorney, and loss-draft delays stretching months. The abuse side runs on numbers: an $8,000 estimate billed at $22,000, $1,000 to $2,000 plumber kickbacks, a 6,800 percent jump in suits, and the one-dollar fee trigger. The split: Ehmke says anti-AOB states hurt policyholders, while Florida officials want the tool limited or banned.
+Restoration operators, public adjusters, and Florida reform voices agree on what an assignment of benefits does: it moves the right to be paid, and the right to sue, from the homeowner to the contractor. Josh Ehmke and Steve Dunn treat it as receivables armor that ends owners spending carrier checks and contractors suing their own customers. The street mechanics run on split claims, with emergency mitigation under the assignment and reconstruction upgrades on change orders, plus 10-page iPad work orders, powers of attorney, and loss-draft delays stretching months. The abuse side runs on numbers: an $8,000 estimate billed at $22,000, $1,000 to $2,000 plumber kickbacks, a 6,800 percent jump in suits, and the one-dollar fee trigger. The split: Ehmke says anti-AOB states hurt policyholders, while Florida officials want the tool limited or banned. [One Claim Solution — wq1z-Qyyws8 @ 00:01:52]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Estimate-to-Invoice Inflation Under an AOB | $8,000 first estimate became a $22,000 submitted invoice | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Fine Print ([UxKcyrt-VS0 @ 00:01:05]) |
-| Growth in Lawsuits Filed on Behalf of Homeowners | 6,800 percent increase since 2006 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | flanewscapitol ([7-KaOK5zk7g @ 00:00:35]) |
-| Plumber Referral Kickback per Water Job | $1,000 to $2,000 cash per referral | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Floridians For Honest Lending ([I-S4L6YL2wo @ 00:02:18]) |
-| Written-Off Receivables Recovered via Assignment | In excess of $1 million collected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Long Term Care Law Office ([4AHP633shFk @ 00:04:46]) |
+| Estimate-to-Invoice Inflation Under an AOB | $8,000 first estimate became a $22,000 submitted invoice | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Fine Print — UxKcyrt-VS0 @ 00:01:05] |
+| Growth in Lawsuits Filed on Behalf of Homeowners | 6,800 percent increase since 2006 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [flanewscapitol — 7-KaOK5zk7g @ 00:00:35] |
+| Plumber Referral Kickback per Water Job | $1,000 to $2,000 cash per referral | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Floridians For Honest Lending — I-S4L6YL2wo @ 00:02:18] |
+| Written-Off Receivables Recovered via Assignment | In excess of $1 million collected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Long Term Care Law Office — 4AHP633shFk @ 00:04:46] |
 
 ## The Practitioner Consensus
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators who scaled past 20, 60, even 450 doors agree on the same spine: pitch landlords as corporate housing, underwrite at two to three times rent against 24 months of AirDNA data, and hire a virtual assistant the day the lease is signed. Richie Matthews went from 18 to 35 units in six months after delegating, running an $80-a-month Hospitable-plus-pricing stack and 900 VA protocols. Colin Wright refuses deals without free rent and negotiates one-to-two-month escape clauses. Humza Zafar peaked at 450 units, cleared his 0% APR cards before they reset, and moved to A-class because fixed costs are identical across classes. The fault lines: Wright skips sublease addendums while Brian Fontenot refuses to do anything under the radar, and Milan Sánchez Stiepovic and Jeremy Werden argue co-hosting carries far lower risk than holding leases.
+Operators who scaled past 20, 60, even 450 doors agree on the same spine: pitch landlords as corporate housing, underwrite at two to three times rent against 24 months of AirDNA data, and hire a virtual assistant the day the lease is signed. Richie Matthews went from 18 to 35 units in six months after delegating, running an $80-a-month Hospitable-plus-pricing stack and 900 VA protocols. Colin Wright refuses deals without free rent and negotiates one-to-two-month escape clauses. Humza Zafar peaked at 450 units, cleared his 0% APR cards before they reset, and moved to A-class because fixed costs are identical across classes. The fault lines: Wright skips sublease addendums while Brian Fontenot refuses to do anything under the radar, and Milan Sánchez Stiepovic and Jeremy Werden argue co-hosting carries far lower risk than holding leases. [Richie Matthews — VtVf0h80q0w @ 00:06:44]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Delegated Scaling Run | 18 to 35 units in 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Richie Matthews ([VtVf0h80q0w @ 00:04:01]) |
-| Minimum Net Per Property | $2,000 to $2,500 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Richie Matthews ([VtVf0h80q0w @ 00:06:44]) |
-| Peak Portfolio Size | 450 units, cut back to 300 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Humza Zafar ([1D3J3ID1ZZM @ 00:06:25]) |
-| Automation Stack Cost | $80 per month (Hospitable $40 + dynamic pricing $40) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Richie Matthews ([O4cBKKUBS64 @ 00:13:29]) |
+| Delegated Scaling Run | 18 to 35 units in 6 months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Richie Matthews — VtVf0h80q0w @ 00:04:01] |
+| Minimum Net Per Property | $2,000 to $2,500 per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Richie Matthews — VtVf0h80q0w @ 00:06:44] |
+| Peak Portfolio Size | 450 units, cut back to 300 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Humza Zafar — 1D3J3ID1ZZM @ 00:06:25] |
+| Automation Stack Cost | $80 per month (Hospitable $40 + dynamic pricing $40) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Richie Matthews — O4cBKKUBS64 @ 00:13:29] |
 
 ## Section 1: The Practitioner Consensus
 

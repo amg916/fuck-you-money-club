@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners agree the judgment is only the halfway mark: the court goes hands-off, debtors abscond and dissipate assets, and creditors race each other to collect first. The working stack is consistent across Georgia, Texas, California and Mississippi: record a lien, run post-judgment discovery under oath, then garnish wages and bank accounts or send the sheriff to levy. Street numbers include a 3-day bank freeze in Georgia, a $30 California wage-levy deposit with employers remitting 25% of net wages, a $300-per-8-hours keeper, and the federal cap at the lesser of 25% of disposable earnings or earnings above 30 times minimum wage. Disagreement centers on cost and delegation: receivers take 25%, collection agencies can take a third permanently, and post-judgment fees can exceed what the win itself cost.
+Practitioners agree the judgment is only the halfway mark: the court goes hands-off, debtors abscond and dissipate assets, and creditors race each other to collect first. The working stack is consistent across Georgia, Texas, California and Mississippi: record a lien, run post-judgment discovery under oath, then garnish wages and bank accounts or send the sheriff to levy. Street numbers include a 3-day bank freeze in Georgia, a $30 California wage-levy deposit with employers remitting 25% of net wages, a $300-per-8-hours keeper, and the federal cap at the lesser of 25% of disposable earnings or earnings above 30 times minimum wage. Disagreement centers on cost and delegation: receivers take 25%, collection agencies can take a third permanently, and post-judgment fees can exceed what the win itself cost. [LawShelf — fQZc8moX-c4 @ 00:03:01]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Texas Receiver Cut | 25% of whatever is collected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hendershot Cowart P.C. ([-kyDpaMUqFY @ 00:01:44]) |
-| Federal Wage Garnishment Cap | Lesser of 25% of disposable earnings or earnings above 30x the federal minimum wage | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LawShelf ([fQZc8moX-c4 @ 00:01:13]) |
-| Georgia Bank Garnishment Freeze | 3 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Downs Law ([K1KakWduA04 @ 00:01:17]) |
-| California Writ of Execution Life | 180 days; issued in 3 copies; deposits from $30 to $1,500 or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lawyer Tips by The Sterling Firm #lawyer #law ([UV-WyQ1-NC4 @ 00:02:17]) |
+| Texas Receiver Cut | 25% of whatever is collected | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hendershot Cowart P.C. — -kyDpaMUqFY @ 00:01:44] |
+| Federal Wage Garnishment Cap | Lesser of 25% of disposable earnings or earnings above 30x the federal minimum wage | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LawShelf — fQZc8moX-c4 @ 00:01:13] |
+| Georgia Bank Garnishment Freeze | 3 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Downs Law — K1KakWduA04 @ 00:01:17] |
+| California Writ of Execution Life | 180 days; issued in 3 copies; deposits from $30 to $1,500 or more | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Lawyer Tips by The Sterling Firm #lawyer #[law — UV-WyQ1-NC4 @ 00:02:17] |
 
 ## 1. The Practitioner Consensus
 

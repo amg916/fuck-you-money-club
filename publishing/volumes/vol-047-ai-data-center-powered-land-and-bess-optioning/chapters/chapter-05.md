@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Grid-side operators converge on one brutal fact: the plug, not the panel or the chip, sets the clock. Berkeley Lab figures cited by THE PHYSICAL LAYER, The Pharos Project and Wattlore put the median 2025 build at 61 months from request to commercial operation, with only 13% of 2000-2020 requested capacity ever switching on. US Energy Weekly walks ERCOT's GIS Report, GINR tracking and a roughly 19-month on-paper study path, while Keentel, Modo Energy and US Energy Weekly break down nodal LMP, System Lambda, ORDC adders and the $5,000/MWh cap that set revenue in an energy-only market. PJM and CME Group frame the capacity-market alternative. Speakers split on queue counts, node counts, cost allocation and whether Order 2023 has sped anything up, and Wattlore's $598 million upgrade bill shows what waiting can cost.
+Grid-side operators converge on one brutal fact: the plug, not the panel or the chip, sets the clock. Berkeley Lab figures cited by THE PHYSICAL LAYER, The Pharos Project and Wattlore put the median 2025 build at 61 months from request to commercial operation, with only 13% of 2000-2020 requested capacity ever switching on. US Energy Weekly walks ERCOT's GIS Report, GINR tracking and a roughly 19-month on-paper study path, while Keentel, Modo Energy and US Energy Weekly break down nodal LMP, System Lambda, ORDC adders and the $5,000/MWh cap that set revenue in an energy-only market. PJM and CME Group frame the capacity-market alternative. Speakers split on queue counts, node counts, cost allocation and whether Order 2023 has sped anything up, and Wattlore's $598 million upgrade bill shows what waiting can cost. [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:55]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Median request-to-operation wait for projects built in 2025 | 61 months (vs 36 months in 2015 and 22 months in 2008) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | THE PHYSICAL LAYER ([v5uOMJOzPbk @ 00:04:02]) |
-| Share of 2000-2020 requested capacity online by end-2025 | About 13% online; 75% withdrawn | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Pharos Project ([Br7K7fGD4uk @ 00:01:29]) |
-| ERCOT generation interconnection queue size | Nearly 2,000 projects totaling 432 GW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | US Energy Weekly ([DzkVggOvJGs @ 00:00:01]) |
-| Network upgrade bill assigned to one 51 MW solar farm | $598 million total, more than $11,000 per kW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Wattlore ([CDd-hsI3tKQ @ 00:04:14]) |
+| Median request-to-operation wait for projects built in 2025 | 61 months (vs 36 months in 2015 and 22 months in 2008) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [THE PHYSICAL LAYER — v5uOMJOzPbk @ 00:04:02] |
+| Share of 2000-2020 requested capacity online by end-2025 | About 13% online; 75% withdrawn | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Pharos Project — Br7K7fGD4uk @ 00:01:29] |
+| ERCOT generation interconnection queue size | Nearly 2,000 projects totaling 432 GW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [US Energy Weekly — DzkVggOvJGs @ 00:00:01] |
+| Network upgrade bill assigned to one 51 MW solar farm | $598 million total, more than $11,000 per kW | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Wattlore — CDd-hsI3tKQ @ 00:04:14] |
 
 ## The Practitioner Consensus
 

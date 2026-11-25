@@ -62,7 +62,8 @@
           "detection_metric": "HTTP 429/403 rate and daily record ingestion delta",
           "fallback": "Switch to scheduled bulk FOIA/public-record exports, official data feeds, and low-frequency cached queues"
         }
-      ]
+      ],
+      "practitioner_reference": "[Thomson Reuters — hAq3ZiEtqk0 @ 00:05:09]"
     },
     {
       "id": "distressed_asset_recovery",
@@ -92,7 +93,8 @@
           "detection_metric": "County/state rejection notice rate and days-to-payout variance",
           "fallback": "Diversify across multi-state dockets and use attorney-backed filing partnerships where required"
         }
-      ]
+      ],
+      "practitioner_reference": "[surplusfundswealth1 — ML9MBLDQFHY @ 00:00:15]"
     },
     {
       "id": "b2b_class_action_contingency_recovery",
@@ -122,7 +124,8 @@
           "detection_metric": "Deficiency-notice rate (<2% target) and 100% court-approved disclosure compliance",
           "fallback": "File strictly for verified operating businesses with primary processor/vendor statements and use court-approved third-party claim-filing riders"
         }
-      ]
+      ],
+      "practitioner_reference": "[AssetProtectionTraining.com — HqKU9rVRjNI @ 00:04:54]"
     },
     {
       "id": "arizona_abs_mass_tort_cocounsel",
@@ -152,7 +155,8 @@
           "detection_metric": "100% primary-record corroboration rate (detention/medical/ride logs) and state-by-state Rule 1.5(e)/5.4 ethics opinion sign-off",
           "fallback": "Ensure licensed ABS attorneys perform substantive legal intake/case-work or pair with an MSO (Management Services Organization) structure in restrictive states, enforce strict primary-document verification before filing, and blend fast-settling single-event injury cases with multi-year institutional dockets"
         }
-      ]
+      ],
+      "practitioner_reference": "[North Texas Paralegal Institute — nFhwr1E6-NE @ 00:00:23]"
     },
     {
       "id": "unclaimed_property_escheatment_arbitrage",
@@ -182,7 +186,8 @@
           "detection_metric": "State-by-state fee-cap compliance check (100% pass) and claim rejection notice rate",
           "fallback": "Enforce per-state statutory fee caps and waiting-period rules in intake templates and disclose the owner's right to claim directly for free"
         }
-      ]
+      ],
+      "practitioner_reference": "[Santiago Cueto | Miami Business Litigation Lawyer — W9UHSaFUIn8 @ 00:02:34]"
     },
     {
       "id": "ucc1_expiration_refi_trigger_arbitrage",
@@ -212,7 +217,8 @@
           "detection_metric": "100% DNC/litigator-scrub pass rate and statutory APR disclosure audit in regulated states",
           "fallback": "Use direct mail, B2B work-email sequences, and manual human-dialed outreach paired with compliant state commercial financing disclosures"
         }
-      ]
+      ],
+      "practitioner_reference": "[Credit Commerce & Currency — TEEr5IdEtHY @ 00:03:40]"
     },
     {
       "id": "hospital_lien_medical_receivables_arbitrage",
@@ -242,7 +248,8 @@
           "detection_metric": "100% BAA execution before EDI ingestion and automated T-minus-5-day statutory deadline alerts",
           "fallback": "Enforce HIPAA-compliant encrypted EDI pipelines with signed BAAs and fall back to longer-window ERISA administrative appeals when IDR windows have lapsed"
         }
-      ]
+      ],
+      "practitioner_reference": "[Lee Aitken — wTrr0cp_Pug @ 00:06:13]"
     },
     {
       "id": "transferable_tax_credit_brokerage_syndication",
@@ -258,7 +265,7 @@
         "Monitor public project registries to identify middle-market solar, RNG, battery storage, independent film, and historic-rehab developers holding $1M–$25M in newly generated transferable credits",
         "Lock up exclusive purchase or placement options at $0.83–$0.89 per $1.00 of credit prior to quarterly corporate estimated tax deadlines (April 15, June 15, Sept 15, Dec 15)",
         "Package the credits with a third-party CPA cost-segregation/eligibility opinion and tax-credit recapture insurance policy",
-        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% guaranteed on their tax bill while capturing a 400–800 bps riskless spread ($40k–$80k per $1M block)"
+        "Execute a simultaneous bilateral escrow closing with a corporate taxpayer at $0.92–$0.95 on the dollar—saving the buyer 5–8% against their face-value tax bill while capturing a 400–800 bps spread ($40k–$80k per $1M block)"
       ],
       "metrics": [
         "Face value of tax credits placed per quarter ($5M–$100M+)",
@@ -273,7 +280,8 @@
           "detection_metric": "100% independent Big-4/national CPA cost-basis audit and mandatory A-rated tax-credit recapture insurance binder on every tranche",
           "fallback": "Never take unhedged balance-sheet inventory risk; close strictly via simultaneous back-to-back escrow funded by the buyer's wire and backed by non-cancelable tax-credit insurance"
         }
-      ]
+      ],
+      "practitioner_reference": "[OffshoreAlert — j34w1ZyVNSc @ 00:26:19]"
     },
     {
       "id": "litigation_finance_mass_tort_docket_securitization",
@@ -304,7 +312,8 @@
           "detection_metric": "Real-time SSN/lexis duplicate-retainer cross-check, immediate HITECH EMR verification before media payout, and max 20% capital concentration in any single MDL",
           "fallback": "Diversify docket holdings across 6–10 uncorrelated mass torts and single-event commercial casualty niches, pay media vendors strictly on EMR-verified retainers, and offload 50% of tranche cost basis early to institutional litigation funders"
         }
-      ]
+      ],
+      "practitioner_reference": "[Taurus Collections (UK) Ltd — PQz21Mf4OZc @ 00:03:29]"
     },
     {
       "id": "hoa_super_lien_tax_deed_redemption_arbitrage",
@@ -335,7 +344,8 @@
           "detection_metric": "Unresolved title exceptions and notice defects per acquisition",
           "fallback": "Suspend bidding, seek available statutory refunds, and limit acquisitions to counsel-cleared interests"
         }
-      ]
+      ],
+      "practitioner_reference": "[LawShelf — fQZc8moX-c4 @ 00:03:01]"
     },
     {
       "id": "cipa_vppa_wiretap_pixel_settlement_arbitrage",
@@ -366,7 +376,8 @@
           "detection_metric": "Counsel rejection rate by coverage and evidence defect",
           "fallback": "Close unsupported matters and offer authorized privacy-remediation audits instead"
         }
-      ]
+      ],
+      "practitioner_reference": "[LawShelf — i6PAssklgJg @ 00:05:23]"
     },
     {
       "id": "chapter11_trade_claim_convenience_class_rollup",
@@ -397,7 +408,8 @@
           "detection_metric": "Objection rate and eligible allowed value per portfolio",
           "fallback": "Stop affected purchases, enforce documented seller recourse where available, and price only supported general-unsecured recoveries"
         }
-      ]
+      ],
+      "practitioner_reference": "[G2 Risk Solutions — 1PpzRRYapuA @ 00:14:58]"
     },
     {
       "id": "out_of_statute_zombie_debt_portfolio_settlement",
@@ -428,7 +440,8 @@
           "detection_metric": "Accounts failing legal-age checks and substantiated complaints",
           "fallback": "Suppress affected accounts, correct reporting, and suspend collection until counsel approves remediation"
         }
-      ]
+      ],
+      "practitioner_reference": "[Night Ferry — 7HVra7o-cZg @ 00:04:04]"
     },
     {
       "id": "mca_ucc_stacking_default_restructure_brokerage",
@@ -459,7 +472,8 @@
           "detection_metric": "Undisclosed fee exceptions and covenant breaches per engagement",
           "fallback": "Stop placement, refund improper fees, and refer the merchant to independent licensed restructuring counsel"
         }
-      ]
+      ],
+      "practitioner_reference": "[Credit Commerce & Currency — TEEr5IdEtHY @ 00:03:40]"
     },
     {
       "id": "state_film_historic_brownfield_tax_credit_brokerage",
@@ -490,7 +504,8 @@
           "detection_metric": "Unresolved certificate exceptions and buyer utilization coverage",
           "fallback": "Suspend settlement under diligence contingencies and rematch only verified eligible credits without guaranteeing tax savings"
         }
-      ]
+      ],
+      "practitioner_reference": "[The National Law Review — R3nWxu374QE @ 00:31:20]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -552,7 +567,7 @@
       "subtitle": "Unrecovered judgment volume, contingency-percentage earnings claims, training courses and institutes, small-claims judgment marketplaces, buying judgments from landlords, collection-agency startup revenue, recovery-service reviews, and the surplus-funds comparison",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Judgment recovery operators agree on the opening: courts award money but never enforce it, and roughly 79 to 80 percent of judgments go unpaid. The model is assignment plus contingency, with the operator taking ownership of the judgment, fronting enforcement costs, and keeping one-third to one-half of collections, with 50 percent quoted as standard on small claims. Cross the River, Find the Treasure pitches 100 letters producing about $8,000 to the operator; Rich Meyer of Default Investor Association builds monthly payment streams by locating bank accounts first, garnishing for $188, and trading writ dismissal for $500 down plus $100 to $200 a month. Evan Ross reports eight-week collections and six months to first revenue. Cynthia Schmidt rates only 70 percent of judgments collectible, and Sean Bougie argues debtors wait judgments out while new consumer laws make garnishment harder.",
+      "executive_summary": "Judgment recovery operators agree on the opening: courts award money but never enforce it, and roughly 79 to 80 percent of judgments go unpaid. The model is assignment plus contingency, with the operator taking ownership of the judgment, fronting enforcement costs, and keeping one-third to one-half of collections, with 50 percent quoted as standard on small claims. Cross the River, Find the Treasure pitches 100 letters producing about $8,000 to the operator; Rich Meyer of Default Investor Association builds monthly payment streams by locating bank accounts first, garnishing for $188, and trading writ dismissal for $500 down plus $100 to $200 a month. Evan Ross reports eight-week collections and six months to first revenue. Cynthia Schmidt rates only 70 percent of judgments collectible, and Sean Bougie argues debtors wait judgments out while new consumer laws make garnishment harder. [Hard Hat Economics — -FdK6kbQiio @ 00:02:16]",
       "key_metrics": [
         {
           "label": "Operator Share Per 100-Letter Batch",
@@ -560,7 +575,7 @@
           "value": "About $8,000 plus accrued interest and enforcement costs",
           "confidence": "attributed_practitioner_claim",
           "context": "Seven to nine winning files at an average of $2,000 each, $16,000 split 50/50 with plaintiffs, from 100 solicitation letters",
-          "source": "Cross the River, Find the Treasure ([TiGcICs90xE @ 00:01:58])"
+          "source": "[Cross the River, Find the Treasure — TiGcICs90xE @ 00:01:58]"
         },
         {
           "label": "Settlement Stream From Ten Files A Month",
@@ -568,7 +583,7 @@
           "value": "About $3,000 per month by the third month",
           "confidence": "attributed_practitioner_claim",
           "context": "Rich Meyer trades writ dismissal for $500 now plus monthly payments, repeated ten times a month after bank garnishments",
-          "source": "Default Investor Association ([fjA8sRRh0ZI @ 00:22:13])"
+          "source": "[Default Investor Association — fjA8sRRh0ZI @ 00:22:13]"
         },
         {
           "label": "Direct Hours Per Judgment",
@@ -576,7 +591,7 @@
           "value": "One to two hours across an average eight-week collection",
           "confidence": "attributed_practitioner_claim",
           "context": "Evan Ross describes the Judgment Business Incubator workload, with longer timelines when forcing property sales or liens",
-          "source": "Franchise Brokers Association ([YqjXCyNkUZ8 @ 00:05:38])"
+          "source": "[Franchise Brokers Association — YqjXCyNkUZ8 @ 00:05:38]"
         },
         {
           "label": "Collectible Share Of Unpaid Judgments",
@@ -584,7 +599,7 @@
           "value": "About 70 percent of 19 billion dollars in old unpaid judgments",
           "confidence": "attributed_practitioner_claim",
           "context": "Cynthia Schmidt declines assignment on the roughly 30 percent of judgments rated uncollectible",
-          "source": "Collect Back Rent Training Course ([5T2nU_IZTXs @ 00:00:43])"
+          "source": "[Collect Back Rent Training Course — 5T2nU_IZTXs @ 00:00:43]"
         }
       ],
       "sections": [
@@ -1189,7 +1204,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "483739adc69b11ea"
+      "revision": "3bbeb79759e8c093"
     },
     {
       "id": "Q2",
@@ -1203,7 +1218,7 @@
       "subtitle": "Completing judgment assignment agreements, legal vs. equitable assignment, buying judgments outright, unauthorized practice of law (Model Rule 5.5, paralegal limits, UPL outcomes), contingency settlement workflows, acknowledgment of satisfaction, offers of judgment, and vacating judgments and consent orders",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Judgment buyers and collectors agree the deal starts with paper: Lance, a California private investigator collecting since 2001, converts a client's $10,000 judgment into a notarized assignment plus an agreement to purchase judgment, files it with the court, then collects on a 50/50 split or charges an assignment fee to cover court, writ and sheriff costs. Cynthia Schmidt, with 90 satisfied judgments, buys for cash or future pay at 15 to 20 percent to the original creditor and pitches $500 buys of $5,000 judgments settled at $1,500. Greg of Ford Judgment Recovery leans on 25 percent wage garnishment, liens and till taps. Lawyers and paralegal trainers draw hard UPL lines, Florida counsel fought over whether an unapproved settlement order is void, and Lee Aitken warns that first written notice to the debtor wins priority.",
+      "executive_summary": "Judgment buyers and collectors agree the deal starts with paper: Lance, a California private investigator collecting since 2001, converts a client's $10,000 judgment into a notarized assignment plus an agreement to purchase judgment, files it with the court, then collects on a 50/50 split or charges an assignment fee to cover court, writ and sheriff costs. Cynthia Schmidt, with 90 satisfied judgments, buys for cash or future pay at 15 to 20 percent to the original creditor and pitches $500 buys of $5,000 judgments settled at $1,500. Greg of Ford Judgment Recovery leans on 25 percent wage garnishment, liens and till taps. Lawyers and paralegal trainers draw hard UPL lines, Florida counsel fought over whether an unapproved settlement order is void, and Lee Aitken warns that first written notice to the debtor wins priority. [cynthia schmidt — t_Wf5tSZn4s @ 00:02:29]",
       "key_metrics": [
         {
           "label": "Contingency Assignment Split",
@@ -1211,7 +1226,7 @@
           "value": "50/50 split with no fees charged to the judgment creditor",
           "confidence": "attributed_practitioner_claim",
           "context": "Lance's terms on a $10,000 Santa Clara County judgment; creditors who refuse 50/50 pay an assignment fee covering court, writ and service costs instead.",
-          "source": "Judgment Recovery Training Online ([L2dopNFjS6s @ 00:03:19])"
+          "source": "[Judgment Recovery Training Online — L2dopNFjS6s @ 00:03:19]"
         },
         {
           "label": "Future-Pay Purchase Share",
@@ -1219,7 +1234,7 @@
           "value": "15 to 20 percent of collections paid back to the original creditor",
           "confidence": "attributed_practitioner_claim",
           "context": "Schmidt's no-money-down structure for buying judgments, paid to the original creditor until the judgment is satisfied.",
-          "source": "cynthia schmidt ([t_Wf5tSZn4s @ 00:01:25])"
+          "source": "[cynthia schmidt — t_Wf5tSZn4s @ 00:01:25]"
         },
         {
           "label": "Wage Garnishment Ceiling",
@@ -1227,7 +1242,7 @@
           "value": "Up to 25 percent of gross pay per paycheck",
           "confidence": "attributed_practitioner_claim",
           "context": "Greg's description of garnishment against W-2 employees, taken before the other standard deductions.",
-          "source": "InfoUSA1 ([OjrZdehs8Xk @ 00:03:51])"
+          "source": "[InfoUSA1 — OjrZdehs8Xk @ 00:03:51]"
         },
         {
           "label": "Contingency Settlement Waterfall",
@@ -1235,7 +1250,7 @@
           "value": "$10,000 settlement at 33.33 percent yields a $6,066.67 client disbursement",
           "confidence": "attributed_practitioner_claim",
           "context": "LeanLaw SettleFlow demo after a $250 expense reimbursement and a medical lien negotiated from $500 to $350.",
-          "source": "LeanLaw - Your Legal Revenue Operations Partner ([pmUaXhIL3eA @ 00:10:41])"
+          "source": "[LeanLaw - Your Legal Revenue Operations Partner — pmUaXhIL3eA @ 00:10:41]"
         }
       ],
       "sections": [
@@ -1856,7 +1871,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "5ca4077d3047666f"
+      "revision": "3eb779aea4d47692"
     },
     {
       "id": "Q3",
@@ -1870,7 +1885,7 @@
       "subtitle": "How a judgment is entered and e-filed, judgment duration and renewal, the creditor's collection toolkit (Texas, California, England and Wales), execution-case asset tracing, self-help center guidance, and the civil-procedure and case-law research foundations behind enforcement",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners agree the judgment is only the halfway mark: the court goes hands-off, debtors abscond and dissipate assets, and creditors race each other to collect first. The working stack is consistent across Georgia, Texas, California and Mississippi: record a lien, run post-judgment discovery under oath, then garnish wages and bank accounts or send the sheriff to levy. Street numbers include a 3-day bank freeze in Georgia, a $30 California wage-levy deposit with employers remitting 25% of net wages, a $300-per-8-hours keeper, and the federal cap at the lesser of 25% of disposable earnings or earnings above 30 times minimum wage. Disagreement centers on cost and delegation: receivers take 25%, collection agencies can take a third permanently, and post-judgment fees can exceed what the win itself cost.",
+      "executive_summary": "Practitioners agree the judgment is only the halfway mark: the court goes hands-off, debtors abscond and dissipate assets, and creditors race each other to collect first. The working stack is consistent across Georgia, Texas, California and Mississippi: record a lien, run post-judgment discovery under oath, then garnish wages and bank accounts or send the sheriff to levy. Street numbers include a 3-day bank freeze in Georgia, a $30 California wage-levy deposit with employers remitting 25% of net wages, a $300-per-8-hours keeper, and the federal cap at the lesser of 25% of disposable earnings or earnings above 30 times minimum wage. Disagreement centers on cost and delegation: receivers take 25%, collection agencies can take a third permanently, and post-judgment fees can exceed what the win itself cost. [LawShelf — fQZc8moX-c4 @ 00:03:01]",
       "key_metrics": [
         {
           "label": "Texas Receiver Cut",
@@ -1878,7 +1893,7 @@
           "value": "25% of whatever is collected",
           "confidence": "attributed_practitioner_claim",
           "context": "Hendershot Cowart calls a receiver the last resort because receivers typically take 25%, while the firm works without that cut.",
-          "source": "Hendershot Cowart P.C. ([-kyDpaMUqFY @ 00:01:44])"
+          "source": "[Hendershot Cowart P.C. — -kyDpaMUqFY @ 00:01:44]"
         },
         {
           "label": "Federal Wage Garnishment Cap",
@@ -1886,7 +1901,7 @@
           "value": "Lesser of 25% of disposable earnings or earnings above 30x the federal minimum wage",
           "confidence": "attributed_practitioner_claim",
           "context": "CCPA Title III ceiling; may not apply to support orders, federal tax debt, or Department of Education loans.",
-          "source": "LawShelf ([fQZc8moX-c4 @ 00:01:13])"
+          "source": "[LawShelf — fQZc8moX-c4 @ 00:01:13]"
         },
         {
           "label": "Georgia Bank Garnishment Freeze",
@@ -1894,7 +1909,7 @@
           "value": "3 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Garnished bank funds are frozen for 3 days, then deposited into court for the creditor to collect.",
-          "source": "Downs Law ([K1KakWduA04 @ 00:01:17])"
+          "source": "[Downs Law — K1KakWduA04 @ 00:01:17]"
         },
         {
           "label": "California Writ of Execution Life",
@@ -1902,7 +1917,7 @@
           "value": "180 days; issued in 3 copies; deposits from $30 to $1,500 or more",
           "confidence": "attributed_practitioner_claim",
           "context": "Writ issued under CCP 681-688; levy deposits scale from bank and wage levies up to business and sale notices.",
-          "source": "Lawyer Tips by The Sterling Firm #lawyer #law ([UV-WyQ1-NC4 @ 00:02:17])"
+          "source": "Lawyer Tips by The Sterling Firm #lawyer #[law — UV-WyQ1-NC4 @ 00:02:17]"
         }
       ],
       "sections": [
@@ -2521,7 +2536,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "56fc9d0bdd46cf29"
+      "revision": "84f4a8557cd16da6"
     },
     {
       "id": "Q4",
@@ -2535,7 +2550,7 @@
       "subtitle": "Orders of examination (ORAPs), citations to discover assets, judgment summons, post-judgment discovery, exam preparation and question lists, Mr. Grey's courthouse exam tactics, contempt for non-appearance, and pursuing \"judgment-proof\" debtors",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Creditor-side attorneys, collectors, and skip tracers converge on one point: the debtor examination or citation to discover assets forces the debtor under oath, and a no-show escalates to contempt and a warrant that is not an arrest for the debt itself. Street mechanics are specific: Sacramento's AT-138/EJ-125 order costs $60, reaches 150 miles, and needs a good-reason affidavit if repeated within 120 days; Cook County runs SEC 1803 forms plus Attachments A and E with mandatory personal service. Skip tracers script nine asset categories with 2-, 3-, and 4-year lookbacks, while Mr. Grey subpoenas anyone holding $250 or more for the debtor. Disagreements are sharp: Mr. Grey openly intimidates, Santiago Cueto rejects threats, and HELPS Law Group calls exams wasted against debtors whose income is protected.",
+      "executive_summary": "Creditor-side attorneys, collectors, and skip tracers converge on one point: the debtor examination or citation to discover assets forces the debtor under oath, and a no-show escalates to contempt and a warrant that is not an arrest for the debt itself. Street mechanics are specific: Sacramento's AT-138/EJ-125 order costs $60, reaches 150 miles, and needs a good-reason affidavit if repeated within 120 days; Cook County runs SEC 1803 forms plus Attachments A and E with mandatory personal service. Skip tracers script nine asset categories with 2-, 3-, and 4-year lookbacks, while Mr. Grey subpoenas anyone holding $250 or more for the debtor. Disagreements are sharp: Mr. Grey openly intimidates, Santiago Cueto rejects threats, and HELPS Law Group calls exams wasted against debtors whose income is protected. [HELPS Law Group — m3ELQTLjg20 @ 00:03:55]",
       "key_metrics": [
         {
           "label": "Sacramento Examination Order Filing Cost",
@@ -2543,7 +2558,7 @@
           "value": "$60, with a writ of execution issued at the same time for free",
           "confidence": "attributed_practitioner_claim",
           "context": "Cost of filing an order for examination in Sacramento, with a court backlog of up to a month or more",
-          "source": "Sacramento County Public Law Library ([HrhPbWDRBVU @ 00:06:37])"
+          "source": "[Sacramento County Public Law Library — HrhPbWDRBVU @ 00:06:37]"
         },
         {
           "label": "Examination Reach Radius",
@@ -2551,7 +2566,7 @@
           "value": "150 miles from the courthouse",
           "confidence": "attributed_practitioner_claim",
           "context": "Range from Sacramento reaching Redding, the outskirts of Fresno, the Nevada border, and San Francisco Bay islands",
-          "source": "Sacramento County Public Law Library ([HrhPbWDRBVU @ 00:07:31])"
+          "source": "[Sacramento County Public Law Library — HrhPbWDRBVU @ 00:07:31]"
         },
         {
           "label": "Third-Party Subpoena Threshold",
@@ -2559,7 +2574,7 @@
           "value": "$250 or more of assets held on the debtor's behalf",
           "confidence": "attributed_practitioner_claim",
           "context": "Mr. Grey subpoenas anyone believed to owe the debtor or holding at least this amount, to put pressure on the debtor",
-          "source": "Mr. Grey Judgment Enforcement ([09e6Gzw3S0U @ 00:01:21])"
+          "source": "[Mr. Grey Judgment Enforcement — 09e6Gzw3S0U @ 00:01:21]"
         },
         {
           "label": "Exam Script Lookback Windows",
@@ -2567,7 +2582,7 @@
           "value": "2 years for accounts, 4 years for real estate transfers, 90 days for pre-bankruptcy payments",
           "confidence": "attributed_practitioner_claim",
           "context": "Lookback periods built into the systematic debtor examination question framework",
-          "source": "People Locator Skip Tracing ([6mK0uU9RBO8 @ 00:01:36])"
+          "source": "[People Locator Skip Tracing — 6mK0uU9RBO8 @ 00:01:36]"
         }
       ],
       "sections": [
@@ -3190,7 +3205,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "3506a09438abc343"
+      "revision": "0481b051106957c1"
     },
     {
       "id": "Q5",
@@ -3204,7 +3219,7 @@
       "subtitle": "Bank levy vs. wage garnishment mechanics, California bank levies, multi-bank levy strategy against businesses, Georgia garnishment limits, small-claims wage garnishment, what follows a writ of execution, and debtor countermeasures including exemptions, appeals, bankruptcy, and IRS levy relief",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Judgment-recovery practitioners agree the judgment is only a license to hunt. The creditor has to locate a job or a bank account and fire the state's collection machinery personally. Wage garnishment is the ongoing workhorse, running check after check under an order of continuing lien. A bank levy is a one-shot freeze that needs a fresh writ to repeat. The numbers swing by state: 25% of wages in Knoxville and Georgia practice, 10% of net in Arizona, and a federal ceiling tied to 30 times minimum wage. Operators widen the net. Mr. Grey levies four major banks at once, Maryland creditors request writs for every bank in a region, and creditors pressure debtors through subpoenas and asset disclosure. The friction points are that exemptions are reactive and debtor-claimed, Arizona's 10% cap can lose to 30% interest, and a bankruptcy filing freezes everything instantly.",
+      "executive_summary": "Judgment-recovery practitioners agree the judgment is only a license to hunt. The creditor has to locate a job or a bank account and fire the state's collection machinery personally. Wage garnishment is the ongoing workhorse, running check after check under an order of continuing lien. A bank levy is a one-shot freeze that needs a fresh writ to repeat. The numbers swing by state: 25% of wages in Knoxville and Georgia practice, 10% of net in Arizona, and a federal ceiling tied to 30 times minimum wage. Operators widen the net. Mr. Grey levies four major banks at once, Maryland creditors request writs for every bank in a region, and creditors pressure debtors through subpoenas and asset disclosure. The friction points are that exemptions are reactive and debtor-claimed, Arizona's 10% cap can lose to 30% interest, and a bankruptcy filing freezes everything instantly. [Verdict — aWnv0AR52jY @ 00:17:03]",
       "key_metrics": [
         {
           "label": "Wage garnishment take per paycheck",
@@ -3212,7 +3227,7 @@
           "value": "Up to 25 percent of wages",
           "confidence": "attributed_practitioner_claim",
           "context": "Jed McKeehan says the court's garnishment tells the employer to start taking up to 25 percent of wages and send it through the court for as long as the debtor keeps the job.",
-          "source": "Jedidiah “Jed” McKeehan ([0Kq_0NfOnMo @ 00:01:13])"
+          "source": "Jedidiah “Jed” [McKeehan — 0Kq_0NfOnMo @ 00:01:13]"
         },
         {
           "label": "Arizona wage garnishment cap",
@@ -3220,7 +3235,7 @@
           "value": "10% of net wages (down from 25% a few years ago)",
           "confidence": "attributed_practitioner_claim",
           "context": "John Skiba reports Arizona creditors can now take only 10% of net wages, leaving 90% protected. Judgments accruing at a contract rate of roughly 28 to 30% can outrun that payment.",
-          "source": "Consumer Warrior ([YmCEqLCbD3s @ 00:02:53])"
+          "source": "[Consumer Warrior — YmCEqLCbD3s @ 00:02:53]"
         },
         {
           "label": "Simultaneous bank levies",
@@ -3228,7 +3243,7 @@
           "value": "4 major banks at once",
           "confidence": "attributed_practitioner_claim",
           "context": "Mr. Grey runs a four-bank levy strategy. Overage goes back to the debtor when the banks take too much, and an American Airlines levy ended with the call 'your money's coming.'",
-          "source": "Mr. Grey Judgment Enforcement ([CLxNTh8V1qQ @ 00:00:01])"
+          "source": "[Mr. Grey Judgment Enforcement — CLxNTh8V1qQ @ 00:00:01]"
         },
         {
           "label": "Garnishee bank response window (California)",
@@ -3236,7 +3251,7 @@
           "value": "10 statutory days",
           "confidence": "attributed_practitioner_claim",
           "context": "Bobby Benjy says the levied bank gets ten statutory days to determine how much it held in the debtor's name as of the levy date before freezing funds up to the writ amount.",
-          "source": "Bobby Benjy ([a13Ojjc6ruw @ 00:03:26])"
+          "source": "[Bobby Benjy — a13Ojjc6ruw @ 00:03:26]"
         }
       ],
       "sections": [
@@ -3839,7 +3854,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "3048dd76b268aa8e"
+      "revision": "0e2abb15d97f1148"
     },
     {
       "id": "Q6",
@@ -3853,7 +3868,7 @@
       "subtitle": "Judgment vs. lien distinctions, abstracts of judgment, finding liens in courthouse and title records, liens on primary residences, homestead and bankruptcy effects, removing liens from preliminary title reports, and lien and encumbrance fundamentals from real estate exam prep",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across title, collections, and real estate law agree that a money judgment is only a number against a person until it is recorded or docketed in each county where the debtor holds land. At that point it becomes a general, involuntary lien on every parcel there, including property acquired later. Bob Benjy walks through California's one-page abstract of judgment and multi-county recording. Hidden Power Files maps how to dig judgment liens out of grantor-grantee indexes and separate dockets. Nicholas Kralick sets a five-year revival window for Pennsylvania lien priority, and David Babel puts New York judgment interest at nine percent a year. The friction points are tax liens jumping senior, homestead and entireties shields, bankruptcy avoidance inside 90 days, and personal property that requires a sheriff levy or writ.",
+      "executive_summary": "Practitioners across title, collections, and real estate law agree that a money judgment is only a number against a person until it is recorded or docketed in each county where the debtor holds land. At that point it becomes a general, involuntary lien on every parcel there, including property acquired later. Bob Benjy walks through California's one-page abstract of judgment and multi-county recording. Hidden Power Files maps how to dig judgment liens out of grantor-grantee indexes and separate dockets. Nicholas Kralick sets a five-year revival window for Pennsylvania lien priority, and David Babel puts New York judgment interest at nine percent a year. The friction points are tax liens jumping senior, homestead and entireties shields, bankruptcy avoidance inside 90 days, and personal property that requires a sheriff levy or writ. [Hidden Power Files — -HFzhDO6v-A @ 00:02:02]",
       "key_metrics": [
         {
           "label": "New York Judgment Lien Interest Rate",
@@ -3861,7 +3876,7 @@
           "value": "9 percent per year",
           "confidence": "attributed_practitioner_claim",
           "context": "Interest accumulating on a judgment docketed in the Bronx Supreme Court that must be paid off before the owner can sell or refinance, even after a Chapter 7 discharge",
-          "source": "David Babel ([q6PjSqG-sF4 @ 00:01:50])"
+          "source": "[David Babel — q6PjSqG-sF4 @ 00:01:50]"
         },
         {
           "label": "Pennsylvania Revival Window for Lien Priority",
@@ -3869,7 +3884,7 @@
           "value": "5 years from entry of judgment",
           "confidence": "attributed_practitioner_claim",
           "context": "Deadline to initiate an action reviving a judgment lien on real property and keep its place in line; a later revival works but the lien goes to the end of the line",
-          "source": "Five Minute Legal Master Series ([V5NrY_biljg @ 00:02:56])"
+          "source": "[Five Minute Legal Master Series — V5NrY_biljg @ 00:02:56]"
         },
         {
           "label": "Bankruptcy Lien Avoidance Lookback",
@@ -3877,7 +3892,7 @@
           "value": "90 days before the bankruptcy filing",
           "confidence": "attributed_practitioner_claim",
           "context": "A judgment lien filed within this window can be avoided on both a primary residence and investment properties",
-          "source": "David Babel ([q6PjSqG-sF4 @ 00:02:54])"
+          "source": "[David Babel — q6PjSqG-sF4 @ 00:02:54]"
         },
         {
           "label": "Abstract Originals Issued in Worked Example",
@@ -3885,7 +3900,7 @@
           "value": "3 originals for 3 counties",
           "confidence": "attributed_practitioner_claim",
           "context": "Three sealed abstracts issued by the LA County Superior Court clerk and recorded in Orange, San Francisco, and Contra Costa counties through an attorney service",
-          "source": "Bobby Benjy ([hJmfkC9gu4c @ 00:03:15])"
+          "source": "[Bobby Benjy — hJmfkC9gu4c @ 00:03:15]"
         }
       ],
       "sections": [
@@ -4488,7 +4503,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "e21633d086213987"
+      "revision": "3261362aa4f27936"
     },
     {
       "id": "Q7",
@@ -4502,7 +4517,7 @@
       "subtitle": "PI investigation strategies, locating bank accounts and offshore assets (Joe Dickerson, OffshoreAlert), skip tracing at scale and with data, free skip tracing, process-server asset secrets, and searching PACER, CourtListener, Bloomberg, and federal and bankruptcy dockets",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Judgment-recovery operators converge on one rule: build the asset map from records before the debtor knows you are coming. Joe Dickerson pegs uncollected civil judgments at 80 percent and attacks them with 24-to-36-month bank subpoenas, UCC lender trails, mortgage-escrow insurance schedules and coordinated multi-county subpoena days. Tim Santoni layers trash pulls and 4-7 days of surveillance on top of baseline property and lien searches. Data operators at Arbeit U and Receivables Info warn that skip tracing is an agency's second-largest expense, so vendors must be waterfall-ranked, re-skipped and cut on portfolio-level KPIs. On the court-record side, PACER runs roughly 10 cents a page with fees waived under $30 a quarter, while CourtListener's RECAP archive is free. Disagreements center on PACER's free threshold, database-only skipping versus field work, and free one-at-a-time lookups versus paid bulk data.",
+      "executive_summary": "Judgment-recovery operators converge on one rule: build the asset map from records before the debtor knows you are coming. Joe Dickerson pegs uncollected civil judgments at 80 percent and attacks them with 24-to-36-month bank subpoenas, UCC lender trails, mortgage-escrow insurance schedules and coordinated multi-county subpoena days. Tim Santoni layers trash pulls and 4-7 days of surveillance on top of baseline property and lien searches. Data operators at Arbeit U and Receivables Info warn that skip tracing is an agency's second-largest expense, so vendors must be waterfall-ranked, re-skipped and cut on portfolio-level KPIs. On the court-record side, PACER runs roughly 10 cents a page with fees waived under $30 a quarter, while CourtListener's RECAP archive is free. Disagreements center on PACER's free threshold, database-only skipping versus field work, and free one-at-a-time lookups versus paid bulk data. [ShadowAnyone — esyMX8o3OR0 @ 00:02:53]",
       "key_metrics": [
         {
           "label": "Uncollected Civil Judgments",
@@ -4510,7 +4525,7 @@
           "value": "80 percent of US civil judgments are never collected",
           "confidence": "attributed_practitioner_claim",
           "context": "Joe Dickerson's figure, which he calls a fallacy in the civil judgment system that drove him to build an enforcement practice",
-          "source": "Hanna Hasl-Kelchner ([ha0J206Xt6k @ 00:05:21])"
+          "source": "[Hanna Hasl-Kelchner — ha0J206Xt6k @ 00:05:21]"
         },
         {
           "label": "Bank Subpoena Lookback Before Garnishing",
@@ -4518,7 +4533,7 @@
           "value": "At least 24 to 36 months of credits and debits, including wire transfers",
           "confidence": "attributed_practitioner_claim",
           "context": "Dickerson's rule: never garnish an account until this history is subpoenaed, because the intelligence outweighs the balance",
-          "source": "Hanna Hasl-Kelchner ([ha0J206Xt6k @ 00:13:28])"
+          "source": "[Hanna Hasl-Kelchner — ha0J206Xt6k @ 00:13:28]"
         },
         {
           "label": "Skip Tracing Cost Rank",
@@ -4526,7 +4541,7 @@
           "value": "Second-largest collection agency expense after personnel",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris Ball's warning that data dumped into agency systems often goes unused while costs pile up",
-          "source": "Arbeit U ([d5DXPK2ggSk @ 00:04:30])"
+          "source": "[Arbeit U — d5DXPK2ggSk @ 00:04:30]"
         },
         {
           "label": "PACER Page Cost and Waiver",
@@ -4534,7 +4549,7 @@
           "value": "About 10 cents per page, waived at $30 or less per quarter",
           "confidence": "attributed_practitioner_claim",
           "context": "Free registration at pacer.uscourts.gov for pulling federal bankruptcy dockets, petitions and creditor lists",
-          "source": "County Portal ([IDWN8CuNtfA @ 00:00:51])"
+          "source": "[County Portal — IDWN8CuNtfA @ 00:00:51]"
         }
       ],
       "sections": [
@@ -5153,7 +5168,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "333b79841ad28156"
+      "revision": "1b2b84c91dbf6937"
     },
     {
       "id": "Q8",
@@ -5167,7 +5182,7 @@
       "subtitle": "Registering sister-state judgments, domestication in Florida, statute-of-limitations challenges, the Uniform Foreign Money Judgments Recognition Act, UK, Ontario, Vietnam, and India (DRT) enforcement regimes, serving overseas defendants, asset-protection limits abroad, and jurisdiction, transfer, and forum non conveniens",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across the US, Canada, England, Vietnam, and India agree that a judgment is only a right to collect, not cash: it must be recognized or domesticated where the debtor's assets sit, then executed with local tools. For sister-state money judgments, full faith and credit and the Uniform Enforcement of Foreign Judgments Act make domestication a paperwork drill: certified copy, filing, service, and a 30-day response window, with defenses confined to jurisdiction and service defects. Foreign-country judgments face real screens: due process, notice, fraud, public policy, and a limitation capped at the earlier of the foreign validity period or 15 years. Street mechanics include Florida 'machine gun' garnishment writs at $50 to $100 each across about 10 banks and New York clearing-bank freezes. Disagreement centers on Florida limitation math and on whether foreign collection abroad is even economic.",
+      "executive_summary": "Practitioners across the US, Canada, England, Vietnam, and India agree that a judgment is only a right to collect, not cash: it must be recognized or domesticated where the debtor's assets sit, then executed with local tools. For sister-state money judgments, full faith and credit and the Uniform Enforcement of Foreign Judgments Act make domestication a paperwork drill: certified copy, filing, service, and a 30-day response window, with defenses confined to jurisdiction and service defects. Foreign-country judgments face real screens: due process, notice, fraud, public policy, and a limitation capped at the earlier of the foreign validity period or 15 years. Street mechanics include Florida 'machine gun' garnishment writs at $50 to $100 each across about 10 banks and New York clearing-bank freezes. Disagreement centers on Florida limitation math and on whether foreign collection abroad is even economic. [Vann Attorneys, PLLC — YhtCR_GKvQ4 @ 00:01:08]",
       "key_metrics": [
         {
           "label": "Machine Gun Garnishment Writ Cost",
@@ -5175,7 +5190,7 @@
           "value": "$50 to $100 per writ, served across about 10 banks",
           "confidence": "attributed_practitioner_claim",
           "context": "Haber Law's per-writ service cost for simultaneous writs of garnishment fired at a Florida debtor's likely banks after domestication",
-          "source": "Haber Law ([ZdVZvPMh4qM @ 00:19:17])"
+          "source": "[Haber Law — ZdVZvPMh4qM @ 00:19:17]"
         },
         {
           "label": "Uniform Act Recognition Limitation Window",
@@ -5183,7 +5198,7 @@
           "value": "Earlier of the foreign validity period or 15 years",
           "confidence": "attributed_practitioner_claim",
           "context": "Outer time limit John at OffshoreAlert gives for recognizing a foreign-country money judgment under the state-law Uniform Act",
-          "source": "OffshoreAlert ([ruQAKGpCYE8 @ 00:01:20])"
+          "source": "[OffshoreAlert — ruQAKGpCYE8 @ 00:01:20]"
         },
         {
           "label": "Debtor Response Window After Domestication Service",
@@ -5191,7 +5206,7 @@
           "value": "30 days",
           "confidence": "attributed_practitioner_claim",
           "context": "Time James Vann says a debtor has to respond after being served with the North Carolina domestication lawsuit, before the court issues a North Carolina judgment",
-          "source": "Vann Attorneys, PLLC ([YhtCR_GKvQ4 @ 00:02:00])"
+          "source": "[Vann Attorneys, PLLC — YhtCR_GKvQ4 @ 00:02:00]"
         },
         {
           "label": "Contingency Domestication Settlement Recovery",
@@ -5199,7 +5214,7 @@
           "value": "$350,000 judgment settled at almost 100 cents on the dollar",
           "confidence": "attributed_practitioner_claim",
           "context": "Haber Law war story: an out-of-state judgment taken on contingency settled after the debtor hired a big firm to move to vacate",
-          "source": "Haber Law ([ZdVZvPMh4qM @ 00:12:49])"
+          "source": "[Haber Law — ZdVZvPMh4qM @ 00:12:49]"
         }
       ],
       "sections": [
@@ -5818,7 +5833,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "e87b33704861d596"
+      "revision": "cde2f8e31abdd33d"
     },
     {
       "id": "Q9",
@@ -5832,7 +5847,7 @@
       "subtitle": "Bankruptcy basics and Chapter 11 restructuring, the claims process and bar dates, optimizing creditor recoveries, debtor mistakes, judgments under New York bankruptcy, buying distressed assets, and bankruptcy claims trading economics and risks",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Claims-trading practitioners agree the game is played on general unsecured, vendor and customer claims, bought from sellers who need cash now rather than a slow, uncertain distribution later. Buyers range from $4B funds to high-net-worth individuals and crypto traders, chasing either a distribution above the price paid or control of votes and plans. Street numbers anchor the trade: Joe Sarachek's firm bought FTX claims at 9 cents in a case that traded at 10 cents and now sits at 150%; a classic trade claim is bought at 50 hoping for 70; a seller weighs $5K today against a $20K claim paid over seven years. The bar date (about 70 days, 180 for government) kills late claims outright. Panelists split on who holds the information edge, whether 99% of sellers keep claim risk, and whether infirmities travel with the claim or are severed by a sale.",
+      "executive_summary": "Claims-trading practitioners agree the game is played on general unsecured, vendor and customer claims, bought from sellers who need cash now rather than a slow, uncertain distribution later. Buyers range from $4B funds to high-net-worth individuals and crypto traders, chasing either a distribution above the price paid or control of votes and plans. Street numbers anchor the trade: Joe Sarachek's firm bought FTX claims at 9 cents in a case that traded at 10 cents and now sits at 150%; a classic trade claim is bought at 50 hoping for 70; a seller weighs $5K today against a $20K claim paid over seven years. The bar date (about 70 days, 180 for government) kills late claims outright. Panelists split on who holds the information edge, whether 99% of sellers keep claim risk, and whether infirmities travel with the claim or are severed by a sale. [The National Law Review — dGbPfDmUGhk @ 00:43:42]",
       "key_metrics": [
         {
           "label": "FTX Claim Entry Price",
@@ -5840,7 +5855,7 @@
           "value": "9 cents on the dollar",
           "confidence": "attributed_practitioner_claim",
           "context": "Joe Sarachek's firm bought FTX claims at 9 cents at the outset; FTX traded at 10 cents and is now at 150%.",
-          "source": "The National Law Review ([dGbPfDmUGhk @ 00:11:14])"
+          "source": "[The National Law Review — dGbPfDmUGhk @ 00:11:14]"
         },
         {
           "label": "Trade Claim Spread Target",
@@ -5848,7 +5863,7 @@
           "value": "Buy at 50, hope for a 70 recovery",
           "confidence": "attributed_practitioner_claim",
           "context": "Example of an economic purchase of a trade claim aimed at a distribution above the price paid.",
-          "source": "The National Law Review ([aQwpKSW3PEA @ 00:01:51])"
+          "source": "[The National Law Review — aQwpKSW3PEA @ 00:01:51]"
         },
         {
           "label": "Unfiled Claims Leakage",
@@ -5856,7 +5871,7 @@
           "value": "3% of eligible claims filed, more than $2M missed",
           "confidence": "attributed_practitioner_claim",
           "context": "One creditor filed only 3% of its eligible bankruptcy claims; unfiled claims get redistributed to other creditors.",
-          "source": "G2 Risk Solutions ([1PpzRRYapuA @ 00:14:58])"
+          "source": "[G2 Risk Solutions — 1PpzRRYapuA @ 00:14:58]"
         },
         {
           "label": "Proof of Claim Bar Date Window",
@@ -5864,7 +5879,7 @@
           "value": "About 70 days non-government, up to 180 days government",
           "confidence": "attributed_practitioner_claim",
           "context": "Late claims are rejected even when the debt is valid; unsecured creditors are not paid without a timely claim.",
-          "source": "Fairmax Law , a Debt Relief Law Firm ([2eXm6HnwE1g @ 00:00:49])"
+          "source": "[Fairmax Law , a Debt Relief Law Firm — 2eXm6HnwE1g @ 00:00:49]"
         }
       ],
       "sections": [
@@ -6499,7 +6514,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "2526391d93538ef8"
+      "revision": "4351fd3a9d93017d"
     },
     {
       "id": "Q10",
@@ -6513,7 +6528,7 @@
       "subtitle": "B2B collection process, unpaid-invoice escalation, mediation vs. litigation, turning invoices and judgments into cash, UCC liens and secured transactions, collection-law-firm enforcement results, default-judgment disputes, compliance tooling, data waterfalls and KPIs, docket scraping, and debt-collection industry insider economics",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Commercial recovery operators converge on one ladder: soft collection, a letter before action, a court claim, then enforcement agents, with mediation or litigation as the fork. Shergroup runs no-collect-no-fee collection at 15% plus VAT, The Business Disputes Register puts US agency fees at 20-25% with success often above 50 percent, and Mike Martinez says a $1 million file yields $170,000 to $350,000 in the first few months. Speed dominates: debtors stall with resend requests and partner excuses, 90% simply refuse, and Martinez wants accounts placed after six months. A judgment collects nothing alone; The Tribe stresses the sheriff will not hunt assets, so operators trace tuition payments, depose debtors, and run skip-trace data waterfalls retested quarterly. Disagreement is sharp: Zindo calls agencies harassment that damages a brand, while Taurus favours mediation over the irreversible lawsuit.",
+      "executive_summary": "Commercial recovery operators converge on one ladder: soft collection, a letter before action, a court claim, then enforcement agents, with mediation or litigation as the fork. Shergroup runs no-collect-no-fee collection at 15% plus VAT, The Business Disputes Register puts US agency fees at 20-25% with success often above 50 percent, and Mike Martinez says a $1 million file yields $170,000 to $350,000 in the first few months. Speed dominates: debtors stall with resend requests and partner excuses, 90% simply refuse, and Martinez wants accounts placed after six months. A judgment collects nothing alone; The Tribe stresses the sheriff will not hunt assets, so operators trace tuition payments, depose debtors, and run skip-trace data waterfalls retested quarterly. Disagreement is sharp: Zindo calls agencies harassment that damages a brand, while Taurus favours mediation over the irreversible lawsuit. [Danny Klein — 3AJVt6F_pYQ @ 00:10:08]",
       "key_metrics": [
         {
           "label": "Agency Recovery on a $1M Placement",
@@ -6521,7 +6536,7 @@
           "value": "$170,000 to $350,000 in the first few months",
           "confidence": "attributed_practitioner_claim",
           "context": "Mike Martinez's stated early recovery range when a $1 million file of delinquent receivables is assigned to the agency",
-          "source": "Danny Klein ([3AJVt6F_pYQ @ 00:10:08])"
+          "source": "[Danny Klein — 3AJVt6F_pYQ @ 00:10:08]"
         },
         {
           "label": "US Agency Contingency Fee and Success Rate",
@@ -6529,7 +6544,7 @@
           "value": "20-25% of amount collected; success often above 50 percent",
           "confidence": "attributed_practitioner_claim",
           "context": "Agency placement for unpaid invoices over $2,000; agencies hold no enforcement power",
-          "source": "The Business Disputes Register ([bgQht-y6jWY @ 00:00:38])"
+          "source": "[The Business Disputes Register — bgQht-y6jWY @ 00:00:38]"
         },
         {
           "label": "UK No-Collect-No-Fee Collection Rate",
@@ -6537,7 +6552,7 @@
           "value": "15% plus VAT, no take-on fee",
           "confidence": "attributed_practitioner_claim",
           "context": "Shergroup collection tier pricing, with clients told to rewrite terms so the cost is recoverable from the customer",
-          "source": "Shergroup TV ([aPUKKsyL_NM @ 00:01:38])"
+          "source": "[Shergroup TV — aPUKKsyL_NM @ 00:01:38]"
         },
         {
           "label": "Consumer Contact Data Decay",
@@ -6545,7 +6560,7 @@
           "value": "60 to 70% incorrect after two years",
           "confidence": "attributed_practitioner_claim",
           "context": "Will Turner's figure for how fast consumer data goes stale, driving the need for skip-trace waterfalls and quarterly retesting",
-          "source": "Receivables Info | Debt Collection News ([1M9DIxuxJGA @ 00:24:47])"
+          "source": "Receivables Info | [Debt Collection News — 1M9DIxuxJGA @ 00:24:47]"
         }
       ],
       "sections": [
@@ -7164,7 +7179,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "b351e773713ef72a"
+      "revision": "18193a092d5d1754"
     },
     {
       "id": "Q11",
@@ -7178,7 +7193,7 @@
       "subtitle": "Who counts as a debt collector (Barbato v. Crown Asset), Sections 1692e and 1692f, Regulation F rules, consumer rights, anatomy of an FDCPA lawsuit, eviction-related liability, credit-dispute case studies, deposing a collection attorney, and proposed legislation affecting collection litigation",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Consumer attorneys and collection-side insiders agree the FDCPA hits third-party collectors and debt buyers on consumer debt, and that Regulation F turned contact limits into countable violations: seven call attempts per seven days per account, no calls outside 8:00 a.m. to 9:00 p.m., opt-outs on every text, and a validation notice within five days. Fee-shifting is the engine. Statutory damages run up to $1,000, and Aaron Swift's bronze file turned two technical violations into a roughly $4,000 debt wipe, a deleted tradeline, and about $4,500 in fees. Street mechanics center on Reg F restriction letters, certified mail, itemization audits, and contract-fee checks. Practitioners split on whether seven-in-seven is a hard cap or a presumption, whether payment restarts the limitations clock in almost every state or only some, and how much validation letters actually demand.",
+      "executive_summary": "Consumer attorneys and collection-side insiders agree the FDCPA hits third-party collectors and debt buyers on consumer debt, and that Regulation F turned contact limits into countable violations: seven call attempts per seven days per account, no calls outside 8:00 a.m. to 9:00 p.m., opt-outs on every text, and a validation notice within five days. Fee-shifting is the engine. Statutory damages run up to $1,000, and Aaron Swift's bronze file turned two technical violations into a roughly $4,000 debt wipe, a deleted tradeline, and about $4,500 in fees. Street mechanics center on Reg F restriction letters, certified mail, itemization audits, and contract-fee checks. Practitioners split on whether seven-in-seven is a hard cap or a presumption, whether payment restarts the limitations clock in almost every state or only some, and how much validation letters actually demand. [Night Ferry — 7HVra7o-cZg @ 00:04:04]",
       "key_metrics": [
         {
           "label": "Reg F call-attempt ceiling per account",
@@ -7186,7 +7201,7 @@
           "value": "7 call attempts per 7 days per account; 5 accounts means up to 35 calls",
           "confidence": "attributed_practitioner_claim",
           "context": "Attorney Kaiser Jansen's description of the 7-in-7 rule, with only one contact per seven-day period after a connection",
-          "source": "SeniorLiving.Org ([9RtU4rpS3pw @ 00:05:51])"
+          "source": "[SeniorLiving.Org — 9RtU4rpS3pw @ 00:05:51]"
         },
         {
           "label": "FDCPA damages exposure",
@@ -7194,7 +7209,7 @@
           "value": "Actual damages plus up to $1,000 additional; class actions capped at the lesser of $500,000 or 1% of net worth, plus costs and fees",
           "confidence": "attributed_practitioner_claim",
           "context": "LawShelf's breakdown of the remedies available against a collector that violates the Act",
-          "source": "LawShelf ([i6PAssklgJg @ 00:05:05])"
+          "source": "[LawShelf — i6PAssklgJg @ 00:05:05]"
         },
         {
           "label": "Bronze-tier case payout",
@@ -7202,7 +7217,7 @@
           "value": "About $4,000 debt forgiven, tradeline deleted, $1,000 statutory damages, about $4,500 attorney fees, about $450 to affiliate",
           "confidence": "attributed_practitioner_claim",
           "context": "Aaron Swift's amalgam of a small case built on two technical violations: continued texting and an unmarked disputed tradeline",
-          "source": "Consumer Law 101 by Attorney Aaron Swift ([owpVxkqEbEk @ 00:05:22])"
+          "source": "[Consumer Law 101 by Attorney Aaron Swift — owpVxkqEbEk @ 00:05:22]"
         },
         {
           "label": "Collection law firm filing volume",
@@ -7210,7 +7225,7 @@
           "value": "About 50 lawsuits a week, roughly 10 a day",
           "confidence": "attributed_practitioner_claim",
           "context": "Collection attorney Bradley Johnson's admission under deposition by Brian Parker about his firm's suit volume",
-          "source": "KillDebt & ParkerGPT: The New Way To Law ([RwXTJhX-rxo @ 00:21:52])"
+          "source": "[KillDebt & ParkerGPT: The New Way To Law — RwXTJhX-rxo @ 00:21:52]"
         }
       ],
       "sections": [
@@ -7510,12 +7525,12 @@
       "pull_quote": "\"So the lesson is no case is too small.\" — Consumer Law 101 by Attorney Aaron Swift (owpVxkqEbEk @ 00:06:30).",
       "diagram_id": "diag-06-collection-compliance-desk",
       "action_checklist": [
-        "Screenshot and preserve every collector text, reply stop to the opt-out, and treat any contact after that as actionable (SeniorLiving.Org, 9RtU4rpS3pw @ 00:08:21).",
-        "Send the written dispute by certified mail with return receipt inside the 30-day window (WealthCurve, cKYmFnf_o2Q @ 00:05:45).",
-        "Tell the collector you cannot receive personal calls at work; any call after that is a violation (Solo – Resolve Your Debt, n3SZjPQDSHc @ 00:20:44).",
-        "On medical debt, request your records including billing under HIPAA plus an insurance accounting to catch double billing and code changes (Solo – Resolve Your Debt, n3SZjPQDSHc @ 00:41:14).",
-        "Audit every charge against the four corners of the contract; an unauthorized 25% collection fee violates section 1692f (KillDebt & ParkerGPT: The New Way To Law, YYdsx06msa0 @ 00:03:38).",
-        "File FDCPA suits in state court to blunt Spokeo standing fights, and amend the complaint as of right rather than litigating baseless motions to dismiss (Alabama Consumer Protection Lawyers, Ce0D7z4zJFo @ 00:00:30)."
+        "Screenshot and preserve every collector text, reply stop to the opt-out, and treat any contact after that as actionable (SeniorLiving.Org, 9RtU4rpS3pw @ 00:08:21). [SeniorLiving.Org — 9RtU4rpS3pw @ 00:05:51]",
+        "Send the written dispute by certified mail with return receipt inside the 30-day window (WealthCurve, cKYmFnf_o2Q @ 00:05:45). [Night Ferry — 7HVra7o-cZg @ 00:04:04]",
+        "Tell the collector you cannot receive personal calls at work; any call after that is a violation (Solo – Resolve Your Debt, n3SZjPQDSHc @ 00:20:44). [WealthCurve — cKYmFnf_o2Q @ 00:03:01]",
+        "On medical debt, request your records including billing under HIPAA plus an insurance accounting to catch double billing and code changes (Solo – Resolve Your Debt, n3SZjPQDSHc @ 00:41:14). [Alabama Consumer Protection Lawyers — z04uhB8lcJU @ 00:04:45]",
+        "Audit every charge against the four corners of the contract; an unauthorized 25% collection fee violates section 1692f (KillDebt & ParkerGPT: The New Way To Law, YYdsx06msa0 @ 00:03:38). [Alabama Consumer Protection Lawyers — Ce0D7z4zJFo @ 00:01:26]",
+        "File FDCPA suits in state court to blunt Spokeo standing fights, and amend the complaint as of right rather than litigating baseless motions to dismiss (Alabama Consumer Protection Lawyers, Ce0D7z4zJFo @ 00:00:30). [Alabama Consumer Protection Lawyers — Ce0D7z4zJFo @ 00:01:26]"
       ],
       "statutory_citations": [
         {
@@ -7813,7 +7828,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "a3a0695827a5aac7"
+      "revision": "31547b4db94a1e61"
     },
     {
       "id": "Q12",
@@ -7827,7 +7842,7 @@
       "subtitle": "Judgment duration and revival, statutes of limitation on debts and judgments, the IRS 10-year collection statute and tolling, winning or defending debt-collection lawsuits, testimony mistakes, summary judgment, asset-protection strategies to avoid paying, and sovereign-citizen defiance ending in contempt",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Judgment-recovery and debt-defense operators agree that judgments outlive the debts behind them. The Business Guy puts typical lifespans at 10 to 20 years, and renewable states like Oklahoma allow indefinite five-year renewals. Weston Legal and Steve Richardson stress that once a suit is filed, the statute of limitations stops running. Stephen A Williams documents collectors buying dormant judgments and reviving them, often past state revival deadlines that unrepresented debtors never check. On defense, John Skiba reports that 95% of sued consumers default. Skiba turns AAA arbitration economics, roughly $200 for the consumer versus $2,500 to $5,000 for the creditor, into dismissals. Former IRS agent Mike Sullivan and Bob Jablonsky map the IRS 10-year collection clock and its tolling events. The split is over posture: offshore trusts and asset shielding versus answering, arbitrating, settling, or filing bankruptcy.",
+      "executive_summary": "Judgment-recovery and debt-defense operators agree that judgments outlive the debts behind them. The Business Guy puts typical lifespans at 10 to 20 years, and renewable states like Oklahoma allow indefinite five-year renewals. Weston Legal and Steve Richardson stress that once a suit is filed, the statute of limitations stops running. Stephen A Williams documents collectors buying dormant judgments and reviving them, often past state revival deadlines that unrepresented debtors never check. On defense, John Skiba reports that 95% of sued consumers default. Skiba turns AAA arbitration economics, roughly $200 for the consumer versus $2,500 to $5,000 for the creditor, into dismissals. Former IRS agent Mike Sullivan and Bob Jablonsky map the IRS 10-year collection clock and its tolling events. The split is over posture: offshore trusts and asset shielding versus answering, arbitrating, settling, or filing bankruptcy. [The Credit Repair Shop — 4Mctc4AuqWA @ 00:10:05]",
       "key_metrics": [
         {
           "label": "Typical Judgment Lifespan",
@@ -7835,7 +7850,7 @@
           "value": "10 to 20 years, with some states allowing judgments to last for the rest of the debtor's life",
           "confidence": "attributed_practitioner_claim",
           "context": "The Business Guy's short answer on judgment duration before walking through renewable states such as California (10 + 10) and Oklahoma (5-year renewals indefinitely).",
-          "source": "The Business Guy | Asset Protection Planners ([nbtlIEi4we0 @ 00:00:00])"
+          "source": "The Business Guy | [Asset Protection Planners — nbtlIEi4we0 @ 00:00:00]"
         },
         {
           "label": "Debt Lawsuit Default Rate",
@@ -7843,7 +7858,7 @@
           "value": "About 95% of people sued by a debt collector never file an answer",
           "confidence": "attributed_practitioner_claim",
           "context": "John Skiba, drawing on 23 years and over 400 trials, reports that most defendants default straight into judgment, garnishment, or bank levy.",
-          "source": "Consumer Warrior ([fWHpyqQu_5M @ 00:01:13])"
+          "source": "[Consumer Warrior — fWHpyqQu_5M @ 00:01:13]"
         },
         {
           "label": "AAA Arbitration Fee Asymmetry",
@@ -7851,7 +7866,7 @@
           "value": "About $200 consumer filing fee vs $2,500 to $5,000 upfront for the creditor",
           "confidence": "attributed_practitioner_claim",
           "context": "Skiba's reason that creditors suing for amounts like $3,500 usually dismiss or agree to a mutual walk-away once a case is compelled into AAA arbitration.",
-          "source": "Consumer Warrior ([fWHpyqQu_5M @ 00:07:45])"
+          "source": "[Consumer Warrior — fWHpyqQu_5M @ 00:07:45]"
         },
         {
           "label": "IRS Collection Statute Ceiling",
@@ -7859,7 +7874,7 @@
           "value": "10 years from assessment, stretchable to roughly 12 years by long offers or bankruptcies",
           "confidence": "attributed_practitioner_claim",
           "context": "Former IRS agent Mike Sullivan on how tolling events such as offers in compromise, bankruptcy, and collection due process push the collection end date out.",
-          "source": "Former IRS Agent Representation   4.2M Views ([0jHEJqFcgLA @ 00:02:18])"
+          "source": "[Former IRS Agent Representation   4.2M Views — 0jHEJqFcgLA @ 00:02:18]"
         }
       ],
       "sections": [
@@ -8442,11 +8457,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "009591da449a079d"
+      "revision": "d6fc1d4faddbbaf0"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 73965,
+  "total_word_count": 74083,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol015_judgment_recovery_corpus.json.",
-  "updated_at": "2026-11-24T20:46:12Z"
+  "updated_at": "2026-11-25T14:40:24Z"
 }

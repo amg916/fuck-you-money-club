@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Creative-finance closers agree the wrap and subject-to deal lives or dies at the closing table and on Form 6252. Attorney Hamilton Rucker and Scott Horne push files to attorney-run closing offices because escrow officers cannot draft notes or deeds and Texas demands a 7-day underlying-lien disclosure, while Caleb Christopher got turned away cold by a Wisconsin title office. Hans Goldstein shows Professional Equities lets a wrap seller keep the wrapped loan inside the contract price, taxing only cash received, and walks a $1,200,000 sale to a 0.6067 gross profit percentage. Mark J Kohler bars dealers from installment treatment, Patrick Moore models an 8% note netting $10.9 million versus $7.652 million lump sum, and practitioners split over intermediary structures, 1031 note handling, and monetized installment sales flagged on the IRS dirty dozen list.
+Creative-finance closers agree the wrap and subject-to deal lives or dies at the closing table and on Form 6252. Attorney Hamilton Rucker and Scott Horne push files to attorney-run closing offices because escrow officers cannot draft notes or deeds and Texas demands a 7-day underlying-lien disclosure, while Caleb Christopher got turned away cold by a Wisconsin title office. Hans Goldstein shows Professional Equities lets a wrap seller keep the wrapped loan inside the contract price, taxing only cash received, and walks a $1,200,000 sale to a 0.6067 gross profit percentage. Mark J Kohler bars dealers from installment treatment, Patrick Moore models an 8% note netting $10.9 million versus $7.652 million lump sum, and practitioners split over intermediary structures, 1031 note handling, and monetized installment sales flagged on the IRS dirty dozen list. [Hans Goldstein: Tax & Exit Planning — v8iQSeRjmR8 @ 00:00:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Texas Wrap Underlying-Loan Disclosure Lead Time | At least 7 days before closing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Attorney Hamilton Rucker ([4coBBRVrtIA @ 00:05:06]) |
-| Form 6252 Gross Profit Percentage on a $1.2M Seller-Financed Sale | 0.6067 ($728,000 / $1,200,000); $152,118 year-one taxable gain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Hans Goldstein: Tax & Exit Planning ([mIvRRP_DEd0 @ 00:01:46]) |
-| Discount on Selling a Brand-New Unseasoned Note | Roughly 25% to 35 or 40% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Asset Preservation, Inc. ([uBB6B7Fz6Xc @ 00:07:59]) |
-| Texas Closing Firms With Real Creative-Finance Knowledge | Maybe three or four | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scott Horne's Owner Finance Network ([fNubolIgxnE @ 00:08:06]) |
+| Texas Wrap Underlying-Loan Disclosure Lead Time | At least 7 days before closing | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Attorney Hamilton Rucker — 4coBBRVrtIA @ 00:05:06] |
+| Form 6252 Gross Profit Percentage on a $1.2M Seller-Financed Sale | 0.6067 ($728,000 / $1,200,000); $152,118 year-one taxable gain | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Hans Goldstein: Tax & Exit Planning — mIvRRP_DEd0 @ 00:01:46] |
+| Discount on Selling a Brand-New Unseasoned Note | Roughly 25% to 35 or 40% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Asset Preservation, Inc. — uBB6B7Fz6Xc @ 00:07:59] |
+| Texas Closing Firms With Real Creative-Finance Knowledge | Maybe three or four | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scott Horne's Owner Finance Network — fNubolIgxnE @ 00:08:06] |
 
 ## The Practitioner Consensus
 

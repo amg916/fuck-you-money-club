@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Fire and contents operators converge on one rule: you get paid for what you document. Encircle's Paul Donald, Octagon's Brendy Riley, and bootcamp instructor Chris all tie payment to defensible photos, scans, and narratives built from the first site visit, while FirehouseEducation and Omegasonics treat a digital photo inventory as the floor for every packout. The street mechanics are concrete: Matterport scans placed 5-8 ft apart at 4-4.5 ft height, sponge tests on 1 ft x 1 ft squares, AFDs sized for 6-8 air changes per hour, bubble wrap billed at twenty dollars a box, and AI scopes that turn a voice description into a priced Xactimate file in under 20 minutes. The splits are sharp: ozone versus hydroxyl, Matterport accuracy versus Leica RTC point clouds, Encircle's own 2-5% versus 5-10% revenue-lift claims, and outsourced estimating versus doing it yourself.
+Fire and contents operators converge on one rule: you get paid for what you document. Encircle's Paul Donald, Octagon's Brendy Riley, and bootcamp instructor Chris all tie payment to defensible photos, scans, and narratives built from the first site visit, while FirehouseEducation and Omegasonics treat a digital photo inventory as the floor for every packout. The street mechanics are concrete: Matterport scans placed 5-8 ft apart at 4-4.5 ft height, sponge tests on 1 ft x 1 ft squares, AFDs sized for 6-8 air changes per hour, bubble wrap billed at twenty dollars a box, and AI scopes that turn a voice description into a priced Xactimate file in under 20 minutes. The splits are sharp: ozone versus hydroxyl, Matterport accuracy versus Leica RTC point clouds, Encircle's own 2-5% versus 5-10% revenue-lift claims, and outsourced estimating versus doing it yourself. [Encircle — uy09gaqf4AU @ 00:53:14]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| AI Scope-to-Priced-Estimate Turnaround | Under 20 minutes (scope under 10 minutes plus Xactimate under 5 minutes) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Encircle ([uy09gaqf4AU @ 00:37:55]) |
-| Wet Smoke Cleaning Time Multiplier | 4 to 6 times longer to clean than dry smoke | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Encircle ([33iGNdZ6fyE @ 00:32:46]) |
-| Matterport Restoration Scan Spacing and Height | Scans 5-8 ft apart; camera at about 4-4.5 ft | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Adjuster TV ([86mEe0yHwiw @ 00:13:42]) |
-| Air Filtration Device Sizing | 6-8 air changes per hour, then drop to 4; target 2,000 particles at 3 microns | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Encircle ([33iGNdZ6fyE @ 01:36:28]) |
+| AI Scope-to-Priced-Estimate Turnaround | Under 20 minutes (scope under 10 minutes plus Xactimate under 5 minutes) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Encircle — uy09gaqf4AU @ 00:37:55] |
+| Wet Smoke Cleaning Time Multiplier | 4 to 6 times longer to clean than dry smoke | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Encircle — 33iGNdZ6fyE @ 00:32:46] |
+| Matterport Restoration Scan Spacing and Height | Scans 5-8 ft apart; camera at about 4-4.5 ft | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Adjuster TV — 86mEe0yHwiw @ 00:13:42] |
+| Air Filtration Device Sizing | 6-8 air changes per hour, then drop to 4; target 2,000 particles at 3 microns | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Encircle — 33iGNdZ6fyE @ 01:36:28] |
 
 ## Section 1: The Practitioner Consensus
 

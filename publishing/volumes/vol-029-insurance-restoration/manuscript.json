@@ -62,7 +62,8 @@
           "detection_metric": "Organic-vs-Maps call split and prepaid Stripe wallet balance per partner",
           "fallback": "Anchor traffic in organic city/calculator pages (immune to GBP suspension), co-verify Maps only with real partner physical addresses, and enforce prepaid auto-refill call wallets"
         }
-      ]
+      ],
+      "practitioner_reference": "[George Gabriel — KnWhJDOPsTc @ 00:02:28]"
     },
     {
       "id": "municipal_code_violation_trigger_arbitrage",
@@ -92,7 +93,8 @@
           "detection_metric": "Portal HTTP 403/429 rate and zero municipal impersonation complaints",
           "fallback": "Use low-frequency scheduled API/bulk exports and clearly identify all outreach as private commercial contractor/remediation assistance"
         }
-      ]
+      ],
+      "practitioner_reference": "[American Roof Supplements — TkCEjbO6vQs @ 00:09:59]"
     },
     {
       "id": "google_maps_gbp_lead_gen_network",
@@ -122,7 +124,8 @@
           "detection_metric": "100% physical signage, utility bill, and state contractor license verification readiness per profile",
           "fallback": "Only launch GBP profiles backed by a real partner's physical shop/yard capable of passing live video verification, and pair every listing with organic city rank-and-rent pages"
         }
-      ]
+      ],
+      "practitioner_reference": "[American Roof Supplements — zDKvQs0viSI @ 00:04:09]"
     },
     {
       "id": "gsa_municipal_set_aside_facility_ghost_brokering",
@@ -153,7 +156,8 @@
           "detection_metric": "Unverified certifications and subcontracted work share versus permitted limits",
           "fallback": "Withdraw noncompliant bids and operate as a disclosed subcontractor on unrestricted work"
         }
-      ]
+      ],
+      "practitioner_reference": "[American Roof Supplements — GK_Was-iK98 @ 00:06:52]"
     },
     {
       "id": "public_adjuster_appraisal_clause_storm_arbitrage",
@@ -184,7 +188,8 @@
           "detection_metric": "License exceptions and appraisal requests rejected for coverage disputes",
           "fallback": "Pause solicitation and refer coverage disputes to qualified counsel while licensed adjusters handle supported valuations"
         }
-      ]
+      ],
+      "practitioner_reference": "[American Roof Supplements — zDKvQs0viSI @ 00:04:09]"
     }
   ],
   "min_expert_youtube_links_per_book": 150,
@@ -248,7 +253,7 @@
       "subtitle": "S500 2021 edition changes, S520 2015 and 2024 revisions, S520 core principles and homeowner guide, the Texas TMARR overlay, applied structural drying readings, and the MRS application and exam handbook",
       "layout_template": "opportunity_overview",
       "reading_time_minutes": 15,
-      "executive_summary": "Working practitioners boil the IICRC standards down to a hard consensus: remove mold physically, never fog or bleach it, and judge jobs by Conditions 1, 2 and 3 rather than visible square footage. “Should” is the standard of care, and any deviation needs documentation and written authorization, because courts measure remediators against the book. The street mechanics are specific: 6 mil fire-retardant poly, -5 pascals on a manometer, HEPA at 99.97% at 0.3 microns, a HEPA filter near $153, moisture readings every 5 ft, 12 to 16 air movers for 750 square feet, and the same meter used daily. Disagreements are real: Mark Cornelius says cleaning to zero prices remediation out of the market, Nicole Bijlsma ranks species order over spore counts, and speakers split on whether remediators may test their own work.",
+      "executive_summary": "Working practitioners boil the IICRC standards down to a hard consensus: remove mold physically, never fog or bleach it, and judge jobs by Conditions 1, 2 and 3 rather than visible square footage. “Should” is the standard of care, and any deviation needs documentation and written authorization, because courts measure remediators against the book. The street mechanics are specific: 6 mil fire-retardant poly, -5 pascals on a manometer, HEPA at 99.97% at 0.3 microns, a HEPA filter near $153, moisture readings every 5 ft, 12 to 16 air movers for 750 square feet, and the same meter used daily. Disagreements are real: Mark Cornelius says cleaning to zero prices remediation out of the market, Nicole Bijlsma ranks species order over spore counts, and speakers split on whether remediators may test their own work. [Balanced Building Biology — YdUmzaa5wO0 @ 00:04:41]",
       "key_metrics": [
         {
           "label": "Containment negative pressure target",
@@ -256,7 +261,7 @@
           "value": "-5 Pa",
           "confidence": "attributed_practitioner_claim",
           "context": "Balanced Building Biology calls -5 pascals, tracked with a manometer, the crucial metric proving a mold containment is actually working.",
-          "source": "Balanced Building Biology ([YdUmzaa5wO0 @ 00:02:47])"
+          "source": "[Balanced Building Biology — YdUmzaa5wO0 @ 00:02:47]"
         },
         {
           "label": "Air movers for a 750 sq ft loss",
@@ -264,7 +269,7 @@
           "value": "12-16 air movers",
           "confidence": "attributed_practitioner_claim",
           "context": "Darren Floyd's worked example of the 2015 placement rule: one per room, plus one per 50-70 sq ft of floor, one per 100-150 sq ft of wall/ceiling above 2 ft, and one per offset over 18 in.",
-          "source": "APPALeadership ([cPAFOZbMKQE @ 00:42:22])"
+          "source": "[APPALeadership — cPAFOZbMKQE @ 00:42:22]"
         },
         {
           "label": "HEPA filter replacement cost",
@@ -272,7 +277,7 @@
           "value": "About $153",
           "confidence": "attributed_practitioner_claim",
           "context": "AFD filter stack pricing: pre-filter $8-12, secondary $15-20, HEPA about $153, with HEPA capturing 99.97% at 0.3 µm and carbon filters handling odor.",
-          "source": "APPALeadership ([cPAFOZbMKQE @ 00:29:36])"
+          "source": "[APPALeadership — cPAFOZbMKQE @ 00:29:36]"
         },
         {
           "label": "MRS certification fees",
@@ -280,7 +285,7 @@
           "value": "$150 application + $300 exam ($200 re-exam)",
           "confidence": "attributed_practitioner_claim",
           "context": "Mold Remediation Specialist candidates pay $150 on application and $300 after approval; two attempts within 90 days, and failing both means a one-year wait.",
-          "source": "TheIICRC ([tPPswF112gY @ 00:00:49])"
+          "source": "[TheIICRC — tPPswF112gY @ 00:00:49]"
         }
       ],
       "sections": [
@@ -883,7 +888,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q1."
         }
       ],
-      "revision": "3b17a57245b8af3f"
+      "revision": "71ddd2e5cac61905"
     },
     {
       "id": "Q2",
@@ -897,7 +902,7 @@
       "subtitle": "Cash-pay vs. insurance estimates, three ways to write mitigation, fighting adjuster reductions, Xactimate hacks and wet-drywall line items, the mitigation-to-rebuild tool and XactScope, mitigation/restoration cover sheets, a $50,000 lost-job lesson, and common mitigation errors",
       "layout_template": "executive_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Shane O'Dazier, who reports more than a thousand water claims as an owner, runs a blunt playbook built on one premise: carriers 'control the end by controlling the means.' The answer is to write mitigation estimates heavy, before the work is done, as story-based 'muddy scopes' instead of line-item invoices. Albi of Restoration Success Strategies supports the core myth-busting: Xactimate and dry logs are not required to get paid in full. Shane moved mitigation to QuickBooks Online, and uses time-and-material sheets for jobs above roughly $18,000. The street numbers are $400-$500 per truck roll, a $2,000 cash-pay floor, a $285 initial response, $489 monitoring trips, half-day roundup billing worth $30,000-$40,000 a year, and a 10% streamline discount for immediate payment. Pushing back, ReconSmart insists documentation drives the estimate, never a target dollar figure. Jason Peters lost $50,000 after fronting a flood-insurance job.",
+      "executive_summary": "Shane O'Dazier, who reports more than a thousand water claims as an owner, runs a blunt playbook built on one premise: carriers 'control the end by controlling the means.' The answer is to write mitigation estimates heavy, before the work is done, as story-based 'muddy scopes' instead of line-item invoices. Albi of Restoration Success Strategies supports the core myth-busting: Xactimate and dry logs are not required to get paid in full. Shane moved mitigation to QuickBooks Online, and uses time-and-material sheets for jobs above roughly $18,000. The street numbers are $400-$500 per truck roll, a $2,000 cash-pay floor, a $285 initial response, $489 monitoring trips, half-day roundup billing worth $30,000-$40,000 a year, and a 10% streamline discount for immediate payment. Pushing back, ReconSmart insists documentation drives the estimate, never a target dollar figure. Jason Peters lost $50,000 after fronting a flood-insurance job. [Shane O'Dazier | RestorationProfits — 72Qh6dRR94U @ 00:02:07]",
       "key_metrics": [
         {
           "label": "Minimum Revenue Per Truck Roll",
@@ -905,7 +910,7 @@
           "value": "$400-$500 per roll; $2,000 small cash-pay floor",
           "confidence": "attributed_practitioner_claim",
           "context": "A sell/drop visit plus an equipment pickup puts a cash job near $800-$1,000 before any work, so a small cash pay is priced at $2,000.",
-          "source": "Shane O'Dazier | RestorationProfits ([72Qh6dRR94U @ 00:02:07])"
+          "source": "Shane O'Dazier | [RestorationProfits — 72Qh6dRR94U @ 00:02:07]"
         },
         {
           "label": "Carrier Savings Per Water-Category Downgrade",
@@ -913,7 +918,7 @@
           "value": "30-40% of the estimate",
           "confidence": "attributed_practitioner_claim",
           "context": "Carriers argue cat 3 down to cat 2 and cat 2 down to cat 1 because each step cuts the bill. That is why Shane charges cat 3 pricing across the board.",
-          "source": "Shane O'Dazier | RestorationProfits ([NyqgMvKRX14 @ 00:08:48])"
+          "source": "Shane O'Dazier | [RestorationProfits — NyqgMvKRX14 @ 00:08:48]"
         },
         {
           "label": "Half-Day Roundup Equipment Billing",
@@ -921,7 +926,7 @@
           "value": "$30,000-$40,000 per year at 3-4 water jobs per week",
           "confidence": "attributed_practitioner_claim",
           "context": "Equipment days are billed as 3.4, 3.6 or 3.7 instead of a flat 3 on fans, dehumidifiers and scrubbers. Carriers pay it about half the time.",
-          "source": "Shane O'Dazier | RestorationProfits ([roHp-ZzbYvs @ 00:07:49])"
+          "source": "Shane O'Dazier | [RestorationProfits — roHp-ZzbYvs @ 00:07:49]"
         },
         {
           "label": "Per-Trip Monitoring Charge",
@@ -929,7 +934,7 @@
           "value": "$489 per trip vs roughly $150 hourly",
           "confidence": "attributed_practitioner_claim",
           "context": "An 'assess and reposition' return trip billed as a lump replaced roughly 3 hours at $50. It sat on a $7,300 invoice that was paid in full.",
-          "source": "Shane O'Dazier | RestorationProfits ([m97k7TBcJgY @ 00:05:45])"
+          "source": "Shane O'Dazier | [RestorationProfits — m97k7TBcJgY @ 00:05:45]"
         }
       ],
       "sections": [
@@ -1534,7 +1539,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q2."
         }
       ],
-      "revision": "b98ca67a4d33dfe2"
+      "revision": "ecc376fa05062067"
     },
     {
       "id": "Q3",
@@ -1548,7 +1553,7 @@
       "subtitle": "Xactimate 101 and claim information setup, line-item search and cheat sheets, wall and ceiling repair items, window tips, the May 2026 new line items, monthly price-list changes, global depreciation and bid items, mobile hacks, a full scoping walkthrough, code arguments with adjusters, and an estimate-writing chatbot",
       "layout_template": "financial_analysis",
       "reading_time_minutes": 15,
-      "executive_summary": "Xactimate is the working language of insurance restoration. Overhead And Profit puts carrier adoption above 80%, and Verisk reprices it every month. Practitioners agree on three things: the sketch drives quantities, Click-for-Detail hides money (an extra $225 on one window line), and commonly missed items belong on every file. Those items include detach-and-reset appliances, project management, anti-microbial and haul-off. The street mechanics are exact. Drying equipment bills per 24-hour unit-day. Dallas project management runs about $80 an hour commercial and $70 residential. A ceiling patch of 32 equals one 4x8 sheet. The May 2026 update lifted a one-zone mini-split from $1,500 to $4,200. The split between practitioners is posture. Chad Michael starts from the highest position and stacks code reasons. Carrier-side Canei Adjusting defaults to cheaper floor protection, standard insulation and one coat on white ceilings.",
+      "executive_summary": "Xactimate is the working language of insurance restoration. Overhead And Profit puts carrier adoption above 80%, and Verisk reprices it every month. Practitioners agree on three things: the sketch drives quantities, Click-for-Detail hides money (an extra $225 on one window line), and commonly missed items belong on every file. Those items include detach-and-reset appliances, project management, anti-microbial and haul-off. The street mechanics are exact. Drying equipment bills per 24-hour unit-day. Dallas project management runs about $80 an hour commercial and $70 residential. A ceiling patch of 32 equals one 4x8 sheet. The May 2026 update lifted a one-zone mini-split from $1,500 to $4,200. The split between practitioners is posture. Chad Michael starts from the highest position and stacks code reasons. Carrier-side Canei Adjusting defaults to cheaper floor protection, standard insulation and one coat on white ceilings. [Adjuster TV — dtHSqRxkHLA @ 00:03:54]",
       "key_metrics": [
         {
           "label": "Carrier Share Running Xactware",
@@ -1556,7 +1561,7 @@
           "value": "Over 80% of carriers",
           "confidence": "attributed_practitioner_claim",
           "context": "Overhead And Profit states that more than 80% of carriers use Xactware and that its prices are set monthly by market.",
-          "source": "Overhead And Profit ([A7SLk2mjCXU @ 00:00:00])"
+          "source": "[Overhead And Profit — A7SLk2mjCXU @ 00:00:00]"
         },
         {
           "label": "One-Zone Mini-Split Price Jump",
@@ -1564,7 +1569,7 @@
           "value": "$1,500 in April to $4,200 in May 2026",
           "confidence": "attributed_practitioner_claim",
           "context": "In the May 2026 price list, the one-zone unit price rose and the four-zone unit went from $6,800 to $13,000 after labor yields were cut about 85%.",
-          "source": "Actionable ([s4xCprLX1Yw @ 00:18:33])"
+          "source": "[Actionable — s4xCprLX1Yw @ 00:18:33]"
         },
         {
           "label": "Repricing Gain On Open Estimate",
@@ -1572,7 +1577,7 @@
           "value": "$2,688.91 added",
           "confidence": "attributed_practitioner_claim",
           "context": "Repricing an existing estimate after the North Texas price increases flowed into Xactimate in the summer months added this amount.",
-          "source": "Overhead And Profit ([A7SLk2mjCXU @ 00:03:14])"
+          "source": "[Overhead And Profit — A7SLk2mjCXU @ 00:03:14]"
         },
         {
           "label": "Money Left Off One Window Line",
@@ -1580,7 +1585,7 @@
           "value": "$225 per line item",
           "confidence": "attributed_practitioner_claim",
           "context": "The single-hung vinyl window default excludes low-E glass. This extra amount was left off one estimate because the writer never read Click-for-Detail.",
-          "source": "Estimate Mastery ([WNR0K0ubIoI @ 00:01:06])"
+          "source": "[Estimate Mastery — WNR0K0ubIoI @ 00:01:06]"
         }
       ],
       "sections": [
@@ -2199,7 +2204,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q3."
         }
       ],
-      "revision": "d922e9492fa3cf1a"
+      "revision": "7a98de27697ea03d"
     },
     {
       "id": "Q4",
@@ -2213,7 +2218,7 @@
       "subtitle": "Proving estimates wrong line by line, the 12 roof components that matter in Xactimate, Texas supplement writing, who to send the supplement to, explaining supplements to homeowners, maxing roof-only claims, in-house vs. outsourced supplementers, 15-minute roof and siding estimates, and measurement-to-contract workflows",
       "layout_template": "comparison_matrix",
       "reading_time_minutes": 15,
-      "executive_summary": "Roofing supplement practitioners agree the first carrier estimate is short and must be rebuilt line by line against evidence: measurement reports, tear-off photos, code citations, and bolded notes on every changed line. Estimate Mastery took a $21,027 RCV file to $47,192 with O&P. Roof Sales Mastery pegs the real average supplement at $4,000 to $4,500 and sells a 100-plus item master list, macros, and homeowner letters it says win O&P 75 to 80% of the time. Chad Michael submits before the build and over the field adjuster's head, concedes small items for rapport, and reports 40%-plus increases. Dustin Taylor writes full redecks from attic photos to stay in the conversation. American Roof Supplements pushes back on maximization, aiming for the most accurate, supportable estimate and charging $50 per estimate and $150 per supplement.",
+      "executive_summary": "Roofing supplement practitioners agree the first carrier estimate is short and must be rebuilt line by line against evidence: measurement reports, tear-off photos, code citations, and bolded notes on every changed line. Estimate Mastery took a $21,027 RCV file to $47,192 with O&P. Roof Sales Mastery pegs the real average supplement at $4,000 to $4,500 and sells a 100-plus item master list, macros, and homeowner letters it says win O&P 75 to 80% of the time. Chad Michael submits before the build and over the field adjuster's head, concedes small items for rapport, and reports 40%-plus increases. Dustin Taylor writes full redecks from attic photos to stay in the conversation. American Roof Supplements pushes back on maximization, aiming for the most accurate, supportable estimate and charging $50 per estimate and $150 per supplement. [American Roof Supplements — TkCEjbO6vQs @ 00:09:59]",
       "key_metrics": [
         {
           "label": "Single-file supplement lift",
@@ -2221,7 +2226,7 @@
           "value": "$21,027 RCV original to $47,192 RCV with O&P, about a $26,000 difference",
           "confidence": "attributed_practitioner_claim",
           "context": "Estimate Mastery's reviewed roof and siding file after repricing to April 2025, upgrading three-tab to architectural, and adding code, labor, and siding items",
-          "source": "Estimate Mastery ([q6R8Iom5Uz8 @ 00:19:04])"
+          "source": "[Estimate Mastery — q6R8Iom5Uz8 @ 00:19:04]"
         },
         {
           "label": "Average approved supplement",
@@ -2229,7 +2234,7 @@
           "value": "$2,500 advertised; $4,000 to $4,500 'real'; some users average $5,000 to $7,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Roof Sales Mastery's figures across contractors trained since 2014 using its master list and objection scripts",
-          "source": "Roof Sales Mastery ([sICOGLUjsao @ 00:20:09])"
+          "source": "[Roof Sales Mastery — sICOGLUjsao @ 00:20:09]"
         },
         {
           "label": "Supplement increase and close-out speed",
@@ -2237,7 +2242,7 @@
           "value": "40%+ increases, closed out in two weeks or less",
           "confidence": "attributed_practitioner_claim",
           "context": "Chad Michael's results from submitting before the build to corporate claims instead of the field adjuster",
-          "source": "Chad Michael - The Practitioner ([bVX2IRINNSM @ 00:56:56])"
+          "source": "[Chad Michael - The Practitioner — bVX2IRINNSM @ 00:56:56]"
         },
         {
           "label": "Outsourced supplement pricing",
@@ -2245,7 +2250,7 @@
           "value": "$50 per estimate, $150 per supplement, first one free, no percentage or monthly fee",
           "confidence": "attributed_practitioner_claim",
           "context": "American Roof Supplements' flat-fee service, with the first five claims walked through by phone",
-          "source": "American Roof Supplements ([HpoMhPz1KfU @ 00:10:23])"
+          "source": "[American Roof Supplements — HpoMhPz1KfU @ 00:10:23]"
         }
       ],
       "sections": [
@@ -2866,7 +2871,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q4."
         }
       ],
-      "revision": "6b89542aa1f9fbd4"
+      "revision": "e64602189f3c587f"
     },
     {
       "id": "Q5",
@@ -2880,7 +2885,7 @@
       "subtitle": "Negotiating mitigation invoices, breaking contractor-adjuster stalemates, questioning adjuster demands, reading carrier estimates, what public adjusters do, roofer vs. PA conflicts, PA vs. insurance lawyer, the seven levels of PA claims, a denied-claim reversal, and UPPA and contingency-contract risks",
       "layout_template": "case_study",
       "reading_time_minutes": 15,
-      "executive_summary": "Practitioners across public adjusting, roofing, and restoration agree that the carrier's first Xactimate number is a weak baseline to be attacked, not accepted: Frontline paid about $40,000 against an almost $75,000 bid, and Chad Michael never settles. Contractors may discuss scope and pricing but not negotiate coverage, with Texas UPPA rules voiding power-of-attorney workarounds. Street mechanics include reading squares and tear-off quantities, catching unit errors like 24.48 SF entered for 2,448 SF, switching DMO removal codes to trade codes for roughly 40 percent approval, running a recorded adjuster recap, and Shane O'Dazier's 3-to-4-minute question-list close with a 10 percent discount ceiling. Disagreements run deep: Vince Perri says PAs win more money 10 times out of 10, FirehouseEducation tells restorers never to deal with PAs, and an insurer-side lawyer argues a 10 percent fee leaves owners unable to fully repair.",
+      "executive_summary": "Practitioners across public adjusting, roofing, and restoration agree that the carrier's first Xactimate number is a weak baseline to be attacked, not accepted: Frontline paid about $40,000 against an almost $75,000 bid, and Chad Michael never settles. Contractors may discuss scope and pricing but not negotiate coverage, with Texas UPPA rules voiding power-of-attorney workarounds. Street mechanics include reading squares and tear-off quantities, catching unit errors like 24.48 SF entered for 2,448 SF, switching DMO removal codes to trade codes for roughly 40 percent approval, running a recorded adjuster recap, and Shane O'Dazier's 3-to-4-minute question-list close with a 10 percent discount ceiling. Disagreements run deep: Vince Perri says PAs win more money 10 times out of 10, FirehouseEducation tells restorers never to deal with PAs, and an insurer-side lawyer argues a 10 percent fee leaves owners unable to fully repair. [American Roof Supplements — zDKvQs0viSI @ 00:04:09]",
       "key_metrics": [
         {
           "label": "Carrier Payment vs Contractor Bid",
@@ -2888,7 +2893,7 @@
           "value": "About $40,000 paid vs almost $75,000 bid",
           "confidence": "attributed_practitioner_claim",
           "context": "Frontline's payment against a contractor bid on a scope the PA described as relatively similar.",
-          "source": "Builder's Perspective Public Adjusting ([kWxJ6PIkM-M @ 00:00:33])"
+          "source": "[Builder's Perspective Public Adjusting — kWxJ6PIkM-M @ 00:00:33]"
         },
         {
           "label": "Trade-Code Switch Approval Rate",
@@ -2896,7 +2901,7 @@
           "value": "About 40% (4 of 10), after first 20 attempts all denied",
           "confidence": "attributed_practitioner_claim",
           "context": "Switching removal line items from DMO to the actual trade code, run on every estimate.",
-          "source": "Chad Michael - The Practitioner ([vkrXTVQcVQQ @ 00:13:50])"
+          "source": "[Chad Michael - The Practitioner — vkrXTVQcVQQ @ 00:13:50]"
         },
         {
           "label": "Adjuster Negotiation Discount Ceiling",
@@ -2904,7 +2909,7 @@
           "value": "Up to 10% accepted; 3 to 4 minute call",
           "confidence": "attributed_practitioner_claim",
           "context": "Restoration company question-list process; reductions over 10% refused and undisputed amount collected.",
-          "source": "Shane O'Dazier | RestorationProfits ([3xfQ7PdL-AA @ 00:06:23])"
+          "source": "Shane O'Dazier | [RestorationProfits — 3xfQ7PdL-AA @ 00:06:23]"
         },
         {
           "label": "Public Adjuster Fee Tiers",
@@ -2912,7 +2917,7 @@
           "value": "10%, 15%, or 20%; no issue in 9 of 10 cases",
           "confidence": "attributed_practitioner_claim",
           "context": "Contingency fee tiers on roofer-referred claims; otherwise the contractor absorbs the loss or adjusts commission.",
-          "source": "Public Adjuster Show with Vince Perri ([RRn3mzn9xCw @ 00:15:09])"
+          "source": "[Public Adjuster Show with Vince Perri — RRn3mzn9xCw @ 00:15:09]"
         }
       ],
       "sections": [
@@ -3515,7 +3520,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q5."
         }
       ],
-      "revision": "d787dc5ae7070857"
+      "revision": "d64015f82fa4dc9a"
     },
     {
       "id": "Q6",
@@ -3529,7 +3534,7 @@
       "subtitle": "Getting on TPA lists, winning the Contractor Connections and Alacrity game, Sedgwick claim handling and training, TPA licensure, healthcare and self-funded TPA models, types of adjusters including remote desk adjusters, and why homeowners avoid insurance-company contractors",
       "layout_template": "step_by_step_blueprint",
       "reading_time_minutes": 15,
-      "executive_summary": "Restoration operators agree that third-party administrators now sit between contractors and carriers. Jon Schoen says very few adjusters still work for insurers, and The DYOJO host puts the TPA share at upwards of 80% of claims. Programs such as Contractor Connection bundle 30 to 40 carriers, each requiring separate approval. They charge contractors a 5 to 10% fee and impose a preset, discounted price list with no markup. The street mechanics are dictated: a day-stamped report sets dehu and air-mover counts, a 3-day drying cap applies, Xactimate is mandatory and documentation is uploaded twice. David Smith says he never lost a documented dispute and that a program can hand over a $250,000 fire nobody chased. Brian Close counters that guaranteed work is not always profitable, and public adjusters attack preferred vendors as volume shops that shortchange policyholders.",
+      "executive_summary": "Restoration operators agree that third-party administrators now sit between contractors and carriers. Jon Schoen says very few adjusters still work for insurers, and The DYOJO host puts the TPA share at upwards of 80% of claims. Programs such as Contractor Connection bundle 30 to 40 carriers, each requiring separate approval. They charge contractors a 5 to 10% fee and impose a preset, discounted price list with no markup. The street mechanics are dictated: a day-stamped report sets dehu and air-mover counts, a 3-day drying cap applies, Xactimate is mandatory and documentation is uploaded twice. David Smith says he never lost a documented dispute and that a program can hand over a $250,000 fire nobody chased. Brian Close counters that guaranteed work is not always profitable, and public adjusters attack preferred vendors as volume shops that shortchange policyholders. [Chris Zimmerman — esg8I0BJFLM @ 00:02:22]",
       "key_metrics": [
         {
           "label": "TPA program fee charged to contractors",
@@ -3537,7 +3542,7 @@
           "value": "5% to 10% of the work",
           "confidence": "attributed_practitioner_claim",
           "context": "Schoen reports that TPAs charge the contractor 5 to 10 percent in order to do program work, on top of a preset price list.",
-          "source": "Water Damage Restoration Coach - Jon Schoen ([-0hAYhkhJaw @ 00:02:35])"
+          "source": "[Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:02:35]"
         },
         {
           "label": "Markup lost when entering a program",
@@ -3545,7 +3550,7 @@
           "value": "20% over the standard price list",
           "confidence": "attributed_practitioner_claim",
           "context": "Outside programs, Schoen marks the standard list up 20%. Inside programs, the list is preset, discounted and cannot be changed.",
-          "source": "Water Damage Restoration Coach - Jon Schoen ([-0hAYhkhJaw @ 00:07:43])"
+          "source": "[Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:07:43]"
         },
         {
           "label": "Contractor Connection drying cap and claimed savings",
@@ -3553,7 +3558,7 @@
           "value": "3-day drying cap; $20M claimed savings",
           "confidence": "attributed_practitioner_claim",
           "context": "Contractor Connection won Nationwide back from Alacrity by capping drying at 3 days and claiming $20M in savings.",
-          "source": "Water Damage Restoration Coach - Jon Schoen ([-0hAYhkhJaw @ 00:03:50])"
+          "source": "[Water Damage Restoration Coach - Jon Schoen — -0hAYhkhJaw @ 00:03:50]"
         },
         {
           "label": "Single unchased program assignment",
@@ -3561,7 +3566,7 @@
           "value": "$250,000 fire loss",
           "confidence": "attributed_practitioner_claim",
           "context": "David Smith, an Oregon mitigation owner, says a program can hand a contractor a $250,000 fire they never had to chase.",
-          "source": "The DYOJO (The DYOJO) ([onSDIprTeAU @ 00:11:17])"
+          "source": "The DYOJO (The DYOJO) ([Practitioner — onSDIprTeAU @ 00:11:17])"
         }
       ],
       "sections": [
@@ -4182,7 +4187,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q6."
         }
       ],
-      "revision": "d73bdfdfab16e1b3"
+      "revision": "b7c583fc269567ab"
     },
     {
       "id": "Q7",
@@ -4196,7 +4201,7 @@
       "subtitle": "Packout vs. clean-in-place, packout for ultrasonic processing, wildfire smoke-damaged contents, smoke odor removal, a fire project manager's perspective, the Encircle fire and smoke bootcamp, scope sheets, magicplan water documentation, Matterport and Leica RTC scanning, Encircle scope-to-estimate, outsourcing PA estimates, and lead-safe interior containment",
       "layout_template": "thirty_day_roadmap",
       "reading_time_minutes": 15,
-      "executive_summary": "Fire and contents operators converge on one rule: you get paid for what you document. Encircle's Paul Donald, Octagon's Brendy Riley, and bootcamp instructor Chris all tie payment to defensible photos, scans, and narratives built from the first site visit, while FirehouseEducation and Omegasonics treat a digital photo inventory as the floor for every packout. The street mechanics are concrete: Matterport scans placed 5-8 ft apart at 4-4.5 ft height, sponge tests on 1 ft x 1 ft squares, AFDs sized for 6-8 air changes per hour, bubble wrap billed at twenty dollars a box, and AI scopes that turn a voice description into a priced Xactimate file in under 20 minutes. The splits are sharp: ozone versus hydroxyl, Matterport accuracy versus Leica RTC point clouds, Encircle's own 2-5% versus 5-10% revenue-lift claims, and outsourced estimating versus doing it yourself.",
+      "executive_summary": "Fire and contents operators converge on one rule: you get paid for what you document. Encircle's Paul Donald, Octagon's Brendy Riley, and bootcamp instructor Chris all tie payment to defensible photos, scans, and narratives built from the first site visit, while FirehouseEducation and Omegasonics treat a digital photo inventory as the floor for every packout. The street mechanics are concrete: Matterport scans placed 5-8 ft apart at 4-4.5 ft height, sponge tests on 1 ft x 1 ft squares, AFDs sized for 6-8 air changes per hour, bubble wrap billed at twenty dollars a box, and AI scopes that turn a voice description into a priced Xactimate file in under 20 minutes. The splits are sharp: ozone versus hydroxyl, Matterport accuracy versus Leica RTC point clouds, Encircle's own 2-5% versus 5-10% revenue-lift claims, and outsourced estimating versus doing it yourself. [Encircle — uy09gaqf4AU @ 00:53:14]",
       "key_metrics": [
         {
           "label": "AI Scope-to-Priced-Estimate Turnaround",
@@ -4204,7 +4209,7 @@
           "value": "Under 20 minutes (scope under 10 minutes plus Xactimate under 5 minutes)",
           "confidence": "attributed_practitioner_claim",
           "context": "Joe's live voice description of a 15x12x8 Category 1 bedroom and 9x3 hallway, converted to a priced Xactimate estimate",
-          "source": "Encircle ([uy09gaqf4AU @ 00:37:55])"
+          "source": "[Encircle — uy09gaqf4AU @ 00:37:55]"
         },
         {
           "label": "Wet Smoke Cleaning Time Multiplier",
@@ -4212,7 +4217,7 @@
           "value": "4 to 6 times longer to clean than dry smoke",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris on why the smoke type must be identified before bidding a fire job",
-          "source": "Encircle ([33iGNdZ6fyE @ 00:32:46])"
+          "source": "[Encircle — 33iGNdZ6fyE @ 00:32:46]"
         },
         {
           "label": "Matterport Restoration Scan Spacing and Height",
@@ -4220,7 +4225,7 @@
           "value": "Scans 5-8 ft apart; camera at about 4-4.5 ft",
           "confidence": "attributed_practitioner_claim",
           "context": "Kylee Kempton's capture protocol for restoration scans at Titan Restoration, versus eye level for realty",
-          "source": "Adjuster TV ([86mEe0yHwiw @ 00:13:42])"
+          "source": "[Adjuster TV — 86mEe0yHwiw @ 00:13:42]"
         },
         {
           "label": "Air Filtration Device Sizing",
@@ -4228,7 +4233,7 @@
           "value": "6-8 air changes per hour, then drop to 4; target 2,000 particles at 3 microns",
           "confidence": "attributed_practitioner_claim",
           "context": "Chris sizing AFDs with a particle counter, citing counts like 13,000 to 500 and 100,000 to 2,000",
-          "source": "Encircle ([33iGNdZ6fyE @ 01:36:28])"
+          "source": "[Encircle — 33iGNdZ6fyE @ 01:36:28]"
         }
       ],
       "sections": [
@@ -4847,7 +4852,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q7."
         }
       ],
-      "revision": "ca37fd514e53651f"
+      "revision": "331d159323f038f0"
     },
     {
       "id": "Q8",
@@ -4861,7 +4866,7 @@
       "subtitle": "Plumber referral programs, getting past gatekeepers, turning free dry-outs into $500K of referrals, alternatives to cash kickbacks, consistent jobs without storms, an agency lead-gen case study, call conversion tips, a sales system for sub-70% close rates, and selling from strength",
       "layout_template": "legal_compliance_callout",
       "reading_time_minutes": 15,
-      "executive_summary": "Plumbers are the front door to water work. Jon Schoen calls them the number one referral source. Rowdy Legs of Homeway averaged six to ten jobs a week almost entirely from plumbers on the way to $11M, and Shane O'Dazier says the top companies dominate plumbers. The shared mechanic is discovery before pitch: find out what each service plumber wants, profile them in a CRM by fee band, and grow a referral tree to at least three jobs in 90 days. Street tools include the customer-posed shadow-plumber script, the $100-plus-$100-weekly slow-leak card, free dry-outs held to a 4:1 conversion ratio, CallRail whispers, and sub-60-minute arrival promises with 3-to-5-minute callbacks. The practitioners split hard on cash. Restorex pays percentage referral fees within a day, while Marketing Ninjas and Shane argue that cash builds no loyalty.",
+      "executive_summary": "Plumbers are the front door to water work. Jon Schoen calls them the number one referral source. Rowdy Legs of Homeway averaged six to ten jobs a week almost entirely from plumbers on the way to $11M, and Shane O'Dazier says the top companies dominate plumbers. The shared mechanic is discovery before pitch: find out what each service plumber wants, profile them in a CRM by fee band, and grow a referral tree to at least three jobs in 90 days. Street tools include the customer-posed shadow-plumber script, the $100-plus-$100-weekly slow-leak card, free dry-outs held to a 4:1 conversion ratio, CallRail whispers, and sub-60-minute arrival promises with 3-to-5-minute callbacks. The practitioners split hard on cash. Restorex pays percentage referral fees within a day, while Marketing Ninjas and Shane argue that cash builds no loyalty. [Marketing Ninjas — n7ECptsaJTQ @ 00:03:26]",
       "key_metrics": [
         {
           "label": "Free Dry-Out Conversion Ratio",
@@ -4869,7 +4874,7 @@
           "value": "4:1 converted claims per free dry-out",
           "confidence": "attributed_practitioner_claim",
           "context": "Shane's guardrail for keeping free dry-outs profitable as a plumber incentive instead of a cash leak.",
-          "source": "Shane O'Dazier | RestorationProfits ([D4BavFC6d1E @ 00:12:00])"
+          "source": "Shane O'Dazier | [RestorationProfits — D4BavFC6d1E @ 00:12:00]"
         },
         {
           "label": "Referral Tree Threshold",
@@ -4877,7 +4882,7 @@
           "value": "At least 3 jobs within 90 days",
           "confidence": "attributed_practitioner_claim",
           "context": "The volume a plumber must send before Shane 'fences' the relationship and adds 'Miracle-Gro' to grow it.",
-          "source": "Shane O'Dazier | RestorationProfits ([xXe9Z763dDc @ 00:12:23])"
+          "source": "Shane O'Dazier | [RestorationProfits — xXe9Z763dDc @ 00:12:23]"
         },
         {
           "label": "136 Method Annual Run-Rate",
@@ -4885,7 +4890,7 @@
           "value": "3 jobs/week x $6,000 x 52 weeks = $936,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Shane's math for what three water jobs a week at a $6,000 average produces over a year.",
-          "source": "Shane O'Dazier | RestorationProfits ([xXe9Z763dDc @ 00:16:34])"
+          "source": "Shane O'Dazier | [RestorationProfits — xXe9Z763dDc @ 00:16:34]"
         },
         {
           "label": "Target Lead Close Rate",
@@ -4893,7 +4898,7 @@
           "value": "75-80% (under 70% means a missing system)",
           "confidence": "attributed_practitioner_claim",
           "context": "Albi's sales framework benchmark for converting inbound water damage leads into started jobs.",
-          "source": "Restoration Success Strategies | Albi ([mq8qI2hag0I @ 00:00:22])"
+          "source": "Restoration Success Strategies | [Albi — mq8qI2hag0I @ 00:00:22]"
         }
       ],
       "sections": [
@@ -5496,7 +5501,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q8."
         }
       ],
-      "revision": "851dd7a3ee2d1047"
+      "revision": "f45005f8fbf72e38"
     },
     {
       "id": "Q9",
@@ -5510,7 +5515,7 @@
       "subtitle": "Starting a water damage company without millions, how restoration differs from general contracting, work authorizations vs. reconstruction contracts, AOB vs. direction to pay, Google Local Services Ads and emergency search ads, the 2026 LSA changes, markup vs. margin, post-sale margin leaks, and a $14M-to-$55M scaling case",
       "layout_template": "tool_resource_directory",
       "reading_time_minutes": 15,
-      "executive_summary": "Restoration operators launching in 2026 converge on a narrow wedge: emergency water mitigation sold under a signed work authorization, fed by Google Local Services Ads and controlled PPC, and priced off margin rather than markup. Albi pegs startup purchasing power at $50-200K and mitigation gross margins above 70%, pushing rebuilds to a GC for a 10% kickback until $3-5M. Vinnie Mac reports LSA leads at $400-500 in CA, FL, NY and TX versus $120-220 in IL, MO, OK and LA, with the August 2026 migration into Performance Max wiping visibility history. Shane O'Dazier builds paper around 20% termination fees and three-day equipment minimums, while Florida counsel Hans Kennan steers toward direction-to-pay after the AOB ban. Splits remain on service-area width, the keyword 'cheap', AOB use, and whether Xactimate and dry logs matter at launch.",
+      "executive_summary": "Restoration operators launching in 2026 converge on a narrow wedge: emergency water mitigation sold under a signed work authorization, fed by Google Local Services Ads and controlled PPC, and priced off margin rather than markup. Albi pegs startup purchasing power at $50-200K and mitigation gross margins above 70%, pushing rebuilds to a GC for a 10% kickback until $3-5M. Vinnie Mac reports LSA leads at $400-500 in CA, FL, NY and TX versus $120-220 in IL, MO, OK and LA, with the August 2026 migration into Performance Max wiping visibility history. Shane O'Dazier builds paper around 20% termination fees and three-day equipment minimums, while Florida counsel Hans Kennan steers toward direction-to-pay after the AOB ban. Splits remain on service-area width, the keyword 'cheap', AOB use, and whether Xactimate and dry logs matter at launch. [Restoration Success Strategies | Albi — 3PlUwHvZkxE @ 00:03:24]",
       "key_metrics": [
         {
           "label": "Startup Purchasing Power",
@@ -5518,7 +5523,7 @@
           "value": "$50-200K including loans, not cash, plus one referral source",
           "confidence": "attributed_practitioner_claim",
           "context": "Albi's baseline capital requirement for opening a water damage restoration company in 2026.",
-          "source": "Restoration Success Strategies | Albi ([3PlUwHvZkxE @ 00:00:00])"
+          "source": "Restoration Success Strategies | [Albi — 3PlUwHvZkxE @ 00:00:00]"
         },
         {
           "label": "Emergency Mitigation Gross Margin",
@@ -5526,7 +5531,7 @@
           "value": "70%+ gross margins",
           "confidence": "attributed_practitioner_claim",
           "context": "Albi's reason for running emergency water mitigation only and referring rebuilds out until $3-5M in revenue.",
-          "source": "Restoration Success Strategies | Albi ([3PlUwHvZkxE @ 00:03:12])"
+          "source": "Restoration Success Strategies | [Albi — 3PlUwHvZkxE @ 00:03:12]"
         },
         {
           "label": "LSA Cost Per Lead in Top-Cost States",
@@ -5534,7 +5539,7 @@
           "value": "$400-500 per lead in CA/FL/NY/TX; $120, $200 or $60 elsewhere; one client pays $40-60",
           "confidence": "attributed_practitioner_claim",
           "context": "Vinnie Mac's agency figures across 100+ managed LSA accounts for water damage restoration companies.",
-          "source": "Water Damage Restoration Marketing - Vinnie Mac ([2akNGTmJry8 @ 00:32:17])"
+          "source": "[Water Damage Restoration Marketing - Vinnie Mac — 2akNGTmJry8 @ 00:32:17]"
         },
         {
           "label": "Markup Required for a 30% Margin",
@@ -5542,7 +5547,7 @@
           "value": "43% markup, or $3,440 on an $8,000 job",
           "confidence": "attributed_practitioner_claim",
           "context": "Roofing Insights' worked example showing contractors who think in dollars instead of percentages underprice jobs.",
-          "source": "Roofing Insights ([ppn4akh1gPo @ 00:02:55])"
+          "source": "[Roofing Insights — ppn4akh1gPo @ 00:02:55]"
         }
       ],
       "sections": [
@@ -6163,7 +6168,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q9."
         }
       ],
-      "revision": "4dce11ca1dffd6bf"
+      "revision": "fa7d55c414c1c1dd"
     },
     {
       "id": "Q10",
@@ -6177,7 +6182,7 @@
       "subtitle": "How AOBs transfer claim control, when AOB works best for emergency-service restorers, signing at the front door, homeowner AOB experiences, Florida insurer reform push, lawmakers' proposed bans, the Florida property insurance crisis, and Medicare/medical AOB billing parallels",
       "layout_template": "expert_commentary",
       "reading_time_minutes": 15,
-      "executive_summary": "Restoration operators, public adjusters, and Florida reform voices agree on what an assignment of benefits does: it moves the right to be paid, and the right to sue, from the homeowner to the contractor. Josh Ehmke and Steve Dunn treat it as receivables armor that ends owners spending carrier checks and contractors suing their own customers. The street mechanics run on split claims, with emergency mitigation under the assignment and reconstruction upgrades on change orders, plus 10-page iPad work orders, powers of attorney, and loss-draft delays stretching months. The abuse side runs on numbers: an $8,000 estimate billed at $22,000, $1,000 to $2,000 plumber kickbacks, a 6,800 percent jump in suits, and the one-dollar fee trigger. The split: Ehmke says anti-AOB states hurt policyholders, while Florida officials want the tool limited or banned.",
+      "executive_summary": "Restoration operators, public adjusters, and Florida reform voices agree on what an assignment of benefits does: it moves the right to be paid, and the right to sue, from the homeowner to the contractor. Josh Ehmke and Steve Dunn treat it as receivables armor that ends owners spending carrier checks and contractors suing their own customers. The street mechanics run on split claims, with emergency mitigation under the assignment and reconstruction upgrades on change orders, plus 10-page iPad work orders, powers of attorney, and loss-draft delays stretching months. The abuse side runs on numbers: an $8,000 estimate billed at $22,000, $1,000 to $2,000 plumber kickbacks, a 6,800 percent jump in suits, and the one-dollar fee trigger. The split: Ehmke says anti-AOB states hurt policyholders, while Florida officials want the tool limited or banned. [One Claim Solution — wq1z-Qyyws8 @ 00:01:52]",
       "key_metrics": [
         {
           "label": "Estimate-to-Invoice Inflation Under an AOB",
@@ -6185,7 +6190,7 @@
           "value": "$8,000 first estimate became a $22,000 submitted invoice",
           "confidence": "attributed_practitioner_claim",
           "context": "Doorstep roof AOB where the invoice carried water mitigation the homeowner did not remember and material quantities that did not match the roof; the insurer disputed it and the contractor sued.",
-          "source": "The Fine Print ([UxKcyrt-VS0 @ 00:01:05])"
+          "source": "[The Fine Print — UxKcyrt-VS0 @ 00:01:05]"
         },
         {
           "label": "Growth in Lawsuits Filed on Behalf of Homeowners",
@@ -6193,7 +6198,7 @@
           "value": "6,800 percent increase since 2006",
           "confidence": "attributed_practitioner_claim",
           "context": "Figure cited by insurers who marched on the Florida capitol, about 125 of them, pushing AOB reform as a driver of rates.",
-          "source": "flanewscapitol ([7-KaOK5zk7g @ 00:00:35])"
+          "source": "[flanewscapitol — 7-KaOK5zk7g @ 00:00:35]"
         },
         {
           "label": "Plumber Referral Kickback per Water Job",
@@ -6201,7 +6206,7 @@
           "value": "$1,000 to $2,000 cash per referral",
           "confidence": "attributed_practitioner_claim",
           "context": "Restoration contractors paying plumbers behind the scenes for dry-out referrals, against a plumber wage of roughly $500 to $600 a week, undisclosed to the homeowner.",
-          "source": "Floridians For Honest Lending ([I-S4L6YL2wo @ 00:02:18])"
+          "source": "[Floridians For Honest Lending — I-S4L6YL2wo @ 00:02:18]"
         },
         {
           "label": "Written-Off Receivables Recovered via Assignment",
@@ -6209,7 +6214,7 @@
           "value": "In excess of $1 million collected",
           "confidence": "attributed_practitioner_claim",
           "context": "Long-term care agencies and registries using assignments to force carriers to pay short-paid or disputed invoices previously written off as uncollectible, with a high collection rate and low fee exposure.",
-          "source": "Long Term Care Law Office ([4AHP633shFk @ 00:04:46])"
+          "source": "[Long Term Care Law Office — 4AHP633shFk @ 00:04:46]"
         }
       ],
       "sections": [
@@ -6830,7 +6835,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q10."
         }
       ],
-      "revision": "0d0235c5c1b74b7a"
+      "revision": "a02a8390b10d38a6"
     },
     {
       "id": "Q11",
@@ -6844,7 +6849,7 @@
       "subtitle": "Why waiving deductibles is fraud, legally covering the deductible, explaining deductibles to insureds, deductible math, mortgage company check endorsement, subrogation and deductible refunds, salvage and fair claims practices, AOB claim litigation, and consumer warnings on AOB contractors",
       "layout_template": "chapter_opener",
       "reading_time_minutes": 15,
-      "executive_summary": "Restoration practitioners agree the deductible is withheld from the insurer's payout and handed by the homeowner to the contractor, and that a roofer who 'waives' or 'eats' it is usually inflating the estimate or cutting roof quality. Percentage deductibles blindside owners: 2% on a $500,000 dwelling is $10,000, and wind/hail riders can reach 5%. Mortgage-named checks run through a loss draft department demanding W-9s, lien waivers, contracts and inspections, with one lender releasing claims under $10,000 without holds. Chad Michael teaches legal deductible coverage by mining ACV-only other-structures money or subcontracting trades back to the owner, while calling invoice-lying a felony. Disagreement centers on assignment of benefits: Florida law honors post-loss AOBs, but carriers, public adjusters and regulators tie them to $40,000 water claims, liens and lawsuits.",
+      "executive_summary": "Restoration practitioners agree the deductible is withheld from the insurer's payout and handed by the homeowner to the contractor, and that a roofer who 'waives' or 'eats' it is usually inflating the estimate or cutting roof quality. Percentage deductibles blindside owners: 2% on a $500,000 dwelling is $10,000, and wind/hail riders can reach 5%. Mortgage-named checks run through a loss draft department demanding W-9s, lien waivers, contracts and inspections, with one lender releasing claims under $10,000 without holds. Chad Michael teaches legal deductible coverage by mining ACV-only other-structures money or subcontracting trades back to the owner, while calling invoice-lying a felony. Disagreement centers on assignment of benefits: Florida law honors post-loss AOBs, but carriers, public adjusters and regulators tie them to $40,000 water claims, liens and lawsuits. [AnnePullen — tLwSSUZ6Awc @ 00:01:39]",
       "key_metrics": [
         {
           "label": "Percentage Deductible on a $500,000 Dwelling",
@@ -6852,7 +6857,7 @@
           "value": "2% = $10,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Anne Pullen's example of a percentage deductible tied to the dwelling limit rather than the damage, owed the same on a $12,000 loss or a total loss.",
-          "source": "AnnePullen ([tLwSSUZ6Awc @ 00:00:55])"
+          "source": "[AnnePullen — tLwSSUZ6Awc @ 00:00:55]"
         },
         {
           "label": "Lender No-Holdback Threshold",
@@ -6860,7 +6865,7 @@
           "value": "Under $10,000",
           "confidence": "attributed_practitioner_claim",
           "context": "Richard Levisee's sample mortgage package: claims under $10,000 are endorsed and sent back with no money held; claims over $10,000 go through an inspection process.",
-          "source": "Richard Levisee ([VFWDHse67ws @ 00:06:48])"
+          "source": "[Richard Levisee — VFWDHse67ws @ 00:06:48]"
         },
         {
           "label": "RFG vs DMO Removal Pricing Gap",
@@ -6868,7 +6873,7 @@
           "value": "About 3x",
           "confidence": "attributed_practitioner_claim",
           "context": "Chad Michael reports Xactimate removal items default to the DMO demolition trade; switching to the RFG roofing trade prices about triple across the board.",
-          "source": "Chad Michael - The Practitioner ([DmesIP8hcak @ 00:11:37])"
+          "source": "[Chad Michael - The Practitioner — DmesIP8hcak @ 00:11:37]"
         },
         {
           "label": "Subrogation Deductible Refund Time",
@@ -6876,7 +6881,7 @@
           "value": "About 6 months",
           "confidence": "attributed_practitioner_claim",
           "context": "Collision Crash Course host paid the deductible to the shop after an underinsured motorist hit them and got the deductible back through subrogation roughly six months later.",
-          "source": "Collision Crash Course ([jcrOa0gm--g @ 00:01:54])"
+          "source": "[Collision Crash Course — jcrOa0gm--g @ 00:01:54]"
         }
       ],
       "sections": [
@@ -7479,7 +7484,7 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q11."
         }
       ],
-      "revision": "80e3d029b52819de"
+      "revision": "ee9ecb2e830e46b3"
     },
     {
       "id": "Q12",
@@ -7493,7 +7498,7 @@
       "subtitle": "Insurance restoration roofing basics, hail reports, homeowner hail checks, TPO and commercial hail inspections and coatings, the hail sales process, hail claim and roof repair estimates in Xactimate X1, paying and managing subcontractors, and pricing roofs for profit",
       "layout_template": "action_worksheet_summary",
       "reading_time_minutes": 15,
-      "executive_summary": "Storm roofing operators across adjusting, sales, and crew management converge on one rule: the evidence wins the roof. Adjuster TV's Matt shoots 90 to 120 photos per claim and walks every elevation in the same order, while Chris Zimmerman calls proof that replacement beats repair the linchpin of restoration sales. On the estimate, Xactimate macros, 10 to 15 percent waste, age-over-lifespan depreciation, and a hard self-check drive clean files; Claim Daddy's Haag-based worksheet prices repair at $24.80 per shingle against $368.78 per square. Crew economics are blunt: Adam Bensman targets $250 to $450 per square and calls $190 unprofitable, RoofCoach prices by dividing cost by 0.65, and ProLine warns that 54 percent markup is only 35 percent margin. Disagreements center on waste factors, O&P, 1099 labor, and coating-versus-tear-off commercial strategy.",
+      "executive_summary": "Storm roofing operators across adjusting, sales, and crew management converge on one rule: the evidence wins the roof. Adjuster TV's Matt shoots 90 to 120 photos per claim and walks every elevation in the same order, while Chris Zimmerman calls proof that replacement beats repair the linchpin of restoration sales. On the estimate, Xactimate macros, 10 to 15 percent waste, age-over-lifespan depreciation, and a hard self-check drive clean files; Claim Daddy's Haag-based worksheet prices repair at $24.80 per shingle against $368.78 per square. Crew economics are blunt: Adam Bensman targets $250 to $450 per square and calls $190 unprofitable, RoofCoach prices by dividing cost by 0.65, and ProLine warns that 54 percent markup is only 35 percent margin. Disagreements center on waste factors, O&P, 1099 labor, and coating-versus-tear-off commercial strategy. [Chris Zimmerman — 1quXRyfkTgo @ 00:02:32]",
       "key_metrics": [
         {
           "label": "Photo Volume Per Hail Claim",
@@ -7501,7 +7506,7 @@
           "value": "About 30-50 roof photos and about 90-120 photos total",
           "confidence": "attributed_practitioner_claim",
           "context": "Matt's standard photo set on a residential hail claim; the set later refuted a roofer who ripped shingles off after the inspection.",
-          "source": "Adjuster TV ([6084H_VeZTA @ 01:03:52])"
+          "source": "[Adjuster TV — 6084H_VeZTA @ 01:03:52]"
         },
         {
           "label": "Profitable Scope Price Per Square",
@@ -7509,7 +7514,7 @@
           "value": "$250-$450 per square target; $190 per square is unprofitable",
           "confidence": "attributed_practitioner_claim",
           "context": "Adam Bensman's benchmark when reviewing the insurance scope of loss before supplementing and ordering the build.",
-          "source": "The STRONG Roofer w/ Adam Bensman ([-aZHNsY5qIY @ 00:04:06])"
+          "source": "[The STRONG Roofer w/ Adam Bensman — -aZHNsY5qIY @ 00:04:06]"
         },
         {
           "label": "Margin-Based Price On A $10,000 Cost Job",
@@ -7517,7 +7522,7 @@
           "value": "$15,384 (cost / 0.65) versus $13,500 at 1.35 markup, 'short almost $2,000'",
           "confidence": "attributed_practitioner_claim",
           "context": "RoofCoach's correction of markup pricing, built on 20-35% overhead and a 10% minimum net profit.",
-          "source": "RoofCoach ([gLFs8l5O0j4 @ 00:02:17])"
+          "source": "[RoofCoach — gLFs8l5O0j4 @ 00:02:17]"
         },
         {
           "label": "Repair Versus Replace Worksheet Values",
@@ -7525,7 +7530,7 @@
           "value": "$24.80 per shingle against $368.78 per square",
           "confidence": "attributed_practitioner_claim",
           "context": "Haag-based Roof Dura worksheet used to decide replace rear and left slopes, repair right slope with 22 shingles; excludes vents.",
-          "source": "Claim Daddy ([yytgxtBGSF8 @ 00:26:11])"
+          "source": "[Claim Daddy — yytgxtBGSF8 @ 00:26:11]"
         }
       ],
       "sections": [
@@ -8130,11 +8135,11 @@
           "relevance": "Verbatim practitioner testimony from Chapter Q12."
         }
       ],
-      "revision": "1f7bf3dd1a540269"
+      "revision": "cbb430d5124f8a85"
     }
   ],
   "chapter_count": 12,
-  "total_word_count": 72975,
+  "total_word_count": 73053,
   "epistemic_note": "Compiled exclusively from attributed English YouTube practitioner transcripts in vol029_insurance_restoration_corpus.json.",
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:48Z"
 }

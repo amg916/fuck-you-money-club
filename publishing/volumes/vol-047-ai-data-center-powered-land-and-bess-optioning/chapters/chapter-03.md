@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across PJM and ERCOT agree the large-load queue is mostly paper: ERCOT's queue hit 438,000 MW of load requests through 2032, its forecasters cut 218 GW of letters, contracts and third-party forecasts to 148 GW by about 2032, and Dominion's zone shows 70 GW of requests against a 24 GW peak. The street mechanics run on cash and lock-in. ERCOT Batch Zero demands site control, duplicate-request disclosure and $50,000/MW security, then freezes megawatts at a single 30-day commitment window; PJM's Expedited Interconnection Track wants more than 250 MW of UCAP and a $10,000-$20,000/MW non-refundable deposit. High-voltage breaker lead times stretched from 77 to 125 weeks. The fights center on the 3-month refinement back end, the six-year 2033 allocation 'blank check' and a six-month look-back one stakeholder called draconian.
+Practitioners across PJM and ERCOT agree the large-load queue is mostly paper: ERCOT's queue hit 438,000 MW of load requests through 2032, its forecasters cut 218 GW of letters, contracts and third-party forecasts to 148 GW by about 2032, and Dominion's zone shows 70 GW of requests against a 24 GW peak. The street mechanics run on cash and lock-in. ERCOT Batch Zero demands site control, duplicate-request disclosure and $50,000/MW security, then freezes megawatts at a single 30-day commitment window; PJM's Expedited Interconnection Track wants more than 250 MW of UCAP and a $10,000-$20,000/MW non-refundable deposit. High-voltage breaker lead times stretched from 77 to 125 weeks. The fights center on the 3-month refinement back end, the six-year 2033 allocation 'blank check' and a six-month look-back one stakeholder called draconian. [Profound Studies — dMPUECoTe2M @ 00:01:40]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| ERCOT Batch Zero Entry Security | $50,000/MW posted with TDSP submission by July 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | WhyPKD ([EvpNriZrrME @ 00:02:47]) |
-| PJM Expedited Interconnection Track Deposit | $10,000-$20,000/MW non-refundable; more than 250 MW UCAP; 10 projects per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Keentel Engineering ([C9tZQM-x_Ho @ 00:02:58]) |
-| ERCOT Adjusted Large-Load Forecast | 218 GW submitted, adjusted to 148 GW by about 2032 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Data Centers Technical Info ([S8vmSHwFrvE @ 00:04:08]) |
-| High-Voltage Breaker Lead Time | 77 weeks in 2023 to 125 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Profound Studies ([dMPUECoTe2M @ 00:01:40]) |
+| ERCOT Batch Zero Entry Security | $50,000/MW posted with TDSP submission by July 10 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [WhyPKD — EvpNriZrrME @ 00:02:47] |
+| PJM Expedited Interconnection Track Deposit | $10,000-$20,000/MW non-refundable; more than 250 MW UCAP; 10 projects per year | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Keentel Engineering — C9tZQM-x_Ho @ 00:02:58] |
+| ERCOT Adjusted Large-Load Forecast | 218 GW submitted, adjusted to 148 GW by about 2032 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Data Centers Technical Info — S8vmSHwFrvE @ 00:04:08] |
+| High-Voltage Breaker Lead Time | 77 weeks in 2023 to 125 weeks | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Profound Studies — dMPUECoTe2M @ 00:01:40] |
 
 ## The Practitioner Consensus: The Queue Is Paper, and Capital Plus Hardware Decide Who Connects
 

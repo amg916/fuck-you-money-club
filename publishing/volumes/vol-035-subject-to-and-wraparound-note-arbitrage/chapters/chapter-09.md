@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators selling on owner carry agree Dodd-Frank only bites when a seller carries paper for a buyer who will live in the house, and that land contracts and contracts for deed count too. Outside two lanes, one free pass a year for a natural person, estate, or trust, and three deals in any 12 months, a licensed originator must run the eight-factor ability-to-repay file. Five-year fixed rates, no negative amortization, and 2%-per-year, 6%-lifetime adjustment caps apply, and the three-deal lane bans balloons. Street numbers: $400 to $500 per originator file, a 43% back-end DTI line versus Call the Underwriter's 57% compliance ceiling, and three-year damages exposure that survives as a foreclosure defense. The fights are over stacking LLCs, whether the free pass needs qualifying, and whether compliance pays on cheap houses.
+Operators selling on owner carry agree Dodd-Frank only bites when a seller carries paper for a buyer who will live in the house, and that land contracts and contracts for deed count too. Outside two lanes, one free pass a year for a natural person, estate, or trust, and three deals in any 12 months, a licensed originator must run the eight-factor ability-to-repay file. Five-year fixed rates, no negative amortization, and 2%-per-year, 6%-lifetime adjustment caps apply, and the three-deal lane bans balloons. Street numbers: $400 to $500 per originator file, a 43% back-end DTI line versus Call the Underwriter's 57% compliance ceiling, and three-year damages exposure that survives as a foreclosure defense. The fights are over stacking LLCs, whether the free pass needs qualifying, and whether compliance pays on cheap houses. [William Bronchick — MNznbFmtOwI @ 00:25:41]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Originator Fee Per Seller-Carry File | $500 for roughly 40 minutes of originator work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | William Bronchick ([ZGvGq-_10yA @ 00:32:42]) |
-| Dodd-Frank Back-End DTI Line | 43% back-end debt-to-income | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | William Bronchick ([MNznbFmtOwI @ 00:19:24]) |
-| Call the Underwriter Compliance DTI Ceiling | 57% compliance threshold; 50% or lower when lending personally | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sub2Investor ([1oenw8zc-5s @ 00:23:38]) |
-| Borrower Damages Window | 3 years from origination; foreclosure defense for the life of the loan | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Brian Gibbons ([r0FyiCHdxVU @ 00:02:15]) |
+| Originator Fee Per Seller-Carry File | $500 for roughly 40 minutes of originator work | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Bronchick — ZGvGq-_10yA @ 00:32:42] |
+| Dodd-Frank Back-End DTI Line | 43% back-end debt-to-income | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [William Bronchick — MNznbFmtOwI @ 00:19:24] |
+| Call the Underwriter Compliance DTI Ceiling | 57% compliance threshold; 50% or lower when lending personally | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sub2Investor — 1oenw8zc-5s @ 00:23:38] |
+| Borrower Damages Window | 3 years from origination; foreclosure defense for the life of the loan | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Brian Gibbons — r0FyiCHdxVU @ 00:02:15] |
 
 ## Section 1: The Practitioner Consensus
 

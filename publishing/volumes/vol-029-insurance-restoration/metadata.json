@@ -60,7 +60,7 @@
   "title": "INSURANCE RESTORATION",
   "subtitle": "Remove It Physically, Prove It on the Meter, Price It Line by Line, Collect It Clean: S500/S520 Field Mechanics, Mitigation Billing, Xactimate Repricing, Roof Supplements, Adjuster and TPA Negotiation, Plumber Referrals, LSA Launches, AOB Risk, Legal Deductibles and Storm Crew Margins from the Operators Who Run Them",
   "chapter_count": 12,
-  "total_word_count": 72975,
+  "total_word_count": 73053,
   "expert_youtube_link_count": 210,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -76,5 +76,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T22:21:28Z"
+  "updated_at": "2026-11-25T14:40:49Z",
+  "provenance_verification": {
+    "volume_id": "vol-029-insurance-restoration",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "2806d124258b3caafa3f86f80b9f60447384634bfcbe458879e7356d11b73278",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Working practitioners boil the IICRC standards down to a hard consensus: remove mold physically, never fog or bleach it,",
+        "references": [
+          {
+            "channel": "Balanced Building Biology",
+            "video_id": "YdUmzaa5wO0",
+            "cited_sec": 281,
+            "ceil_bound": 538,
+            "lexical_overlap": 39
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Containment negative pressure target -5 Pa Balanced Building Biology calls -5 pascals, tracked with a manometer, the cru",
+        "references": [
+          {
+            "channel": "Balanced Building Biology",
+            "video_id": "YdUmzaa5wO0",
+            "cited_sec": 167,
+            "ceil_bound": 538,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Air movers for a 750 sq ft loss 12-16 air movers Darren Floyd's worked example of the 2015 placement rule: one per room,",
+        "references": [
+          {
+            "channel": "APPALeadership",
+            "video_id": "cPAFOZbMKQE",
+            "cited_sec": 2542,
+            "ceil_bound": 3533,
+            "lexical_overlap": 22
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "HEPA filter replacement cost About $153 AFD filter stack pricing: pre-filter $8-12, secondary $15-20, HEPA about $153, w",
+        "references": [
+          {
+            "channel": "APPALeadership",
+            "video_id": "cPAFOZbMKQE",
+            "cited_sec": 1776,
+            "ceil_bound": 3533,
+            "lexical_overlap": 10
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "MRS certification fees $150 application + $300 exam ($200 re-exam) Mold Remediation Specialist candidates pay $150 on ap",
+        "references": [
+          {
+            "channel": "TheIICRC",
+            "video_id": "tPPswF112gY",
+            "cited_sec": 49,
+            "ceil_bound": 254,
+            "lexical_overlap": 14
+          }
+        ]
+      }
+    ]
+  }
 }

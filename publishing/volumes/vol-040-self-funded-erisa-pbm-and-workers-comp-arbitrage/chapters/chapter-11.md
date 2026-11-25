@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Workers comp brokers, consultants, and a carrier converge on one model: the experience mod compares three of your last four years of payroll and claims against your industry's expected losses, 1.00 is average, and the factor multiplies straight against premium, turning a $100,000 standard premium into $82,000 or $122,000. They agree frequency hurts more than severity, medical-only claims enter at 30 percent, and a couple of moderate claims can flip a 0.8 to a 1.2 for three years. Street mechanics center on the minimum mod (stabilizing value over expected totals), state split points like Illinois's $30,000 with W-factor weighting, Illinois contractor's credit worth up to 40 percent, and mod and class-code audits, with one estimate that 60 to 70 percent of mods are wrong. Practitioners split on paying claims outside the system and on funding light duty.
+Workers comp brokers, consultants, and a carrier converge on one model: the experience mod compares three of your last four years of payroll and claims against your industry's expected losses, 1.00 is average, and the factor multiplies straight against premium, turning a $100,000 standard premium into $82,000 or $122,000. They agree frequency hurts more than severity, medical-only claims enter at 30 percent, and a couple of moderate claims can flip a 0.8 to a 1.2 for three years. Street mechanics center on the minimum mod (stabilizing value over expected totals), state split points like Illinois's $30,000 with W-factor weighting, Illinois contractor's credit worth up to 40 percent, and mod and class-code audits, with one estimate that 60 to 70 percent of mods are wrong. Practitioners split on paying claims outside the system and on funding light duty. [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Share of Mods Estimated to Be Wrong | 60 to 70 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Coyle Group - Business Insurance ([V5MJi6gMjSg @ 00:04:19]) |
-| Medical-Only Claim Weighting | 70 percent reduction; $100 claim enters as $30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Texas Mutual Insurance Co ([gt3I3IxlEkE @ 00:01:45]) |
-| Illinois Split Point | $30,000 (Indiana $18,500, Wisconsin $21,500) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | JJ Doorhy & Associates ([cgxTiDoClOs @ 00:14:58]) |
-| Credit Mod vs Minimum Mod Premium Gap | $400,000 at 0.8 vs $200,000 at 0.4 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amaxx \| Workers' Comp for Employers ([z2GYx81GGEM @ 00:05:12]) |
+| Share of Mods Estimated to Be Wrong | 60 to 70 percent | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19] |
+| Medical-Only Claim Weighting | 70 percent reduction; $100 claim enters as $30 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Texas Mutual Insurance Co — gt3I3IxlEkE @ 00:01:45] |
+| Illinois Split Point | $30,000 (Indiana $18,500, Wisconsin $21,500) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [JJ Doorhy & Associates — cgxTiDoClOs @ 00:14:58] |
+| Credit Mod vs Minimum Mod Premium Gap | $400,000 at 0.8 vs $200,000 at 0.4 minimum | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Amaxx \| [Workers' Comp for Employers — z2GYx81GGEM @ 00:05:12] |
 
 ## Section 1: The Practitioner Consensus
 
@@ -134,12 +134,12 @@ The economics trap that fools strong performers is complacency below 1.0. Michae
 
 ## Action Checklist
 
-- [ ] Calculate the minimum mod by dividing the stabilizing value by expected totals on the NCCI rating worksheet, then price the gap against current premium (Amaxx | Workers' Comp for Employers, z2GYx81GGEM @ 00:01:47).
-- [ ] Request five years of loss runs from the broker and have them walk through claim counts, payouts and reserves with leadership (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:07:36).
-- [ ] Report every claim as quickly as possible so the adjuster reaches the injured worker before an attorney gets involved (JJ Doorhy & Associates, cgxTiDoClOs @ 00:20:28).
-- [ ] Stand up a return-to-work and light duty program so claims close as medical-only, where only 30 cents on the dollar enters the formula (JJ Doorhy & Associates, cgxTiDoClOs @ 00:16:45).
-- [ ] Audit the experience mod for accuracy every couple of years and pursue refunds on prior policy errors (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:04:38).
-- [ ] Audit class codes starting from the governing classification and run the research past underwriters and audit departments before audit time (The Coyle Group - Business Insurance, 7sfUUlxeHHk @ 00:05:02).
+- [ ] Calculate the minimum mod by dividing the stabilizing value by expected totals on the NCCI rating worksheet, then price the gap against current premium (Amaxx | Workers' Comp for Employers, z2GYx81GGEM @ 00:01:47). [Amaxx | Workers' Comp for Employers — z2GYx81GGEM @ 00:01:47]
+- [ ] Request five years of loss runs from the broker and have them walk through claim counts, payouts and reserves with leadership (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:07:36). [The Coyle Group - Business Insurance — Nfw1Tq_wDio @ 00:07:03]
+- [ ] Report every claim as quickly as possible so the adjuster reaches the injured worker before an attorney gets involved (JJ Doorhy & Associates, cgxTiDoClOs @ 00:20:28). [Texas Mutual Insurance Co — gt3I3IxlEkE @ 00:02:51]
+- [ ] Stand up a return-to-work and light duty program so claims close as medical-only, where only 30 cents on the dollar enters the formula (JJ Doorhy & Associates, cgxTiDoClOs @ 00:16:45). [JJ Doorhy & Associates — cgxTiDoClOs @ 00:14:35]
+- [ ] Audit the experience mod for accuracy every couple of years and pursue refunds on prior policy errors (The Coyle Group - Business Insurance, Nfw1Tq_wDio @ 00:04:38). [The Coyle Group - Business Insurance — V5MJi6gMjSg @ 00:04:19]
+- [ ] Audit class codes starting from the governing classification and run the research past underwriters and audit departments before audit time (The Coyle Group - Business Insurance, 7sfUUlxeHHk @ 00:05:02). [The Coyle Group - Business Insurance — 7sfUUlxeHHk @ 00:08:11]
 
 ## Statutory & Primary Authorities
 

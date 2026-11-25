@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners across real estate, renewable energy, and litigation finance run the same playbook: layer the cheapest senior money first, then rent expensive risk capital only where the gap demands it. Break Into CRE stacks senior debt at 50-65% of cost with mezzanine and preferred equity running 15-20% all-in, while Jeremiah Boucher prices bridge debt at 7-12% with 1-4 points and a 30-day close. On tax credits, Financial modeling shows tax equity demanding a 10-12% IRR with project debt underneath versus 6-8% without, and Jason Prince prices transferable credits from roughly 80 to 92 cents depending on credit support. Litigation funders at Statera, Arcadia, and Validity fund only a small fraction of cases, target 2-4x, and want realistic case value near 10x the commitment. Disagreements center on single-case versus portfolio risk, transfers versus tax equity, and promotional 18% claim-note pitches.
+Practitioners across real estate, renewable energy, and litigation finance run the same playbook: layer the cheapest senior money first, then rent expensive risk capital only where the gap demands it. Break Into CRE stacks senior debt at 50-65% of cost with mezzanine and preferred equity running 15-20% all-in, while Jeremiah Boucher prices bridge debt at 7-12% with 1-4 points and a 30-day close. On tax credits, Financial modeling shows tax equity demanding a 10-12% IRR with project debt underneath versus 6-8% without, and Jason Prince prices transferable credits from roughly 80 to 92 cents depending on credit support. Litigation funders at Statera, Arcadia, and Validity fund only a small fraction of cases, target 2-4x, and want realistic case value near 10x the commitment. Disagreements center on single-case versus portfolio risk, transfers versus tax equity, and promotional 18% claim-note pitches. [Break Into CRE — b-6L1d2Ozk4 @ 00:06:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Transferable Tax Credit Pricing | About 85 cents on the dollar; about 92 cents with insurance, parent guarantees, and Big-4 memos; about 80 cents for risk-takers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Tax Alpha Insider ([TQ86awlkdKw @ 00:16:11]) |
-| Tax Equity Required IRR | 10-12% IRR with project-level debt versus 6-8% without | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Financial modeling ([Xf8npq5DK2w @ 00:03:32]) |
-| Litigation Funder Acceptance Rate | 3-5% of cases accepted; underwriting takes weeks to months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The National Law Review ([cBxujqoCcbY @ 00:38:00]) |
-| Bridge Loan Terms | 7-12% rate, 65-80% LTV on appraised value, close in 5-60 days, 1% up to 3-4% origination | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Jeremiah Boucher ([KFtBrowO6pc @ 00:02:08]) |
+| Transferable Tax Credit Pricing | About 85 cents on the dollar; about 92 cents with insurance, parent guarantees, and Big-4 memos; about 80 cents for risk-takers | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Tax Alpha Insider — TQ86awlkdKw @ 00:16:11] |
+| Tax Equity Required IRR | 10-12% IRR with project-level debt versus 6-8% without | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Financial modeling — Xf8npq5DK2w @ 00:03:32] |
+| Litigation Funder Acceptance Rate | 3-5% of cases accepted; underwriting takes weeks to months | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The National Law Review — cBxujqoCcbY @ 00:38:00] |
+| Bridge Loan Terms | 7-12% rate, 65-80% LTV on appraised value, close in 5-60 days, 1% up to 3-4% origination | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Jeremiah Boucher — KFtBrowO6pc @ 00:02:08] |
 
 ## Section 1: The Practitioner Consensus
 

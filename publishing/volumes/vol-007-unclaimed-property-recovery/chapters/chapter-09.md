@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Closers across Money Making Juggernaut, Unclaimed CEO, Surplus Institute, and Spring Solutions agree the fee is won by never asking for money up front, looking like a legitimate firm, and following up until paperwork comes back signed. The mechanics are tight: a contract with an approximate amount and a percentage, a notarized power of attorney, and only the filing documents the county requests. Numbers run from Eric Richardson's $150 flat packet on $500 to $8,000 county claims and 15% to 30% contingency above $10,000, to David Church's 10% state-fund cut ($5,400 on $54,000) and 40% on a paperwork-heavy estate overage. Jay's interest clause lifted one New Jersey estate fee from $18,000 to $31,000. Collection runs through a professional invoice and a cashier's check. When a client stiffs the finder, Spring Porter runs a 10-day letter, a small-claims complaint, a judgment, and garnishment.
+Closers across Money Making Juggernaut, Unclaimed CEO, Surplus Institute, and Spring Solutions agree the fee is won by never asking for money up front, looking like a legitimate firm, and following up until paperwork comes back signed. The mechanics are tight: a contract with an approximate amount and a percentage, a notarized power of attorney, and only the filing documents the county requests. Numbers run from Eric Richardson's $150 flat packet on $500 to $8,000 county claims and 15% to 30% contingency above $10,000, to David Church's 10% state-fund cut ($5,400 on $54,000) and 40% on a paperwork-heavy estate overage. Jay's interest clause lifted one New Jersey estate fee from $18,000 to $31,000. Collection runs through a professional invoice and a cashier's check. When a client stiffs the finder, Spring Porter runs a 10-day letter, a small-claims complaint, a judgment, and garnishment. [Money Making Juggernaut — xocEKVSCJtU @ 00:09:37]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Interest-Clause Estate Finder Fee | $31,000 take-home, up from an expected $18,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([ZvJ4yCc9em4 @ 00:04:22]) |
-| State-Fund Fee Collected by Invoice | $5,400 cashier's check on a $54,000 claim (10%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([kb-pXZgQdoE @ 00:00:57]) |
-| County Packet Flat Fee vs Contingency | $150 upfront on $500 to $8,000 claims; 15% to 30% contingency on $10,000 and up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Money Making Juggernaut ([xocEKVSCJtU @ 00:08:13]) |
-| Difficult Estate Overage Split | 40% finder / 60% client on a roughly $15,000 claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([V_ycS3i_CMY @ 00:03:17]) |
+| Interest-Clause Estate Finder Fee | $31,000 take-home, up from an expected $18,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — ZvJ4yCc9em4 @ 00:04:22] |
+| State-Fund Fee Collected by Invoice | $5,400 cashier's check on a $54,000 claim (10%) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — kb-pXZgQdoE @ 00:00:57] |
+| County Packet Flat Fee vs Contingency | $150 upfront on $500 to $8,000 claims; 15% to 30% contingency on $10,000 and up | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Money Making Juggernaut — xocEKVSCJtU @ 00:08:13] |
+| Difficult Estate Overage Split | 40% finder / 60% client on a roughly $15,000 claim | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — V_ycS3i_CMY @ 00:03:17] |
 
 ## The Practitioner Consensus
 

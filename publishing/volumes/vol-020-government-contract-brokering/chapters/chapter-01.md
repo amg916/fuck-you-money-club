@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners from boosters to former contracting officers agree on one floor: whoever wins is the prime, carries full performance liability, and must add real management value; a 100% pass-through on set-asides is the line that draws jail, fines, and restitution. Kizzy Parks teaches the street workflow: filter SAM.gov for small business set-asides, pull three vendor quotes before writing, add a 20% to 100% markup, and price a bid Parks rates at 50-55% win odds for a couple hours of monthly oversight. Attorney Steve pegs the limitations-on-subcontracting exemption at the $350,000 simplified acquisition threshold, while Humam cites roughly $250,000. The fight is over viability: Derrick Green “Theo” calls paper primes fraud, GovClose says middlemen write 20 to 50 proposals per win, and GovCon TechLab won four contracts but floated $30,000 when an agency paid months late.
+Practitioners from boosters to former contracting officers agree on one floor: whoever wins is the prime, carries full performance liability, and must add real management value; a 100% pass-through on set-asides is the line that draws jail, fines, and restitution. Kizzy Parks teaches the street workflow: filter SAM.gov for small business set-asides, pull three vendor quotes before writing, add a 20% to 100% markup, and price a bid Parks rates at 50-55% win odds for a couple hours of monthly oversight. Attorney Steve pegs the limitations-on-subcontracting exemption at the $350,000 simplified acquisition threshold, while Humam cites roughly $250,000. The fight is over viability: Derrick Green “Theo” calls paper primes fraud, GovClose says middlemen write 20 to 50 proposals per win, and GovCon TechLab won four contracts but floated $30,000 when an agency paid months late. [GovCon with Humam — NRMYxAAOPYo @ 00:04:01]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Middleman Win Odds on a VA Dumpster Set-Aside | 50% to 55% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kizzy Parks ([kejmg4Gzuuc @ 00:10:01]) |
-| Out-of-Pocket Float on One Middleman Contract | $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovCon TechLab ([uYFWvLCSDgA @ 00:00:00]) |
-| Simplified Acquisition Threshold for LOS Exemption | $350,000 for most acquisitions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Kizzy Parks ([R-2hdJLvKUM @ 00:20:50]) |
-| Proposals Written per Middleman Award | 20 to 50 proposals per win | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovClose \| DoD Contract Academy ([GSss1UvHnQg @ 00:00:13]) |
+| Middleman Win Odds on a VA Dumpster Set-Aside | 50% to 55% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — kejmg4Gzuuc @ 00:10:01] |
+| Out-of-Pocket Float on One Middleman Contract | $30,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [GovCon TechLab — uYFWvLCSDgA @ 00:00:00] |
+| Simplified Acquisition Threshold for LOS Exemption | $350,000 for most acquisitions | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Kizzy Parks — R-2hdJLvKUM @ 00:20:50] |
+| Proposals Written per Middleman Award | 20 to 50 proposals per win | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | GovClose \| [DoD Contract Academy — GSss1UvHnQg @ 00:00:13] |
 
 ## 1. The Practitioner Consensus: The Prime Owns Everything
 

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Compliance now decides who survives in voice resale. Crosstalk, Sangoma, Bandwidth, and Techmode agree on the A/B/C attestation ladder, and Crosstalk reports C signings drive most T-Mobile spam flags, while ZCorum's Rick reports that every provider, including infrastructure-free resellers, must file in the Robocall Mitigation Database or face refused traffic from May 28, 2024. Tony Lewis of ClearlyIP prices the iconectiv token and certificate at thousands a year each, against a Crosstalk resale margin of only 15 to 20 percent. USF pass-through runs four to five dollars a bill, with the contribution factor at 25 to 33 percent. The split: Sangoma says resellers need not implement and ZCorum notes they may file without a STIR/SHAKEN obligation, yet Crosstalk was told it was covered and found neither adviser correct.
+Compliance now decides who survives in voice resale. Crosstalk, Sangoma, Bandwidth, and Techmode agree on the A/B/C attestation ladder, and Crosstalk reports C signings drive most T-Mobile spam flags, while ZCorum's Rick reports that every provider, including infrastructure-free resellers, must file in the Robocall Mitigation Database or face refused traffic from May 28, 2024. Tony Lewis of ClearlyIP prices the iconectiv token and certificate at thousands a year each, against a Crosstalk resale margin of only 15 to 20 percent. USF pass-through runs four to five dollars a bill, with the contribution factor at 25 to 33 percent. The split: Sangoma says resellers need not implement and ZCorum notes they may file without a STIR/SHAKEN obligation, yet Crosstalk was told it was covered and found neither adviser correct. [ZCorum — ZLzeR3N0mpc @ 00:05:20]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Voice Resale Net Margin | 15 to 20 percent profit margin per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Crosstalk Solutions ([ycGPHG_ANrE @ 00:07:43]) |
-| USF Contribution Factor | 25 to 33 percent, up from low single digits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Federalist Society ([EL34vsXYuGQ @ 00:03:00]) |
-| RMD Traffic Refusal Date | May 28, 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | ZCorum ([ZLzeR3N0mpc @ 00:05:20]) |
-| Kigen eSIM Revenue Share | About 70 percent of last quarter's revenue, up from about 10 percent four years ago | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | The Things Industries ([u_m7kYjI4ow @ 00:14:14]) |
+| Voice Resale Net Margin | 15 to 20 percent profit margin per month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Crosstalk Solutions — ycGPHG_ANrE @ 00:07:43] |
+| USF Contribution Factor | 25 to 33 percent, up from low single digits | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Federalist Society — EL34vsXYuGQ @ 00:03:00] |
+| RMD Traffic Refusal Date | May 28, 2024 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [ZCorum — ZLzeR3N0mpc @ 00:05:20] |
+| Kigen eSIM Revenue Share | About 70 percent of last quarter's revenue, up from about 10 percent four years ago | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [The Things Industries — u_m7kYjI4ow @ 00:14:14] |
 
 ## The Practitioner Consensus
 

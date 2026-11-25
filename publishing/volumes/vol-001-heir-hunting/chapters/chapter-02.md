@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-James Tanner and Christa Cowan start with documented relationships, then trace whole families rather than isolated surnames. Joshua Taylor shows why siblings, unmarried relatives, inherited papers, and late-life households can unlock missing generations. Connie Knox and Rachel Ezzell Berry turn marriage searches into locality-specific work; Helen Smith, Amy Cross, and Anne Mitchell extract leads from death records and their alternatives. Fraser and Fraser begin with family knowledge and photographs. David Church starts with existing telephone numbers, relatives, and obituary searches. Their approaches differ on research depth, stopping points, original-record purchases, and contact style. The commercial stakes appear in Finders’ search of a retired postal worker’s flat: bank statements transformed the case, while an undiscovered will or half sibling could have overturned earlier work.
+James Tanner and Christa Cowan start with documented relationships, then trace whole families rather than isolated surnames. Joshua Taylor shows why siblings, unmarried relatives, inherited papers, and late-life households can unlock missing generations. Connie Knox and Rachel Ezzell Berry turn marriage searches into locality-specific work; Helen Smith, Amy Cross, and Anne Mitchell extract leads from death records and their alternatives. Fraser and Fraser begin with family knowledge and photographs. David Church starts with existing telephone numbers, relatives, and obituary searches. Their approaches differ on research depth, stopping points, original-record purchases, and contact style. The commercial stakes appear in Finders’ search of a retired postal worker’s flat: bank statements transformed the case, while an undiscovered will or half sibling could have overturned earlier work. [Ancestry — _q7yAh8Anok @ 00:20:38]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| FamilySearch descendancy display | Up to four generations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | BYU Library Family History Center ([9Q4qYeK5DTg @ 00:30:15]) |
-| Delaware County copy processing | Approximately 14 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Rachel Ezzell Berry ([yFnDG9Lf6kc @ 00:06:51]) |
-| Victor estate reported outcome | £900,000 shared by 16 heirs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Heir Hunters ([E36sRJaPZRg @ 00:34:11]) |
-| Deceased-person telephone failure | 90% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Surplus Institute / David Church / Unclaimed Funds ([eiQ53kxE6ZA @ 00:00:54]) |
+| FamilySearch descendancy display | Up to four generations | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [BYU Library Family History Center — 9Q4qYeK5DTg @ 00:30:15] |
+| Delaware County copy processing | Approximately 14 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Rachel Ezzell Berry — yFnDG9Lf6kc @ 00:06:51] |
+| Victor estate reported outcome | £900,000 shared by 16 heirs | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Heir Hunters — E36sRJaPZRg @ 00:34:11] |
+| Deceased-person telephone failure | 90% of the time | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Surplus Institute / David Church / Unclaimed Funds — eiQ53kxE6ZA @ 00:00:54] |
 
 ## The Practitioner Consensus
 

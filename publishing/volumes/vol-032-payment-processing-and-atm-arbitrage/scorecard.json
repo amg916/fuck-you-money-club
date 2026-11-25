@@ -26,13 +26,13 @@
     "low": 91,
     "high": 97
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [Joe Wagner | Merchant Services & Passive Income — 6dCPtuCCcvw @ 00:01:01].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 24/25. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals.",
-    "profit_margin_potential": "Profit Margin Potential: 24/25. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals.",
-    "team_efficiency": "Team Efficiency: 19/20. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals.",
-    "startup_accessibility": "Startup Accessibility: 14/15. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals.",
-    "automation_potential": "Automation Potential: 13/15. Wholesale ISO Schedule A buy-rates paired with compliant zero-fee dual-pricing POS terminals, high-risk MID orchestration, and venue ATMs compound sticky monthly residuals."
+    "revenue_potential": "Revenue Potential: 24/25. Retained fee band $90,000–$800,000 USD/yr (gross $90,000–$800,000 USD/yr at 100% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 24/25. Net margin band 30–55% (30–55% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 19/20. Pod headcount 4 (1 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 14/15. Startup capital $8,000–$45,000 USD with 1–4 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 13/15. Modeled workflow automation coverage 86%."
   },
   "economics": {
     "gross_revenue_range": "$90,000–$800,000 USD annually",

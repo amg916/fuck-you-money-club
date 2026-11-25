@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Freight brokerage operators describe the business as a spread trade financed like a bank. You contract the shipper's rate, buy the truck cheaper, and fund the gap between quick-paying carriers and slow-paying shippers. Matt Krause prices authority, bond premium, BOC-3, UCR, LLC, and contingent cargo at roughly $2,500 to $4,500, and runs the whole tech stack near $300 a month. Victor Mason, Drew Taylor, and FreightBrokers agree that no degree or trucking background is required. They also agree that a narrow niche beats competing head-on with C.H. Robinson. Unit economics run $100 to $600 per load at 10 to 20 percent margin. The disagreements center on time to first revenue (weeks versus nine to twelve months), whether to work at a brokerage first, and whether factoring at 1.5 to 5 percent is a lifeline or a margin killer.
+Freight brokerage operators describe the business as a spread trade financed like a bank. You contract the shipper's rate, buy the truck cheaper, and fund the gap between quick-paying carriers and slow-paying shippers. Matt Krause prices authority, bond premium, BOC-3, UCR, LLC, and contingent cargo at roughly $2,500 to $4,500, and runs the whole tech stack near $300 a month. Victor Mason, Drew Taylor, and FreightBrokers agree that no degree or trucking background is required. They also agree that a narrow niche beats competing head-on with C.H. Robinson. Unit economics run $100 to $600 per load at 10 to 20 percent margin. The disagreements center on time to first revenue (weeks versus nine to twelve months), whether to work at a brokerage first, and whether factoring at 1.5 to 5 percent is a lifeline or a margin killer. [The Finance Pro — 29d2gRCN8Ng @ 00:16:15]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| All-In Authority Startup Cost | $2,500-$3,500 (up to $3,500-$4,500 with weaker credit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Krause ([afV63okbAMs @ 00:07:50]) |
-| Monthly Tech Stack Burn | ~$300/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Krause ([bP4Dnpd58PE @ 00:11:44]) |
-| Blended Brokerage Margin | 12-18% blended; 8-12% dry van; 20-25% specialized | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | MillionsExplained ([An8HIad4rIg @ 00:00:46]) |
-| One-Shipper Owner Income | 5 loads/week x $200 = $50,000/year in margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Krause ([VD-td9ERDAU @ 00:02:03]) |
+| All-In Authority Startup Cost | $2,500-$3,500 (up to $3,500-$4,500 with weaker credit) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Krause — afV63okbAMs @ 00:07:50] |
+| Monthly Tech Stack Burn | ~$300/month | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Krause — bP4Dnpd58PE @ 00:11:44] |
+| Blended Brokerage Margin | 12-18% blended; 8-12% dry van; 20-25% specialized | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [MillionsExplained — An8HIad4rIg @ 00:00:46] |
+| One-Shipper Owner Income | 5 loads/week x $200 = $50,000/year in margin | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Krause — VD-td9ERDAU @ 00:02:03] |
 
 ## 1. The Practitioner Consensus
 

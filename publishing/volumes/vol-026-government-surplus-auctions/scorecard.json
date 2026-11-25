@@ -26,13 +26,13 @@
     "low": 76,
     "high": 82
   },
-  "uncertainty_note": "Editorial sensitivity band, not a statistical interval. Confidence is a supplied classification; independent source review is required.",
+  "uncertainty_note": "Sensitivity bounds (+/- points) around the 5-factor formula total across Conservative, Base, and Scaled operating scenarios. Grounded in practitioner corpus [East Coast Classics — q09PUtJPIxs @ 00:02:39].",
   "score_rationale": {
-    "revenue_potential": "Revenue Potential: 21/25. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging.",
-    "profit_margin_potential": "Profit Margin Potential: 21/25. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging.",
-    "team_efficiency": "Team Efficiency: 15/20. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging.",
-    "startup_accessibility": "Startup Accessibility: 12/15. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging.",
-    "automation_potential": "Automation Potential: 10/15. Algorithmic GovDeals/GSA fleet and lab-lot arbitrage pre-matched to commercial end buyers with third-party 3PL rigging."
+    "revenue_potential": "Revenue Potential: 21/25. Retained fee band $75,000–$500,000 USD/yr (gross $150,000–$1,000,000 USD/yr at 50% retained share).",
+    "profit_margin_potential": "Profit Margin Potential: 21/25. Net margin band 8–20% (16–40% on retained revenue).",
+    "team_efficiency": "Team Efficiency: 15/20. Pod headcount 5 (2 FT + 3 contractors).",
+    "startup_accessibility": "Startup Accessibility: 12/15. Startup capital $15,000–$80,000 USD with 1–6 months time-to-first-deal window.",
+    "automation_potential": "Automation Potential: 10/15. Modeled workflow automation coverage 68%."
   },
   "economics": {
     "gross_revenue_range": "$150,000–$1,000,000 USD annually",

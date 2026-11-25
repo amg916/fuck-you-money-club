@@ -61,7 +61,7 @@
   "title": "INSURANCE HOUSING & CORPORATE RENTAL ARBITRAGE",
   "subtitle": "Getting booked by ALE Solutions, CRS, and Sedgwick, pricing claim homes off Coverage D and hotel bills, pitching landlords as a corporate housing company, lining up demand before the lease, scaling with VAs, and locking sublease, exit, and landlord-policy protections in writing",
   "chapter_count": 12,
-  "total_word_count": 73297,
+  "total_word_count": 73412,
   "expert_youtube_link_count": 215,
   "min_expert_youtube_links_required": 150,
   "target_expert_youtube_links": "150-200+",
@@ -77,5 +77,94 @@
   "publication_status": "approved_master",
   "public_deploy_approved": false,
   "paid_sales_approved": false,
-  "updated_at": "2026-11-24T23:07:52Z"
+  "updated_at": "2026-11-25T14:40:57Z",
+  "provenance_verification": {
+    "volume_id": "vol-033-insurance-housing-and-rental-arbitrage",
+    "passed": true,
+    "check_timestamp_window": true,
+    "check_polarity": true,
+    "check_contradictory_numbers": true,
+    "window_margin_sec": 120.0,
+    "total_verified_elements": 236,
+    "verified_counts": {
+      "executive_summary": 12,
+      "key_metrics": 48,
+      "action_checklist": 72,
+      "callouts": 96,
+      "diagrams": 8
+    },
+    "claim_ledger_sha256": "f4c230e40b64b4459a925243d9aa56f5d1040750e1b98ddc8056fd723d68fbb4",
+    "sample_claim_records": [
+      {
+        "category": "executive_summary",
+        "chapter_number": 1,
+        "claim_excerpt": "Practitioners agree that insurance relocation housing pays because displaced families are otherwise stuck in hotels: Jes",
+        "references": [
+          {
+            "channel": "Jorge Garcia | Roadmap Lodging",
+            "video_id": "tVKu7I7bzh8",
+            "cited_sec": 171,
+            "ceil_bound": 243,
+            "lexical_overlap": 44
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "House Quote vs Hotel Bill $8,100/month quoted vs about $15,000/month in hotel rooms Family of seven in two Holiday Inn E",
+        "references": [
+          {
+            "channel": "Jesse Vasquez",
+            "video_id": "Ncr7TdF1G34",
+            "cited_sec": 252,
+            "ceil_bound": 711,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Pre-Approved Monthly Housing Budgets $8,000, $12,000, or up to $18,000 per month Jorge Garcia lists pre-approved budgets",
+        "references": [
+          {
+            "channel": "Roadmap Lodging",
+            "video_id": "PJdlrM6k8ks",
+            "cited_sec": 213,
+            "ceil_bound": 340,
+            "lexical_overlap": 20
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Arbitrage Cash Flow Per Property About $3,000/month on $2,500 rent with $7,500 agency payment All-in monthly cost about ",
+        "references": [
+          {
+            "channel": "Jose Luiz Morales",
+            "video_id": "5tg19JIMU0o",
+            "cited_sec": 1884,
+            "ceil_bound": 3000,
+            "lexical_overlap": 16
+          }
+        ]
+      },
+      {
+        "category": "key_metrics",
+        "chapter_number": 1,
+        "claim_excerpt": "Insurance Guest Extension Rate About 90% extend Initial terms run three or six months, then convert to month-to-month.",
+        "references": [
+          {
+            "channel": "TurboTenant",
+            "video_id": "mVLtwRhKCcA",
+            "cited_sec": 1164,
+            "ceil_bound": 1413,
+            "lexical_overlap": 9
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-LinkedIn outreach operators agree the list and the offer decide results before any tool does: target active posters and post engagers, segment beyond job title, send blank connection requests, and open with a no-pitch, value-first message that asks one easy question. LinkedIn caps each account at roughly 100 to 200 connection requests per week, so operators scale by stacking sender accounts, timing sends to the prospect's time zone, and auto-stopping sequences on reply. Amon measures 27% acceptance on blank requests versus 22% with text and tests variants in 150/150 splits. Appointment-setting operators add speed-to-lead AI agents that contact leads within five minutes and pay-per-qualified-appointment pricing. Practitioners split on daily ceilings, from 20 to 40 per account, on follow-up length, on rotating versus static IPs, and on whether connection notes help or hurt.
+LinkedIn outreach operators agree the list and the offer decide results before any tool does: target active posters and post engagers, segment beyond job title, send blank connection requests, and open with a no-pitch, value-first message that asks one easy question. LinkedIn caps each account at roughly 100 to 200 connection requests per week, so operators scale by stacking sender accounts, timing sends to the prospect's time zone, and auto-stopping sequences on reply. Amon measures 27% acceptance on blank requests versus 22% with text and tests variants in 150/150 splits. Appointment-setting operators add speed-to-lead AI agents that contact leads within five minutes and pay-per-qualified-appointment pricing. Practitioners split on daily ceilings, from 20 to 40 per account, on follow-up length, on rotating versus static IPs, and on whether connection notes help or hurt. [HeyReach — RYTMEUD8-FQ @ 00:07:39]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Blank vs. written connection request acceptance | About 27% blank vs. 22% with text | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HeyReach ([Cgx8HVnGOdY @ 00:30:30]) |
-| Reply-rate decay by connection batch | 12% first 50, 6% next 100, 2% next 200 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HeyReach ([RYTMEUD8-FQ @ 00:01:40]) |
-| Weekly connection request cap per account | About 100 per week, roughly 10 to 15 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | HeyReach ([5JAMkYMtvhw @ 00:07:28]) |
-| Interested-to-booked conversion floor | At least 35% of interested leads should book | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Matt Harriman ([hm5isqC1d74 @ 00:06:18]) |
+| Blank vs. written connection request acceptance | About 27% blank vs. 22% with text | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HeyReach — Cgx8HVnGOdY @ 00:30:30] |
+| Reply-rate decay by connection batch | 12% first 50, 6% next 100, 2% next 200 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HeyReach — RYTMEUD8-FQ @ 00:01:40] |
+| Weekly connection request cap per account | About 100 per week, roughly 10 to 15 per day | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [HeyReach — 5JAMkYMtvhw @ 00:07:28] |
+| Interested-to-booked conversion floor | At least 35% of interested leads should book | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Matt Harriman — hm5isqC1d74 @ 00:06:18] |
 
 ## Section 1: The Practitioner Consensus
 

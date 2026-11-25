@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Land operators converge on a volume-driven offer engine and a narrow lane for double closing. Joe McCall's baseline is five seller conversations a day, with mailed offers re-sent every 30 days. Sumner Healey and Clay Hepler pitch two offers on every lead: a fast cash number and a higher 90-to-120-day number. They reserve double closes for questionable property, questionable markets, or compressed margins. Michael Bull cash-closes anything at 50% of market value or under. The street numbers are a $15,000 minimum spread and $500 to $1,000 in non-refundable buyer earnest money. Doubled closing costs of $5K-6K shrink a $10K spread to about $4K. Land Academy calls the double-close pattern 'tainted and bad and slimy' and buys outright instead. Seth Williams and Hepler report state restrictions tightening. Title practitioners push owner's policies on cash and vacant purchases.
+Land operators converge on a volume-driven offer engine and a narrow lane for double closing. Joe McCall's baseline is five seller conversations a day, with mailed offers re-sent every 30 days. Sumner Healey and Clay Hepler pitch two offers on every lead: a fast cash number and a higher 90-to-120-day number. They reserve double closes for questionable property, questionable markets, or compressed margins. Michael Bull cash-closes anything at 50% of market value or under. The street numbers are a $15,000 minimum spread and $500 to $1,000 in non-refundable buyer earnest money. Doubled closing costs of $5K-6K shrink a $10K spread to about $4K. Land Academy calls the double-close pattern 'tainted and bad and slimy' and buys outright instead. Seth Williams and Hepler report state restrictions tightening. Title practitioners push owner's policies on cash and vacant purchases. [Sumner Advanced — zyoO3FxrTDQ @ 00:02:25]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Daily Seller Conversations | 5 sellers a day (or 3 sellers plus 2 Realtors) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flipping Mastery TV ([YPqUHvSAZrU @ 00:02:26]) |
-| Minimum Double-Close Spread | $15,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Sumner Advanced ([zyoO3FxrTDQ @ 00:00:49]) |
-| Double-Close Cost Drag | $5K-6K in doubled closing costs; a $10K spread nets about $4K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Flip With Rick ([4Ueirfxr5Ww @ 00:05:40]) |
-| Cash-Close Threshold | 50% of market value or under; wholesale at 60%-80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Michael Bull ([V4qnHYV6EVo @ 00:11:38]) |
+| Daily Seller Conversations | 5 sellers a day (or 3 sellers plus 2 Realtors) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flipping Mastery TV — YPqUHvSAZrU @ 00:02:26] |
+| Minimum Double-Close Spread | $15,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Sumner Advanced — zyoO3FxrTDQ @ 00:00:49] |
+| Double-Close Cost Drag | $5K-6K in doubled closing costs; a $10K spread nets about $4K | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Flip With Rick — 4Ueirfxr5Ww @ 00:05:40] |
+| Cash-Close Threshold | 50% of market value or under; wholesale at 60%-80% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Michael Bull — V4qnHYV6EVo @ 00:11:38] |
 
 ## The Practitioner Consensus
 

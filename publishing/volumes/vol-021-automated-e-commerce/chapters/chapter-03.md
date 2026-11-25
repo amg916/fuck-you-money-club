@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Accountants, agency operators and finance coaches converge on one spine: contribution margin is net revenue minus every cost that moves with an order, including product, fulfillment, payment fees and, for most, marketing, and it caps both operating margin and the CAC you can afford. Eric Andrews targets a contribution-margin-to-CAC ratio above 1 and break-even or better on the first order; Common Thread Collective turns $53 of fuel profit minus a $20 net target into a $33 target CAC; Mark Builds Brands targets 60 percent gross margin and a 1.3 break-even ROAS. Street-tested levers include two-for-one offers instead of 50 percent off and pushing ad spend into the highest-margin SKU. Disagreements center on whether marketing belongs inside contribution margin, how to classify agency and creative fees, and whether to scale on lifetime value.
+Accountants, agency operators and finance coaches converge on one spine: contribution margin is net revenue minus every cost that moves with an order, including product, fulfillment, payment fees and, for most, marketing, and it caps both operating margin and the CAC you can afford. Eric Andrews targets a contribution-margin-to-CAC ratio above 1 and break-even or better on the first order; Common Thread Collective turns $53 of fuel profit minus a $20 net target into a $33 target CAC; Mark Builds Brands targets 60 percent gross margin and a 1.3 break-even ROAS. Street-tested levers include two-for-one offers instead of 50 percent off and pushing ad spend into the highest-margin SKU. Disagreements center on whether marketing belongs inside contribution margin, how to classify agency and creative fees, and whether to scale on lifetime value. [Bloom Analytics — mWL3C_COYk8 @ 00:00:00]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Contribution Margin to CAC Ratio Target | Better than 1.0 on the first order (1.5 in the idea-phase plan, 2.1 at late stage in the optimal scenario) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Eric Andrews ([gG33a-ErNRQ @ 00:13:30]) |
-| Break-Even Revenue Point | $1,000,000 ($300,000 fixed costs divided by a 30% contribution margin ratio) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | LedgerGurus: Ecommerce Accounting Experts ([e5r7-KT6mQ0 @ 00:02:28]) |
-| Target Gross Margin and Break-Even ROAS | 60% gross margin KPI; 1.3 personal break-even ROAS target (1.84 called tough to scale) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mark Builds Brands Highlights ([eTADhJ3N_oo @ 00:03:21]) |
-| BOGO vs 50% Off Contribution Margin | $69 vs $29 contribution margin per order; $36 contribution margin after CAC on two-for-one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Eric Andrews ([t2H3gJHuw6k @ 00:08:56]) |
+| Contribution Margin to CAC Ratio Target | Better than 1.0 on the first order (1.5 in the idea-phase plan, 2.1 at late stage in the optimal scenario) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Eric Andrews — gG33a-ErNRQ @ 00:13:30] |
+| Break-Even Revenue Point | $1,000,000 ($300,000 fixed costs divided by a 30% contribution margin ratio) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [LedgerGurus: Ecommerce Accounting Experts — e5r7-KT6mQ0 @ 00:02:28] |
+| Target Gross Margin and Break-Even ROAS | 60% gross margin KPI; 1.3 personal break-even ROAS target (1.84 called tough to scale) | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mark Builds Brands Highlights — eTADhJ3N_oo @ 00:03:21] |
+| BOGO vs 50% Off Contribution Margin | $69 vs $29 contribution margin per order; $36 contribution margin after CAC on two-for-one | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Eric Andrews — t2H3gJHuw6k @ 00:08:56] |
 
 ## 1. The Practitioner Consensus: Contribution Margin Is the Ceiling on Everything
 

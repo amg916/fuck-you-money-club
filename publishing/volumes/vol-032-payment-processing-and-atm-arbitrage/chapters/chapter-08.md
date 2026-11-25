@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Operators across the ISO ladder agree the fastest entry is not Visa/Mastercard registration but a 1099 agent or LLC-held agreement under a larger ISO or super ISO, then scaling through branded back-office programs. CCSalesPro prices a registered brand at six months and $30,000-$40,000 with no sales lift; Shaw Merchant Group and North American Bancard pitch per-authorization buy costs of 1.5 and 1.2 cents at zero basis points plus up-front bonuses up to $10,000 per merchant. Finance Blueprint's model shows a $100 sale yields a $2.61 merchant fee but only 32 cents retained before residuals, support and risk. The sharpest split: James Shepherd says outsource support and underwriting to a branded FSP, while Merchant Service Slayers insists any shop scaling past 100 MIDs a month must own tech, customer service and underwriting in-house.
+Operators across the ISO ladder agree the fastest entry is not Visa/Mastercard registration but a 1099 agent or LLC-held agreement under a larger ISO or super ISO, then scaling through branded back-office programs. CCSalesPro prices a registered brand at six months and $30,000-$40,000 with no sales lift; Shaw Merchant Group and North American Bancard pitch per-authorization buy costs of 1.5 and 1.2 cents at zero basis points plus up-front bonuses up to $10,000 per merchant. Finance Blueprint's model shows a $100 sale yields a $2.61 merchant fee but only 32 cents retained before residuals, support and risk. The sharpest split: James Shepherd says outsource support and underwriting to a branded FSP, while Merchant Service Slayers insists any shop scaling past 100 MIDs a month must own tech, customer service and underwriting in-house. [Finance Blueprint — _wQk1Avcku8 @ 00:06:22]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Cost and Time to Become a Registered ISO | About 6 months and $30,000-$40,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | CCSalesPro ([KFKUpD0sDxk @ 00:04:55]) |
-| Partner Program Buy Cost per Authorization | 1.2 cents per authorization at 0 basis points (North American Bancard); 1.5 cents at Shaw Merchant Group | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Scott Shaw ([tjdQFiCG9xo @ 00:00:18]) |
-| Retained Margin on a $100 Card Sale | 32 cents retained of a $2.61 merchant fee; about 22.4 cents after a 30% agent residual | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Finance Blueprint ([_wQk1Avcku8 @ 00:06:22]) |
-| Telemarketing Appointment Close Rate | 5-10% for new agents; 20-30% for an experienced closer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Merchant Service Slayers ([pHeumyF-Dw4 @ 00:02:06]) |
+| Cost and Time to Become a Registered ISO | About 6 months and $30,000-$40,000 | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [CCSalesPro — KFKUpD0sDxk @ 00:04:55] |
+| Partner Program Buy Cost per Authorization | 1.2 cents per authorization at 0 basis points (North American Bancard); 1.5 cents at Shaw Merchant Group | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Scott Shaw — tjdQFiCG9xo @ 00:00:18] |
+| Retained Margin on a $100 Card Sale | 32 cents retained of a $2.61 merchant fee; about 22.4 cents after a 30% agent residual | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Finance Blueprint — _wQk1Avcku8 @ 00:06:22] |
+| Telemarketing Appointment Close Rate | 5-10% for new agents; 20-30% for an experienced closer | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Merchant Service Slayers — pHeumyF-Dw4 @ 00:02:06] |
 
 ## The Practitioner Consensus
 

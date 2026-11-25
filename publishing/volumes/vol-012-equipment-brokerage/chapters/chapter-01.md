@@ -6,16 +6,16 @@
 
 ## Executive Summary
 
-Practitioners converge on a consignment model: the broker never owns iron, works from a home office and truck, and earns 5 to 12 percent on someone else's machine. Equipment Broker Academy founder Charles Petrov stacks three revenue lines from one seller: retail at $2,700 to $4,500 per sale, wholesale at $1,800 to $3,000, and auctions at $1,200 to $2,000 per unit. Petrov pegs the average consignor at 3.5 machines. Street mechanics center on presentation and phone work: Duncan of ResaleWeekly ties weak photos to fewer offers, Noah Graff negotiates by phone with a 'would it be crazy' price probe, and Machinery Manager pushes one listing to several channels. The friction: the Academy pitches fast business sales, while sellers report machines sitting 105 days to six months, and a UK flipper's 41-machine year shows gross profit eaten by overhead.
+Practitioners converge on a consignment model: the broker never owns iron, works from a home office and truck, and earns 5 to 12 percent on someone else's machine. Equipment Broker Academy founder Charles Petrov stacks three revenue lines from one seller: retail at $2,700 to $4,500 per sale, wholesale at $1,800 to $3,000, and auctions at $1,200 to $2,000 per unit. Petrov pegs the average consignor at 3.5 machines. Street mechanics center on presentation and phone work: Duncan of ResaleWeekly ties weak photos to fewer offers, Noah Graff negotiates by phone with a 'would it be crazy' price probe, and Machinery Manager pushes one listing to several channels. The friction: the Academy pitches fast business sales, while sellers report machines sitting 105 days to six months, and a UK flipper's 41-machine year shows gross profit eaten by overhead. [Equipment Broker Academy — _c4_PRT-_rE @ 00:00:42]
 
 ### Key Metrics
 
 | Metric | Value | Confidence | Source |
 | --- | --- | --- | --- |
-| Equipment broker commission band | 5% to 12% of unit value; $12,500 on a $250,000 unit at 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Equipment Broker Academy ([_c4_PRT-_rE @ 00:00:42]) |
-| Average retail commission per sale | $2,700 to $4,500 per retail sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Equipment Broker Academy ([C4UjO7bAqGI @ 00:03:08]) |
-| Units consigned per average seller | 3.5 units per client; first 100 units equals about 27 clients | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Equipment Broker Academy ([C4UjO7bAqGI @ 00:10:39]) |
-| Days on market for a 972M wheel loader | 105 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | Mike Whicita- Where To Sell My Used Equipment ([h_gTFo7GYEo @ 00:00:35]) |
+| Equipment broker commission band | 5% to 12% of unit value; $12,500 on a $250,000 unit at 5% | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Broker Academy — _c4_PRT-_rE @ 00:00:42] |
+| Average retail commission per sale | $2,700 to $4,500 per retail sale | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Broker Academy — C4UjO7bAqGI @ 00:03:08] |
+| Units consigned per average seller | 3.5 units per client; first 100 units equals about 27 clients | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Equipment Broker Academy — C4UjO7bAqGI @ 00:10:39] |
+| Days on market for a 972M wheel loader | 105 days | 🏷️ ATTRIBUTED_PRACTITIONER_CLAIM | [Mike Whicita- Where To Sell My Used Equipment — h_gTFo7GYEo @ 00:00:35] |
 
 ## The Practitioner Consensus
 
